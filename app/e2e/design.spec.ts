@@ -192,3 +192,24 @@ test.describe("a place card", () => {
     await expect(page.getByRole("dialog")).toHaveCount(0);
   });
 });
+
+test("a place's photo opens full screen, and Escape closes only the photo", async ({ page }) => {
+  test.setTimeout(60_000);
+  // Commons rate-limits test runs; any image will do.
+  const png = readFileSync("public/icons/icon-512.png");
+  await page.route("https://upload.wikimedia.org/**", (r) => r.fulfill({ body: png, contentType: "image/png", headers: { "access-control-allow-origin": "*" } }));
+  await page.goto("/#tokyo");
+  await mapIdle(page);
+  await page.getByRole("combobox", { name: "Search places" }).fill("senso");
+  await expect(page.getByRole("option").first()).toBeVisible();
+  await page.keyboard.press("Enter");
+  const open = page.getByRole("button", { name: /View the photo of .* full screen/ });
+  await open.click();
+  const viewer = page.getByRole("dialog", { name: /Photo of/ });
+  await expect(viewer).toBeVisible();
+  await expect(viewer.locator("img")).toHaveJSProperty("complete", true);
+  await page.keyboard.press("Escape");
+  await expect(viewer).toHaveCount(0);
+  await expect(page.locator(".place-detail")).toBeVisible();
+  await expect(open).toBeFocused();
+});
