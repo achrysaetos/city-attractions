@@ -14,6 +14,7 @@ export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | 
   const [small, setSmall] = useState(false);
   const [viewing, setViewing] = useState(false);
   const color = CATEGORIES[place.cat].color;
+  const shown = place.img && (small ? photoUrl(place.img, 250) : (place.photo?.src ?? photoUrl(place.img, 500)));
   const caption = place.img && (
     <a href={credit?.href ?? commonsPage(place.img)} target="_blank" rel="noopener">
       <span>{credit?.text ?? "Photo · Wikimedia Commons"}</span>
@@ -21,13 +22,13 @@ export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | 
   );
   return (
     <figure class={`photo is-${status}`} style={{ "--tint": color }}>
-      {place.img && status === "loaded" && !small && (
+      {place.img && status === "loaded" && (
         <button type="button" class="photo-open" aria-label={`View the photo of ${place.name} full screen`} onClick={() => setViewing(true)} />
       )}
       {place.img && status !== "failed" && (
         <img
           key={small ? "small" : "full"}
-          src={small ? photoUrl(place.img, 250) : (place.photo?.src ?? photoUrl(place.img, 500))}
+          src={shown!}
           srcset={small ? undefined : photoSrcset(place.img)}
           sizes="(min-width: 768px) 380px, 100vw"
           alt=""
@@ -44,14 +45,17 @@ export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | 
         </div>
       )}
       {place.img && status === "loaded" && <figcaption>{caption}</figcaption>}
-      {viewing && place.img && <PhotoViewer file={place.img} name={place.name} caption={caption} onClose={() => setViewing(false)} />}
+      {viewing && place.img && <PhotoViewer file={place.img} preview={shown!} name={place.name} caption={caption} onClose={() => setViewing(false)} />}
     </figure>
   );
 }
 
-/** The photo at screen size on black, in a modal dialog: a tap anywhere, the button or Escape closes it. */
-function PhotoViewer({ file, name, caption, onClose }: { file: string; name: string; caption: ComponentChildren; onClose: () => void }) {
+/** The photo at screen size on black, in a modal dialog: a tap anywhere, the button or Escape closes it.
+ *  Opens on the card's own image at once, then sharpens when the large one arrives. If Commons
+ *  rate-limits the large one, the card's image stays. */
+function PhotoViewer({ file, preview, name, caption, onClose }: { file: string; preview: string; name: string; caption: ComponentChildren; onClose: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const [sharp, setSharp] = useState(false);
   useEffect(() => {
     const d = ref.current!;
     const opener = document.activeElement as HTMLElement | null;
@@ -68,7 +72,8 @@ function PhotoViewer({ file, name, caption, onClose }: { file: string; name: str
       onKeyDown={(e) => e.key === "Escape" && e.stopPropagation()}
       onClick={(e) => !(e.target as Element).closest("a") && ref.current?.close()}
     >
-      <img src={photoUrl(file, 960)} srcset={photoSrcset(file)} sizes="100vw" alt={name} crossOrigin="anonymous" decoding="async" />
+      <img class="photo-viewer-preview" src={preview} alt={sharp ? "" : name} crossOrigin="anonymous" />
+      <img class={sharp ? "is-sharp" : ""} src={photoUrl(file, 960)} srcset={photoSrcset(file)} sizes="100vw" alt={sharp ? name : ""} crossOrigin="anonymous" decoding="async" onLoad={() => setSharp(true)} />
       <button type="button" class="photo-viewer-close" aria-label="Close photo">
         <Icon name="close" size={20} />
       </button>

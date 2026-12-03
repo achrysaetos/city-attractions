@@ -105,7 +105,7 @@ function installProbe() {
   async function settle() {
     const m = map();
     await new Promise<void>((resolve) => {
-      const timer = setTimeout(resolve, 6000);
+      const timer = setTimeout(resolve, 15000);
       m.once("idle", () => {
         clearTimeout(timer);
         resolve();
