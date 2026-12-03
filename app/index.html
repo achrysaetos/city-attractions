@@ -4,19 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#f7f5f0" />
+    <meta name="description" content="Every place worth visiting in the city, on one map." />
     <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin />
+    <link rel="preconnect" href="https://upload.wikimedia.org" />
+    <link rel="preload" href="https://tiles.openfreemap.org/styles/positron" as="fetch" crossorigin />
     <title>Wander</title>
   </head>
   <body>
-    <div id="map"></div>
-    <header class="bar">
-      <select id="city" aria-label="City"></select>
-      <input id="search" type="search" placeholder="Search places" autocomplete="off" />
-      <ul id="results" hidden></ul>
-    </header>
-    <nav id="filters" class="chips" aria-label="Filters"></nav>
-    <button id="locate" class="fab" aria-label="Show my location">◎</button>
-    <section id="sheet" class="sheet" hidden aria-live="polite"></section>
-    <script type="module" src="/src/main.ts"></script>
+    <div id="map" role="region" aria-label="Map"></div>
+    <div id="ui"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
