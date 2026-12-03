@@ -1,5 +1,65 @@
+import { useEffect, useLayoutEffect } from "preact/hooks";
+import * as S from "../state.ts";
+import { Explore } from "./Explore.tsx";
+import { PlaceDetail } from "./PlaceDetail.tsx";
+import { Sheet } from "./Sheet.tsx";
 import { TopBar } from "./TopBar.tsx";
 
+/** Wide screens and phones in landscape get a left panel instead of a bottom sheet. */
+const WIDE = "(min-width: 768px), (orientation: landscape) and (max-height: 540px) and (min-width: 560px)";
+
 export function App() {
-  return <TopBar />;
+  useLayout();
+  const place = S.selected.value;
+  const cityName = S.city.value.name;
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && !e.defaultPrevented && S.route.peek().placeId) {
+        e.preventDefault();
+        S.closePlace();
+      }
+    };
+    addEventListener("keydown", onKey);
+    return () => removeEventListener("keydown", onKey);
+  }, []);
+
+  return (
+    <>
+      <TopBar />
+      <Sheet label={place ? place.name : `Places in ${cityName}`} fab={null}>
+        <Explore hidden={!!place} />
+        {place && <PlaceDetail key={place.id} place={place} />}
+      </Sheet>
+    </>
+  );
+}
+
+function useLayout(): void {
+  useLayoutEffect(() => {
+    const mq = matchMedia(WIDE);
+    const root = document.documentElement;
+    const measure = () => {
+      const width = innerWidth, height = innerHeight;
+      const panel = mq.matches ? Math.round(Math.min(400, Math.max(320, width * 0.4))) : 0;
+      root.style.setProperty("--panel-w", `${panel}px`);
+      root.classList.toggle("wide", panel > 0);
+      const chips = document.querySelector(".chips")?.getBoundingClientRect();
+      const bar = document.querySelector(".search-pill")?.getBoundingClientRect();
+      S.setLayout({ width, height, panel, top: Math.round(chips?.bottom ?? 120), bar: Math.round(bar?.bottom ?? 64) });
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    for (const sel of [".chips", ".topbar"]) {
+      const el = document.querySelector(sel);
+      if (el) ro.observe(el);
+    }
+    addEventListener("resize", measure);
+    mq.addEventListener("change", measure);
+    return () => {
+      ro.disconnect();
+      removeEventListener("resize", measure);
+      mq.removeEventListener("change", measure);
+    };
+  }, []);
 }
