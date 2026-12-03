@@ -608,6 +608,11 @@
 "reason": "Large rebuilt Buddhist temple in Baoshan, Luojing; far from the centre",
 "by": "judge"
 },
+"Q125245263": {
+"verdict": "yes",
+"reason": "200 ha riverside park opened 2024 with Twin Hills and Houtan wetland",
+"by": "judge"
+},
 "Q125378": {
 "verdict": "no",
 "reason": "District of Shanghai, not a single attraction; its sights are listed individually",
@@ -635,6 +640,11 @@
 "Q1312291": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q131902616": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
 },
 "Q1325611": {
 "verdict": "yes",
@@ -1218,6 +1228,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q27826648": {
+"verdict": "yes",
+"reason": "major Yangpu park, about 60 ha",
+"by": "judge"
+},
 "Q2785728": {
 "verdict": "yes",
 "by": "fact-check"
@@ -1553,6 +1568,11 @@
 "Q5315872": {
 "verdict": "yes",
 "reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
+"Q53236264": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
 "by": "judge"
 },
 "Q53377": {
@@ -2792,9 +2812,24 @@
 "reason": "real but marginal local site",
 "by": "judge"
 },
+"r13745975": {
+"verdict": "yes",
+"reason": "AAAAA national wetland park on Chongming",
+"by": "judge"
+},
+"r20263193": {
+"verdict": "yes",
+"reason": "national forest park in Fengxian",
+"by": "judge"
+},
 "r6076051": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
+"by": "judge"
+},
+"r6285378": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
 "by": "judge"
 },
 "w1005928422": {
@@ -2802,15 +2837,60 @@
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"w100676642": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
+"w1016002075": {
+"verdict": "yes",
+"reason": "Dongtan wetland park on Chongming, publishers list it",
+"by": "judge"
+},
+"w1016550190": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w1035084859": {
+"verdict": "no",
+"reason": "police base grounds tagged as a park; no public access",
+"by": "judge"
+},
+"w1064509417": {
+"verdict": "yes",
+"reason": "Sanlin riverside urban forest, opened 2026, water forest of cypress trees",
+"by": "judge"
+},
+"w1069602705": {
+"verdict": "yes",
+"reason": "site of the 2021 China Flower Expo in Chongming",
+"by": "judge"
+},
+"w1072215948": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
 "w1080935708": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1085064630": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
 "by": "judge"
 },
 "w1194727456": {
 "verdict": "yes",
 "reason": "Qibao ancient water town",
 "by": "agent"
+},
+"w1195185289": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
 },
 "w1198665076": {
 "verdict": "no",
@@ -2825,6 +2905,11 @@
 "w1205511397": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1206167308": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
 "by": "judge"
 },
 "w1208662450": {
@@ -2860,6 +2945,16 @@
 "w1247667836": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1249395118": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w1254098850": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
 "by": "judge"
 },
 "w1262228341": {
@@ -2937,6 +3032,26 @@
 "reason": "real but marginal or niche",
 "by": "judge"
 },
+"w1417463601": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w141750467": {
+"verdict": "yes",
+"reason": "flower port in Pudong, on the city's official list",
+"by": "judge"
+},
+"w141750469": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w1434976390": {
+"verdict": "yes",
+"reason": "country park on the Huangpu in Songjiang",
+"by": "judge"
+},
 "w1436305847": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
@@ -3002,9 +3117,19 @@
 "reason": "real but marginal or niche",
 "by": "judge"
 },
+"w226450242": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
 "w228035340": {
 "verdict": "yes",
 "reason": "notable sight",
+"by": "judge"
+},
+"w236803059": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
 "by": "judge"
 },
 "w257580414": {
@@ -3027,14 +3152,39 @@
 "reason": "real but marginal or niche",
 "by": "judge"
 },
+"w296606348": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
+"w297060238": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
 "w297574999": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"w297733876": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
 "w301743511": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
+"by": "judge"
+},
+"w342886857": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
+"w346466415": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
 "by": "judge"
 },
 "w354780723": {
@@ -3045,6 +3195,16 @@
 "w372180467": {
 "verdict": "yes",
 "reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w412904907": {
+"verdict": "yes",
+"reason": "large wetland park in Chongming",
+"by": "judge"
+},
+"w413325154": {
+"verdict": "yes",
+"reason": "large sculpture park in Songjiang, publishers list it",
 "by": "judge"
 },
 "w413345693": {
@@ -3072,6 +3232,36 @@
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"w414785510": {
+"verdict": "yes",
+"reason": "eco park with orchards and fields, publishers list it",
+"by": "judge"
+},
+"w421461218": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w421475292": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w421482169": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
+"w421482170": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
+"w421592420": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
 "w43779987": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
@@ -3087,6 +3277,21 @@
 "reason": "real but marginal or niche",
 "by": "judge"
 },
+"w450546969": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
+"w451842931": {
+"verdict": "yes",
+"reason": "country park on Changxing Island, on the city's official scenic list",
+"by": "judge"
+},
+"w464679474": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
 "w481557069": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
@@ -3095,6 +3300,11 @@
 "w483567881": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w490617201": {
+"verdict": "yes",
+"reason": "Disney resort lakeside park, free, listed by publishers",
 "by": "judge"
 },
 "w494343263": {
@@ -3122,6 +3332,11 @@
 "reason": "worthwhile sight or museum",
 "by": "judge"
 },
+"w507187182": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
 "w531432744": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
@@ -3132,6 +3347,11 @@
 "reason": "district museum",
 "by": "agent"
 },
+"w572137210": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
 "w615404527": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
@@ -3140,6 +3360,11 @@
 "w645823926": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
+"by": "judge"
+},
+"w655815384": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
 "by": "judge"
 },
 "w658628732": {
@@ -3190,6 +3415,36 @@
 "w813033941": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
+"by": "judge"
+},
+"w817845297": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w867465876": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w867746242": {
+"verdict": "meh",
+"reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
+"by": "judge"
+},
+"w868440473": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w870805564": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
+"by": "judge"
+},
+"w888009889": {
+"verdict": "meh",
+"reason": "large local park or green space; pleasant, few publishers list it",
 "by": "judge"
 },
 "w972736962": {
