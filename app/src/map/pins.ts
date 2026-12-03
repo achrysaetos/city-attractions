@@ -15,7 +15,7 @@ export type LayerId = (typeof LAYERS)[keyof typeof LAYERS];
 export const TAP_LAYERS: readonly LayerId[] = [LAYERS.must, LAYERS.mustLabels, LAYERS.rest];
 
 export type PinImageId = `pin|${Glyph}|${Category}|${Tier}`;
-export type PinProps = { id: string; name: string; cat: Category; tier: Tier; rank: number; pin: PinImageId };
+export type PinProps = { id: string; name: string; label: string; cat: Category; tier: Tier; rank: number; pin: PinImageId };
 
 export function toFeatures(places: readonly Place[]): FeatureCollection<Point, PinProps> {
   return {
@@ -24,9 +24,19 @@ export function toFeatures(places: readonly Place[]): FeatureCollection<Point, P
       type: "Feature",
       id: p.rank,
       geometry: { type: "Point", coordinates: [p.lon, p.lat] },
-      properties: { id: p.id, name: p.name, cat: p.cat, tier: p.tier, rank: p.rank, pin: `pin|${p.glyph}|${p.cat}|${p.tier}` },
+      properties: { id: p.id, name: p.name, label: shortLabel(p.name), cat: p.cat, tier: p.tier, rank: p.rank, pin: `pin|${p.glyph}|${p.cat}|${p.tier}` },
     })),
   };
+}
+
+const LABEL_MAX = 26;
+
+/** Map names stay within two lines: long names are cut at a word and end in an ellipsis. */
+export function shortLabel(name: string): string {
+  if (name.length <= LABEL_MAX) return name;
+  const cut = name.slice(0, LABEL_MAX);
+  const space = cut.lastIndexOf(" ");
+  return `${(space > LABEL_MAX / 2 ? cut.slice(0, space) : cut).replace(/[\s,(:-]+$/, "")}…`;
 }
 
 export function parsePinImageId(id: string): { glyph: Glyph; cat: Category; tier: Tier } | null {
@@ -48,10 +58,10 @@ const LABEL_COLOR: ExpressionSpecification = ["match", ["get", "cat"], ...Object
 
 const textCommon = (size: number | ExpressionSpecification, discPx: number | ExpressionSpecification) =>
   ({
-    "text-field": ["get", "name"],
+    "text-field": ["get", "label"],
     "text-font": ["Noto Sans Bold"],
     "text-size": size,
-    "text-max-width": 8,
+    "text-max-width": 9,
     "text-line-height": 1.1,
     "text-variable-anchor": ["top", "bottom", "right", "left"],
     "text-radial-offset": typeof discPx === "number" ? discPx / 2 / 12 + 0.15 : ["+", ["/", ["/", discPx, 2], 12], 0.15],
@@ -66,7 +76,7 @@ const restDisc: ExpressionSpecification = ["case", tierIs("gem"), TIERS.gem.disc
 /** Gem names from z12, spot names from z13; one zoom sooner when a filter has thinned the map. */
 export function restText(f: Filters): ExpressionSpecification {
   const z = f.gemsOnly || f.cats !== "all" ? 11 : 12;
-  return ["step", ["zoom"], "", z, ["case", tierIs("gem"), ["get", "name"], ""], z + 1, ["get", "name"]];
+  return ["step", ["zoom"], "", z, ["case", tierIs("gem"), ["get", "label"], ""], z + 1, ["get", "label"]];
 }
 
 export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSpecification[] {
