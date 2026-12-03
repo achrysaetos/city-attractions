@@ -9,7 +9,7 @@ Tokyo, Shanghai and Kyoto are built. Adding a city is one command and a pipeline
 The project has two parts.
 
 - `pipeline/` is an offline Python build (standard library only). It pulls open data, merges and scores it, and writes one JSON file per city to `app/public/data/`.
-- `app/` is a static, mobile-first web app built with MapLibre and Vite. It reads the city file and shows it on the map. It calls no API of its own at runtime.
+- `app/` is a static, mobile-first web app built with MapLibre, Preact signals and Vite. It reads the city file and shows it on the map. It calls no API of its own at runtime.
 
 ### Data sources
 
@@ -37,7 +37,7 @@ All sources are open and free to redistribute.
 
 `pipeline/curation/<city>.json` maps a place ID to `{"status", "note", "source"}`. Status is `closed`, `demolished` or `relocated`, and `source` is the news article or official notice that says so. Entries without a source are ignored. A temporary refurbishment that ends within a few months is not a closure. Refresh the file by checking each listed museum, venue and attraction against recent news.
 
-The map shows more places as you zoom in, in rank order. Must-see places are always visible.
+The map shows more places as you zoom in. Must-see places are always visible. Other pins compete for space by rank, with hidden gems weighted ahead of ordinary spots, so every screen shows the best places that fit without overlapping.
 
 ## Run it
 
@@ -52,6 +52,17 @@ npm run dev
 ```
 
 The pipeline caches every HTTP response in `pipeline/.cache/`, so a rerun is fast and only fetches what is missing.
+
+### App checks
+
+```sh
+cd app
+npm run build                     # strict type check and production bundle
+npm run check                     # search score against the benchmark queries, and filter agreement
+node scripts/make-icons.mjs       # regenerate the PNG icons from public/icons/icon.svg (needs Chrome)
+```
+
+`docs/map-experience-design.md` describes the app's state model, map layers and sheet.
 
 ## Measuring quality
 
@@ -75,6 +86,7 @@ python3 -m unittest discover -s tests -t .   # dedupe, scoring, names, distances
 python3 evaluate.py                          # fails if any city finds under 90% of its benchmark must-sees
 
 cd ../app
+npm run check                                # search score against the benchmark queries, and filter agreement
 npm run test:e2e                             # builds, then drives the app at phone size in Chromium
 ```
 
@@ -91,7 +103,7 @@ python3 evaluate.py kyoto
 
 `add_city.py` looks the city up on Wikidata and writes its entry to `pipeline/cities.json`: the centre, the bounding box of its OpenStreetMap boundary, the local Wikipedia language, the Wikivoyage page and the directions app (Amap in mainland China, Google Maps elsewhere). Check the bounding box. An administrative boundary can take in a lot of countryside. `extra_langs` adds more Wikidata label languages for name matching (Tokyo uses Chinese labels, Shanghai Japanese).
 
-`build.py` writes the city's data file and refreshes `app/public/data/cities.json`, the list the app's city switcher reads, so the app needs no code change.
+`build.py` writes the city's data file and refreshes `app/public/data/cities.json`, an index of the built cities. The app does not read that index yet, so also add the city's centre, bounding box, time zones, local language and directions link to `CITIES` in `app/src/domain.ts`. `loadCities()` in `app/src/cities.ts` is the hook for reading the index instead.
 
 Write a benchmark before you trust the result. The quick form is a hand-written `pipeline/benchmarks/<city>.json` listing must-see places (`"kind": "icon"`) and hidden gems (`"kind": "gem"`) that someone who knows the city would expect, as Kyoto has. `evaluate.py` then reports which of them the build found and at what rank. The full form, as Tokyo and Shanghai have, is described under Measuring quality: research the benchmark into `pipeline/benchmarks/sources/`, run `benchmarks/resolve.py <city>`, judge the top 300 and check closures. Set `osm_boundary` in `cities.json` to the city's OSM relation (such as `R913067`) to keep only places inside its real boundary instead of the bounding box.
 
@@ -99,4 +111,4 @@ Every response, including a 404, is cached in `pipeline/.cache/`, so an interrup
 
 ## Attribution
 
-Map data © OpenStreetMap contributors (ODbL). Descriptions from Wikivoyage (CC BY-SA). Data from Wikidata (CC0) and Wikimedia pageviews. Basemap tiles from OpenFreeMap.
+Map data © OpenStreetMap contributors (ODbL). Descriptions from Wikivoyage (CC BY-SA). Data from Wikidata (CC0) and Wikimedia pageviews. Basemap tiles from OpenFreeMap. Photos from Wikimedia Commons, credited on each place. Category icons from [Maki](https://github.com/mapbox/maki) by Mapbox (CC0).
