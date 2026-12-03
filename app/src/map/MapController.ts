@@ -14,7 +14,7 @@ import type { CityEntry, Place, PlaceId } from "../domain.ts";
 import { CATEGORIES } from "../domain.ts";
 import { GLYPHS } from "../glyphs.ts";
 import * as S from "../state.ts";
-import { drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
+import { darken, drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
 
 export const BASEMAP_STYLE = "https://tiles.openfreemap.org/styles/positron";
 
@@ -266,6 +266,11 @@ function selectedElement(): HTMLElement {
 function paintSelected(el: HTMLElement, p: Place): void {
   const color = CATEGORIES[p.cat].color;
   el.innerHTML = `<svg viewBox="0 0 44 56" width="44" height="56"><path d="M22 54c-1.2 0-2-1-2.6-2.2C14 41 4 33.5 4 22a18 18 0 0 1 36 0c0 11.5-10 19-15.4 29.8C24 53 23.2 54 22 54z" fill="${color}" stroke="#fff" stroke-width="3"/><g transform="translate(12.5 12.5) scale(1.27)"><path fill="#fff" d="${GLYPHS[p.glyph]}"/></g>${p.tier === "gem" ? '<path d="M37 2.5l1.6 4.1 4.1 1.6-4.1 1.6L37 14l-1.6-4.2-4.1-1.6 4.1-1.6z" fill="#e0a100" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/>' : ""}</svg>`;
+  const label = document.createElement("span");
+  label.className = "selected-label";
+  label.style.color = darken(color, 0.35);
+  label.textContent = shortLabel(p.name);
+  el.append(label);
   el.classList.remove("drop");
   void el.offsetWidth;
   el.classList.add("drop");
