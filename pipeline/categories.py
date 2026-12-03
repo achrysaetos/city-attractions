@@ -109,6 +109,20 @@ CURATED = re.compile(
 )
 
 
+# Names that describe an event or a photo angle rather than a place ("Roppongi Hills Christmas Illumination",
+# "View of Tokyo Skytree across Sumida river").
+EVENT_NAME = re.compile(r"festival|matsuri|illumination|parade|carnival|bon odori|\bart night\b|awa odori|countdown")
+VIEW_NAME = re.compile(r"^view(point)? (of|from|on)\b|photo spot|\b(across|from) the\b|\bviewpoint \d+f\b|& .* viewpoint")
+
+
+def named_like_event(names):
+    return any(EVENT_NAME.search(n.lower()) for n in names if n)
+
+
+def named_like_view(names):
+    return any(VIEW_NAME.search(n.lower()) for n in names if n)
+
+
 def policy(labels):
     labels = [l.lower() for l in labels if l]
     for rule, pattern in (("never", NEVER), ("listed", LISTED)):

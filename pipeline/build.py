@@ -46,6 +46,7 @@ class Place:
         self.views = 0
         self.mentioned = False
         self.district = False
+        self.parts = []
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -262,6 +263,9 @@ def worth_visiting(p, cat):
         return False
     if categories.rejected(labels, curated) and not p.osm_tags.get("tourism"):
         return False
+    names = [p.names.get(k) for k in ("voyage", "wd:en", "name:en", "name")]
+    if categories.named_like_event(names) or (not p.qid and not p.voyage and categories.named_like_view(names)):
+        return False
     if p.voyage and p.voyage["kind"] == "see":
         return True
     if not cat:
@@ -298,6 +302,42 @@ def score(p):
     return round(0.5 * pop + 0.2 * notab + 0.2 * editorial + 0.07 * heritage + 0.03 * tourism, 4)
 
 
+SEPARATE_VISIT = re.compile(r"tatchū|sub-?temple|^(buddhist )?temple$|shrine$|museum|garden|park|zoo|aquarium")
+
+
+def fold_parts(places):
+    """A hall or pavilion that Wikidata calls part of a nearby, better-known place is that place: the Golden
+    Pavilion is Kinkaku-ji. Its names stay on the parent so a search for "golden pavilion" still finds it."""
+    by_qid = {p.qid: p for p in places if p.qid}
+    kept = []
+    for p in places:
+        if any(SEPARATE_VISIT.search(l.lower()) for l in labels_of(p)):
+            kept.append(p)
+            continue
+        parents = [by_qid[q] for q in (p.entity["part_of"] if p.entity else []) if q in by_qid and q != p.qid]
+        parent = next((q for q in parents if km(p.coord(), q.coord()) <= 0.4 and q.views >= p.views
+                       and not (p.voyage and p.voyage["kind"] == "see" and not q.voyage)), None)
+        if not parent:
+            kept.append(p)
+            continue
+        parent.osm_ids += p.osm_ids
+        parent.parts.append(p)
+    return kept
+
+
+def aliases(p, name):
+    """Other names a visitor might search for: the guide's and Wikipedia's names, local names, folded parts."""
+    names = [n for q in [p] + p.parts for n in q.names.values() if n]
+    seen, out = {norm(name)}, []
+    for n in names:
+        for part in re.split(r"\s*[,;、/]\s*|\s*\(|\)|^or\s+", re.sub(r"[\u200b-\u200f]", "", n)):
+            part = re.sub(r"^or\s+", "", part)
+            if part and norm(part) not in seen and len(norm(part)) >= 2:
+                seen.add(norm(part))
+                out.append(part.strip())
+    return out[:10]
+
+
 def display_name(p, lang):
     for k in ("voyage", "wd:en", "name:en", "name", f"wd:{lang}"):
         if p.names.get(k):
@@ -323,6 +363,7 @@ def build(slug, city):
         if p.entity:
             p.views = sum(views.get((l, t), 0) for l, t in p.entity["wiki"].items() if l in ("en", lang))
 
+    places = fold_parts(places)
     gone = closures(slug)
     out, kept = [], []
     for p in places:
@@ -345,6 +386,7 @@ def build(slug, city):
             "score": score(p),
             "views": p.views,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
+            "aka": aliases(p, name),
             "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
             "_listed": bool(p.voyage),
         })
