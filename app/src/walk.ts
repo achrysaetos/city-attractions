@@ -26,9 +26,14 @@ export const walk: ReadonlySignal<Plan | null> = computed(() => {
 
 /** Snapshots now and where you are, so the times hold still while you read them. */
 export function openWalk(): void {
-  const d = planDay(cityTime.peek());
-  const me = here.peek();
-  _start.value = { ...d, from: d.startsNow && me && insideBBox(me, city.peek().bbox) ? me : null };
+  planFrom("now");
   showList("plan");
   setDetent("half");
+}
+
+/** "now" starts now, or at 9:00 when the day is over; "tomorrow" starts at 9:00 tomorrow. */
+export function planFrom(when: "now" | "tomorrow"): void {
+  const d = planDay(cityTime.peek(), when === "tomorrow");
+  const me = here.peek();
+  _start.value = { ...d, from: d.startsNow && me && insideBBox(me, city.peek().bbox) ? me : null };
 }

@@ -5,7 +5,7 @@
 import { computed, effect, signal, type ReadonlySignal } from "@preact/signals";
 import type { CitySlug, PlaceId } from "./domain.ts";
 import { parseSharedList } from "./route.ts";
-import { cities, city, closePlace, detent, route, setDetent } from "./state.ts";
+import { cities, city, closePlace, detent, dismissToast, route, setDetent, toast } from "./state.ts";
 
 const key = (slug: CitySlug) => `wander.saved.${slug}`;
 
@@ -70,7 +70,11 @@ if (opened) setDetent("half");
 /** Which list the sheet shows under a closed place. */
 export const listView: ReadonlySignal<ListView> = _view;
 export function showList(v: ListView): void {
+  if (_view.peek() === v) return;
   _view.value = v;
+  // A toast about the last view ("Saved to your list · View") would sit over the new one.
+  const t = toast.peek();
+  if (t) dismissToast(t.id);
 }
 let shownCity = city.peek().slug;
 effect(() => {
@@ -81,7 +85,7 @@ effect(() => {
 
 /** Shows the saved list at half height, closing an open place first. */
 export function openSaved(): void {
-  _view.value = "saved";
+  showList("saved");
   if (route.peek().placeId) {
     // Closing a pushed place goes through history.back(); the detent is restored on popstate, so raise after it.
     if ((history.state as { wander?: string } | null)?.wander === "pushed") addEventListener("popstate", () => setDetent("half"), { once: true });

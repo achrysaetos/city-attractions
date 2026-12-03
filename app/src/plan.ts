@@ -197,11 +197,20 @@ export function planWalk(places: readonly Place[], start: PlanStart, scheduleOf:
 }
 
 /** Plan from now while there's a useful day left; before 6:00 from 9:00 today, after 18:00 from 9:00 tomorrow. */
-export function planDay(now: LocalTime): { day: LocalTime; at: number; startsNow: boolean; tomorrow: boolean } {
+export function planDay(now: LocalTime, forceTomorrow = false): { day: LocalTime; at: number; startsNow: boolean; tomorrow: boolean } {
+  if (forceTomorrow) {
+    const d = new Date(Date.UTC(now.year, now.month - 1, now.day + 1));
+    return { day: { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate(), dow: d.getUTCDay(), min: 9 * 60 }, at: 9 * 60, startsNow: false, tomorrow: true };
+  }
   if (now.min >= 6 * 60 && now.min <= 18 * 60) return { day: now, at: Math.ceil(now.min / 5) * 5, startsNow: true, tomorrow: false };
   const tomorrow = now.min > 18 * 60;
   const d = new Date(Date.UTC(now.year, now.month - 1, now.day + (tomorrow ? 1 : 0)));
   return { day: { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate(), dow: d.getUTCDay(), min: 9 * 60 }, at: 9 * 60, startsNow: false, tomorrow };
+}
+
+/** Stops the plan can't really visit: shut on arrival, past last entry, or shut all day. */
+export function missedStops(plan: Plan): number {
+  return plan.closed.length + plan.stops.filter((s) => s.issue?.kind === "closed" || s.issue?.kind === "lastEntry").length;
 }
 
 export function formatDuration(min: number): string {

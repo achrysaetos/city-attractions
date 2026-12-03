@@ -1,10 +1,11 @@
 import type { Place } from "../domain.ts";
 import { formatClock } from "../hours.ts";
 import { formatDistance } from "../places.ts";
-import { formatDuration, type Issue, type Leg, type Stop } from "../plan.ts";
+import { formatDuration, missedStops, planDay, type Issue, type Leg, type Stop } from "../plan.ts";
+import { cityTime } from "../openNow.ts";
 import { showList } from "../saved.ts";
 import * as S from "../state.ts";
-import { walk, walkStart } from "../walk.ts";
+import { planFrom, walk, walkStart } from "../walk.ts";
 import { Icon } from "./icons.tsx";
 import { awayFrom } from "./OpenStatus.tsx";
 import { Thumb } from "./Photo.tsx";
@@ -39,6 +40,7 @@ export function Plan({ hidden }: { hidden: boolean }) {
           </p>
         </div>
       </div>
+      <DayChoice tomorrow={start.tomorrow} missed={missedStops(plan)} />
       <ol class="plan-stops">
         {plan.stops.map((s, i) => (
           <li key={s.place.id}>
@@ -61,6 +63,33 @@ export function Plan({ hidden }: { hidden: boolean }) {
       )}
       <p class="plan-note">Walking times are straight-line estimates with an allowance for streets. Hours are as listed, so check the ones that matter. Holidays can change them.</p>
     </section>
+  );
+}
+
+/** Today or tomorrow, with a nudge when today can't fit the saved places. Tomorrow-only after 18:00. */
+function DayChoice({ tomorrow, missed }: { tomorrow: boolean; missed: number }) {
+  const todayLeft = !planDay(cityTime.value).tomorrow;
+  return (
+    <div class="plan-day">
+      {todayLeft && (
+        <div class="segmented" role="group" aria-label="Day to plan">
+          <button type="button" aria-pressed={!tomorrow} onClick={() => planFrom("now")}>
+            Today
+          </button>
+          <button type="button" aria-pressed={tomorrow} onClick={() => planFrom("tomorrow")}>
+            Tomorrow
+          </button>
+        </div>
+      )}
+      {!tomorrow && missed > 0 && (
+        <p class="plan-nudge">
+          {missed} {missed === 1 ? "stop is" : "stops are"} closed by the time you'd get there.{" "}
+          <button type="button" class="link-button" onClick={() => planFrom("tomorrow")}>
+            Plan tomorrow from 9:00
+          </button>
+        </p>
+      )}
+    </div>
   );
 }
 

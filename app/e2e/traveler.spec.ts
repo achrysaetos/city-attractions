@@ -92,3 +92,20 @@ test("a shared list link opens the list, and Save all adds it to this phone's li
   const url = await page.evaluate(() => navigator.clipboard.readText());
   expect(url).toMatch(new RegExp(`#/tokyo/list/(${pick[0]!.id},${pick[1]!.id}|${pick[1]!.id},${pick[0]!.id})$`));
 });
+
+test("late in the day, the plan says which stops will be shut and plans tomorrow instead", async ({ page }) => {
+  const pick = places.filter((p) => p.hours === "Tue–Sun 9:00–17:00").slice(0, 3);
+  expect(pick).toHaveLength(3);
+  await page.clock.setFixedTime(new Date("2026-12-08T16:40:00+09:00"));
+  await page.addInitScript((ids) => localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick.map((p) => p.id));
+  await page.goto("/#/tokyo");
+  await page.getByRole("button", { name: "Saved places, 3" }).click();
+  await page.getByRole("button", { name: "Plan a walk" }).click();
+
+  await expect(page.locator(".plan-nudge")).toContainText("closed by the time you'd get there");
+  await page.getByRole("button", { name: "Plan tomorrow from 9:00" }).click();
+  await expect(page.locator(".plan .explore-sub").first()).toContainText("Tomorrow (Wednesday) from 9:00");
+  await expect(page.getByRole("button", { name: "Tomorrow" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".plan-nudge")).toHaveCount(0);
+  await expect(page.locator(".plan-issue")).toHaveCount(0);
+});
