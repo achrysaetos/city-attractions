@@ -93,8 +93,9 @@ NEVER = re.compile(
     r"\bride\b|roller coaster|firework|musical work|nighttime spectacular|\bshow\b|attack|murder|incident|battle|"
     r"massacre|exhibition$|diocese|publishing house|company|business$|organi[sz]ation|sports club|team$|"
     r"festival|\bevent\b|demolished|destroyed|street circuit|stock exchange|disambiguation|wikimedia|"
-    r"private housing|residential|planned community"
+    r"private housing|residential|planned community|^human$|arson|crime|structure fire|animation studio"
 )
+ADMINISTRATIVE = re.compile(r"administrative|municipal district|new area|special ward|ward of|prefecture|county|city of japan")
 LISTED = re.compile(
     r"administrative|municipal district|sub-provincial|new area|township|special ward|ward of|prefecture|county|"
     r"city of japan|town of china|town in japan|hi-tech park|commercial district|business district|human settlement"

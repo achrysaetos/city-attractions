@@ -6,7 +6,7 @@ from area import city_area
 from osm import fetch_osm, locate_streets
 from pageviews import views_for
 from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, streets_in
-from wikivoyage import fetch_listings, page_texts
+from wikivoyage import district_titles, fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
 OUT = ROOT.parent / "app" / "public" / "data"
@@ -51,6 +51,7 @@ class Place:
         self.entity = None
         self.views = 0
         self.mentioned = False
+        self.district = False
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -146,8 +147,10 @@ def gather(city):
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
     prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
     corpus = norm(" ".join(prose))
+    districts = {norm(t.rsplit("/", 1)[-1]) for t in district_titles(city["wikivoyage_prefix"])[1:]}
     for p in places:
-        p.mentioned = any(k in corpus for k in mention_keys(p))
+        p.mentioned = any(k in corpus for k in mention_keys(p, districts))
+        p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
     return places, entities
 
 
@@ -157,10 +160,16 @@ PRACTICAL = re.compile(r"\|\s*(address|directions|phone|tollfree|fax|email|url|h
 STATION = re.compile(r"[\w'-]+ (?:road|rd|lu|street|st|dori|douri)\.?\]*\s*(?:metro |subway |railway |train )?(?:station|stop|exit)|\w+路站", re.I)
 
 
-def mention_keys(p):
-    """Names a guide's prose would use: "Changle Road" is written "Changle Lu" or "Changle Rd"; CJK names are short."""
+def mention_keys(p, districts):
+    """Names a guide's prose would use. "Changle Road" is written "Changle Lu" or "Changle Rd", "Shinjuku Golden Gai"
+    is "Golden Gai" inside the Shinjuku article, and CJK names are short."""
     keys = {k for k in p.keys() if len(k) >= 4 or (len(k) >= 3 and not k.isascii())}
-    return keys | {k[:-4] + s for k in keys if k.endswith("road") and len(k) > 7 for s in ("lu", "rd")}
+    keys |= {k[:-4] + s for k in keys if k.endswith("road") and len(k) > 7 for s in ("lu", "rd")}
+    for n in p.names.values():
+        first, _, rest = (n or "").partition(" ")
+        if norm(first) in districts and " " in rest.strip():
+            keys.add(norm(rest))
+    return keys
 
 
 def full_names(p):
@@ -228,7 +237,7 @@ def worth_visiting(p, cat):
     labels = p.entity["class_labels"] if p.entity else []
     curated = bool(p.voyage and p.voyage["kind"] == "see")
     rule = categories.policy(labels)
-    listed = bool(p.voyage)
+    listed = bool(p.voyage) or p.district
     vouched = listed or bool(p.entity and p.entity["heritage"]) or p.osm_tags.get("tourism") in OSM_TOURISM - {"attraction"}
     if rule == "never" or (rule == "listed" and not listed) or (rule == "commercial" and not vouched) \
             or (rule == "curated" and not (vouched or p.mentioned)):
@@ -253,8 +262,12 @@ def minor_street(p):
     return streetlike(p) and p.entity["sitelinks"] < 4
 
 
+def labels_of(p):
+    return p.entity["class_labels"] if p.entity else []
+
+
 def streetlike(p):
-    labels = p.entity["class_labels"] if p.entity else []
+    labels = labels_of(p)
     return bool(labels) and all(categories.STREETLIKE.search(l) for l in labels)
 
 
