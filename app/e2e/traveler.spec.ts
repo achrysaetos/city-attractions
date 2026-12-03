@@ -67,7 +67,7 @@ test("Plan a walk orders the saved places, times each stop, and draws the route"
     const n = data && "features" in data ? data.features.length : 0;
     return n > 0 && n;
   });
-  expect(await features.jsonValue()).toBe(5);
+  expect(await features.jsonValue()).toBe(7);
 
   await page.getByRole("button", { name: "Back to saved places" }).click();
   await expect(page.getByRole("heading", { name: "Saved in Tokyo" })).toBeVisible();

@@ -31,7 +31,7 @@ p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px
 .plan-leg { display: flex; align-items: center; gap: 6px; margin: 0; padding: 4px 16px 4px 30px; color: var(--ink-3); font-size: 0.8125rem; position: relative; }
 .plan-leg::before { content: ""; position: absolute; left: 27px; top: 0; bottom: 0; border-left: 2px dotted var(--line); }
 .plan-leg .icon { flex: none; background: var(--surface); position: relative; }
-.plan-leg.is-long { color: var(--soon); }
+.plan-leg.is-ride { color: var(--ink-2); font-weight: 550; }
 .plan-stop { display: flex; align-items: center; gap: 4px; padding-right: 12px; }
 .plan-stop-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 8px 4px 8px 16px; border: 0; background: none; text-align: left; color: inherit; font: inherit; border-radius: 12px; }
 .plan-stop-main:active { background: var(--hover); }

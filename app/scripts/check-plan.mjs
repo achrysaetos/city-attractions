@@ -1,7 +1,9 @@
 // Proves planWalk() orders stops sensibly and respects opening hours.
 // Run: node --experimental-strip-types scripts/check-plan.mjs
+import { readFileSync } from "node:fs";
 import { parseHours } from "../src/hours.ts";
-import { planDay, planWalk, visitMinutes } from "../src/plan.ts";
+import { legBetween, planDay, planWalk, visitMinutes } from "../src/plan.ts";
+import { RIVERS } from "../src/rivers.ts";
 
 let failures = 0;
 const check = (ok, msg) => {
@@ -53,6 +55,19 @@ const late = planDay({ ...day, min: 20 * 60 });
 check(late.tomorrow && late.day.dow === 3 && late.at === 540, "after 18:00 plans tomorrow from 9:00");
 const dawn = planDay({ ...day, min: 4 * 60 });
 check(!dawn.tomorrow && !dawn.startsNow && dawn.day.dow === 2, "before 6:00 plans today from 9:00");
+
+// A river in the way is never walked as a straight line; a long leg becomes a ride; a short one stays a walk.
+const river = [[[139.705, 35.6], [139.705, 35.8]]];
+const westBank = { lon: 139.703, lat: 35.68 }, eastBank = { lon: 139.707, lat: 35.68 }, alsoWest = { lon: 139.703, lat: 35.683 };
+check(legBetween(westBank, eastBank, river).mode === "ride" && legBetween(westBank, eastBank, river).river, "crossing the river is a ride");
+check(legBetween(westBank, alsoWest, river).mode === "walk", "same bank is a walk");
+const far = legBetween({ lon: 139.7, lat: 35.68 }, { lon: 139.75, lat: 35.68 });
+check(far.mode === "ride" && far.min < 40, `4.5 km is a ride of ${far.min} min`);
+// The Bund to the Oriental Pearl Tower crosses the Huangpu; the Bund to Yuyuan Garden doesn't.
+const sh = JSON.parse(readFileSync(new URL("../public/data/shanghai.json", import.meta.url), "utf8")).places;
+const [bund, pearl, yuyuan] = [/^The Bund/, /^Oriental Pearl/, /^Yuyuan Garden/].map((re) => sh.find((p) => re.test(p.name)));
+check(legBetween(bund, pearl, RIVERS.shanghai).river, "Bund to Oriental Pearl crosses the Huangpu");
+check(!legBetween(bund, yuyuan, RIVERS.shanghai).river, "Bund to Yuyuan stays in Puxi");
 
 // Twenty stops plan quickly.
 const many = Array.from({ length: 20 }, (_, i) => place(`S${i}`, 139.7 + Math.sin(i * 7) * 0.03, 35.68 + Math.cos(i * 3) * 0.03));

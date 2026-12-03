@@ -1,7 +1,7 @@
 import type { Place } from "../domain.ts";
 import { formatClock } from "../hours.ts";
 import { formatDistance } from "../places.ts";
-import { formatDuration, type Issue, type Stop } from "../plan.ts";
+import { formatDuration, type Issue, type Leg, type Stop } from "../plan.ts";
 import { showList } from "../saved.ts";
 import * as S from "../state.ts";
 import { walk, walkStart } from "../walk.ts";
@@ -34,14 +34,15 @@ export function Plan({ hidden }: { hidden: boolean }) {
           </p>
           <p class="explore-sub">
             {formatDuration(plan.walkMin)} on foot · {formatDistance(plan.walkM)}
-            {start.from ? " from where you are" : ""}
+            {plan.rides > 0 && ` · ${plan.rides} ${plan.rides === 1 ? "ride" : "rides"}`}
+            {start.from ? " · from where you are" : ""}
           </p>
         </div>
       </div>
       <ol class="plan-stops">
         {plan.stops.map((s, i) => (
           <li key={s.place.id}>
-            {s.leg && <LegRow min={s.leg.min} m={s.leg.m} />}
+            {s.leg && <LegRow leg={s.leg} />}
             <StopRow stop={s} n={i + 1} directions={city.directions(s.place)} />
           </li>
         ))}
@@ -63,13 +64,18 @@ export function Plan({ hidden }: { hidden: boolean }) {
   );
 }
 
-function LegRow({ min, m }: { min: number; m: number }) {
-  const long = min > 30;
+function LegRow({ leg }: { leg: Leg }) {
+  if (leg.mode === "walk")
+    return (
+      <p class="plan-leg">
+        <Icon name="walk" size={16} />
+        {leg.min} min walk · {formatDistance(leg.m)}
+      </p>
+    );
   return (
-    <p class={`plan-leg${long ? " is-long" : ""}`}>
-      <Icon name="walk" size={16} />
-      {min} min walk · {formatDistance(m)}
-      {long && <span> · a train or taxi may be quicker</span>}
+    <p class="plan-leg is-ride">
+      <Icon name="ride" size={16} />
+      {leg.river ? `Across the river: ferry, metro or taxi, about ${leg.min} min` : `${formatDistance(leg.m)}: metro or taxi, about ${leg.min} min`}
     </p>
   );
 }

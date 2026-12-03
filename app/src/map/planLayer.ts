@@ -8,6 +8,7 @@ import { walk, walkStart } from "../walk.ts";
 
 const SOURCE = "walk";
 const LINE = "walk-line";
+const RIDES = "walk-rides";
 const DISCS = "walk-stops";
 const NUMBERS = "walk-numbers";
 
@@ -16,7 +17,8 @@ export function installPlanLayer(map: MLMap): () => void {
   const add = () => {
     if (map.getSource(SOURCE)) return;
     map.addSource(SOURCE, { type: "geojson", data: empty() });
-    map.addLayer({ id: LINE, type: "line", source: SOURCE, filter: ["==", ["geometry-type"], "LineString"], layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": css("--accent", "#c2410c"), "line-width": 3.5, "line-dasharray": [0.1, 1.8], "line-opacity": 0.9 } });
+    map.addLayer({ id: RIDES, type: "line", source: SOURCE, filter: ["==", ["get", "mode"], "ride"], paint: { "line-color": css("--accent", "#c2410c"), "line-width": 2, "line-dasharray": [3, 2], "line-opacity": 0.55 } });
+    map.addLayer({ id: LINE, type: "line", source: SOURCE, filter: ["==", ["get", "mode"], "walk"], layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": css("--accent", "#c2410c"), "line-width": 3.5, "line-dasharray": [0.1, 1.8], "line-opacity": 0.9 } });
     map.addLayer({ id: DISCS, type: "circle", source: SOURCE, filter: ["==", ["geometry-type"], "Point"], paint: { "circle-radius": 11, "circle-color": css("--accent", "#c2410c"), "circle-stroke-color": "#ffffff", "circle-stroke-width": 2 } });
     map.addLayer({ id: NUMBERS, type: "symbol", source: SOURCE, filter: ["==", ["geometry-type"], "Point"], layout: { "text-field": ["to-string", ["get", "n"]], "text-font": ["Noto Sans Bold"], "text-size": 12, "text-allow-overlap": true, "text-ignore-placement": true }, paint: { "text-color": "#ffffff" } });
     draw();
@@ -47,7 +49,8 @@ export function installPlanLayer(map: MLMap): () => void {
     const from = walkStart.peek()?.from;
     if (from) pts.push([from.lon, from.lat]);
     const lons = pts.map((p) => p[0]), lats = pts.map((p) => p[1]);
-    map.setPadding({ ...S.mapPadding.peek(), bottom: S.detentPx("half") + 12 });
+    const pad = S.mapPadding.peek();
+    map.setPadding(S.wide.peek() ? pad : { ...pad, bottom: S.detentPx("half") + 12 });
     map.fitBounds([Math.min(...lons), Math.min(...lats), Math.max(...lons), Math.max(...lats)], { padding: 40, maxZoom: 16, duration: matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 600 });
   });
 
@@ -62,16 +65,18 @@ function empty(): FeatureCollection {
   return { type: "FeatureCollection", features: [] };
 }
 
-function toFeatures(): FeatureCollection<Geometry, { n?: number }> {
+function toFeatures(): FeatureCollection<Geometry, { n?: number; mode?: string }> {
   const plan = walk.peek()!;
   const from = walkStart.peek()?.from;
-  const coords = plan.stops.map((s) => [s.place.lon, s.place.lat]);
-  if (from) coords.unshift([from.lon, from.lat]);
+  let prev: [number, number] | null = from ? [from.lon, from.lat] : null;
+  const legs = plan.stops.flatMap((s) => {
+    const here: [number, number] = [s.place.lon, s.place.lat];
+    const leg = prev && s.leg ? [{ type: "Feature" as const, geometry: { type: "LineString" as const, coordinates: [prev, here] }, properties: { mode: s.leg.mode } }] : [];
+    prev = here;
+    return leg;
+  });
   return {
     type: "FeatureCollection",
-    features: [
-      { type: "Feature", geometry: { type: "LineString", coordinates: coords }, properties: {} },
-      ...plan.stops.map((s, i) => ({ type: "Feature" as const, geometry: { type: "Point" as const, coordinates: [s.place.lon, s.place.lat] }, properties: { n: i + 1 } })),
-    ],
+    features: [...legs, ...plan.stops.map((s, i) => ({ type: "Feature" as const, geometry: { type: "Point" as const, coordinates: [s.place.lon, s.place.lat] }, properties: { n: i + 1 } }))],
   };
 }

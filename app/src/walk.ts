@@ -3,7 +3,8 @@ import { computed, signal, type ReadonlySignal } from "@preact/signals";
 import type { Place } from "./domain.ts";
 import { cityTime, scheduleOf } from "./openNow.ts";
 import { insideBBox } from "./places.ts";
-import { planDay, planWalk, type Plan, type PlanStart } from "./plan.ts";
+import { planDay, planWalk, visitMinutes, type Plan, type PlanStart } from "./plan.ts";
+import { RIVERS } from "./rivers.ts";
 import { savedIds, showList } from "./saved.ts";
 import { city, data, here, setDetent } from "./state.ts";
 
@@ -20,7 +21,7 @@ export const savedPlaces: ReadonlySignal<readonly Place[]> = computed(() => {
 
 export const walk: ReadonlySignal<Plan | null> = computed(() => {
   const s = _start.value;
-  return s && savedPlaces.value.length ? planWalk(savedPlaces.value, s, scheduleOf) : null;
+  return s && savedPlaces.value.length ? planWalk(savedPlaces.value, s, scheduleOf, visitMinutes, RIVERS[city.value.slug]) : null;
 });
 
 /** Snapshots now and where you are, so the times hold still while you read them. */

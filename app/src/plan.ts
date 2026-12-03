@@ -13,7 +13,27 @@ export type Issue =
   | { readonly kind: "lastEntry"; readonly at: number }
   | { readonly kind: "closesSoon"; readonly closes: number };
 
-export type Leg = { readonly m: number; readonly min: number };
+/** How to get from one stop to the next. "ride" is a metro, taxi or ferry: too far to walk, or across a river. */
+export type Leg = { readonly m: number; readonly min: number; readonly mode: "walk" | "ride"; readonly river: boolean };
+
+export type Barriers = readonly (readonly (readonly [number, number])[])[];
+
+const LONG_WALK = 30;
+
+/** Rides cost a wait plus about 20 km/h door to door; a river crossing is never walked as a straight line. */
+export function legBetween(a: LngLat, b: LngLat, rivers: Barriers = []): Leg {
+  const m = distanceM(a, b);
+  const walk = walkMinutes(m);
+  const ride = Math.round(12 + m / 1000 * 3);
+  const river = rivers.some((line) => line.some((pt, i) => i > 0 && crosses([a.lon, a.lat], [b.lon, b.lat], line[i - 1]!, pt)));
+  if (river) return { m, min: ride, mode: "ride", river };
+  return walk > LONG_WALK && ride < walk ? { m, min: ride, mode: "ride", river } : { m, min: walk, mode: "walk", river };
+}
+
+function crosses(a: readonly [number, number], b: readonly [number, number], c: readonly [number, number], d: readonly [number, number]): boolean {
+  const side = (p: readonly [number, number], q: readonly [number, number], r: readonly [number, number]) => Math.sign((q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]));
+  return side(a, b, c) !== side(a, b, d) && side(c, d, a) !== side(c, d, b);
+}
 
 export type Stop = {
   readonly place: Place;
@@ -33,6 +53,7 @@ export type Plan = {
   readonly endsAt: number;
   readonly walkM: number;
   readonly walkMin: number;
+  readonly rides: number;
 };
 
 export type PlanStart = { readonly day: LocalTime; readonly at: number; readonly from: LngLat | null };
@@ -58,14 +79,13 @@ export function visitMinutes(p: Place): number {
 
 type Sim = { stops: Stop[]; cost: number };
 
-function simulate(order: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number): Sim {
+function simulate(order: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number, rivers: Barriers): Sim {
   let t = start.at;
   let pos: LngLat | null = start.from;
   let cost = 0;
   const stops: Stop[] = [];
   for (const p of order) {
-    const m = pos ? distanceM(pos, p) : 0;
-    const leg = pos ? { m, min: walkMinutes(m) } : null;
+    const leg = pos ? legBetween(pos, p, rivers) : null;
     const arrive = t + (leg?.min ?? 0);
     let begin = arrive;
     let issue: Issue | null = null;
@@ -155,24 +175,25 @@ function improve(order: Place[], cost: (o: readonly Place[]) => number): Place[]
   return best;
 }
 
-export function planWalk(places: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number = visitMinutes): Plan {
+export function planWalk(places: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number = visitMinutes, rivers: Barriers = []): Plan {
   const closed: Place[] = [];
   const open: Place[] = [];
   for (const p of places) {
     const s = scheduleOf(p);
     (s && spansOn(s, start.day).length === 0 ? closed : open).push(p);
   }
-  const cost = (o: readonly Place[]) => simulate(o, start, scheduleOf, visit).cost;
+  const cost = (o: readonly Place[]) => simulate(o, start, scheduleOf, visit, rivers).cost;
   let order: Place[] = [];
   if (open.length) {
     // With no start point, any stop can come first: try each and keep the best.
     const seeds = start.from ? [nearestNeighbour(null, start.from, open)] : open.slice(0, 12).map((f) => nearestNeighbour(f, null, open));
     order = seeds.map((s) => improve(s, cost)).reduce((a, b) => (cost(b) < cost(a) ? b : a));
   }
-  const { stops } = simulate(order, start, scheduleOf, visit);
-  const walkM = stops.reduce((s, x) => s + (x.leg?.m ?? 0), 0);
-  const walkMin = stops.reduce((s, x) => s + (x.leg?.min ?? 0), 0);
-  return { stops, closed, startsAt: start.at, endsAt: stops.at(-1)?.leave ?? start.at, walkM, walkMin };
+  const { stops } = simulate(order, start, scheduleOf, visit, rivers);
+  const walks = stops.flatMap((x) => (x.leg?.mode === "walk" ? [x.leg] : []));
+  const walkM = walks.reduce((s, l) => s + l.m, 0);
+  const walkMin = walks.reduce((s, l) => s + l.min, 0);
+  return { stops, closed, startsAt: start.at, endsAt: stops.at(-1)?.leave ?? start.at, walkM, walkMin, rides: stops.filter((x) => x.leg?.mode === "ride").length };
 }
 
 /** Plan from now while there's a useful day left; before 6:00 from 9:00 today, after 18:00 from 9:00 tomorrow. */
