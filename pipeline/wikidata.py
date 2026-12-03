@@ -71,7 +71,7 @@ def fetch_entities(qids, langs):
                 "wiki": {l: links[f"{l}wiki"]["title"] for l in langs if f"{l}wiki" in links},
                 "dissolved": bool(claim_ids(e, "P576")),
                 "website": (claim_ids(e, "P856") or [None])[0],
-                "since": claim_time(e, "P571", "P1619"),
+                "since": claim_time(e, "P1619") or claim_time(e, "P571"),
                 "height": claim_amount(e, "P2048"),
                 "commons_cat": (claim_ids(e, "P373") or [None])[0],
             }
