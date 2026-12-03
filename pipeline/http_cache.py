@@ -21,8 +21,11 @@ def _pace(host):
 def fetch(url, data=None, retries=8, validate=None):
     key = hashlib.sha1((url + (data or "")).encode()).hexdigest()
     path = CACHE / key[:2] / key
+    missing = path.with_name(key + ".404")
     if path.exists():
         return path.read_text()
+    if missing.exists():
+        return None
     body = data.encode() if data else None
     host = urllib.parse.urlparse(url).netloc
     for attempt in range(retries):
@@ -39,6 +42,8 @@ def fetch(url, data=None, retries=8, validate=None):
             return text
         except urllib.error.HTTPError as e:
             if e.code == 404:
+                missing.parent.mkdir(parents=True, exist_ok=True)
+                missing.touch()
                 return None
             if e.headers.get("Retry-After", "").isdigit():
                 delay = max(delay, int(e.headers["Retry-After"]))

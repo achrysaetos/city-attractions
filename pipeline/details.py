@@ -1,5 +1,5 @@
 """Per-place content for the card: why-go line, local name, practical facts, photo credit."""
-import json, re
+import hashlib, json, re, urllib.parse
 from pathlib import Path
 
 import commons, stations, text, wikipedia, wikivoyage
@@ -62,6 +62,15 @@ def photo_file(p):
         return t[5:]
     if p.voyage and p.voyage.get("image"):
         return p.voyage["image"]
+
+
+def thumb_url(file, width=500):
+    """Direct upload.wikimedia.org thumbnail; Special:FilePath redirects are blocked by Chromium's ORB."""
+    name = file.replace(" ", "_")
+    md5 = hashlib.md5(name.encode()).hexdigest()
+    path = f"{md5[0]}/{md5[:2]}/{urllib.parse.quote(name)}"
+    thumb = f"{width}px-{urllib.parse.quote(name)}" + (".png" if name.lower().endswith((".svg", ".tif", ".tiff")) else "")
+    return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{path}/{thumb}"
 
 
 def local_name(p, lang, name):
@@ -202,6 +211,8 @@ def describe(p, ctx, name):
     ed = ctx.editorial.get(p.qid or "", {})
     file = photo_file(p)
     photo = ctx.photos.get(file) if file else None
+    if photo:
+        photo = {**photo, "src": thumb_url(file)}
     station = stations.nearest(ctx.stations, *p.coord())
     title = p.entity["wiki"].get("en") if p.entity else None
     ctx.sources[p.qid or name] = {

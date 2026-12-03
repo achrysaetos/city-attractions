@@ -34,7 +34,7 @@ export type Place = {
   whySrc?: { name: string; url: string };
   wiki: string | null;
   img: string | null;
-  photo?: { by: string | null; license: string; url: string; w: number; h: number };
+  photo?: { src: string; by: string | null; license: string; url: string; w: number; h: number };
   hours?: string;
   fee?: string;
   web?: string;
