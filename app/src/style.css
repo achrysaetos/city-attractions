@@ -150,7 +150,8 @@ a { color: inherit; }
 body:has(.results:not([hidden])) .sheet { visibility: hidden; }
 body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: none; }
 .results-caption { margin: 8px 12px 4px; font-size: 0.75rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
-.results-empty { margin: 14px 12px; color: var(--ink-2); font-size: 0.9375rem; }
+.results ul:empty { display: none; }
+.results-empty { margin: 10px 12px 16px; color: var(--ink-2); font-size: 0.9375rem; }
 .result-icon { flex: none; width: 36px; display: grid; place-items: center; }
 .result { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 8px 10px; border-radius: 12px; cursor: pointer; }
 .result.active { background: var(--hover); }
