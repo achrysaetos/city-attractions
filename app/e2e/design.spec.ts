@@ -208,7 +208,7 @@ test("a place's photo opens full screen, and Escape closes only the photo", asyn
   await open.click();
   const viewer = page.getByRole("dialog", { name: /Photo of/ });
   await expect(viewer).toBeVisible();
-  await expect(viewer.locator("img")).toHaveJSProperty("complete", true);
+  await expect(viewer.locator("img.is-sharp")).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(viewer).toHaveCount(0);
   await expect(page.locator(".place-detail")).toBeVisible();
@@ -232,4 +232,20 @@ test("Tab goes city, search, filters as one stop, then the sheet; arrows move be
   expect(await page.evaluate(() => !!document.activeElement?.closest(".sheet")), "the next stop is in the sheet").toBe(true);
   await page.keyboard.press("Shift+Tab");
   await expect(page.locator(".chip").nth(1)).toBeFocused();
+});
+
+test("when Commons refuses the large photo, the small one still opens full screen", async ({ page, context }) => {
+  test.setTimeout(60_000);
+  const png = readFileSync("public/icons/icon-512.png");
+  await context.route("https://upload.wikimedia.org/**", (r) =>
+    /\/250px-/.test(r.request().url()) ? r.fulfill({ body: png, contentType: "image/png", headers: { "access-control-allow-origin": "*" } }) : r.fulfill({ status: 429 }),
+  );
+  await page.goto("/#tokyo");
+  await page.waitForFunction(() => window.__wander?.map?.loaded());
+  await page.getByRole("combobox", { name: "Search places" }).fill("senso");
+  await expect(page.getByRole("option").first()).toBeVisible();
+  await page.keyboard.press("Enter");
+  await page.getByRole("button", { name: /View the photo of .* full screen/ }).click();
+  const viewer = page.getByRole("dialog", { name: /Photo of/ });
+  await expect(viewer.getByRole("img")).toHaveJSProperty("naturalWidth", 512);
 });

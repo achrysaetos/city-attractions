@@ -280,7 +280,9 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .photo-viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l); border: 0; background: #000; color: #fff; overflow: hidden; }
 .photo-viewer[open] { display: grid; place-items: center; animation: viewer-in 260ms ease-out; }
 .photo-viewer::backdrop { background: #000; }
-.photo-viewer img { max-width: 100%; max-height: 100%; object-fit: contain; animation: viewer-photo-in 320ms var(--spring); }
+.photo-viewer img { position: absolute; inset: var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l); width: calc(100% - var(--safe-l) - var(--safe-r)); height: calc(100% - var(--safe-t) - var(--safe-b)); object-fit: contain; animation: viewer-photo-in 320ms var(--spring); }
+.photo-viewer img:not(.photo-viewer-preview) { opacity: 0; transition: opacity 240ms ease; }
+.photo-viewer img.is-sharp { opacity: 1; }
 .photo-viewer-close { position: absolute; top: calc(var(--safe-t) + 12px); right: calc(var(--safe-r) + 12px); width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: rgb(255 255 255 / 0.16); color: #fff; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .photo-viewer-credit { position: absolute; left: 0; right: 0; bottom: calc(var(--safe-b) + 12px); margin: 0; text-align: center; font-size: 0.75rem; }
 .photo-viewer-credit a { color: rgb(255 255 255 / 0.75); }
