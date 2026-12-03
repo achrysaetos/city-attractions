@@ -15,7 +15,7 @@ test("a place says whether it is open in the city's own time, and whose time tha
   await page.clock.setFixedTime(new Date("2026-12-07T07:30:00+09:00"));
   await page.goto(`/#/tokyo/${TOWER.id}`);
   const status = page.locator(".place-detail p.open-status");
-  await expect(status).toHaveText(/Closed · opens 9:00 Tokyo time/);
+  await expect(status.locator(":scope > span")).toHaveText(["Closed", "opens 9:00 Tokyo time"]);
   await expect(status).toHaveClass(/tone-closed/);
 });
 

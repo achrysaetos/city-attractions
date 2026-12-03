@@ -9,9 +9,11 @@ export function OpenStatus({ place }: { place: Place }) {
   if (!label) return null;
   return (
     <p class={`open-status tone-${label.tone}`}>
-      <span class="open-dot" aria-hidden="true" />
-      <span class="open-head">{label.head}</span>
-      {label.tail && <span class="open-tail"> · {label.tail}{awayFrom(city.value.zone) && ` ${city.value.name} time`}</span>}
+      <span class="open-head">
+        <span class="open-dot" aria-hidden="true" />
+        {label.head}
+      </span>
+      {label.tail && <span class="open-tail">{label.tail}{awayFrom(city.value.zone) && ` ${city.value.name} time`}</span>}
     </p>
   );
 }
