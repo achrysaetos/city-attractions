@@ -5,7 +5,7 @@ import categories
 from osm import fetch_osm
 from pageviews import views_for
 from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki
-from wikivoyage import fetch_listings
+from wikivoyage import fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
 OUT = ROOT.parent / "app" / "public" / "data"
@@ -16,8 +16,12 @@ OSM_HISTORIC = {"castle", "ruins", "archaeological_site", "monument", "building"
                 "temple", "shrine", "fort", "house", "monastery", "church", "pagoda", "palace"}
 
 
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]{2,}")
+
+
 def norm(name):
     name = unicodedata.normalize("NFKC", name or "").lower()
+    name = "".join(unicodedata.normalize("NFKD", ch)[0] if ord(ch) < 0x250 else ch for ch in name)
     return re.sub(r"[\s\W_]+", "", name)
 
 
@@ -44,6 +48,7 @@ class Place:
         self.voyage = None
         self.entity = None
         self.views = 0
+        self.mentioned = False
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -51,7 +56,9 @@ class Place:
                 return self.coords[src]
 
     def keys(self):
-        return {norm(n) for n in self.names.values() if n and len(norm(n)) >= 2}
+        names = [n for n in self.names.values() if n]
+        parts = [part for n in names for part in re.split(r"[,、/;]|\(|\)", n)] + [c for n in names for c in CJK.findall(n)]
+        return {norm(n) for n in names + parts if len(norm(n)) >= 2}
 
 
 def gather(city):
@@ -122,8 +129,11 @@ def gather(city):
         for l, v in e["labels"].items():
             p.names.setdefault(f"wd:{l}", v)
 
-    places = [p for p in list(by_qid.values()) + loose if p.coord()]
-    return merge_duplicates(places), entities
+    places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
+    corpus = norm(" ".join(raw for _, raw in page_texts(city["wikivoyage_prefix"])))
+    for p in places:
+        p.mentioned = any(len(k) >= 4 and k in corpus for k in p.keys())
+    return places, entities
 
 
 def merge_duplicates(places):
@@ -138,7 +148,7 @@ def merge_duplicates(places):
                 for q in grid.get((cell[0] + dx, cell[1] + dy), []):
                     if p.qid and q.qid and p.qid != q.qid:
                         continue
-                    if p.keys() & q.keys() and km(c, q.coord()) < 0.4:
+                    if p.keys() & q.keys() and km(c, q.coord()) < 0.8:
                         match = q
         if match:
             match.osm_ids += p.osm_ids
@@ -185,14 +195,14 @@ def worth_visiting(p, cat):
 def score(p):
     pop = min(1, math.log10(1 + p.views) / 5.5)
     notab = min(1, math.log10(1 + (p.entity["sitelinks"] if p.entity else 0)) / 2)
-    editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0
+    editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0.85 if p.mentioned else 0
     heritage = 1 if p.entity and p.entity["heritage"] else 0
     tourism = 0.5 if p.osm_tags.get("tourism") in OSM_TOURISM else 0
     return round(0.5 * pop + 0.2 * notab + 0.2 * editorial + 0.07 * heritage + 0.03 * tourism, 4)
 
 
 def display_name(p, lang):
-    for k in ("voyage", "name:en", "wd:en", "name", f"wd:{lang}"):
+    for k in ("voyage", "wd:en", "name:en", "name", f"wd:{lang}"):
         if p.names.get(k):
             return p.names[k]
 
@@ -242,7 +252,7 @@ def build(slug, city):
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
             "img": p.entity["image"] if p.entity else None,
             "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
-            "_quality": bool(p.voyage and p.voyage["kind"] == "see") or bool(p.entity and p.entity["heritage"]),
+            "_quality": bool(p.voyage and p.voyage["kind"] == "see") or p.mentioned or bool(p.entity and p.entity["heritage"]),
         })
 
     out.sort(key=lambda x: -x["score"])

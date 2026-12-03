@@ -58,6 +58,13 @@ def clean(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def page_texts(prefix):
+    for title in district_titles(prefix):
+        raw = fetch(f"https://en.wikivoyage.org/w/index.php?title={title.replace(' ', '_')}&action=raw")
+        if raw:
+            yield title, raw
+
+
 def fetch_listings(prefix):
     out = []
     for title in district_titles(prefix):

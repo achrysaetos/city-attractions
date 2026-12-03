@@ -67,6 +67,6 @@ export function rankLimit(zoom: number): number {
 
 export function visible(p: Place, zoom: number, f: Filter): boolean {
   if (!f.cats.has(p.cat)) return false;
-  if (f.gemsOnly) return p.tier === "gem";
+  if (f.gemsOnly) return p.tier === "gem" && p.rank <= rankLimit(zoom) * 4;
   return p.tier === "icon" || p.rank <= rankLimit(zoom);
 }
