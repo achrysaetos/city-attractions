@@ -30,7 +30,7 @@ const CITY = {
 const byId = new Map([...CITY.tokyo.places, ...CITY.shanghai.places].map((p) => [p.id, p]));
 const place = (id: string) => byId.get(id)!;
 const TOKYO_TOWER = CITY.tokyo.places.find((p) => p.name === "Tokyo Tower")!;
-const SENSOJI = CITY.tokyo.places.find((p) => p.name === "Sensō-ji Temple")!;
+const SENSOJI = CITY.tokyo.places.find((p) => p.name === "Sensō-ji")!;
 const SHIBUYA_CROSSING = CITY.tokyo.places.find((p) => p.name === "Shibuya Crossing")!;
 const CENTRAL_TOKYO: [number, number] = [139.765, 35.685];
 const AXE_PATH = process.env.AXE_PATH ?? "/tmp/claude-0/axe/axe.min.js";
@@ -224,7 +224,7 @@ function overlaps(pins: Pin[], slack = 2) {
   return pairs;
 }
 
-test("search ignores accents: 'senso' and 'sensoji' both list Sensō-ji Temple first", async ({ page }) => {
+test("search ignores accents: 'senso' and 'sensoji' both list Sensō-ji first", async ({ page }) => {
   await openApp(page, "#/tokyo");
   for (const query of ["senso", "sensoji"]) {
     await searchBox(page).fill(query);

@@ -77,7 +77,8 @@ def gather(city):
 
     labels = class_labels([c for cs in box.values() for c in cs])
     box_ok = {q for q, cs in box.items()
-              if categories.from_classes([labels.get(c, "") for c in cs])}
+              if categories.from_classes([labels.get(c, "") for c in cs])
+              or any(re.search(r"central station|railway station", labels.get(c, "")) for c in cs)}
 
     by_qid, loose = {}, []
 
@@ -275,9 +276,14 @@ def merge_duplicates(places):
     return kept
 
 
+TRANSIT_STATION = re.compile(r"(railway|train|metro|subway|central|underground|rapid transit) station|^station( building)?$")
+
+
 def category(p):
     labels = p.entity["class_labels"] if p.entity else []
     specific = {k: v for k, v in p.osm_tags.items() if k != "building"}
+    if any(TRANSIT_STATION.search(l) for l in labels) and p.entity and p.entity["heritage"]:
+        return "architecture"  # Tokyo Station's red-brick Marunouchi building
     cat = categories.from_osm(specific) or categories.from_name(p.names.values()) \
         or categories.from_classes(labels) or categories.from_osm(p.osm_tags)
     if not cat and p.voyage:
@@ -298,8 +304,12 @@ def worth_visiting(p, cat):
             or (rule == "area" and not (p.voyage or (p.district and p.views >= AREA_MIN_VIEWS / 2.5)
                                         or (p.mentioned and p.views >= AREA_MIN_VIEWS))):
         return False
-    if categories.rejected(labels, curated) and not p.osm_tags.get("tourism"):
+    # A station, school or office is no sight, unless it is a designated landmark the guide talks about (Tokyo Station).
+    landmark = bool(p.entity and p.entity["heritage"]) and (p.mentioned or bool(p.voyage))
+    if categories.rejected(labels, curated) and not p.osm_tags.get("tourism") and not landmark:
         return False
+    if any(TRANSIT_STATION.search(l) for l in labels) and not (landmark or curated):
+        return False  # an ordinary stop is how you get there, not where you go; Kyoto Station is a listed sight
     names = [p.names.get(k) for k in ("voyage", "wd:en", "name:en", "name")]
     if categories.named_like_event(names) or (not p.qid and not p.voyage and categories.named_like_view(names)):
         return False
@@ -393,13 +403,62 @@ def distinguish_from_areas(kept, out):
             x["name"] += " Shrine" if re.search(r"(jinja|gū|shrine)$", norm(x["name"])) else " Temple"
 
 
+DISAMBIGUATION = re.compile(r"\s*\(([^)]*)\)$|,\s*(\S+(?:\s\S+)?)$")
+# A suffix naming an institution identifies the place ("University Museum (University of Tokyo)"), so it stays.
+IDENTIFYING = re.compile(r"universit|institut|college|academy|school|arts\b|ruins")
+GENERIC = {"the", "of", "old", "city", "grand", "new", "national", "university", "museum", "art", "arts", "park",
+           "garden", "gardens", "hall", "theatre", "theater", "cinema", "temple", "shrine", "station", "bridge", "tower",
+           "building", "institute", "library", "gallery", "centre", "center", "history", "historical", "tokyo",
+           "shanghai", "kyoto"}
+
+REMAINS = re.compile(r"\bruins?\b|\bremains\b|\bsite of\b|\bformer\b")
+
+
+def strip_disambiguation(title):
+    """"Kanda Shrine (Tokyo)" -> "Kanda Shrine"; None when the suffix is what tells the place apart."""
+    while m := DISAMBIGUATION.search(title):
+        if IDENTIFYING.search(norm_words(m.group(1) or m.group(2))):
+            return None
+        title = title[:m.start()]
+    return title
+
+
+def wiki_title(p):
+    """The English Wikipedia title, the name most travellers know ("Ueno Park", not "Ueno Imperial Grant Park"),
+    without its disambiguation ("Kanda Shrine", not "Kanda Shrine (Tokyo)")."""
+    title = p.entity["wiki"].get("en") if p.entity else None
+    title = title and strip_disambiguation(title)
+    if not title or words(title) <= GENERIC:
+        return None  # "Old City" or "Grand Theatre" alone could be anywhere
+    label = p.names.get("wd:en") or ""
+    if REMAINS.search(label.lower()) and not REMAINS.search(title.lower()):
+        return None  # "Sūfuku-ji Temple Ruins": the article is about the temple, the place is what is left of it
+    # A title that shares no word with the label is a translation ("Memory Lane" for Omoide Yokochō).
+    return title if words(title) & words(label) or not label else None
+
+
+def norm_words(text):
+    return unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
+
+
+def words(text):
+    return set(re.findall(r"[a-z]{3,}|of", norm_words(text)))
+
+
 def display_name(p, lang):
-    guide, wiki = p.names.get("voyage"), p.names.get("wd:en")
+    guide, label = p.names.get("voyage"), p.names.get("wd:en")
+    wiki = wiki_title(p) or label
     if wiki and is_area(p):
         return wiki  # the neighbourhood, not the guide's crossing or garden inside it
-    if guide and wiki and norm(wiki) in norm(guide) and len(guide) > len(wiki) + 12:
-        return wiki  # "The Bund" over the guide's section title "The Bund and the International Settlement"
-    for k in ("voyage", "wd:en", "name:en", "name", f"wd:{lang}"):
+    if guide and label and norm(label) in norm(guide) and len(guide) > len(label) + 12:
+        return label  # "The Bund" over the guide's section title "The Bund and the International Settlement"
+    plain = label and strip_disambiguation(label)
+    extra = norm(plain).replace(norm(guide), "", 1) if guide and plain and norm(guide) in norm(plain) else ""
+    if len(extra) > 4 and extra not in GENERIC:
+        return plain  # the garden inside Meiji Shrine, not a second "Meiji Shrine"; but not "Tokyo Opera City Tower"
+    if guide or wiki:
+        return guide or wiki
+    for k in ("name:en", "name", f"wd:{lang}"):
         if p.names.get(k):
             return p.names[k]
 
