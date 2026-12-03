@@ -115,7 +115,7 @@ test("late in the day, what can't fit today moves to tomorrow, and Tomorrow plan
   await expect(page.locator(".plan .explore-sub").first()).toContainText("Wednesday from 9:00");
 
   await page.getByRole("tab", { name: /Day 1/ }).click();
-  await page.getByRole("button", { name: "Tomorrow" }).click();
+  await page.getByRole("button", { name: "Start tomorrow instead" }).click();
   await expect(page.getByRole("heading", { name: "Your walk" })).toBeVisible();
   await expect(page.locator(".plan .explore-sub").first()).toContainText("Tomorrow (Wednesday) from 9:00 Tokyo time · 3 stops");
   await expect(page.getByRole("button", { name: "Tomorrow" })).toHaveAttribute("aria-pressed", "true");
