@@ -1,4 +1,4 @@
-import re, sys, urllib.parse
+import math, re, sys, urllib.parse
 from http_cache import fetch_json
 
 OVERPASS = [
@@ -77,15 +77,16 @@ ENCLOSURES = [
     ("campus", 'amenity~"^(university|college|school|hospital)$"'),
     ("campus", 'landuse="military"'),
     ("park", 'leisure~"^(park|golf_course)$"'),
+    ("green", 'leisure~"^(nature_reserve|garden)$"'),  # its size is evidence; a pin inside one is not held back
 ]
 
 
 def enclosures(bbox):
-    """[(kind, osm_id, rings)] for the grounds above; rings are lists of (lat, lon)."""
+    """[(kind, osm_id, rings, tags)] for the grounds above; rings are lists of (lat, lon)."""
     s, w, n, e = bbox
     body = "".join(f'way[{sel}]({s},{w},{n},{e});relation[{sel}]["type"="multipolygon"]({s},{w},{n},{e});'
                    for _, sel in ENCLOSURES)
-    data = overpass(f"[out:json][timeout:600];({body});out geom tags;")
+    data = overpass(f"[out:json][timeout:600];({body});out geom;")  # "out geom tags" drops relation members
     out = []
     for el in data["elements"]:
         t = el.get("tags", {})
@@ -96,7 +97,10 @@ def enclosures(bbox):
             rings = [m.get("geometry") or [] for m in el.get("members", []) if m.get("role") == "outer"]
         rings = [[(p["lat"], p["lon"]) for p in r] for r in rings if len(r) >= 2]
         if kind and rings:
-            out.append((kind, f"{el['type'][0]}{el['id']}", rings))
+            out.append((kind, f"{el['type'][0]}{el['id']}", rings, t))
+    shells = [el["id"] for el in data["elements"] if el["type"] == "relation" and not el.get("members")]
+    if shells:  # "out geom tags" once sent every multipolygon without its ways, and Century Park had no outline
+        raise RuntimeError(f"overpass sent {len(shells)} relations without members, e.g. r{shells[0]}")
     return out
 
 
@@ -115,3 +119,30 @@ def inside(point, rings):
             if (a_lat > lat) != (b_lat > lat) and lon < a_lon + (lat - a_lat) * (b_lon - a_lon) / (b_lat - a_lat):
                 hit = not hit
     return hit
+
+
+def closed_rings(rings):
+    """A multipolygon's outer ways joined end to end into closed rings; a closed way is already one."""
+    open_ = [list(r) for r in rings]
+    out = []
+    while open_:
+        ring = open_.pop(0)
+        while ring[0] != ring[-1]:
+            nxt = next((r for r in open_ if r[0] == ring[-1] or r[-1] == ring[-1]), None)
+            if nxt is None:
+                break
+            open_.remove(nxt)
+            ring += (nxt if nxt[0] == ring[-1] else nxt[::-1])[1:]
+        out.append(ring)
+    return out
+
+
+def area_ha(rings):
+    """Area inside the outer rings, in hectares (an equirectangular projection is exact enough at city scale)."""
+    total = 0.0
+    for ring in closed_rings(rings):
+        if len(ring) < 4 or ring[0] != ring[-1]:
+            continue
+        k = 111.32 * math.cos(math.radians(ring[0][0]))
+        total += abs(sum(a[1] * k * b[0] * 110.57 - b[1] * k * a[0] * 110.57 for a, b in zip(ring, ring[1:]))) / 2
+    return total * 100

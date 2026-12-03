@@ -4,7 +4,7 @@ from pathlib import Path
 import categories, details
 import cities
 from area import city_area
-from osm import enclosures, fetch_osm, inside, locate_streets
+from osm import area_ha, enclosures, fetch_osm, inside, locate_streets
 from pageviews import views_for
 from wikidata import class_labels, wiki_items, fetch_entities, items_in_bbox, qids_for_enwiki, search_items, streets_in
 from wikivoyage import district_titles, fetch_listings, page_texts
@@ -49,6 +49,7 @@ class Place:
         self.district = False
         self.parts = []
         self.within = set()
+        self.green_ha = 0.0
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -161,7 +162,8 @@ def gather(city):
     grounds = enclosures(city["bbox"])
     for p in places:
         if only_osm(p):
-            p.within = {kind for kind, oid, rings in grounds if oid not in p.osm_ids and inside(p.coord(), rings)}
+            p.within = {kind for kind, oid, rings, _ in grounds if oid not in p.osm_ids and inside(p.coord(), rings)}
+    places += large_parks(grounds, places, in_city, green_sizes(grounds, places))
     prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
     corpus = norm(" ".join(prose))
     districts = {norm(t.rsplit("/", 1)[-1]) for t in district_titles(city["wikivoyage_prefix"])[1:]}
@@ -170,6 +172,66 @@ def gather(city):
         p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
     places += district_areas(city, places, in_city)
     return places, entities
+
+
+PARK_MIN_HA = 20
+VIEWS_PER_HA = 200
+GREEN = ("park", "green")
+# A ground mapped as a park but named like a base, depot or school ("上海市公安局七五一基地") is not a public park.
+PARK_NAME = re.compile(r"park|garden|forest|wetland|green|woods|公园|園|园|湿地|森林|林|绿地|綠地|緑地", re.I)
+
+
+def green_sizes(grounds, places):
+    """Give each park, garden or reserve its mapped size. Wiki page views say little about a park in a city whose
+    own-language Wikipedia is blocked (Gucun Park's 430 ha drew 1,083 views a year), so size is kept as evidence
+    of its own. A ground is the place when it carries the place's Wikidata id or OSM id, or holds its point under
+    the same name ("Chenshan Botanical Garden" inside "Shanghai Chenshan Botanical Garden"). Returns the ids of
+    grounds that found their place."""
+    matched = set()
+    for kind, oid, rings, t in grounds:
+        if kind not in GREEN:
+            continue
+        keys = {k for k in (norm(t.get("name")), norm(t.get("name:en"))) if len(k) >= 3}
+        for p in places:
+            same = (t.get("wikidata") and t["wikidata"] == p.qid) or oid in p.osm_ids \
+                or (keys and any(k in n for k in keys for n in full_names(p)) and inside(p.coord(), rings))
+            if same:
+                p.green_ha = max(p.green_ha, area_ha(rings))
+                p.names.setdefault("name", t.get("name"))  # so its phases and parts are known as it
+                matched.add(oid)
+    return matched
+
+
+def large_parks(grounds, places, in_city, matched):
+    """A park big enough to spend half a day in is a destination even when no wiki knows it: Shanghai's country
+    parks, Yuehu Sculpture Park and the Sanlin riverside forest are mapped in OSM with no Wikidata item, so the
+    selectors that need one never saw them. Size is the evidence; a pocket park stays out."""
+    out = []
+    for kind, oid, rings, t in grounds:
+        name = t.get("name")
+        if kind not in GREEN or oid in matched or not name or area_ha(rings) < PARK_MIN_HA \
+                or not PARK_NAME.search(f"{name} {t.get('name:en', '')}"):
+            continue
+        pts = [pt for r in rings for pt in r]
+        point = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
+        if not inside(point, rings):
+            point = pts[0]
+        if not in_city(point):
+            continue
+        keys = {k for k in (norm(name), norm(t.get("name:en"))) if len(k) >= 2}
+        if any(km(point, q.coord()) < 3 and any(n in k or k in n for k in keys for n in full_names(q) if len(n) >= 3)
+               for q in places + out):
+            continue  # the same park, or a phase of it ("顾村公园三期" is Gucun Park's third phase)
+        p = Place()
+        p.osm_ids.append(oid)
+        p.osm_tags = dict(t)
+        p.coords["osm"] = point
+        p.green_ha = area_ha(rings)
+        for k in ("name", "name:en"):
+            if t.get(k):
+                p.names[k] = t[k]
+        out.append(p)
+    return out
 
 
 GEO = re.compile(r"\{\{\s*geo\s*\|\s*(-?[\d.]+)\s*\|\s*(-?[\d.]+)", re.I)
@@ -397,6 +459,8 @@ def worth_visiting(p, cat):
         return True
     if not cat:
         return False
+    if cat == "nature" and p.green_ha >= PARK_MIN_HA:
+        return True  # Expo Culture Park (200 ha, 2024) has one wiki; its size says what its page views cannot
     if p.voyage or (p.mentioned and streetlike(p)):
         return True
     if p.entity:
@@ -423,7 +487,7 @@ def streetlike(p):
 
 
 def score(p):
-    pop = min(1, math.log10(1 + p.views) / 5.5)
+    pop = min(1, math.log10(1 + max(p.views, VIEWS_PER_HA * p.green_ha)) / 5.5)
     notab = min(1, math.log10(1 + (p.entity["sitelinks"] if p.entity else 0)) / 2)
     editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0.85 if p.mentioned and not minor_street(p) else 0
     heritage = 1 if p.entity and p.entity["heritage"] else 0
