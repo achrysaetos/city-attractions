@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { CATEGORIES, TIERS, type Category, type CitySlug, type Place } from "../domain.ts";
 import { onlyCategory } from "../filters.ts";
 import { formatTrip, distanceM } from "../places.ts";
-import { categoryFor, search } from "../search.ts";
+import { categoryFor, fold, search } from "../search.ts";
 import * as S from "../state.ts";
 import { GemMark, Icon, PinDisc, PlaceDisc } from "./icons.tsx";
 
@@ -175,7 +175,13 @@ function SearchBox() {
   const placeCount = options.filter((o) => o.kind === "place").length;
 
   return (
-    <div class="search" ref={root}>
+    <div
+      class="search"
+      ref={root}
+      onFocusOut={(e) => {
+        if (!root.current?.contains(e.relatedTarget as Node | null)) setOpen(false);
+      }}
+    >
       <Icon name="search" size={18} />
       <input
         ref={input}
@@ -229,7 +235,7 @@ function SearchBox() {
               onClick={() => pick(o)}
               onPointerMove={() => setActive(i)}
             >
-              {o.kind === "category" ? <CategoryRow cat={o.cat} count={o.count} /> : <PlaceRow place={o.place} meM={me ? distanceM(me, o.place) : null} />}
+              {o.kind === "category" ? <CategoryRow cat={o.cat} count={o.count} /> : <PlaceRow place={o.place} query={q} meM={me ? distanceM(me, o.place) : null} />}
             </li>
           ))}
         </ul>
@@ -246,7 +252,9 @@ function CategoryRow({ cat, count }: { cat: Category; count: number }) {
   const c = CATEGORIES[cat];
   return (
     <>
-      <PinDisc glyph={c.glyph} color={c.color} size={32} />
+      <span class="result-icon">
+        <PinDisc glyph={c.glyph} color={c.color} size={32} />
+      </span>
       <span class="result-text">
         <span class="result-name">Show all {c.label.toLowerCase()}</span>
         <span class="result-meta">{count.toLocaleString()} places · filter the map</span>
@@ -255,13 +263,15 @@ function CategoryRow({ cat, count }: { cat: Category; count: number }) {
   );
 }
 
-function PlaceRow({ place, meM }: { place: Place; meM: number | null }) {
+function PlaceRow({ place, query, meM }: { place: Place; query: string; meM: number | null }) {
   return (
     <>
-      <PlaceDisc place={place} size={32} />
+      <span class="result-icon">
+        <PlaceDisc place={place} size={32} />
+      </span>
       <span class="result-text">
         <span class="result-name">
-          {place.name}
+          <Highlight text={place.name} query={query} />
           {place.local && place.local !== place.name && <span class="result-local" lang={S.city.value.lang}> {place.local}</span>}
         </span>
         <span class="result-meta">
@@ -272,4 +282,32 @@ function PlaceRow({ place, meM }: { place: Place; meM: number | null }) {
       </span>
     </>
   );
+}
+
+/** Bolds the start of each word that a query word is a prefix of, compared accent-folded like search. */
+function Highlight({ text, query }: { text: string; query: string }) {
+  const words = fold(query).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  if (!words.length) return <>{text}</>;
+  const chars = [...text];
+  let folded = "";
+  const from: number[] = [];
+  chars.forEach((c, i) => {
+    for (const f of fold(c)) {
+      folded += f;
+      from.push(i);
+    }
+  });
+  const bold = new Array<boolean>(chars.length).fill(false);
+  const isWord = (c: string | undefined) => !!c && /[\p{L}\p{N}]/u.test(c);
+  for (let i = 0; i < folded.length; i++) {
+    if (!isWord(folded[i]) || isWord(folded[i - 1])) continue;
+    for (const w of words) if (folded.startsWith(w, i)) for (let k = i; k < i + w.length; k++) bold[from[k]!] = true;
+  }
+  const parts: { text: string; bold: boolean }[] = [];
+  chars.forEach((c, i) => {
+    const last = parts[parts.length - 1];
+    if (last && last.bold === bold[i]) last.text += c;
+    else parts.push({ text: c, bold: bold[i]! });
+  });
+  return <>{parts.map((p, i) => (p.bold ? <b key={i}>{p.text}</b> : p.text))}</>;
 }
