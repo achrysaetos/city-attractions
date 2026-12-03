@@ -1,434 +1,264 @@
 [
- {
-  "names": [
-   "The Bund",
-   "外滩",
-   "Bund"
-  ],
-  "lat": 31.24,
-  "lon": 121.49,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Yu Garden",
-   "豫园",
-   "Yuyuan Garden"
-  ],
-  "lat": 31.2272,
-  "lon": 121.4921,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Oriental Pearl Tower",
-   "东方明珠",
-   "Oriental Pearl Radio & TV Tower",
-   "Oriental Pearl TV Tower"
-  ],
-  "lat": 31.2397,
-  "lon": 121.4998,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Shanghai Tower",
-   "上海中心大厦"
-  ],
-  "lat": 31.2335,
-  "lon": 121.5056,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Shanghai World Financial Center",
-   "上海环球金融中心"
-  ],
-  "lat": 31.2347,
-  "lon": 121.5076,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Jin Mao Tower",
-   "金茂大厦"
-  ],
-  "lat": 31.2353,
-  "lon": 121.5055,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Nanjing Road",
-   "南京路",
-   "Nanjing Road Pedestrian Street"
-  ],
-  "lat": 31.235,
-  "lon": 121.475,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Jing'an Temple",
-   "静安寺"
-  ],
-  "lat": 31.2235,
-  "lon": 121.4454,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Jade Buddha Temple",
-   "玉佛禅寺",
-   "玉佛寺"
-  ],
-  "lat": 31.242,
-  "lon": 121.4454,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Shanghai Museum",
-   "上海博物馆"
-  ],
-  "lat": 31.2286,
-  "lon": 121.4755,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Xintiandi",
-   "新天地"
-  ],
-  "lat": 31.2196,
-  "lon": 121.474,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Tianzifang",
-   "田子坊"
-  ],
-  "lat": 31.2101,
-  "lon": 121.4692,
-  "kind": "icon"
- },
- {
-  "names": [
-   "People's Square",
-   "人民广场"
-  ],
-  "lat": 31.2323,
-  "lon": 121.4753,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Zhujiajiao",
-   "朱家角",
-   "Zhujiajiao Ancient Town"
-  ],
-  "lat": 31.11,
-  "lon": 121.053,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Longhua Temple",
-   "龙华寺"
-  ],
-  "lat": 31.1757,
-  "lon": 121.4466,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Shanghai Disneyland",
-   "上海迪士尼乐园",
-   "Shanghai Disney Resort"
-  ],
-  "lat": 31.144,
-  "lon": 121.657,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Power Station of Art",
-   "上海当代艺术博物馆"
-  ],
-  "lat": 31.2069,
-  "lon": 121.4973,
-  "kind": "icon"
- },
- {
-  "names": [
-   "China Art Museum",
-   "中华艺术宫"
-  ],
-  "lat": 31.1863,
-  "lon": 121.4891,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Shanghai Natural History Museum",
-   "上海自然博物馆"
-  ],
-  "lat": 31.2353,
-  "lon": 121.4577,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Site of the First National Congress of the Chinese Communist Party",
-   "中共一大会址",
-   "First National Congress"
-  ],
-  "lat": 31.2196,
-  "lon": 121.4752,
-  "kind": "icon"
- },
- {
-  "names": [
-   "City God Temple",
-   "上海城隍庙",
-   "Shanghai City God Temple"
-  ],
-  "lat": 31.2263,
-  "lon": 121.492,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Fuxing Park",
-   "复兴公园"
-  ],
-  "lat": 31.2168,
-  "lon": 121.4663,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Century Park",
-   "世纪公园"
-  ],
-  "lat": 31.2165,
-  "lon": 121.55,
-  "kind": "icon"
- },
- {
-  "names": [
-   "Qibao",
-   "七宝",
-   "Qibao Ancient Town"
-  ],
-  "lat": 31.1555,
-  "lon": 121.348,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Wukang Mansion",
-   "武康大楼",
-   "Normandie Apartments"
-  ],
-  "lat": 31.205,
-  "lon": 121.4387,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Wukang Road",
-   "武康路"
-  ],
-  "lat": 31.2083,
-  "lon": 121.4385,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Duolun Road",
-   "多伦路",
-   "Duolun Road Cultural Celebrities Street"
-  ],
-  "lat": 31.2607,
-  "lon": 121.484,
-  "kind": "gem"
- },
- {
-  "names": [
-   "1933 Old Millfun",
-   "1933老场坊",
-   "1933 Shanghai",
-   "1933 Laochangfang"
-  ],
-  "lat": 31.2608,
-  "lon": 121.4984,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Shanghai Propaganda Poster Art Centre",
-   "宣传画年画艺术中心",
-   "Propaganda Poster"
-  ],
-  "lat": 31.2117,
-  "lon": 121.4344,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Shanghai Jewish Refugees Museum",
-   "上海犹太难民纪念馆",
-   "Ohel Moshe Synagogue"
-  ],
-  "lat": 31.255,
-  "lon": 121.51,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Xujiahui Cathedral",
-   "St. Ignatius Cathedral",
-   "徐家汇天主堂"
-  ],
-  "lat": 31.1924,
-  "lon": 121.4331,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Zhongshan Park",
-   "中山公园"
-  ],
-  "lat": 31.2207,
-  "lon": 121.4166,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Lu Xun Park",
-   "鲁迅公园",
-   "Hongkou Park"
-  ],
-  "lat": 31.2707,
-  "lon": 121.4795,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Guyi Garden",
-   "古猗园"
-  ],
-  "lat": 31.311,
-  "lon": 121.318,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Sheshan",
-   "佘山",
-   "Sheshan Basilica",
-   "Our Lady of Sheshan"
-  ],
-  "lat": 31.0968,
-  "lon": 121.1905,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Zuibaichi",
-   "醉白池"
-  ],
-  "lat": 31.005,
-  "lon": 121.23,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Jiading Confucian Temple",
-   "嘉定孔庙"
-  ],
-  "lat": 31.379,
-  "lon": 121.249,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Wenmiao",
-   "Shanghai Confucian Temple",
-   "上海文庙"
-  ],
-  "lat": 31.2186,
-  "lon": 121.4889,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Former Residence of Soong Ching-ling",
-   "宋庆龄故居",
-   "Soong Ching-ling"
-  ],
-  "lat": 31.2052,
-  "lon": 121.4389,
-  "kind": "gem"
- },
- {
-  "names": [
-   "M50",
-   "莫干山路50号",
-   "M50 Creative Park"
-  ],
-  "lat": 31.2495,
-  "lon": 121.4475,
-  "kind": "gem"
- },
- {
-  "names": [
-   "West Bund",
-   "徐汇滨江",
-   "Long Museum West Bund",
-   "龙美术馆"
-  ],
-  "lat": 31.17,
-  "lon": 121.46,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Rockbund Art Museum",
-   "上海外滩美术馆"
-  ],
-  "lat": 31.243,
-  "lon": 121.488,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Guilin Park",
-   "桂林公园"
-  ],
-  "lat": 31.17,
-  "lon": 121.433,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Shanghai Botanical Garden",
-   "上海植物园"
-  ],
-  "lat": 31.15,
-  "lon": 121.445,
-  "kind": "gem"
- },
- {
-  "names": [
-   "Fengjing",
-   "枫泾",
-   "Fengjing Ancient Town"
-  ],
-  "lat": 30.89,
-  "lon": 121.017,
-  "kind": "gem"
- }
+{"names": ["The Bund", "The Bund Promenade", "Bund", "Waitan", "外滩"], "kind": "area", "must_see": true, "icon_votes": 8, "gem_votes": 0, "area_votes": 7, "cat": "historic", "cats_ok": ["architecture", "historic", "neighborhood", "view"], "wikipedia": "en:The Bund", "what": "Historic riverfront promenade of colonial-era buildings on the Huangpu, Huangpu District", "qid": "Q125474", "lat": 31.235336, "lon": 121.487632, "radius_m": 766, "osm": "r2142077", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Oriental Pearl Tower", "Oriental Pearl TV Tower", "Oriental Pearl Radio & Television Tower", "东方明珠广播电视塔"], "kind": "place", "must_see": true, "icon_votes": 5, "gem_votes": 1, "area_votes": 0, "cat": "view", "cats_ok": ["architecture", "view"], "wikipedia": "en:Oriental Pearl Tower", "what": "TV tower with observation decks in Lujiazui, Pudong", "qid": "Q223207", "lat": 31.241946, "lon": 121.49526, "radius_m": 150, "osm": "w40778038", "coord_src": "nominatim", "confirmed": true},
+{"names": ["M50 Art District", "M50", "M50 Creative Park", "50 Moganshan Road", "Moganshan Road", "M50创意园"], "kind": "area", "must_see": true, "icon_votes": 3, "gem_votes": 1, "area_votes": 4, "cat": "neighborhood", "cats_ok": ["architecture", "museum", "neighborhood"], "wikipedia": "en:50 Moganshan Road", "what": "Contemporary art gallery compound in old mills on Suzhou Creek, Putuo District", "qid": "Q23817", "lat": 31.249872, "lon": 121.444662, "radius_m": 168, "osm": "w477237906", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Tianzifang", "Taikang Road", "Zhichengfang", "Lane 55 off Jianguo Road M.", "田子坊"], "kind": "area", "must_see": true, "icon_votes": 5, "gem_votes": 0, "area_votes": 6, "cat": "neighborhood", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "en:Tianzifang", "what": "Maze of shikumen lanes with shops and cafes off Taikang Road, Huangpu District", "qid": "Q7800264", "lat": 31.21034, "lon": 121.464104, "radius_m": 150, "osm": "w293829293", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Jewish Refugees Museum", "Ohel Moishe Synagogue & Jewish Refugees Museum", "Jewish Refugees Museum", "Ohel Moshe Synagogue", "上海犹太难民纪念馆"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["historic", "museum", "religious"], "wikipedia": "en:Shanghai Jewish Refugees Museum", "what": "Museum in the former Ohel Moshe Synagogue, Tilanqiao, Hongkou District", "qid": "Q11078482", "lat": 31.256147, "lon": 121.50482, "radius_m": 150, "osm": "w206608461", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Tilanqiao (former Jewish ghetto)", "Old Jewish Ghetto", "Former Jewish Settlement (Hongkou)", "Tilanqiao Historical and Cultural Block", "Shanghai Ghetto", "提篮桥"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 2, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Shanghai Ghetto", "what": "Former WWII Jewish refugee quarter around Tilanqiao, Hongkou District", "qid": "Q314645", "lat": 31.254362, "lon": 121.5048, "radius_m": 1462, "osm": "n9270687232", "coord_src": "nominatim", "confirmed": false, "note": "wikidata coordinate is 1.2 km away"},
+{"names": ["Shanghai Natural History Museum", "上海自然博物馆"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Shanghai Natural History Museum", "what": "Natural history museum in Jing'an Sculpture Park, Jing'an District", "qid": "Q1312291", "lat": 31.23354, "lon": 121.48278, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Yu Garden", "Yuyuan Gardens", "Yuyuan Gardens & Bazaar", "Yuyuan", "豫园"], "kind": "place", "must_see": true, "icon_votes": 7, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic", "nature"], "wikipedia": "en:Yu Garden", "what": "Ming-dynasty classical garden in the Old City, Huangpu District", "qid": "Q1328025", "lat": 31.228927, "lon": 121.487975, "radius_m": 150, "osm": "w40036584", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Yuyuan Bazaar", "Yuyuan Tourist Mart", "Yu Garden market", "豫园商城"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 3, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Yuyuan Tourist Mart", "what": "Traditional-style shopping bazaar around Yu Garden, Old City, Huangpu District", "qid": "Q6127052", "lat": 31.228506, "lon": 121.486778, "radius_m": 164, "osm": "w62072391", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Old Street", "Old Street", "Fangbang Middle Road", "Fangbang Zhong Lu", "上海老街", "方浜中路"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 2, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:方浜中路", "what": "Restored old shopping street near Yu Garden, Old City, Huangpu District", "qid": "Q11084918", "lat": 31.217151, "lon": 121.481602, "radius_m": 939, "osm": "r12235903", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Antiques Market of Shanghai Old Town", "Cangbao Lou", "藏宝楼"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Antiques market building on Fangbang Middle Road, Old City, Huangpu District", "qid": null, "lat": 31.229707, "lon": 121.488017, "radius_m": 150, "osm": "w428179913", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Bund Sightseeing Tunnel", "外滩观光隧道"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 1, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Bund Sightseeing Tunnel", "what": "Light-show tram tunnel under the Huangpu linking the Bund and Pudong", "qid": "Q10867792", "lat": 31.240683, "lon": 121.489563, "radius_m": 339, "osm": "w39774420", "coord_src": "nominatim", "confirmed": true},
+{"names": ["People's Square", "Renmin Square", "Renmin Guangchang", "人民广场"], "kind": "area", "must_see": true, "icon_votes": 4, "gem_votes": 0, "area_votes": 4, "cat": "neighborhood", "cats_ok": ["neighborhood", "sight"], "wikipedia": "en:People's Square", "what": "Central public square and civic district, Huangpu District", "qid": "Q10883549", "lat": 31.235638, "lon": 121.469333, "radius_m": 150, "osm": "n3800386159", "coord_src": "nominatim", "confirmed": false},
+{"names": ["People's Park", "Renmin Park", "Renmin Gongyuan", "人民公园"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:People's Park (Shanghai)", "what": "City-centre park beside People's Square, Huangpu District", "qid": "Q10867684", "lat": 31.233944, "lon": 121.467813, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["People's Park Marriage Market", "Marriage Market", "People's Square Marriage Market", "Shanghai Marriage Market", "人民公园相亲角"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment", "neighborhood"], "wikipedia": "en:Shanghai Marriage Market", "what": "Weekend marriage market corner inside People's Park, Huangpu District", "qid": "Q16926516", "lat": 31.234182, "lon": 121.468167, "radius_m": 150, "osm": "n6576727888", "coord_src": "nominatim", "confirmed": false},
+{"names": ["General Post Office Building (Shanghai Postal Museum)", "Shanghai Postal Museum", "General Post Office Building", "Shanghai Youzheng Bowuguan", "上海邮政博物馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["architecture", "historic", "museum"], "wikipedia": "en:General Post Office Building, Shanghai", "what": "1924 post office building with postal museum on Suzhou Creek, Hongkou District", "qid": "Q10868085", "lat": 31.246407, "lon": 121.480755, "radius_m": 150, "osm": "n4443278690", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Museum", "上海博物馆"], "kind": "place", "must_see": true, "icon_votes": 4, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Shanghai Museum", "what": "Museum of ancient Chinese art on People's Square, Huangpu District", "qid": "Q1051293", "lat": 31.230158, "lon": 121.471, "radius_m": 150, "osm": "w161090899", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Museum East", "上海博物馆东馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Shanghai Museum East", "what": "New eastern branch of the Shanghai Museum, Pudong", "qid": "Q124211936", "lat": 31.221339, "lon": 121.535656, "radius_m": 150, "osm": "n12379457638", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Nanjing Road", "East Nanjing Road", "Nanjing Road Pedestrian Street", "East Nanjing Rd", "Nanjing Road E.", "南京路", "南京东路"], "kind": "area", "must_see": true, "icon_votes": 4, "gem_votes": 0, "area_votes": 5, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Nanjing Road", "what": "Main shopping street with pedestrian section, Huangpu District", "qid": "Q579977", "lat": 31.234722, "lon": 121.474444, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["West Nanjing Road", "West Nanjing Rd", "West Nanjing Road Historical and Cultural Block", "南京西路"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Nanjing Road", "what": "Upscale shopping street and heritage block, Jing'an District", "qid": "Q579977", "lat": 31.230467, "lon": 121.457953, "radius_m": 731, "osm": "n5306464712", "coord_src": "nominatim", "confirmed": false, "note": "wikidata coordinate is 1.6 km away"},
+{"names": ["Peace Hotel", "Fairmont Peace Hotel", "Peace Hotel Jazz Bar", "和平饭店"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 1, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "entertainment", "historic"], "wikipedia": "en:Peace Hotel", "what": "Historic Art Deco hotel (Sassoon House) with jazz bar on the Bund", "qid": "Q377875", "lat": 31.241133, "lon": 121.484608, "radius_m": 150, "osm": "w177998987", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Jardine Matheson Building", "House of Roosevelt (No 27, former Jardine Matheson)", "No. 27 The Bund", "外滩27号", "怡和洋行大楼"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "en:Jardine Matheson Building", "what": "Historic Bund building at No. 27, Huangpu District", "qid": "Q11072666", "lat": 31.242384, "lon": 121.485458, "radius_m": 150, "osm": "w177930855", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Bank of China Building", "Bank of China building", "中国银行大楼"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "en:Bank of China Building, Shanghai", "what": "1930s Bund bank building, Huangpu District", "qid": "Q23807", "lat": 31.241497, "lon": 121.485267, "radius_m": 150, "osm": "w177995050", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Custom House", "Customs House", "Bund No. 13", "上海海关大楼"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "en:Custom House, Shanghai", "what": "1927 clock-tower customs building on the Bund, Huangpu District", "qid": "Q5196503", "lat": 31.239836, "lon": 121.494117, "radius_m": 150, "osm": "w165166879", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Three on the Bund", "Union Building", "外滩三号", "有利大楼"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:有利大楼", "what": "Historic Bund building at No. 3, Huangpu District", "qid": "Q23128", "lat": 31.236067, "lon": 121.486308, "radius_m": 150, "osm": "w178408816", "coord_src": "nominatim", "confirmed": true},
+{"names": ["HSBC Building", "former HSBC Building", "Shanghai Pudong Development Bank Building", "汇丰银行大楼"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "en:HSBC Building, the Bund", "what": "Domed neoclassical former HSBC bank building on the Bund, Huangpu District", "qid": "Q213087", "lat": 31.238601, "lon": 121.496823, "radius_m": 150, "osm": "w164968674", "coord_src": "nominatim", "confirmed": false, "note": "wikidata coordinate is 1.1 km away"},
+{"names": ["Astor House Hotel", "Pujiang Hotel", "浦江饭店"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "en:Astor House Hotel (Shanghai)", "what": "Historic hotel by Waibaidu Bridge, now securities museum, Hongkou District", "qid": "Q877527", "lat": 31.246393, "lon": 121.486633, "radius_m": 150, "osm": "w293504494", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Urban Planning Exhibition Center", "Shanghai Urban Planning Exhibition Hall", "Urban Planning Exhibition Hall", "Scale Model of Shanghai", "上海城市规划展示馆"], "kind": "place", "must_see": true, "icon_votes": 4, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Shanghai Urban Planning Exhibition Center", "what": "Urban planning museum with giant city scale model, People's Square, Huangpu District", "qid": "Q713922", "lat": 31.233371, "lon": 121.470882, "radius_m": 150, "osm": "w39763847", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Jing'an Sculpture Park", "Jingan Sculpture Park", "静安雕塑公园"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["museum", "nature"], "wikipedia": "en:Jing'an Sculpture Park", "what": "Park with outdoor sculptures, Jing'an District", "qid": "Q25112750", "lat": 31.236697, "lon": 121.459468, "radius_m": 297, "osm": "w404696024", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Circus World", "上海马戏城"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Shanghai Circus World", "what": "Acrobatics and circus venue, Jing'an District", "qid": "Q7488418", "lat": 31.281803, "lon": 121.447301, "radius_m": 150, "osm": "w1383725164", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Jing'an Temple", "Jing An Si", "静安寺"], "kind": "place", "must_see": true, "icon_votes": 4, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["architecture", "religious"], "wikipedia": "en:Jing'an Temple", "what": "Gilded Buddhist temple on West Nanjing Road, Jing'an District", "qid": "Q403189", "lat": 31.225215, "lon": 121.440792, "radius_m": 150, "osm": "w13981430", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Power Station of Art", "上海当代艺术博物馆"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["architecture", "museum"], "wikipedia": "en:Power Station of Art", "what": "Contemporary art museum in a former power station, Huangpu riverside", "qid": "Q7236419", "lat": 31.203059, "lon": 121.493897, "radius_m": 150, "osm": "w298132744", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Former French Concession", "French Concession", "Shanghai French Concession", "Hengshan Road-Fuxing Road Historical and Cultural Block", "上海法租界", "法租界"], "kind": "area", "must_see": true, "icon_votes": 6, "gem_votes": 1, "area_votes": 6, "cat": "neighborhood", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "en:French concession of Shanghai", "what": "Tree-lined historic district of villas and lanes, Xuhui and Huangpu districts", "qid": "Q2571993", "lat": 31.211932, "lon": 121.464924, "radius_m": 150, "osm": "w745254448", "coord_src": "nominatim", "confirmed": false, "note": "wikidata coordinate is 1.3 km away"},
+{"names": ["All Saints' Church", "All Saints Church", "诸圣堂"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["architecture", "religious"], "wikipedia": "en:All Saints Church, Shanghai", "what": "1920s Protestant church in the Former French Concession, Huangpu District", "qid": "Q16322342", "lat": 31.2175, "lon": 121.469167, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Former home of Liu Haisu", "Liu Haisu Former Residence", "刘海粟故居"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "historic", "cats_ok": ["historic"], "wikipedia": null, "what": "Former residence of painter Liu Haisu, Former French Concession", "qid": null, "lat": 31.217578, "lon": 121.466932, "radius_m": 150, "osm": "n5494519825", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Sun Yat-sen's Former Residence", "Sun Yat-sen residence", "Dr Sun Yat-sen's Former Residence", "上海中山故居", "孙中山故居"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "museum"], "wikipedia": "zh:上海中山故居", "what": "Sun Yat-sen's house museum on Xiangshan Road, Former French Concession, Huangpu District", "qid": "Q41712", "lat": 31.217988, "lon": 121.463188, "radius_m": 150, "osm": "w206603275", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Cathay Theatre", "Cathay Cinema", "国泰电影院"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "entertainment", "historic"], "wikipedia": "zh:国泰电影院", "what": "1930s Art Deco cinema on Huaihai Road, Huangpu District", "qid": "Q10926155", "lat": 31.220074, "lon": 121.456857, "radius_m": 150, "osm": "w445267150", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Old City", "Nanshi", "Old Town", "Laochengxiang", "Laochengxiang Historical and Cultural Block", "老城厢"], "kind": "area", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 4, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Old City (Shanghai)", "what": "Historic walled Chinese city area around Yu Garden, Huangpu District", "qid": "Q7083702", "lat": 31.225, "lon": 121.485, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Huxinting Teahouse", "Mid-Lake Pavilion Teahouse", "Huxingting Teahouse", "湖心亭茶楼"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": null, "what": "Zigzag-bridge pavilion teahouse in the Yu Garden lake, Old City", "qid": null, "lat": 31.10143, "lon": 121.76145, "radius_m": 150, "osm": "n12290048060", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Baiyun Guan", "Baiyin Temple", "White Cloud Temple", "海上白云观", "白云观"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["religious"], "wikipedia": "zh:海上白云观", "what": "Taoist temple in the Old City, Huangpu District", "qid": "Q3517674", "lat": 31.226958, "lon": 121.479284, "radius_m": 150, "osm": "w189040100", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Fazangjiang Temple", "法藏讲寺"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "religious", "cats_ok": ["religious"], "wikipedia": "zh:法藏讲寺", "what": "Buddhist temple in the Old City near Xintiandi, Huangpu District", "qid": "Q59599688", "lat": 31.219852, "lon": 121.477015, "radius_m": 150, "osm": "w508909419", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Confucius Temple", "Confucian Temple of Shanghai", "Wen Miao", "Wenmiao", "上海文庙", "文庙"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 1, "area_votes": 0, "cat": "religious", "cats_ok": ["historic", "religious"], "wikipedia": "en:Confucian Temple of Shanghai", "what": "Confucian temple in the Old City, Huangpu District", "qid": "Q1909323", "lat": 31.220146, "lon": 121.483365, "radius_m": 150, "osm": "w494565149", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Dajing Pavilion", "Dajing Ge", "Shanghai Old City Wall and Dajing Ge Pavilion", "大境阁"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "historic", "cats_ok": ["historic"], "wikipedia": null, "what": "Last surviving section of the old city wall with pavilion, Huangpu District", "qid": null, "lat": 31.226552, "lon": 121.478856, "radius_m": 150, "osm": "w189040099", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai World Financial Center", "上海环球金融中心"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "view", "cats_ok": ["architecture", "view"], "wikipedia": "en:Shanghai World Financial Center", "what": "Supertall skyscraper with observation deck in Lujiazui, Pudong", "qid": "Q80852", "lat": 31.236577, "lon": 121.503041, "radius_m": 150, "osm": "w10691100", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Tower", "上海中心大厦"], "kind": "place", "must_see": true, "icon_votes": 5, "gem_votes": 0, "area_votes": 0, "cat": "view", "cats_ok": ["architecture", "view"], "wikipedia": "en:Shanghai Tower", "what": "China's tallest building with observation deck, Lujiazui, Pudong", "qid": "Q18547", "lat": 31.23565, "lon": 121.501254, "radius_m": 150, "osm": "w165792123", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Jin Mao Tower", "Jinmao Tower", "金茂大厦"], "kind": "place", "must_see": true, "icon_votes": 6, "gem_votes": 0, "area_votes": 0, "cat": "view", "cats_ok": ["architecture", "view"], "wikipedia": "en:Jin Mao Tower", "what": "Pagoda-inspired skyscraper with observation deck, Lujiazui, Pudong", "qid": "Q80813", "lat": 31.23725, "lon": 121.50142, "radius_m": 150, "osm": "w376075961", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai History Museum", "Shanghai Race Club building", "Shanghai Art Museum (former site)", "上海市历史博物馆", "跑马总会大楼"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["architecture", "historic", "museum"], "wikipedia": "en:Shanghai History Museum", "what": "City history museum in the former Shanghai Race Club building, People's Square", "qid": "Q779273", "lat": 31.232617, "lon": 121.46662, "radius_m": 150, "osm": "n5530017322", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Century Park", "Shiji Gongyuan", "世纪公园"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Century Park (Shanghai)", "what": "Large urban park in Pudong", "qid": "Q847713", "lat": 31.218799, "lon": 121.548627, "radius_m": 1111, "osm": "r1919664", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Disneyland", "Shanghai Disneyland Park", "Shanghai Disney Resort", "Disney Resort", "Disneyland Shanghai", "上海迪士尼乐园", "上海迪士尼度假区"], "kind": "place", "must_see": true, "icon_votes": 7, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Shanghai Disneyland", "what": "Disney theme park resort in Chuansha, Pudong", "qid": "Q865312", "lat": 31.146252, "lon": 121.656283, "radius_m": 779, "osm": "w494725605", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Xintiandi", "新天地"], "kind": "area", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 5, "cat": "neighborhood", "cats_ok": ["architecture", "entertainment", "historic", "neighborhood"], "wikipedia": "en:Xintiandi", "what": "Restored shikumen lane district of shops and restaurants, Huangpu District", "qid": "Q1326515", "lat": 31.221827, "lon": 121.470357, "radius_m": 150, "osm": "n11135920722", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Site of the First National Congress of the Chinese Communist Party", "Site of the 1st National Congress of the Chinese Communist Party", "中共一大会址"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "museum"], "wikipedia": "en:Site of the First National Congress of the Chinese Communist Party", "what": "Shikumen house museum where the CCP was founded, Xintiandi, Huangpu District", "qid": "Q41728", "lat": 31.222063, "lon": 121.470693, "radius_m": 150, "osm": "w372180467", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shikumen Open House Museum", "Wulixiang Shikumen Museum", "屋里厢石库门民居陈列馆", "石库门屋里厢"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["historic", "museum"], "wikipedia": "en:Shikumen Open House Museum", "what": "Restored shikumen lane house museum in Xintiandi, Huangpu District", "qid": "Q13403051", "lat": 31.221868, "lon": 121.470241, "radius_m": 150, "osm": "n6897158575", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Museum of Art Pudong", "浦东美术馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["architecture", "museum"], "wikipedia": "zh:浦东美术馆", "what": "Jean Nouvel-designed riverside art museum in Lujiazui, Pudong", "qid": "Q109260108", "lat": 31.240309, "lon": 121.491972, "radius_m": 150, "osm": "w803292747", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Aurora Museum", "震旦博物馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "zh:震旦博物馆", "what": "Tadao Ando-designed museum of Chinese jade and ceramics, Lujiazui, Pudong", "qid": "Q28413887", "lat": 31.236503, "lon": 121.495396, "radius_m": 150, "osm": "n1489398730", "coord_src": "nominatim", "confirmed": false},
+{"names": ["China Art Museum", "China Art Palace", "中华艺术宫"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["architecture", "museum"], "wikipedia": "en:China Art Museum", "what": "Art museum in the former Expo 2010 China Pavilion, Pudong", "qid": "Q122902529", "lat": 31.186484, "lon": 121.489926, "radius_m": 150, "osm": "w206382288", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Zhujiajiao", "Zhujiajiao Water Town", "Zhujiajiao Ancient Town", "Zhujiajiao Watertown", "Zhujiajiao Historical and Cultural Block", "朱家角古镇", "朱家角"], "kind": "area", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 4, "cat": "historic", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "en:Zhujiajiao", "what": "Canal water town in Qingpu District", "qid": "Q198220", "lat": 31.10565, "lon": 121.041558, "radius_m": 150, "osm": "n2282173827", "coord_src": "osm-wikidata", "confirmed": true, "note": "wikidata coordinate is 1.2 km away"},
+{"names": ["Shanghai Auto Museum", "Auto Museum", "上海汽车博物馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Shanghai Auto Museum", "what": "Car museum in Anting, Jiading District", "qid": "Q7488401", "lat": 31.280532, "lon": 121.165775, "radius_m": 150, "osm": "w206501415", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Chinese Martial Arts Museum", "China Wushu Museum", "中国武术博物馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "zh:中国武术博物馆", "what": "Martial arts museum at Shanghai University of Sport, Yangpu District", "qid": "Q10873847", "lat": 31.316108, "lon": 121.523538, "radius_m": 150, "osm": "w166776713", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Natural Wild Insect Kingdom", "大自然野生昆虫馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum", "nature"], "wikipedia": null, "what": "Insect and small-animal zoo museum in Lujiazui, Pudong", "qid": null, "lat": 31.24239, "lon": 121.493394, "radius_m": 150, "osm": "w965004721", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Science and Technology Museum", "Science and Technology Museum", "上海科技馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Shanghai Science and Technology Museum", "what": "Large science museum near Century Park, Pudong", "qid": "Q855376", "lat": 31.220602, "lon": 121.536733, "radius_m": 203, "osm": "w43927496", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Qibao Ancient Town", "Qibao Old Town", "Qibao", "North Street (Qibao)", "East Street (Qibao)", "Fuqiang Road (Qibao)", "七宝古镇"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Qibao", "what": "Old canal town with traditional streets, Minhang District", "qid": "Q1875153", "lat": 31.160262, "lon": 121.346309, "radius_m": 150, "osm": "n9270571604", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Qibao Night Market"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Night market in Qibao, Minhang District", "qid": null, "lat": 31.144776, "lon": 121.356664, "radius_m": 150, "osm": "n13738812501", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Sinan Road", "思南路"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 3, "cat": "historic", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": null, "what": "Villa-lined historic street in the Former French Concession, Huangpu District", "qid": null, "lat": 31.215734, "lon": 121.463846, "radius_m": 685, "osm": "w9704194", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Sinan Mansions", "思南公馆"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "architecture", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "zh:思南公馆", "what": "Restored block of 1920s-30s villas on Sinan Road, Huangpu District", "qid": "Q16928527", "lat": 31.216062, "lon": 121.464431, "radius_m": 150, "osm": "w494309300", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Suzhou Creek", "苏州河"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 4, "cat": "neighborhood", "cats_ok": ["historic", "nature", "neighborhood"], "wikipedia": "en:Suzhou Creek", "what": "Creek with waterfront promenades running through central Shanghai", "qid": "Q907674", "lat": 31.197, "lon": 120.6418, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Waibaidu Bridge", "Garden Bridge", "外白渡桥"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic", "view"], "wikipedia": "en:Waibaidu Bridge", "what": "1907 steel truss bridge over Suzhou Creek at the north end of the Bund", "qid": "Q2121198", "lat": 31.245307, "lon": 121.485744, "radius_m": 150, "osm": "w815631996", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Wukang Road", "武康路"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 3, "cat": "historic", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "en:Wukang Road", "what": "Historic villa street in the Former French Concession, Xuhui District", "qid": "Q11124225", "lat": 31.211407, "lon": 121.436087, "radius_m": 150, "osm": "w1272480707", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Wukang Mansion", "Normandie Building", "Normandie Apartments", "武康大楼"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "en:Wukang Mansion", "what": "Hudec-designed flatiron apartment building at Wukang Road, Xuhui District", "qid": "Q11124219", "lat": 31.206256, "lon": 121.433729, "radius_m": 150, "osm": "w293434151", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Ferguson Lane", "武康庭"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Lane complex of cafes and shops at 376 Wukang Road, Xuhui District", "qid": null, "lat": 31.231461, "lon": 121.429278, "radius_m": 150, "osm": "n9854733756", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Lujiazui", "Pudong", "Lujiazui Ring Rd", "West Lujiazui Rd", "陆家嘴"], "kind": "area", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 3, "cat": "neighborhood", "cats_ok": ["architecture", "neighborhood", "view"], "wikipedia": "en:Lujiazui", "what": "Skyscraper financial district on the Pudong riverfront", "qid": "Q1074628", "lat": 31.240168, "lon": 121.497945, "radius_m": 150, "osm": "w264721081", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Lujiazui Central Green", "Lujiazui Ludi", "陆家嘴中心绿地"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "zh:陆家嘴中心绿地", "what": "Park among the skyscrapers of Lujiazui, Pudong", "qid": "Q15930264", "lat": 31.233304, "lon": 121.511779, "radius_m": 201, "osm": "w957455555", "coord_src": "nominatim", "confirmed": false, "note": "wikidata coordinate is 1.2 km away"},
+{"names": ["Binjiang Da Dao", "Riverside Promenade (Pudong)", "滨江大道"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "view", "cats_ok": ["view"], "wikipedia": null, "what": "Pudong riverside promenade facing the Bund, Lujiazui", "qid": null, "lat": 31.214177, "lon": 121.507619, "radius_m": 150, "osm": "w1155731212", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Lupu Bridge", "卢浦大桥"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "view", "cats_ok": ["architecture", "view"], "wikipedia": "en:Lupu Bridge", "what": "Steel arch bridge over the Huangpu with climbable viewing platform", "qid": "Q1194232", "lat": 31.190693, "lon": 121.476597, "radius_m": 390, "osm": "w729895037", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Fuxing Park", "Fuxing Gongyuan", "复兴公园"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Fuxing Park", "what": "French-style park in the Former French Concession, Huangpu District", "qid": "Q5510954", "lat": 31.218662, "lon": 121.464648, "radius_m": 247, "osm": "w39961770", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Botanical Garden", "Botanical Garden", "Shanghai Zhiwuyuan", "上海植物园"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Shanghai Botanical Garden", "what": "Botanical garden in Xuhui District", "qid": "Q2371438", "lat": 31.149813, "lon": 121.440424, "radius_m": 830, "osm": "w47005216", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Zoo", "上海动物园"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Shanghai Zoo", "what": "City zoo near Hongqiao, Changning District", "qid": "Q3182046", "lat": 31.195116, "lon": 121.357905, "radius_m": 755, "osm": "w462007561", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Wild Animal Park", "Wild Animal Park", "上海野生动物园"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["entertainment", "nature"], "wikipedia": "zh:上海野生动物园", "what": "Safari-style wildlife park in Pudong", "qid": "Q6140007", "lat": 31.057382, "lon": 121.716636, "radius_m": 1010, "osm": "w182969057", "coord_src": "nominatim", "confirmed": false, "note": "wikidata coordinate is 1.2 km away"},
+{"names": ["Xujiahui", "徐家汇"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "en:Xujiahui", "what": "Shopping and historic Jesuit district, Xuhui District", "qid": "Q760271", "lat": 31.19554, "lon": 121.434382, "radius_m": 1463, "osm": "n9270694559", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Happy Valley Shanghai", "Happy Valley", "上海欢乐谷"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Happy Valley Shanghai", "what": "Amusement park in Sheshan, Songjiang District", "qid": "Q855246", "lat": 31.098536, "lon": 121.209879, "radius_m": 845, "osm": "w300799969", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Huaihai Road", "淮海路"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "en:Huaihai Road", "what": "Major shopping street through the Former French Concession", "qid": "Q3271039", "lat": 31.216921, "lon": 121.471227, "radius_m": 1084, "osm": "r12236003", "coord_src": "nominatim", "confirmed": false},
+{"names": ["City God Temple", "Old City God Temple", "Chenghuang Miao", "City God Temple of Shanghai", "上海城隍庙"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["historic", "religious"], "wikipedia": "en:City God Temple of Shanghai", "what": "Taoist City God temple beside Yu Garden, Old City", "qid": "Q289901", "lat": 31.227879, "lon": 121.488191, "radius_m": 150, "osm": "w40036659", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Jade Buddha Temple", "Yufo Si", "玉佛禅寺"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 1, "area_votes": 0, "cat": "religious", "cats_ok": ["religious"], "wikipedia": "en:Jade Buddha Temple", "what": "Buddhist temple with jade Buddha statues, Putuo District", "qid": "Q967601", "lat": 31.243687, "lon": 121.439784, "radius_m": 153, "osm": "w404699628", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Hongkou", "North Bund and Hongkou", "North Bund", "虹口", "北外滩"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Hongkou, Shanghai", "what": "Historic district north of Suzhou Creek including the North Bund", "qid": "Q661364", "lat": 31.266442, "lon": 121.500779, "radius_m": 150, "osm": "n244080559", "coord_src": "osm-wikidata", "confirmed": true, "note": "wikidata coordinate is 2.0 km away"},
+{"names": ["Shiliupu Marina", "Shiliupu Wharf", "十六铺码头"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "view", "cats_ok": ["historic", "view"], "wikipedia": "zh:十六铺客运码头", "what": "Huangpu River cruise pier south of the Bund, Huangpu District", "qid": "Q139732029", "lat": 31.230588, "lon": 121.493779, "radius_m": 150, "osm": "n530696824", "coord_src": "nominatim", "confirmed": false},
+{"names": ["LEGOLAND Shanghai Resort", "Legoland Shanghai", "上海乐高乐园"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Legoland Shanghai", "what": "Lego theme park in Jinshan District", "qid": "Q21817068", "lat": 30.887147, "lon": 121.094455, "radius_m": 150, "osm": "n13276279601", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Haichang Ocean Park", "上海海昌海洋公园"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Shanghai Haichang Ocean Park", "what": "Marine theme park in Lingang, Pudong", "qid": "Q19851614", "lat": 30.915778, "lon": 121.900466, "radius_m": 595, "osm": "r14742744", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Songcheng Show Park", "Shanghai Songcheng", "上海宋城"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "zh:上海宋城", "what": "Song-dynasty themed show park in the former Expo site, Pudong", "qid": "Q109417895", "lat": 31.056329, "lon": 121.228172, "radius_m": 150, "osm": "w107039362", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Ocean Aquarium", "上海海洋水族馆"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment", "nature"], "wikipedia": "en:Shanghai Ocean Aquarium", "what": "Aquarium with underwater tunnel in Lujiazui, Pudong", "qid": "Q2859205", "lat": 31.242646, "lon": 121.497282, "radius_m": 150, "osm": "w404676268", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Astronomy Museum", "上海天文馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["architecture", "museum"], "wikipedia": "en:Shanghai Astronomy Museum", "what": "Planetarium and astronomy museum in Lingang, Pudong", "qid": "Q30595198", "lat": 30.91513, "lon": 121.922585, "radius_m": 292, "osm": "w610744664", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Propaganda Poster Art Centre", "Shanghai Propaganda Poster Art Centre", "Propaganda Poster Art Center", "Propaganda poster museum", "上海宣传画年画艺术中心", "上海宣传画艺术中心"], "kind": "place", "must_see": true, "icon_votes": 3, "gem_votes": 3, "area_votes": 0, "cat": "museum", "cats_ok": ["historic", "museum"], "wikipedia": "en:Propaganda Poster Art Centre", "what": "Basement museum of Mao-era propaganda posters, Changning District", "qid": "Q2324031", "lat": 31.217345, "lon": 121.429352, "radius_m": 150, "osm": "n4470004596", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Jianye Li", "Capella Shanghai", "建业里"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:建业里 (上海)", "what": "Restored 1930s shikumen lane compound now the Capella hotel, Xuhui District", "qid": "Q11065161", "lat": 31.205607, "lon": 121.447203, "radius_m": 150, "osm": "w493698006", "coord_src": "nominatim", "confirmed": false},
+{"names": ["1933 Slaughterhouse", "1933 Laochangfang", "Old Millfun", "Shanghai's 1933 Slaughterhouse", "1933老场坊"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 2, "area_votes": 1, "cat": "architecture", "cats_ok": ["architecture", "entertainment", "historic"], "wikipedia": "zh:上海公共租界工部局宰牲场", "what": "Art Deco former abattoir turned creative complex, Hongkou District", "qid": "Q11056843", "lat": 31.256633, "lon": 121.48785, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Museum of Contemporary Art Shanghai", "Shanghai MoCA", "MoCA Shanghai", "上海当代艺术馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Museum of Contemporary Art Shanghai", "what": "Contemporary art museum in People's Park glasshouse, Huangpu District", "qid": "Q3329586", "lat": 31.233287, "lon": 121.468206, "radius_m": 150, "osm": "w40324703", "coord_src": "nominatim", "confirmed": true},
+{"names": ["South Bund Fabric Market", "South Bund Soft-Spinning Material Market", "南外滩轻纺面料市场"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Fabric and tailoring market, Huangpu District", "qid": null, "lat": 31.213775, "lon": 121.495194, "radius_m": 150, "osm": "w197403279", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Maglev Museum", "Maglev Museum", "上海磁浮交通科技馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Shanghai maglev train", "what": "Maglev technology museum at Longyang Road station, Pudong", "qid": "Q769591", "lat": 31.204, "lon": 121.554, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Guilin Park", "桂林公园"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["historic", "nature"], "wikipedia": "en:Guilin Park", "what": "Classical garden park known for osmanthus and bird-keepers, Xuhui District", "qid": "Q11111537", "lat": 31.167094, "lon": 121.413281, "radius_m": 170, "osm": "w202758815", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Rockbund Art Museum", "外滩美术馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["architecture", "museum"], "wikipedia": "en:Rockbund Art Museum", "what": "Contemporary art museum in an Art Deco building behind the Bund, Huangpu District", "qid": "Q16924994", "lat": 31.243175, "lon": 121.48302, "radius_m": 150, "osm": "n3750123105", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Long Museum", "龙美术馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "en:Long Museum", "what": "Private art museum (West Bund and Pudong branches), Xuhui District", "qid": "Q18712414", "lat": 31.21811, "lon": 121.569761, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Shanghai Museum of Glass", "Shanghai Glass Museum", "上海玻璃博物馆"], "kind": "place", "must_see": false, "icon_votes": 2, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "zh:上海玻璃博物馆", "what": "Glass museum in a former glass factory, Baoshan District", "qid": "Q10867978", "lat": 31.345676, "lon": 121.467324, "radius_m": 150, "osm": "n4406330897", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Chenxiang Pavilion", "Chenxiang Ge", "Chenxiangge Nunnery", "沉香阁"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["religious"], "wikipedia": "en:Chenxiang Pavilion", "what": "Buddhist nunnery in the Old City, Huangpu District", "qid": "Q11139200", "lat": 31.229346, "lon": 121.485558, "radius_m": 150, "osm": "w389702081", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Children's Municipal Palace", "Marble Hall", "China Welfare Institute Children's Palace", "中国福利会少年宫"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:中国福利会少年宫", "what": "Children's palace in the Kadoorie Marble Hall mansion, Jing'an District", "qid": null, "lat": 31.223049, "lon": 121.438894, "radius_m": 150, "osm": "w448178917", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Dino Beach", "热带风暴水上乐园"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "zh:热带风暴水上乐园", "what": "Water park in Minhang District", "qid": "Q109365346", "lat": 31.141019, "lon": 121.367879, "radius_m": 236, "osm": "w888883225", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Dongjiadu Cathedral", "Dongjiadu Tianzhutang", "St. Francis Xavier Church", "董家渡天主堂"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["architecture", "religious"], "wikipedia": "en:St. Francis Xavier Church (Shanghai)", "what": "1850s Catholic church near the South Bund, Huangpu District", "qid": "Q3581457", "lat": 31.216787, "lon": 121.500101, "radius_m": 150, "osm": "w206159773", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Duolun Road", "Duolun Lu Culture Street", "Duolun Lu", "多伦路", "多伦路文化名人街"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Duolun Road", "what": "Pedestrian cultural street of former writers' homes, Hongkou District", "qid": "Q5315872", "lat": 31.264416, "lon": 121.477226, "radius_m": 194, "osm": "w24474804", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Community Church", "Guoji Libai Tang", "International Church", "国际礼拜堂"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["architecture", "religious"], "wikipedia": "zh:上海国际礼拜堂", "what": "1925 Protestant church on Hengshan Road, Xuhui District", "qid": "Q10867774", "lat": 31.207955, "lon": 121.443588, "radius_m": 150, "osm": "w205186467", "coord_src": "nominatim", "confirmed": true},
+{"names": ["He Luting Concert Hall", "Heluting Concert Hall", "贺绿汀音乐厅"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": null, "what": "Concert hall of the Shanghai Conservatory of Music, Xuhui District", "qid": null, "lat": 31.215325, "lon": 121.449398, "radius_m": 150, "osm": "n5311531524", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jinjiang Action Park", "Jin Jiang Amusement Park", "锦江乐园"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Jinjiang Action Park", "what": "Amusement park with Ferris wheel, Minhang District", "qid": "Q3179183", "lat": 31.144069, "lon": 121.409515, "radius_m": 731, "osm": "n4559664184", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jing'an Park", "Jing An Gongyuan", "静安公园"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Jing'an Park", "what": "Park opposite Jing'an Temple, Jing'an District", "qid": "Q6202198", "lat": 31.223872, "lon": 121.442233, "radius_m": 157, "osm": "w255628835", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Longhua Temple", "Longhua Si", "龙华寺"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "religious", "cats_ok": ["historic", "religious"], "wikipedia": "en:Longhua Temple", "what": "Buddhist temple and pagoda, Xuhui District", "qid": "Q41912", "lat": 31.176792, "lon": 121.44725, "radius_m": 176, "osm": "w404694432", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Lu Xun Park", "Lu Xun Memorial Park", "Lu Xun Park and Memorial Hall", "鲁迅公园"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["historic", "museum", "nature"], "wikipedia": "en:Lu Xun Park", "what": "Park with Lu Xun's tomb and memorial hall, Hongkou District", "qid": "Q1142220", "lat": 31.27397, "lon": 121.478161, "radius_m": 495, "osm": "r6262915", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Majestic Theatre", "Majestic Theater", "美琪大戏院"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["architecture", "entertainment"], "wikipedia": "zh:美琪大戏院", "what": "1941 Art Deco theatre on Jiangning Road, Jing'an District", "qid": "Q15918631", "lat": 31.231471, "lon": 121.45162, "radius_m": 150, "osm": "w429868562", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Moller Villa", "Moller Mansion", "马勒别墅"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "en:Moller Villa", "what": "Fairytale Scandinavian-style mansion, now a hotel, Jing'an District", "qid": "Q23161", "lat": 31.224972, "lon": 121.451978, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Moore Memorial Church", "Mu'en Church", "沐恩堂", "慕尔堂"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["architecture", "religious"], "wikipedia": "zh:慕尔堂", "what": "1930s Methodist church near People's Square, Huangpu District", "qid": "Q11074115", "lat": 31.235197, "lon": 121.471338, "radius_m": 150, "osm": "w1197586458", "coord_src": "nominatim", "confirmed": true},
+{"names": ["OCAT Contemporary Art Terminal", "OCAT Shanghai"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": null, "what": "Contemporary art space, Shanghai", "qid": null, "lat": 31.243624, "lon": 121.46853, "radius_m": 150, "osm": "n4291890118", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Red Town", "Shanghai Sculpture Space", "红坊", "上海城市雕塑艺术中心"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "museum", "cats_ok": ["museum", "neighborhood"], "wikipedia": "zh:上海城市雕塑艺术中心", "what": "Arts compound in a former steel mill, Changning District", "qid": "Q22100487", "lat": 31.20056, "lon": 121.42019, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Shanghai Centre Theatre", "Shanghai Centre", "上海商城剧院"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Shanghai Centre", "what": "Theatre in the Shanghai Centre on West Nanjing Road, Jing'an District", "qid": "Q7488411", "lat": 31.228611, "lon": 121.446944, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Shanghai Changfeng Ocean World", "Changfeng Ocean World", "长风海洋世界"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "zh:长风公园", "what": "Aquarium in Changfeng Park, Putuo District", "qid": "Q15046355", "lat": 31.226657, "lon": 121.392407, "radius_m": 150, "osm": "w390059309", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Concert Hall", "上海音乐厅"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["architecture", "entertainment"], "wikipedia": "en:Shanghai Concert Hall", "what": "1930 concert hall near People's Square, Huangpu District", "qid": "Q220805", "lat": 31.228931, "lon": 121.473317, "radius_m": 150, "osm": "w133465370", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Grand Stage", "Shanghai Indoor Stadium", "上海大舞台"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Shanghai Indoor Stadium", "what": "Concert arena, Xuhui District", "qid": "Q3272710", "lat": 31.183361, "lon": 121.43355, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Shanghai Grand Theatre", "上海大剧院"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["architecture", "entertainment"], "wikipedia": "en:Shanghai Grand Theatre", "what": "Opera and performing arts theatre on People's Square, Huangpu District", "qid": "Q1325611", "lat": 31.231494, "lon": 121.467311, "radius_m": 150, "osm": "w39763758", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Library", "上海图书馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture"], "wikipedia": "en:Shanghai Library", "what": "Municipal library on Huaihai Middle Road, Xuhui District", "qid": "Q616272", "lat": 31.210012, "lon": 121.439655, "radius_m": 731, "osm": "n5306444960", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Bibliotheca Zi-Ka-Wei", "Shanghai Library Bibliotheca Zi-Ka-Wei", "Bibliotheca Zikawei (Xujiahui Library)", "徐家汇藏书楼"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "en:Bibliotheca Zi-Ka-Wei", "what": "Historic Jesuit library in Xujiahui, Xuhui District", "qid": "Q10296347", "lat": 31.193933, "lon": 121.432948, "radius_m": 150, "osm": "w293862126", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Shanghai Oriental Art Center", "Oriental Art Center", "上海东方艺术中心"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["architecture", "entertainment"], "wikipedia": "en:Oriental Art Center", "what": "Performing arts centre near Century Park, Pudong", "qid": "Q23825", "lat": 31.224877, "lon": 121.536905, "radius_m": 150, "osm": "w43927310", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Soong Ching-ling's Former Residence", "上海宋庆龄故居", "宋庆龄故居"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "museum"], "wikipedia": "zh:上海宋庆龄故居", "what": "House museum of Soong Ching-ling on Huaihai Middle Road, Xuhui District", "qid": "Q4165412", "lat": 31.205769, "lon": 121.434418, "radius_m": 150, "osm": "w490214455", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Xiaotaoyuan Mosque", "Xiao Taoyuan Qingzhensi", "小桃园清真寺"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["religious"], "wikipedia": "en:Xiaotaoyuan Mosque", "what": "Mosque in the Old City, Huangpu District", "qid": "Q631946", "lat": 31.222664, "lon": 121.485055, "radius_m": 150, "osm": "w494394246", "coord_src": "nominatim", "confirmed": true},
+{"names": ["West Bund", "Xuhui Riverside", "Xuhui Binjiang Gonggong Kaifang Kongjian", "Longteng Avenue", "West Bund Climbing Wall", "西岸", "徐汇滨江", "龙腾大道"], "kind": "area", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["museum", "neighborhood", "view"], "wikipedia": "zh:徐汇滨江地区", "what": "Riverside arts and museum district along Longteng Avenue, Xuhui District", "qid": "Q7488430", "lat": 31.170043, "lon": 121.454926, "radius_m": 308, "osm": "w745277174", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Xujiahui Park", "徐家汇公园"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Xujiahui Park", "what": "Urban park in Xujiahui, Xuhui District", "qid": "Q6802124", "lat": 31.200415, "lon": 121.438351, "radius_m": 303, "osm": "w12271429", "coord_src": "nominatim", "confirmed": true},
+{"names": ["St. Ignatius Cathedral", "Xujiahui Cathedral", "Xujiahui Tianzhutang", "徐家汇天主堂"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "religious", "cats_ok": ["architecture", "religious"], "wikipedia": "en:St. Ignatius Cathedral", "what": "Gothic Catholic cathedral in Xujiahui, Xuhui District", "qid": "Q49633", "lat": 31.192984, "lon": 121.431504, "radius_m": 150, "osm": "r22308873", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Yifu Theatre", "Tianchan Theatre", "逸夫舞台"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 0, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": "en:Tianchan Theatre", "what": "Peking opera theatre near People's Square, Huangpu District", "qid": "Q15927227", "lat": 31.23376, "lon": 121.47301, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Zhou Enlai's Former Residence", "Zhou Gongguan", "Former Residence of Zhou Enlai", "周公馆"], "kind": "place", "must_see": false, "icon_votes": 1, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "museum"], "wikipedia": "en:Former Residence of Zhou Enlai (Shanghai)", "what": "Zhou Enlai's 1946 residence museum on Sinan Road, Huangpu District", "qid": "Q10867765", "lat": 31.214186, "lon": 121.468536, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Shanghai Film Park", "Shanghai Film Studio Chedun Base", "上海影视乐园"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment", "historic"], "wikipedia": "zh:上海影视乐园", "what": "Film studio backlot of recreated old Shanghai streets, Chedun, Songjiang District", "qid": "Q11359584", "lat": 31.012045, "lon": 121.308374, "radius_m": 412, "osm": "w257580414", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Guangfulin Relics Park", "Guangfulin Cultural Relics Park", "Guangfulin", "广富林文化遗址公园"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic", "museum"], "wikipedia": "en:Guangfulin", "what": "Archaeological culture park with submerged museum, Songjiang District", "qid": "Q18226437", "lat": 31.063559, "lon": 121.190513, "radius_m": 150, "osm": "n4881024689", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["InterContinental Shanghai Wonderland", "Shimao Wonderland Intercontinental Hotel", "Intercontinental Shanghai Wonderland hotel", "Quarry Hotel", "上海佘山世茂洲际酒店"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 2, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "view"], "wikipedia": "en:InterContinental Shanghai Wonderland", "what": "Hotel built into a flooded quarry pit, Sheshan, Songjiang District", "qid": "Q16928554", "lat": 31.061312, "lon": 121.149796, "radius_m": 150, "osm": "w903364646", "coord_src": "nominatim", "confirmed": true},
+{"names": ["AP Plaza", "A.P. Xinyang Market", "AP Xinyang Fashion and Gift Market", "亚太新阳服饰礼品市场"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Underground knockoff market at Science and Technology Museum station, Pudong", "qid": null, "lat": 31.221869, "lon": 121.538819, "radius_m": 150, "osm": "n14059298677", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Longhua Martyrs Cemetery", "Longhua Martyrs' Cemetery", "龙华烈士陵园"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "museum", "nature"], "wikipedia": "zh:龙华烈士陵园", "what": "Revolutionary memorial cemetery and park, Xuhui District", "qid": "Q41770", "lat": 31.177659, "lon": 121.444266, "radius_m": 383, "osm": "w47011871", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Sihang Warehouse Battle Memorial", "Sihang Warehouse", "四行仓库抗战纪念馆"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["historic", "museum"], "wikipedia": "en:Defense of Sihang Warehouse", "what": "1937 battle memorial museum in a bullet-scarred warehouse on Suzhou Creek, Jing'an District", "qid": "Q1973870", "lat": 31.242177, "lon": 121.466485, "radius_m": 150, "osm": "w73897418", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Lu Hanbin Typewriter Museum", "卢汉斌打字机博物馆"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": null, "what": "Small typewriter collection museum", "qid": null, "lat": 31.216309, "lon": 121.42941, "radius_m": 150, "osm": "n4628253490", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Tobacco Museum", "上海烟草博物馆"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": null, "what": "Tobacco history museum, Yangpu District", "qid": null, "lat": 31.263352, "lon": 121.514205, "radius_m": 150, "osm": "w1004582323", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Public Security Museum", "Shanghai Museum of Public Security", "上海公安博物馆"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "zh:上海公安博物馆", "what": "Police history museum on Ruijin South Road, Xuhui District", "qid": "Q10867747", "lat": 31.200352, "lon": 121.463799, "radius_m": 150, "osm": "n3796474701", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Jackie Chan Museum", "JC Film Gallery", "成龙电影艺术馆"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "zh:成龙电影艺术馆", "what": "Jackie Chan film memorabilia museum, Putuo District", "qid": "Q48915108", "lat": 31.224064, "lon": 121.39366, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Former Residence of Mao Zedong", "Mao Zedong's Former Residence (Shanghai)", "毛泽东旧居"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "museum"], "wikipedia": null, "what": "Shikumen house where Mao lived, Maoming North Road, Jing'an District", "qid": null, "lat": 31.22829, "lon": 121.455942, "radius_m": 150, "osm": "n12074779376", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Minhang Museum", "闵行博物馆"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": "zh:闵行博物馆", "what": "District museum with ethnic musical instruments, Minhang District", "qid": "Q15952046", "lat": 31.162642, "lon": 121.354692, "radius_m": 150, "osm": "w1007532020", "coord_src": "nominatim", "confirmed": true},
+{"names": ["The Museum of Oriental Musical Instruments", "东方乐器博物馆"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "museum", "cats_ok": ["museum"], "wikipedia": null, "what": "Shanghai Conservatory instrument museum in a garden villa, Xuhui District", "qid": null, "lat": 31.205361, "lon": 121.439878, "radius_m": 150, "osm": "n5699277953", "coord_src": "nominatim", "confirmed": false},
+{"names": ["City God Temple (Zhujiajiao)", "Zhujiajiao City God Temple", "朱家角城隍庙"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "religious", "cats_ok": ["religious"], "wikipedia": "zh:朱家角城隍庙", "what": "Town City God temple in Zhujiajiao, Qingpu District", "qid": "Q134613489", "lat": 31.110541, "lon": 121.04925, "radius_m": 150, "osm": "n5388179122", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Kezhi Yuan", "Kezhi Garden", "课植园"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic", "nature"], "wikipedia": null, "what": "Large classical garden in Zhujiajiao, Qingpu District", "qid": null, "lat": 31.115094, "lon": 121.04745, "radius_m": 150, "osm": "w1539751327", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Yuanjin Buddhist Temple", "Yuanjin Temple", "圆津禅院"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "religious", "cats_ok": ["religious"], "wikipedia": "zh:圆津禅院", "what": "Buddhist temple in Zhujiajiao, Qingpu District", "qid": "Q63170470", "lat": 31.112407, "lon": 121.050028, "radius_m": 150, "osm": "n5960712886", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Fangsheng Bridge", "放生桥"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic", "view"], "wikipedia": "en:Fangsheng Bridge", "what": "Five-arch Ming stone bridge in Zhujiajiao, Qingpu District", "qid": "Q11078914", "lat": 31.113576, "lon": 121.051449, "radius_m": 150, "osm": "w35160444", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Hexin Yuan, The Hidden Garden", "Hexin Yuan", "和心园"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["historic", "nature"], "wikipedia": null, "what": "Private antiques garden in Zhujiajiao, Qingpu District", "qid": null, "lat": 31.243488, "lon": 121.584916, "radius_m": 157, "osm": "w10267935", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Greater Shanghai Plan", "Greater Shanghai Plan civic centre", "大上海计划"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture", "historic"], "wikipedia": "en:Greater Shanghai Plan", "what": "Unfinished 1930s civic centre buildings in Jiangwan, Yangpu District", "qid": "Q10933353", "lat": 31.2307, "lon": 121.474, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Changxing Island", "长兴岛"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "zh:长兴岛 (上海)", "what": "Quiet Yangtze estuary island, Chongming District", "qid": "Q287380", "lat": 31.368889, "lon": 121.742222, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Hengsha Island", "Hengsha Island Wetland", "横沙岛"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Hengsha Island", "what": "Low-lying estuary island with wetlands, Chongming District", "qid": "Q1834296", "lat": 31.3375, "lon": 121.837222, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Gongqing Forest Park", "上海共青森林公园"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Gongqing Forest Park", "what": "Large forest park by the Huangpu, Yangpu District", "qid": "Q3274653", "lat": 31.320819, "lon": 121.547988, "radius_m": 943, "osm": "w39176862", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Nine Dragon Pillar", "九龙柱"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "architecture", "cats_ok": ["architecture"], "wikipedia": null, "what": "Dragon-decorated elevated-highway pillar at the Yan'an/North-South interchange, Huangpu District", "qid": null, "lat": 31.226398, "lon": 121.464664, "radius_m": 150, "osm": "n8543246318", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jiading old town", "Jiading", "嘉定"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "neighborhood", "religious"], "wikipedia": "en:Jiadingzhen Subdistrict", "what": "Old town with Confucian temple and pagoda, Jiading District", "qid": "Q6191420", "lat": 31.386227, "lon": 121.246274, "radius_m": 150, "osm": "n6547128322", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Chongming Island", "崇明岛"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["nature"], "wikipedia": "en:Chongming Island", "what": "Large island of forests and wetlands in the Yangtze estuary, Chongming District", "qid": "Q378223", "lat": 31.61833, "lon": 121.55333, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Joy City Mall Ferris wheel", "Joy City Mall", "Shanghai Joy City", "大悦城"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment", "view"], "wikipedia": null, "what": "Mall with rooftop Ferris wheel on Xizang North Road, Jing'an District", "qid": null, "lat": 31.245987, "lon": 121.467506, "radius_m": 150, "osm": "w1157393327", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jinshan City Beach", "上海金山城市沙滩"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["entertainment", "nature"], "wikipedia": "zh:上海金山城市沙滩", "what": "Artificial beach on Hangzhou Bay, Jinshan District", "qid": "Q10868088", "lat": 30.710901, "lon": 121.345595, "radius_m": 1004, "osm": "w562487214", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Huxi Mosque", "Muslim Market (Huxi Mosque)", "沪西清真寺"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "religious", "cats_ok": ["neighborhood", "religious"], "wikipedia": "en:Huxi Mosque", "what": "Mosque with Friday halal street market on Changde Road, Putuo District", "qid": "Q20984149", "lat": 31.244476, "lon": 121.429978, "radius_m": 150, "osm": "w463551404", "coord_src": "nominatim", "confirmed": true},
+{"names": ["1984 Bookstore", "1984 bookstore"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "entertainment", "cats_ok": ["entertainment"], "wikipedia": null, "what": "Bookshop with secret back garden on Hunan Road, Xuhui District", "qid": null, "lat": 31.263124, "lon": 121.43231, "radius_m": 150, "osm": "n13521001353", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Yongfoo Elite", "雍福会"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": null, "what": "Former consulate villa and garden on Yongfu Road, Xuhui District", "qid": null, "lat": 30.977181, "lon": 121.508363, "radius_m": 312, "osm": "w1243362838", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanyin Road", "Shanyin Lu", "Shanyin Road Historical and Cultural Block", "山阴路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:山阴路", "what": "Historic residential lane street of writers' homes, Hongkou District", "qid": "Q15943979", "lat": 31.268163, "lon": 121.480245, "radius_m": 170, "osm": "w24474689", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Liyang Road", "Liyang Lu", "溧阳路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "zh:溧阳路", "what": "Street of 1914 red-brick garden houses, Hongkou District", "qid": "Q15929423", "lat": 31.256851, "lon": 121.484281, "radius_m": 150, "osm": "w39692082", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Twin Hills", "Twin Hills (Shanghai Expo Culture Park)", "Shanghai Expo Culture Park", "双子山"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["nature", "view"], "wikipedia": null, "what": "Man-made hills in Expo Culture Park, Pudong", "qid": null, "lat": 31.179618, "lon": 121.476205, "radius_m": 150, "osm": "n12187755192", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Sheshan", "She Shan", "佘山"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "nature", "cats_ok": ["nature", "religious", "view"], "wikipedia": "en:Sheshan", "what": "Shanghai's natural hills with basilica and observatory, Songjiang District", "qid": "Q7495625", "lat": 31.096218, "lon": 121.187416, "radius_m": 150, "osm": "n4752564918", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Taojia Village", "Taojia Village, Jiading", "陶家村"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": null, "what": "Half-abandoned rural village, Jiading District", "qid": null, "lat": 31.496376, "lon": 121.24533, "radius_m": 2922, "osm": "n10217134121", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Hong Temple", "Hong Miao", "Baoan Situ Temple", "虹庙"], "kind": "place", "must_see": false, "icon_votes": 0, "gem_votes": 1, "area_votes": 0, "cat": "religious", "cats_ok": ["historic", "religious"], "wikipedia": null, "what": "Ming-era Taoist temple behind a Nanjing Road door, Huangpu District", "qid": null, "lat": 31.238238, "lon": 121.476217, "radius_m": 150, "osm": "n11101896468", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jing'an", "Jing'an longtang alleyways", "静安"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 4, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "en:Jing'an, Shanghai", "what": "Central district of longtang lanes and West Nanjing Road", "qid": "Q660789", "lat": 31.229518, "lon": 121.442784, "radius_m": 150, "osm": "n244080865", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["North Maoming Road", "North Maoming Rd", "茂名北路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:茂名北路", "what": "Shikumen-lined street in Jing'an District", "qid": "Q16928542", "lat": 31.229966, "lon": 121.454772, "radius_m": 159, "osm": "w240666069", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Yuyuan Road", "Yuyuan Rd", "Yuyuan Lu", "Yuyuan Road Historical and Cultural Block", "愚园路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 7, "cat": "historic", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "zh:愚园路", "what": "Historic street of villas and lanes, Jing'an and Changning districts", "qid": "Q11073613", "lat": 31.222864, "lon": 121.432089, "radius_m": 564, "osm": "w70662723", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Tianping Road", "Tianping Rd", "天平路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:天平路", "what": "Former French Concession street, Xuhui District", "qid": null, "lat": 31.201348, "lon": 121.433223, "radius_m": 150, "osm": "w1005395408", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Changle Road", "Changle Rd", "Changle Lu", "长乐路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 5, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:长乐路", "what": "Boutique-lined Former French Concession street", "qid": "Q32172573", "lat": 31.222251, "lon": 121.454126, "radius_m": 150, "osm": "w1068144848", "coord_src": "nominatim", "confirmed": false},
+{"names": ["North Xiangyang Road", "North Xiangyang Rd", "Xiangyang Bei Lu / Changle Lu", "襄阳北路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 3, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:襄陽北路", "what": "Former French Concession street with street-food corner at Changle Road", "qid": "Q110105835", "lat": 31.218647, "lon": 121.451683, "radius_m": 150, "osm": "w13866211", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jiujiaochang Road", "Jiujiaochang Rd", "旧校场路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Old City street near Yu Garden, Huangpu District", "qid": null, "lat": 31.228499, "lon": 121.486321, "radius_m": 153, "osm": "w33683251", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jinhua Road"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Street near People's Square, Huangpu District", "qid": null, "lat": 31.13892, "lon": 121.309871, "radius_m": 150, "osm": "n11141583520", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Gaolan Road", "皋兰路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:皋兰路", "what": "Old street beside Sinan Road, Huangpu District", "qid": "Q16928535", "lat": 31.218706, "lon": 121.461145, "radius_m": 150, "osm": "w47226288", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Huashan Road", "华山路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:华山路 (上海)", "what": "Historic villa street, Xuhui and Jing'an districts", "qid": "Q10905720", "lat": 31.198085, "lon": 121.433356, "radius_m": 255, "osm": "w1211493174", "coord_src": "nominatim", "confirmed": false},
+{"names": ["West Wuding Road", "武定西路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:武定西路", "what": "Old residential street, Jing'an District", "qid": "Q112207666", "lat": 31.228359, "lon": 121.430845, "radius_m": 150, "osm": "w47087474", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Anfu Road", "Anfu Lu", "安福路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 4, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:安福路", "what": "Cafe and boutique street in the Former French Concession, Xuhui District", "qid": "Q109343143", "lat": 31.216649, "lon": 121.442273, "radius_m": 161, "osm": "w438516308", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Xinhua Road", "Xinhua Road Historical and Cultural Block", "新华路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 4, "cat": "historic", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "zh:新华路 (上海)", "what": "Villa-lined historic road, Changning District", "qid": "Q11081640", "lat": 31.207306, "lon": 121.414112, "radius_m": 150, "osm": "w493396664", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Upper Ruijin 2nd Road", "Ruijin Er Lu", "瑞金二路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Lane district street in the Former French Concession, Huangpu District", "qid": null, "lat": 31.21872, "lon": 121.459936, "radius_m": 231, "osm": "w1067953247", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Huaihai Fang", "淮海坊"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:淮海坊", "what": "New-style lilong at Lane 927 Huaihai Middle Road, Huangpu District", "qid": "Q15930745", "lat": 31.218243, "lon": 121.456107, "radius_m": 150, "osm": "w475048508", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Lao Yuyang Li", "Old Yuyang Li", "老渔阳里"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:渔阳里", "what": "Shikumen lilong at 100 Nanchang Road, Huangpu District", "qid": null, "lat": 31.294199, "lon": 121.548999, "radius_m": 150, "osm": "w180252134", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Xi Yuyang Li", "New Yuyang Li", "新渔阳里"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:渔阳里", "what": "Shikumen lilong at 567 Huaihai Middle Road, Huangpu District", "qid": null, "lat": 31.347944, "lon": 121.57583, "radius_m": 150, "osm": "w1245999646", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Cite Bourgogne", "Bugao Li", "步高里"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:步高里", "what": "1930 shikumen lane compound on Shaanxi South Road, Huangpu District", "qid": "Q11123748", "lat": 31.209022, "lon": 121.45785, "radius_m": 150, "osm": "w488963050", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Changle Cun", "长乐村"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:长乐村 (上海)", "what": "Lilong lane compound in the Former French Concession", "qid": "Q19853919", "lat": 31.22152, "lon": 121.454, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Jing'an Villa", "Jing'an Bieshu", "静安别墅"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:静安别墅", "what": "Large lilong lane compound off West Nanjing Road, Jing'an District", "qid": "Q15919193", "lat": 31.229821, "lon": 121.45363, "radius_m": 185, "osm": "w475007710", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Fuxing Road", "Fuxing Road W.", "West Fuxing Road", "复兴西路", "复兴路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:复兴西路", "what": "Historic residential road in the Former French Concession, Xuhui District", "qid": "Q10931737", "lat": 31.212725, "lon": 121.434538, "radius_m": 174, "osm": "w1272480709", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jinze Ancient Town", "Jinze", "金泽古镇"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Jinze", "what": "Water town of ancient bridges, Qingpu District", "qid": "Q13694319", "lat": 31.038903, "lon": 120.916705, "radius_m": 150, "osm": "n4192673178", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Young Allen Court", "景林庐"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": null, "what": "Lane compound on Zhapu Road, Hongkou District", "qid": null, "lat": 31.251277, "lon": 121.482867, "radius_m": 150, "osm": "w494547086", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Yongjia New Village", "Yongjia Xincun", "永嘉新村"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:永嘉新村", "what": "1947 lane apartment compound at Lane 580 Yongjia Road, Xuhui District", "qid": "Q15692747", "lat": 31.207916, "lon": 121.445306, "radius_m": 150, "osm": "w490322214", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jixiang Li", "吉祥里"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:吉祥里", "what": "1876 shikumen lane on Henan Middle Road, Huangpu District", "qid": "Q60991130", "lat": 31.241441, "lon": 121.478646, "radius_m": 150, "osm": "w494958239", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Qipu Lu Clothing Market", "Qipu Road", "七浦路服装市场"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:七浦路", "what": "Wholesale clothing market street, Huangpu/Jing'an District", "qid": "Q10864684", "lat": 31.24632, "lon": 121.46972, "radius_m": 159, "osm": "w39959527", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Xing Guang Photography Equipment Center", "星光摄影器材城"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Camera equipment market, Jing'an District", "qid": null, "lat": 31.205186, "lon": 121.469975, "radius_m": 150, "osm": "w1159133087", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Hongqiao Flower Market"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Flower and bird market, Hongqiao area", "qid": null, "lat": 31.18638, "lon": 121.366697, "radius_m": 196, "osm": "w164555481", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jiangyang Seafood Market", "江杨水产市场"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Wholesale seafood market, Baoshan District", "qid": null, "lat": 30.798962, "lon": 120.918252, "radius_m": 150, "osm": "w1381919089", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Tianshan Tea City", "天山茶城"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Tea market building, Changning District", "qid": null, "lat": 31.214783, "lon": 121.40709, "radius_m": 150, "osm": "w443640063", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jialing Market"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Market, Shanghai", "qid": null, "lat": 31.14442, "lon": 121.428843, "radius_m": 150, "osm": "w377358424", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Sijing Night Market", "泗泾夜市"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Night market in Sijing, Songjiang District", "qid": null, "lat": 31.040849, "lon": 121.432525, "radius_m": 294, "osm": "w294518211", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Zhoupu Night Market", "周浦夜市"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Night market in Zhoupu, Pudong", "qid": null, "lat": 31.742046, "lon": 120.91855, "radius_m": 292, "osm": "w499573272", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Changqiao Market"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Wet market in Changqiao, Xuhui District", "qid": null, "lat": 31.14442, "lon": 121.428843, "radius_m": 150, "osm": "w377358424", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Nanchang Road", "Nanchang Lu", "南昌路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:南昌路 (上海)", "what": "Former French Concession street, Huangpu District", "qid": "Q10908092", "lat": 31.219414, "lon": 121.459511, "radius_m": 746, "osm": "w40140141", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Wulumuqi Road", "Wulumuqi Lu", "Wulumuqi Middle Road", "乌鲁木齐中路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:乌鲁木齐中路", "what": "Former French Concession street, Xuhui and Jing'an districts", "qid": "Q10878245", "lat": 31.213936, "lon": 121.441608, "radius_m": 264, "osm": "w47451506", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Zhongshan Park", "中山公园"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "nature", "cats_ok": ["nature", "neighborhood"], "wikipedia": "en:Zhongshan Park (Shanghai)", "what": "Historic park and surrounding neighbourhood, Changning District", "qid": "Q841670", "lat": 31.223319, "lon": 121.415624, "radius_m": 422, "osm": "w45220427", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Julu Road", "巨鹿路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:巨鹿路", "what": "Boutique and bar street, Jing'an District", "qid": "Q11058035", "lat": 31.224928, "lon": 121.457169, "radius_m": 750, "osm": "w13909444", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Fumin Road", "富民路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:富民路", "what": "Boutique street, Jing'an District", "qid": "Q109410734", "lat": 31.220523, "lon": 121.446863, "radius_m": 157, "osm": "w424580476", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Columbia Circle", "Shangsheng Xinsuo", "上生·新所"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "architecture", "cats_ok": ["architecture", "historic", "neighborhood"], "wikipedia": "zh:美国乡村总会", "what": "Restored historic compound around the former Columbia Country Club, Changning District", "qid": "Q16199916", "lat": 31.210158, "lon": 121.423506, "radius_m": 227, "osm": "w765939973", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Yongyuan Road"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Fashion street as named by source, Changning District", "qid": null, "lat": 31.222236, "lon": 121.434913, "radius_m": 295, "osm": "w45173848", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Dingxi Road", "Dingxi Lu", "定西路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 2, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:定西路", "what": "Food street, Changning District", "qid": "Q135852708", "lat": 31.220931, "lon": 121.416952, "radius_m": 150, "osm": "w986834721", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shaoxing Road", "绍兴路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:绍兴路 (上海)", "what": "Quiet historic street in the Former French Concession, Huangpu District", "qid": "Q16928547", "lat": 31.211254, "lon": 121.459431, "radius_m": 234, "osm": "w72233381", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Dongping Road", "东平路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:东平路 (上海)", "what": "Historic villa street, Xuhui District", "qid": "Q10870237", "lat": 31.43454, "lon": 120.906392, "radius_m": 658, "osm": "w97248482", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Tian'ai Road", "Tian'ai Lu", "甜爱路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:甜爱路", "what": "Lovers' road with love-poem walls, Hongkou District", "qid": "Q15920604", "lat": 31.268328, "lon": 121.479176, "radius_m": 193, "osm": "w24474664", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Wuyuan Road", "五原路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:五原路 (上海)", "what": "Quiet walking street, Xuhui District", "qid": "Q10881566", "lat": 31.214278, "lon": 121.440516, "radius_m": 404, "osm": "w15478839", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Hengshan Road", "衡山路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Hengshan Road", "what": "Plane-tree lined street of villas and bars, Xuhui District", "qid": "Q3360263", "lat": 31.206453, "lon": 121.441941, "radius_m": 731, "osm": "n471014085", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Anting Road", "安亭路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:安亭路", "what": "Villa street in the Former French Concession, Xuhui District", "qid": "Q130753870", "lat": 31.204691, "lon": 121.443251, "radius_m": 150, "osm": "w10045779", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Hunan Road", "湖南路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:湖南路 (上海)", "what": "Street of European-style houses, Xuhui and Changning districts", "qid": "Q16928536", "lat": 31.210322, "lon": 121.436902, "radius_m": 150, "osm": "w144504787", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Tongren Road", "Tongren Lu", "铜仁路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:铜仁路", "what": "Street in Jing'an District", "qid": "Q9643165", "lat": 31.225884, "lon": 121.446335, "radius_m": 153, "osm": "w255636962", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jiangning Road", "Jiangning Lu", "江宁路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:江宁路 (上海)", "what": "Street in Jing'an District", "qid": "Q11134218", "lat": 31.246108, "lon": 121.439864, "radius_m": 731, "osm": "n5306477814", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Jiao Tong University Area"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Shanghai Jiao Tong University", "what": "Neighbourhood around the historic Xuhui campus, Xuhui District", "qid": "Q525169", "lat": 31.20083, "lon": 121.42972, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Xingfu Li", "Xingfu Li (Panyu Lu)", "幸福里"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": null, "what": "Lane complex on Panyu Road, Changning District", "qid": null, "lat": 31.240452, "lon": 121.684073, "radius_m": 150, "osm": "w1211631424", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Wujiaochang", "五角场"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "en:Wujiaochang", "what": "Commercial hub neighbourhood, Yangpu District", "qid": "Q10882164", "lat": 31.29974, "lon": 121.510069, "radius_m": 731, "osm": "n5306444971", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Daxue Road", "Daxue (College) Road", "大学路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "en:Daxue Road", "what": "Cafe street near Fudan University, Yangpu District", "qid": "Q9889675", "lat": 31.306375, "lon": 121.506118, "radius_m": 150, "osm": "w1355163990", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Gubei", "古北"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "en:Gubei, Shanghai", "what": "Expat residential neighbourhood, Changning District", "qid": "Q5614440", "lat": 31.188889, "lon": 121.409389, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Laowai Street", "Laowai (Foreigner) Street", "老外街"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "entertainment", "cats_ok": ["entertainment", "neighborhood"], "wikipedia": null, "what": "Bar street on Hongmei Road, Minhang District", "qid": null, "lat": 31.193171, "lon": 121.382918, "radius_m": 226, "osm": "w52057267", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Yongkang Road", "永康路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:永康路", "what": "Bar and cafe street in the Former French Concession, Xuhui District", "qid": null, "lat": 31.211951, "lon": 121.451361, "radius_m": 183, "osm": "w760475718", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Longhua", "龙华"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "neighborhood", "cats_ok": ["neighborhood"], "wikipedia": "zh:龙华街道 (上海市)", "what": "Neighbourhood around Longhua Temple, Xuhui District", "qid": "Q11180918", "lat": 31.170642, "lon": 121.446041, "radius_m": 150, "osm": "n9270832282", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Chuansha Zhongshi Street", "Chuansha Zhongshi Street Historical and Cultural Block", "川沙中市街"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:川沙新镇", "what": "Old street in Chuansha, Pudong", "qid": "Q11055386", "lat": 31.195219, "lon": 121.692617, "radius_m": 150, "osm": "n3063037199", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Gaoqiao Old Town", "Gaoqiao Historical and Cultural Block", "高桥"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Gaoqiao, Shanghai", "what": "Old town, Pudong", "qid": "Q3372973", "lat": 31.343751, "lon": 121.57122, "radius_m": 150, "osm": "n3063053516", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Zhangyan Old Town", "Zhangyan Historical and Cultural Block", "张堰"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:张堰镇", "what": "Old town, Jinshan District", "qid": "Q11066726", "lat": 30.803862, "lon": 121.293652, "radius_m": 150, "osm": "n3459328517", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Luodian Old Town", "Luodian Historical and Cultural Block", "罗店"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Luodian, Shanghai", "what": "Old town, Baoshan District", "qid": "Q6704564", "lat": 31.39689, "lon": 121.351174, "radius_m": 150, "osm": "n2684932953", "coord_src": "osm-wikidata", "confirmed": true, "note": "wikidata coordinate is 2.4 km away"},
+{"names": ["Loutang Old Town", "Loutang Historical and Cultural Block", "娄塘"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:娄塘镇", "what": "Old town, Jiading District", "qid": "Q18652475", "lat": 31.419901, "lon": 121.201589, "radius_m": 150, "osm": "n13801662735", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Liantang Old Town", "Liantang Historical and Cultural Block", "练塘"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:练塘镇", "what": "Old water town, Qingpu District", "qid": "Q13694174", "lat": 31.002029, "lon": 121.047925, "radius_m": 150, "osm": "n4192673177", "coord_src": "osm-wikidata", "confirmed": true, "note": "wikidata coordinate is 1.3 km away"},
+{"names": ["Fengcheng Laochengxiang", "Fengcheng Laochengxiang Historical and Cultural Block", "奉城老城厢"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:奉城镇", "what": "Old walled town, Fengxian District", "qid": "Q10942288", "lat": 30.915536, "lon": 121.642084, "radius_m": 150, "osm": "n3041297216", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Xinchang Ancient Town", "Xinchang Historical and Cultural Block", "新场"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:新场镇 (上海市)", "what": "Old water town, Pudong", "qid": "Q6792415", "lat": 31.02817, "lon": 121.649186, "radius_m": 150, "osm": "n3063075187", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Fengjing Ancient Town", "Fengjing Historical and Cultural Block", "枫泾"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "en:Fengjing", "what": "Water town, Jinshan District", "qid": "Q5443436", "lat": 30.890829, "lon": 121.010131, "radius_m": 150, "osm": "n855287550", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Hongqiao Road", "Hongqiao Road Historical and Cultural Block", "虹桥路"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["architecture", "historic"], "wikipedia": "zh:虹桥路", "what": "Historic villa district along Hongqiao Road, Changning District", "qid": "Q15928549", "lat": 31.198577, "lon": 121.417504, "radius_m": 731, "osm": "n5306444958", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jiangwan", "Jiangwan Historical and Cultural Block", "江湾"], "kind": "area", "must_see": false, "icon_votes": 0, "gem_votes": 0, "area_votes": 1, "cat": "historic", "cats_ok": ["historic", "neighborhood"], "wikipedia": "zh:江湾镇街道", "what": "Historic district in Hongkou/Yangpu", "qid": "Q11134748", "lat": 31.306391, "lon": 121.4687, "radius_m": 150, "osm": "n9270762179", "coord_src": "osm-wikidata", "confirmed": true},
+{"names": ["Jinjiang Action Park", "锦江乐园"], "kind": "closed", "status": "closed", "year": "2025", "wikipedia": "en:Shanghai Jinjiang Action Park", "evidence": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250121/f51cb97b4d594cac9b18c2a3c557e25d.html", "qid": null, "lat": 31.144069, "lon": 121.409515, "radius_m": 731, "osm": "n4559664184", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Jinjiang Park Ferris Wheel", "锦江乐园摩天轮"], "kind": "closed", "status": "demolished", "year": "2025", "wikipedia": null, "evidence": "https://www.thepaper.cn/newsDetail_forward_30952686", "qid": null, "coord_src": null, "confirmed": false},
+{"names": ["Xiangyang Market", "襄阳市场"], "kind": "closed", "status": "demolished", "year": "2006", "wikipedia": "en:Xiangyang Market", "evidence": "https://en.wikipedia.org/wiki/Xiangyang_Market", "qid": "Q10517325", "coord_src": null, "confirmed": false},
+{"names": ["Dongtai Road Antique Market", "东台路古玩市场"], "kind": "closed", "status": "demolished", "year": "2015", "wikipedia": null, "evidence": "https://archive.shine.cn/feature/Famed-antique-market-welcomes-last-visitors-as-destruction-looms/shdaily.shtml", "qid": null, "coord_src": null, "confirmed": false},
+{"names": ["Wenmiao", "文庙旧书市场"], "kind": "closed", "status": "relocated", "year": "2021", "wikipedia": null, "evidence": "https://www.yicai.com/news/103021371.html", "qid": null, "lat": 31.219932, "lon": 121.484491, "radius_m": 268, "osm": "w50322906", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Caojiadu Flower Market", "曹家渡花鸟市场"], "kind": "closed", "status": "closed", "year": "2017", "wikipedia": null, "evidence": "https://archive.shine.cn/metro/society/Downtown-flower-market-to-lose-its-bloom/shdaily.shtml", "qid": null, "lat": 31.232392, "lon": 121.421597, "radius_m": 150, "osm": "w1463450510", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Lanling Flower and Bird Market", "岚灵花鸟市场"], "kind": "closed", "status": "closed", "year": "2026", "wikipedia": null, "evidence": "https://www.huxiu.com/article/4853091.html", "qid": null, "lat": 31.270008, "lon": 121.416749, "radius_m": 162, "osm": "w940772994", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Tongchuan Road Aquatic Products", "铜川路水产市场"], "kind": "closed", "status": "closed", "year": "2016", "wikipedia": null, "evidence": "https://www.thepaper.cn/newsDetail_forward_1552564", "qid": null, "coord_src": null, "confirmed": false},
+{"names": ["Shouning Road Crayfish Street", "寿宁路小龙虾一条街"], "kind": "closed", "status": "closed", "year": "2018", "wikipedia": null, "evidence": "https://www.cna.com.tw/news/acn/201805280234.aspx", "qid": null, "coord_src": null, "confirmed": false},
+{"names": ["Pacific Department Store Xujiahui", "太平洋百货徐汇店"], "kind": "closed", "status": "closed", "year": "2023", "wikipedia": null, "evidence": "https://thestar.com.my/business/business-news/2023/08/25/iconic-shopping-mall-to-close-after-3-decades", "qid": null, "coord_src": null, "confirmed": false},
+{"names": ["Shanghai Meilongzhen Isetan", "上海梅龙镇伊势丹"], "kind": "closed", "status": "closed", "year": "2024", "wikipedia": null, "evidence": "https://jingdaily.com/intels/2024-07/02/isetan-closes-shanghai-store-after-27-years", "qid": null, "lat": 31.113977, "lon": 121.408498, "radius_m": 197, "osm": "w1414837119", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Six Hundred Department Store", "上海六百"], "kind": "closed", "status": "closed", "year": "2024", "wikipedia": null, "evidence": "https://jingdaily.com/intels/2024-02/23/shanghai-department-store-to-be-redeveloped", "qid": null, "lat": 31.196659, "lon": 121.435023, "radius_m": 150, "osm": "w293862181", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Center of Photography", "上海摄影艺术中心"], "kind": "closed", "status": "closed", "year": "2023", "wikipedia": null, "evidence": "https://www.jiemian.com/article/10071731.html", "qid": null, "lat": 31.169882, "lon": 121.458391, "radius_m": 150, "osm": "w488984509", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Yuz Museum Shanghai", "余德耀美术馆"], "kind": "closed", "status": "relocated", "year": "2023", "wikipedia": "en:Yuz Museum Shanghai", "evidence": "https://www.chinadaily.com.cn/a/202305/29/WS64741c77a310b6054fad5986_3.html", "qid": "Q61965427", "lat": 31.1914, "lon": 121.273079, "radius_m": 150, "osm": "w1447170303", "coord_src": "nominatim", "confirmed": true},
+{"names": ["OCAT Shanghai", "OCAT上海馆"], "kind": "closed", "status": "closed", "year": "2022", "wikipedia": null, "evidence": "https://www.theartnewspaper.com/2025/11/06/china-private-museums-post-boom-era", "qid": null, "lat": 31.243624, "lon": 121.46853, "radius_m": 150, "osm": "n4291890118", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Himalayas Museum", "上海喜玛拉雅美术馆"], "kind": "closed", "status": "closed", "year": "2025", "wikipedia": "en:Shanghai Himalayas Museum", "evidence": "https://artreview.com/a-eulogy-to-chinas-art-museums-opinion-lai-fei/", "qid": "Q27966753", "lat": 31.21097, "lon": 121.557699, "radius_m": 150, "osm": "n5875468833", "coord_src": "nominatim", "confirmed": true},
+{"names": ["Red Town creative park", "红坊"], "kind": "closed", "status": "closed", "year": "2017", "wikipedia": null, "evidence": "https://archive.shine.cn/metro/society/End-of-an-era-for-a-creative-park/shdaily.shtml", "qid": null, "lat": 31.30752, "lon": 121.523082, "radius_m": 491, "osm": "w312189210", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Minsheng Art Museum", "上海民生现代美术馆"], "kind": "closed", "status": "relocated", "year": "2017", "wikipedia": "en:Minsheng Art Museum", "evidence": "https://archive.shine.cn/metro/society/End-of-an-era-for-a-creative-park/shdaily.shtml", "qid": null, "coord_src": null, "confirmed": false},
+{"names": ["Qiao Space", "乔空间"], "kind": "closed", "status": "demolished", "year": "2024", "wikipedia": null, "evidence": "https://artasiapacific.com/issue/140-main-news-art-spaces-evicted-from-shanghai-s-west-bund", "qid": null, "lat": 31.804043, "lon": 120.990518, "radius_m": 150, "osm": "w776373340", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Pond Society", "池社"], "kind": "closed", "status": "closed", "year": "2024", "wikipedia": null, "evidence": "https://news.artnet.com/market/west-bund-art-district-redevelopment-2504664", "qid": null, "lat": 30.798163, "lon": 120.851831, "radius_m": 2931, "osm": "n11876712622", "coord_src": "nominatim", "confirmed": false},
+{"names": ["ShanghArt Gallery West Bund", "香格纳画廊西岸"], "kind": "closed", "status": "relocated", "year": "2024", "wikipedia": null, "evidence": "https://artasiapacific.com/issue/140-main-news-art-spaces-evicted-from-shanghai-s-west-bund", "qid": null, "coord_src": null, "confirmed": false},
+{"names": ["Don Gallery", "东画廊"], "kind": "closed", "status": "closed", "year": "2024", "wikipedia": null, "evidence": "https://artasiapacific.com/issue/140-main-news-art-spaces-evicted-from-shanghai-s-west-bund", "qid": null, "lat": 31.321396, "lon": 121.40481, "radius_m": 271, "osm": "w1347029650", "coord_src": "nominatim", "confirmed": false},
+{"names": ["Shanghai Art Museum", "上海美术馆"], "kind": "closed", "status": "relocated", "year": "2012", "wikipedia": "en:China Art Museum, Shanghai", "evidence": "https://en.wikipedia.org/wiki/China_Art_Museum,_Shanghai", "qid": "Q5099572", "lat": 31.186389, "lon": 121.49, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Shanghai Natural History Museum", "上海自然博物馆(延安东路老馆)"], "kind": "closed", "status": "relocated", "year": "2015", "wikipedia": "en:Shanghai Natural History Museum", "evidence": "https://en.wikipedia.org/wiki/Shanghai_Natural_History_Museum", "qid": "Q1312291", "lat": 31.23354, "lon": 121.48278, "radius_m": 150, "osm": null, "coord_src": "wikidata", "confirmed": false},
+{"names": ["Hudec Memorial House", "邬达克纪念馆"], "kind": "closed", "status": "closed", "year": "2024", "wikipedia": null, "evidence": "https://www.yicai.com/news/101988099.html", "qid": null, "lat": 31.209925, "lon": 121.425426, "radius_m": 150, "osm": "w494633921", "coord_src": "nominatim", "confirmed": false},
+{"names": ["American Dream Park", "美国梦幻乐园"], "kind": "closed", "status": "demolished", "year": "2017", "wikipedia": null, "evidence": "https://www.36kr.com/p/2407060892230406", "qid": null, "coord_src": null, "confirmed": false}
 ]
