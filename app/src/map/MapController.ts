@@ -15,9 +15,9 @@ import { CATEGORIES } from "../domain.ts";
 import { GLYPHS } from "../glyphs.ts";
 import * as S from "../state.ts";
 import { dark } from "../theme.ts";
+import { basemapStyle, tuneBasemap } from "./basemap.ts";
 import { drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
 
-const basemapStyle = (dark: boolean) => `https://tiles.openfreemap.org/styles/${dark ? "dark" : "positron"}`;
 
 const TAP_BOX = 44;
 const CITY_ZOOM = 11.5;
@@ -82,6 +82,7 @@ export class MapController {
 
   private onStyleLoad = (): void => {
     this.muteBasemapPois();
+    tuneBasemap(this.map, dark.peek());
     const sel = S.route.peek().placeId;
     if (!this.map.getSource(SOURCE)) this.map.addSource(SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
     const specs = layerSpecs(S.filters.peek(), sel, dark.peek());
