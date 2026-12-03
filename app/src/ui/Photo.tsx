@@ -1,7 +1,8 @@
+import type { ComponentChildren } from "preact";
 import { useEffect, useRef, useState } from "preact/hooks";
 import { CATEGORIES, type Place } from "../domain.ts";
 import { commonsPage, photoSrcset, photoUrl } from "../places.ts";
-import { PlaceDisc } from "./icons.tsx";
+import { Icon, PlaceDisc } from "./icons.tsx";
 
 type Status = "loading" | "loaded" | "failed";
 export type PhotoCredit = { readonly text: string; readonly href: string };
@@ -11,9 +12,18 @@ export type PhotoCredit = { readonly text: string; readonly href: string };
 export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | null }) {
   const [status, setStatus] = useState<Status>(place.img ? "loading" : "failed");
   const [small, setSmall] = useState(false);
+  const [viewing, setViewing] = useState(false);
   const color = CATEGORIES[place.cat].color;
+  const caption = place.img && (
+    <a href={credit?.href ?? commonsPage(place.img)} target="_blank" rel="noopener">
+      <span>{credit?.text ?? "Photo · Wikimedia Commons"}</span>
+    </a>
+  );
   return (
     <figure class={`photo is-${status}`} style={{ "--tint": color }}>
+      {place.img && status === "loaded" && !small && (
+        <button type="button" class="photo-open" aria-label={`View the photo of ${place.name} full screen`} onClick={() => setViewing(true)} />
+      )}
       {place.img && status !== "failed" && (
         <img
           key={small ? "small" : "full"}
@@ -33,14 +43,37 @@ export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | 
           <PlaceDisc place={place} size={56} />
         </div>
       )}
-      {place.img && status === "loaded" && (
-        <figcaption>
-          <a href={credit?.href ?? commonsPage(place.img)} target="_blank" rel="noopener">
-            <span>{credit?.text ?? "Photo · Wikimedia Commons"}</span>
-          </a>
-        </figcaption>
-      )}
+      {place.img && status === "loaded" && <figcaption>{caption}</figcaption>}
+      {viewing && place.img && <PhotoViewer file={place.img} name={place.name} caption={caption} onClose={() => setViewing(false)} />}
     </figure>
+  );
+}
+
+/** The photo at screen size on black, in a modal dialog: a tap anywhere, the button or Escape closes it. */
+function PhotoViewer({ file, name, caption, onClose }: { file: string; name: string; caption: ComponentChildren; onClose: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const d = ref.current!;
+    const opener = document.activeElement as HTMLElement | null;
+    d.showModal();
+    return () => opener?.focus({ preventScroll: true });
+  }, []);
+  return (
+    <dialog
+      ref={ref}
+      class="photo-viewer"
+      aria-label={`Photo of ${name}`}
+      onClose={onClose}
+      // The app closes the place on Escape; here Escape only closes the photo.
+      onKeyDown={(e) => e.key === "Escape" && e.stopPropagation()}
+      onClick={(e) => !(e.target as Element).closest("a") && ref.current?.close()}
+    >
+      <img src={photoUrl(file, 960)} srcset={photoSrcset(file)} sizes="100vw" alt={name} crossOrigin="anonymous" decoding="async" />
+      <button type="button" class="photo-viewer-close" aria-label="Close photo">
+        <Icon name="close" size={20} />
+      </button>
+      <p class="photo-viewer-credit">{caption}</p>
+    </dialog>
   );
 }
 
