@@ -42,8 +42,10 @@ jobs:
       - run: npm ci
       - name: Typecheck and build
         run: npm run build
+      - name: Search score and filter agreement
+        run: npm run check
       - run: npx playwright install --with-deps chromium
-      - name: Phone smoke test
+      - name: Phone tests
         run: npx playwright test
       - uses: actions/upload-artifact@v4
         if: failure()
