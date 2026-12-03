@@ -31,8 +31,19 @@ export type Place = {
   rank: number;
   score: number;
   why: string | null;
+  whySrc?: { name: string; url: string };
   wiki: string | null;
   img: string | null;
+  photo?: { by: string | null; license: string; url: string; w: number; h: number };
+  hours?: string;
+  fee?: string;
+  web?: string;
+  station?: { name: string; local: string | null; lines: string[]; walk: number };
+  heritage?: string;
+  since?: string;
+  best?: string;
+  visit?: string;
+  tip?: string;
 };
 
 export type City = {

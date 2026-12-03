@@ -3,7 +3,7 @@ from pathlib import Path
 
 CACHE = Path(__file__).parent / ".cache"
 UA = "city-attractions-pipeline/0.1 (https://github.com/achrysaetos/city-attractions)"
-MIN_INTERVAL = {"wikimedia.org": 0.04}
+MIN_INTERVAL = {"wikimedia.org": 0.34}
 DEFAULT_INTERVAL = 0.35
 _last = {}
 _lock = threading.Lock()

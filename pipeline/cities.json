@@ -13,6 +13,7 @@
     "bbox": [30.68, 120.85, 31.88, 122.00],
     "center": [121.47, 31.23],
     "local_lang": "zh",
-    "wikivoyage_prefix": "Shanghai"
+    "wikivoyage_prefix": "Shanghai",
+    "station_lines": true
   }
 }
