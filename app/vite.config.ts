@@ -15,7 +15,7 @@ function preloadMap(): Plugin {
       order: "post",
       handler(_html, ctx) {
         const chunks = Object.values(ctx.bundle ?? {}).filter((c) => c.type === "chunk" && /^(maplibre|MapController)$/.test(c.name));
-        return chunks.map((c) => ({ tag: "link", attrs: { rel: "modulepreload", href: `/${c.fileName}` }, injectTo: "head" as const }));
+        return chunks.map((c) => ({ tag: "link", attrs: { rel: "modulepreload", href: `/${c.fileName}`, fetchpriority: "low" }, injectTo: "head" as const }));
       },
     },
   };
