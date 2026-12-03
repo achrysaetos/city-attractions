@@ -94,7 +94,7 @@ test("a shared list link opens the list, and Save all adds it to this phone's li
 });
 
 test("late in the day, the plan says which stops will be shut and plans tomorrow instead", async ({ page }) => {
-  const pick = places.filter((p) => p.hours === "Tue–Sun 9:00–17:00").slice(0, 3);
+  const pick = places.filter((p) => /^(Tue–Sun )?9:00–17:00(, closed Mon)?$/.test(p.hours ?? "")).slice(0, 3);
   expect(pick).toHaveLength(3);
   await page.clock.setFixedTime(new Date("2026-12-08T16:40:00+09:00"));
   await page.addInitScript((ids) => localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick.map((p) => p.id));
