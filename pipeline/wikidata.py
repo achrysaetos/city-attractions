@@ -136,3 +136,10 @@ def streets_in(city_qid, lang):
     data = fetch_json(SPARQL, {"query": q, "format": "json"})
     return {b["item"]["value"].rsplit("/", 1)[1]: b["label"]["value"].split(" (")[0]
             for b in data["results"]["bindings"]}
+
+
+def search_items(name, lang="en", limit=5):
+    """QIDs whose label or alias matches name, best first (wbsearchentities)."""
+    data = fetch_json(API, {"action": "wbsearchentities", "search": name, "language": lang, "uselang": lang,
+                            "type": "item", "limit": limit, "format": "json"}) or {}
+    return [(r["id"], r.get("match", {}).get("text", "")) for r in data.get("search", [])]

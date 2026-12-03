@@ -26,13 +26,13 @@ OSM_RULES = [
 ]
 
 CLASS_KEYWORDS = [
-    (r"temple|shrine|church|cathedral|mosque|pagoda|synagogue|monastery|religious|worship|jinja|inari|hachiman|tenmang", "religious"),
+    (r"temple|shrine|church|cathedral|mosque|pagoda|synagogue|monastery|religious|worship|jinja|inari|hachiman|tenmang|tatchū|nunnery|kaisan-dō", "religious"),
     (r"museum|gallery|exhibition|memorial hall", "museum"),
-    (r"park|garden|nature|forest|mountain|waterfall|valley|gorge|wetland|botanical|lake|beach", "nature"),
+    (r"park|garden|nature|forest|mountain|waterfall|valley|gorge|wetland|botanical|lake|beach|remarkable tree|giant tree|chinju no mori|green space", "nature"),
     (r"observation|tower|viewpoint|observatory deck", "view"),
-    (r"castle|ruin|tomb|grave|cemetery|mausoleum|monument|memorial|archaeolog|historic|heritage|former residence|kofun|gate|fort", "historic"),
-    (r"skyscraper|bridge|building|architecture|pavilion|house|villa|mansion|residence|structure|library", "architecture"),
-    (r"street|thoroughfare|market|neighbo|district|quarter|old town|water town|shopping|alley|lane|square|plaza", "neighborhood"),
+    (r"castle|ruin|tomb|grave|cemetery|mausoleum|monument|memorial|archaeolog|historic|heritage|former residence|kofun|gate|fort|shukuba|ghetto|kominka|shell midden|statue|sculpture", "historic"),
+    (r"skyscraper|bridge|building|architecture|pavilion|house|villa|mansion|residence|structure|library|aqueduct", "architecture"),
+    (r"street|thoroughfare|market|neighbo|district|quarter|old town|water town|shopping|alley|lane|square|plaza|concession|kagai|monzenmachi|prosperous area", "neighborhood"),
     (r"zoo|aquarium|amusement|theme park|theatre|theater|stadium|arena|concert|onsen|bath|circus|opera", "entertainment"),
 ]
 

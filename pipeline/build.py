@@ -6,7 +6,7 @@ import cities
 from area import city_area
 from osm import fetch_osm, locate_streets
 from pageviews import views_for
-from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, streets_in
+from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, search_items, streets_in
 from wikivoyage import district_titles, fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
@@ -70,6 +70,8 @@ def gather(city):
     for v in voyage:
         if not v["wikidata"] and v["wikipedia"] in by_title:
             v["wikidata"] = by_title[v["wikipedia"]]
+    in_city = city_area(city)
+    identify_unplaced(voyage, in_city)
 
     labels = class_labels([c for cs in box.values() for c in cs])
     box_ok = {q for q, cs in box.items()
@@ -135,10 +137,10 @@ def gather(city):
         for l, v in e["labels"].items():
             p.names.setdefault(f"wd:{l}", v)
 
-    in_city = city_area(city)
     for p in list(by_qid.values()) + loose:
         p.coords = {k: c for k, c in p.coords.items() if in_city(c)}
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
+    attach_by_name([p for p in loose if p.voyage and not p.coord()], places)
     prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
     corpus = norm(" ".join(prose))
     districts = {norm(t.rsplit("/", 1)[-1]) for t in district_titles(city["wikivoyage_prefix"])[1:]}
@@ -146,6 +148,28 @@ def gather(city):
         p.mentioned = any(k in corpus for k in mention_keys(p, districts))
         p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
     return places, entities
+
+
+def identify_unplaced(voyage, in_city):
+    """A guide listing with no Wikidata link and no coordinates is otherwise lost ("Bund Sightseeing Tunnel").
+    Take the Wikidata item whose label or alias is exactly the listing's name and which stands in the city."""
+    unplaced = [v for v in voyage if not v["wikidata"] and v["lat"] is None]
+    hits = {id(v): [q for q, text in search_items(v["name"].replace('"', "")) if norm(text) == norm(v["name"])]
+            for v in unplaced}
+    entities = fetch_entities([q for qs in hits.values() for q in qs], ["en"])
+    for v in unplaced:
+        inside = [q for q in hits[id(v)] if q in entities and entities[q]["coord"] and in_city(entities[q]["coord"])]
+        if len(inside) == 1:
+            v["wikidata"] = inside[0]
+
+
+def attach_by_name(unplaced, places):
+    """A listing still without a place joins the one candidate with its exact name ("Yoyogi Park")."""
+    for u in unplaced:
+        same = [p for p in places if full_names(u) & full_names(p)]
+        if len(same) == 1 and (same[0].voyage is None or same[0].voyage["kind"] != "see"):
+            same[0].voyage = u.voyage
+            same[0].names.setdefault("voyage", u.voyage["name"])
 
 
 PRACTICAL = re.compile(r"\|\s*(address|directions|phone|tollfree|fax|email|url|hours|price|lat|long|checkin|checkout|lastedit|image|wikidata|wikipedia)\s*=[^|}]*")
