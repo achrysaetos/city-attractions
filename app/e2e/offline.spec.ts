@@ -31,3 +31,16 @@ test("with the worker running, a direct link to a file opens the file, not the a
   const res = await page.goto("/manifest.webmanifest");
   expect(await res!.text()).toContain('"short_name"');
 });
+
+test("on a connection that hangs, a returning visit still opens the map from its saved style", async ({ page, context }) => {
+  await page.goto("/#/tokyo");
+  await expect.poll(() => page.evaluate(async () => !!navigator.serviceWorker.controller && (await caches.has("map"))), { timeout: 45_000 }).toBe(true);
+  await page.waitForTimeout(1000);
+  await context.route("https://tiles.openfreemap.org/styles/**", () => new Promise(() => {}));
+  const t0 = Date.now();
+  await page.reload();
+  await expect
+    .poll(() => page.evaluate(() => window.__wander.map?.queryRenderedFeatures({ layers: ["place-pins-must"] }).length ?? 0), { message: "pins draw despite a hung style request", timeout: 20_000 })
+    .toBeGreaterThan(0);
+  expect(Date.now() - t0, "well before the browser gives up on the request").toBeLessThan(12_000);
+});

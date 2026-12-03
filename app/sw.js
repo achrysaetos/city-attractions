@@ -90,17 +90,18 @@ async function cacheFirst(name, req) {
   return res;
 }
 
-async function networkFirst(name, req) {
+/** Fresh from the network, but a saved copy wins after `patience` ms, so a weak hotel or train
+ *  connection never holds the whole map on a style request. The late response still refreshes the cache. */
+async function networkFirst(name, req, patience = 2500) {
   const cache = await caches.open(name);
-  try {
-    const res = await fetch(req);
+  const network = fetch(req).then(async (res) => {
     if (res.ok) await cache.put(req, res.clone());
     return res;
-  } catch (e) {
-    const hit = await cache.match(req, { ignoreVary: true });
-    if (hit) return hit;
-    throw e;
-  }
+  });
+  const hit = await cache.match(req, { ignoreVary: true });
+  if (!hit) return network;
+  const late = new Promise((ok) => setTimeout(() => ok(hit), patience));
+  return Promise.race([network.catch(() => hit), late]);
 }
 
 const trimming = new Set();
