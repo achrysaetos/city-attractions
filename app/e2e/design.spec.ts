@@ -148,3 +148,16 @@ test("other names clear out from under the selected place's marker and name", as
   // Placement settles a few frames after the camera does.
   await expect.poll(covered, { timeout: 4000 }).toEqual([]);
 });
+
+test("scrolling to the end of the list loads more places without a tap", async ({ page }) => {
+  await page.goto("/#tokyo");
+  await mapIdle(page);
+  await page.locator(".sheet-handle").click();
+  await page.locator(".sheet-handle").click();
+  await expect(page.locator(".sheet")).toHaveClass(/is-full/);
+  const rows = page.locator(".explore .place-row");
+  const first = await rows.count();
+  expect(first).toBeGreaterThan(0);
+  await page.locator(".sheet-scroll").evaluate((e) => (e.scrollTop = e.scrollHeight));
+  await expect.poll(() => rows.count()).toBeGreaterThan(first);
+});

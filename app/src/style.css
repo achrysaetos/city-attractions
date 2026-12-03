@@ -6,6 +6,7 @@
      wrong offset, which leaves a blank band across the map above the sheet. Keep this a hair translucent. */
   --surface-sticky: rgb(255 253 249 / 0.995);
   --glass: rgb(255 253 249 / 0.92);
+  --material: rgb(255 253 249 / 0.8);
   --fill: #f0ebe2;
   --fill-pressed: #e6dfd3;
   --ink: #1c1917;
@@ -51,6 +52,7 @@
     --surface: #1d1c1a;
     --surface-sticky: rgb(29 28 26 / 0.995);
     --glass: rgb(29 28 26 / 0.9);
+    --material: rgb(40 38 35 / 0.8);
     --fill: #2c2a27;
     --fill-pressed: #383531;
     --ink: #f5f3ef;
@@ -308,6 +310,15 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .toast:not(:has(.toast-action)) { padding-right: 16px; }
 .toast-action { flex: none; min-height: 44px; padding: 0 12px; border: 0; border-radius: 12px; background: color-mix(in srgb, var(--toast-ink) 14%, transparent); color: var(--toast-action); font-weight: 700; }
 @keyframes toast-in { from { transform: translateY(-8px); opacity: 0; } }
+
+/* Floating controls are a frosted material over the map, as in Maps. Not the menus that open inside
+   the search bar: a backdrop-filter makes its element a backdrop root, so a nested one would blur nothing. */
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .search-pill, .chip-face, .fab { background: var(--material); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .search-pill, .chip-face, .fab { background: var(--surface); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
