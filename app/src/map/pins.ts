@@ -5,6 +5,13 @@ import { toExpression, type Filters } from "../filters.ts";
 import { GLYPHS, type Glyph } from "../glyphs.ts";
 
 export const SOURCE = "places";
+/** The selected place alone. Selecting swaps this one-feature source and a feature state, so the
+ *  2,000-pin source is never laid out again; changing its filters re-laid out every visible tile
+ *  and made a card take ~450 ms to open at 4x CPU throttle. */
+export const SELECTED_SOURCE = "place-selected";
+
+/** Paint for the place layers: the selected place's own pin and name step aside for its marker. */
+export const HIDE_SELECTED: ExpressionSpecification = ["case", ["boolean", ["feature-state", "selected"], false], 0, 1];
 
 /** MapLibre places the top layer first. Must-see pins are always placed; their names come next and
  *  avoid every must-see pin; then gems and spots collide by rank, each carrying its own name with
@@ -76,9 +83,11 @@ const tierIs = (t: Tier): ExpressionSpecification => ["==", ["get", "tier"], t];
 /** Gems outrank spots four to one, so curated finds reach the first screen instead of losing every collision to popular spots. */
 const SORT_KEY: ExpressionSpecification = ["case", tierIs("gem"), ["/", ["get", "rank"], 4], ["get", "rank"]];
 
-export function layerFilter(layer: LayerId, f: Filters, selectedId: string | null): FilterSpecification {
-  if (layer === LAYERS.selected) return ["==", ["get", "id"], selectedId ?? ""];
-  return ["all", toExpression(f), ["!=", ["get", "id"], selectedId ?? ""], layer !== LAYERS.rest ? tierIs("icon") : ["!=", ["get", "tier"], "icon"]];
+export type FilteredLayerId = Exclude<LayerId, typeof LAYERS.selected>;
+export const FILTERED_LAYERS: readonly FilteredLayerId[] = [LAYERS.rest, LAYERS.mustLabels, LAYERS.must];
+
+export function layerFilter(layer: FilteredLayerId, f: Filters): FilterSpecification {
+  return ["all", toExpression(f), layer !== LAYERS.rest ? tierIs("icon") : ["!=", ["get", "tier"], "icon"]];
 }
 
 const labelColor = (dark: boolean): ExpressionSpecification =>
@@ -116,8 +125,8 @@ const mustSize = [
   ...Array.from({ length: 21 }, (_, i) => 8 + (i + 1) * 0.5).flatMap((z) => [z, ["case", [">", ["get", "crowd"], z], 0.45, Math.min(1, 0.84 + Math.max(0, z - 10) * (0.16 / 3))]]),
 ] as unknown as ExpressionSpecification;
 
-export function layerSpecs(f: Filters, selectedId: string | null, dark: boolean): SymbolLayerSpecification[] {
-  const base = (id: LayerId) => ({ id, type: "symbol" as const, source: SOURCE, filter: layerFilter(id, f, selectedId) });
+export function layerSpecs(f: Filters, dark: boolean): SymbolLayerSpecification[] {
+  const base = (id: FilteredLayerId) => ({ id, type: "symbol" as const, source: SOURCE, filter: layerFilter(id, f) });
   const rest: SymbolLayerSpecification = {
     ...base(LAYERS.rest),
     layout: {
@@ -129,27 +138,27 @@ export function layerSpecs(f: Filters, selectedId: string | null, dark: boolean)
       "text-field": restText(f),
       "text-optional": true,
     },
-    paint: textPaint(dark),
+    paint: { ...textPaint(dark), "icon-opacity": HIDE_SELECTED, "text-opacity": HIDE_SELECTED },
   };
   const mustLabels: SymbolLayerSpecification = {
     ...base(LAYERS.mustLabels),
     // A separate layer collides with its own pin, so the name sits clear of the disc and its shadow padding.
     layout: { ...textCommon(13, TIERS.icon.disc), "text-radial-offset": ["interpolate", ["linear"], ["zoom"], 10, 1.55, 13, 1.8], "text-variable-anchor": ["top", "bottom", "right", "left", "top-right", "bottom-right", "top-left", "bottom-left"], "text-size": ["interpolate", ["linear"], ["zoom"], 10, 12, 13, 13], "symbol-sort-key": ["get", "rank"] },
-    paint: { ...textPaint(dark), "text-halo-width": 2 },
+    paint: { ...textPaint(dark), "text-halo-width": 2, "text-opacity": HIDE_SELECTED },
   };
   const must: SymbolLayerSpecification = {
     ...base(LAYERS.must),
     // Smaller at city scale, where must-sees in one district (the Bund, Ueno) would otherwise stack into a blob,
     // but never below the gems around them.
     layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "icon-size": mustSize, "symbol-sort-key": ["-", 0, ["get", "rank"]] },
+    paint: { "icon-opacity": HIDE_SELECTED },
   };
   // Invisible, on top so it is placed first: clears other names out from under the selected marker,
   // a DOM element the collision engine can't see. Sized to its tall pin and the name below it.
   const selected: SymbolLayerSpecification = {
     id: LAYERS.selected,
     type: "symbol",
-    source: SOURCE,
-    filter: layerFilter(LAYERS.selected, f, selectedId),
+    source: SELECTED_SOURCE,
     layout: {
       "icon-image": ["get", "pin"],
       "icon-size": 1.7,
