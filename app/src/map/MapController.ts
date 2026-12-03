@@ -200,10 +200,19 @@ export class MapController {
       const d = S.data.value;
       const c = S.city.value;
       if (shownSlug !== c.slug) {
+        const switching = shownSlug !== null;
         shownSlug = c.slug;
         this.map.setMaxBounds(null);
-        if (!S.route.peek().placeId) this.map.jumpTo({ center: [...c.center], zoom: CITY_ZOOM });
-        this.map.setMaxBounds(cityBounds(c));
+        const bound = () => shownSlug === c.slug && this.map.setMaxBounds(cityBounds(c));
+        if (S.route.peek().placeId) bound();
+        else if (switching && !reducedMotion()) {
+          // Flying between cities shows where the new one is; the map stays unbounded until it lands.
+          this.map.flyTo({ center: [...c.center], zoom: CITY_ZOOM, duration: 1800, essential: true });
+          this.map.once("moveend", bound);
+        } else {
+          this.map.jumpTo({ center: [...c.center], zoom: CITY_ZOOM });
+          bound();
+        }
       }
       const source = this.map.getSource<GeoJSONSource>(SOURCE);
       if (!d || !source || this.loadedSlug === d.slug) return;
