@@ -75,6 +75,7 @@ export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSp
     ...base(LAYERS.rest),
     layout: {
       "icon-image": ["get", "pin"],
+      "icon-size": ["interpolate", ["linear"], ["zoom"], 10, 0.8, 13, 1],
       "icon-padding": 3,
       "symbol-sort-key": SORT_KEY,
       ...textCommon(["case", tierIs("gem"), 12, 11.5], restDisc),
@@ -86,13 +87,14 @@ export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSp
   const mustLabels: SymbolLayerSpecification = {
     ...base(LAYERS.mustLabels),
     // A separate layer collides with its own pin, so the name sits clear of the disc and its shadow padding.
-    layout: { ...textCommon(13, TIERS.icon.disc), "text-radial-offset": ["interpolate", ["linear"], ["zoom"], 10, 1.35, 13.5, 1.75], "symbol-sort-key": ["get", "rank"] },
+    layout: { ...textCommon(13, TIERS.icon.disc), "text-radial-offset": ["interpolate", ["linear"], ["zoom"], 10, 1.55, 13, 1.8], "text-variable-anchor": ["top", "bottom", "right", "left", "top-right", "bottom-right", "top-left", "bottom-left"], "text-size": ["interpolate", ["linear"], ["zoom"], 10, 12, 13, 13], "symbol-sort-key": ["get", "rank"] },
     paint: { ...textPaint, "text-halo-width": 2 },
   };
   const must: SymbolLayerSpecification = {
     ...base(LAYERS.must),
-    // Smaller at city scale, where must-sees in one district (the Bund, Ueno) would otherwise stack into a blob.
-    layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "icon-size": ["interpolate", ["linear"], ["zoom"], 10, 0.72, 13.5, 1], "symbol-sort-key": ["-", 0, ["get", "rank"]] },
+    // Smaller at city scale, where must-sees in one district (the Bund, Ueno) would otherwise stack into a blob,
+    // but never below the gems around them.
+    layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "icon-size": ["interpolate", ["linear"], ["zoom"], 10, 0.84, 13, 1], "symbol-sort-key": ["-", 0, ["get", "rank"]] },
   };
   return [rest, mustLabels, must];
 }

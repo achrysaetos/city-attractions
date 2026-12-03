@@ -30,8 +30,8 @@ export const CATEGORY_KEYS = Object.keys(CATEGORIES) as Category[];
  *  and a spark so they read as special while staying smaller than must-sees. */
 export const TIERS = {
   icon: { label: "Must-see", disc: 32 },
-  gem: { label: "Hidden gem", disc: 24 },
-  spot: { label: "Worth a look", disc: 20 },
+  gem: { label: "Hidden gem", disc: 22 },
+  spot: { label: "Worth a look", disc: 18 },
 } as const;
 export type Tier = keyof typeof TIERS;
 export const TIER_KEYS = Object.keys(TIERS) as Tier[];
