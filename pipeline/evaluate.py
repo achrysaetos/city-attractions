@@ -3,6 +3,7 @@ from pathlib import Path
 from build import km, norm, OUT
 
 ROOT = Path(__file__).parent
+MIN_RECALL = 0.95
 
 
 def matches(bench, place):
@@ -35,5 +36,7 @@ def evaluate(slug):
 
 
 if __name__ == "__main__":
-    for slug in sys.argv[1:]:
-        evaluate(slug)
+    slugs = sys.argv[1:] or json.loads((ROOT / "cities.json").read_text())
+    short = [slug for slug in slugs if evaluate(slug) < MIN_RECALL]
+    if short:
+        sys.exit(f"recall below {MIN_RECALL:.0%} for: {', '.join(short)}")

@@ -51,6 +51,21 @@ The pipeline caches every HTTP response in `pipeline/.cache/`, so a rerun is fas
 
 `pipeline/benchmarks/<city>.json` lists must-see places and known hidden gems for each city. `evaluate.py` reports which of them the dataset contains and at what rank. Run it after any change to the curation rules.
 
+## Tests
+
+CI runs on every pull request (`.github/workflows/ci.yml`). Run the same checks locally:
+
+```sh
+cd pipeline
+python3 -m unittest discover -s tests -t .   # dedupe, scoring, names, distances, and the data-file contract
+python3 evaluate.py                          # fails if any city's benchmark recall drops below 95%
+
+cd ../app
+npm run test:e2e                             # builds, then drives the app at phone size in Chromium
+```
+
+Tests marked `expectedFailure` record known data defects. When a fix lands, the test reports an unexpected success and fails, so remove the marker in the same change.
+
 ## Add a city
 
 1. Add an entry to `pipeline/cities.json` with its Wikidata ID, bounding box, centre, local language and Wikivoyage page prefix.
