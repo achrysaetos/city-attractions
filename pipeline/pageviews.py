@@ -12,7 +12,7 @@ def annual_views(lang, title):
     return sum(i["views"] for i in data["items"]) if data else 0
 
 
-def views_for(pairs, workers=6):
+def views_for(pairs, workers=3):
     pairs = sorted(set(pairs))
     with ThreadPoolExecutor(workers) as ex:
         return dict(zip(pairs, ex.map(lambda p: annual_views(*p), pairs)))

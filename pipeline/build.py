@@ -1,7 +1,7 @@
 import json, math, re, sys, unicodedata
 from pathlib import Path
 
-import categories
+import categories, details
 from osm import fetch_osm
 from pageviews import views_for
 from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki
@@ -29,13 +29,6 @@ def km(a, b):
     dlat = math.radians(b[0] - a[0])
     dlon = math.radians(b[1] - a[1]) * math.cos(math.radians(a[0]))
     return 6371 * math.hypot(dlat, dlon)
-
-
-def first_sentence(text, limit=180):
-    text = (text or "").strip()
-    m = re.match(r"(.+?[.!?])(\s|$)", text)
-    s = m.group(1) if m else text
-    return s if len(s) <= limit else s[:limit - 1].rsplit(" ", 1)[0] + "…"
 
 
 class Place:
@@ -207,13 +200,6 @@ def display_name(p, lang):
             return p.names[k]
 
 
-def local_name(p, lang, name):
-    for k in (f"name:{lang}", f"wd:{lang}", "name", "voyage_alt"):
-        v = p.names.get(k)
-        if v and v != name:
-            return v
-
-
 def build(slug, city):
     lang = city["local_lang"]
     places, _ = gather(city)
@@ -226,7 +212,7 @@ def build(slug, city):
         if p.entity:
             p.views = sum(views.get((l, t), 0) for l, t in p.entity["wiki"].items() if l in ("en", lang))
 
-    out = []
+    out, kept = [], []
     for p in places:
         cat = category(p)
         if not worth_visiting(p, cat):
@@ -235,25 +221,24 @@ def build(slug, city):
         if not name:
             continue
         lat, lon = p.coord()
-        why = first_sentence(p.voyage["content"]) if p.voyage and p.voyage["content"] else None
-        if not why and p.entity and p.entity["description"]:
-            d = p.entity["description"]
-            why = d[0].upper() + d[1:]
         wiki = p.entity["wiki"].get("en") if p.entity else None
+        kept.append((p, name))
         out.append({
             "id": p.qid or (p.osm_ids[0] if p.osm_ids else "wv:" + norm(name)),
             "name": name,
-            "local": local_name(p, lang, name),
             "lat": round(lat, 6), "lon": round(lon, 6),
             "cat": cat,
             "score": score(p),
             "views": p.views,
-            "why": why,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
-            "img": p.entity["image"] if p.entity else None,
             "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
             "_quality": bool(p.voyage and p.voyage["kind"] == "see") or p.mentioned or bool(p.entity and p.entity["heritage"]),
         })
+
+    ctx = details.Context({**city, "slug": slug}, [p for p, _ in kept])
+    for entry, (p, name) in zip(out, kept):
+        entry.update(details.describe(p, ctx, name))
+    ctx.save_sources()
 
     out.sort(key=lambda x: -x["score"])
     for i, x in enumerate(out):

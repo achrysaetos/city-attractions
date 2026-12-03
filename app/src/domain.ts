@@ -55,6 +55,18 @@ export type Place = LngLat & {
   readonly wiki: string | null;
   /** Wikimedia Commons file name. */
   readonly img: string | null;
+  readonly whySrc?: { readonly name: string; readonly url: string };
+  readonly photo?: { readonly src: string; readonly by: string | null; readonly license: string; readonly url: string; readonly w: number; readonly h: number };
+  readonly hours?: string;
+  readonly fee?: string;
+  readonly asOf?: string;
+  readonly web?: string;
+  readonly station?: { readonly name: string; readonly local: string | null; readonly lines: readonly string[]; readonly walk: number };
+  readonly heritage?: string;
+  readonly since?: string;
+  readonly best?: string;
+  readonly visit?: string;
+  readonly tip?: string;
 };
 
 /** [south, west, north, east] */

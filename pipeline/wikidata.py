@@ -1,3 +1,4 @@
+import re
 from http_cache import fetch_json
 
 API = "https://www.wikidata.org/w/api.php"
@@ -23,8 +24,31 @@ def coord(entity):
     return None
 
 
+def claim_time(entity, *props):
+    """Earliest dated claim among props as (year, precision); precision 9 = year, 8 = decade, 7 = century."""
+    best = None
+    for prop in props:
+        for c in entity.get("claims", {}).get(prop, []):
+            v = c["mainsnak"].get("datavalue", {}).get("value")
+            if isinstance(v, dict) and "time" in v:
+                m = re.match(r"([+-])(\d+)-", v["time"])
+                year = int(m.group(2)) * (-1 if m.group(1) == "-" else 1)
+                if best is None or year < best[0]:
+                    best = (year, v.get("precision", 9))
+    return best
+
+
+def claim_amount(entity, prop):
+    for c in entity.get("claims", {}).get(prop, []):
+        v = c["mainsnak"].get("datavalue", {}).get("value")
+        if isinstance(v, dict) and "amount" in v:
+            return float(v["amount"]), v.get("unit", "").rsplit("/", 1)[-1]
+    return None
+
+
 def fetch_entities(qids, langs):
     qids = sorted(set(qids))
+    langs = list(dict.fromkeys(langs + (["zh-hans", "zh-cn"] if "zh" in langs else [])))
     out = {}
     for i in range(0, len(qids), 50):
         data = fetch_json(API, {
@@ -46,6 +70,10 @@ def fetch_entities(qids, langs):
                 "sitelinks": len(links),
                 "wiki": {l: links[f"{l}wiki"]["title"] for l in langs if f"{l}wiki" in links},
                 "dissolved": bool(claim_ids(e, "P576")),
+                "website": (claim_ids(e, "P856") or [None])[0],
+                "since": claim_time(e, "P1619") or claim_time(e, "P571"),
+                "height": claim_amount(e, "P2048"),
+                "commons_cat": (claim_ids(e, "P373") or [None])[0],
             }
     return out
 
