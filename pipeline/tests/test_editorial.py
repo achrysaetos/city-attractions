@@ -40,6 +40,19 @@ class EditorialOverlay(unittest.TestCase):
                         for url in e["sources"]:
                             self.assertRegex(url, r"^https?://")
 
+    def test_one_style_for_time_to_allow_and_sentences(self):
+        visit = re.compile(r"^(?:Up to )?(?:\d+(?:\.\d)?(?:–\d+(?:\.\d)?)? (?:min|hours?)|\d+ min–\d+ hours?|Half a day|Full day|"
+                           r"The length of a performance)(?: [a-z][\w ]*)?$")
+        for city, entries in overlays():
+            for qid, e in entries.items():
+                with self.subTest(city=city, qid=qid):
+                    if e.get("visit"):
+                        self.assertRegex(e["visit"], visit)
+                    for field in ("why", "tip"):
+                        if e.get(field):
+                            self.assertRegex(e[field], r"[.…]$")
+                    self.assertFalse(e.get("best", "").endswith("."))
+
     def test_plain_english_without_marketing_or_exclamations(self):
         for city, entries in overlays():
             for qid, e in entries.items():
