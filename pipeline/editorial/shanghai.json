@@ -130,10 +130,13 @@
   "why": "The only memorial in China dedicated to the two Songhu battles in Shanghai and the city's 14-year resistance against Japan."
  },
  "Q10867978": {
+  "hours": "Tue–Sun 10:00–17:00",
   "sources": [
-   "https://en.wikivoyage.org/wiki/Shanghai/Baoshan"
+   "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
+   "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240422/1647f6bbe90e42dd8b2a1ee30a3a81e5.html"
   ],
   "visit": "2 hours",
+  "web": "http://www.shmog.org/",
   "why": "A former glass factory turned into a large private museum, with a children's museum, a maze and an art gallery alongside the main building."
  },
  "Q10868005": {
@@ -185,8 +188,11 @@
   "why": "Dong Dayou's 1933 city hall for the Greater Shanghai Plan: a four-storey palace in Chinese classical revival style under glazed green tiles."
  },
  "Q10874083": {
+  "fee": "¥30; ages 60–64 ¥10; 65+ and children 6 and under free",
+  "hours": "Tue–Sun 9:30–16:00, last entry 15:30",
   "sources": [
-   "https://en.wikipedia.org/wiki/China_Maritime_Museum"
+   "https://en.wikipedia.org/wiki/China_Maritime_Museum",
+   "https://en.wikivoyage.org/wiki/Shanghai/Nanhui"
   ],
   "visit": "2–3 hours",
   "why": "China's first and largest national maritime museum, opened in 2010 on the shore of Dishui Lake."
@@ -299,10 +305,13 @@
  },
  "Q10934825": {
   "best": "Late March, for the tulip festival",
+  "fee": "Free",
+  "hours": "May–Oct 5:00–22:00; Nov–Apr 6:00–21:00",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
    "https://zh.wikipedia.org/wiki/大宁灵石公园",
-   "https://english.shanghai.gov.cn/en-LatestEvents/20260326/e7e0defded1c4ad79c9c61f561e4861c.html"
+   "https://english.shanghai.gov.cn/en-LatestEvents/20260326/e7e0defded1c4ad79c9c61f561e4861c.html",
+   "https://english.shanghai.gov.cn/en-ScenicSpots/20250220/5af965bfef5f402e96131ba3aa84f908.html"
   ],
   "visit": "1–2 hours",
   "why": "Puxi's largest green space, about 68 hectares around a lake, planted with around a million tulips for its spring festival."
@@ -423,8 +432,10 @@
   "why": "A working Buddhist nunnery in the Old City, with a statue carved from a rare wood on its upper floor."
  },
  "Q11140758": {
+  "best": "Evening, when the Old Jazz Band plays in the Jazz Bar",
   "sources": [
-   "https://en.wikipedia.org/wiki/Peace_Hotel"
+   "https://en.wikipedia.org/wiki/Peace_Hotel",
+   "https://www.fairmont.com/en/hotels/shanghai/fairmont-peace-hotel/dining/the-jazz-bar.html"
   ],
   "visit": "30 min",
   "why": "Victor Sassoon's 1929 Art Deco landmark on the Bund, crowned by a green copper pyramid roof, now the Fairmont Peace Hotel."
@@ -440,11 +451,14 @@
   "why": "Palmer & Turner's 1920s Renaissance-style bank, whose restoration by Kokaistudios won a 2006 UNESCO heritage award; now boutiques, galleries and restaurants."
  },
  "Q1142220": {
+  "hours": "May–Oct 5:00–22:00; Nov–Apr 5:00–21:00",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Hongkou",
-   "https://en.wikipedia.org/wiki/Lu_Xun_Park"
+   "https://en.wikipedia.org/wiki/Lu_Xun_Park",
+   "https://english.shanghai.gov.cn/en-CityTour/20260821/b43ebc9ceec445c09375368323993939.html"
   ],
   "visit": "1–1.5 hours",
+  "web": "",
   "why": "Burial place of writer Lu Xun, whose tomb bears an inscription by Mao, plus a boating lake and rides for small children."
  },
  "Q1194232": {
@@ -617,11 +631,15 @@
  },
  "Q16868453": {
   "best": "Late March to early April, when the cherry trees reach peak bloom",
+  "fee": "¥20; students ¥10; ages 60–64 ¥16; 65+ free",
+  "hours": "Daily 6:00–18:00, last entry 16:30",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
    "https://english.shanghai.gov.cn/en-CityTour/20250325/4e763145d17f4b6288e71c044403a74f.html",
-   "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260304/56958bfae30e4cf083ac9fc839a5b595.html"
+   "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260304/56958bfae30e4cf083ac9fc839a5b595.html",
+   "https://english.shanghai.gov.cn/en-FamilyFun-travelinshanghai/20250722/5cf53d69df7045329691f412a10a79cb.html"
   ],
+  "tip": "Gate 2 is next to Gucun Park station on Lines 7 and 15; during the festival, gates stay open into the evening.",
   "visit": "2–3 hours",
   "why": "More than 16,000 cherry trees make this large northern park the home of the annual Shanghai Cherry Blossom Festival."
  },
@@ -845,10 +863,13 @@
   "why": "A 1930 cinema turned 1,122-seat concert hall, lifted and rolled about 66 m in one piece to clear the Yan'an elevated road."
  },
  "Q22100477": {
+  "hours": "Tue–Sun 10:00–16:00, last entry 15:30",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Minhang",
-   "https://en.wikipedia.org/wiki/Shanghai_Metro_Museum"
+   "https://en.wikipedia.org/wiki/Shanghai_Metro_Museum",
+   "https://m.sh.bendibao.com/tour/jd/307693.html"
   ],
+  "tip": "Reopened in July 2026 after a refurbishment; a 3-minute walk from exit 1 of Ziteng Road station, Line 10.",
   "visit": "1–1.5 hours",
   "why": "History and technology of the Shanghai Metro, with dioramas and many exhibits aimed at children."
  },
@@ -888,8 +909,10 @@
  },
  "Q23126": {
   "sources": [
-   "https://en.wikipedia.org/wiki/Shanghai_Club_Building"
+   "https://en.wikipedia.org/wiki/Shanghai_Club_Building",
+   "https://stories.hilton.com/releases/waldorf-astoria-shanghai-on-the-bunds-long-bar-unveils-a-revitalized-experience"
   ],
+  "tip": "The restored Long Bar is still a working bar, serving its signature Shanghai Buck cocktail.",
   "visit": "15 min",
   "why": "Baroque Revival club building of 1911 on the Bund, whose mahogany Long Bar was once considered the longest in the world; now the Waldorf Astoria."
  },
@@ -927,8 +950,10 @@
  },
  "Q23170": {
   "sources": [
-   "https://en.wikipedia.org/wiki/Tomb_of_Lu_Xun"
+   "https://en.wikipedia.org/wiki/Tomb_of_Lu_Xun",
+   "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240527/6d77327b5ea34c4db25c1a7370e53635.html"
   ],
+  "tip": "Lu Xun Park is free to enter, and the free Shanghai Luxun Museum stands in the same park.",
   "visit": "20–30 min",
   "why": "Grave of the writer Lu Xun, moved here from Wanguo Cemetery in 1956 and among the first national-level protected sites in 1961."
  },
@@ -1147,12 +1172,15 @@
  },
  "Q30595198": {
   "fee": "¥30; students ¥15",
+  "hours": "Tue–Sun 9:30–17:00, last entry 16:00",
   "sources": [
    "https://en.wikipedia.org/wiki/Shanghai_Astronomy_Museum",
    "https://zh.wikipedia.org/wiki/上海天文馆",
-   "https://www.meet-in-shanghai.net/en/museums/shanghai-astronomy-museum-branch-of-shanghai-science-and-technology-museum-907177/"
+   "https://www.meet-in-shanghai.net/en/museums/shanghai-astronomy-museum-branch-of-shanghai-science-and-technology-museum-907177/",
+   "https://www.smartshanghai.com/venue/23775/shanghai_planetarium_lingang_da_dao",
+   "https://www.thepaper.cn/newsDetail_forward_31451563"
   ],
-  "tip": "Last entry 15:00. It is far out in Lingang, about 800 m from Dishui Lake station on Line 16.",
+  "tip": "No tickets at the door: book with a passport up to 7 days ahead; about 800 m from Dishui Lake station, Line 16.",
   "visit": "2–3 hours",
   "why": "The world's largest planetarium by building size, opened in 2021 by Dishui Lake and designed by Ennead with no straight lines or right angles."
  },
@@ -1210,6 +1238,7 @@
   "skip": "Temporarily closed for relocation per mocashanghai.org; reopening not yet announced"
  },
  "Q3360263": {
+  "best": "Evening, when the bars and restaurants fill",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
    "https://en.wikipedia.org/wiki/Hengshan_Road"
@@ -1218,9 +1247,12 @@
   "why": "Former Avenue Pétain, the old French Concession's grand residential boulevard, where many mansions became bars and restaurants from the 1990s."
  },
  "Q3373088": {
+  "fee": "Free (permanent exhibitions)",
+  "hours": "Tue–Sun 10:00–18:00, last entry 17:00",
   "sources": [
    "https://en.wikipedia.org/wiki/Shanghai_Art_Museum_(1956)",
-   "https://en.wikipedia.org/wiki/China_Pavilion_at_Expo_2010"
+   "https://en.wikipedia.org/wiki/China_Pavilion_at_Expo_2010",
+   "https://english.shanghai.gov.cn/en-MuseumsGalleries/20241018/dfda779aa5f644f48f99e89ffb745703.html"
   ],
   "visit": "2–3 hours",
   "why": "Built as Expo 2010's largest national pavilion, the red 'Oriental Crown' has housed the China Art Museum since 2012."
@@ -1515,10 +1547,12 @@
   "why": "Old streets with canals and bridges sit inside the ring of moat that once circled the walls of Jiading, a separate city until the 1950s."
  },
  "Q61965427": {
+  "hours": "Tue–Sun 11:00–19:00",
   "sources": [
    "https://www.shio.gov.cn/TrueCMS/shxwbgs/voices/content/20240118001123748.htm",
    "https://archive.shine.cn/sunday/art/New-Yuz-Museum-Shanghai-venue-continues-focus-on-world-art/shdaily.shtml",
-   "https://en.wikipedia.org/wiki/Yuz_Museum_Shanghai"
+   "https://en.wikipedia.org/wiki/Yuz_Museum_Shanghai",
+   "https://english.shanghai.gov.cn/en-MuseumsGalleries/20250702/64d1d26886b3458b8dffb3a8533787b5.html"
   ],
   "tip": "No longer on the West Bund: since 2023 the museum is in Panlong Ancient Town, Qingpu.",
   "visit": "1 hour",
@@ -1528,6 +1562,7 @@
   "skip": "Modern hotel tower; nothing for non-guests to visit"
  },
  "Q6202198": {
+  "best": "Morning, when older residents gather to dance",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Jing'an",
    "https://en.wikipedia.org/wiki/Jing'an_Park"
@@ -1607,9 +1642,12 @@
   "why": "Former power plant and Expo 2010 pavilion, now China's first state-run contemporary art museum and home of the Shanghai Biennale."
  },
  "Q7267962": {
+  "fee": "¥10",
+  "hours": "Daily 8:00–17:00",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
-   "https://en.wikipedia.org/wiki/Qiuxia_Garden"
+   "https://en.wikipedia.org/wiki/Qiuxia_Garden",
+   "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html"
   ],
   "visit": "1 hour",
   "why": "Compact and classical, built in the Ming dynasty as the private retreat of Gong Hong, head of the Ministry of Works."
@@ -1618,8 +1656,11 @@
   "skip": "Football stadium with no regular public access beyond match days"
  },
  "Q7488401": {
+  "fee": "¥60, children ¥40",
+  "hours": "Tue–Sun 9:30–16:30, last entry 16:00",
   "sources": [
-   "https://en.wikipedia.org/wiki/Shanghai_Auto_Museum"
+   "https://en.wikipedia.org/wiki/Shanghai_Auto_Museum",
+   "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html"
   ],
   "visit": "1–2 hours",
   "why": "China's first specialist car museum, opened in 2007 in the Auto Expo Park at Anting."
@@ -1632,6 +1673,7 @@
    "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
    "https://en.wikipedia.org/wiki/Shanghai_Circus_World"
   ],
+  "tip": "The acrobatic show now running is ERA 2: Spirit of Shanghai, usually about 60 minutes long.",
   "visit": "1.5–2 hours",
   "why": "Permanent indoor circus built around a round 1,638-seat arena, known for its acrobatic shows."
  },
@@ -1780,8 +1822,10 @@
   "why": "Hands-on science museum by Century Park, one of China's most visited and a good choice for children."
  },
  "Q85852944": {
+  "hours": "Tue–Sun 11:00–18:00, last entry 17:30",
   "sources": [
-   "https://www.centrepompidou.fr/en/lieu/west-bund-museum"
+   "https://www.centrepompidou.fr/en/lieu/west-bund-museum",
+   "https://english.shanghai.gov.cn/en-MuseumsGalleries/20250702/64d1d26886b3458b8dffb3a8533787b5.html"
   ],
   "visit": "1–2 hours",
   "why": "David Chipperfield-designed galleries showing works from the Centre Pompidou collection, in a joint programme running since 2019."
@@ -1797,10 +1841,11 @@
   "why": "Over 800 instruments from more than 40 countries, from ancient Chinese pieces to minority instruments and the earliest surviving violin made by a Chinese maker."
  },
  "Q85883055": {
+  "hours": "Tue–Sun 10:00–18:00",
   "sources": [
-   "https://english.shanghai.gov.cn/en-ExperienceChangning/20250108/e6f05ec079db45a3b7f4d9a684eb1513.html"
+   "https://english.shanghai.gov.cn/en-ExperienceChangning/20250108/e6f05ec079db45a3b7f4d9a684eb1513.html",
+   "https://english.shanghai.gov.cn/en-MuseumsGalleries/20250702/64d1d26886b3458b8dffb3a8533787b5.html"
   ],
-  "tip": "Closed on Mondays and public holidays.",
   "visit": "1 hour",
   "why": "Works by the ink painter Cheng Shifa in a museum opened in 2019 on Hongqiao Road, its design mixing ink-painting motifs with modern style."
  },
@@ -1843,10 +1888,13 @@
   "skip": "Permanently closed (end of 2023)"
  },
  "Q97395464": {
+  "fee": "Varies by exhibition",
+  "hours": "Tue–Fri 12:00–18:00, Sat–Sun 10:00–18:00",
   "sources": [
    "https://www.dezeen.com/2019/04/07/tank-shanghai-open-architecture-galleries-aviation-fuel-containers/amp/",
    "https://www.gsd.harvard.edu/2026/07/architectures-inscriptions-curated-by-k-michael-hays-and-shi-ning-sun-opens-at-tank-shanghai/",
-   "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+   "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+   "https://www.smartshanghai.com/venue/15297/tank_art_center_exhibition_space_shanghai_longteng_dadao"
   ],
   "visit": "1–2 hours",
   "why": "Five aviation fuel tanks from the old Longhua Airport, converted by OPEN Architecture into galleries set in a landscaped park."

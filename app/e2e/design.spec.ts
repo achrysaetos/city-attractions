@@ -193,11 +193,12 @@ test.describe("a place card", () => {
   });
 });
 
-test("a place's photo opens full screen, and Escape closes only the photo", async ({ page }) => {
+test("a place's photo opens full screen, and Escape closes only the photo", async ({ page, context }) => {
   test.setTimeout(60_000);
-  // Commons rate-limits test runs; any image will do.
+  // Commons rate-limits test runs; any image will do. The context route also covers the service
+  // worker, which fetches photos itself once it controls the page.
   const png = readFileSync("public/icons/icon-512.png");
-  await page.route("https://upload.wikimedia.org/**", (r) => r.fulfill({ body: png, contentType: "image/png", headers: { "access-control-allow-origin": "*" } }));
+  await context.route("https://upload.wikimedia.org/**", (r) => r.fulfill({ body: png, contentType: "image/png", headers: { "access-control-allow-origin": "*" } }));
   await page.goto("/#tokyo");
   await page.waitForFunction(() => window.__wander?.map?.loaded());
   await page.getByRole("combobox", { name: "Search places" }).fill("senso");
