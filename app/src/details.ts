@@ -15,8 +15,8 @@ export function placeFacts(p: Place): Fact[] {
   const facts: (Fact | null)[] = [
     p.visit ? { kind: "visit", label: "Time to allow", value: p.visit } : null,
     p.best ? { kind: "best", label: "Best time", value: p.best } : null,
-    p.hours ? { kind: "hours", label: "Hours", value: p.hours, note: "Check before you go" } : null,
-    p.fee ? { kind: "fee", label: "Admission", value: p.fee } : null,
+    p.hours ? { kind: "hours", label: "Hours", value: p.hours, note: checkNote(p) } : null,
+    p.fee ? { kind: "fee", label: "Admission", value: p.fee, note: p.asOf ? checkNote(p) : undefined } : null,
     p.station ? { kind: "station", label: "Nearest station", value: stationText(p.station) } : null,
     p.tip ? { kind: "tip", label: "Tip", value: p.tip } : null,
     p.heritage ? { kind: "heritage", label: "Heritage", value: p.heritage } : null,
@@ -24,6 +24,10 @@ export function placeFacts(p: Place): Fact[] {
     p.web ? { kind: "web", label: "Website", value: new URL(p.web).hostname.replace(/^www\./, ""), href: p.web } : null,
   ];
   return facts.filter((f): f is Fact => f !== null);
+}
+
+function checkNote(p: Place): string {
+  return p.asOf ? `Listed in ${p.asOf}, check before you go` : "Check before you go";
 }
 
 function stationText(s: NonNullable<Place["station"]>): string {

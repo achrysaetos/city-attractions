@@ -17,6 +17,7 @@ HERITAGE_RANK = [
     (r"special historic site|special place of scenic beauty", None),
     (r"major historical and cultural site protected at the national level", "National heritage site"),
     (r"important cultural property", "Important Cultural Property"),
+    (r"national key buddhist temple", "National key Buddhist temple"),
     (r"historic site|place of scenic beauty|natural monument", None),
     (r"shanghai municipal|cultural heritage site protected at the provincial", "Shanghai heritage site"),
     (r"excellent historical building", "Shanghai historic building"),
@@ -141,7 +142,19 @@ def hours(p):
     if oh:
         return humanize_hours(oh)
     if p.voyage and p.voyage.get("hours"):
-        return text.clip(p.voyage["hours"], 80)
+        h = re.sub(r"\b0(\d):", r"\1:", p.voyage["hours"])
+        return text.clip(re.sub(r"(?<=\d)\s*(?:-|to)\s*(?=\d)", "–", h), 80)
+
+
+def listing_year(p, ed):
+    """Year a Wikivoyage listing's hours or price were last edited, when the card shows them unchecked."""
+    if not (p.voyage and p.voyage.get("lastedit")) or (ed.get("hours") and ed.get("fee")):
+        return None
+    if p.osm_tags.get("opening_hours") and p.osm_tags.get("fee"):
+        return None
+    if not (p.voyage.get("hours") or p.voyage.get("price")):
+        return None
+    return p.voyage["lastedit"][:4]
 
 
 def humanize_hours(oh):
@@ -214,6 +227,8 @@ def describe(p, ctx, name):
     if photo:
         photo = {**photo, "src": thumb_url(file)}
     station = stations.nearest(ctx.stations, *p.coord())
+    if station and station["name"].isupper():
+        station = {**station, "name": station["name"].title()}
     title = p.entity["wiki"].get("en") if p.entity else None
     ctx.sources[p.qid or name] = {
         "name": name,
@@ -229,8 +244,9 @@ def describe(p, ctx, name):
         "whySrc": {"name": src[0], "url": src[1]} if src else None,
         "img": file if photo else None,
         "photo": photo,
-        "hours": hours(p),
+        "hours": ed.get("hours") or hours(p),
         "fee": ed.get("fee") or fee(p),
+        "asOf": listing_year(p, ed),
         "web": website(p),
         "station": station,
         "heritage": heritage(p, ctx),

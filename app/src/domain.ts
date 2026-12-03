@@ -37,6 +37,7 @@ export type Place = {
   photo?: { src: string; by: string | null; license: string; url: string; w: number; h: number };
   hours?: string;
   fee?: string;
+  asOf?: string;
   web?: string;
   station?: { name: string; local: string | null; lines: string[]; walk: number };
   heritage?: string;
