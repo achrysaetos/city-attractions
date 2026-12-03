@@ -54,7 +54,8 @@ export function layerFilter(layer: LayerId, f: Filters, selectedId: string | nul
   return ["all", toExpression(f), ["!=", ["get", "id"], selectedId ?? ""], layer !== LAYERS.rest ? tierIs("icon") : ["!=", ["get", "tier"], "icon"]];
 }
 
-const LABEL_COLOR: ExpressionSpecification = ["match", ["get", "cat"], ...Object.entries(CATEGORIES).flatMap(([k, v]) => [k, darken(v.color, 0.35)]), "#1f2937"] as unknown as ExpressionSpecification;
+const labelColor = (dark: boolean): ExpressionSpecification =>
+  ["match", ["get", "cat"], ...Object.entries(CATEGORIES).flatMap(([k, v]) => [k, dark ? lighten(v.color, 0.55) : darken(v.color, 0.35)]), dark ? "#e7e5e4" : "#1f2937"] as unknown as ExpressionSpecification;
 
 const textCommon = (size: number | ExpressionSpecification, discPx: number | ExpressionSpecification) =>
   ({
@@ -69,7 +70,8 @@ const textCommon = (size: number | ExpressionSpecification, discPx: number | Exp
     "text-padding": 2,
   }) satisfies SymbolLayerSpecification["layout"];
 
-const textPaint = { "text-color": LABEL_COLOR, "text-halo-color": "rgba(255,255,255,0.95)", "text-halo-width": 1.6, "text-halo-blur": 0.4 } satisfies SymbolLayerSpecification["paint"];
+const textPaint = (dark: boolean) =>
+  ({ "text-color": labelColor(dark), "text-halo-color": dark ? "rgba(18,17,16,0.92)" : "rgba(255,255,255,0.95)", "text-halo-width": 1.6, "text-halo-blur": 0.4 }) satisfies SymbolLayerSpecification["paint"];
 
 const restDisc: ExpressionSpecification = ["case", tierIs("gem"), TIERS.gem.disc, TIERS.spot.disc];
 
@@ -79,7 +81,7 @@ export function restText(f: Filters): ExpressionSpecification {
   return ["step", ["zoom"], "", z, ["case", tierIs("gem"), ["get", "label"], ""], z + 1, ["get", "label"]];
 }
 
-export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSpecification[] {
+export function layerSpecs(f: Filters, selectedId: string | null, dark: boolean): SymbolLayerSpecification[] {
   const base = (id: LayerId) => ({ id, type: "symbol" as const, source: SOURCE, filter: layerFilter(id, f, selectedId) });
   const rest: SymbolLayerSpecification = {
     ...base(LAYERS.rest),
@@ -92,13 +94,13 @@ export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSp
       "text-field": restText(f),
       "text-optional": true,
     },
-    paint: textPaint,
+    paint: textPaint(dark),
   };
   const mustLabels: SymbolLayerSpecification = {
     ...base(LAYERS.mustLabels),
     // A separate layer collides with its own pin, so the name sits clear of the disc and its shadow padding.
     layout: { ...textCommon(13, TIERS.icon.disc), "text-radial-offset": ["interpolate", ["linear"], ["zoom"], 10, 1.55, 13, 1.8], "text-variable-anchor": ["top", "bottom", "right", "left", "top-right", "bottom-right", "top-left", "bottom-left"], "text-size": ["interpolate", ["linear"], ["zoom"], 10, 12, 13, 13], "symbol-sort-key": ["get", "rank"] },
-    paint: { ...textPaint, "text-halo-width": 2 },
+    paint: { ...textPaint(dark), "text-halo-width": 2 },
   };
   const must: SymbolLayerSpecification = {
     ...base(LAYERS.must),
@@ -160,7 +162,18 @@ function drawSpark(g: CanvasRenderingContext2D, x: number, y: number, r: number)
 }
 
 export function darken(hex: string, amount: number): string {
+  return mix(hex, 0, amount);
+}
+
+export function lighten(hex: string, amount: number): string {
+  return mix(hex, 255, amount);
+}
+
+function mix(hex: string, toward: number, amount: number): string {
   const n = parseInt(hex.slice(1), 16);
-  const ch = (s: number) => Math.round(((n >> s) & 255) * (1 - amount)).toString(16).padStart(2, "0");
+  const ch = (s: number) => {
+    const c = (n >> s) & 255;
+    return Math.round(c + (toward - c) * amount).toString(16).padStart(2, "0");
+  };
   return `#${ch(16)}${ch(8)}${ch(0)}`;
 }
