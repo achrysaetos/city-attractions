@@ -256,7 +256,7 @@ def build(slug, city):
             "_quality": bool(p.voyage and p.voyage["kind"] == "see") or p.mentioned or bool(p.entity and p.entity["heritage"]),
         })
 
-    out.sort(key=lambda x: -x["score"])
+    out.sort(key=lambda x: (-x["score"], x["id"]))
     for i, x in enumerate(out):
         x["rank"] = i + 1
         quality = x.pop("_quality")
