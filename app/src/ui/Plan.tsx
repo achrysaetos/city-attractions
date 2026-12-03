@@ -1,11 +1,10 @@
-import type { CityEntry, Place } from "../domain.ts";
+import type { CityEntry, LngLat, Place } from "../domain.ts";
 import { formatClock } from "../hours.ts";
-import { formatDistance } from "../places.ts";
+import { formatDistance, insideBBox } from "../places.ts";
 import { formatDuration, missedStops, planDay, type Issue, type Leg, type Plan as PlanT, type Stop } from "../plan.ts";
-import { showList } from "../saved.ts";
+import { setVisited, showList } from "../saved.ts";
 import * as S from "../state.ts";
-import { markDone, planFrom, showDay, walk, walkDay, walkDays, walkStart } from "../walk.ts";
-import { setVisited } from "../saved.ts";
+import { home, markDone, planFrom, setHome, showDay, walk, walkDay, walkDays, walkStart } from "../walk.ts";
 import { Icon } from "./icons.tsx";
 import { awayFrom } from "./OpenStatus.tsx";
 import { Thumb } from "./Photo.tsx";
@@ -53,7 +52,7 @@ export function Plan({ hidden }: { hidden: boolean }) {
             {when} · {n} {n === 1 ? "stop" : "stops"} · done by {formatClock(plan.endsAt)}
           </p>
           <p class="explore-sub">
-            {[plan.walkM >= 100 && `${formatDuration(plan.walkMin)} on foot · ${formatDistance(plan.walkM)}`, plan.rides > 0 && `${plan.rides} ${plan.rides === 1 ? "ride" : "rides"}`, plan.start.from && "from where you are"].filter(Boolean).join(" · ")}
+            {[plan.walkM >= 100 && `${formatDuration(plan.walkMin)} on foot · ${formatDistance(plan.walkM)}`, plan.rides > 0 && `${plan.rides} ${plan.rides === 1 ? "ride" : "rides"}`, plan.start.from && (same(plan.start.from, home.value) ? "from where you're staying" : "from where you are")].filter(Boolean).join(" · ")}
           </p>
         </div>
       </div>
@@ -68,6 +67,7 @@ export function Plan({ hidden }: { hidden: boolean }) {
         </div>
       )}
       {first && <DayChoice tomorrow={start.tomorrow} missed={missedStops(plan)} />}
+      <HomeRow />
       <ol class="plan-stops">
         {plan.stops.map((s, i) => (
           <li key={s.place.id}>
@@ -141,6 +141,38 @@ function RouteLinks({ plan, route }: { plan: PlanT; route: NonNullable<CityEntry
         </a>
       ))}
     </div>
+  );
+}
+
+const same = (a: LngLat, b: LngLat | null) => !!b && Math.abs(a.lon - b.lon) < 1e-5 && Math.abs(a.lat - b.lat) < 1e-5;
+
+/** Where days set out from when it isn't here and now: the place you're staying, set from where you stand. */
+function HomeRow() {
+  const h = home.value;
+  const me = S.here.value;
+  const inCity = !!me && insideBBox(me, S.city.value.bbox);
+  if (h)
+    return (
+      <p class="plan-home">
+        <Icon name="home" size={16} /> Days start from where you're staying.{" "}
+        {inCity && !same(me!, h) && (
+          <button type="button" class="link-button" onClick={() => (setHome(me), S.showToast("Moved where you're staying to here"))}>
+            Move it here
+          </button>
+        )}{" "}
+        <button type="button" class="link-button" onClick={() => setHome(null)}>
+          Forget it
+        </button>
+      </p>
+    );
+  if (!inCity) return null;
+  return (
+    <p class="plan-home">
+      <Icon name="home" size={16} /> Staying near here?{" "}
+      <button type="button" class="link-button" onClick={() => (setHome(me), S.showToast("Walks on other days start here"))}>
+        Start other days here
+      </button>
+    </p>
   );
 }
 

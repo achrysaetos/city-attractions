@@ -49,7 +49,7 @@ export function GemMark({ size = 14 }: { size?: number }) {
   );
 }
 
-type IconName = "close" | "chevron" | "search" | "copy" | "share" | "directions" | "wiki" | "locate" | "locate-on" | "locate-off" | "check" | "retry" | "bookmark" | "bookmark-on" | "back" | "walk" | "ride" | "clock";
+type IconName = "close" | "chevron" | "search" | "copy" | "share" | "directions" | "wiki" | "locate" | "locate-on" | "locate-off" | "check" | "retry" | "bookmark" | "bookmark-on" | "back" | "walk" | "ride" | "clock" | "home";
 
 const ICON_PATHS: Record<IconName, string> = {
   close: "M6 6l12 12M18 6L6 18",
@@ -67,6 +67,7 @@ const ICON_PATHS: Record<IconName, string> = {
   bookmark: "M6.5 3.5h11v17L12 16.2l-5.5 4.3z",
   "bookmark-on": "M6.5 3.5h11v17L12 16.2l-5.5 4.3z",
   back: "M15 5l-7 7 7 7",
+  home: "M4 11l8-7 8 7M6 9.5V20h4.5v-5.5h3V20H18V9.5",
   clock: "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7.5V12l3 2",
   ride: "M7 3h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM5 11h14M8.5 14h.01M15.5 14h.01M8 17l-2 4M16 17l2 4",
   walk: "M13 4.5a1.5 1.5 0 1 0 0-.01M9.5 21l2.5-7 3 3v5M8 12l2-4.5 4 1.5 2 3.5h3M12 14l-1.5-4",

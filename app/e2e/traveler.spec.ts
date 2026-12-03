@@ -207,3 +207,33 @@ test("ticking off a stop re-plans the rest from now, and the saved list keeps wh
   await page.getByRole("button", { name: `Been to ${first}` }).click();
   await expect(page.getByRole("heading", { name: "Been there" })).toHaveCount(0);
 });
+
+test.describe("located in Shibuya", () => {
+  test.use({ geolocation: { latitude: 35.664, longitude: 139.7 }, permissions: ["geolocation"] });
+
+  test("where you're staying becomes the start of days that don't start here and now", async ({ page }) => {
+    const pick = ["Sensō-ji Temple", "Tokyo Skytree", "Ameya-Yokochō"].map((n) => places.find((p) => p.name === n)!.id);
+    await page.clock.setFixedTime(new Date("2026-12-08T10:12:00+09:00"));
+    await page.addInitScript((ids) => localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick);
+    await page.goto("/#/tokyo");
+    await page.getByRole("button", { name: /Show my location|Centre on my location/i }).click();
+    await page.getByRole("button", { name: "Saved places, 3" }).click();
+    await page.getByRole("button", { name: "Plan a walk" }).click();
+    await expect(page.locator(".plan .explore-sub").nth(1)).toContainText("from where you are");
+    // Framing the walk stops the camera following your dot, so the next location fix doesn't pull it back.
+    await expect.poll(() => page.evaluate(() => { const g = window.__wander.state.geo.value; return g.kind === "on" && g.follow; })).toBe(false);
+
+    await page.getByRole("button", { name: "Start other days here" }).click();
+    await expect(page.locator(".plan-home")).toContainText("Days start from where you're staying");
+    expect(await page.evaluate(() => JSON.parse(localStorage.getItem("wander.home.tokyo")!))).toEqual([139.7, 35.664]);
+
+    await page.getByRole("button", { name: "Tomorrow" }).click();
+    await expect(page.locator(".plan .explore-sub").nth(1)).toContainText("from where you're staying");
+    await expect(page.locator(".plan-leg").first()).toBeVisible();
+    await expect(page.locator(".plan-stop").first().locator("xpath=..").locator(".plan-leg")).toHaveCount(1);
+
+    await page.getByRole("button", { name: "Forget it" }).click();
+    await expect(page.locator(".plan .explore-sub").nth(1)).not.toContainText("from where");
+    expect(await page.evaluate(() => localStorage.getItem("wander.home.tokyo"))).toBeNull();
+  });
+});
