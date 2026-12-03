@@ -1,10 +1,11 @@
-import hashlib, json, threading, time, urllib.parse, urllib.request
+import atexit, collections, hashlib, json, os, sys, threading, time, urllib.parse, urllib.request
 from pathlib import Path
 
 CACHE = Path(__file__).parent / ".cache"
 UA = "city-attractions-pipeline/0.1 (https://github.com/achrysaetos/city-attractions)"
-MIN_INTERVAL = {"wikimedia.org": 0.04}
+MIN_INTERVAL = {"wikimedia.org": 0.04, "nominatim.openstreetmap.org": 1.0}
 DEFAULT_INTERVAL = 0.35
+STATS = collections.Counter()
 _last = {}
 _lock = threading.Lock()
 
@@ -18,11 +19,24 @@ def _pace(host):
         time.sleep(wait)
 
 
-def fetch(url, data=None, retries=8, validate=None):
-    key = hashlib.sha1((url + (data or "")).encode()).hexdigest()
+def _write(path, text):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.{threading.get_ident()}.tmp")
+    tmp.write_text(text)
+    os.replace(tmp, path)
+
+
+def fetch(url, data=None, retries=8, validate=None, key=None):
+    # A 404 is cached as a marker: pageviews 404 for every article without traffic.
+    key = hashlib.sha1((key or url + (data or "")).encode()).hexdigest()
     path = CACHE / key[:2] / key
+    missing = path.with_suffix(".404")
     if path.exists():
+        STATS["cached"] += 1
         return path.read_text()
+    if missing.exists():
+        STATS["cached"] += 1
+        return None
     body = data.encode() if data else None
     host = urllib.parse.urlparse(url).netloc
     for attempt in range(retries):
@@ -34,12 +48,16 @@ def fetch(url, data=None, retries=8, validate=None):
                 text = r.read().decode()
             if validate:
                 validate(text)
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(text)
+            _write(path, text)
+            STATS["fetched"] += 1
             return text
         except urllib.error.HTTPError as e:
             if e.code == 404:
+                _write(missing, "")
+                STATS["fetched"] += 1
                 return None
+            if e.code == 429:
+                STATS["throttled"] += 1
             if e.headers.get("Retry-After", "").isdigit():
                 delay = max(delay, int(e.headers["Retry-After"]))
             if attempt == retries - 1:
@@ -50,8 +68,14 @@ def fetch(url, data=None, retries=8, validate=None):
         time.sleep(min(delay, 120))
 
 
-def fetch_json(url, params=None, data=None):
+def fetch_json(url, params=None, data=None, key=None, retries=8):
     if params:
         url += "?" + urllib.parse.urlencode(params)
-    text = fetch(url, data, validate=json.loads)
+    text = fetch(url, data, retries=retries, validate=json.loads, key=key)
     return json.loads(text) if text is not None else None
+
+
+@atexit.register
+def _report():
+    if STATS:
+        print("http: " + ", ".join(f"{n} {k}" for k, n in sorted(STATS.items())), file=sys.stderr)

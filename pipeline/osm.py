@@ -1,7 +1,11 @@
-import urllib.parse
+import sys, urllib.parse
 from http_cache import fetch_json
 
-OVERPASS = "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+OVERPASS = [
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+]
 
 SELECTORS = [
     'nwr["tourism"~"^(attraction|museum|gallery|viewpoint|zoo|aquarium|theme_park)$"]["name"]',
@@ -19,7 +23,15 @@ def fetch_osm(city):
     s, w, n, e = city["bbox"]
     body = "".join(f"{sel}({s},{w},{n},{e});" for sel in SELECTORS)
     query = f"[out:json][timeout:600];({body});out center tags;"
-    data = fetch_json(OVERPASS, data="data=" + urllib.parse.quote(query))
+    data = None
+    for i, endpoint in enumerate(OVERPASS):
+        try:
+            data = fetch_json(endpoint, data="data=" + urllib.parse.quote(query), key=query, retries=3)
+            break
+        except Exception as e:
+            if i == len(OVERPASS) - 1:
+                raise
+            print(f"overpass: {endpoint} failed ({e}), trying the next mirror", file=sys.stderr)
     places = []
     for el in data["elements"]:
         tags = el.get("tags", {})

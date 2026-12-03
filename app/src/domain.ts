@@ -43,13 +43,17 @@ export type City = {
   places: Place[];
 };
 
+const google = (p: Place) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
+
 export const CITIES = {
-  tokyo: { name: "Tokyo", directions: (p: Place) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}` },
+  tokyo: { name: "Tokyo", directions: google },
+  kyoto: { name: "Kyoto", directions: google },
   shanghai: {
     name: "Shanghai",
     directions: (p: Place) =>
       `https://uri.amap.com/marker?position=${p.lon},${p.lat}&name=${encodeURIComponent(p.local ?? p.name)}&coordinate=wgs84&callnative=1`,
   },
+  paris: { name: "Paris", directions: google },
 } as const;
 
 export type CitySlug = keyof typeof CITIES;

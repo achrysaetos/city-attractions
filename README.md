@@ -2,7 +2,7 @@
 
 A map of every attraction worth visiting in a city, from famous landmarks to hidden gems. Open the app, pick a city, and every pin on the map is a place someone who knows the city would tell you to see.
 
-Tokyo and Shanghai are built. Adding a city is a config entry and a pipeline run.
+Tokyo, Shanghai, Kyoto and Paris are built. Adding a city is one command and a pipeline run.
 
 ## How it works
 
@@ -38,14 +38,14 @@ The map shows more places as you zoom in, in rank order. Must-see places are alw
 ```sh
 cd pipeline
 python3 build.py              # all cities, or: python3 build.py tokyo
-python3 evaluate.py tokyo shanghai
+python3 evaluate.py tokyo shanghai kyoto paris
 
 cd ../app
 npm install
 npm run dev
 ```
 
-The pipeline caches every HTTP response in `pipeline/.cache/`, so a rerun is fast and only refetches what is missing.
+The pipeline caches every HTTP response in `pipeline/.cache/`, so a rerun is fast and only fetches what is missing.
 
 ## Coverage check
 
@@ -53,10 +53,20 @@ The pipeline caches every HTTP response in `pipeline/.cache/`, so a rerun is fas
 
 ## Add a city
 
-1. Add an entry to `pipeline/cities.json` with its Wikidata ID, bounding box, centre, local language and Wikivoyage page prefix.
-2. Add its directions link to `CITIES` in `app/src/domain.ts`.
-3. Write a benchmark list in `pipeline/benchmarks/`.
-4. Run `build.py` and `evaluate.py`.
+```sh
+cd pipeline
+python3 add_city.py Kyoto        # English Wikivoyage title, or a Wikidata ID such as Q90
+python3 build.py kyoto
+python3 evaluate.py kyoto
+```
+
+`add_city.py` looks the city up on Wikidata and writes its entry to `pipeline/cities.json`: the centre, the bounding box of its OpenStreetMap boundary, the local Wikipedia language, the Wikivoyage page and the directions app (Amap in mainland China, Google Maps elsewhere). Check the bounding box. An administrative boundary can take in a lot of countryside. `extra_langs` adds more Wikidata label languages for name matching (Tokyo uses Chinese labels, Shanghai Japanese).
+
+`build.py` writes the city's data file and refreshes `app/public/data/cities.json`, the list the app's city switcher reads, so the app needs no code change.
+
+Write `pipeline/benchmarks/<city>.json` before you trust the result. It lists must-see places and hidden gems that someone who knows the city would expect, and `evaluate.py` reports which of them the build found and at what rank.
+
+A first build of a large city makes a few thousand requests, mostly for page views. Every response, including a 404, is cached in `pipeline/.cache/`, so an interrupted or rate-limited run picks up where it stopped. The build prints how many requests came from the cache, how many it fetched, and how many were throttled.
 
 ## Attribution
 
