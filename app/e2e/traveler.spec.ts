@@ -46,7 +46,7 @@ test("saving a place keeps it on this device, lists it, and keeps it on the map 
 });
 
 test("Plan a walk orders the saved places, times each stop, and draws the route", async ({ page }) => {
-  const pick = ["Sensō-ji Temple", "Tokyo Skytree", "Ameya-Yokochō", "Tokyo National Museum"].map((n) => places.find((p) => p.name === n)!.id);
+  const pick = ["Sensō-ji", "Tokyo Skytree", "Ameya-Yokochō", "Tokyo National Museum"].map((n) => places.find((p) => p.name === n)!.id);
   await page.clock.setFixedTime(new Date("2026-12-08T10:12:00+09:00"));
   await page.addInitScript((ids) => localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick);
   await page.goto("/#/tokyo");
@@ -81,7 +81,7 @@ test("Plan a walk orders the saved places, times each stop, and draws the route"
 });
 
 test("a shared list link opens the list, and Save all adds it to this phone's list", async ({ page, context }) => {
-  const pick = ["Sensō-ji Temple", "Tokyo Skytree"].map((n) => places.find((p) => p.name === n)!);
+  const pick = ["Sensō-ji", "Tokyo Skytree"].map((n) => places.find((p) => p.name === n)!);
   await page.goto(`/#/tokyo/list/${pick.map((p) => p.id).join(",")}`);
   await expect(page.getByRole("heading", { name: "A list for Tokyo" })).toBeVisible();
   await expect(page).toHaveURL(/#\/tokyo$/);
@@ -179,7 +179,7 @@ test("Open now hides what is shut at this minute in the city, keeps places with 
 });
 
 test("ticking off a stop re-plans the rest from now, and the saved list keeps what you've been to", async ({ page }) => {
-  const names = ["Sensō-ji Temple", "Tokyo Skytree", "Ameya-Yokochō"];
+  const names = ["Sensō-ji", "Tokyo Skytree", "Ameya-Yokochō"];
   const pick = names.map((n) => places.find((p) => p.name === n)!.id);
   await page.clock.install({ time: new Date("2026-12-08T10:12:00+09:00") });
   await page.addInitScript((ids) => localStorage.getItem("wander.saved.tokyo") || localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick);
@@ -212,7 +212,7 @@ test.describe("located in Shibuya", () => {
   test.use({ geolocation: { latitude: 35.664, longitude: 139.7 }, permissions: ["geolocation"] });
 
   test("where you're staying becomes the start of days that don't start here and now", async ({ page }) => {
-    const pick = ["Sensō-ji Temple", "Tokyo Skytree", "Ameya-Yokochō"].map((n) => places.find((p) => p.name === n)!.id);
+    const pick = ["Sensō-ji", "Tokyo Skytree", "Ameya-Yokochō"].map((n) => places.find((p) => p.name === n)!.id);
     await page.clock.setFixedTime(new Date("2026-12-08T10:12:00+09:00"));
     await page.addInitScript((ids) => localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick);
     await page.goto("/#/tokyo");
