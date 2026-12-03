@@ -42,8 +42,10 @@ def similar(a, b, cover=0.5):
     return a == b or (len(short) >= (2 if cjk else 4) and short in long_ and len(short) / len(long_) >= cover)
 
 
-def names_match(bench_names, place):
-    mine = {norm(place["name"]), norm(place.get("local") or "")} - {""}
+def names_match(bench_names, place, aka=True):
+    # Any name the place carries counts: the app shows and searches them all (Daning Park is "Daning Lingshi Park").
+    # A closure is matched on the shown name only, since an alias can be an old neighbour's name.
+    mine = {norm(n) for n in [place["name"], place.get("local") or "", *(place.get("aka", []) if aka else [])]} - {""}
     # Publishers write "West Bund Museum (Centre Pompidou x West Bund)"; the part outside brackets is the name.
     theirs = {norm(b) for b in bench_names} | {norm(re.sub(r"\s*\(.*?\)", "", b)) for b in bench_names}
     return any(similar(b, n) for b in theirs - {""} for n in mine)
@@ -130,7 +132,7 @@ def evaluate(slug, places=None):
                  if b["confirmed"] and placement_error_km(b, p) > SLACK_KM]
     m["misplaced"] = len(misplaced)
 
-    closed = [(b, find(b, [p for p in places if names_match(b["names"], p)]))
+    closed = [(b, find(b, [p for p in places if names_match(b["names"], p, aka=False)]))
               for b in bench if b["kind"] == "closed" and b["status"] != "relocated"]
     m["closed_present"] = sum(1 for b, p in closed if p)
 
