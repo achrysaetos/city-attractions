@@ -39,6 +39,11 @@
 "reason": "Large bayside park with Ferris wheel",
 "by": "fact-check"
 },
+"Q10429485": {
+"verdict": "yes",
+"reason": "Ōkubo, Shin-Ōkubo Koreatown food streets",
+"by": "judge"
+},
 "Q1046736": {
 "verdict": "yes",
 "reason": "Landmark suspension bridge with walkway",
@@ -133,6 +138,11 @@
 "verdict": "yes",
 "reason": "Science Museum (Kagaku Gijutsukan), hands-on science museum",
 "by": "fact-check"
+},
+"Q10856006": {
+"verdict": "yes",
+"reason": "Nakano, Nakano Broadway's anime and collectibles malls",
+"by": "judge"
 },
 "Q10856007": {
 "verdict": "yes",
@@ -274,6 +284,11 @@
 "reason": "Shinjuku Loft live house, music venue",
 "by": "fact-check"
 },
+"Q11357338": {
+"verdict": "meh",
+"reason": "Sangen-jaya, local bar district (Sankaku Chitai)",
+"by": "judge"
+},
 "Q11362056": {
 "verdict": "no",
 "reason": "Setagaya Public Theatre, performance venue",
@@ -337,6 +352,11 @@
 "Q11418382": {
 "verdict": "meh",
 "reason": "Shinagawa Historical Museum, small local museum",
+"by": "judge"
+},
+"Q1141952": {
+"verdict": "yes",
+"reason": "Nihonbashi, the old merchant quarter around the Nihonbashi bridge and Mitsukoshi",
 "by": "judge"
 },
 "Q11419843": {
@@ -709,9 +729,19 @@
 "reason": "Akasaka Estate, closed imperial grounds",
 "by": "judge"
 },
+"Q11635923": {
+"verdict": "meh",
+"reason": "Akabane, local izakaya district",
+"by": "judge"
+},
 "Q11648348": {
 "verdict": "meh",
 "reason": "Suzugamori execution grounds, grim historic site",
+"by": "judge"
+},
+"Q11654956": {
+"verdict": "yes",
+"reason": "Monzennakachō, Tomioka Hachimangū and Fukagawa Fudōdō temple town",
 "by": "judge"
 },
 "Q116601": {
@@ -809,6 +839,11 @@
 "reason": "Business district; Tokyo Station, Naka-dori",
 "by": "fact-check"
 },
+"Q1197269": {
+"verdict": "no",
+"reason": "Nagatachō, the political district; the Diet Building is listed separately",
+"by": "judge"
+},
 "Q1200884": {
 "verdict": "yes",
 "reason": "Popular park with lake",
@@ -823,6 +858,11 @@
 "verdict": "yes",
 "reason": "Tokyo DisneySea theme park",
 "by": "fact-check"
+},
+"Q1203521": {
+"verdict": "yes",
+"reason": "Ebisu, dining and bar district with Yebisu Garden Place",
+"by": "judge"
 },
 "Q1204253": {
 "verdict": "yes",
@@ -854,10 +894,20 @@
 "reason": "Tokyo Fuji Art Museum, large western art collection in Hachioji",
 "by": "judge"
 },
+"Q1249041": {
+"verdict": "no",
+"reason": "Yaesu, business district on the east side of Tokyo Station",
+"by": "judge"
+},
 "Q1250321": {
 "verdict": "yes",
 "reason": "Soto Zen head temple in Tsurumi, near Tokyo/Kawasaki, open to visitors",
 "by": "fact-check"
+},
+"Q1268102": {
+"verdict": "no",
+"reason": "Kasumigaseki, government ministry district",
+"by": "judge"
 },
 "Q1307058": {
 "verdict": "no",
@@ -888,6 +938,11 @@
 "verdict": "yes",
 "reason": "Popular hiking mountain day trip with temple",
 "by": "fact-check"
+},
+"Q1332496": {
+"verdict": "no",
+"reason": "Ōtemachi, office district",
+"by": "judge"
 },
 "Q1338856": {
 "verdict": "yes",
@@ -938,6 +993,11 @@
 "verdict": "no",
 "reason": "Closed Oct 2023 for rebuilding",
 "by": "fact-check"
+},
+"Q1376701": {
+"verdict": "yes",
+"reason": "Yūrakuchō, izakaya under the railway arches by Ginza",
+"by": "judge"
 },
 "Q1378533": {
 "verdict": "yes",
@@ -1114,6 +1174,11 @@
 "reason": "Mount Kumotori, Tokyo's highest peak, hiking",
 "by": "judge"
 },
+"Q1795217": {
+"verdict": "meh",
+"reason": "Kyōbashi, office area with the Artizon Museum nearby",
+"by": "judge"
+},
 "Q183536": {
 "verdict": "yes",
 "reason": "Iconic 1958 lattice tower with observation decks",
@@ -1268,6 +1333,11 @@
 "verdict": "meh",
 "reason": "District around Zojoji/Tokyo Tower; sights listed separately",
 "by": "fact-check"
+},
+"Q265071": {
+"verdict": "yes",
+"reason": "Roppongi, nightlife and art district around Roppongi Hills and Midtown",
+"by": "judge"
 },
 "Q2660430": {
 "verdict": "yes",
@@ -1439,6 +1509,11 @@
 "reason": "Fukagawa Edo Museum, full-scale Edo townscape recreation",
 "by": "fact-check"
 },
+"Q3090689": {
+"verdict": "yes",
+"reason": "Fukagawa, old Edo shitamachi with the Fukagawa Edo Museum and Fudōdō",
+"by": "judge"
+},
 "Q3091005": {
 "verdict": "no",
 "reason": "Business/nightlife district with no specific sights",
@@ -1484,6 +1559,11 @@
 "reason": "Shibamata Taishakuten, temple and Tora-san old town",
 "by": "judge"
 },
+"Q3142926": {
+"verdict": "meh",
+"reason": "Takadanobaba, student and ramen district",
+"by": "judge"
+},
 "Q3176144": {
 "verdict": "yes",
 "reason": "Graves of the 47 Ronin",
@@ -1507,6 +1587,11 @@
 "Q3266874": {
 "verdict": "yes",
 "reason": "Kyu Shiba Rikyu Garden, Edo-era garden near Hamamatsucho",
+"by": "judge"
+},
+"Q3275957": {
+"verdict": "yes",
+"reason": "Kagurazaka, sloping street of former geisha lanes, French bistros and small shrines",
 "by": "judge"
 },
 "Q3329572": {
@@ -1578,6 +1663,11 @@
 "verdict": "no",
 "reason": "Hotel",
 "by": "fact-check"
+},
+"Q3536037": {
+"verdict": "yes",
+"reason": "Toyosu, home of the Toyosu fish market and teamLab Planets",
+"by": "judge"
 },
 "Q3541528": {
 "verdict": "no",
@@ -1664,6 +1754,11 @@
 "reason": "Stadium open only for events",
 "by": "fact-check"
 },
+"Q416131": {
+"verdict": "meh",
+"reason": "Akasaka, hotels, restaurants and Hie Shrine nearby; little of its own to see",
+"by": "judge"
+},
 "Q418096": {
 "verdict": "yes",
 "reason": "Electronics and otaku culture district",
@@ -1678,6 +1773,11 @@
 "verdict": "meh",
 "reason": "Park beside Tokyo Tower; views of tower",
 "by": "fact-check"
+},
+"Q430349": {
+"verdict": "meh",
+"reason": "Nishi-Shinjuku, skyscraper district; the Metropolitan Government observatories are listed separately",
+"by": "judge"
 },
 "Q4329112": {
 "verdict": "meh",
@@ -1723,6 +1823,11 @@
 "verdict": "meh",
 "reason": "National Diet Library, a research library; marginal for visitors",
 "by": "fact-check"
+},
+"Q4832008": {
+"verdict": "yes",
+"reason": "Azabu-Jūban, old shopping street with traditional shops",
+"by": "judge"
 },
 "Q4844361": {
 "verdict": "meh",
@@ -2138,6 +2243,11 @@
 "verdict": "meh",
 "reason": "Stadium, events/baseball only",
 "by": "fact-check"
+},
+"Q735384": {
+"verdict": "yes",
+"reason": "Shimokitazawa, vintage-shop and live-music neighbourhood",
+"by": "judge"
 },
 "Q7413191": {
 "verdict": "no",

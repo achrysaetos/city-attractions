@@ -32,7 +32,7 @@ CLASS_KEYWORDS = [
     (r"observation|tower|viewpoint|observatory deck", "view"),
     (r"castle|ruin|tomb|grave|cemetery|mausoleum|monument|memorial|archaeolog|historic|heritage|former residence|kofun|gate|fort|shukuba|ghetto|kominka|shell midden|statue|sculpture", "historic"),
     (r"skyscraper|bridge|building|architecture|pavilion|house|villa|mansion|residence|structure|library|aqueduct", "architecture"),
-    (r"street|thoroughfare|market|neighbo|district|quarter|old town|water town|shopping|alley|lane|square|plaza|concession|kagai|monzenmachi|prosperous area", "neighborhood"),
+    (r"street|thoroughfare|market|neighbo|district|quarter|old town|water town|shopping|alley|lane|square|plaza|concession|kagai|monzenmachi|prosperous area|chōchō|ōaza|^town$|shōtengai|yokochō", "neighborhood"),
     (r"zoo|aquarium|amusement|theme park|theatre|theater|stadium|arena|concert|onsen|bath|circus|opera", "entertainment"),
 ]
 
@@ -44,7 +44,7 @@ INSTITUTION = (
     r"sewage|substation|expressway|highway"
 )
 PLACE = (
-    r"road|river|canal|stream|ward|city|subdistrict|chōchō|administrative|residential|apartment|tower block|"
+    r"road|river|canal|stream|ward|city|subdistrict|administrative|residential|apartment|tower block|"
     r"office building|commercial building|condominium|dam|reservoir|town of|township|village|municipal|island|"
     r"bay|port|harbor|harbour|human settlement"
 )
@@ -123,9 +123,16 @@ def named_like_view(names):
     return any(VIEW_NAME.search(n.lower()) for n in names if n)
 
 
-def policy(labels):
-    labels = [l.lower() for l in labels if l]
-    for rule, pattern in (("never", NEVER), ("listed", LISTED)):
+# A named part of a city ("Kagurazaka", "Ichigaya"). Guides name every one in directions, so a mention is weak
+# evidence; only the ones people actually read about are destinations.
+AREA = re.compile(r"chōchō|ōaza|^town$|residential area")
+GONE = re.compile(r"demolished|destroyed")
+
+
+def policy(labels, curated=False):
+    """curated: a guide lists it as a sight today, which outweighs Wikidata calling an older building on the site gone."""
+    labels = [l.lower() for l in labels if l and not (curated and GONE.search(l.lower()))]
+    for rule, pattern in (("never", NEVER), ("listed", LISTED), ("area", AREA)):
         if any(pattern.search(l) for l in labels):
             return rule
     if labels and all(COMMERCIAL.search(l) or CURATED.search(l) for l in labels):
