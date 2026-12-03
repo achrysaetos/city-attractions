@@ -73,6 +73,8 @@ test.describe("the sheet's content drags the sheet", () => {
     const sheet = page.locator(".sheet");
     await page.locator(".sheet-handle").click();
     await expect(sheet).toHaveClass(/is-half/);
+    // The class flips before the slide ends; measured mid-slide, the swipe starts off the row.
+    await sheet.evaluate((e) => Promise.all(e.getAnimations().map((a) => a.finished)));
     const row = (await page.locator(".place-row").first().boundingBox())!;
     const x = row.x + row.width / 2;
 
