@@ -122,3 +122,29 @@ test.describe("in dark mode", () => {
     expect(await axeViolations(page), "place").toEqual([]);
   });
 });
+
+test("other names clear out from under the selected place's marker and name", async ({ page }) => {
+  await page.goto("/#tokyo");
+  await mapIdle(page);
+  await page.getByRole("combobox", { name: "Search places" }).fill("senso");
+  await expect(page.getByRole("option").first()).toBeVisible();
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".selected-label")).toBeVisible();
+  await page.waitForFunction(() => !window.__wander.map.isMoving());
+  await mapIdle(page);
+  const covered = () =>
+    page.evaluate(() => {
+      const map = window.__wander.map;
+      const canvas = map.getCanvas().getBoundingClientRect();
+      return [".selected-marker svg", ".selected-label"].flatMap((sel) => {
+        const r = document.querySelector(sel)!.getBoundingClientRect();
+        const box: [[number, number], [number, number]] = [
+          [r.left - canvas.left + 4, r.top - canvas.top + 4],
+          [r.right - canvas.left - 4, r.bottom - canvas.top - 4],
+        ];
+        return map.queryRenderedFeatures(box, { layers: ["place-pins", "place-labels-must"] }).map((f) => `${sel}: ${f.properties?.label}`);
+      });
+    });
+  // Placement settles a few frames after the camera does.
+  await expect.poll(covered, { timeout: 4000 }).toEqual([]);
+});

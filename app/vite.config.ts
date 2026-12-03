@@ -1,5 +1,8 @@
+import { createHash } from "node:crypto";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import preact from "@preact/preset-vite";
 import { defineConfig, type Plugin } from "vite";
+import { detailsPath, pinsPath, splitCity } from "./src/cityFiles.ts";
 
 /** The map chunks are imported dynamically so the UI paints first, but nothing should wait for the
  *  entry script to run before they start downloading. */
@@ -17,8 +20,50 @@ function preloadMap(): Plugin {
   };
 }
 
+const DATA = new URL("./public/data/", import.meta.url);
+const citySlugs = () => readdirSync(DATA).filter((f) => f.endsWith(".json") && f !== "cities.json").map((f) => f.slice(0, -5));
+const cityFiles = (slug: string) => {
+  const { pins, details } = splitCity(JSON.parse(readFileSync(new URL(`${slug}.json`, DATA), "utf8")));
+  return [[pinsPath(slug), JSON.stringify(pins)], [detailsPath(slug), JSON.stringify(details)]] as const;
+};
+
+/** Serves public/data/<city>.json as the pins and details files of src/cityFiles.ts. */
+function splitCityData(): Plugin {
+  return {
+    name: "split-city-data",
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const slug = /^\/data\/([\w-]+)\.(pins|details)\.json$/.exec(req.url ?? "")?.[1];
+        const file = slug && citySlugs().includes(slug) ? cityFiles(slug).find(([path]) => path === req.url) : undefined;
+        if (!file) return next();
+        res.setHeader("Content-Type", "application/json");
+        res.end(file[1]);
+      });
+    },
+    generateBundle() {
+      for (const slug of citySlugs()) for (const [path, source] of cityFiles(slug)) this.emitFile({ type: "asset", fileName: path.slice(1), source });
+    },
+  };
+}
+
+/** Writes sw.js with this build's app shell to precache, versioned by the shell's file names. */
+function serviceWorker(): Plugin {
+  return {
+    name: "service-worker",
+    apply: "build",
+    writeBundle(options, bundle) {
+      const built = Object.keys(bundle).filter((f) => f === "index.html" || f.startsWith("assets/"));
+      const icons = readdirSync(new URL("./public/icons/", import.meta.url)).map((f) => `icons/${f}`);
+      const shell = [...built, ...icons, "manifest.webmanifest", "data/cities.json"].map((f) => `/${f}`).sort();
+      const version = createHash("sha256").update(shell.join("\n")).update(readdirSync(DATA).map((f) => readFileSync(new URL(f, DATA))).join("")).digest("hex").slice(0, 12);
+      const source = readFileSync(new URL("./sw.js", import.meta.url), "utf8").replace("__VERSION__", version).replace("__SHELL__", JSON.stringify(shell));
+      writeFileSync(`${options.dir}/sw.js`, source);
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [preact(), preloadMap()],
+  plugins: [preact(), preloadMap(), splitCityData(), serviceWorker()],
   build: {
     rollupOptions: {
       output: { manualChunks: { maplibre: ["maplibre-gl"] } },
