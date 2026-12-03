@@ -1,3 +1,4 @@
+import { useSignalEffect } from "@preact/signals";
 import { useEffect, useLayoutEffect } from "preact/hooks";
 import * as S from "../state.ts";
 import { Chips } from "./Chips.tsx";
@@ -5,7 +6,7 @@ import { Explore } from "./Explore.tsx";
 import { LocateButton } from "./LocateButton.tsx";
 import { PlaceDetail } from "./PlaceDetail.tsx";
 import { Sheet } from "./Sheet.tsx";
-import { Toast } from "./Toast.tsx";
+import { MapStatus, Toast } from "./Toast.tsx";
 import { TopBar } from "./TopBar.tsx";
 
 /** Wide screens and phones in landscape get a left panel instead of a bottom sheet. */
@@ -27,10 +28,15 @@ export function App() {
     return () => removeEventListener("keydown", onKey);
   }, []);
 
+  useSignalEffect(() => {
+    document.getElementById("map")?.classList.toggle("is-loading", S.load.value.status === "loading");
+  });
+
   return (
     <>
       <TopBar />
       <Chips />
+      <MapStatus />
       <Sheet label={place ? place.name : `Places in ${cityName}`} fab={<LocateButton />}>
         <Explore hidden={!!place} />
         {place && <PlaceDetail key={place.id} place={place} />}

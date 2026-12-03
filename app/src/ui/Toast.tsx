@@ -1,5 +1,6 @@
 import { useEffect } from "preact/hooks";
 import * as S from "../state.ts";
+import { Icon } from "./icons.tsx";
 
 export function Toast() {
   const t = S.toast.value;
@@ -28,5 +29,22 @@ export function Toast() {
         </div>
       )}
     </div>
+  );
+}
+
+/** A thin progress bar while the city loads, and a pill when the basemap is failing. */
+export function MapStatus() {
+  const loading = S.load.value.status === "loading";
+  const issue = S.mapIssue.value;
+  return (
+    <>
+      <div class={`progress${loading ? " is-on" : ""}`} aria-hidden="true" />
+      {issue && (
+        <div class="map-issue" role="alert">
+          <Icon name="retry" size={16} />
+          {issue === "style" ? "The map couldn't load. Places still work in the list and search." : "Map tiles aren't loading. Check your connection."}
+        </div>
+      )}
+    </>
   );
 }
