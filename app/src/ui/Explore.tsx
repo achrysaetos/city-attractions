@@ -10,6 +10,7 @@ import { openLabel } from "../openNow.ts";
 import { awayFrom } from "./OpenStatus.tsx";
 import { Thumb } from "./Photo.tsx";
 import { SavedEntry } from "./Saved.tsx";
+import { TripDays } from "./TripDays.tsx";
 
 const PAGE = 40;
 const SLOW_MS = 12_000;
@@ -135,6 +136,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
             </p>
           )
         )}
+        <TripDays />
         {S.here.value && count > 0 && (
           <div class="segmented" role="group" aria-label="Sort places">
             <button type="button" aria-pressed={sort === "near"} onClick={() => S.setSort("near")}>Nearest</button>
@@ -144,7 +146,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
       </div>
       {count === 0 && filtered && (
         <div class="explore-empty">
-          <button type="button" class="button" onClick={() => S.setFilters(() => NO_FILTERS)}>Clear filters</button>
+          <button type="button" class="button" onClick={() => S.setFilters((f) => ({ ...NO_FILTERS, only: f.only }))}>Clear filters</button>
         </div>
       )}
       {count > 0 && (

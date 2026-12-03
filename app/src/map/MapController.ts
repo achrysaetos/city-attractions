@@ -11,7 +11,7 @@
 import { effect, signal } from "@preact/signals";
 import maplibregl, { type GeoJSONSource, type LngLatBoundsLike, type Map as MLMap, type MapMouseEvent, type Marker, type StyleSpecification } from "maplibre-gl";
 import type { CityEntry, Place, PlaceId } from "../domain.ts";
-import { CATEGORIES } from "../domain.ts";
+import { LEVELS, levelOf } from "../domain.ts";
 import { GLYPHS } from "../glyphs.ts";
 import * as S from "../state.ts";
 import { dark } from "../theme.ts";
@@ -51,7 +51,7 @@ export class MapController {
       pitchWithRotate: false,
       dragRotate: false,
       touchPitch: false,
-      attributionControl: { compact: true, customAttribution: "Places: OpenStreetMap, Wikidata, Wikivoyage (CC BY-SA)" },
+      attributionControl: { compact: true, customAttribution: "Places: OpenStreetMap, Wikidata, Wikivoyage (CC BY-SA) · Walking routes: OSRM, FOSSGIS" },
       fadeDuration: 250,
     });
     this.map.touchZoomRotate.disableRotation();
@@ -112,7 +112,7 @@ export class MapController {
   private onImageMissing = (e: { id: string }): void => {
     const pin = parsePinImageId(e.id);
     if (!pin || this.map.hasImage(e.id)) return;
-    const { image, pixelRatio } = drawPin(pin.glyph, pin.cat, pin.tier, Math.max(2, Math.ceil(devicePixelRatio)));
+    const { image, pixelRatio } = drawPin(pin.glyph, pin.level, Math.max(2, Math.ceil(devicePixelRatio)));
     this.map.addImage(e.id, image, { pixelRatio });
   };
 
@@ -308,7 +308,7 @@ function selectedElement(): HTMLElement {
 }
 
 function paintSelected(el: HTMLElement, p: Place): void {
-  const color = CATEGORIES[p.cat].color;
+  const color = LEVELS[levelOf(p)].fill;
   el.innerHTML = `<svg viewBox="0 0 44 56" width="44" height="56"><path d="M22 54c-1.2 0-2-1-2.6-2.2C14 41 4 33.5 4 22a18 18 0 0 1 36 0c0 11.5-10 19-15.4 29.8C24 53 23.2 54 22 54z" fill="${color}" stroke="#fff" stroke-width="3"/><g transform="translate(12.5 12.5) scale(1.27)"><path fill="#fff" d="${GLYPHS[p.glyph]}"/></g>${p.tier === "gem" ? '<path d="M37 2.5l1.6 4.1 4.1 1.6-4.1 1.6L37 14l-1.6-4.2-4.1-1.6 4.1-1.6z" fill="#e0a100" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/>' : ""}</svg>`;
   const label = document.createElement("span");
   label.className = "selected-label";

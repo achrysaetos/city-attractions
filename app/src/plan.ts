@@ -81,13 +81,26 @@ export function visitMinutes(p: Place): number {
 
 type Sim = { stops: Stop[]; cost: number };
 
-function simulate(order: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number, rivers: Barriers): Sim {
+type LegFn = (a: LngLat, b: LngLat) => Leg;
+
+/** legBetween with its answers kept: local search asks for the same pairs thousands of times. */
+function legCache(rivers: Barriers): LegFn {
+  const seen = new Map<string, Leg>();
+  return (a, b) => {
+    const k = `${a.lon},${a.lat},${b.lon},${b.lat}`;
+    let l = seen.get(k);
+    if (!l) seen.set(k, (l = legBetween(a, b, rivers)));
+    return l;
+  };
+}
+
+function simulate(order: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number, legOf: LegFn): Sim {
   let t = start.at;
   let pos: LngLat | null = start.from;
   let cost = 0;
   const stops: Stop[] = [];
   for (const p of order) {
-    const leg = pos ? legBetween(pos, p, rivers) : null;
+    const leg = pos ? legOf(pos, p) : null;
     const arrive = t + (leg?.min ?? 0);
     let begin = arrive;
     let issue: Issue | null = null;
@@ -184,7 +197,8 @@ export function planWalk(places: readonly Place[], start: PlanStart, scheduleOf:
     const s = scheduleOf(p);
     (s && spansOn(s, start.day).length === 0 ? closed : open).push(p);
   }
-  const cost = (o: readonly Place[]) => simulate(o, start, scheduleOf, visit, rivers).cost;
+  const legOf = legCache(rivers);
+  const cost = (o: readonly Place[]) => simulate(o, start, scheduleOf, visit, legOf).cost;
   let order: Place[] = [];
   if (open.length) {
     // With no start point, any stop can come first: try each and keep the best.
@@ -193,7 +207,7 @@ export function planWalk(places: readonly Place[], start: PlanStart, scheduleOf:
     const seeds = start.from ? [nearestNeighbour(null, start.from, open)] : open.slice(0, tries).map((f) => nearestNeighbour(f, null, open));
     order = seeds.map((s) => improve(s, cost)).reduce((a, b) => (cost(b) < cost(a) ? b : a));
   }
-  const { stops } = simulate(order, start, scheduleOf, visit, rivers);
+  const { stops } = simulate(order, start, scheduleOf, visit, legOf);
   const walks = stops.flatMap((x) => (x.leg?.mode === "walk" ? [x.leg] : []));
   const walkM = walks.reduce((s, l) => s + l.m, 0);
   const walkMin = walks.reduce((s, l) => s + l.min, 0);
@@ -222,11 +236,11 @@ export function formatDuration(min: number): string {
   return h ? (m ? `${h} h ${m} min` : `${h} h`) : `${m} min`;
 }
 
-const DAY_START = 9 * 60;
+export const DAY_START = 9 * 60;
 /** A plan that runs past this is more than a day. */
 export const DAY_END = 19 * 60 + 30;
 
-function addDays(t: LocalTime, n: number): LocalTime {
+export function addDays(t: LocalTime, n: number): LocalTime {
   const d = new Date(Date.UTC(t.year, t.month - 1, t.day + n));
   return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate(), dow: d.getUTCDay(), min: DAY_START };
 }
@@ -259,7 +273,7 @@ const centroid = (ps: readonly Pt[]): Pt => ({ lon: ps.reduce((s, p) => s + p.lo
 
 /** k-means from spread-out seeds, then members move out of overfull days to the nearest day with room.
  *  `firstShare` is how much of a full day the first day has, when it starts late. */
-function cluster(places: readonly Place[], k: number, visit: (p: Place) => number, firstShare: number): Place[][] {
+export function cluster(places: readonly Place[], k: number, visit: (p: Place) => number, firstShare: number): Place[][] {
   const mid = centroid(places);
   const seeds: Pt[] = [places.reduce((a, b) => (distanceM(mid, b) > distanceM(mid, a) ? b : a))];
   while (seeds.length < k) seeds.push(places.reduce((a, b) => (Math.min(...seeds.map((s) => distanceM(s, b))) > Math.min(...seeds.map((s) => distanceM(s, a))) ? b : a)));
@@ -304,7 +318,7 @@ function nearest(centres: readonly Pt[], p: Pt): number {
 }
 
 /** Day one starts where you are when there's a start point; the rest follow by proximity. */
-function orderDays(groups: Place[][], start: PlanStart): Place[][] {
+export function orderDays(groups: Place[][], start: PlanStart): Place[][] {
   if (!start.from || groups.length < 2) return groups;
   const from = start.from;
   const [first, ...rest] = groups;
@@ -314,7 +328,7 @@ function orderDays(groups: Place[][], start: PlanStart): Place[][] {
 }
 
 /** A place shut all day on its day moves to the open day whose group is nearest. */
-function moveClosed(groups: Place[][], starts: readonly PlanStart[], scheduleOf: (p: Place) => Schedule | null): Place[][] {
+export function moveClosed(groups: Place[][], starts: readonly PlanStart[], scheduleOf: (p: Place) => Schedule | null): Place[][] {
   const out = groups.map((g) => [...g]);
   const openOn = (p: Place, i: number) => {
     const s = scheduleOf(p);
