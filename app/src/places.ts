@@ -53,7 +53,7 @@ const obj = (v: unknown): Row | null => (v && typeof v === "object" && !Array.is
 
 function details(r: Row): Partial<Place> {
   const out: { -readonly [K in keyof Place]?: Place[K] } = {};
-  for (const k of ["hours", "fee", "asOf", "web", "heritage", "since", "best", "visit", "tip"] as const) {
+  for (const k of ["hours", "fee", "hoursAsOf", "feeAsOf", "web", "heritage", "since", "best", "visit", "tip"] as const) {
     const v = str(r[k]);
     if (v) out[k] = cleanText(v);
   }
