@@ -8,7 +8,7 @@ def place(views=0, sitelinks=0, voyage=None, mentioned=False, heritage=False, to
     p.views = views
     p.mentioned = mentioned
     p.voyage = {"kind": voyage, "content": ""} if voyage else None
-    p.entity = {"sitelinks": sitelinks, "heritage": ["Q1"] if heritage else []}
+    p.entity = {"sitelinks": sitelinks, "heritage": ["Q1"] if heritage else [], "class_labels": []}
     p.osm_tags = {"tourism": tourism} if tourism else {}
     return p
 

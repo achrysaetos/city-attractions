@@ -1,0 +1,14 @@
+id	hypothesis	change	before	after	delta	tests	verdict	note
+1	city boundary filter	area.py polygon, prune out-of-city coords	0.7829	0.7832	+0.0003	outside_city 2->0, places 756->685	kept	judged-no out-of-city places removed
+2	class policy: never/listed/commercial/curated	categories.policy + worth_visiting gate	0.7832	0.8093	+0.026	p@300 .773->.933; lost Shanghai Centre Theatre, Grand Stage	kept	voyage listing overrides town/ward
+3	same-name cross-QID merge + stricter fragment merge	same_place	0.8093	0.8116	+0.002	dupes 4->3 (remaining are distinct)	kept	Tokyo check pending
+4	detach human/event entities from OSM/voyage places	gather	0.8116	0.8086	-0.003	+15 OSM-only places, Sihang split into dup	reverted	qid stays event id; needs entity/qid separation
+5	gem = listed, <10k views, rank>60	tier rule	0.8072	0.8191	+0.012	gem_tier_yes .725->.88, gem share 40%->18%	kept	validate on Tokyo
+6	category order: osm specific > name > classes > building	category()	0.8191	0.8203	+0.001	category_ok .864->.88	kept	
+7	closure overlay curation/<city>.json (fact-checked, cited); harness ignores benchmark recall entries the benchmark itself lists as closed	build()+evaluate	0.8203	0.8470	+0.027	closed_present 5->0; gem_tier_yes .88->.904; PR1 rebaselined 0.7802	kept	weak: Dino Beach (SmartShanghai only)
+8	streets: Wikidata streets (no coords) located by OSM name; admitted when guide prose names them (addresses/stations stripped); minor streets get no mention bonus	gather/worth_visiting/score	0.8367	0.8500	+0.013	area_found .344->.50; p@300 .94->.923 (arterials like Lancun Rd)	kept	296 more Shanghai judgments (quick judge, generic reasons)
+9	drop streets that are mostly primary/secondary OSM ways	worth_visiting	0.8500	0.8478	-0.002	drops Huashan Rd (benchmark area) with 3 arterials; most arterials enter by other routes	reverted	
+10	Tokyo rebuilt with all rules + closure overlay (22)	all	0.7561 (PR1)	0.7864	+0.030	outside 5->0, dupes 7->0, closed 11->4, p@300 .80->.905	kept	
+11	neighbourhoods with their own Wikivoyage district article count as listed; "Shinjuku Golden Gai" matches "Golden Gai" in prose; NEVER += human, arson, crime, structure fire, animation studio	worth_visiting/mention_keys/policy	TK 0.7864 SH 0.8500	TK 0.7981 SH 0.8500	+0.012 TK	Harajuku + Golden Gai found; must_see_top100 .75->.806; Grant/Myojo fire/Bandai gone	kept	admin wards excluded (Pudong jumped to icon otherwise)
+12	neighbourhoods need a guide listing or district page (not a prose mention)	policy	TK 0.7791 SH 0.8500	TK 0.7659 SH 0.8333	-0.013	lost Harajuku-like areas and must-sees; replacements no better	reverted	Tokyo now fully judged (473): PR1 0.7446 vs 0.7791
+13	Tokyo tail closure pass (+7 cited) and 173 more Tokyo judgments; 5 duplicate verdicts re-judged once the duplicate was merged away	curation/judgments	TK 0.7821	TK 0.7895	+0.007	closed_present 4->1; PR1 rescored 0.7454 on same judgments	kept	

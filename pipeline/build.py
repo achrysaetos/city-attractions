@@ -2,15 +2,18 @@ import json, math, re, sys, unicodedata
 from pathlib import Path
 
 import categories
-from osm import fetch_osm
+import cities
+from area import city_area
+from osm import fetch_osm, locate_streets
 from pageviews import views_for
-from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki
-from wikivoyage import fetch_listings, page_texts
+from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, streets_in
+from wikivoyage import district_titles, fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
 OUT = ROOT.parent / "app" / "public" / "data"
 ICONS = 25
 GEM_MAX_VIEWS = 10000
+GEM_MIN_RANK = 60
 OSM_TOURISM = {"attraction", "museum", "gallery", "viewpoint", "zoo", "aquarium", "theme_park"}
 OSM_HISTORIC = {"castle", "ruins", "archaeological_site", "monument", "building", "manor", "tomb", "city_gate",
                 "temple", "shrine", "fort", "house", "monastery", "church", "pagoda", "palace"}
@@ -49,6 +52,7 @@ class Place:
         self.entity = None
         self.views = 0
         self.mentioned = False
+        self.district = False
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -111,10 +115,19 @@ def gather(city):
         p.names.setdefault("voyage", v["name"])
         p.names.setdefault("voyage_alt", v["alt"])
 
-    for q in box_ok:
+    for q in sorted(box_ok):
         place_for(q).qid = q
 
-    entities = fetch_entities(list(by_qid), ["en", lang, "zh" if lang != "zh" else "ja"])
+    streets = {q: n for q, n in streets_in(city["wikidata"], lang).items() if q not in by_qid}
+    located = locate_streets(streets.values(), city["bbox"])
+    for q, name in sorted(streets.items()):
+        if name in located:
+            p = place_for(q)
+            p.qid = q
+            p.coords["osm"] = located[name]
+            p.names.setdefault("name", name)
+
+    entities = fetch_entities(list(by_qid), cities.label_langs(city))
     cls_labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
     for q, p in list(by_qid.items()):
         e = entities.get(q)
@@ -129,26 +142,71 @@ def gather(city):
         for l, v in e["labels"].items():
             p.names.setdefault(f"wd:{l}", v)
 
+    in_city = city_area(city)
+    for p in list(by_qid.values()) + loose:
+        p.coords = {k: c for k, c in p.coords.items() if in_city(c)}
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
-    corpus = norm(" ".join(raw for _, raw in page_texts(city["wikivoyage_prefix"])))
+    prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
+    corpus = norm(" ".join(prose))
+    districts = {norm(t.rsplit("/", 1)[-1]) for t in district_titles(city["wikivoyage_prefix"])[1:]}
     for p in places:
-        p.mentioned = any(len(k) >= 4 and k in corpus for k in p.keys())
+        p.mentioned = any(k in corpus for k in mention_keys(p, districts))
+        p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
     return places, entities
 
 
+PRACTICAL = re.compile(r"\|\s*(address|directions|phone|tollfree|fax|email|url|hours|price|lat|long|checkin|checkout|lastedit|image|wikidata|wikipedia)\s*=[^|}]*")
+
+
+STATION = re.compile(r"[\w'-]+ (?:road|rd|lu|street|st|dori|douri)\.?\]*\s*(?:metro |subway |railway |train )?(?:station|stop|exit)|\w+路站", re.I)
+
+
+def mention_keys(p, districts):
+    """Names a guide's prose would use. "Changle Road" is written "Changle Lu" or "Changle Rd", "Shinjuku Golden Gai"
+    is "Golden Gai" inside the Shinjuku article, and CJK names are short."""
+    keys = {k for k in p.keys() if len(k) >= 4 or (len(k) >= 3 and not k.isascii())}
+    keys |= {k[:-4] + s for k in keys if k.endswith("road") and len(k) > 7 for s in ("lu", "rd")}
+    for n in p.names.values():
+        first, _, rest = (n or "").partition(" ")
+        if norm(first) in districts and " " in rest.strip():
+            keys.add(norm(rest))
+    return keys
+
+
+def full_names(p):
+    return {k for k in (norm(n) for n in p.names.values() if n) if len(k) >= 2}
+
+
+def similar_keys(a, b):
+    """Some name of one is most of some name of the other ("sensoji" ~ "sensojitemple"; not "歌舞伎町" ~ a hotel named after it)."""
+    for x in a:
+        for y in b:
+            short, long_ = sorted((x, y), key=len)
+            if short == long_ or (short in long_ and len(short) / len(long_) >= 0.5):
+                return True
+    return False
+
+
+def same_place(p, q):
+    d = km(p.coord(), q.coord())
+    same_name = bool(full_names(p) & full_names(q))
+    if p.qid and q.qid and p.qid != q.qid:
+        return same_name and d < 0.5
+    return (same_name and d < 1.5) or (d < 0.8 and similar_keys(p.keys(), q.keys()))
+
+
 def merge_duplicates(places):
-    places.sort(key=lambda p: (p.qid is None, -len(p.osm_ids)))
+    places.sort(key=lambda p: (p.qid is None, -(p.entity["sitelinks"] if p.entity else 0), -len(p.osm_ids),
+                               p.qid or "", sorted(p.osm_ids), p.names.get("voyage") or ""))
     grid, kept = {}, []
     for p in places:
         c = p.coord()
         cell = (round(c[0] * 100), round(c[1] * 100))
         match = None
-        for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
+        for dx in (-2, -1, 0, 1, 2):
+            for dy in (-2, -1, 0, 1, 2):
                 for q in grid.get((cell[0] + dx, cell[1] + dy), []):
-                    if p.qid and q.qid and p.qid != q.qid:
-                        continue
-                    if p.keys() & q.keys() and km(c, q.coord()) < 0.8:
+                    if not match and same_place(p, q):
                         match = q
         if match:
             match.osm_ids += p.osm_ids
@@ -166,7 +224,9 @@ def merge_duplicates(places):
 
 def category(p):
     labels = p.entity["class_labels"] if p.entity else []
-    cat = categories.from_osm(p.osm_tags) or categories.from_classes(labels)
+    specific = {k: v for k, v in p.osm_tags.items() if k != "building"}
+    cat = categories.from_osm(specific) or categories.from_name(p.names.values()) \
+        or categories.from_classes(labels) or categories.from_osm(p.osm_tags)
     if not cat and p.voyage:
         cat = categories.from_classes([p.voyage["name"], p.voyage["content"][:80]]) or "sight"
     if not cat and p.osm_tags.get("tourism") == "attraction":
@@ -177,13 +237,19 @@ def category(p):
 def worth_visiting(p, cat):
     labels = p.entity["class_labels"] if p.entity else []
     curated = bool(p.voyage and p.voyage["kind"] == "see")
+    rule = categories.policy(labels)
+    listed = bool(p.voyage) or p.district
+    vouched = listed or bool(p.entity and p.entity["heritage"]) or p.osm_tags.get("tourism") in OSM_TOURISM - {"attraction"}
+    if rule == "never" or (rule == "listed" and not listed) or (rule == "commercial" and not vouched) \
+            or (rule == "curated" and not (vouched or p.mentioned)):
+        return False
     if categories.rejected(labels, curated) and not p.osm_tags.get("tourism"):
         return False
     if p.voyage and p.voyage["kind"] == "see":
         return True
     if not cat:
         return False
-    if p.voyage:
+    if p.voyage or (p.mentioned and streetlike(p)):
         return True
     if p.entity:
         e = p.entity
@@ -192,10 +258,24 @@ def worth_visiting(p, cat):
     return bool(t.get("name:en") or t.get("website") or t.get("wikipedia") or t.get("tourism") in ("museum", "viewpoint"))
 
 
+def minor_street(p):
+    """A street a guide merely names (often in directions) is weak evidence; a famous one has many wikis."""
+    return streetlike(p) and p.entity["sitelinks"] < 4
+
+
+def labels_of(p):
+    return p.entity["class_labels"] if p.entity else []
+
+
+def streetlike(p):
+    labels = labels_of(p)
+    return bool(labels) and all(categories.STREETLIKE.search(l) for l in labels)
+
+
 def score(p):
     pop = min(1, math.log10(1 + p.views) / 5.5)
     notab = min(1, math.log10(1 + (p.entity["sitelinks"] if p.entity else 0)) / 2)
-    editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0.85 if p.mentioned else 0
+    editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0.85 if p.mentioned and not minor_street(p) else 0
     heritage = 1 if p.entity and p.entity["heritage"] else 0
     tourism = 0.5 if p.osm_tags.get("tourism") in OSM_TOURISM else 0
     return round(0.5 * pop + 0.2 * notab + 0.2 * editorial + 0.07 * heritage + 0.03 * tourism, 4)
@@ -214,6 +294,13 @@ def local_name(p, lang, name):
             return v
 
 
+def closures(slug):
+    """IDs a fact-check found closed, demolished or moved away, each with a cited source (curation/<city>.json)."""
+    path = ROOT / "curation" / f"{slug}.json"
+    checked = json.loads(path.read_text()) if path.exists() else {}
+    return {i for i, c in checked.items() if c["status"] in ("closed", "demolished", "relocated") and c.get("source")}
+
+
 def build(slug, city):
     lang = city["local_lang"]
     places, _ = gather(city)
@@ -226,10 +313,13 @@ def build(slug, city):
         if p.entity:
             p.views = sum(views.get((l, t), 0) for l, t in p.entity["wiki"].items() if l in ("en", lang))
 
+    gone = closures(slug)
     out = []
     for p in places:
         cat = category(p)
         if not worth_visiting(p, cat):
+            continue
+        if {p.qid, *p.osm_ids} & gone:
             continue
         name = display_name(p, lang)
         if not name:
@@ -252,14 +342,15 @@ def build(slug, city):
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
             "img": p.entity["image"] if p.entity else None,
             "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
-            "_quality": bool(p.voyage and p.voyage["kind"] == "see") or p.mentioned or bool(p.entity and p.entity["heritage"]),
+            "_listed": bool(p.voyage),
         })
 
-    out.sort(key=lambda x: -x["score"])
+    out.sort(key=lambda x: (-x["score"], x["id"]))
     for i, x in enumerate(out):
         x["rank"] = i + 1
-        quality = x.pop("_quality")
-        x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if quality and x["views"] < GEM_MAX_VIEWS else "spot"
+        listed = x.pop("_listed")
+        gem = listed and x["views"] < GEM_MAX_VIEWS and x["rank"] > GEM_MIN_RANK
+        x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if gem else "spot"
     OUT.mkdir(parents=True, exist_ok=True)
     doc = {"city": slug, "name": city["name"], "center": city["center"], "bbox": city["bbox"], "places": out}
     (OUT / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
@@ -267,7 +358,23 @@ def build(slug, city):
     return doc
 
 
+def write_city_index(config):
+    index = []
+    for slug, c in config.items():
+        path = OUT / f"{slug}.json"
+        if path.exists():
+            index.append({"slug": slug, "name": c["name"], "center": c["center"], "bbox": c["bbox"],
+                          "count": len(json.loads(path.read_text())["places"]),
+                          "directions": cities.DIRECTIONS[c["directions"]]})
+    lines = ",\n".join(" " + json.dumps(e, ensure_ascii=False) for e in index)
+    (OUT / "cities.json").write_text(f"[\n{lines}\n]\n")
+
+
 if __name__ == "__main__":
-    cities = json.loads((ROOT / "cities.json").read_text())
-    for slug in sys.argv[1:] or cities:
-        build(slug, cities[slug])
+    config = cities.load()
+    unknown = [s for s in sys.argv[1:] if s not in config]
+    if unknown:
+        sys.exit(f"unknown city {', '.join(unknown)}; add it to cities.json (python3 add_city.py <name>)")
+    for slug in sys.argv[1:] or config:
+        build(slug, config[slug])
+    write_city_index(config)

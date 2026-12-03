@@ -1,0 +1,134 @@
+import { CATEGORIES, TIERS, type Category, type CitySlug, type LngLat, type Place, type PlaceId, type Tier } from "./domain.ts";
+import type { Glyph } from "./glyphs.ts";
+import { md5 } from "./md5.ts";
+
+export type CityData = {
+  readonly slug: CitySlug;
+  /** Sorted by rank, best first. */
+  readonly places: readonly Place[];
+  readonly byId: ReadonlyMap<PlaceId, Place>;
+};
+
+export async function loadCityData(slug: CitySlug, signal?: AbortSignal): Promise<CityData> {
+  const res = await fetch(`/data/${slug}.json`, { signal });
+  if (!res.ok) throw new Error(`HTTP ${res.status} for ${slug}`);
+  return parseCityData(slug, await res.json());
+}
+
+type Row = Record<string, unknown>;
+const str = (v: unknown): string | null => (typeof v === "string" && v.trim() ? v.trim() : null);
+
+export function parseCityData(slug: CitySlug, json: unknown): CityData {
+  const rows = (json as { places?: unknown }).places;
+  if (!Array.isArray(rows)) throw new Error(`No places in ${slug}`);
+  const places: Place[] = [];
+  for (const r of rows as Row[]) {
+    const id = str(r.id), name = str(r.name);
+    const { lat, lon, rank } = r;
+    if (!id || !name || typeof lat !== "number" || typeof lon !== "number" || typeof rank !== "number") continue;
+    if (!(typeof r.cat === "string" && r.cat in CATEGORIES) || !(typeof r.tier === "string" && r.tier in TIERS)) continue;
+    const cat = r.cat as Category;
+    places.push({
+      id: id as PlaceId,
+      name: cleanText(name),
+      local: str(r.local),
+      lat,
+      lon,
+      cat,
+      tier: r.tier as Tier,
+      rank,
+      glyph: glyphFor(cat, name),
+      why: cleanWhy(str(r.why)),
+      wiki: str(r.wiki),
+      img: str(r.img),
+    });
+  }
+  places.sort((a, b) => a.rank - b.rank);
+  return { slug, places, byId: new Map(places.map((p) => [p.id, p])) };
+}
+
+const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", mdash: "—", ndash: "–", hellip: "…", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“" };
+
+function cleanText(s: string): string {
+  return s
+    .replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e: string) => {
+      if (e[0] === "#") return String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));
+      return ENTITIES[e.toLowerCase()] ?? m;
+    })
+    .replace(/<br\s*\/?>/gi, " ")
+    .replace(/<[^>]+>/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** Wikivoyage residue such as "alt=JR East|25px|link= JR lines" or "Tokyo | Japan" is not a reason to visit. */
+function cleanWhy(raw: string | null): string | null {
+  if (!raw) return null;
+  const s = cleanText(raw);
+  if (/\||\[\[|\]\]|\{\{|\}\}|\b(alt|link|thumb)=|\d+px\b/.test(s)) return null;
+  return s.length >= 20 ? s : null;
+}
+
+function glyphFor(cat: Category, name: string): Glyph {
+  if (cat === "religious") {
+    if (/shrine|jinja|jingu|jingū|taisha|hachiman|inari|tenmang|g[uū]$/i.test(name)) return "religious-shinto";
+    if (/church|cathedral|chapel|basilica/i.test(name)) return "religious-christian";
+  }
+  if (cat === "nature" && /garden|[- ]en$|teien|yuan$/i.test(name)) return "garden";
+  return CATEGORIES[cat].glyph;
+}
+
+export function distanceM(a: LngLat, b: LngLat): number {
+  const rad = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * rad, dLon = (b.lon - a.lon) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLon / 2) ** 2;
+  return 2 * 6371000 * Math.asin(Math.sqrt(h));
+}
+
+/** 80 m/min with a 1.3 detour factor for street grids. */
+export function walkMinutes(m: number): number {
+  return Math.max(1, Math.round((m * 1.3) / 80));
+}
+
+export function formatDistance(m: number): string {
+  if (m < 950) return `${Math.max(10, Math.round(m / 10) * 10)} m`;
+  return m < 9500 ? `${(m / 1000).toFixed(1)} km` : `${Math.round(m / 1000).toLocaleString("en")} km`;
+}
+
+/** "8 min walk" up to an hour, then the distance alone. */
+export function formatTrip(m: number): string {
+  const min = walkMinutes(m);
+  return min <= 60 ? `${min} min walk` : formatDistance(m);
+}
+
+export function nearby(places: readonly Place[], p: LngLat & { id?: PlaceId }, n: number): { place: Place; m: number }[] {
+  return places
+    .filter((q) => q.id !== p.id)
+    .map((q) => ({ place: q, m: distanceM(p, q) }))
+    .sort((a, b) => a.m - b.m)
+    .slice(0, n);
+}
+
+export function insideBBox(p: LngLat, [s, w, n, e]: readonly [number, number, number, number]): boolean {
+  return p.lat >= s && p.lat <= n && p.lon >= w && p.lon <= e;
+}
+
+const COMMONS_WIDTHS = [250, 330, 500, 960] as const;
+export type PhotoWidth = (typeof COMMONS_WIDTHS)[number];
+
+/** Direct upload.wikimedia.org thumbnail, skipping Special:FilePath's two redirects. */
+export function photoUrl(file: string, width: PhotoWidth): string {
+  const name = file.replace(/ /g, "_");
+  const hash = md5(name);
+  const enc = encodeURIComponent(name);
+  const suffix = /\.svg$/i.test(name) ? ".png" : "";
+  return `https://upload.wikimedia.org/wikipedia/commons/thumb/${hash[0]}/${hash.slice(0, 2)}/${enc}/${width}px-${enc}${suffix}`;
+}
+
+export function photoSrcset(file: string): string {
+  return COMMONS_WIDTHS.map((w) => `${photoUrl(file, w)} ${w}w`).join(", ");
+}
+
+export function commonsPage(file: string): string {
+  return `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, "_"))}`;
+}

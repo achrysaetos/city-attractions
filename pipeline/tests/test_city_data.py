@@ -74,14 +74,12 @@ class CityData(unittest.TestCase):
             lon, lat = doc["center"]
             self.assertTrue(s < lat < n and w < lon < e, (doc["center"], doc["bbox"]))
 
-    @unittest.expectedFailure  # ranking thread owns the fix: no bbox filter, so Soarin' (California) is in Shanghai
     def test_every_place_is_inside_the_city(self):
         def outside(doc):
             s, w, n, e = doc["bbox"]
             return [p["name"] for p in doc["places"] if not (s <= p["lat"] <= n and w <= p["lon"] <= e)]
         self.assertNoneIn(outside)
 
-    @unittest.expectedFailure  # ranking thread owns the fix: different QIDs and disambiguation pages survive dedupe
     def test_no_two_places_share_a_name_within_400_m(self):
         def dupes(doc):
             by_name = defaultdict(list)

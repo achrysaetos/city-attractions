@@ -29,9 +29,9 @@ class MergeDuplicates(unittest.TestCase):
         b = place("senso ji", 35.7149, 139.7968, src="voyage")
         self.assertEqual(len(merge_duplicates([a, b])), 1)
 
-    def test_same_name_over_a_kilometre_apart_stays_separate(self):
+    def test_same_name_two_kilometres_apart_stays_separate(self):
         a = place("Hachiman Shrine", 35.700, 139.700)
-        b = place("Hachiman Shrine", 35.712, 139.700)
+        b = place("Hachiman Shrine", 35.720, 139.700)
         self.assertEqual(len(merge_duplicates([a, b])), 2)
 
     def test_different_names_close_together_stay_separate(self):

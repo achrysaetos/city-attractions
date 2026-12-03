@@ -9,8 +9,8 @@ function watchErrors(page: Page) {
 }
 
 async function openPlace(page: Page, name: string) {
-  const search = page.getByPlaceholder("Search places");
-  const result = page.locator('[role="option"], #results li').filter({ hasText: name }).first();
+  const search = page.getByRole("combobox", { name: "Search places" });
+  const result = page.getByRole("option").filter({ hasText: name }).first();
   await expect(async () => {
     await search.fill("");
     await search.fill(name);
