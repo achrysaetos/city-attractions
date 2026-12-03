@@ -77,7 +77,8 @@ def gather(city):
 
     labels = class_labels([c for cs in box.values() for c in cs])
     box_ok = {q for q, cs in box.items()
-              if categories.from_classes([labels.get(c, "") for c in cs])}
+              if categories.from_classes([labels.get(c, "") for c in cs])
+              or any(re.search(r"central station|railway station", labels.get(c, "")) for c in cs)}
 
     by_qid, loose = {}, []
 
@@ -278,6 +279,8 @@ def merge_duplicates(places):
 def category(p):
     labels = p.entity["class_labels"] if p.entity else []
     specific = {k: v for k, v in p.osm_tags.items() if k != "building"}
+    if any(re.search(r"station", l) for l in labels) and p.entity and p.entity["heritage"]:
+        return "architecture"  # Tokyo Station's red-brick Marunouchi building
     cat = categories.from_osm(specific) or categories.from_name(p.names.values()) \
         or categories.from_classes(labels) or categories.from_osm(p.osm_tags)
     if not cat and p.voyage:
@@ -298,8 +301,12 @@ def worth_visiting(p, cat):
             or (rule == "area" and not (p.voyage or (p.district and p.views >= AREA_MIN_VIEWS / 2.5)
                                         or (p.mentioned and p.views >= AREA_MIN_VIEWS))):
         return False
-    if categories.rejected(labels, curated) and not p.osm_tags.get("tourism"):
+    # A station, school or office is no sight, unless it is a designated landmark the guide talks about (Tokyo Station).
+    landmark = bool(p.entity and p.entity["heritage"]) and (p.mentioned or bool(p.voyage))
+    if categories.rejected(labels, curated) and not p.osm_tags.get("tourism") and not landmark:
         return False
+    if any(re.search(r"station", l) for l in labels) and not landmark:
+        return False  # admitted for Tokyo Station; an ordinary stop is how you get there, not where you go
     names = [p.names.get(k) for k in ("voyage", "wd:en", "name:en", "name")]
     if categories.named_like_event(names) or (not p.qid and not p.voyage and categories.named_like_view(names)):
         return False
@@ -393,13 +400,38 @@ def distinguish_from_areas(kept, out):
             x["name"] += " Shrine" if re.search(r"(jinja|gū|shrine)$", norm(x["name"])) else " Temple"
 
 
+def wiki_title(p):
+    """The English Wikipedia title, the name most travellers know ("Ueno Park", not "Ueno Imperial Grant Park"),
+    without its disambiguation ("Kanda Shrine", not "Kanda Shrine (Tokyo)")."""
+    title = p.entity["wiki"].get("en") if p.entity else None
+    if not title:
+        return None
+    while re.search(r"\s*\([^)]*\)$|,\s*\S+(\s\S+)?$", title):
+        title = re.sub(r"\s*\([^)]*\)$|,\s*\S+(\s\S+)?$", "", title)
+    label = p.names.get("wd:en") or ""
+    # A title that shares no word with the label is a translation ("Memory Lane" for Omoide Yokochō).
+    shared = set(re.findall(r"\w{3,}", norm_words(title))) & set(re.findall(r"\w{3,}", norm_words(label)))
+    return title if shared or not label else None
+
+
+def norm_words(text):
+    return unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
+
+
 def display_name(p, lang):
-    guide, wiki = p.names.get("voyage"), p.names.get("wd:en")
+    guide, wiki = p.names.get("voyage"), wiki_title(p) or p.names.get("wd:en")
     if wiki and is_area(p):
         return wiki  # the neighbourhood, not the guide's crossing or garden inside it
     if guide and wiki and norm(wiki) in norm(guide) and len(guide) > len(wiki) + 12:
         return wiki  # "The Bund" over the guide's section title "The Bund and the International Settlement"
-    for k in ("voyage", "wd:en", "name:en", "name", f"wd:{lang}"):
+    label = p.names.get("wd:en") or wiki
+    extra = norm(label or "").replace(norm(guide or ""), "", 1)
+    if guide and label and norm(guide) in norm(label) and len(extra) > 4 \
+            and extra not in ("temple", "shrine", "garden", "gardens", "park", "museum", "tokyo", "shanghai", "kyoto"):
+        return label  # the garden inside Meiji Shrine, not a second "Meiji Shrine"
+    if guide or wiki:
+        return guide or wiki
+    for k in ("name:en", "name", f"wd:{lang}"):
         if p.names.get(k):
             return p.names[k]
 
