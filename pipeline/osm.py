@@ -1,7 +1,8 @@
-import urllib.parse
+import re, urllib.parse
 from http_cache import fetch_json
 
 OVERPASS = "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+STREET_HIGHWAYS = "primary|secondary|tertiary|unclassified|residential|living_street|pedestrian|footway"
 
 SELECTORS = [
     'nwr["tourism"~"^(attraction|museum|gallery|viewpoint|zoo|aquarium|theme_park)$"]["name"]',
@@ -12,6 +13,7 @@ SELECTORS = [
     'nwr["building"]["name"]["wikidata"]["height"]',
     'nwr["amenity"~"^(marketplace|theatre)$"]["name"]["wikidata"]',
     'nwr["heritage"]["name"]',
+    f'way["highway"~"^({STREET_HIGHWAYS})$"]["name"]["wikidata"]',
 ]
 
 
@@ -34,3 +36,22 @@ def fetch_osm(city):
             "tags": tags,
         })
     return places
+
+
+def locate_streets(names, bbox):
+    """name -> centre of the named street: the way centre nearest the mean of all its ways."""
+    s, w, n, e = bbox
+    rx = "|".join(sorted({re.escape(x) for x in names}))
+    q = (f'[out:json][timeout:300];way["highway"~"^({STREET_HIGHWAYS})$"]["name"~"^({rx})$"]'
+         f'({s},{w},{n},{e});out center tags;')
+    data = fetch_json(OVERPASS, data="data=" + urllib.parse.quote(q))
+    by_name = {}
+    for el in data["elements"]:
+        c = el.get("center")
+        if c:
+            by_name.setdefault(el["tags"]["name"], []).append((c["lat"], c["lon"]))
+    out = {}
+    for name, pts in by_name.items():
+        mid = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
+        out[name] = min(pts, key=lambda p: (p[0] - mid[0]) ** 2 + (p[1] - mid[1]) ** 2)
+    return out

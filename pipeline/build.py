@@ -3,9 +3,9 @@ from pathlib import Path
 
 import categories
 from area import city_area
-from osm import fetch_osm
+from osm import fetch_osm, locate_streets
 from pageviews import views_for
-from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki
+from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, streets_in
 from wikivoyage import fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
@@ -116,6 +116,15 @@ def gather(city):
     for q in sorted(box_ok):
         place_for(q).qid = q
 
+    streets = {q: n for q, n in streets_in(city["wikidata"], lang).items() if q not in by_qid}
+    located = locate_streets(streets.values(), city["bbox"])
+    for q, name in sorted(streets.items()):
+        if name in located:
+            p = place_for(q)
+            p.qid = q
+            p.coords["osm"] = located[name]
+            p.names.setdefault("name", name)
+
     entities = fetch_entities(list(by_qid), ["en", lang, "zh" if lang != "zh" else "ja"])
     cls_labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
     for q, p in list(by_qid.items()):
@@ -135,10 +144,23 @@ def gather(city):
     for p in list(by_qid.values()) + loose:
         p.coords = {k: c for k, c in p.coords.items() if in_city(c)}
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
-    corpus = norm(" ".join(raw for _, raw in page_texts(city["wikivoyage_prefix"])))
+    prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
+    corpus = norm(" ".join(prose))
     for p in places:
-        p.mentioned = any(len(k) >= 4 and k in corpus for k in p.keys())
+        p.mentioned = any(k in corpus for k in mention_keys(p))
     return places, entities
+
+
+PRACTICAL = re.compile(r"\|\s*(address|directions|phone|tollfree|fax|email|url|hours|price|lat|long|checkin|checkout|lastedit|image|wikidata|wikipedia)\s*=[^|}]*")
+
+
+STATION = re.compile(r"[\w'-]+ (?:road|rd|lu|street|st|dori|douri)\.?\]*\s*(?:metro |subway |railway |train )?(?:station|stop|exit)|\w+路站", re.I)
+
+
+def mention_keys(p):
+    """Names a guide's prose would use: "Changle Road" is written "Changle Lu" or "Changle Rd"; CJK names are short."""
+    keys = {k for k in p.keys() if len(k) >= 4 or (len(k) >= 3 and not k.isascii())}
+    return keys | {k[:-4] + s for k in keys if k.endswith("road") and len(k) > 7 for s in ("lu", "rd")}
 
 
 def full_names(p):
@@ -217,7 +239,7 @@ def worth_visiting(p, cat):
         return True
     if not cat:
         return False
-    if p.voyage:
+    if p.voyage or (p.mentioned and streetlike(p)):
         return True
     if p.entity:
         e = p.entity
@@ -226,10 +248,20 @@ def worth_visiting(p, cat):
     return bool(t.get("name:en") or t.get("website") or t.get("wikipedia") or t.get("tourism") in ("museum", "viewpoint"))
 
 
+def minor_street(p):
+    """A street a guide merely names (often in directions) is weak evidence; a famous one has many wikis."""
+    return streetlike(p) and p.entity["sitelinks"] < 4
+
+
+def streetlike(p):
+    labels = p.entity["class_labels"] if p.entity else []
+    return bool(labels) and all(categories.STREETLIKE.search(l) for l in labels)
+
+
 def score(p):
     pop = min(1, math.log10(1 + p.views) / 5.5)
     notab = min(1, math.log10(1 + (p.entity["sitelinks"] if p.entity else 0)) / 2)
-    editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0.85 if p.mentioned else 0
+    editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0.85 if p.mentioned and not minor_street(p) else 0
     heritage = 1 if p.entity and p.entity["heritage"] else 0
     tourism = 0.5 if p.osm_tags.get("tourism") in OSM_TOURISM else 0
     return round(0.5 * pop + 0.2 * notab + 0.2 * editorial + 0.07 * heritage + 0.03 * tourism, 4)

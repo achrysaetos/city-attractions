@@ -100,6 +100,7 @@ LISTED = re.compile(
     r"city of japan|town of china|town in japan|hi-tech park|commercial district|business district|human settlement"
 )
 COMMERCIAL = re.compile(r"stadium|arena|sports|skyscraper|office|building complex|shopping (center|centre|mall|complex)|\bmall\b|department store|hotel|high-rise|commercial")
+STREETLIKE = re.compile(r"thoroughfare|street|road|avenue|neighbo|quarter|alley|lane")
 CURATED = re.compile(
     r"concert hall|multi-purpose hall|\bhall\b|bridge|thoroughfare|street|road|avenue|neighbo|"
     r"district|town|village|quarter|station|campus|universit|school|hospital|library|built structure|^building$|"

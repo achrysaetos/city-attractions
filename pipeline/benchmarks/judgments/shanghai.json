@@ -1,12 +1,27 @@
 {
+"Q1021816": {
+"verdict": "no",
+"reason": "bridge, largely outside Shanghai",
+"by": "agent"
+},
 "Q10296347": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q10342035": {
+"verdict": "meh",
+"reason": "road with some shops/historic buildings",
+"by": "judge"
 },
 "Q10377974": {
 "verdict": "no",
 "reason": "No source bundle and no confirmed visitor access to the arsenal remains",
 "by": "fact-check"
+},
+"Q105062173": {
+"verdict": "meh",
+"reason": "suburban country park",
+"by": "agent"
 },
 "Q1051293": {
 "verdict": "yes",
@@ -17,6 +32,16 @@
 "reason": "No source material on the building or public access",
 "by": "fact-check"
 },
+"Q10566619": {
+"verdict": "meh",
+"reason": "archaeological site",
+"by": "agent"
+},
+"Q1068235": {
+"verdict": "meh",
+"reason": "historic hotel, Nixon-era site, limited access",
+"by": "agent"
+},
 "Q1074628": {
 "verdict": "yes",
 "by": "fact-check"
@@ -25,17 +50,47 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10867624": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
+"Q10867630": {
+"verdict": "meh",
+"reason": "historic building, outside view",
+"by": "agent"
+},
 "Q10867684": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q10867694": {
+"verdict": "meh",
+"reason": "children's museum",
+"by": "agent"
 },
 "Q10867695": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10867740": {
+"verdict": "yes",
+"reason": "former Municipal Council building, notable architecture",
+"by": "agent"
+},
+"Q10867747": {
+"verdict": "yes",
+"reason": "Public Security Museum",
+"by": "agent"
+},
 "Q10867765": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q10867766": {
+"verdict": "meh",
+"reason": "local park",
+"by": "agent"
 },
 "Q10867774": {
 "verdict": "yes",
@@ -44,6 +99,11 @@
 "Q10867798": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q10867888": {
+"verdict": "meh",
+"reason": "Greater Shanghai Plan-era library building in Jiangwan",
+"by": "agent"
 },
 "Q10867930": {
 "verdict": "yes",
@@ -61,13 +121,78 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10868014": {
+"verdict": "yes",
+"reason": "Shanghai Textile Museum",
+"by": "agent"
+},
 "Q10868085": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10868112": {
+"verdict": "yes",
+"reason": "Lu Xun's former residence, open to visit",
+"by": "agent"
+},
+"Q10870443": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
+},
+"Q10870657": {
+"verdict": "meh",
+"reason": "Art Deco building, outside view",
+"by": "agent"
+},
+"Q10871992": {
+"verdict": "yes",
+"reason": "Soong Ching-ling mausoleum and memorial park",
+"by": "agent"
+},
+"Q10872322": {
+"verdict": "meh",
+"reason": "former Greater Shanghai city hall, on university campus",
+"by": "agent"
+},
+"Q10872487": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
+},
+"Q10873229": {
+"verdict": "yes",
+"reason": "2nd CPC Congress memorial site",
+"by": "agent"
+},
+"Q10873847": {
+"verdict": "meh",
+"reason": "niche museum at Shanghai University of Sport",
+"by": "agent"
+},
+"Q10873908": {
+"verdict": "yes",
+"reason": "China Tobacco Museum",
+"by": "agent"
+},
 "Q10874083": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q10874084": {
+"verdict": "meh",
+"reason": "historic building on university campus",
+"by": "agent"
+},
+"Q10878284": {
+"verdict": "meh",
+"reason": "Suzhou Creek bridge",
+"by": "agent"
+},
+"Q10878908": {
+"verdict": "no",
+"reason": "restricted nature reserve, no visitor access",
+"by": "agent"
 },
 "Q1088040": {
 "verdict": "yes",
@@ -77,47 +202,207 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10883585": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
+},
+"Q10886470": {
+"verdict": "yes",
+"reason": "historic Sheshan Observatory museum",
+"by": "agent"
+},
+"Q10890823": {
+"verdict": "meh",
+"reason": "historic Capitol building, outside view",
+"by": "agent"
+},
+"Q10893648": {
+"verdict": "yes",
+"reason": "historic Lyceum Theatre",
+"by": "agent"
+},
 "Q10904533": {
 "verdict": "no",
 "reason": "Area name (old pier district); no specific sight and no source bundle",
 "by": "fact-check"
 },
+"Q10905720": {
+"verdict": "meh",
+"reason": "road with some shops/historic buildings",
+"by": "judge"
+},
 "Q10906635": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10906894": {
+"verdict": "meh",
+"reason": "road with some shops/historic buildings",
+"by": "judge"
+},
+"Q10908344": {
+"verdict": "no",
+"reason": "in Jiashan, Zhejiang, outside Shanghai",
+"by": "agent"
+},
+"Q10915117": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
 "Q10923985": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q10924201": {
+"verdict": "meh",
+"reason": "Marble Hall, children's palace, limited access",
+"by": "agent"
+},
+"Q10924941": {
+"verdict": "meh",
+"reason": "Suzhou Creek bridge",
+"by": "agent"
 },
 "Q10925316": {
 "verdict": "no",
 "reason": "Duplicate of the Sihang Warehouse Battle Memorial entry, with no separate sources",
 "by": "fact-check"
 },
+"Q109260108": {
+"verdict": "yes",
+"reason": "Museum of Art Pudong",
+"by": "agent"
+},
+"Q10926155": {
+"verdict": "meh",
+"reason": "Art Deco cinema, outside view",
+"by": "agent"
+},
+"Q10926516": {
+"verdict": "meh",
+"reason": "Buddhist lecture hall, minor",
+"by": "agent"
+},
 "Q10927926": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q10932356": {
+"verdict": "yes",
+"reason": "Gutzlaff Signal Tower, Bund landmark",
+"by": "agent"
+},
+"Q10933353": {
+"verdict": "no",
+"reason": "historic urban plan, not a place",
+"by": "agent"
 },
 "Q10933595": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10933783": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
+"Q109346935": {
+"verdict": "yes",
+"reason": "insect museum near Oriental Pearl Tower",
+"by": "agent"
+},
 "Q109346936": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q10934825": {
+"verdict": "yes",
+"reason": "Daning park, popular tulip displays",
+"by": "agent"
+},
+"Q109350983": {
+"verdict": "yes",
+"reason": "Guangfulin country park and cultural site",
+"by": "agent"
+},
+"Q109365346": {
+"verdict": "meh",
+"reason": "water park",
+"by": "agent"
+},
+"Q10939428": {
+"verdict": "meh",
+"reason": "local park",
+"by": "agent"
+},
+"Q10940998": {
+"verdict": "no",
+"reason": "in Taicang, Jiangsu, outside Shanghai",
+"by": "agent"
+},
+"Q10942310": {
+"verdict": "meh",
+"reason": "district museum",
+"by": "agent"
+},
+"Q10949361": {
+"verdict": "meh",
+"reason": "Baoshan Confucian temple",
+"by": "agent"
+},
+"Q10949362": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
 },
 "Q11056843": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q11058035": {
+"verdict": "yes",
+"reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
+"Q11060398": {
+"verdict": "meh",
+"reason": "road with some shops/historic buildings",
+"by": "judge"
+},
 "Q11062663": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q11064942": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
+},
+"Q11067417": {
+"verdict": "no",
+"reason": "in Taicang, Jiangsu, outside Shanghai",
+"by": "agent"
+},
+"Q11072560": {
+"verdict": "yes",
+"reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
 "Q11072666": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q11073613": {
+"verdict": "yes",
+"reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
+"Q11074115": {
+"verdict": "yes",
+"reason": "historic Moore Memorial Church",
+"by": "agent"
 },
 "Q11076639": {
 "verdict": "yes",
@@ -141,6 +426,31 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q11081640": {
+"verdict": "yes",
+"reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
+"Q1108603": {
+"verdict": "no",
+"reason": "ride inside Shanghai Disneyland",
+"by": "agent"
+},
+"Q11104668": {
+"verdict": "yes",
+"reason": "Songjiang Museum",
+"by": "agent"
+},
+"Q11105358": {
+"verdict": "meh",
+"reason": "historic apartment, outside view",
+"by": "agent"
+},
+"Q11111157": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
 "Q11111537": {
 "verdict": "yes",
 "by": "fact-check"
@@ -153,6 +463,31 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q11131971": {
+"verdict": "meh",
+"reason": "historic building, outside view",
+"by": "agent"
+},
+"Q11133012": {
+"verdict": "yes",
+"reason": "Swatch Art Peace Hotel, historic Bund building",
+"by": "agent"
+},
+"Q111342318": {
+"verdict": "no",
+"reason": "shopping mall",
+"by": "agent"
+},
+"Q11135083": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
+},
+"Q11136283": {
+"verdict": "no",
+"reason": "luxury residential towers",
+"by": "agent"
+},
 "Q11139200": {
 "verdict": "yes",
 "by": "fact-check"
@@ -161,9 +496,59 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q11143451": {
+"verdict": "meh",
+"reason": "historic building in hotel compound",
+"by": "agent"
+},
+"Q11148970": {
+"verdict": "meh",
+"reason": "modern library",
+"by": "agent"
+},
+"Q11175428": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
+"Q11178507": {
+"verdict": "meh",
+"reason": "Huang Daopo tomb/memorial, minor",
+"by": "agent"
+},
+"Q111896175": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
 "Q1142220": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q1161278": {
+"verdict": "no",
+"reason": "office/mall tower",
+"by": "agent"
+},
+"Q116985598": {
+"verdict": "yes",
+"reason": "1000 Trees, notable architecture by Suzhou Creek",
+"by": "agent"
+},
+"Q117770272": {
+"verdict": "meh",
+"reason": "new tower with observation deck",
+"by": "agent"
+},
+"Q11823199": {
+"verdict": "meh",
+"reason": "Chopin statue in Zhongshan Park",
+"by": "agent"
+},
+"Q1187116": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
 },
 "Q1194232": {
 "verdict": "yes",
@@ -173,6 +558,16 @@
 "verdict": "no",
 "reason": "Museum closed in 2012 and moved to the China Pavilion as the China Art Museum",
 "by": "fact-check"
+},
+"Q123240277": {
+"verdict": "meh",
+"reason": "historic building, outside view",
+"by": "agent"
+},
+"Q123335477": {
+"verdict": "meh",
+"reason": "converted factory art area",
+"by": "agent"
 },
 "Q1241468": {
 "verdict": "no",
@@ -192,6 +587,21 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q125855850": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
+},
+"Q129567044": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"Q130631739": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
+},
 "Q1312291": {
 "verdict": "yes",
 "by": "fact-check"
@@ -208,37 +618,217 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q133579269": {
+"verdict": "no",
+"reason": "nightlife/entertainment complex, no sight",
+"by": "agent"
+},
+"Q13403051": {
+"verdict": "yes",
+"reason": "Shikumen Open House Museum in Xintiandi",
+"by": "agent"
+},
 "Q15046355": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q15115601": {
+"verdict": "no",
+"reason": "business district",
+"by": "agent"
 },
 "Q15121188": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q15240803": {
+"verdict": "no",
+"reason": "stadium in Kunshan, outside Shanghai",
+"by": "agent"
+},
+"Q15692743": {
+"verdict": "meh",
+"reason": "historic lane houses",
+"by": "agent"
+},
+"Q15893841": {
+"verdict": "yes",
+"reason": "Binjiang Forest Park at Yangtze mouth",
+"by": "agent"
+},
+"Q15897605": {
+"verdict": "yes",
+"reason": "Chongming Confucian temple and museum",
+"by": "agent"
+},
 "Q15909474": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q15910817": {
+"verdict": "meh",
+"reason": "historic YMCA building, outside view",
+"by": "agent"
 },
 "Q15912151": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q15913922": {
+"verdict": "meh",
+"reason": "historic cinema",
+"by": "agent"
+},
+"Q15915991": {
+"verdict": "meh",
+"reason": "Mengqing environmental park by Suzhou Creek",
+"by": "agent"
+},
+"Q15917322": {
+"verdict": "yes",
+"reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
+"Q15918631": {
+"verdict": "meh",
+"reason": "historic theatre, performances only",
+"by": "agent"
+},
+"Q15920592": {
+"verdict": "no",
+"reason": "hotel",
+"by": "agent"
+},
+"Q15921548": {
+"verdict": "meh",
+"reason": "Eileen Chang's apartment, outside view only",
+"by": "agent"
+},
+"Q15924612": {
+"verdict": "yes",
+"reason": "Ruijin guesthouse historic villas and gardens",
+"by": "agent"
+},
+"Q15924655": {
+"verdict": "meh",
+"reason": "road with some shops/historic buildings",
+"by": "judge"
+},
+"Q15925003": {
+"verdict": "meh",
+"reason": "local park near Yu Garden",
+"by": "agent"
+},
+"Q15926250": {
+"verdict": "meh",
+"reason": "road with some shops/historic buildings",
+"by": "judge"
+},
+"Q15928240": {
+"verdict": "meh",
+"reason": "historic apartment, outside view",
+"by": "agent"
+},
+"Q15930264": {
+"verdict": "yes",
+"reason": "Lujiazui central green with skyline views",
+"by": "agent"
+},
+"Q15939088": {
+"verdict": "meh",
+"reason": "Gothic Wang Boqun mansion, mostly children's palace",
+"by": "agent"
+},
+"Q15940979": {
+"verdict": "no",
+"reason": "in Jiashan, Zhejiang, outside Shanghai",
+"by": "agent"
+},
+"Q15951155": {
+"verdict": "yes",
+"reason": "National Anthem exhibition hall",
+"by": "agent"
+},
 "Q15952046": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q16077966": {
+"verdict": "meh",
+"reason": "historic residential quarter",
+"by": "agent"
+},
+"Q16135971": {
+"verdict": "yes",
+"reason": "Ba Jin's former residence, open",
+"by": "agent"
+},
+"Q16259176": {
+"verdict": "no",
+"reason": "shopping mall",
+"by": "agent"
 },
 "Q1626937": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q16858547": {
+"verdict": "yes",
+"reason": "World Expo Museum",
+"by": "agent"
+},
 "Q16868453": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q16904485": {
+"verdict": "no",
+"reason": "stadium",
+"by": "agent"
+},
+"Q16923150": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
+},
+"Q16924994": {
+"verdict": "yes",
+"reason": "Rockbund Art Museum, operating",
+"by": "agent"
+},
+"Q16926516": {
+"verdict": "yes",
+"reason": "People's Park marriage market, famous weekend scene",
+"by": "agent"
+},
+"Q16928615": {
+"verdict": "no",
+"reason": "demolished synagogue",
+"by": "agent"
+},
+"Q16928618": {
+"verdict": "meh",
+"reason": "small memorial hall",
+"by": "agent"
+},
+"Q16948372": {
+"verdict": "yes",
+"reason": "Madame Tussauds wax museum",
+"by": "agent"
+},
+"Q17023426": {
+"verdict": "yes",
+"reason": "Wusong Paotaiwan wetland park with fort history",
+"by": "agent"
+},
 "Q17023898": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q17032202": {
+"verdict": "no",
+"reason": "Mo's Manor is in Pinghu, Zhejiang, outside Shanghai",
+"by": "agent"
 },
 "Q171358": {
 "verdict": "yes",
@@ -248,6 +838,26 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q17370521": {
+"verdict": "meh",
+"reason": "Uchiyama bookstore memorial site",
+"by": "agent"
+},
+"Q17498488": {
+"verdict": "yes",
+"reason": "historic Wing On department store on Nanjing Road",
+"by": "agent"
+},
+"Q17498747": {
+"verdict": "meh",
+"reason": "historic YMCA building, outside view",
+"by": "agent"
+},
+"Q18192727": {
+"verdict": "meh",
+"reason": "archaeological site with museum",
+"by": "agent"
+},
 "Q18226437": {
 "verdict": "yes",
 "by": "fact-check"
@@ -255,6 +865,11 @@
 "Q18547": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q18551790": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
 },
 "Q18595959": {
 "verdict": "yes",
@@ -267,6 +882,11 @@
 "Q1909323": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q19596031": {
+"verdict": "no",
+"reason": "museum is in Suzhou; coordinates misplaced",
+"by": "agent"
 },
 "Q1973870": {
 "verdict": "yes",
@@ -288,6 +908,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q19852026": {
+"verdict": "meh",
+"reason": "small revolutionary heritage site",
+"by": "agent"
+},
 "Q19854145": {
 "verdict": "yes",
 "by": "fact-check"
@@ -301,9 +926,34 @@
 "reason": "Football stadium with no public tours; only worth visiting for a match",
 "by": "fact-check"
 },
+"Q2024017": {
+"verdict": "no",
+"reason": "office skyscraper",
+"by": "agent"
+},
+"Q20984149": {
+"verdict": "meh",
+"reason": "local mosque",
+"by": "agent"
+},
+"Q20984155": {
+"verdict": "meh",
+"reason": "local mosque",
+"by": "agent"
+},
 "Q20984187": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q21017031": {
+"verdict": "yes",
+"reason": "Wu Tongwen 'Green House', landmark Modernist villa",
+"by": "agent"
+},
+"Q2109257": {
+"verdict": "no",
+"reason": "office skyscraper",
+"by": "agent"
 },
 "Q2121198": {
 "verdict": "yes",
@@ -316,6 +966,11 @@
 "Q21512567": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q21527656": {
+"verdict": "no",
+"reason": "show inside Disneyland",
+"by": "agent"
 },
 "Q21659128": {
 "verdict": "no",
@@ -330,6 +985,21 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q2195212": {
+"verdict": "no",
+"reason": "mall/office complex",
+"by": "agent"
+},
+"Q220805": {
+"verdict": "yes",
+"reason": "historic Shanghai Concert Hall",
+"by": "agent"
+},
+"Q22100461": {
+"verdict": "meh",
+"reason": "Minsheng art museum at Expo site, operation uncertain",
+"by": "agent"
+},
 "Q22100477": {
 "verdict": "yes",
 "by": "fact-check"
@@ -338,9 +1008,19 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q22337470": {
+"verdict": "no",
+"reason": "show inside Disneyland",
+"by": "agent"
+},
 "Q22666883": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q22667763": {
+"verdict": "no",
+"reason": "attraction inside Shanghai Disneyland",
+"by": "agent"
 },
 "Q22752163": {
 "verdict": "no",
@@ -351,9 +1031,29 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q22812497": {
+"verdict": "no",
+"reason": "ride inside Disneyland",
+"by": "agent"
+},
 "Q23126": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q23128": {
+"verdict": "yes",
+"reason": "Three on the Bund, Bund heritage building",
+"by": "agent"
+},
+"Q23132": {
+"verdict": "yes",
+"reason": "No.1 Bund heritage building",
+"by": "agent"
+},
+"Q23149": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
 },
 "Q23161": {
 "verdict": "yes",
@@ -362,6 +1062,11 @@
 "Q23170": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q23180": {
+"verdict": "yes",
+"reason": "Lu Xun Memorial Hall",
+"by": "agent"
 },
 "Q2324031": {
 "verdict": "yes",
@@ -394,6 +1099,16 @@
 "Q23825": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q2384843": {
+"verdict": "yes",
+"reason": "striking former Russian Orthodox church near Fuxing Park",
+"by": "agent"
+},
+"Q24036178": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
 },
 "Q2405705": {
 "verdict": "no",
@@ -430,6 +1145,11 @@
 "reason": "Tennis arena open only for events",
 "by": "fact-check"
 },
+"Q2582044": {
+"verdict": "yes",
+"reason": "historic St Joseph's Church, Sichuan Rd",
+"by": "agent"
+},
 "Q2665600": {
 "verdict": "yes",
 "by": "fact-check"
@@ -442,9 +1162,19 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q27966753": {
+"verdict": "meh",
+"reason": "Himalayas Museum, status uncertain, notable architecture",
+"by": "agent"
+},
 "Q27967278": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q284943": {
+"verdict": "meh",
+"reason": "small church",
+"by": "agent"
 },
 "Q2859205": {
 "verdict": "yes",
@@ -458,9 +1188,39 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q29837538": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
+},
+"Q30136": {
+"verdict": "yes",
+"reason": "castle-style historic waterworks seen from Yangpu riverside",
+"by": "agent"
+},
 "Q30191": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q30226374": {
+"verdict": "no",
+"reason": "shopping mall",
+"by": "agent"
+},
+"Q30595198": {
+"verdict": "yes",
+"reason": "Shanghai Astronomy Museum",
+"by": "agent"
+},
+"Q30941710": {
+"verdict": "meh",
+"reason": "historic villa",
+"by": "agent"
+},
+"Q30943947": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
 },
 "Q30991": {
 "verdict": "yes",
@@ -479,6 +1239,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q3267286": {
+"verdict": "no",
+"reason": "stadium",
+"by": "agent"
+},
 "Q3271039": {
 "verdict": "yes",
 "by": "fact-check"
@@ -491,6 +1256,11 @@
 "Q3274653": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q3306015": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
 },
 "Q3329586": {
 "verdict": "no",
@@ -505,6 +1275,16 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q3481400": {
+"verdict": "no",
+"reason": "office building",
+"by": "agent"
+},
+"Q3486711": {
+"verdict": "no",
+"reason": "ride inside Shanghai Disneyland",
+"by": "agent"
+},
 "Q3517674": {
 "verdict": "yes",
 "by": "fact-check"
@@ -513,10 +1293,20 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q368017": {
+"verdict": "no",
+"reason": "office towers",
+"by": "agent"
+},
 "Q3752626": {
 "verdict": "no",
 "reason": "Arterial road; attractions along it are listed separately",
 "by": "fact-check"
+},
+"Q3754193": {
+"verdict": "no",
+"reason": "bridge under construction",
+"by": "agent"
 },
 "Q39603201": {
 "verdict": "no",
@@ -530,6 +1320,11 @@
 "Q406446": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q4135357": {
+"verdict": "meh",
+"reason": "historic consulate, outside view only",
+"by": "agent"
 },
 "Q4165412": {
 "verdict": "yes",
@@ -551,6 +1346,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q41818": {
+"verdict": "yes",
+"reason": "Tang dynasty dharani pillar in Songjiang",
+"by": "agent"
+},
 "Q41841": {
 "verdict": "yes",
 "by": "fact-check"
@@ -559,30 +1359,85 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q41896": {
+"verdict": "meh",
+"reason": "Neolithic archaeological site",
+"by": "agent"
+},
 "Q41912": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q42013240": {
+"verdict": "meh",
+"reason": "minor green space",
+"by": "agent"
+},
+"Q42310158": {
+"verdict": "meh",
+"reason": "park by Xintiandi",
+"by": "agent"
+},
+"Q42955896": {
+"verdict": "meh",
+"reason": "BFC complex with Fosun Foundation; mostly mall",
+"by": "agent"
+},
+"Q430218": {
+"verdict": "no",
+"reason": "office skyscraper",
+"by": "agent"
 },
 "Q43119": {
 "verdict": "no",
 "reason": "Planned new town and residential district, not a single visitor sight",
 "by": "fact-check"
 },
+"Q4504693": {
+"verdict": "meh",
+"reason": "local church",
+"by": "agent"
+},
 "Q4504910": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q4504911": {
+"verdict": "meh",
+"reason": "local church in Pudong",
+"by": "agent"
+},
+"Q4505163": {
+"verdict": "meh",
+"reason": "local church",
+"by": "agent"
 },
 "Q4520139": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q47500617": {
+"verdict": "meh",
+"reason": "historic fire watchtower",
+"by": "agent"
+},
 "Q49633": {
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q5006985": {
+"verdict": "meh",
+"reason": "small maritime museum on campus",
+"by": "agent"
+},
 "Q5099572": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q5099581": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
 },
 "Q5135670": {
 "verdict": "no",
@@ -592,6 +1447,11 @@
 "Q51373360": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q51843": {
+"verdict": "no",
+"reason": "stadium",
+"by": "agent"
 },
 "Q51844": {
 "verdict": "yes",
@@ -604,6 +1464,16 @@
 "Q5209879": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q5315872": {
+"verdict": "yes",
+"reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
+"Q53377": {
+"verdict": "meh",
+"reason": "memorial residence in rural Pudong",
+"by": "agent"
 },
 "Q543353": {
 "verdict": "no",
@@ -618,9 +1488,29 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q5506977": {
+"verdict": "no",
+"reason": "2000 art exhibition, event",
+"by": "agent"
+},
 "Q5510954": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q55367943": {
+"verdict": "meh",
+"reason": "historic building, outside view",
+"by": "agent"
+},
+"Q55694010": {
+"verdict": "yes",
+"reason": "4th CPC Congress memorial museum",
+"by": "agent"
+},
+"Q56051945": {
+"verdict": "yes",
+"reason": "Liu Haisu Art Museum",
+"by": "agent"
 },
 "Q5622827": {
 "verdict": "yes",
@@ -630,18 +1520,88 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q5647842": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
+},
+"Q56701198": {
+"verdict": "meh",
+"reason": "historic seawall section",
+"by": "agent"
+},
+"Q578363": {
+"verdict": "no",
+"reason": "motor race circuit, events only",
+"by": "agent"
+},
 "Q579977": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q5817929": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
 },
 "Q593622": {
 "verdict": "no",
 "reason": "Sports venue open only for events",
 "by": "fact-check"
 },
+"Q59601035": {
+"verdict": "meh",
+"reason": "former residence, minor",
+"by": "agent"
+},
+"Q5970342": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
+"Q5978819": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
+"Q598603": {
+"verdict": "no",
+"reason": "office skyscraper, no public sight",
+"by": "agent"
+},
+"Q60607983": {
+"verdict": "meh",
+"reason": "Xu Guangqi's Jiujianlou, limited access",
+"by": "agent"
+},
+"Q60989447": {
+"verdict": "meh",
+"reason": "historic building, outside view",
+"by": "agent"
+},
+"Q6123444": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
+"Q6125587": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
+"Q6127052": {
+"verdict": "no",
+"reason": "company; bazaar covered by Yu Garden area entries",
+"by": "agent"
+},
 "Q6140007": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q6148931": {
+"verdict": "no",
+"reason": "event (1932 bombing)",
+"by": "agent"
 },
 "Q616272": {
 "verdict": "yes",
@@ -676,6 +1636,36 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q6412112": {
+"verdict": "no",
+"reason": "office building",
+"by": "agent"
+},
+"Q653196": {
+"verdict": "no",
+"reason": "in Luzhi, Suzhou, outside Shanghai; also part of Baosheng Temple",
+"by": "agent"
+},
+"Q6556969": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
+},
+"Q6729387": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
+},
+"Q6792898": {
+"verdict": "no",
+"reason": "plain road",
+"by": "judge"
+},
+"Q67933008": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
 "Q6802124": {
 "verdict": "yes",
 "by": "fact-check"
@@ -684,6 +1674,26 @@
 "verdict": "no",
 "reason": "Defunct horse racing club; its former clubhouse is listed separately",
 "by": "fact-check"
+},
+"Q6906900": {
+"verdict": "yes",
+"reason": "Monument to the People's Heroes on the Bund",
+"by": "agent"
+},
+"Q7054807": {
+"verdict": "yes",
+"reason": "Bund heritage building",
+"by": "agent"
+},
+"Q7056732": {
+"verdict": "yes",
+"reason": "historic street worth wandering",
+"by": "agent"
+},
+"Q7074428": {
+"verdict": "no",
+"reason": "hotel",
+"by": "agent"
 },
 "Q7083702": {
 "verdict": "yes",
@@ -700,6 +1710,16 @@
 "Q7236419": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q7258354": {
+"verdict": "no",
+"reason": "office building",
+"by": "agent"
+},
+"Q7267782": {
+"verdict": "no",
+"reason": "prison",
+"by": "agent"
 },
 "Q7267962": {
 "verdict": "yes",
@@ -723,6 +1743,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q7488426": {
+"verdict": "yes",
+"reason": "Shanghai Disneyland",
+"by": "agent"
+},
 "Q7488428": {
 "verdict": "no",
 "reason": "Office tower with nothing for visitors",
@@ -731,6 +1756,16 @@
 "Q7488439": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q7488448": {
+"verdict": "no",
+"reason": "office building",
+"by": "agent"
+},
+"Q7488486": {
+"verdict": "no",
+"reason": "organisation (publisher)",
+"by": "agent"
 },
 "Q7488495": {
 "verdict": "yes",
@@ -754,6 +1789,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q7748304": {
+"verdict": "no",
+"reason": "hotel",
+"by": "agent"
+},
 "Q779273": {
 "verdict": "yes",
 "by": "fact-check"
@@ -761,6 +1801,16 @@
 "Q7800264": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q782435": {
+"verdict": "no",
+"reason": "office skyscraper",
+"by": "agent"
+},
+"Q8035728": {
+"verdict": "no",
+"reason": "office tower",
+"by": "agent"
 },
 "Q8045094": {
 "verdict": "yes",
@@ -798,9 +1848,24 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q85873949": {
+"verdict": "yes",
+"reason": "musical instruments museum at Conservatory",
+"by": "agent"
+},
 "Q85883055": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q85885230": {
+"verdict": "meh",
+"reason": "archaeological site of ancient port town",
+"by": "agent"
+},
+"Q864817": {
+"verdict": "no",
+"reason": "shopping mall/office towers",
+"by": "agent"
 },
 "Q865312": {
 "verdict": "yes",
@@ -809,6 +1874,26 @@
 "Q866006": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q876421": {
+"verdict": "no",
+"reason": "organisation (diocese)",
+"by": "agent"
+},
+"Q894641": {
+"verdict": "yes",
+"reason": "Chenshan Botanical Garden",
+"by": "agent"
+},
+"Q926767": {
+"verdict": "no",
+"reason": "skyscraper/hotel tower, no public sight",
+"by": "agent"
+},
+"Q9391558": {
+"verdict": "no",
+"reason": "in Luzhi, Suzhou, outside Shanghai",
+"by": "agent"
 },
 "Q967601": {
 "verdict": "yes",
@@ -832,1004 +1917,1399 @@
 "reason": "Business and research park, not a visitor sight",
 "by": "fact-check"
 },
-"Q598603": {
-"verdict": "no",
-"reason": "office skyscraper, no public sight",
-"by": "agent"
+"n10220959758": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
 },
-"Q2384843": {
+"n10264485381": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n10609321995": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n10738290457": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n10738295854": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n10738298236": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n10738301981": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n10738317085": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n10738729981": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11118532595": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11171949696": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11204388844": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n11314399772": {
+"verdict": "no",
+"reason": "photo spot/ not a place of its own",
+"by": "judge"
+},
+"n11314399773": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11404906800": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11464749602": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n11464749634": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n11464749635": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n11464749636": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n11464749637": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n11464749638": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n11476085468": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n11476145775": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11539204826": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11539204829": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11562459314": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11562464580": {
+"verdict": "no",
+"reason": "minor exhibition, not a destination",
+"by": "judge"
+},
+"n11562464581": {
 "verdict": "yes",
-"reason": "striking former Russian Orthodox church near Fuxing Park",
-"by": "agent"
+"reason": "notable sight",
+"by": "judge"
 },
-"Q1161278": {
-"verdict": "no",
-"reason": "office/mall tower",
-"by": "agent"
-},
-"Q23128": {
+"n11562464585": {
 "verdict": "yes",
-"reason": "Three on the Bund, Bund heritage building",
-"by": "agent"
+"reason": "notable sight",
+"by": "judge"
 },
-"Q15921548": {
+"n11770725674": {
 "verdict": "meh",
-"reason": "Eileen Chang's apartment, outside view only",
-"by": "agent"
+"reason": "real but marginal local site",
+"by": "judge"
 },
-"Q10932356": {
+"n11775558969": {
 "verdict": "yes",
-"reason": "Gutzlaff Signal Tower, Bund landmark",
-"by": "agent"
+"reason": "notable sight",
+"by": "judge"
 },
-"Q876421": {
+"n11875486648": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n11934664874": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12074687693": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12074745111": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12074779376": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12075411493": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12262727530": {
 "verdict": "no",
-"reason": "organisation (diocese)",
-"by": "agent"
+"reason": "minor exhibition, not a destination",
+"by": "judge"
 },
-"Q16926516": {
+"n12452263258": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n12452294170": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n12507281311": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12564905924": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12603752201": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12645182252": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12758805260": {
+"verdict": "no",
+"reason": "military/security education hall, not a visitor sight",
+"by": "judge"
+},
+"n12758805261": {
+"verdict": "no",
+"reason": "military/security education hall, not a visitor sight",
+"by": "judge"
+},
+"n12758805263": {
+"verdict": "no",
+"reason": "military/security education hall, not a visitor sight",
+"by": "judge"
+},
+"n12758805265": {
+"verdict": "no",
+"reason": "military/security education hall, not a visitor sight",
+"by": "judge"
+},
+"n12802472267": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n12850656807": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n1294141764": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n13083867174": {
+"verdict": "no",
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
+},
+"n13083867175": {
+"verdict": "no",
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
+},
+"n13083867176": {
+"verdict": "no",
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
+},
+"n13083867177": {
+"verdict": "no",
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
+},
+"n13113949155": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n13174954956": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n13339589514": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n13376604655": {
+"verdict": "no",
+"reason": "photo spot/ not a place of its own",
+"by": "judge"
+},
+"n13588860466": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n13865467501": {
+"verdict": "no",
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
+},
+"n14019999968": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n14073251471": {
+"verdict": "no",
+"reason": "photo spot/ not a place of its own",
+"by": "judge"
+},
+"n14137530701": {
 "verdict": "yes",
-"reason": "People's Park marriage market, famous weekend scene",
-"by": "agent"
+"reason": "notable sight",
+"by": "judge"
 },
-"Q6148931": {
-"verdict": "no",
-"reason": "event (1932 bombing)",
-"by": "agent"
-},
-"Q2582044": {
+"n14282990434": {
 "verdict": "yes",
-"reason": "historic St Joseph's Church, Sichuan Rd",
-"by": "agent"
+"reason": "notable sight",
+"by": "judge"
 },
-"Q1108603": {
+"n1440339470": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n1440619978": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n14429304352": {
 "verdict": "no",
-"reason": "ride inside Shanghai Disneyland",
-"by": "agent"
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
 },
-"Q220805": {
+"n1489398730": {
 "verdict": "yes",
-"reason": "historic Shanghai Concert Hall",
-"by": "agent"
+"reason": "notable sight",
+"by": "judge"
 },
-"Q926767": {
+"n1700547246": {
 "verdict": "no",
-"reason": "skyscraper/hotel tower, no public sight",
-"by": "agent"
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
 },
-"Q10915117": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q30595198": {
-"verdict": "yes",
-"reason": "Shanghai Astronomy Museum",
-"by": "agent"
-},
-"Q10867740": {
-"verdict": "yes",
-"reason": "former Municipal Council building, notable architecture",
-"by": "agent"
-},
-"Q6123444": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q11074115": {
-"verdict": "yes",
-"reason": "historic Moore Memorial Church",
-"by": "agent"
-},
-"Q864817": {
+"n1700547897": {
 "verdict": "no",
-"reason": "shopping mall/office towers",
-"by": "agent"
-},
-"Q17023426": {
-"verdict": "yes",
-"reason": "Wusong Paotaiwan wetland park with fort history",
-"by": "agent"
-},
-"Q11175428": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q23132": {
-"verdict": "yes",
-"reason": "No.1 Bund heritage building",
-"by": "agent"
-},
-"Q30136": {
-"verdict": "yes",
-"reason": "castle-style historic waterworks seen from Yangpu riverside",
-"by": "agent"
-},
-"Q10886470": {
-"verdict": "yes",
-"reason": "historic Sheshan Observatory museum",
-"by": "agent"
-},
-"Q22667763": {
-"verdict": "no",
-"reason": "attraction inside Shanghai Disneyland",
-"by": "agent"
-},
-"Q23149": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q10868112": {
-"verdict": "yes",
-"reason": "Lu Xun's former residence, open to visit",
-"by": "agent"
-},
-"Q16259176": {
-"verdict": "no",
-"reason": "shopping mall",
-"by": "agent"
-},
-"Q10933783": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q53377": {
-"verdict": "meh",
-"reason": "memorial residence in rural Pudong",
-"by": "agent"
-},
-"Q11111157": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q1068235": {
-"verdict": "meh",
-"reason": "historic hotel, Nixon-era site, limited access",
-"by": "agent"
-},
-"Q10867624": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q6125587": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q2109257": {
-"verdict": "no",
-"reason": "office skyscraper",
-"by": "agent"
-},
-"Q133579269": {
-"verdict": "no",
-"reason": "nightlife/entertainment complex, no sight",
-"by": "agent"
-},
-"Q11133012": {
-"verdict": "yes",
-"reason": "Swatch Art Peace Hotel, historic Bund building",
-"by": "agent"
-},
-"Q3486711": {
-"verdict": "no",
-"reason": "ride inside Shanghai Disneyland",
-"by": "agent"
-},
-"Q2195212": {
-"verdict": "no",
-"reason": "mall/office complex",
-"by": "agent"
-},
-"Q10867888": {
-"verdict": "meh",
-"reason": "Greater Shanghai Plan-era library building in Jiangwan",
-"by": "agent"
-},
-"Q10934825": {
-"verdict": "yes",
-"reason": "Daning park, popular tulip displays",
-"by": "agent"
-},
-"Q15939088": {
-"verdict": "meh",
-"reason": "Gothic Wang Boqun mansion, mostly children's palace",
-"by": "agent"
-},
-"Q10872322": {
-"verdict": "meh",
-"reason": "former Greater Shanghai city hall, on university campus",
-"by": "agent"
-},
-"Q117770272": {
-"verdict": "meh",
-"reason": "new tower with observation deck",
-"by": "agent"
-},
-"Q10893648": {
-"verdict": "yes",
-"reason": "historic Lyceum Theatre",
-"by": "agent"
-},
-"Q10871992": {
-"verdict": "yes",
-"reason": "Soong Ching-ling mausoleum and memorial park",
-"by": "agent"
-},
-"Q6127052": {
-"verdict": "no",
-"reason": "company; bazaar covered by Yu Garden area entries",
-"by": "agent"
-},
-"Q10924201": {
-"verdict": "meh",
-"reason": "Marble Hall, children's palace, limited access",
-"by": "agent"
-},
-"Q10926155": {
-"verdict": "meh",
-"reason": "Art Deco cinema, outside view",
-"by": "agent"
-},
-"Q10873847": {
-"verdict": "meh",
-"reason": "niche museum at Shanghai University of Sport",
-"by": "agent"
-},
-"Q85873949": {
-"verdict": "yes",
-"reason": "musical instruments museum at Conservatory",
-"by": "agent"
-},
-"Q10873229": {
-"verdict": "yes",
-"reason": "2nd CPC Congress memorial site",
-"by": "agent"
-},
-"Q10926516": {
-"verdict": "meh",
-"reason": "Buddhist lecture hall, minor",
-"by": "agent"
-},
-"Q16904485": {
-"verdict": "no",
-"reason": "stadium",
-"by": "agent"
-},
-"Q782435": {
-"verdict": "no",
-"reason": "office skyscraper",
-"by": "agent"
-},
-"Q41818": {
-"verdict": "yes",
-"reason": "Tang dynasty dharani pillar in Songjiang",
-"by": "agent"
-},
-"Q11136283": {
-"verdict": "no",
-"reason": "luxury residential towers",
-"by": "agent"
-},
-"Q578363": {
-"verdict": "no",
-"reason": "motor race circuit, events only",
-"by": "agent"
-},
-"Q15918631": {
-"verdict": "meh",
-"reason": "historic theatre, performances only",
-"by": "agent"
-},
-"Q21017031": {
-"verdict": "yes",
-"reason": "Wu Tongwen 'Green House', landmark Modernist villa",
-"by": "agent"
-},
-"Q15924612": {
-"verdict": "yes",
-"reason": "Ruijin guesthouse historic villas and gardens",
-"by": "agent"
-},
-"Q21527656": {
-"verdict": "no",
-"reason": "show inside Disneyland",
-"by": "agent"
-},
-"Q10890823": {
-"verdict": "meh",
-"reason": "historic Capitol building, outside view",
-"by": "agent"
-},
-"Q430218": {
-"verdict": "no",
-"reason": "office skyscraper",
-"by": "agent"
-},
-"Q3267286": {
-"verdict": "no",
-"reason": "stadium",
-"by": "agent"
-},
-"Q19852026": {
-"verdict": "meh",
-"reason": "small revolutionary heritage site",
-"by": "agent"
-},
-"Q23180": {
-"verdict": "yes",
-"reason": "Lu Xun Memorial Hall",
-"by": "agent"
-},
-"Q4135357": {
-"verdict": "meh",
-"reason": "historic consulate, outside view only",
-"by": "agent"
-},
-"Q368017": {
-"verdict": "no",
-"reason": "office towers",
-"by": "agent"
-},
-"Q2024017": {
-"verdict": "no",
-"reason": "office skyscraper",
-"by": "agent"
-},
-"Q16923150": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q30226374": {
-"verdict": "no",
-"reason": "shopping mall",
-"by": "agent"
-},
-"Q11178507": {
-"verdict": "meh",
-"reason": "Huang Daopo tomb/memorial, minor",
-"by": "agent"
-},
-"Q6906900": {
-"verdict": "yes",
-"reason": "Monument to the People's Heroes on the Bund",
-"by": "agent"
-},
-"Q15910817": {
-"verdict": "meh",
-"reason": "historic YMCA building, outside view",
-"by": "agent"
-},
-"Q16924994": {
-"verdict": "yes",
-"reason": "Rockbund Art Museum, operating",
-"by": "agent"
-},
-"Q15920592": {
-"verdict": "no",
-"reason": "hotel",
-"by": "agent"
-},
-"Q22812497": {
-"verdict": "no",
-"reason": "ride inside Disneyland",
-"by": "agent"
-},
-"Q20984149": {
-"verdict": "meh",
-"reason": "local mosque",
-"by": "agent"
-},
-"Q7054807": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q16948372": {
-"verdict": "yes",
-"reason": "Madame Tussauds wax museum",
-"by": "agent"
-},
-"Q24036178": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q42955896": {
-"verdict": "meh",
-"reason": "BFC complex with Fosun Foundation; mostly mall",
-"by": "agent"
-},
-"Q15692743": {
-"verdict": "meh",
-"reason": "historic lane houses",
-"by": "agent"
-},
-"Q15115601": {
-"verdict": "no",
-"reason": "business district",
-"by": "agent"
-},
-"Q10933353": {
-"verdict": "no",
-"reason": "historic urban plan, not a place",
-"by": "agent"
-},
-"Q11823199": {
-"verdict": "meh",
-"reason": "Chopin statue in Zhongshan Park",
-"by": "agent"
-},
-"Q6412112": {
-"verdict": "no",
-"reason": "office building",
-"by": "agent"
-},
-"Q17032202": {
-"verdict": "no",
-"reason": "Mo's Manor is in Pinghu, Zhejiang, outside Shanghai",
-"by": "agent"
-},
-"Q10878284": {
-"verdict": "meh",
-"reason": "Suzhou Creek bridge",
-"by": "agent"
-},
-"Q7488486": {
-"verdict": "no",
-"reason": "organisation (publisher)",
-"by": "agent"
-},
-"Q284943": {
-"verdict": "meh",
-"reason": "small church",
-"by": "agent"
-},
-"Q17498747": {
-"verdict": "meh",
-"reason": "historic YMCA building, outside view",
-"by": "agent"
-},
-"Q15897605": {
-"verdict": "yes",
-"reason": "Chongming Confucian temple and museum",
-"by": "agent"
-},
-"Q29837538": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q10870657": {
-"verdict": "meh",
-"reason": "Art Deco building, outside view",
-"by": "agent"
-},
-"Q41896": {
-"verdict": "meh",
-"reason": "Neolithic archaeological site",
-"by": "agent"
-},
-"Q5647842": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q16928615": {
-"verdict": "no",
-"reason": "demolished synagogue",
-"by": "agent"
-},
-"Q18192727": {
-"verdict": "meh",
-"reason": "archaeological site with museum",
-"by": "agent"
-},
-"Q11143451": {
-"verdict": "meh",
-"reason": "historic building in hotel compound",
-"by": "agent"
-},
-"Q5506977": {
-"verdict": "no",
-"reason": "2000 art exhibition, event",
-"by": "agent"
-},
-"Q15928240": {
-"verdict": "meh",
-"reason": "historic apartment, outside view",
-"by": "agent"
-},
-"Q11105358": {
-"verdict": "meh",
-"reason": "historic apartment, outside view",
-"by": "agent"
-},
-"Q3481400": {
-"verdict": "no",
-"reason": "office building",
-"by": "agent"
-},
-"Q5099581": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q653196": {
-"verdict": "no",
-"reason": "in Luzhi, Suzhou, outside Shanghai; also part of Baosheng Temple",
-"by": "agent"
-},
-"Q3306015": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q125855850": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q116985598": {
-"verdict": "yes",
-"reason": "1000 Trees, notable architecture by Suzhou Creek",
-"by": "agent"
-},
-"Q15913922": {
-"verdict": "meh",
-"reason": "historic cinema",
-"by": "agent"
-},
-"Q130631739": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q1021816": {
-"verdict": "no",
-"reason": "bridge, largely outside Shanghai",
-"by": "agent"
-},
-"Q10566619": {
-"verdict": "meh",
-"reason": "archaeological site",
-"by": "agent"
-},
-"Q7056732": {
-"verdict": "yes",
-"reason": "historic street worth wandering",
-"by": "agent"
-},
-"Q5970342": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q85885230": {
-"verdict": "meh",
-"reason": "archaeological site of ancient port town",
-"by": "agent"
-},
-"Q17498488": {
-"verdict": "yes",
-"reason": "historic Wing On department store on Nanjing Road",
-"by": "agent"
-},
-"Q7267782": {
-"verdict": "no",
-"reason": "prison",
-"by": "agent"
-},
-"Q111342318": {
-"verdict": "no",
-"reason": "shopping mall",
-"by": "agent"
-},
-"Q10878908": {
-"verdict": "no",
-"reason": "restricted nature reserve, no visitor access",
-"by": "agent"
-},
-"Q16858547": {
-"verdict": "yes",
-"reason": "World Expo Museum",
-"by": "agent"
-},
-"Q56701198": {
-"verdict": "meh",
-"reason": "historic seawall section",
-"by": "agent"
-},
-"Q13403051": {
-"verdict": "yes",
-"reason": "Shikumen Open House Museum in Xintiandi",
-"by": "agent"
-},
-"Q894641": {
-"verdict": "yes",
-"reason": "Chenshan Botanical Garden",
-"by": "agent"
-},
-"Q7748304": {
-"verdict": "no",
-"reason": "hotel",
-"by": "agent"
-},
-"Q5817929": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q15951155": {
-"verdict": "yes",
-"reason": "National Anthem exhibition hall",
-"by": "agent"
-},
-"Q16135971": {
-"verdict": "yes",
-"reason": "Ba Jin's former residence, open",
-"by": "agent"
-},
-"Q10867630": {
-"verdict": "meh",
-"reason": "historic building, outside view",
-"by": "agent"
-},
-"Q10874084": {
-"verdict": "meh",
-"reason": "historic building on university campus",
-"by": "agent"
-},
-"Q51843": {
-"verdict": "no",
-"reason": "stadium",
-"by": "agent"
-},
-"Q109260108": {
-"verdict": "yes",
-"reason": "Museum of Art Pudong",
-"by": "agent"
-},
-"Q17370521": {
-"verdict": "meh",
-"reason": "Uchiyama bookstore memorial site",
-"by": "agent"
-},
-"Q15925003": {
-"verdict": "meh",
-"reason": "local park near Yu Garden",
-"by": "agent"
-},
-"Q10940998": {
-"verdict": "no",
-"reason": "in Taicang, Jiangsu, outside Shanghai",
-"by": "agent"
-},
-"Q30941710": {
-"verdict": "meh",
-"reason": "historic villa",
-"by": "agent"
-},
-"Q5978819": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q11067417": {
-"verdict": "no",
-"reason": "in Taicang, Jiangsu, outside Shanghai",
-"by": "agent"
-},
-"Q6556969": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q16077966": {
-"verdict": "meh",
-"reason": "historic residential quarter",
-"by": "agent"
-},
-"Q10924941": {
-"verdict": "meh",
-"reason": "Suzhou Creek bridge",
-"by": "agent"
-},
-"Q55367943": {
-"verdict": "meh",
-"reason": "historic building, outside view",
-"by": "agent"
-},
-"Q15940979": {
-"verdict": "no",
-"reason": "in Jiashan, Zhejiang, outside Shanghai",
-"by": "agent"
-},
-"Q1187116": {
-"verdict": "yes",
-"reason": "Bund heritage building",
-"by": "agent"
-},
-"Q9391558": {
-"verdict": "no",
-"reason": "in Luzhi, Suzhou, outside Shanghai",
-"by": "agent"
-},
-"Q11148970": {
-"verdict": "meh",
-"reason": "modern library",
-"by": "agent"
-},
-"Q20984155": {
-"verdict": "meh",
-"reason": "local mosque",
-"by": "agent"
-},
-"Q15240803": {
-"verdict": "no",
-"reason": "stadium in Kunshan, outside Shanghai",
-"by": "agent"
-},
-"Q11131971": {
-"verdict": "meh",
-"reason": "historic building, outside view",
-"by": "agent"
-},
-"Q56051945": {
-"verdict": "yes",
-"reason": "Liu Haisu Art Museum",
-"by": "agent"
-},
-"Q15893841": {
-"verdict": "yes",
-"reason": "Binjiang Forest Park at Yangtze mouth",
-"by": "agent"
-},
-"Q27966753": {
-"verdict": "meh",
-"reason": "Himalayas Museum, status uncertain, notable architecture",
-"by": "agent"
-},
-"Q7074428": {
-"verdict": "no",
-"reason": "hotel",
-"by": "agent"
-},
-"Q10908344": {
-"verdict": "no",
-"reason": "in Jiashan, Zhejiang, outside Shanghai",
-"by": "agent"
-},
-"Q10949361": {
-"verdict": "meh",
-"reason": "Baoshan Confucian temple",
-"by": "agent"
-},
-"Q8035728": {
-"verdict": "no",
-"reason": "office tower",
-"by": "agent"
-},
-"Q22337470": {
-"verdict": "no",
-"reason": "show inside Disneyland",
-"by": "agent"
-},
-"Q55694010": {
-"verdict": "yes",
-"reason": "4th CPC Congress memorial museum",
-"by": "agent"
-},
-"Q4504693": {
-"verdict": "meh",
-"reason": "local church",
-"by": "agent"
-},
-"Q5006985": {
-"verdict": "meh",
-"reason": "small maritime museum on campus",
-"by": "agent"
-},
-"Q105062173": {
-"verdict": "meh",
-"reason": "suburban country park",
-"by": "agent"
-},
-"Q15930264": {
-"verdict": "yes",
-"reason": "Lujiazui central green with skyline views",
-"by": "agent"
-},
-"Q4504911": {
-"verdict": "meh",
-"reason": "local church in Pudong",
-"by": "agent"
-},
-"Q42310158": {
-"verdict": "meh",
-"reason": "park by Xintiandi",
-"by": "agent"
-},
-"Q60607983": {
-"verdict": "meh",
-"reason": "Xu Guangqi's Jiujianlou, limited access",
-"by": "agent"
-},
-"Q7258354": {
-"verdict": "no",
-"reason": "office building",
-"by": "agent"
-},
-"Q3754193": {
-"verdict": "no",
-"reason": "bridge under construction",
-"by": "agent"
-},
-"Q10868014": {
-"verdict": "yes",
-"reason": "Shanghai Textile Museum",
-"by": "agent"
-},
-"Q7488448": {
-"verdict": "no",
-"reason": "office building",
-"by": "agent"
-},
-"Q10867766": {
-"verdict": "meh",
-"reason": "local park",
-"by": "agent"
-},
-"Q15915991": {
-"verdict": "meh",
-"reason": "Mengqing environmental park by Suzhou Creek",
-"by": "agent"
-},
-"Q10939428": {
-"verdict": "meh",
-"reason": "local park",
-"by": "agent"
-},
-"Q10873908": {
-"verdict": "yes",
-"reason": "China Tobacco Museum",
-"by": "agent"
-},
-"Q10867747": {
-"verdict": "yes",
-"reason": "Public Security Museum",
-"by": "agent"
-},
-"Q22100461": {
-"verdict": "meh",
-"reason": "Minsheng art museum at Expo site, operation uncertain",
-"by": "agent"
-},
-"Q4505163": {
-"verdict": "meh",
-"reason": "local church",
-"by": "agent"
-},
-"Q109365346": {
-"verdict": "meh",
-"reason": "water park",
-"by": "agent"
-},
-"Q10942310": {
-"verdict": "meh",
-"reason": "district museum",
-"by": "agent"
-},
-"Q47500617": {
-"verdict": "meh",
-"reason": "historic fire watchtower",
-"by": "agent"
-},
-"Q42013240": {
-"verdict": "meh",
-"reason": "minor green space",
-"by": "agent"
-},
-"Q10867694": {
-"verdict": "meh",
-"reason": "children's museum",
-"by": "agent"
-},
-"Q7488426": {
-"verdict": "yes",
-"reason": "Shanghai Disneyland",
-"by": "agent"
-},
-"Q19596031": {
-"verdict": "no",
-"reason": "museum is in Suzhou; coordinates misplaced",
-"by": "agent"
-},
-"Q109350983": {
-"verdict": "yes",
-"reason": "Guangfulin country park and cultural site",
-"by": "agent"
-},
-"Q16928618": {
-"verdict": "meh",
-"reason": "small memorial hall",
-"by": "agent"
-},
-"Q60989447": {
-"verdict": "meh",
-"reason": "historic building, outside view",
-"by": "agent"
-},
-"Q123240277": {
-"verdict": "meh",
-"reason": "historic building, outside view",
-"by": "agent"
-},
-"Q11104668": {
-"verdict": "yes",
-"reason": "Songjiang Museum",
-"by": "agent"
-},
-"Q109346935": {
-"verdict": "yes",
-"reason": "insect museum near Oriental Pearl Tower",
-"by": "agent"
-},
-"Q59601035": {
-"verdict": "meh",
-"reason": "former residence, minor",
-"by": "agent"
-},
-"Q123335477": {
-"verdict": "meh",
-"reason": "converted factory art area",
-"by": "agent"
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
 },
 "n1744725742": {
 "verdict": "yes",
 "reason": "Jiading Museum",
 "by": "agent"
 },
-"w571975492": {
+"n1843656624": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n1872020556": {
 "verdict": "meh",
-"reason": "district museum",
-"by": "agent"
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n2700930577": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n2700930578": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n2700930579": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n2700931024": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n2700931033": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n2700931403": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n3574551565": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n3577065726": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n3577065727": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n4062601091": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n4062601538": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n4062601619": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n4062608061": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n4062613411": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n4062656450": {
+"verdict": "no",
+"reason": "Disney resort ride/attraction",
+"by": "judge"
+},
+"n4191955090": {
+"verdict": "no",
+"reason": "minor feature inside a park or activity, not a destination",
+"by": "judge"
+},
+"n4270902292": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n4273219819": {
+"verdict": "no",
+"reason": "duplicate of Yu Garden/Yuyuan inner garden area",
+"by": "judge"
+},
+"n4280503191": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n4313843989": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n4339617605": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"n4355423495": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n4380214489": {
+"verdict": "no",
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
+},
+"n4470004600": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"n4531484792": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n4572502491": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n4674827097": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n4710090879": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n4719781191": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"n476151005": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n4763201289": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n4823869418": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n4875609521": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5042024835": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5042026630": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n5042033123": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5053277922": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"n5070865558": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5156435622": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"n5219457829": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5219457860": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5235626021": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5311512421": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5495896908": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5495899345": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n554246824": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n5572455021": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5599527997": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5599528014": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5599528017": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5622017293": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n5660407877": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n5660549333": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n5746188821": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n5876435885": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n6222630152": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n6508667285": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n6877759442": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n6917485861": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n6928871587": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n6928874485": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n6966920688": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n6966960185": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n699811878": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n7005505230": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n7104204964": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n7593843082": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n7994171678": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n8095636847": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n8542957518": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"n8926588426": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n9234738022": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n9375806066": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n9812112166": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n9812112167": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"n9913893955": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"n9949050757": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"r13494088": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"r6076051": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1005928422": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1080935708": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
 },
 "w1194727456": {
 "verdict": "yes",
 "reason": "Qibao ancient water town",
 "by": "agent"
 },
+"w1198665076": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1202550808": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1205511397": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1208662450": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1209450920": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w1210209368": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1212781235": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1234589226": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1234934044": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1247667836": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1262228341": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1271909276": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1275767236": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
 "w1286759018": {
 "verdict": "yes",
 "reason": "Chen Yun memorial in Lianlian",
 "by": "agent"
 },
-"wv:shanghaiuniversitymuseum": {
+"w1286771434": {
 "verdict": "meh",
-"reason": "university museum",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1288645008": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1290653971": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1295947934": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1295947943": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1365724642": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1368416474": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1376876640": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1377740149": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1378269262": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1388253664": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1436305847": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w145733433": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1483124612": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w1494247436": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1496819356": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w1537642875": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w160700796": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w163798693": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w176715587": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w176724001": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w189577232": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w206501416": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w225807023": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w228035340": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"w257580414": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w257739916": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w279309910": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w283988108": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w297574999": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w301743511": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w354780723": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w372180467": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w413345693": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w413349897": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w413843898": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w413843900": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w413843902": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w43779987": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w441748661": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w441856933": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w481557069": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w483567881": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w494343263": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w494546914": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w494979837": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w495712684": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w496387121": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w531432744": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w571975492": {
+"verdict": "meh",
+"reason": "district museum",
 "by": "agent"
+},
+"w615404527": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w645823926": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w658628732": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w693448175": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w693448183": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w708724974": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w709176312": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w745254448": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w745536122": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w765939973": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w813033937": {
+"verdict": "yes",
+"reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w813033941": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w972736962": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736963": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736964": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736965": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736966": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736967": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736968": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736969": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736972": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w972736973": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w984845908": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w985832361": {
+"verdict": "meh",
+"reason": "real but marginal or niche",
+"by": "judge"
+},
+"w985832362": {
+"verdict": "no",
+"reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"wv:1933shanghai": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:antingoldstreet": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:centrepompidouandwestbundmuseum": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
 },
 "wv:chinaindustrialdesignmuseum": {
 "verdict": "meh",
 "reason": "niche design museum",
 "by": "agent"
 },
+"wv:chinesecomfortwomenhistorymuseum": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:citybeach": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:formerresidenceofchairmanmaotsetung": {
+"verdict": "no",
+"reason": "duplicate of n12074779376 Mao Zedong Former Residence",
+"by": "judge"
+},
+"wv:formersiteofpathe": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:fuxingroad": {
+"verdict": "yes",
+"reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
 "wv:happinessalley": {
 "verdict": "meh",
 "reason": "small lane with cafés",
 "by": "agent"
 },
+"wv:huangpuriverferry": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:huilongtanpark": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:jinshanweiwarofresistanceheritagepark": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:jinshanzuifishingvillage": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:jiuquqiaobridge": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:kangjianpark": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:kezhiyuan": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:lakemalarengolfclub": {
+"verdict": "no",
+"reason": "golf club",
+"by": "judge"
+},
+"wv:metrostationexhibition": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:northbundandshikumenhouses": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:qingdynastypostoffice": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:qingpumuseum": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:qingxioldstreet": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:shanghaiacrobaticsshow": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:shanghaigalleryofart": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:shanghaiuniversity": {
+"verdict": "no",
+"reason": "university/company/institution facility, not a visitor sight",
+"by": "judge"
+},
+"wv:shanghaiuniversitymuseum": {
+"verdict": "meh",
+"reason": "university museum",
+"by": "agent"
+},
+"wv:tanyuan": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
 "wv:tenthousandbuddhapavilion": {
 "verdict": "meh",
 "reason": "minor temple pavilion",
 "by": "agent"
+},
+"wv:thetowngodtemple": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
+},
+"wv:tianchanbeijingoperacenterandyifutheater": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:yuncaitangspa": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:yunxiangtemple": {
+"verdict": "meh",
+"reason": "real but marginal local site",
+"by": "judge"
+},
+"wv:yuzmuseum": {
+"verdict": "yes",
+"reason": "notable sight",
+"by": "judge"
 }
 }
