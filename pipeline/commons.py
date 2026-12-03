@@ -8,6 +8,7 @@ MAX_CREDIT = 40
 # Free licenses that a credit line plus a link satisfies. GFDL is free but wants its full
 # text shipped with the work, and an allowlist drops any license value not seen before.
 FREE = re.compile(r"CC BY(-SA)? [\d.]+( [a-z]{2})?|CC0|Public domain|Copyrighted free use|Attribution")
+NO_CREDIT = {"Public domain", "CC0", "Copyrighted free use"}
 
 # (pattern, replacement) applied in order to the plain text of one Artist entry.
 CREDIT_RULES = [(re.compile(p, re.I), r) for p, r in [
@@ -67,7 +68,7 @@ def _imageinfo(files):
         batch = files[i:i + 50]
         q = fetch_json(API, {
             "action": "query", "format": "json", "formatversion": 2, "redirects": 1,
-            "prop": "imageinfo", "iiprop": "extmetadata|size",
+            "prop": "imageinfo", "iiprop": "extmetadata|size|user",
             "iiextmetadatafilter": "Artist|LicenseShortName|AttributionRequired|Copyrighted|UsageTerms",
             "titles": "|".join("File:" + f for f in batch),
         })["query"]
@@ -89,8 +90,16 @@ def photo_info(files):
         lic = meta.get("LicenseShortName") or ""
         if not FREE.fullmatch(lic):
             continue
+        by = None
+        if lic != "Public domain":
+            # An empty or self-referencing Artist means the uploader is the author.
+            by = _credit(meta.get("Artist") or "") or _truncate(re.sub(r"~\w+wiki$", "", ii.get("user", "")))
+            # Transfer bots (BetacommandBot) upload and get "assumed" as author; they are not one.
+            by = None if not by or re.search(r"Bot$", by) else by
+        if by is None and lic not in NO_CREDIT:
+            continue
         out[f] = {
-            "by": None if lic == "Public domain" else _credit(meta.get("Artist") or ""),
+            "by": by,
             "license": lic,
             "url": PAGE + urllib.parse.quote(title.replace(" ", "_"), safe=":/(),'"),
             "w": ii["width"], "h": ii["height"],
