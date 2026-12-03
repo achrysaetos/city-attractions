@@ -54,8 +54,8 @@ p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px
 .plan-days { display: flex; width: max-content; max-width: calc(100% - 32px); margin: 0 16px 10px; overflow-x: auto; scrollbar-width: none; }
 .plan-days::-webkit-scrollbar { display: none; }
 .plan-days button { flex: none; display: inline-flex; align-items: baseline; gap: 5px; }
-.plan-day-dow { font-weight: 500; color: var(--ink-3); }
-.plan-days button[aria-pressed="true"] .plan-day-dow { color: var(--ink-2); }
+.plan-day-dow { font-weight: 500; }
+.plan-days button[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-1); }
 
 /* Hand the day's walk to the maps app. */
 .plan-route { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 16px 0; }

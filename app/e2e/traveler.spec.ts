@@ -237,3 +237,44 @@ test.describe("located in Shibuya", () => {
     expect(await page.evaluate(() => localStorage.getItem("wander.home.tokyo"))).toBeNull();
   });
 });
+
+async function seriousAxe(page: import("@playwright/test").Page): Promise<string[]> {
+  const path = process.env.AXE_PATH ?? "/tmp/claude-0/axe/axe.min.js";
+  const { existsSync, readFileSync } = await import("node:fs");
+  const source = existsSync(path) ? readFileSync(path, "utf8") : await (await fetch("https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js")).text();
+  if (!(await page.evaluate(() => "axe" in window))) await page.addScriptTag({ content: source });
+  const violations = await page.evaluate(async () => {
+    const axe = (window as unknown as { axe: { run(ctx: Document, opts: object): Promise<{ violations: { id: string; impact: string; nodes: { target: string[] }[] }[] }> } }).axe;
+    return (await axe.run(document, { resultTypes: ["violations"] })).violations;
+  });
+  return violations.filter((v) => v.impact === "serious" || v.impact === "critical").map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).slice(0, 5).join(", ")}`);
+}
+
+for (const scheme of ["light", "dark"] as const) {
+  test.describe(`${scheme} mode`, () => {
+    test.use({ colorScheme: scheme });
+
+    test("the saved list, a trip plan and the Open now filter have no serious axe violations", async ({ page }) => {
+      const pick = places.filter((p) => p.tier !== "area" && /hour|day/i.test((p as Row & { visit?: string }).visit ?? "")).slice(0, 12).map((p) => p.id);
+      await page.clock.setFixedTime(new Date("2026-12-08T09:30:00+09:00"));
+      await page.addInitScript((ids) => {
+        localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids));
+        localStorage.setItem("wander.visited.tokyo", JSON.stringify([ids.at(-1)]));
+      }, pick);
+      await page.goto("/#/tokyo");
+      await page.getByRole("button", { name: "Open now" }).click();
+      await expect(page.locator(".explore-sub", { hasText: "closed at" })).toBeVisible();
+      expect(await seriousAxe(page), "open now").toEqual([]);
+      await page.getByRole("button", { name: `Saved places, ${pick.length}` }).click();
+      await expect(page.getByRole("heading", { name: "Been there" })).toBeVisible();
+      expect(await seriousAxe(page), "saved").toEqual([]);
+      await page.getByRole("button", { name: "Plan a walk" }).click();
+      await expect(page.getByRole("tab").first()).toBeVisible();
+      expect(await seriousAxe(page), "plan").toEqual([]);
+      await page.getByRole("tab").first().focus();
+      await page.keyboard.press("ArrowRight");
+      await expect(page.getByRole("tab").nth(1)).toBeFocused();
+      await expect(page.getByRole("tab").nth(1)).toHaveAttribute("aria-selected", "true");
+    });
+  });
+}
