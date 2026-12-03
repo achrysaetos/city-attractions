@@ -12,8 +12,10 @@
  "Q1033333": {
   "sources": [
    "https://en.wikipedia.org/wiki/Hama-rikyū_Gardens",
-   "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+   "https://www.japan-guide.com/e/e3025.html"
   ],
+  "tip": "Water buses from Asakusa stop here, fare including entry, but no boats leave from the garden.",
   "visit": "1–1.5 hours",
   "why": "Shoguns' 17th-century garden at the mouth of the Sumida, with a seawater tidal pond and an island tea house serving green tea and sweets."
  },
@@ -22,6 +24,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Aoyama_Cemetery"
   ],
+  "tip": "Hachikō is buried here beside his owner, Professor Ueno Hidesaburō.",
   "visit": "30 min–1 hour",
   "why": "Cherry trees line the lanes between the graves, making this 1874 cemetery one of central Tokyo's hanami spots."
  },
@@ -40,8 +43,10 @@
   "best": "A clear day, for views of Mt Fuji",
   "sources": [
    "https://en.wikipedia.org/wiki/Kasai_Rinkai_Park",
-   "https://en.wikivoyage.org/wiki/Tokyo/East"
+   "https://en.wikivoyage.org/wiki/Tokyo/East",
+   "https://www.japan-guide.com/e/e3024.html"
   ],
+  "tip": "The aquarium, Tokyo Sea Life Park, is closed on Wednesdays.",
   "visit": "Half a day",
   "why": "Trails, lawns and beaches on reclaimed Tokyo Bay land, with a seabird sanctuary, an aquarium, a Ferris wheel and an observatory that look toward Mt Fuji on clear days."
  },
@@ -58,12 +63,15 @@
   "why": "Walkways along this 1993 suspension bridge to Odaiba look out over Tokyo Bay, Tokyo Tower and the waterfront."
  },
  "Q1047097": {
+  "best": "April to May, when Kōrin's Irises screen is shown for the iris season",
+  "fee": "Collection ¥1,400 online, ¥1,600 at the door; special exhibitions from ¥1,600",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Minato",
    "https://en.wikipedia.org/wiki/Nezu_Museum",
-   "https://www.gotokyo.org/en/spot/1/index.html"
+   "https://www.gotokyo.org/en/spot/1/index.html",
+   "https://www.nezu-muse.or.jp/en/visit/"
   ],
-  "tip": "Entry is by online timed reservation; the museum closes for about two weeks between exhibitions.",
+  "tip": "Timed tickets bought online are ¥200 cheaper than at the door; the museum closes between exhibitions.",
   "visit": "1–1.5 hours",
   "why": "Rotating exhibitions from Nezu Kaichirō's collection of pre-modern Japanese and East Asian art, in a Kengo Kuma building with a large Japanese garden."
  },
@@ -89,9 +97,12 @@
   "why": "Japan's national stage for opera, ballet, contemporary dance and drama, with more than 650 productions since 1997."
  },
  "Q1064892": {
+  "fee": "Adults ¥500, children ¥150",
+  "hours": "9:00–16:30 (last entry 16:00); closed Mon and Dec 29–Jan 3",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
-   "https://en.wikipedia.org/wiki/Koishikawa_Botanical_Garden"
+   "https://en.wikipedia.org/wiki/Koishikawa_Botanical_Garden",
+   "https://koishikawa-bg.jp/overview/guide/"
   ],
   "visit": "1–1.5 hours",
   "why": "A University of Tokyo garden dating back to 1684, with a medicinal herb garden, ponds and an arboretum of unusual trees."
@@ -150,6 +161,14 @@
   "visit": "15–30 min",
   "why": "Its cemetery holds the remains of about 25,000 prostitutes and fire victims of the Edo-period Yoshiwara pleasure quarter."
  },
+ "Q10934922": {
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Tokyo/Suginami",
+   "https://en.wikipedia.org/wiki/Ōmiya_Hachimangū_(Tokyo)"
+  ],
+  "visit": "30 min",
+  "why": "Called 'the navel of Tokyo' for standing at the metropolis's geographic centre, this Hachiman shrine dates to 1063; prayers here are said to bring an easy birth."
+ },
  "Q111973": {
   "best": "After dark, for the night view and the free projection show on the facade",
   "hours": "Daily 9:30–22:00; South deck closed 1st and 3rd Tue, North deck 2nd and 4th Mon",
@@ -182,6 +201,17 @@
   "visit": "1–1.5 hours",
   "why": "Changing exhibitions of Japanese antiques and decorative arts under the theme 'Art in Life', inside Tokyo Midtown."
  },
+ "Q11254393": {
+  "fee": "Adults ¥1,350, 65+ ¥1,200, elementary and junior high ¥600, age 4+ ¥300",
+  "hours": "10:00–17:00 (last entry 16:30); closed Tue",
+  "sources": [
+   "https://www.aquarium.gr.jp/",
+   "https://www.gotokyo.org/jp/spot/512/index.html",
+   "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa"
+  ],
+  "visit": "2 hours",
+  "why": "A tunnel tank to walk through, plus dolphin, sea lion and seal shows, at a 1991 aquarium built around Shinagawa's ties to the sea."
+ },
  "Q11259433": {
   "since": "1994",
   "sources": [
@@ -203,6 +233,16 @@
   "visit": "1 hour",
   "why": "Run by Japan Tobacco, it traces the history and culture of tobacco and salt, both once state monopolies in Japan."
  },
+ "Q11310533": {
+  "fee": "Entry ¥1,700 (7–17 ¥1,400); ride passport ¥6,000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joypolis",
+   "https://www.japan-guide.com/e/e3008.html",
+   "https://tokyo-joypolis.com/language/english/"
+  ],
+  "visit": "2–4 hours",
+  "why": "Sega's indoor theme park in Odaiba's Decks mall, open since 1996, with rides and arcade games built around Sega titles and licensed franchises."
+ },
  "Q1133851": {
   "hours": "Varies by day; closed on some days, see schedule",
   "sources": [
@@ -215,8 +255,22 @@
  "Q1134387": {
   "skip": "Office and shopping tower; nothing specific for visitors beyond its shops"
  },
+ "Q1134450": {
+  "skip": "Neighbourhood name; Hibiya Park and Tokyo Midtown Hibiya have their own entries"
+ },
  "Q1134566": {
   "skip": "Office skyscraper, not a visitor destination"
+ },
+ "Q11371454": {
+  "skip": "Suburban shopping and residential district by the Tama River; nothing a guide would send a visitor for"
+ },
+ "Q11381448": {
+  "sources": [
+   "https://ja.wikipedia.org/wiki/伝通院",
+   "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+  ],
+  "visit": "30 min",
+  "why": "Tokugawa Ieyasu's mother lies at this hilltop temple of the shoguns' family, where the Rōshigumi, forerunner of the Shinsengumi, was formed in 1863."
  },
  "Q11424081": {
   "sources": [
@@ -226,8 +280,24 @@
   "visit": "1 hour",
   "why": "Full-size old subway cars and a train simulator tell the story of Tokyo's underground, 100 m from Kasai Station."
  },
+ "Q11464224": {
+  "best": "Second Sunday of September, for the main festival",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ono_Shrine"
+  ],
+  "visit": "20–30 min",
+  "why": "Recorded as early as 772 and one of two claimants to be the ichinomiya, the top-ranked shrine, of old Musashi Province; a short walk from Seiseki-Sakuragaoka."
+ },
  "Q1150357": {
   "skip": "Office and hotel tower; visitors go to the Tokyo Midtown complex instead"
+ },
+ "Q11511093": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cat_Street,_Tokyo",
+   "https://ja.wikipedia.org/wiki/旧渋谷川遊歩道路"
+  ],
+  "visit": "1 hour",
+  "why": "A winding walkway on the course of the old Shibuya River, lined with boutiques and cafés and long the home of Tokyo's street fashion."
  },
  "Q11517304": {
   "hours": "09:30–16:30 (last entry 16:00); closed Mon and Thu (open on holidays)",
@@ -248,6 +318,9 @@
   "visit": "Half a day",
   "why": "Home of the Tora-san films, with Taishakuten temple at the end of an old shopping street and a hand-rowed ferry across the Edo River."
  },
+ "Q11546354": {
+  "skip": "High-rise residential and commuter district in Kawasaki, not a visitor destination"
+ },
  "Q11561670": {
   "sources": [
    "https://en.wikipedia.org/wiki/Shibuya_Hikarie",
@@ -258,6 +331,23 @@
  },
  "Q1156682": {
   "skip": "Historic highway route, not a visitable site"
+ },
+ "Q11567255": {
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi",
+   "https://en.wikipedia.org/wiki/Karasumori_Shrine"
+  ],
+  "visit": "15 min",
+  "why": "Founded in 940 to mark a victory by Fujiwara no Hidesato, this small shrine is squeezed between the bars and office blocks behind Shinbashi Station."
+ },
+ "Q11574811": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ikuta_Ryokuchi_Park",
+   "https://www.nihonminkaen.jp/information"
+  ],
+  "tip": "The Taro Okamoto Museum's paid galleries are closed from 30 March 2026 to March 2029 for renovation.",
+  "visit": "Half a day",
+  "why": "Wooded hills holding an open-air museum of old farmhouses, a planetarium, the Taro Okamoto Museum, a lookout on Mt Masugata and a rose garden open in spring and autumn."
  },
  "Q11581651": {
   "sources": [
@@ -282,6 +372,14 @@
   ],
   "visit": "15–30 min",
   "why": "Three train lines cross each other over the Kanda River below this 1927 bridge, between the Yushima Seidō Confucian temple and the Nikolai Cathedral."
+ },
+ "Q11629701": {
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
+   "https://www.japan-guide.com/e/e3019.html"
+  ],
+  "visit": "10 min",
+  "why": "A plump Saigō Takamori walking his dog: the samurai who led the doomed Satsuma Rebellion and inspired The Last Samurai, now Ueno Park's classic meeting point."
  },
  "Q11633916": {
   "best": "Early morning, for the tuna auction (about 5:30–6:30)",
@@ -310,6 +408,9 @@
   ],
   "visit": "15–30 min",
   "why": "The stairs in front of this small shrine appear in the animated film Your Name; guardian shrine of 18 Yotsuya towns."
+ },
+ "Q11668321": {
+  "skip": "Residential and university neighbourhood, not a single sight"
  },
  "Q117148543": {
   "sources": [
@@ -442,8 +543,10 @@
  "Q1329959": {
   "best": "Weekdays in autumn, for maple colours without weekend crowds",
   "sources": [
-   "https://en.wikipedia.org/wiki/Mount_Takao"
+   "https://en.wikipedia.org/wiki/Mount_Takao",
+   "https://www.japan-guide.com/e/e3029.html"
   ],
+  "tip": "Trail 1 is broad and mostly paved; the cable car or chairlift halves the 90-minute climb.",
   "visit": "Half a day",
   "why": "A 599 m peak within an hour of central Tokyo, with eight hiking trails and more than 2.5 million visitors a year."
  },
@@ -474,24 +577,31 @@
   "why": "A long spiral walkway climbs the glass-and-steel atrium of this convention centre, built on the site of Tokyo's old city hall."
  },
  "Q1359908": {
-  "fee": "Collection: adults ¥500, university students ¥250, under 18 and 65+ free",
+  "fee": "Collection ¥500 (¥1,000 from Feb 9, 2027); under 18 and 65+ free",
   "hours": "10:00–17:00, Fri and Sat to 20:00, closed Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
    "https://en.wikipedia.org/wiki/National_Museum_of_Modern_Art,_Tokyo",
    "https://www.gotokyo.org/en/spot/142/index.html",
-   "https://www.gltjp.com/en/directory/item/14046/"
+   "https://www.gltjp.com/en/directory/item/14046/",
+   "https://www.tokyoartbeat.com/articles/-/national-museum-admission-news-202609",
+   "https://www.japan-guide.com/e/e3054_art.html"
   ],
   "visit": "1.5–2 hours",
   "why": "Japan's leading collection of modern Japanese art, from 20th-century Western-style painting to Nihonga, across the road from the Imperial Palace."
  },
  "Q1362629": {
-  "fee": "Adult ¥500 (collection); free on the 2nd Sunday of each month",
+  "fee": "Collection ¥500 (¥1,000 from Mar 20, 2027); free 2nd Sunday",
+  "hours": "9:30–17:30, Fri–Sat to 20:00; closed Mon and Dec 28–Jan 1",
   "sources": [
    "https://en.wikipedia.org/wiki/National_Museum_of_Western_Art",
    "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
-   "https://www.nmwa.go.jp/jp/visit/index.html"
+   "https://www.nmwa.go.jp/jp/visit/index.html",
+   "https://www.nmwa.go.jp/en/visit/",
+   "https://www.tokyoartbeat.com/articles/-/national-museum-admission-news-202609",
+   "https://www.japan-guide.com/e/e3054_art.html"
   ],
+  "tip": "The collection galleries close for maintenance from 12 January to 19 March 2027.",
   "visit": "1.5–2 hours",
   "why": "Japan's main gallery of Western art, in a Le Corbusier building on the UNESCO World Heritage list, with a cast of Rodin's The Thinker outside."
  },
@@ -512,6 +622,9 @@
   ],
   "visit": "1–2 hours",
   "why": "Wood and greenery soften this 2007 complex of offices, shops and restaurants, which also houses the Suntory Museum of Art."
+ },
+ "Q136561919": {
+  "skip": "Concert hall; worth a visit only with a ticket for a performance"
  },
  "Q1369225": {
   "skip": "Closed since October 2023 for rebuilding"
@@ -597,6 +710,17 @@
  "Q1599020": {
   "skip": "Second World War escort carrier sunk in 1944; nothing to visit"
  },
+ "Q1614504": {
+  "hours": "10:00–18:00 (Fri to 20:00), closed Mon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sompo_Museum_of_Art",
+   "https://www.sompo-museum.org/en/",
+   "https://www.sompo-museum.org/en/visit/"
+  ],
+  "tip": "Closed between exhibitions; Sunflowers is on permanent display.",
+  "visit": "1–1.5 hours",
+  "why": "Van Gogh's Sunflowers, bought at auction in 1987 for a then-record ¥5.8 billion, hangs here permanently beside rotating exhibitions."
+ },
  "Q162722": {
   "sources": [
    "https://en.wikipedia.org/wiki/Ueno_Zoo",
@@ -619,15 +743,29 @@
  "Q1689258": {
   "sources": [
    "https://en.wikipedia.org/wiki/Jinbōchō",
-   "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
+   "https://www.japan-guide.com/e/e3074.html"
   ],
+  "tip": "Many bookshops close on Sundays and national holidays.",
   "visit": "1–2 hours",
   "why": "Tokyo's centre of second-hand bookshops and publishers, with antique and curio shops around the Yasukuni-dōri and Hakusan-dōri crossing."
  },
- "Q1760591": {
+ "Q17211768": {
   "sources": [
-   "https://en.wikipedia.org/wiki/Yushima_Seidō"
+   "https://www.japan-guide.com/e/e3017.html",
+   "https://ja.wikipedia.org/wiki/二重橋"
   ],
+  "tip": "Viewed from the Kokyo Gaien plaza; the inner grounds open to the public only on 2 January and 23 February.",
+  "visit": "15 min",
+  "why": "Two bridges lead to the palace's main gate: the twin-arched stone Meganebashi in front, and behind it the bridge whose old two-level wooden form gave the pair its name."
+ },
+ "Q1760591": {
+  "hours": "9:30–17:00 (to 16:00 in winter); closed Aug 13–17 and Dec 29–31",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yushima_Seidō",
+   "https://www.japan-guide.com/e/e3074.html"
+  ],
+  "tip": "The main hall's interior opens only on weekends and national holidays (¥200).",
   "visit": "20–30 min",
   "why": "Founded for Confucius in the late 17th century; the shogunate's leading school, the Shōheikō, later stood on its grounds."
  },
@@ -645,6 +783,15 @@
  },
  "Q1770571": {
   "skip": "Office, hotel and residential complex; its concert hall is the main draw and listed separately"
+ },
+ "Q1770607": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laforet",
+   "https://www.laforet.ne.jp/",
+   "https://prtimes.jp/main/html/rd/p/000000433.000005658.html"
+  ],
+  "visit": "1 hour",
+  "why": "Harajuku's youth-fashion landmark since 1978, where labels such as Hysteric Glamour opened their first shops; about 150 boutiques ring a central stairwell."
  },
  "Q1771772": {
   "best": "Around sunset, to see the city by day and lit up at night",
@@ -692,8 +839,10 @@
   "best": "Late March to early April, for cherry blossoms",
   "sources": [
    "https://en.wikipedia.org/wiki/Rikugi-en_Gardens",
-   "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
+   "https://www.japan-guide.com/e/e3026.html"
   ],
+  "tip": "During the cherry blossom and autumn colour seasons the garden stays open, lit up, until 20:30.",
   "visit": "1 hour",
   "why": "A 1695 daimyō garden named after the six elements of waka poetry, with ponds, hills and teahouses."
  },
@@ -705,6 +854,19 @@
   "visit": "2–3 hours for a performance",
   "why": "Concerts, theatre and exhibitions behind a tall glass facade beside Ikebukuro Station."
  },
+ "Q1989934": {
+  "fee": "¥550 (¥600 from April 2027); junior high and under free",
+  "hours": "9:30–17:00 (Nov–Feb to 16:30), closed Mon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nihon_Minka-en",
+   "https://www.nihonminkaen.jp/information",
+   "https://www.nihonminkaen.jp/admission-fee-r9",
+   "https://www.nihonminkaen.jp/"
+  ],
+  "tip": "Closed 21 December 2026 to 4 January 2027; reopens 5 January.",
+  "visit": "1.5–2 hours",
+  "why": "Twenty-five old farmhouses and other buildings moved from across Japan, nine of them Important Cultural Properties, set along a wooded hillside."
+ },
  "Q2021485": {
   "sources": [
    "https://en.wikipedia.org/wiki/Komazawa_Olympic_Park",
@@ -715,6 +877,14 @@
  },
  "Q2090752": {
   "skip": "Office tower with no public access"
+ },
+ "Q21019351": {
+  "best": "Weekday evenings, when office workers fill the bars",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/ニュー新橋ビル"
+  ],
+  "visit": "30 min–1 hour",
+  "why": "Built in 1971 on the site of Shinbashi's post-war black market, its looping floors of tiny izakaya, ticket shops and massage parlours are a time capsule of salaryman Tokyo."
  },
  "Q21083961": {
   "best": "Evening, when the crowds peak under the giant video screens",
@@ -729,8 +899,10 @@
   "best": "Evening, for the lit-up Rainbow Bridge and bay views",
   "sources": [
    "https://en.wikipedia.org/wiki/Odaiba",
-   "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   "https://en.wikivoyage.org/wiki/Tokyo/Odaiba",
+   "https://www.japan-guide.com/e/e3008.html"
   ],
+  "tip": "The wooden deck in front of the Aquacity and Decks malls has the classic view of Rainbow Bridge.",
   "visit": "Half a day",
   "why": "First built as 1850s gun batteries, this island across the Rainbow Bridge was rebuilt in the 1990s with futuristic buildings, malls and entertainment."
  },
@@ -751,8 +923,10 @@
   "best": "Early morning, before the crowds",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Asakusa",
-   "https://en.wikipedia.org/wiki/Kaminarimon"
+   "https://en.wikipedia.org/wiki/Kaminarimon",
+   "https://www.gltjp.com/en/directory/item/14461/"
   ],
+  "tip": "The tourist information centre across the street has a free 8th-floor terrace overlooking the gate and Nakamise.",
   "visit": "15 min",
   "why": "The Thunder Gate into Sensō-ji, with its giant red lantern and statues of the thunder and wind gods; Nakamise shopping street starts behind it."
  },
@@ -772,18 +946,25 @@
   "best": "Late March to early April, for cherry blossoms",
   "sources": [
    "https://en.wikipedia.org/wiki/Zōjō-ji",
-   "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   "https://en.wikivoyage.org/wiki/Tokyo/Minato",
+   "https://www.japan-guide.com/e/e3010.html"
   ],
+  "tip": "The Tokugawa Mausoleum behind the main hall costs ¥500 and is closed on Tuesdays.",
   "visit": "30–45 min",
   "why": "Graves of six Tokugawa shoguns lie at this main Kantō temple of the Pure Land (Jōdo) sect, with Tokyo Tower rising right behind it."
  },
  "Q2613265": {
   "skip": "Residential neighbourhood, not a sight"
  },
+ "Q2631862": {
+  "skip": "District name; Zōjō-ji, Shiba Park and Tokyo Tower have their own entries"
+ },
  "Q2660430": {
+  "fee": "¥300 donation",
   "sources": [
    "https://en.wikipedia.org/wiki/Holy_Resurrection_Cathedral",
-   "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
+   "https://www.japan-guide.com/e/e3074.html"
   ],
   "visit": "20–30 min",
   "why": "Russian-style domed cathedral of 1891, since restored, at the head of the Japanese Orthodox Church, a short walk from Ochanomizu Station."
@@ -816,6 +997,17 @@
   "visit": "Half a day",
   "why": "Covered shopping streets and the tiny bars of Harmonica Yokocho sit just north of the station, a short walk from Inokashira Park and its boating pond."
  },
+ "Q2882061": {
+  "skip": "Residential and office district name, not a single visitor site"
+ },
+ "Q2913480": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manseibashi",
+   "https://www.gotokyo.org/en/spot/275/index.html"
+  ],
+  "visit": "30 min–1 hour",
+  "why": "Beside the 1930 arch bridge, the brick viaduct of Manseibashi Station, closed in 1943, now holds shops and cafés, and a glass deck on the old platform between passing trains."
+ },
  "Q2913644": {
   "sources": [
    "https://en.wikipedia.org/wiki/Nittele_Tower",
@@ -823,6 +1015,18 @@
   ],
   "visit": "15–30 min",
   "why": "Outside hangs Hayao Miyazaki's giant mechanical clock, which comes to life in three-minute shows several times a day."
+ },
+ "Q2928236": {
+  "best": "A clear day, for views of Mt Fuji",
+  "hours": "9:00–20:30; closed Dec 29–Jan 3 and the 3rd Sunday in May",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bunkyo_Civic_Center",
+   "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
+   "https://www.city.bunkyo.lg.jp/b040/p006605.html",
+   "https://www.japan-guide.com/e/e3057.html"
+  ],
+  "visit": "30 min",
+  "why": "A free deck 105 m up on the ward office's 25th floor looks across central Tokyo to Skytree, the Shinjuku towers and, on clear days, Mt Fuji."
  },
  "Q2977163": {
   "sources": [
@@ -871,6 +1075,13 @@
   "visit": "Half a day",
   "why": "Tokyo's sumo district: the Kokugikan arena holds three grand tournaments a year, with the Edo-Tokyo Museum and several small special-interest museums nearby."
  },
+ "Q3087698": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yūtenji"
+  ],
+  "visit": "20–30 min",
+  "why": "Built from 1718 as a memorial to Yūten, a chief priest of Zōjō-ji, this Edo-style Pure Land temple near Naka-Meguro is a Meguro City historic site."
+ },
  "Q3090685": {
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/East",
@@ -882,6 +1093,16 @@
  },
  "Q3091005": {
   "skip": "Business district, not a sightseeing destination"
+ },
+ "Q30926669": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Small_Worlds_Miniature_Museum",
+   "https://www.smallworlds.jp/en/",
+   "https://en.wikivoyage.org/wiki/Tokyo/East"
+  ],
+  "tip": "For an extra fee, a 3D scan turns visitors into 1/80 figures placed in the dioramas for a year.",
+  "visit": "2–3 hours",
+  "why": "Some 7,000 m² of 1/80-scale dioramas with moving parts, from Kansai Airport and a space centre to Evangelion's hangar."
  },
  "Q3120746": {
   "skip": "Neighborhood name, not a single visitor site"
@@ -898,9 +1119,13 @@
   "why": "A 17th-century shrine on the edge of Shinjuku's nightlife district that hosts the Tori-no-ichi fair, with stalls selling decorated kumade rakes."
  },
  "Q3176144": {
+  "best": "14 December, for the festival marking the 47 Rōnin's revenge",
+  "fee": "Temple free; museum ¥500",
+  "hours": "Temple 7:00–16:00; museum 9:00–15:30",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Minato",
-   "https://en.wikipedia.org/wiki/Sengaku-ji"
+   "https://en.wikipedia.org/wiki/Sengaku-ji",
+   "https://www.japan-guide.com/e/e3000.html"
   ],
   "visit": "30–45 min",
   "why": "Resting place of the 47 Rōnin; a small museum holds wooden statues of all of them and the receipt the priests wrote for their enemy's head."
@@ -913,6 +1138,23 @@
   ],
   "visit": "30 min–1 hour",
   "why": "Harajuku's crowded pop-culture lane of kawaii fashion, sweets shops and crepe stands, opposite the Takeshita exit of JR Harajuku Station."
+ },
+ "Q3180833": {
+  "best": "Late August, for the two-day Kōenji Awa Odori dance festival",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kōenji",
+   "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+  ],
+  "tip": "Most used-clothing shops are south of the JR station, on and around Look Shōtengai.",
+  "visit": "Half a day",
+  "why": "Used-clothing and record shops, yakitori bars and small live-music venues fill the low-rise streets of Tokyo's indie-rock and vintage hub."
+ },
+ "Q3197507": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kisshō-ji"
+  ],
+  "visit": "20–30 min",
+  "why": "Its seminary for monks, opened in 1592, grew into Komazawa University; founded in 1458, the temple also holds the grave of Admiral Enomoto Takeaki."
  },
  "Q3329572": {
   "hours": "Tue–Sun 10:00–17:00 (last entry 16:30); closed Mon and Dec 29–Jan 2",
@@ -970,10 +1212,14 @@
   "why": "Original drawings, clay dolls and paintings by Machiko Hasegawa, creator of the long-running Sazae-san comic strip."
  },
  "Q3789149": {
+  "fee": "Adults ¥1,500, students ¥800",
+  "hours": "10:00–17:00 (tickets until 16:30); closed Mon and between exhibitions",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Meguro",
-   "https://en.wikipedia.org/wiki/Japanese_Folk_Crafts_Museum"
+   "https://en.wikipedia.org/wiki/Japanese_Folk_Crafts_Museum",
+   "https://mingeikan.or.jp/information/admission/?lang=en"
   ],
+  "tip": "Yanagi Sōetsu's own house, the West Hall, opens only on the 2nd and 3rd Wed and Sat of each exhibition.",
   "visit": "1 hour",
   "why": "Founded in 1936 for mingei, the handmade crafts of ordinary people, and housed in a traditional Japanese-style building."
  },
@@ -1011,10 +1257,23 @@
   "best": "Weekends, when the shops and streets are at their busiest",
   "sources": [
    "https://en.wikipedia.org/wiki/Akihabara",
-   "https://en.wikivoyage.org/wiki/Tokyo/Akihabara"
+   "https://en.wikivoyage.org/wiki/Tokyo/Akihabara",
+   "https://www.japan-guide.com/e/e3003.html"
   ],
+  "tip": "On Sundays Chūō-dōri closes to cars from 13:00 to 18:00 (to 17:00 from October to March).",
   "visit": "2–3 hours",
   "why": "Tokyo's \"Electric Town\": thousands of shops selling gadgets, games and electronics, and the centre of the city's anime and manga fan culture."
+ },
+ "Q4204321": {
+  "best": "Late March to early April, for cherry blossoms",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
+   "https://visit-chiyoda.tokyo/app/spot/detail/450",
+   "https://tabi-mag.jp/chiyoda-sakura2025/"
+  ],
+  "tip": "Boats run spring to autumn, 10:00–17:00, closed Mondays: ¥500 per 30 min, ¥800 in cherry-blossom season.",
+  "visit": "30 min–1 hour",
+  "why": "Cherry trees lean over the Imperial Palace's moat, one of Tokyo's busiest blossom-viewing spots, with rowboats for hire on the water below."
  },
  "Q42311591": {
   "sources": [
@@ -1048,11 +1307,26 @@
   "visit": "1–2 hours",
   "why": "39 hectares, two-thirds of it open lawn, known for cherry blossom picnics and home to a modern art museum."
  },
+ "Q4404495": {
+  "best": "Early summer evenings, for the fireflies",
+  "hours": "Daily 6:00–23:00, for guests using the hotel's facilities",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinzan-sō_Garden",
+   "https://hotel-chinzanso-tokyo.com/page/garden-guide/",
+   "https://hotel-chinzanso-tokyo.jp/garden/history/",
+   "https://hotel-chinzanso-tokyo.com/garden/"
+  ],
+  "tip": "Entry is reserved for guests using the Hotel Chinzanso's facilities, such as its restaurants and cafés.",
+  "visit": "45 min–1 hour",
+  "why": "Statesman Yamagata Aritomo's 1878 hillside garden, with a centuries-old three-storey pagoda brought from Hiroshima and artificial fog that rolls through as a 'sea of clouds'."
+ },
  "Q4410434": {
+  "fee": "Varies by exhibition; adults about ¥2,800 (¥3,000 weekends), ¥200 less online",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
    "https://en.wikipedia.org/wiki/Mori_Art_Museum",
-   "https://bijutsutecho.com/magazine/news/headline/32954"
+   "https://bijutsutecho.com/magazine/news/headline/32954",
+   "https://www.mori.art.museum/en/exhibitions/marikomori/index.html"
   ],
   "tip": "Closed for renovation from 24 September 2027 until about late April 2028.",
   "visit": "1.5–2 hours",
@@ -1090,6 +1364,16 @@
   "visit": "2 hours",
   "why": "Bluefin tuna circle a 2,200-ton ring-shaped tank, and penguins and puffins live in exhibits beside Tokyo Bay; the building is by Yoshio Taniguchi."
  },
+ "Q49333121": {
+  "sources": [
+   "https://www.tptc.co.jp/park/01_02/point",
+   "https://www.japan-guide.com/e/e3008.html",
+   "https://ja.wikipedia.org/wiki/第三台場"
+  ],
+  "tip": "Reached on foot along the old breakwater from Odaiba Seaside Park.",
+  "visit": "30 min",
+  "why": "One of the island forts built against Commodore Perry's warships, now a grassy park where gun emplacements, a powder magazine and barracks foundations survive."
+ },
  "Q496733": {
   "fee": "Adults ¥800, students ¥500, children ¥200",
   "hours": "10:00–17:00 (18:00 on Tokyo Dome game days), closed Mon",
@@ -1103,10 +1387,12 @@
   "why": "Japanese baseball's hall of fame, with uniforms of every league team and Sadaharu Oh's 800th home-run bat."
  },
  "Q500681": {
+  "best": "2 January or 23 February, when the inner grounds open for imperial greetings",
   "sources": [
    "https://en.wikipedia.org/wiki/Tokyo_Imperial_Palace",
    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
-   "https://kikuyou.or.jp/koukyosankan/en.html"
+   "https://kikuyou.or.jp/koukyosankan/en.html",
+   "https://www.japan-guide.com/e/e3017.html"
   ],
   "tip": "Free guided tours of the grounds (about 75 min) run Tue–Sat; sign up in advance or on the day, first come first served.",
   "visit": "1–2 hours",
@@ -1131,6 +1417,16 @@
   "visit": "30 min–1 hour",
   "why": "Narrow street of clothing stores, music shops and game arcades leading away from Shibuya Station, long a birthplace of youth fashion trends."
  },
+ "Q510109": {
+  "hours": "9:30–16:00; closed Mon (Tue if Mon is a holiday)",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Tokyo/East",
+   "https://en.wikipedia.org/wiki/Daigo_Fukuryū_Maru",
+   "https://d5f.org/"
+  ],
+  "visit": "30 min–1 hour",
+  "why": "Showered with fallout from the 1954 US hydrogen-bomb test at Bikini Atoll, this wooden tuna boat lost its radio operator, the test's first victim. It is kept in a hall in Yumenoshima Park."
+ },
  "Q532302": {
   "skip": "District and rail hub, not a sight"
  },
@@ -1142,8 +1438,26 @@
   "visit": "1 hour",
   "why": "One of Akihabara's best-known landmarks, ten floors of shops selling figures, trading cards and model kits."
  },
+ "Q5363705": {
+  "best": "Late evening, once the bars open; many close on Sundays",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Golden_Gai",
+   "https://www.japan-guide.com/e/e3011.html",
+   "https://tokyocheapo.com/food-and-drink/quick-guide-golden-gai"
+  ],
+  "tip": "Photos and filming in the alleys are banned without permission; some bars charge a cover or admit regulars only.",
+  "visit": "1–2 hours",
+  "why": "Six narrow alleys packed with more than 200 tiny bars, the smallest seating five or so, a scruffy survivor of the low-rise Tokyo that redevelopment swept away elsewhere."
+ },
  "Q5364168": {
   "skip": "Office tower"
+ },
+ "Q5364883": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shinjuku_Central_Park"
+  ],
+  "visit": "30 min",
+  "why": "Lawns, an artificial waterfall and a hilltop gazebo at the foot of the Metropolitan Government Building and Shinjuku's tallest hotels, with Jūnisō Kumano Shrine on its western edge."
  },
  "Q5365093": {
   "best": "July to August, when the lotus flowers",
@@ -1168,6 +1482,9 @@
   ],
   "visit": "Half a day",
   "why": "Rival Seibu and Tōbu flagship department stores, the Sunshine City complex and Otome Road, centre of the female otaku scene, surround one of Japan's busiest stations."
+ },
+ "Q548911": {
+  "skip": "Legislative chamber, not a place; tours start at the National Diet Building, which has its own entry"
  },
  "Q555220": {
   "skip": "Music venue permanently closed in September 2020"
@@ -1195,6 +1512,15 @@
   "visit": "1–2 hours",
   "why": "200,000 sq m of forest, ponds and marsh kept close to wild in the middle of the city, with birds, waterfowl and insects; a Natural Monument."
  },
+ "Q564554": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tokyo_Dome_City",
+   "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
+   "https://www.tokyo-dome.co.jp/at-raku/stop"
+  ],
+  "visit": "2–3 hours",
+  "why": "The Tokyo Dome ballpark, an 80 m roller coaster, a hubless Ferris wheel, the LaQua spa and Korakuen Hall's wrestling and martial-arts bouts share one central block."
+ },
  "Q564646": {
   "sources": [
    "https://en.wikipedia.org/wiki/Tokyo_Dome_City_Attractions"
@@ -1219,8 +1545,11 @@
    "https://en.wikipedia.org/wiki/Tokyo_Skytree",
    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
    "https://mynewsdesk.com/tobu-railway/pressreleases/announcing-the-renewal-and-reopening-of-tokyo-skytree-r-shop-and-extended-hours-for-tokyo-skytree-observation-deck-3314292",
-   "https://en.tokyo-skytree.jp/ticket/"
+   "https://en.tokyo-skytree.jp/ticket/",
+   "https://www.tokyo-skytree.jp/en/ticket/",
+   "https://www.japan-guide.com/e/e3064.html"
   ],
+  "tip": "Tickets bought at the 4th-floor counter or machines cost ¥500 more than online, where you pick a time slot.",
   "visit": "1–2 hours",
   "why": "At 634 m the world's tallest tower, with observation decks and LED lighting that changes colour every night."
  },
@@ -1263,6 +1592,7 @@
    "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
    "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=en"
   ],
+  "tip": "Suitcases are not allowed, and Main Gate ticket queues can top 30 min at busy times; buying online is quicker.",
   "visit": "2–3 hours",
   "why": "Japan's oldest national museum and largest art museum, with almost 100,000 objects spanning Japanese history from the Jōmon period on."
  },
@@ -1297,6 +1627,16 @@
   "visit": "30 min",
   "why": "Visitors pour water on the Arai Kannon statue and wipe the part matching their ailment, at the Sugamo temple of Togenuki Jizō, believed to heal illness."
  },
+ "Q6631907": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Palace_East_Garden",
+   "https://www.kunaicho.go.jp/e-event/higashigyoen02.html",
+   "https://www.japan-guide.com/e/e3018.html"
+  ],
+  "tip": "Closed Mondays and Fridays. Bags are checked at the gates; enter by Ōtemon, Hirakawamon or Kitahanebashimon.",
+  "visit": "1–1.5 hours",
+  "why": "Stone walls, guardhouses and the base of the vanished keep stand in Edo Castle's former inner compounds, now lawns, groves and the Ninomaru garden."
+ },
  "Q665216": {
   "best": "After dark, when the neon signs are on",
   "sources": [
@@ -1307,9 +1647,11 @@
   "why": "Tokyo's \"Sleepless Town\": neon-lit blocks of bars, restaurants, nightclubs and host clubs, including the tiny bars of Golden Gai."
  },
  "Q670049": {
+  "best": "The third full weekend of May (Fri–Sun), for the Sanja Matsuri",
   "sources": [
    "https://en.wikipedia.org/wiki/Asakusa_Shrine",
-   "https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
+   "https://en.wikivoyage.org/wiki/Tokyo/Asakusa",
+   "https://www.japan-guide.com/e/e3063.html"
   ],
   "visit": "15 min",
   "why": "Honours the three men who founded neighbouring Sensō-ji and is the focal point of the Sanja Matsuri festival."
@@ -1327,10 +1669,11 @@
   "why": "More than a hundred boutiques on ten floors aimed at young women; open since 1979 and a symbol of Shibuya."
  },
  "Q702042": {
-  "best": "June, during the Sannō Matsuri",
+  "best": "Mid-June in even-numbered years, for the Sannō Matsuri parade",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
-   "https://en.wikipedia.org/wiki/Hie_Shrine"
+   "https://en.wikipedia.org/wiki/Hie_Shrine",
+   "https://www.japan-guide.com/e/e3065.html"
   ],
   "visit": "30 min",
   "why": "A steep stair under a tunnel of orange torii leads to this hilltop shrine, host of the Sannō Matsuri, one of Edo's three great festivals."
@@ -1373,23 +1716,28 @@
   "skip": "Low-income residential area, not a visitor attraction"
  },
  "Q743773": {
+  "hours": "10:00–18:00 (last entry 17:30); closed Mon",
   "sources": [
    "https://en.wikipedia.org/wiki/Tokyo_Metropolitan_Teien_Art_Museum",
-   "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   "https://en.wikivoyage.org/wiki/Tokyo/Minato",
+   "https://www.teien-art-museum.ne.jp/en/visit/",
+   "https://www.teien-art-museum.ne.jp/en/visit/ticket/"
   ],
+  "tip": "Book timed exhibition tickets online; same-day tickets are limited. Between exhibitions only the garden opens.",
   "visit": "1–1.5 hours",
   "why": "A 1933 Art Deco mansion with interiors by Henri Rapin and glass by René Lalique, set in Japanese and Western gardens."
  },
  "Q746216": {
-  "best": "Late March to early April, for cherry blossoms",
-  "hours": "Daily 5:00–23:00",
+  "fee": "¥600",
+  "hours": "9:30–17:00 (last entry 16:00); closed Mon and Dec 29–Jan 1",
   "sources": [
-   "https://en.wikipedia.org/wiki/Ueno_Park",
+   "https://en.wikipedia.org/wiki/Ueno_Zoo",
    "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
-   "https://www.gotokyo.org/en/spot/482/index.html"
+   "https://www.japan-guide.com/e/e3054_zoo.html"
   ],
-  "visit": "1–2 hours",
-  "why": "One of Japan's first public parks, founded in 1873, home to the zoo and a cluster of major museums, and Tokyo's most popular cherry blossom spot."
+  "tip": "The giant pandas went back to China in January 2026, leaving the zoo without any.",
+  "visit": "2–3 hours",
+  "why": "Japan's oldest zoo, opened in 1882, spread over two sections of Ueno Park joined by a bridge, with Sumatran tigers and western lowland gorillas."
  },
  "Q746573": {
   "best": "Weekends, when the fashion crowds are out",
@@ -1434,12 +1782,18 @@
  "Q793432": {
   "skip": "Residential area name, not a single sight"
  },
+ "Q8011176": {
+  "skip": "Major arterial road; the districts and sights along it have their own entries"
+ },
  "Q8191484": {
   "sources": [
    "https://en.wikipedia.org/wiki/Yasuda_Auditorium"
   ],
   "visit": "15–30 min",
   "why": "The 1925 clock tower at the heart of the University of Tokyo's Hongō campus, where graduation ceremonies are held."
+ },
+ "Q8193312": {
+  "skip": "Municipal martial-arts hall in suburban Adachi, used for practice and tournaments; not a visitor destination"
  },
  "Q836198": {
   "best": "Evening, when Kabukichō's signs and bars light up",
@@ -1499,6 +1853,9 @@
   "visit": "1–2 hours",
   "why": "Operating since 1853 next to Sensō-ji, claimed as Japan's oldest amusement park, a small set of rides, booths and games."
  },
+ "Q864490": {
+  "skip": "Idol group's theatre; worth a visit only with a ticket for a show"
+ },
  "Q864638": {
   "skip": "Commercial and office complex around the TBS headquarters; no specific visitor draw in the sources"
  },
@@ -1528,6 +1885,19 @@
   ],
   "visit": "1–2 hours",
   "why": "About 650 cherry trees planted on the orders of shogun Tokugawa Yoshimune, with paper and Shibusawa Eiichi museums and a free mini monorail up the hill."
+ },
+ "Q901219": {
+  "best": "A clear day, for views of Mt Fuji",
+  "fee": "¥800 (age 3+), 70+ ¥400",
+  "hours": "10:00–19:00 (Sat, Sun and holidays to 20:00); closed some Wednesdays",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diamond_and_Flower_Ferris_Wheel",
+   "https://en.wikivoyage.org/wiki/Tokyo/East",
+   "http://www.senyo.co.jp/kasai/fee.html",
+   "http://www.senyo.co.jp/kasai/hours.html"
+  ],
+  "visit": "30 min",
+  "why": "A 17-minute turn of this 117 m wheel looks over Tokyo Bay to Tokyo Disneyland and, on clear days, Mt Fuji; at night its lights form diamond and flower patterns."
  },
  "Q943255": {
   "sources": [

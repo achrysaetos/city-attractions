@@ -10,10 +10,12 @@
   "skip": "No source bundle and no confirmed visitor access to the arsenal remains"
  },
  "Q1051293": {
+  "hours": "9:00–17:00 (last entry 16:00), closed Mon except public holidays",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
    "https://en.wikipedia.org/wiki/Shanghai_Museum",
-   "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250826/3a293fbf5c954b349fb1cd3ca790ca44.html"
+   "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250826/3a293fbf5c954b349fb1cd3ca790ca44.html",
+   "https://www.travelchinaguide.com/attraction/shanghai/museum-people-square.htm"
   ],
   "tip": "Closed Mondays; bring ID, and book ahead in school holidays and for major special shows.",
   "visit": "2–3 hours",
@@ -26,8 +28,11 @@
   "best": "After dark, for the lit skyline",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-   "https://en.wikipedia.org/wiki/Lujiazui"
+   "https://en.wikipedia.org/wiki/Lujiazui",
+   "https://www.travelchinaguide.com/attraction/shanghai/oriental_pearl.htm",
+   "https://www.travelchinaguide.com/attraction/shanghai/financial-center.htm"
   ],
+  "tip": "The ¥2 ferry from Jinling East Road pier on the Bund to Dongchang Road is the cheap way across.",
   "visit": "2–3 hours",
   "why": "Cluster of supertall towers on a bend of the Huangpu, including the Shanghai Tower and Oriental Pearl, best seen from a riverside walk or an observation deck."
  },
@@ -41,11 +46,22 @@
   "visit": "1 hour",
   "why": "Central square on the site of the colonial-era racecourse, with a park and the Shanghai Museum and Grand Theatre around it."
  },
+ "Q10867624": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Banque_de_l'Indochine_Building,_Shanghai",
+   "https://zh.wikipedia.org/wiki/上海东方汇理银行大楼"
+  ],
+  "visit": "10 min",
+  "why": "The only three-storey building on the Bund and the only one built with French money, completed in 1914 with the waterfront's tallest ceilings."
+ },
  "Q10867684": {
+  "best": "Saturday 11:00–16:00, for the parents' marriage market",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-   "https://en.wikipedia.org/wiki/People's_Park_(Shanghai)"
+   "https://en.wikipedia.org/wiki/People's_Park_(Shanghai)",
+   "https://www.travelchinaguide.com/attraction/shanghai/marriage-market.htm"
   ],
+  "tip": "Gate 5 is the closest entrance to the marriage market.",
   "visit": "30 min–1 hour",
   "why": "Green heart of central Shanghai, laid out in 1952 on the northern part of the old Race Club course between Nanjing Road and People's Square."
  },
@@ -55,6 +71,16 @@
   ],
   "visit": "45 min",
   "why": "Found by chance during construction, this Yuan-dynasty flood gate on the old Wusong River (now Suzhou Creek) is circled by a raised walkway."
+ },
+ "Q10867740": {
+  "sources": [
+   "https://zh.wikipedia.org/wiki/上海公共租界工部局大楼",
+   "https://davidchipperfield.com/news/2024/bund-city-hall-plaza-completes-in-shanghai",
+   "https://english.shanghai.gov.cn/en-ArtExhibitions/20251114/c498e5a462c74c329658434cc9a553e1.html"
+  ],
+  "tip": "The ground floor and central courtyard are public; exhibitions inside may charge admission.",
+  "visit": "30 min–1 hour",
+  "why": "Seat of the foreign-run Municipal Council from 1922, where the city's first PRC flag was raised, reopened after a Chipperfield-led restoration as Bund City Hall."
  },
  "Q10867765": {
   "sources": [
@@ -78,6 +104,15 @@
   ],
   "visit": "2 hours",
   "why": "Built in the 1980s to recreate the garden described in the 18th-century novel Dream of the Red Chamber."
+ },
+ "Q10867888": {
+  "hours": "9:00–21:00; Fri 12:30–21:00",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/上海市立图书馆",
+   "https://english.shanghai.gov.cn/en-BookstoresLibraries/20240607/bb1646b2b9cf45939b495d06a6e760ac.html"
+  ],
+  "visit": "30 min–1 hour",
+  "why": "Dong Dayou's 1936 library for the Greater Shanghai Plan, with a Chinese tower modelled on Beijing's Bell Tower; since 2018 the Yangpu District Library."
  },
  "Q10867930": {
   "sources": [
@@ -119,6 +154,36 @@
   "visit": "1 hour",
   "why": "Housed in the 1924 General Post Office, a four-storey landmark on Suzhou Creek at the north end of the Sichuan Road Bridge."
  },
+ "Q10868112": {
+  "fee": "¥8",
+  "hours": "9:00–16:00, closed Mon",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Former_Residence_of_Lu_Xun_(Shanghai)",
+   "https://www.meet-in-shanghai.net/en/revolutionary-venues/the-former-residence-of-lu-xun—permanent-exhibition-974422",
+   "https://english.shanghai.gov.cn/en-CityTour/20260821/b43ebc9ceec445c09375368323993939.html",
+   "https://en.wikivoyage.org/wiki/Shanghai/Hongkou"
+  ],
+  "tip": "His memorial hall and his tomb in Lu Xun Park are nearby, making an easy half-day loop.",
+  "visit": "30–45 min",
+  "why": "Lu Xun's last home, kept with his furniture as it was; the bedroom clock still shows 5:25, the moment he died in 1936."
+ },
+ "Q10871992": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mausoleum_of_Soong_Ching_Ling"
+  ],
+  "visit": "1 hour",
+  "why": "Soong Ching-ling's grave beside her parents' in the former International Cemetery, where foreign residents of old Shanghai are also buried."
+ },
+ "Q10872322": {
+  "hours": "Mon–Fri 5:30–7:30, 17:30–20:30; Sat–Sun 5:30–20:30",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/旧上海特别市政府大楼",
+   "https://english.shanghai.gov.cn/en-CityTour/20251211/4f7dd7a5459443198e3a9e1bb5fa535c.html"
+  ],
+  "tip": "On the Shanghai University of Sport campus: show a passport at the gate. Weekday access only early morning and evening.",
+  "visit": "30 min",
+  "why": "Dong Dayou's 1933 city hall for the Greater Shanghai Plan: a four-storey palace in Chinese classical revival style under glazed green tiles."
+ },
  "Q10874083": {
   "sources": [
    "https://en.wikipedia.org/wiki/China_Maritime_Museum"
@@ -142,6 +207,27 @@
   "visit": "30 min–1 hour",
   "why": "The centre of the city: a colonial-era racecourse where a million Red Guards gathered in 1966, now open space ringed by museums and the Grand Theatre."
  },
+ "Q10886470": {
+  "fee": "¥12",
+  "hours": "8:30–16:30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sheshan_Observatory",
+   "https://en.wikivoyage.org/wiki/Shanghai/Songjiang",
+   "https://www.smartshanghai.com/articles/activities/a-hilltop-observatory-old-telescopes-and-a-quiet-half-day-in-sheshan"
+  ],
+  "tip": "A taxi from Dongjing station (Line 9) can go most of the way; the rest is a 20-minute uphill walk.",
+  "visit": "1 hour",
+  "why": "French Jesuit observatory of about 1899 on Sheshan Hill, now a museum around its restored 40 cm refractor, once among Asia's largest telescopes."
+ },
+ "Q10893648": {
+  "sources": [
+   "https://zh.wikipedia.org/wiki/兰心大戏院",
+   "https://english.shanghai.gov.cn/en-Theaters/20240126/08dcbed876734c9e8881d9821e9fea6b.html",
+   "https://www.meet-in-shanghai.net/en/news/curtain-rises-on-lyceum-theater-facelift-079626/"
+  ],
+  "visit": "2 hours",
+  "why": "Heir to the theatre of Shanghai's British amateur dramatic club, founded in 1867; this early-1930s Renaissance-style hall on South Maoming Road still stages shows."
+ },
  "Q10904533": {
   "skip": "Area name (old pier district); no specific sight and no source bundle"
  },
@@ -152,6 +238,15 @@
   ],
   "visit": "1 hour",
   "why": "Shanghai's main pedestrian shopping street, running from the Bund to People's Square past many of the city's oldest and largest department stores."
+ },
+ "Q10915117": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bank_of_Taiwan_Building",
+   "https://zh.wikipedia.org/wiki/台湾银行大楼_(上海)"
+  ],
+  "tip": "Still a working China Merchants Bank branch.",
+  "visit": "10 min",
+  "why": "Four Ionic columns give this 1920s bank a Greek-temple front found nowhere else on the Bund; built for Japan's Bank of Taiwan."
  },
  "Q10923985": {
   "sources": [
@@ -171,6 +266,14 @@
   "visit": "15–30 min",
   "why": "Gothic Revival church by Sir George Gilbert Scott, consecrated in 1869 and commonly called a cathedral after north China got its first Anglican bishop in 1875."
  },
+ "Q10932356": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gutzlaff_Signal_Tower",
+   "https://zh.wikipedia.org/wiki/外滩信号台"
+  ],
+  "visit": "15 min",
+  "why": "Slim 1907 Beaux-Arts tower at the south end of the Bund that flagged weather and typhoon warnings to Huangpu shipping until 1956."
+ },
  "Q10933595": {
   "sources": [
    "https://en.wikipedia.org/wiki/Grand_Theatre_(Shanghai)",
@@ -179,6 +282,13 @@
   "visit": "15 min",
   "why": "László Hudec's 1933 cinema on Nanjing West Road, still showing films."
  },
+ "Q10933783": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Northern_Telegraph_Building"
+  ],
+  "visit": "10 min",
+  "why": "Site of Shanghai's first telephone exchange (1882); the 1908 building had pneumatic tubes for telegrams and a London-made lift."
+ },
  "Q109346936": {
   "sources": [
    "https://www.dahepiao.com/lvyounews1/20240906486572.html"
@@ -186,6 +296,16 @@
   "tip": "Included in Oriental Pearl Tower combination tickets.",
   "visit": "1 hour",
   "why": "Recreated scenes of old Shanghai, from rickshaws to a blacksmith's shop, trace 700 years of city history in the base of the Oriental Pearl Tower."
+ },
+ "Q10934825": {
+  "best": "Late March, for the tulip festival",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
+   "https://zh.wikipedia.org/wiki/大宁灵石公园",
+   "https://english.shanghai.gov.cn/en-LatestEvents/20260326/e7e0defded1c4ad79c9c61f561e4861c.html"
+  ],
+  "visit": "1–2 hours",
+  "why": "Puxi's largest green space, about 68 hectares around a lake, planted with around a million tulips for its spring festival."
  },
  "Q11056843": {
   "sources": [
@@ -208,6 +328,13 @@
   "visit": "10 min",
   "why": "Beaux-Arts building completed in 1922 at No. 27 on the Bund, on the site held by the trading house Jardine Matheson."
  },
+ "Q11074115": {
+  "sources": [
+   "https://zh.wikipedia.org/wiki/慕尔堂"
+  ],
+  "visit": "15–30 min",
+  "why": "Hudec's 1931 Gothic Revival church facing People's Square, topped since 1936 by a 5 m neon cross; still a working Protestant church."
+ },
  "Q11076639": {
   "sources": [
    "https://en.wikipedia.org/wiki/Huzhu_Pagoda"
@@ -222,9 +349,11 @@
   "skip": "Former synagogue now a school auditorium; not open to visitors"
  },
  "Q11078482": {
+  "hours": "9:00–17:00 (last entry 16:00)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Hongkou",
-   "https://en.wikipedia.org/wiki/Shanghai_Jewish_Refugees_Museum"
+   "https://en.wikipedia.org/wiki/Shanghai_Jewish_Refugees_Museum",
+   "https://www.travelchinaguide.com/attraction/shanghai/jewish-refugees-museum.htm"
   ],
   "visit": "1 hour",
   "why": "Former Ohel Moishe Synagogue, telling the story of over 20,000 Jewish refugees who escaped Nazi Europe to the Shanghai Ghetto."
@@ -238,6 +367,15 @@
   "visit": "15 min",
   "why": "Zhujiajiao's icon: a 70 m, five-arch stone bridge first built in 1571, with eight dragons carved around a pearl on its central arch."
  },
+ "Q11111157": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Glen_Line_Building",
+   "https://zh.wikipedia.org/wiki/格林邮船大楼"
+  ],
+  "tip": "The main entrance is on Beijing East Road, not the Bund side.",
+  "visit": "10 min",
+  "why": "Palmer & Turner's 1922 shipping-line office, later the US consulate and, from 1951 to 1996, the Shanghai People's Radio Station."
+ },
  "Q11111537": {
   "best": "Late September to October, when the osmanthus is in bloom",
   "sources": [
@@ -249,9 +387,11 @@
   "why": "Small 1929 park of traditional Chinese gates, curved paths and pavilions, planted with more than 1,000 osmanthus trees."
  },
  "Q11124219": {
+  "best": "Late autumn, when the plane trees along Wukang Road turn yellow",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-   "https://en.wikipedia.org/wiki/Wukang_Mansion"
+   "https://en.wikipedia.org/wiki/Wukang_Mansion",
+   "https://www.travelchinaguide.com/attraction/shanghai/wukang-road.htm"
   ],
   "visit": "15–30 min",
   "why": "French Renaissance-style apartment block designed by László Hudec and completed in 1924, a protected landmark of the former French Concession and home to many celebrities."
@@ -264,6 +404,15 @@
   ],
   "visit": "1 hour",
   "why": "One of the best-preserved residential streets of the French Concession, lined with ornate villas and plane trees; a National Historic and Cultural Street since 2011."
+ },
+ "Q11133012": {
+  "sources": [
+   "https://zh.wikipedia.org/wiki/汇中饭店大楼",
+   "https://www.scmp.com/magazines/style/lifestyle/design/article/3340097/swatch-art-peace-hotel-turns-15-brand-unveils-swatch-x-guggenheim-collection"
+  ],
+  "tip": "Now Swatch's artist residency, with studios and flats inside; the facade is the thing to see.",
+  "visit": "10 min",
+  "why": "Built 1906–08 at the Nanjing Road corner of the Bund, it hosted the 1909 International Opium Commission and later became the Peace Hotel's south wing."
  },
  "Q11139200": {
   "sources": [
@@ -279,6 +428,16 @@
   ],
   "visit": "30 min",
   "why": "Victor Sassoon's 1929 Art Deco landmark on the Bund, crowned by a green copper pyramid roof, now the Fairmont Peace Hotel."
+ },
+ "Q11175428": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chartered_Bank_Building,_Shanghai",
+   "https://zh.wikipedia.org/wiki/麦加利银行大楼_(上海)",
+   "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+  ],
+  "tip": "Shops, galleries and the restaurants and bars upstairs are open to visitors.",
+  "visit": "15–30 min",
+  "why": "Palmer & Turner's 1920s Renaissance-style bank, whose restoration by Kokaistudios won a 2006 UNESCO heritage award; now boutiques, galleries and restaurants."
  },
  "Q1142220": {
   "sources": [
@@ -309,6 +468,16 @@
   "visit": "2–3 hours",
   "why": "Ancient Chinese art across 13 permanent galleries, from 3,600 years of bronzes to jade, ceramics, calligraphy and painting."
  },
+ "Q124459165": {
+  "best": "Late autumn, when the maples turn red",
+  "hours": "7:00–16:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baoshan_Temple_(Shanghai)",
+   "https://english.shanghai.gov.cn/en-SeasonalTreats-travelinshanghai/20251031/c1cb51b78c324eebaa52b1a8b7d6e42b.html"
+  ],
+  "visit": "1 hour",
+  "why": "Tang-style wooden halls raised with traditional joinery and no iron nails, on the Lianqi River in old Luodian; the largest Buddhist temple in Shanghai."
+ },
  "Q125378": {
   "skip": "District of Shanghai, not a single attraction; its sights are listed individually"
  },
@@ -316,14 +485,20 @@
   "best": "After dark, when both banks are lit",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai",
-   "https://en.wikipedia.org/wiki/The_Bund"
+   "https://en.wikipedia.org/wiki/The_Bund",
+   "https://www.travelchinaguide.com/attraction/shanghai/bund.htm",
+   "https://m.thepaper.cn/newsDetail_forward_32286201"
   ],
+  "tip": "Building lights run 19:00–23:00 May–Oct and 18:00–22:00 Nov–Apr, later on public holidays.",
   "visit": "1–2 hours",
   "why": "Riverside row of early 20th-century banks, consulates and trading houses in Neoclassical, Art Deco and Gothic styles, facing the Lujiazui skyline across the Huangpu."
  },
  "Q1312291": {
+  "fee": "¥30; under-18s over 1.3 m ¥12; under 1.3 m free",
+  "hours": "9:00–17:15 (tickets until 16:30), closed Mon except public holidays",
   "sources": [
-   "https://en.wikipedia.org/wiki/Shanghai_Natural_History_Museum"
+   "https://en.wikipedia.org/wiki/Shanghai_Natural_History_Museum",
+   "https://www.travelchinaguide.com/attraction/shanghai/natural-history-museum.htm"
   ],
   "visit": "2–3 hours",
   "why": "One of China's largest natural science museums, in a purpose-built home inside Jing'an Sculpture Park since 2015."
@@ -365,12 +540,25 @@
   "why": "Yinchu Lake and the man-made Tiebi Hill fill 36 hectares of landscaped park, quieter than Zhongshan or Century Park."
  },
  "Q15121188": {
+  "best": "Saturday evening, for the free 20:00 light and fireworks show",
   "sources": [
    "https://en.wikipedia.org/wiki/Dishui_Lake",
-   "https://en.wikipedia.org/wiki/China_Maritime_Museum"
+   "https://en.wikipedia.org/wiki/China_Maritime_Museum",
+   "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260212/8d578abd17e5481985da33bfe5d65741.html"
   ],
+  "tip": "Watch the show from the east or south shore for the best view with the city lights.",
   "visit": "1 hour",
   "why": "Circular and man-made, the lake anchors Lingang new city, with the China Maritime Museum on its shore."
+ },
+ "Q15897605": {
+  "fee": "Free",
+  "hours": "Tue–Sun 9:00–16:30",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/崇明学宫",
+   "https://english.shanghai.gov.cn/en-ScenicSpots/20250317/d42db0ff81a94e0dbe1534e3ec5bb64b.html"
+  ],
+  "visit": "1 hour",
+  "why": "Largest Confucian temple in the Shanghai area, rebuilt here in 1622, with gate, pond, bridge and Dacheng Hall in sequence and displays on Chongming's history."
  },
  "Q15909474": {
   "sources": [
@@ -386,6 +574,31 @@
   ],
   "visit": "1 hour",
   "why": "Ivory, jade and wood carvings, textile art and paper cutting fill a white French Neo-Renaissance mansion, with artisans at work in upstairs workshops."
+ },
+ "Q15921548": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Changde_Apartment",
+   "https://zh.wikipedia.org/wiki/常德公寓"
+  ],
+  "tip": "Still a residential building; the facade is seen from Changde Road, a short walk from Jing'an Temple.",
+  "visit": "10 min",
+  "why": "Eileen Chang wrote Love in a Fallen City and The Golden Cangue in this 1936 Art Deco apartment block, her home for most of the 1940s."
+ },
+ "Q15939088": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shanghai_Changning_Children's_Palace"
+  ],
+  "tip": "A working children's centre for art, music and dance classes, not a museum.",
+  "visit": "15 min",
+  "why": "A 40-room Victorian Gothic mansion of 1932–34, built for a Kuomintang minister and his bride and used by Wang Jingwei during the war."
+ },
+ "Q15951155": {
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Shanghai/Yangpu",
+   "https://zh.wikipedia.org/wiki/上海国歌展示馆"
+  ],
+  "visit": "45 min",
+  "why": "Tells, in Chinese and English, how a song from a 1930s patriotic film, made by a studio on this street, became China's national anthem."
  },
  "Q15952046": {
   "sources": [
@@ -411,6 +624,24 @@
   ],
   "visit": "2–3 hours",
   "why": "More than 16,000 cherry trees make this large northern park the home of the annual Shanghai Cherry Blossom Festival."
+ },
+ "Q16926516": {
+  "best": "Weekend afternoons, when the parents gather",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shanghai_Marriage_Market"
+  ],
+  "visit": "30 min",
+  "why": "Parents of unmarried adults hang their children's age, height, job and income on umbrellas and strings, hoping to arrange a match."
+ },
+ "Q17023426": {
+  "best": "Winter, when migratory birds stop over",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
+   "https://zh.wikipedia.org/wiki/吴淞炮台湾湿地森林公园",
+   "https://english.shanghai.gov.cn/en-ScenicSpots/20240322/1d57f0cb06e949829ef5a05eb20b960c.html"
+  ],
+  "visit": "2–3 hours",
+  "why": "Qing-era river fort turned wetland park at the Yangtze mouth, with a 2 km riverside path, tidal flats, an estuary museum and a garden in an old slag pit."
  },
  "Q17023898": {
   "sources": [
@@ -446,10 +677,15 @@
  },
  "Q18547": {
   "best": "A clear day, ideally near sunset for day and night views",
+  "fee": "Adult ¥180; child 1–1.4 m ¥90; under 1 m free",
+  "hours": "Daily 8:30–22:00 (ticket sales end 21:30)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-   "https://en.wikipedia.org/wiki/Shanghai_Tower"
+   "https://en.wikipedia.org/wiki/Shanghai_Tower",
+   "https://www.travelchinaguide.com/attraction/shanghai/tower.htm",
+   "https://www.citynewsservice.cn/news/znxev36m"
   ],
+  "tip": "Entrance and security check are on B2; the 126th-floor damper exhibit costs ¥88 extra.",
   "visit": "1–1.5 hours",
   "why": "China's tallest building at 632 m, with an observation deck on floors 118 and 119 reached by elevators that climb at up to 18 m/s."
  },
@@ -462,17 +698,25 @@
   "why": "Shanghai's oldest mosque, from the Yuan dynasty, blending Chinese and Arabic architecture."
  },
  "Q18712414": {
+  "fee": "¥50–100, depending on the exhibition",
+  "hours": "10:00–18:00 Apr–Oct, 10:00–17:30 Nov–Mar; closed Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-   "https://en.wikipedia.org/wiki/Long_Museum"
+   "https://en.wikipedia.org/wiki/Long_Museum",
+   "https://www.travelchinaguide.com/attraction/shanghai/long-museum.htm"
   ],
+  "tip": "Free on the first Tuesday of each month, except for special exhibitions and holidays.",
   "visit": "1–2 hours",
   "why": "Shows the private collection of Liu Yiqian and Wang Wei, the wealthy collector couple who founded the museum."
  },
  "Q1909323": {
+  "best": "Sunday morning, for the secondhand book market",
+  "fee": "¥10",
+  "hours": "9:00–17:00",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
-   "https://en.wikipedia.org/wiki/Confucian_Temple_of_Shanghai"
+   "https://en.wikipedia.org/wiki/Confucian_Temple_of_Shanghai",
+   "https://www.travelchinaguide.com/attraction/shanghai/confucius-temple.htm"
   ],
   "visit": "45 min",
   "why": "Confucian temple in the Old City, a smaller version of the great temple at Qufu, known for its secondhand book market."
@@ -489,8 +733,10 @@
   "best": "Weekday mornings, before tour groups arrive",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Qingpu",
-   "https://en.wikipedia.org/wiki/Zhujiajiao"
+   "https://en.wikipedia.org/wiki/Zhujiajiao",
+   "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm"
   ],
+  "tip": "Entry to the town is free; Kezhi Garden and other paid sights open 8:30–17:00, last entry 16:30.",
   "visit": "Half a day",
   "why": "Canal town with 36 stone bridges, nine old streets and Ming and Qing houses, including Fangsheng Bridge, Shanghai's largest five-arch stone bridge."
  },
@@ -554,8 +800,10 @@
  "Q213087": {
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-   "https://en.wikipedia.org/wiki/HSBC_Building,_the_Bund"
+   "https://en.wikipedia.org/wiki/HSBC_Building,_the_Bund",
+   "https://www.travelchinaguide.com/attraction/shanghai/pudong_airport.htm"
   ],
+  "tip": "Visits inside, to the domed hall and its zodiac murals, are booked ahead on the bank's WeChat account.",
   "visit": "15–30 min",
   "why": "Grandest building on the Bund, a neoclassical bank that was HSBC's Shanghai headquarters from 1923 to 1955 and is still a bank today."
  },
@@ -570,9 +818,13 @@
   "skip": "Office and shopping complex, not a visitor attraction"
  },
  "Q21817068": {
+  "fee": "Adult ¥319–599 depending on the date; children about 80% of that",
   "sources": [
-   "https://en.wikipedia.org/wiki/Legoland_Shanghai"
+   "https://en.wikipedia.org/wiki/Legoland_Shanghai",
+   "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250402/f4795a31f6da4c648da21c1a54dba0ac.html",
+   "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
   ],
+  "tip": "The nearest rail stop is Jinshan North station.",
   "visit": "Full day",
   "why": "Opened in July 2025 in Fengjing, Jinshan, and run by Britain's Merlin Entertainments."
  },
@@ -584,6 +836,14 @@
   "visit": "30 min–1 hour",
   "why": "Mine-train cars race through Fantasyland on this Vekoma steel coaster, running at Shanghai Disneyland since June 2016."
  },
+ "Q220805": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shanghai_Concert_Hall",
+   "https://zh.wikipedia.org/wiki/上海音乐厅"
+  ],
+  "visit": "1–2 hours",
+  "why": "A 1930 cinema turned 1,122-seat concert hall, lifted and rolled about 66 m in one piece to clear the Yan'an elevated road."
+ },
  "Q22100477": {
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Minhang",
@@ -594,12 +854,16 @@
  },
  "Q223207": {
   "best": "A clear day",
+  "fee": "¥199 for all decks, including the 259 m glass floor",
+  "hours": "9:00–21:00 (last entry 20:30)",
   "since": "1994",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
    "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower",
-   "https://edu.sh.gov.cn/study_en_sights/20240808/082e726fe3094ec2a4b59d1800a1bee9.html"
+   "https://edu.sh.gov.cn/study_en_sights/20240808/082e726fe3094ec2a4b59d1800a1bee9.html",
+   "https://www.travelchinaguide.com/attraction/shanghai/oriental_pearl.htm"
   ],
+  "tip": "Lifts stop at the 263 m deck; the glass-floored ring is one floor down, at 259 m.",
   "visit": "1–2 hours",
   "why": "Pink-sphered TV tower from 1994 that became the symbol of new Shanghai; the glass-floored outdoor walkway at 259 m hangs over Pudong and the river."
  },
@@ -629,6 +893,31 @@
   "visit": "15 min",
   "why": "Baroque Revival club building of 1911 on the Bund, whose mahogany Long Bar was once considered the longest in the world; now the Waldorf Astoria."
  },
+ "Q23128": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Union_Building,_Shanghai",
+   "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+  ],
+  "tip": "The main door is round the corner on Guangdong Road; the restaurants and bars inside are open to visitors.",
+  "visit": "15–30 min",
+  "why": "Palmer & Turner's first Shanghai building and the city's first steel-framed one, from 1916, restored by Michael Graves as Three on the Bund."
+ },
+ "Q23132": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Asia_Building",
+   "https://zh.wikipedia.org/wiki/上海亚细亚大楼"
+  ],
+  "visit": "10 min",
+  "why": "No. 1 on the Bund: the 1916 McBain Building was Shanghai's tallest on completion and later Shell's Asiatic Petroleum office."
+ },
+ "Q23149": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_Bank_of_China_Building",
+   "https://zh.wikipedia.org/wiki/中国通商银行大楼"
+  ],
+  "visit": "10 min",
+  "why": "No. 6 on the Bund, home from 1897 of the Imperial Bank of China, the first modern bank founded by Chinese, in a Gothic-style building rebuilt in 1906."
+ },
  "Q23161": {
   "sources": [
    "https://en.wikipedia.org/wiki/Moller_Villa"
@@ -644,10 +933,14 @@
   "why": "Grave of the writer Lu Xun, moved here from Wanguo Cemetery in 1956 and among the first national-level protected sites in 1961."
  },
  "Q2324031": {
+  "fee": "¥25",
+  "hours": "Daily 10:00–17:00 (last entry 16:30)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-   "https://en.wikipedia.org/wiki/Propaganda_Poster_Art_Centre"
+   "https://en.wikipedia.org/wiki/Propaganda_Poster_Art_Centre",
+   "https://www.smartshanghai.com/venue/18654/propaganda_poster_art_centre_yanan_xi_lu"
   ],
+  "tip": "Since 2019 it has been on the 7th floor, East Building, 726 Yan'an West Road, not the old Huashan Road basement.",
   "visit": "1 hour",
   "why": "Rare private collection of Mao-era propaganda posters, memorabilia and big-character posters, with a focus on the Cultural Revolution."
  },
@@ -690,9 +983,11 @@
   "why": "Art Deco tower on Nanjing West Road that was the tallest building in Asia from 1934 to 1963, designed by László Hudec."
  },
  "Q23817": {
+  "hours": "Most galleries 10:00–18:00, closed Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Putuo",
-   "https://en.wikipedia.org/wiki/50_Moganshan_Road"
+   "https://en.wikipedia.org/wiki/50_Moganshan_Road",
+   "https://www.travelchinaguide.com/attraction/shanghai/m50-creative-park.htm"
   ],
   "visit": "1–2 hours",
   "why": "Former textile factory on Suzhou Creek turned into one of China's main contemporary art centres, with artist studios open to the public."
@@ -704,6 +999,14 @@
   ],
   "visit": "2–3 hours for a performance",
   "why": "Five linked hemispherical halls, shaped like a butterfly orchid from above, house concert, opera and performance halls plus an exhibition space."
+ },
+ "Q2384843": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Nicholas'_Church,_Shanghai",
+   "https://english.shanghai.gov.cn/en-BookstoresLibraries/20240905/a6a7873538d340b9b5c1f57de4c60cab.html"
+  ],
+  "visit": "30 min",
+  "why": "Russian Orthodox church built in the 1930s by White Russian refugees, now a poetry bookshop whose shelves rise to the dome without hiding the walls."
  },
  "Q2405705": {
   "skip": "Office tower with no public access"
@@ -755,6 +1058,13 @@
  "Q2560062": {
   "skip": "Tennis arena open only for events"
  },
+ "Q2582044": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/St._Joseph's_Church,_Shanghai"
+  ],
+  "visit": "15–30 min",
+  "why": "Brick church of 1860–61 in Romanesque style with Gothic touches and stained glass, built by the Jesuit Louis Hélot in the old French Concession."
+ },
  "Q2665600": {
   "sources": [
    "https://en.wikipedia.org/wiki/Dianshan_Lake"
@@ -777,17 +1087,23 @@
   "why": "Gentle dark ride through scenes from Disney's 1977 Winnie the Pooh film, itself based on A. A. Milne's books."
  },
  "Q27967278": {
+  "hours": "Mon–Fri 9:00–11:30, 13:30–17:00; Sat–Sun 9:00–17:00",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-   "https://en.wikipedia.org/wiki/Provisional_Government_of_the_Republic_of_Korea_Memorial_Hall,_Shanghai"
+   "https://en.wikipedia.org/wiki/Provisional_Government_of_the_Republic_of_Korea_Memorial_Hall,_Shanghai",
+   "https://www.trvlogue.com/en/korean-provisional-government-shanghai"
   ],
+  "tip": "Photography is not allowed inside the building.",
   "visit": "30 min",
   "why": "Headquarters of Korea's government in exile from 1926 to 1932, now preserved as a museum by South Korea."
  },
  "Q2859205": {
+  "fee": "Adult ¥160; children 1–1.4 m ¥110",
+  "hours": "9:00–18:00 (Jul–Aug and holiday weeks to 21:00)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-   "https://en.wikipedia.org/wiki/Shanghai_Ocean_Aquarium"
+   "https://en.wikipedia.org/wiki/Shanghai_Ocean_Aquarium",
+   "https://www.travelchinaguide.com/attraction/shanghai/ocean-aquarium.htm"
   ],
   "visit": "1–2 hours",
   "why": "A 168 m underwater tunnel, one of the longest in the world, leads past reef, open ocean, kelp and shark exhibits."
@@ -808,19 +1124,47 @@
   "visit": "30 min",
   "why": "Riders shoot at targets for points in this Toy Story dark ride, called Buzz Lightyear Planet Rescue in Shanghai Disneyland's Tomorrowland."
  },
+ "Q30136": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yangshupu_Waterworks",
+   "https://www.meet-in-shanghai.net/en/news/shanghai-water-technology-museum-gets-a-fresh-upgrade-right-in-this-water-plant-with-a-history-of-over-140-years-640712/"
+  ],
+  "tip": "See it from the Yangpu riverside walkway, which runs past the castle-style buildings along the Huangpu.",
+  "visit": "30 min",
+  "why": "China's first waterworks, opened in 1883 behind walls built like an English castle, with crenellations and turrets, and still supplying the city."
+ },
  "Q30191": {
+  "fee": "Free",
+  "hours": "Open 24 hours",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang",
-   "https://en.wikipedia.org/wiki/Thames_Town"
+   "https://en.wikipedia.org/wiki/Thames_Town",
+   "https://www.travelchinaguide.com/attraction/shanghai/thames-town.htm"
   ],
+  "tip": "The church opens Mon–Fri 10:00–16:00, Sat 14:00–16:00 and Sun 10:00–12:00.",
   "visit": "1–2 hours",
   "why": "English market-town lookalike from 2006 with cobbled lanes, pubs and a church, quiet enough to feel like a film set and popular for wedding photos."
  },
- "Q30991": {
+ "Q30595198": {
+  "fee": "¥30; students ¥15",
   "sources": [
-   "https://en.wikipedia.org/wiki/Great_World"
+   "https://en.wikipedia.org/wiki/Shanghai_Astronomy_Museum",
+   "https://zh.wikipedia.org/wiki/上海天文馆",
+   "https://www.meet-in-shanghai.net/en/museums/shanghai-astronomy-museum-branch-of-shanghai-science-and-technology-museum-907177/"
   ],
-  "why": "Shanghai's first indoor amusement arcade, opened in 1917 and so influential that it spawned imitations all over China."
+  "tip": "Last entry 15:00. It is far out in Lingang, about 800 m from Dishui Lake station on Line 16.",
+  "visit": "2–3 hours",
+  "why": "The world's largest planetarium by building size, opened in 2021 by Dishui Lake and designed by Ennead with no straight lines or right angles."
+ },
+ "Q30991": {
+  "hours": "9:00–17:00 (last entry 16:00), closed Wed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_World",
+   "https://www.smartshanghai.com/venue/408/Great_World_shanghai"
+  ],
+  "tip": "Shows change daily, some free and some paid; book on the 上海大世界 WeChat account.",
+  "visit": "1–2 hours",
+  "why": "Shanghai's first indoor amusement arcade, opened in 1917, now four floors of Chinese intangible heritage with opera, music, tea ceremonies and magic shows daily."
  },
  "Q3100524": {
   "sources": [
@@ -833,9 +1177,11 @@
   "skip": "Closed for renovation since January 2025, reopening expected 2027; the 108 m Ferris wheel was dismantled in 2025"
  },
  "Q3182046": {
+  "hours": "7:30–17:00 Mar–Oct, 7:30–16:30 Nov–Feb",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Changning",
-   "https://en.wikipedia.org/wiki/Shanghai_Zoo"
+   "https://en.wikipedia.org/wiki/Shanghai_Zoo",
+   "https://www.travelchinaguide.com/attraction/shanghai/zoo.htm"
   ],
   "tip": "Enclosures are spread out, so expect a lot of walking.",
   "visit": "Half a day",
@@ -902,9 +1248,12 @@
   "skip": "Hudec building now used as a court; not open to visitors"
  },
  "Q403189": {
+  "fee": "¥50 (up to ¥100 on holidays)",
+  "hours": "7:30–18:00 (4:30–17:00 on the 1st and 15th of each lunar month)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Jing'an",
-   "https://en.wikipedia.org/wiki/Jing'an_Temple"
+   "https://en.wikipedia.org/wiki/Jing'an_Temple",
+   "https://www.travelchinaguide.com/attraction/shanghai/jingan-temple.htm"
   ],
   "visit": "30–45 min",
   "why": "Said to have been founded in 247 CE, over 1,750 years ago, and still a working temple on busy West Nanjing Road."
@@ -936,8 +1285,11 @@
  "Q41728": {
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-   "https://en.wikipedia.org/wiki/Site_of_the_First_National_Congress_of_the_Chinese_Communist_Party"
+   "https://en.wikipedia.org/wiki/Site_of_the_First_National_Congress_of_the_Chinese_Communist_Party",
+   "https://m.thepaper.cn/newsDetail_forward_32356969",
+   "https://www.news.cn/20260623/30f9bf78938c4d31819992ed9da51b3c/c.html"
   ],
+  "tip": "Electronic audio guides come in eight languages, and an English map of the halls is available.",
   "visit": "1 hour",
   "why": "The shikumen house in Xintiandi where the Chinese Communist Party held its first national congress in July 1921, now a museum."
  },
@@ -973,9 +1325,13 @@
   "why": "Main hall built in 1320, when the temple moved here, with a nine-storey pagoda, prayer wheels, a riverside colonnade of bells and a fish pond."
  },
  "Q41912": {
+  "best": "New Year's Eve, for the bell-striking ceremony (¥120 ticket)",
+  "fee": "¥10",
+  "hours": "7:10–16:30 (from 5:00 on the 1st and 15th of the first lunar month)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-   "https://en.wikipedia.org/wiki/Longhua_Temple"
+   "https://en.wikipedia.org/wiki/Longhua_Temple",
+   "https://www.travelchinaguide.com/attraction/shanghai/longhua.htm"
   ],
   "visit": "1 hour",
   "why": "Largest ancient temple complex in Shanghai, keeping a Song-dynasty Chan monastery layout, with a 10th-century pagoda out front."
@@ -999,10 +1355,13 @@
   "why": "Postal history inside the 1924 General Post Office Building, a landmark that still works as a post office."
  },
  "Q49633": {
+  "hours": "Visitors Tue–Fri 9:00–16:00 (last entry 15:30)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-   "https://en.wikipedia.org/wiki/St._Ignatius_Cathedral"
+   "https://en.wikipedia.org/wiki/St._Ignatius_Cathedral",
+   "https://travelchinaguide.com/cityguides/shanghai/st-ignatius-cathedral.htm"
   ],
+  "tip": "English Mass is on Sundays at 12:00; slippers and similar footwear are not allowed inside.",
   "visit": "30 min",
   "why": "Seat of Shanghai's Catholic diocese, built in Xujiahui in 1910 with ties to the French Jesuits; its original altar came from Paris in 1919."
  },
@@ -1038,8 +1397,10 @@
  "Q5196503": {
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-   "https://en.wikipedia.org/wiki/Custom_House,_Shanghai"
+   "https://en.wikipedia.org/wiki/Custom_House,_Shanghai",
+   "https://www.travelchinaguide.com/attraction/shanghai/bund-architecture.htm"
   ],
+  "tip": "Generally closed to the public; the first and third floors open only for occasional booked visits.",
   "visit": "15 min",
   "why": "Clocktower nicknamed \"Big Ching\" and, with the HSBC Building beside it, one of the symbols of the Bund; it still serves as a customs house."
  },
@@ -1050,6 +1411,13 @@
   ],
   "visit": "30 min",
   "why": "The last surviving stretch of Shanghai's Old City wall, most of which was pulled down in 1912, preserved with the Dajing Pavilion."
+ },
+ "Q53377": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Former_Residence_of_Zhang_Wentian"
+  ],
+  "visit": "30–45 min",
+  "why": "Qing-era family house in rural Pudong where Zhang Wentian, the Communist Party's fourth general secretary, was born in 1900 and grew up."
  },
  "Q543353": {
   "skip": "Office towers and luxury shopping mall, not a visitor sight"
@@ -1064,8 +1432,10 @@
  },
  "Q5470093": {
   "sources": [
-   "https://en.wikipedia.org/wiki/Former_Consulate-General_of_the_United_Kingdom,_Shanghai"
+   "https://en.wikipedia.org/wiki/Former_Consulate-General_of_the_United_Kingdom,_Shanghai",
+   "https://www.travelchinaguide.com/attraction/shanghai/bund-buildings.htm"
   ],
+  "tip": "Now hosts exhibitions, talks and small concerts, with some spaces open to the public at regular times.",
   "visit": "15–30 min",
   "why": "One of the oldest buildings on the Bund, home of the British Consulate-General and Supreme Court for China until the Japanese takeover in 1941."
  },
@@ -1104,6 +1474,21 @@
  },
  "Q593622": {
   "skip": "Sports venue open only for events"
+ },
+ "Q6123444": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yokohama_Specie_Bank_Building"
+  ],
+  "tip": "Now a working ICBC branch rather than a public building.",
+  "visit": "10 min",
+  "why": "Palmer & Turner's 1924 bank for Japan's Yokohama Specie Bank, on the Bund site of David Sassoon's 1845 building."
+ },
+ "Q6125587": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Russo-Chinese_Bank_Building"
+  ],
+  "visit": "10 min",
+  "why": "Heinrich Becker's Italian Renaissance bank, opened in 1902 for the Russo-Chinese Bank and from 1928 the headquarters of the Central Bank of China."
  },
  "Q6140007": {
   "sources": [
@@ -1173,6 +1558,9 @@
   ],
   "visit": "Half a day",
   "why": "Large areas of land and water in Qingpu, rated AAAA and also run as a national environmental science base."
+ },
+ "Q6729387": {
+  "skip": "Ordinary traffic artery built over a filled-in creek; a road with a green median, not a sight"
  },
  "Q6802124": {
   "sources": [
@@ -1325,10 +1713,14 @@
   "why": "One of Shanghai's five classical gardens, dating to the Song dynasty, with a central pond, pavilions, Qing halls and calligraphy by Zhao Mengfu."
  },
  "Q80813": {
+  "fee": "¥120 (88th-floor deck); deck plus Skywalk ¥288–368",
+  "hours": "88th-floor deck 8:30–21:30 (last entry 21:00)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-   "https://en.wikipedia.org/wiki/Jin_Mao_Tower"
+   "https://en.wikipedia.org/wiki/Jin_Mao_Tower",
+   "https://www.travelchinaguide.com/attraction/shanghai/jinmao.htm"
   ],
+  "tip": "The rail-free Skywalk, 340 m up, closes Tuesday mornings; arrive 30 min early for the safety check.",
   "visit": "1 hour",
   "why": "88-floor tower whose Grand Hyatt, the world's highest hotel when it opened, wraps a 31-storey atrium rising from the 57th floor."
  },
@@ -1351,26 +1743,39 @@
   "why": "Laid out as Jessfield Park in 1914 and renamed for Sun Yat-sen, with a large collection of trees and flowers and open lawns where people fly kites."
  },
  "Q847713": {
+  "fee": "Free",
+  "hours": "Open 24 hours",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-   "https://en.wikipedia.org/wiki/Century_Park_(Shanghai)"
+   "https://en.wikipedia.org/wiki/Century_Park_(Shanghai)",
+   "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240418/6a0ae2353f0e40b19d0230d7b544dba0.html",
+   "https://www.travelchinaguide.com/attraction/shanghai/century-park.htm"
   ],
   "visit": "1–2 hours",
   "why": "Shanghai's largest park: 140 hectares in Pudong, designed by British consultancy LUC and built between 1996 and 2000."
  },
  "Q855246": {
+  "fee": "¥260; ¥180 for children 1.2–1.5 m and over-60s",
+  "hours": "9:30–21:00",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang",
-   "https://en.wikipedia.org/wiki/Happy_Valley_Shanghai"
+   "https://en.wikipedia.org/wiki/Happy_Valley_Shanghai",
+   "https://www.travelchinaguide.com/attraction/shanghai/happy-valley.htm"
   ],
+  "tip": "A free shuttle bus runs from Exit 1 of Sheshan station on Metro Line 9.",
   "visit": "Full day",
   "why": "86 hectares of rides in Songjiang, about 40 km from downtown Shanghai."
  },
  "Q855376": {
+  "fee": "¥45; children over 1.3 m ¥22; under 1.3 m free",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-   "https://en.wikipedia.org/wiki/Shanghai_Science_and_Technology_Museum"
+   "https://en.wikipedia.org/wiki/Shanghai_Science_and_Technology_Museum",
+   "https://www.travelchinaguide.com/attraction/shanghai/science-technology-museum.htm",
+   "https://www.news.cn/tech/20260218/91619a39d6aa46fd90ed724532715c3b/c.html",
+   "https://m.thepaper.cn/newsDetail_forward_32351786"
   ],
+  "tip": "Reopened in February 2026 after an upgrade begun in 2023; popular exhibits and films need a timed booking.",
   "visit": "Half a day",
   "why": "Hands-on science museum by Century Park, one of China's most visited and a good choice for children."
  },
@@ -1380,6 +1785,16 @@
   ],
   "visit": "1–2 hours",
   "why": "David Chipperfield-designed galleries showing works from the Centre Pompidou collection, in a joint programme running since 2019."
+ },
+ "Q85873949": {
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+   "https://bowuguan.shcmusic.edu.cn",
+   "https://zh.wikipedia.org/wiki/上海音乐学院东方乐器博物馆"
+  ],
+  "tip": "Book ahead on the museum's WeChat account; it is inside the Shanghai Conservatory at 1189 Huaihai Road.",
+  "visit": "1 hour",
+  "why": "Over 800 instruments from more than 40 countries, from ancient Chinese pieces to minority instruments and the earliest surviving violin made by a Chinese maker."
  },
  "Q85883055": {
   "sources": [
@@ -1391,10 +1806,15 @@
  },
  "Q865312": {
   "best": "Weekdays outside school holidays",
+  "fee": "One-day ticket from ¥499",
+  "hours": "8:30–21:30 on most days; varies by season",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Nanhui",
-   "https://en.wikipedia.org/wiki/Shanghai_Disneyland"
+   "https://en.wikipedia.org/wiki/Shanghai_Disneyland",
+   "https://www.travelchinaguide.com/attraction/shanghai/disneyland-park.htm",
+   "https://ca.trip.com/guide/attraction/shanghai-disneyland-opening-hours.html"
   ],
+  "tip": "Book tickets ahead in the official app or WeChat mini program; tickets at the gate can sell out.",
   "visit": "Full day",
   "why": "Has the largest castle of any Disney park, 60 m tall, plus Disney's first pirate-themed land, the TRON coaster and a Zootopia land added in 2023."
  },
@@ -1410,9 +1830,11 @@
  },
  "Q967601": {
   "best": "Morning, when the temple is quieter",
+  "hours": "8:00–16:30",
   "sources": [
    "https://en.wikivoyage.org/wiki/Shanghai/Putuo",
-   "https://en.wikipedia.org/wiki/Jade_Buddha_Temple"
+   "https://en.wikipedia.org/wiki/Jade_Buddha_Temple",
+   "https://www.travelchinaguide.com/attraction/shanghai/jade_temple.htm"
   ],
   "visit": "45 min–1 hour",
   "why": "Home to two jade Buddhas brought by sea from Burma in 1882: a seated figure 1.95 m tall and a smaller reclining one."

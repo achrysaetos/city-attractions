@@ -9,6 +9,9 @@ class Hours(unittest.TestCase):
         self.assertEqual(tidy_hours("Thu–Mon 10:00–17:00, Wed closed"), "10:00–17:00, closed Tue and Wed")
         self.assertEqual(tidy_hours("Mon closed, Tue–Sun 10:00–17:00"), "10:00–17:00, closed Mon")
 
+    def test_handles_a_lunch_break(self):
+        self.assertEqual(tidy_hours("Tue-Sun 09:00-11:30 13:30-16:00, Mondays closed"), "9:00–11:30, 13:30–16:00, closed Mon")
+
     def test_keeps_a_range_that_closes_more_than_two_days(self):
         self.assertEqual(tidy_hours("Fri–Sun 10:00–16:00"), "Fri–Sun 10:00–16:00")
 
