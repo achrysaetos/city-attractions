@@ -80,3 +80,4 @@ p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px
 /* Where days set out from. */
 .plan-home { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 0 16px 8px; font-size: 0.875rem; color: var(--ink-2); line-height: 1.4; }
 .plan-home svg { color: var(--ink-3); }
+.plan-switch { margin: -2px 0 0; font-size: 0.875rem; }

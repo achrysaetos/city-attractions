@@ -66,7 +66,7 @@ export function Plan({ hidden }: { hidden: boolean }) {
           ))}
         </div>
       )}
-      {first && <DayChoice tomorrow={start.tomorrow} missed={missedStops(plan)} />}
+      {first && <DayChoice tomorrow={start.tomorrow} missed={missedStops(plan)} trip={days.length > 1} />}
       <HomeRow />
       <ol class="plan-stops">
         {plan.stops.map((s, i) => (
@@ -95,8 +95,17 @@ export function Plan({ hidden }: { hidden: boolean }) {
 }
 
 /** Today or tomorrow, with a nudge when today can't fit the saved places. Tomorrow-only after 18:00. */
-function DayChoice({ tomorrow, missed }: { tomorrow: boolean; missed: number }) {
+function DayChoice({ tomorrow, missed, trip }: { tomorrow: boolean; missed: number; trip: boolean }) {
   const todayLeft = !planDay(S.cityTime.value).tomorrow;
+  // Under day tabs a second segmented control would read as more tabs: offer the switch as a link.
+  if (trip)
+    return todayLeft ? (
+      <p class="plan-day plan-switch">
+        <button type="button" class="link-button" onClick={() => planFrom(tomorrow ? "now" : "tomorrow")}>
+          {tomorrow ? "Start today instead" : "Start tomorrow instead"}
+        </button>
+      </p>
+    ) : null;
   return (
     <div class="plan-day">
       {todayLeft && (
