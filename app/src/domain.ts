@@ -55,26 +55,20 @@ export type Place = LngLat & {
   readonly wiki: string | null;
   /** Wikimedia Commons file name. */
   readonly img: string | null;
-  /** Where `why` came from, when it is quoted from a source rather than written for the card. */
   readonly whySrc?: { readonly name: string; readonly url: string };
-  /** Credit and license for `img`, from Commons. */
-  readonly photo?: PhotoInfo;
+  readonly photo?: { readonly src: string; readonly by: string | null; readonly license: string; readonly url: string; readonly w: number; readonly h: number };
   readonly hours?: string;
-  /** Year the hours were listed, when they come from a dated travel-guide listing. */
-  readonly hoursAsOf?: string;
   readonly fee?: string;
+  readonly hoursAsOf?: string;
   readonly feeAsOf?: string;
   readonly web?: string;
-  readonly station?: Station;
+  readonly station?: { readonly name: string; readonly local: string | null; readonly lines: readonly string[]; readonly walk: number };
   readonly heritage?: string;
   readonly since?: string;
   readonly best?: string;
   readonly visit?: string;
   readonly tip?: string;
 };
-
-export type PhotoInfo = { readonly by: string | null; readonly license: string; readonly url: string };
-export type Station = { readonly name: string; readonly local: string | null; readonly lines: readonly string[]; readonly walk: number };
 
 /** [south, west, north, east] */
 export type BBox = readonly [number, number, number, number];

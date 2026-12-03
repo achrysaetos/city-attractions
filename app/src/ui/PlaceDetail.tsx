@@ -7,7 +7,7 @@ import { PlaceButton } from "./Explore.tsx";
 import { GemMark, Icon, PlaceDisc } from "./icons.tsx";
 import { Photo, type PhotoCredit } from "./Photo.tsx";
 
-export type FactRow = { readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
+export type FactRow = { readonly kind: string; readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
 
 /** Mounted with key={place.id}: focus moves to the heading on open and back to the opener on close. */
 export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts?: readonly FactRow[]; credit?: PhotoCredit | null }) {
@@ -121,7 +121,7 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
             {place.whySrc && (
               <>
                 {" "}
-                <a class="why-src" href={place.whySrc.url} target="_blank" rel="noopener">
+                <a class="why-source" href={place.whySrc.url} target="_blank" rel="noopener">
                   {place.whySrc.name}
                 </a>
               </>
@@ -140,7 +140,7 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
         {facts.length > 0 && (
           <dl class="facts">
             {facts.map((f) => (
-              <div class="fact" key={f.label}>
+              <div class="fact" key={f.kind}>
                 <dt>{f.label}</dt>
                 <dd>
                   {f.href ? (

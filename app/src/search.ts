@@ -111,12 +111,20 @@ export function buildIndex(places: readonly Place[], cityWords: readonly string[
 
 const CJK = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
 
+/** 玉佛寺 for 玉佛禅寺: a short form that drops a character or two of the full name. */
+function isSubsequence(q: string, s: string): boolean {
+  let i = 0;
+  for (const c of s) if (c === q[i]) i++;
+  return i === q.length;
+}
+
 function scoreField(f: Field, qt: readonly string[], qflat: string, optional: ReadonlySet<string>): number {
   if (f.flat === qflat) return 100;
   if (f.flat.startsWith(qflat)) return 85 + 10 * (qflat.length / f.flat.length);
   if (CJK.test(qflat)) {
     if (f.flat.includes(qflat)) return 70 + 20 * (qflat.length / f.flat.length);
     if (f.flat.length >= 2 && qflat.includes(f.flat)) return 55 + 20 * (f.flat.length / qflat.length);
+    if (qflat.length >= 3 && f.flat[0] === qflat[0] && f.flat.length - qflat.length <= 2 && isSubsequence(qflat, f.flat)) return 50 + 20 * (qflat.length / f.flat.length);
     return 0;
   }
   const qs = qt.filter((t) => !STOP.has(t));

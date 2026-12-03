@@ -5,9 +5,9 @@ type Case = { q: string; how: string; expect: string; accept: string[]; name: st
 type Place = { id: string; name: string };
 
 // The queries come from every name the publisher benchmark gives a place, including aliases the
-// city data does not carry ("Waitan" for the Bund). On them the search scores Tokyo 819/1112 and
-// Shanghai 678/1063 (`npm run check` runs them all); each floor is that city's score rounded down
-// to a whole percent. The browser types every fourth query, which scores 203/278 and 168/266.
+// city data does not carry ("Waitan" for the Bund). On them the search scores Tokyo 824/1119 and
+// Shanghai 669/1057 (`npm run check` runs them all); each floor is that city's score rounded down
+// to a whole percent. The browser types every fourth query, which scores 212/280 and 169/265.
 const FLOOR = { tokyo: 0.73, shanghai: 0.63 } as const;
 const HOW_ORDER = ["folded", "compact", "prefix", "local"];
 const searchOptions = (page: Page) => page.getByRole("listbox").getByRole("option");

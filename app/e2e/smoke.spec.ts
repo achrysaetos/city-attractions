@@ -1,4 +1,5 @@
 import { expect, Page, test } from "@playwright/test";
+import cities from "../public/data/cities.json" with { type: "json" };
 import shanghai from "../public/data/shanghai.json" with { type: "json" };
 import tokyo from "../public/data/tokyo.json" with { type: "json" };
 
@@ -54,4 +55,11 @@ test("a Shanghai deep link loads Shanghai and sends WGS84 lon,lat to Amap", asyn
   expect(url.searchParams.get("position")).toBe(`${top.lon},${top.lat}`);
   expect(url.searchParams.get("coordinate")).toBe("wgs84");
   expect(errors).toEqual([]);
+});
+
+test("every city in the pipeline's index loads from its own link", async ({ page }) => {
+  for (const city of cities) {
+    await page.goto(`/#/${city.slug}`);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(city.name);
+  }
 });

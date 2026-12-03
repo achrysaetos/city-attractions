@@ -48,27 +48,22 @@ export function parseCityData(slug: CitySlug, json: unknown): CityData {
   return { slug, places, byId: new Map(places.map((p) => [p.id, p])) };
 }
 
-const asOf = (v: unknown): string | undefined => (typeof v === "string" && /^\d{4}$/.test(v) ? v : undefined);
-const opt = (v: unknown): string | undefined => str(v) ?? undefined;
+const num = (v: unknown): number | null => (typeof v === "number" && Number.isFinite(v) ? v : null);
+const obj = (v: unknown): Row | null => (v && typeof v === "object" && !Array.isArray(v) ? (v as Row) : null);
 
-/** Practical facts from the pipeline. Each is optional, and a malformed one is dropped, not the place. */
 function details(r: Row): Partial<Place> {
-  const out: { -readonly [K in keyof Place]?: Place[K] } = {
-    hours: opt(r.hours), hoursAsOf: asOf(r.hoursAsOf), fee: opt(r.fee), feeAsOf: asOf(r.feeAsOf),
-    heritage: opt(r.heritage), since: opt(r.since), best: opt(r.best), visit: opt(r.visit), tip: opt(r.tip),
-  };
-  const web = str(r.web);
-  if (web && /^https?:\/\//.test(web)) out.web = web;
-  const ws = r.whySrc as Row | undefined;
-  if (ws && str(ws.name) && str(ws.url)) out.whySrc = { name: str(ws.name)!, url: str(ws.url)! };
-  const ph = r.photo as Row | undefined;
-  if (ph && str(ph.license) && str(ph.url)) out.photo = { by: str(ph.by), license: str(ph.license)!, url: str(ph.url)! };
-  const st = r.station as Row | undefined;
-  if (st && str(st.name) && typeof st.walk === "number") {
-    const lines = Array.isArray(st.lines) ? st.lines.filter((l): l is string => typeof l === "string") : [];
-    out.station = { name: str(st.name)!, local: str(st.local), lines, walk: st.walk };
+  const out: { -readonly [K in keyof Place]?: Place[K] } = {};
+  for (const k of ["hours", "fee", "hoursAsOf", "feeAsOf", "web", "heritage", "since", "best", "visit", "tip"] as const) {
+    const v = str(r[k]);
+    if (v) out[k] = cleanText(v);
   }
-  for (const k of Object.keys(out) as (keyof Place)[]) if (out[k] === undefined) delete out[k];
+  if (out.web && !/^https?:\/\//.test(out.web)) delete out.web;
+  const ws = obj(r.whySrc), wsName = str(ws?.name), wsUrl = str(ws?.url);
+  if (wsName && wsUrl) out.whySrc = { name: wsName, url: wsUrl };
+  const ph = obj(r.photo), src = str(ph?.src), license = str(ph?.license), url = str(ph?.url), w = num(ph?.w), h = num(ph?.h);
+  if (src && license && url && w && h) out.photo = { src, by: str(ph?.by), license, url, w, h };
+  const st = obj(r.station), stName = str(st?.name), walk = num(st?.walk);
+  if (stName && walk !== null) out.station = { name: stName, local: str(st?.local), lines: Array.isArray(st?.lines) ? st.lines.filter((l): l is string => typeof l === "string") : [], walk };
   return out;
 }
 
