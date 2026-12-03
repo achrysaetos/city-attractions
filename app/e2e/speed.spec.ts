@@ -67,3 +67,21 @@ test("opening and closing a place never lays out the city's pins again", async (
   });
   expect(reloads, "tiles of the 'places' source reloaded").toBe(0);
 });
+
+test("floating controls drop their blur while the map moves and get it back when it settles", async ({ page }) => {
+  await page.goto("/#/tokyo");
+  await page.waitForFunction(() => window.__wander.map?.loaded(), null, { timeout: 30_000 });
+  const blur = () => page.evaluate(() => getComputedStyle(document.querySelector(".chip-face")!).backdropFilter);
+  test.skip((await blur()) === "none", "this browser draws no backdrop blur");
+  const moving = await page.evaluate(
+    () =>
+      new Promise<string>((ok) => {
+        const m = window.__wander.map!;
+        m.once("move", () => ok(getComputedStyle(document.querySelector(".chip-face")!).backdropFilter));
+        m.panBy([200, 0], { duration: 600 });
+      }),
+  );
+  expect(moving, "no blur mid-pan").toBe("none");
+  await page.waitForFunction(() => !document.documentElement.classList.contains("map-moving"));
+  expect(await blur(), "blur back at rest").not.toBe("none");
+});
