@@ -54,6 +54,20 @@ class WhyLine(unittest.TestCase):
     def test_logistics_only_text_gives_nothing(self):
         self.assertIsNone(why_line("Take the subway to exit 3, admission ¥500, closed on Mondays."))
 
+    def test_skips_empty_verdicts_complaints_and_headless_fragments(self):
+        self.assertIsNone(why_line("Definitely worth a visit."))
+        self.assertIsNone(why_line("with its two-story gate and aqueduct, is another popular temple in Kyoto."))
+        self.assertEqual(why_line("The pavilion is often choked with tourists. Its sand garden is among the finest in Kyoto."),
+                         "Its sand garden is among the finest in Kyoto.")
+
+    def test_skips_directions_and_where_only_lines(self):
+        self.assertIsNone(why_line("This takes about 15 min and costs ¥2."))
+        self.assertIsNone(why_line("Next to the Confucius Temple."))
+        self.assertIsNone(why_line("Buy the plastic coin or use your metro card."))
+
+    def test_a_line_never_ends_on_a_colon(self):
+        self.assertEqual(clip("A shrine to four deities:", 200), "A shrine to four deities.")
+
     def test_long_text_is_cut_at_a_word_with_an_ellipsis(self):
         out = clip("word " * 100, 180)
         self.assertLessEqual(len(out), 180)
@@ -92,9 +106,11 @@ class Predicate(unittest.TestCase):
         s = "Tokyo Tower, which is a lattice tower, stands in Minato."
         self.assertEqual(predicate(s, ["Tokyo Tower"]), s)
 
-    def test_keeps_was_so_a_lost_building_is_not_described_as_standing(self):
-        s = "Hosshō-ji was a Buddhist temple in northeastern Kyoto."
-        self.assertEqual(predicate(s, ["Hosshō-ji"]), s)
+    def test_a_lost_building_becomes_its_site(self):
+        self.assertEqual(predicate("Hosshō-ji was a Buddhist temple in northeastern Kyoto.", ["Hosshō-ji"]),
+                         "Site of a Buddhist temple in northeastern Kyoto.")
+        s = "Greater Shanghai Plan was a 1927 plan for the city."
+        self.assertEqual(predicate(s, ["Greater Shanghai Plan"]), s)
 
     def test_keeps_sentences_that_do_not_stand_alone_without_the_subject(self):
         for s in ("Although Jōnan-gū Shrine is rarely visited, it is a beautiful shrine.",

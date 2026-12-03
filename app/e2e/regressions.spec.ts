@@ -38,7 +38,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       await page.waitForFunction(() => (window as unknown as { __wander: { map: { areTilesLoaded(): boolean } | null } }).__wander.map?.areTilesLoaded());
       await page.getByRole("button", { name: "Expand panel" }).click();
       await page.waitForTimeout(800);
-      const sheetTop = await page.locator(".sheet-head").evaluate((e) => e.getBoundingClientRect().top);
+      const sheetTop = await page.locator(".sheet-head:visible").first().evaluate((e) => e.getBoundingClientRect().top);
       const shot = await page.screenshot();
       expect(await longestFlatBand(page, shot, 140, sheetTop - 20)).toBeLessThan(40);
     });

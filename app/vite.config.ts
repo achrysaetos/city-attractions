@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import preact from "@preact/preset-vite";
 import { defineConfig, type Plugin } from "vite";
+import { SPLASH_DEVICES, SPLASH_THEMES, splashFile } from "./scripts/splash-devices.mjs";
 import { detailsPath, pinsPath, splitCity } from "./src/cityFiles.ts";
 
 /** The map chunks are imported dynamically so the UI paints first, but nothing should wait for the
@@ -62,8 +63,34 @@ function serviceWorker(): Plugin {
   };
 }
 
+/** Home-screen polish: iOS launch screens in both appearances, and a long-press shortcut per city. */
+function installable(): Plugin {
+  return {
+    name: "installable",
+    transformIndexHtml: () =>
+      SPLASH_DEVICES.flatMap(([w, h, dpr]) =>
+        Object.keys(SPLASH_THEMES).map((theme) => ({
+          tag: "link",
+          attrs: {
+            rel: "apple-touch-startup-image",
+            href: splashFile(w, h, dpr, theme),
+            media: `(device-width: ${w}px) and (device-height: ${h}px) and (-webkit-device-pixel-ratio: ${dpr}) and (orientation: portrait) and (prefers-color-scheme: ${theme})`,
+          },
+          injectTo: "head" as const,
+        })),
+      ),
+    writeBundle(options) {
+      const file = `${options.dir}/manifest.webmanifest`;
+      const manifest = JSON.parse(readFileSync(file, "utf8"));
+      const cities: { slug: string; name: string }[] = JSON.parse(readFileSync(new URL("cities.json", DATA), "utf8"));
+      manifest.shortcuts = cities.map((c) => ({ name: c.name, url: `/#/${c.slug}`, icons: [{ src: "/icons/icon-192.png", sizes: "192x192", type: "image/png" }] }));
+      writeFileSync(file, JSON.stringify(manifest, null, 2));
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [preact(), preloadMap(), splitCityData(), serviceWorker()],
+  plugins: [preact(), preloadMap(), splitCityData(), serviceWorker(), installable()],
   build: {
     rollupOptions: {
       output: { manualChunks: { maplibre: ["maplibre-gl"] } },

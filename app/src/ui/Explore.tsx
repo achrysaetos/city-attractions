@@ -1,5 +1,5 @@
 import { useSignalEffect } from "@preact/signals";
-import { useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
 import { CATEGORIES, TIERS, type Place } from "../domain.ts";
 import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
 import { formatTrip } from "../places.ts";
@@ -20,6 +20,16 @@ export function Explore({ hidden }: { hidden: boolean }) {
   const cityName = S.city.value.name;
   const filtered = isActive(S.filters.value);
   const sort = S.sortOrder.value;
+
+  const more = useRef<HTMLDivElement>(null);
+  // Scrolling near the end loads the next page, as a native list would; the button stays for keyboards.
+  useEffect(() => {
+    const el = more.current;
+    if (!el) return;
+    const io = new IntersectionObserver((e) => e[0]?.isIntersecting && setLimit((n) => n + PAGE), { root: el.closest(".sheet-scroll"), rootMargin: "0px 0px 400px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  });
 
   useSignalEffect(() => {
     void S.viewport.value;
@@ -106,7 +116,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
         </ul>
       )}
       {count > limit && (
-        <div class="more">
+        <div class="more" ref={more}>
           <button type="button" class="button" onClick={() => setLimit(limit + PAGE)}>
             Show {Math.min(PAGE, count - limit)} more
           </button>
