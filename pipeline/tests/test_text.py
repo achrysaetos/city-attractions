@@ -78,6 +78,30 @@ class Predicate(unittest.TestCase):
                          "A large public square.")
         self.assertEqual(predicate("Oasis Hotel is a skyscraper.", ["Oasis Hotel"]), "A skyscraper.")
 
+    def test_drops_long_located_in_clauses_and_unclosed_aliases(self):
+        self.assertEqual(predicate("Yōmei Bunko, located in Utanokaminotanicho, Ukyō-ku, Kyoto, is a historical archive.",
+                                   ["Yōmei Bunko"]), "A historical archive.")
+        self.assertEqual(predicate("Kenkun Shrine more properly known as Takeisao Shrine, is a Shinto shrine.",
+                                   ["Kenkun Shrine"]), "A Shinto shrine.")
+
+    def test_reads_past_saint_abbreviations_and_keeps_opening_dates(self):
+        self.assertEqual(predicate("St. Agnes Cathedral is a church.", ["St. Agnes Cathedral"]), "A church.")
+        self.assertEqual(predicate("Nomura Art Museum opened in 1984.", ["Nomura Art Museum"]), "Opened in 1984.")
+
+    def test_keeps_a_relative_clause_that_is_not_the_main_verb(self):
+        s = "Tokyo Tower, which is a lattice tower, stands in Minato."
+        self.assertEqual(predicate(s, ["Tokyo Tower"]), s)
+
+    def test_keeps_was_so_a_lost_building_is_not_described_as_standing(self):
+        s = "Hosshō-ji was a Buddhist temple in northeastern Kyoto."
+        self.assertEqual(predicate(s, ["Hosshō-ji"]), s)
+
+    def test_keeps_sentences_that_do_not_stand_alone_without_the_subject(self):
+        for s in ("Although Jōnan-gū Shrine is rarely visited, it is a beautiful shrine.",
+                  "Suginami Animation Museum is for general animation.",
+                  "City Beach is for swimming."):
+            self.assertEqual(predicate(s, ["Jōnan-gū Shrine", "Suginami Animation Museum", "City Beach"]), s)
+
     def test_keeps_sentences_about_something_else(self):
         s = "This is the oldest temple in the district."
         self.assertEqual(predicate(s, ["South Bund"]), s)

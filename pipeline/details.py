@@ -92,7 +92,7 @@ def why(p, ctx, names):
     if p.voyage and p.voyage["content"]:
         line = text.why_line(p.voyage["content"])
         if line:
-            return line, ("Wikivoyage", _voyage_url(p.voyage["page"]))
+            return text.predicate(line, names), ("Wikivoyage", _voyage_url(p.voyage["page"]))
     line, page = _prose_line(p, ctx, names)
     if line:
         return line, ("Wikivoyage", _voyage_url(page))
