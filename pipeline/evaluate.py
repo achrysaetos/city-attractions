@@ -44,7 +44,9 @@ def similar(a, b, cover=0.5):
 
 def names_match(bench_names, place):
     mine = {norm(place["name"]), norm(place.get("local") or "")} - {""}
-    return any(similar(norm(b), n) for b in bench_names for n in mine)
+    # Publishers write "West Bund Museum (Centre Pompidou x West Bund)"; the part outside brackets is the name.
+    theirs = {norm(b) for b in bench_names} | {norm(re.sub(r"\s*\(.*?\)", "", b)) for b in bench_names}
+    return any(similar(b, n) for b in theirs - {""} for n in mine)
 
 
 def find(bench, places):
@@ -102,10 +104,13 @@ def evaluate(slug, places=None):
     open_ = [b for b in bench if b["kind"] != "closed" and not any(similar(norm(n), norm(c)) for c in sum(shut, []) for n in b["names"])]
     groups = {
         "must_see": [b for b in open_ if b["must_see"]],
-        "notable": [b for b in open_ if b["kind"] == "place" and 0 < b["icon_votes"] < 3],
-        "gem": [b for b in open_ if b["kind"] == "place" and b["icon_votes"] == 0],
+        "notable": [b for b in open_ if b["kind"] == "place" and b["icon_votes"] > 0 and not b["must_see"]],
+        "gem": [b for b in open_ if b["kind"] == "place" and b["icon_votes"] == 0 and b["gem_votes"] > 0],
         "area": [b for b in open_ if b["kind"] == "area" and not b["must_see"] and votes(b) >= 2],
         "area_long_tail": [b for b in bench if b["kind"] == "area" and votes(b) < 2],
+        # Only on an official list (heritage register, A-grade scenic areas, government "new landmarks"): reported
+        # for coverage, not scored, since a register is not a traveller's recommendation.
+        "official_only": [b for b in open_ if b.get("official_votes") and not votes(b)],
     }
     m, detail = {"places": len(places)}, {}
     for g, items in groups.items():
@@ -206,7 +211,7 @@ def report(slug, m, x):
     for b, p in sorted(x["detail"]["must_see"], key=lambda t: t[1]["rank"] if t[1] else 10**6):
         tag = f"rank {p['rank']:5} {p['tier']:4} {p['cat'][:6]:6}" if p else "MISSING" + " " * 20
         print(f"  must-see {b['icon_votes']}v {tag} {b['names'][0]}")
-    for g in ("notable", "gem", "area", "area_long_tail"):
+    for g in ("notable", "gem", "area", "area_long_tail", "official_only"):
         miss = [b["names"][0] for b, p in x["detail"][g] if not p]
         print(f"  {g} missing ({len(miss)}): {', '.join(miss)}")
     for b, p, err in sorted(x["misplaced"], key=lambda t: -t[2]):

@@ -4,9 +4,10 @@ from pathlib import Path
 import categories, details
 import cities
 from area import city_area
-from osm import fetch_osm, locate_streets
+from osm import enclosures, fetch_osm, inside, locate_streets
 from pageviews import views_for
-from wikidata import class_labels, fetch_entities, items_in_bbox, labelled_items_in_bbox, qids_for_enwiki, search_items, streets_in
+from wikidata import class_labels, fetch_entities, items_in_bbox, labelled_items_in_bbox, qids_for_enwiki, search_items, streets_in, \
+    wiki_items
 from wikivoyage import district_titles, fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
@@ -48,6 +49,7 @@ class Place:
         self.mentioned = False
         self.district = False
         self.parts = []
+        self.within = set()
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -164,12 +166,17 @@ def gather(city):
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
     attach_by_name([p for p in loose if p.voyage and not p.coord()], places)
     places = adopt_sections(voyage, places)
+    grounds = enclosures(city["bbox"])
+    for p in places:
+        if only_osm(p):
+            p.within = {kind for kind, oid, rings in grounds if oid not in p.osm_ids and inside(p.coord(), rings)}
     prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
     corpus = norm(" ".join(prose))
     districts = {norm(t.rsplit("/", 1)[-1]) for t in district_titles(city["wikivoyage_prefix"])[1:]}
     for p in places:
         p.mentioned = any(k in corpus for k in mention_keys(p, districts))
         p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
+    places += district_areas(city, places, in_city)
     return places, entities
 
 
@@ -196,17 +203,71 @@ def link_untagged(osm, city):
             el["tags"] = {**el["tags"], "wikidata": hits.pop()}
 
 
+GEO = re.compile(r"\{\{\s*geo\s*\|\s*(-?[\d.]+)\s*\|\s*(-?[\d.]+)", re.I)
+
+
+def district_areas(city, places, in_city):
+    """A neighbourhood the guide gives its own article is a destination even when no map or Wikidata coordinate
+    puts it on the map: the French Concession is a dissolved concession with no point, so without this it was
+    missing and a search for it found only a courthouse. The article's title finds the Wikipedia article
+    ("Shanghai French Concession"); wards and directional regions ("East") find none or an administrative one."""
+    name = city["name"]
+    found = {n for p in places for n in full_names(p)}
+    by_qid = {p.qid: p for p in places if p.qid}
+    pages = {t: raw for t, raw in page_texts(city["wikivoyage_prefix"]) if "/" in t}
+    wanted = {t: t.rsplit("/", 1)[1] for t in pages if norm(t.rsplit("/", 1)[1]) not in found}
+    tries = {t: [f"{name} {a}", f"{a}, {name}", f"{a} ({name})", f"{a} of {name}"] for t, a in wanted.items()}
+    items = wiki_items([x for xs in tries.values() for x in xs])
+    qids = {t: next((items[x] for x in xs if x in items), None) for t, xs in tries.items()}
+    entities = fetch_entities([q for q in qids.values() if q], cities.label_langs(city))
+    labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
+    out = []
+    for t, q in sorted(qids.items()):
+        e = entities.get(q)
+        if not e:
+            continue
+        e["class_labels"] = [labels.get(c, "") for c in e["instance_of"]]
+        if categories.policy(e["class_labels"]) in ("never", "listed"):
+            continue
+        geo = GEO.search(pages[t])
+        point = (float(geo.group(1)), float(geo.group(2))) if geo else e["coord"]
+        if not point or not in_city(point):
+            continue
+        p = by_qid.get(q)
+        if p is None:
+            p = Place()
+            p.qid, p.entity = q, e
+            p.coords["voyage"] = point
+            for l, v in e["labels"].items():
+                p.names.setdefault(f"wd:{l}", v)
+            out.append(p)
+        p.voyage = p.voyage or {"name": wanted[t], "alt": "", "kind": "see", "lat": point[0], "lon": point[1],
+                                "wikidata": q, "wikipedia": None, "content": "", "hours": None, "price": None,
+                                "url": None, "image": None, "lastedit": None, "page": t}
+        p.names["voyage"] = wanted[t]
+        p.district = p.mentioned = True
+    return out
+
+
 def identify_unplaced(voyage, in_city):
-    """A guide listing with no Wikidata link and no coordinates is otherwise lost ("Bund Sightseeing Tunnel").
-    Take the Wikidata item whose label or alias is exactly the listing's name and which stands in the city."""
-    unplaced = [v for v in voyage if not v["wikidata"] and v["lat"] is None]
-    hits = {id(v): [q for q, text in search_items(v["name"].replace('"', "")) if norm(text) == norm(v["name"])]
-            for v in unplaced}
+    """A guide listing with no Wikidata link is otherwise lost ("Bund Sightseeing Tunnel") or ranked as if nobody
+    read about it ("Qibao ancient town", which is the town of Qibao). Take the one Wikidata item whose label or alias
+    is exactly the listing's name, or that name without "ancient town", standing in the city and, when the listing
+    has a point, within 1.5 km of it."""
+    unplaced = [v for v in voyage if not v["wikidata"]]
+    tries = {id(v): list(dict.fromkeys([v["name"].replace('"', ""), OLD_TOWN_NAME.sub("", v["name"]).strip()]))
+             for v in unplaced}
+    hits = {id(v): [q for t in tries[id(v)] for q, text in search_items(t) if norm(text) == norm(t)] for v in unplaced}
     entities = fetch_entities([q for qs in hits.values() for q in qs], ["en"])
     for v in unplaced:
-        inside = [q for q in hits[id(v)] if q in entities and entities[q]["coord"] and in_city(entities[q]["coord"])]
+        here = (v["lat"], v["lon"]) if v["lat"] is not None else None
+        inside = {q for q in hits[id(v)] if q in entities and entities[q]["coord"] and in_city(entities[q]["coord"])
+                  and (here is None or km(here, entities[q]["coord"]) <= 1.5)}
         if len(inside) == 1:
-            v["wikidata"] = inside[0]
+            v["wikidata"] = inside.pop()
+
+
+OLD_TOWN_NAME = re.compile(r"\s+(ancient|old|water) town$", re.I)
 
 
 def adopt_sections(voyage, places):
@@ -356,6 +417,23 @@ def category(p):
     return cat
 
 
+def only_osm(p):
+    return not p.qid and not p.voyage
+
+
+def osm_only_worth(p):
+    """A map feature no guide or encyclopedia knows needs a name a traveller can read, and must not be a piece of
+    a bigger visit: a ride inside Disneyland, a campus history hall, a flower bed or pavilion inside a park. A
+    museum or gallery in a park is still its own visit."""
+    t = p.osm_tags
+    readable = t.get("name:en") or re.search(r"[A-Za-z]{3}", t.get("name") or "")  # "京都万華鏡ミュージアム Kaleidoscope Museum"
+    museum = t.get("tourism") in ("museum", "gallery")
+    return bool(readable) and not ({"theme_park", "campus"} & p.within) and ("park" not in p.within or museum)
+
+
+SCHOOL_NAME = re.compile(r"universit|college|\bschool\b", re.I)
+
+
 def worth_visiting(p, cat):
     labels = p.entity["class_labels"] if p.entity else []
     curated = bool(p.voyage and p.voyage["kind"] == "see")
@@ -367,14 +445,17 @@ def worth_visiting(p, cat):
             or (rule == "area" and not (p.voyage or (p.district and p.views >= AREA_MIN_VIEWS / 2.5)
                                         or (p.mentioned and p.views >= AREA_MIN_VIEWS))):
         return False
-    # A station, school or office is no sight, unless it is a designated landmark the guide talks about (Tokyo Station).
-    # The map marking it historic counts too: Jiyu Gakuen Myōnichikan is a "former school building".
+    # A station, school or office is no sight, unless it is a designated landmark the guide talks about (Tokyo Station)
+    # or the map marks as historic (Jiyu Gakuen Myōnichikan is a "former school building"), or the guide lists it as
+    # a thing to see or do (the Bund Sightseeing Tunnel is a tunnel).
     landmark = bool(p.entity and p.entity["heritage"]) and (p.mentioned or bool(p.voyage) or "historic" in p.osm_tags)
-    if categories.rejected(labels, curated) and not p.osm_tags.get("tourism") and not landmark:
+    if categories.rejected(labels, curated, bool(p.voyage)) and not p.osm_tags.get("tourism") and not landmark:
         return False
     if any(TRANSIT_STATION.search(l) for l in labels) and not (landmark or curated):
         return False  # an ordinary stop is how you get there, not where you go; Kyoto Station is a listed sight
     names = [p.names.get(k) for k in ("voyage", "wd:en", "name:en", "name")]
+    if not labels and p.voyage and SCHOOL_NAME.search(p.voyage["name"]):
+        return False  # the guide's "Learn" section lists universities; with no Wikidata class only the name says so
     if categories.named_like_event(names) or (not p.qid and not p.voyage and categories.named_like_view(names)):
         return False
     if p.voyage and p.voyage["kind"] == "see":
@@ -386,9 +467,13 @@ def worth_visiting(p, cat):
     if p.entity:
         e = p.entity
         return bool(e["heritage"]) or e["sitelinks"] >= 4 or p.views >= 3000 or bool(p.osm_tags.get("tourism"))
-    # A map feature that no encyclopedia covers and no guide lists is, judged by hand, mostly a zoo enclosure, a ride,
-    # a commercial gallery or a nameless lookout. It stays only when the guide's prose names it ("Ginza Crossing").
-    return p.mentioned
+    # A map feature that no encyclopedia covers and no guide lists needs a name a traveller can read and a sign of
+    # being a visit. Requiring a guide mention instead dropped 110 more "no" places in Tokyo but also 18 "yes" ones
+    # (Kite Museum, Nippara Cave) and lowered quality, so this rule stays.
+    t = p.osm_tags
+    if not osm_only_worth(p):
+        return False
+    return bool(t.get("name:en") or t.get("website") or t.get("wikipedia") or t.get("tourism") in ("museum", "viewpoint"))
 
 
 def minor_street(p):
@@ -512,6 +597,7 @@ def words(text):
 
 def display_name(p, lang):
     guide, label = p.names.get("voyage"), p.names.get("wd:en")
+    guide = guide and re.sub(r'["“”]', "", guide)  # the guide's ironic Bund "Sightseeing" Tunnel
     wiki = wiki_title(p) or label
     if wiki and is_area(p):
         return wiki  # the neighbourhood, not the guide's crossing or garden inside it
@@ -519,7 +605,7 @@ def display_name(p, lang):
         return label  # "The Bund" over the guide's section title "The Bund and the International Settlement"
     plain = label and strip_disambiguation(label)
     extra = norm(plain).replace(norm(guide), "", 1) if guide and plain and norm(guide) in norm(plain) else ""
-    if len(extra) > 4 and extra not in GENERIC:
+    if len(extra) > 4 and re.sub(r"^(of|the|in)", "", extra) not in GENERIC:  # "French concession of Shanghai"
         return plain  # the garden inside Meiji Shrine, not a second "Meiji Shrine"; but not "Tokyo Opera City Tower"
     if guide or wiki:
         return guide or wiki
