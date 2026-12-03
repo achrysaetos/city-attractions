@@ -73,6 +73,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
     );
   }
 
+  const where = S.viewport.value ? "in view" : `in ${cityName}`;
   const shown = items.slice(0, limit);
   const count = items.length;
   return (
@@ -80,7 +81,8 @@ export function Explore({ hidden }: { hidden: boolean }) {
       <div class="sheet-head" data-sheet-head>
         <SavedEntry />
         <h2 id="explore-title" class="explore-title">
-          {count === 0 ? `No ${noun(S.filters.value, 2)} in view` : `${count.toLocaleString()} ${noun(S.filters.value, count)} in view`}
+          {/* Until the map has drawn, the list holds the whole city, so it says so rather than "in view". */}
+          {count === 0 ? `No ${noun(S.filters.value, 2)} ${where}` : `${count.toLocaleString()} ${noun(S.filters.value, count)} ${where}`}
         </h2>
         {count === 0 ? (
           <p class="explore-sub">{filtered ? "Nothing here matches your filters." : "Zoom out or move the map to find more."}</p>

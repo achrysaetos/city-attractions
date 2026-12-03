@@ -37,7 +37,8 @@ self.addEventListener("activate", (event) => {
 function route(req) {
   const url = new URL(req.url);
   if (url.origin === self.location.origin) {
-    if (req.mode === "navigate") return { cache: SHELL_CACHE, serve: shell };
+    // Only app pages get the app; a link straight to a file (a photo credit, a data file) gets the file.
+    if (req.mode === "navigate" && (url.pathname === "/index.html" || !/\.\w+$/.test(url.pathname))) return { cache: SHELL_CACHE, serve: appPage };
     if (url.pathname.startsWith("/data/")) return { cache: DATA_CACHE, serve: cacheFirst };
     return { cache: SHELL_CACHE, serve: shell };
   }
@@ -63,15 +64,18 @@ self.addEventListener("message", (event) => {
   const kept = event.data.urls.map((u) => {
     const req = new Request(u);
     const r = route(req);
-    if (!r || r.serve === shell) return null;
+    if (!r || r.serve === shell || r.serve === appPage) return null;
     return caches.open(r.cache).then((c) => c.match(req, { ignoreVary: true }).then((hit) => hit || c.add(req).catch(() => {})));
   });
   event.waitUntil(Promise.all(kept));
 });
 
+async function appPage(name, req) {
+  return (await caches.match("/index.html", { cacheName: name, ignoreVary: true })) || fetch(req);
+}
+
 async function shell(name, req) {
-  const key = req.mode === "navigate" ? "/index.html" : req;
-  return (await caches.match(key, { cacheName: name, ignoreVary: true })) || fetch(req);
+  return (await caches.match(req, { cacheName: name, ignoreVary: true })) || fetch(req);
 }
 
 async function cacheFirst(name, req) {
