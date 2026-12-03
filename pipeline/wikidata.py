@@ -144,3 +144,24 @@ def search_items(name, lang="en", limit=5):
     data = fetch_json(API, {"action": "wbsearchentities", "search": name, "language": lang, "uselang": lang,
                             "type": "item", "limit": limit, "format": "json"}) or {}
     return [(r["id"], r.get("match", {}).get("text", "")) for r in data.get("search", [])]
+
+
+def wiki_items(titles, lang="en"):
+    """{requested title: QID} for the titles that exist, following redirects ("Shanghai French Concession")."""
+    out = {}
+    titles = sorted(set(titles))
+    for i in range(0, len(titles), 50):
+        batch = titles[i:i + 50]
+        data = fetch_json(f"https://{lang}.wikipedia.org/w/api.php", {
+            "action": "query", "titles": "|".join(batch), "redirects": 1, "prop": "pageprops",
+            "ppprop": "wikibase_item", "format": "json", "formatversion": 2}) or {}
+        q = data.get("query", {})
+        hop = {n["from"]: n["to"] for n in q.get("normalized", []) + q.get("redirects", [])}
+        item = {p["title"]: p.get("pageprops", {}).get("wikibase_item") for p in q.get("pages", [])}
+        for t in batch:
+            final = t
+            for _ in range(3):
+                final = hop.get(final, final)
+            if item.get(final):
+                out[t] = item[final]
+    return out

@@ -105,18 +105,21 @@ def resolve(slug):
     src = json.loads((ROOT / "sources" / f"{slug}.json").read_text())
     closed = [c for g in src["gathered"] if g["kind"] == "closed" for c in g["closed"]]
 
+    # With many publishers, three votes is a long tail rather than a consensus: a source file may raise the bar.
+    must_see_votes = src.get("must_see_votes", MUST_SEE_VOTES)
     entries = []
     for m in src["merged"]:
         votes = len(set(m.get("icon_sources") or []))
         entries.append({
             "names": m["names"],
             "kind": "area" if m["kind"] == "area" else "place",
-            "must_see": votes >= MUST_SEE_VOTES,
+            "must_see": votes >= must_see_votes,
             "icon_votes": votes,
-            "gem_votes": len(set(m.get("gem_sources") or [])),
+            "gem_votes": len(set(m.get("gem_sources") or []) | set(m.get("topic_sources") or [])),
             "area_votes": len(set(m.get("area_sources") or [])),
+            "official_votes": len(set(m.get("official_sources") or [])),
             "cat": m["category"],
-            "cats_ok": sorted({m["category"], *(m.get("also_ok_categories") or [])}),
+            "cats_ok": sorted({m["category"], *(m.get("also_ok_categories") or [])}) if m["category"] else None,
             "wikipedia": m.get("wikipedia") or None,
             "what": m.get("what"),
         })
