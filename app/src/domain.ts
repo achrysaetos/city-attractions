@@ -59,7 +59,8 @@ export type Place = LngLat & {
   readonly photo?: { readonly src: string; readonly by: string | null; readonly license: string; readonly url: string; readonly w: number; readonly h: number };
   readonly hours?: string;
   readonly fee?: string;
-  readonly asOf?: string;
+  readonly hoursAsOf?: string;
+  readonly feeAsOf?: string;
   readonly web?: string;
   readonly station?: { readonly name: string; readonly local: string | null; readonly lines: readonly string[]; readonly walk: number };
   readonly heritage?: string;
