@@ -1,0 +1,7 @@
+.open-status { font-weight: 600; font-variant-numeric: tabular-nums; }
+.open-status.tone-open { color: #15803d; }
+.open-status.tone-soon { color: #b45309; }
+.open-status.tone-closed { color: #b91c1c; }
+p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px 0 0; font-size: 0.875rem; }
+.open-dot { margin-right: 6px; width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex: none; }
+.open-tail { font-weight: 450; color: var(--ink-2); white-space: pre; }

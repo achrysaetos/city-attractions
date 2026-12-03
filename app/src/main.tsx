@@ -1,5 +1,6 @@
 import { render } from "preact";
 import "./style.css";
+import "./traveler.css";
 import * as S from "./state.ts";
 import { App } from "./ui/App.tsx";
 
