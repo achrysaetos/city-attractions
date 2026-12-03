@@ -11,19 +11,34 @@ LOCAL_NAME_KEYS = {
     "zh": ("wd:zh-hans", "wd:zh-cn", "name:zh-Hans", "name", "name:zh", "wd:zh", "voyage_alt"),
     "ja": ("wd:ja", "name:ja", "name", "voyage_alt"),
 }
+# Best designation first. Wikidata's labels are lowercase and often say "of Japan" where the city already does.
 HERITAGE_RANK = [
     (r"world heritage", "UNESCO World Heritage Site"),
     (r"national treasure", "National Treasure"),
-    (r"special historic site|special place of scenic beauty", None),
+    (r"special historic site", "Special Historic Site"),
+    (r"special place of scenic beauty", "Special Place of Scenic Beauty"),
     (r"major historical and cultural site protected at the national level", "National heritage site"),
+    (r"important preservation district", "Preserved historic district"),
     (r"important cultural property", "Important Cultural Property"),
     (r"national key buddhist temple", "National key Buddhist temple"),
-    (r"historic site|place of scenic beauty|natural monument", None),
-    (r"shanghai municipal|cultural heritage site protected at the provincial", "Shanghai heritage site"),
-    (r"excellent historical building", "Shanghai historic building"),
-    (r"tokyo metropolitan", "Tokyo heritage site"),
-    (r"registered tangible cultural property", "Registered Cultural Property"),
-    (r".", None),
+    (r"special natural monument", "Special Natural Monument"),
+    (r"^historic site of japan|^national historic(al)? (site|landmark)", "Historic Site"),
+    (r"^place of scenic beauty", "Place of Scenic Beauty"),
+    (r"^natural monument", "Natural Monument"),
+    (r"ramsar", "Ramsar wetland"),
+    (r"war of resistance against japanese aggression", "National war memorial site"),
+    (r"shanghai (municipal|cultural relics)|cultural heritage site protected at the provincial", "Shanghai heritage site"),
+    (r"(excellent|outstanding) historical building", "Shanghai historic building"),
+    (r"tokyo metropolitan|historic sites of tokyo", "Tokyo heritage site"),
+    (r"prefectural historic site", "Prefectural Historic Site"),
+    (r"jsce civil engineering heritage", "Civil Engineering Heritage"),
+    (r"japan heritage", "Japan Heritage"),
+    (r"registered tangible cultural property|^cultural property of japan|tangible cultural property of japan",
+     "Registered Cultural Property"),
+    (r"registered (tangible folk cultural property|monument)|^monument of japan", "Registered Monument"),
+    (r"important landscape structure", "Important Landscape Structure"),
+    (r"municipal (historic site|natural monument)|municipal government designated", "Local heritage site"),
+    (r"maisons des illustres", "Maison des Illustres"),
 ]
 ORDINAL = {"1": "1st", "2": "2nd", "3": "3rd", "4": "4th", "5": "5th", "-1": "last"}
 DAYS = {"Mo": "Mon", "Tu": "Tue", "We": "Wed", "Th": "Thu", "Fr": "Fri", "Sa": "Sat", "Su": "Sun"}
@@ -232,7 +247,7 @@ def heritage(p, ctx):
     for pattern, display in HERITAGE_RANK:
         for l in labels:
             if l and re.search(pattern, l):
-                return display or l[0].upper() + l[1:]
+                return display
 
 
 def since(p):
