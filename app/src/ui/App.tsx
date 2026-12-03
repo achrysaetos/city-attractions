@@ -1,5 +1,5 @@
-import * as S from "../state.ts";
+import { TopBar } from "./TopBar.tsx";
 
 export function App() {
-  return <h1 class="sr-only">Wander · {S.city.value.name}</h1>;
+  return <TopBar />;
 }
