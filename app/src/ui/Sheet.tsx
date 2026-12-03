@@ -42,49 +42,110 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
     document.documentElement.style.setProperty("--sheet-visible", wide ? "0px" : `${visible}px`);
   }, [visible, full, wide]);
 
-  /** Move and up are tracked on the window: the pointer leaves the sheet's old position at once, and a
-   *  pointer capture would retarget the handle's click. */
+  /** One drag of the sheet from y0: follows the finger with rubber-banding below peek, then settles
+   *  on the nearest detent, or the next one in the flick's direction. */
+  const beginDrag = (y0: number, t0: number) => {
+    const d = { y: y0, t: t0, v: 0 };
+    const lo = S.detentPx("peek", l);
+    return {
+      move(y: number, t: number) {
+        const dt = Math.max(1, t - d.t);
+        d.v = 0.7 * ((d.y - y) / dt) + 0.3 * d.v;
+        d.y = y;
+        d.t = t;
+        const raw = visible + (y0 - y);
+        place(raw < lo ? lo - (lo - raw) * 0.3 : Math.min(full, raw), false);
+      },
+      end(y: number, t: number) {
+        suppressClick.current = true;
+        setTimeout(() => (suppressClick.current = false), 0);
+        if (t - d.t > 120) d.v = 0;
+        const at = visible + (y0 - y);
+        const stops = DETENTS.map((k) => ({ k, px: S.detentPx(k, l) }));
+        let next: S.Detent;
+        if (Math.abs(d.v) > FLICK) {
+          next = (d.v > 0 ? stops.find((s) => s.px > at + 8) : [...stops].reverse().find((s) => s.px < at - 8))?.k ?? (d.v > 0 ? "full" : "peek");
+        } else {
+          next = stops.reduce((a, b) => (Math.abs(b.px - at) < Math.abs(a.px - at) ? b : a)).k;
+        }
+        if (next === detent) place(visible, true);
+        else S.setDetent(next);
+      },
+    };
+  };
+
+  /** The handle and header drag with any pointer. Move and up are tracked on the window: the pointer
+   *  leaves the sheet's old position at once, and a pointer capture would retarget the handle's click. */
   const onPointerDown = (e: PointerEvent) => {
     if (wide || e.button !== 0) return;
     const t = e.target as HTMLElement;
     if (!t.closest("[data-sheet-head], .sheet-handle") || (t.closest("button, a, input") && !t.closest(".sheet-handle"))) return;
-    const d = { y0: e.clientY, y: e.clientY, t: e.timeStamp, v: 0, moved: false };
-    const lo = S.detentPx("peek", l);
+    let drag: ReturnType<typeof beginDrag> | null = null;
     const move = (ev: PointerEvent) => {
       if (ev.pointerId !== e.pointerId) return;
-      if (!d.moved && Math.abs(ev.clientY - d.y0) < 6) return;
-      d.moved = true;
-      const dt = Math.max(1, ev.timeStamp - d.t);
-      d.v = 0.7 * ((d.y - ev.clientY) / dt) + 0.3 * d.v;
-      d.y = ev.clientY;
-      d.t = ev.timeStamp;
-      const raw = visible + (d.y0 - ev.clientY);
-      place(raw < lo ? lo - (lo - raw) * 0.3 : Math.min(full, raw), false);
+      if (!drag && Math.abs(ev.clientY - e.clientY) < 6) return;
+      drag ??= beginDrag(e.clientY, e.timeStamp);
+      drag.move(ev.clientY, ev.timeStamp);
     };
     const up = (ev: PointerEvent) => {
       if (ev.pointerId !== e.pointerId) return;
       removeEventListener("pointermove", move);
       removeEventListener("pointerup", up);
       removeEventListener("pointercancel", up);
-      if (!d.moved) return;
-      suppressClick.current = true;
-      setTimeout(() => (suppressClick.current = false), 0);
-      if (ev.timeStamp - d.t > 120) d.v = 0;
-      const at = visible + (d.y0 - ev.clientY);
-      const stops = DETENTS.map((k) => ({ k, px: S.detentPx(k, l) }));
-      let next: S.Detent;
-      if (Math.abs(d.v) > FLICK) {
-        next = (d.v > 0 ? stops.find((s) => s.px > at + 8) : [...stops].reverse().find((s) => s.px < at - 8))?.k ?? (d.v > 0 ? "full" : "peek");
-      } else {
-        next = stops.reduce((a, b) => (Math.abs(b.px - at) < Math.abs(a.px - at) ? b : a)).k;
-      }
-      if (next === detent) place(visible, true);
-      else S.setDetent(next);
+      drag?.end(ev.clientY, ev.timeStamp);
     };
     addEventListener("pointermove", move);
     addEventListener("pointerup", up);
     addEventListener("pointercancel", up);
   };
+
+  /** The content drags the sheet too, as in Maps: below full, any vertical drag moves the sheet; at
+   *  full, the list scrolls, and pulling down from its top brings the sheet down. Touch events, because
+   *  only a cancelable touchmove can take a gesture back from native scrolling. */
+  useLayoutEffect(() => {
+    const scroller = el.current?.querySelector<HTMLElement>(".sheet-scroll");
+    if (!scroller || wide) return;
+    let start: { y: number; t: number; id: number; scrollTop: number } | null = null;
+    let drag: ReturnType<typeof beginDrag> | null = null;
+    let native = false;
+    const onStart = (e: TouchEvent) => {
+      const touch = e.touches[0]!;
+      start = e.touches.length === 1 && !(e.target as Element).closest("[data-sheet-head], input") ? { y: touch.clientY, t: e.timeStamp, id: touch.identifier, scrollTop: scroller.scrollTop } : null;
+      drag = null;
+      native = false;
+    };
+    const onMove = (e: TouchEvent) => {
+      const touch = start && [...e.changedTouches].find((x) => x.identifier === start!.id);
+      if (!start || !touch || native) return;
+      if (!drag) {
+        const dy = touch.clientY - start.y;
+        if (Math.abs(dy) < 4) return;
+        if (detent === "full" && !(start.scrollTop <= 0 && scroller.scrollTop <= 0 && dy > 0)) {
+          native = true;
+          return;
+        }
+        drag = beginDrag(start.y, start.t);
+      }
+      if (e.cancelable) e.preventDefault();
+      drag.move(touch.clientY, e.timeStamp);
+    };
+    const onEnd = (e: TouchEvent) => {
+      const touch = start && [...e.changedTouches].find((x) => x.identifier === start!.id);
+      if (!touch) return;
+      drag?.end(touch.clientY, e.timeStamp);
+      start = drag = null;
+    };
+    scroller.addEventListener("touchstart", onStart, { passive: true });
+    scroller.addEventListener("touchmove", onMove, { passive: false });
+    scroller.addEventListener("touchend", onEnd);
+    scroller.addEventListener("touchcancel", onEnd);
+    return () => {
+      scroller.removeEventListener("touchstart", onStart);
+      scroller.removeEventListener("touchmove", onMove);
+      scroller.removeEventListener("touchend", onEnd);
+      scroller.removeEventListener("touchcancel", onEnd);
+    };
+  });
 
   const cycle = () => {
     S.setDetent(detent === "peek" ? "half" : detent === "half" ? "full" : "peek");

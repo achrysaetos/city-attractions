@@ -47,3 +47,45 @@ test("the app follows the system appearance live, map included", async ({ page }
   expect(await page.evaluate(() => window.__wander.map.getPaintProperty("place-pins", "text-halo-color"))).toMatch(/^rgba\(18/);
   expect(await page.evaluate(() => window.__wander.map.queryRenderedFeatures({ layers: ["place-pins", "place-pins-must"] }).length)).toBeGreaterThan(20);
 });
+
+test.describe("the sheet's content drags the sheet", () => {
+  test.use({ hasTouch: true, isMobile: true });
+
+  async function swipe(page: Page, x: number, from: number, to: number) {
+    const cdp = await page.context().newCDPSession(page);
+    const touch = (type: "touchStart" | "touchMove" | "touchEnd", y?: number) =>
+      cdp.send("Input.dispatchTouchEvent", { type, touchPoints: y === undefined ? [] : [{ x, y, id: 1 }] });
+    await touch("touchStart", from);
+    const steps = 12;
+    for (let i = 1; i <= steps; i++) {
+      await touch("touchMove", from + ((to - from) * i) / steps);
+      await page.waitForTimeout(16);
+    }
+    await page.waitForTimeout(150);
+    await touch("touchEnd");
+    await page.waitForTimeout(500);
+  }
+
+  test("up from half goes full, down from the top of the list comes back, a scrolled list scrolls", async ({ page }) => {
+    await page.goto("/#tokyo");
+    await mapIdle(page);
+    const sheet = page.locator(".sheet");
+    await page.locator(".sheet-handle").click();
+    await expect(sheet).toHaveClass(/is-half/);
+    const row = (await page.locator(".place-row").first().boundingBox())!;
+    const x = row.x + row.width / 2;
+
+    await swipe(page, x, row.y + 20, row.y - 260);
+    await expect(sheet).toHaveClass(/is-full/);
+
+    const list = page.locator(".sheet-scroll");
+    const mid = (await list.boundingBox())!;
+    await list.evaluate((e) => (e.scrollTop = 400));
+    await swipe(page, x, mid.y + mid.height * 0.4, mid.y + mid.height * 0.7);
+    await expect(sheet).toHaveClass(/is-full/);
+
+    await list.evaluate((e) => (e.scrollTop = 0));
+    await swipe(page, x, mid.y + 140, mid.y + 420);
+    await expect(sheet).not.toHaveClass(/is-full/);
+  });
+});
