@@ -214,3 +214,22 @@ test("a place's photo opens full screen, and Escape closes only the photo", asyn
   await expect(page.locator(".place-detail")).toBeVisible();
   await expect(open).toBeFocused();
 });
+
+test("Tab goes city, search, filters as one stop, then the sheet; arrows move between filters", async ({ page }) => {
+  await page.goto("/#tokyo");
+  await expect(page.locator(".chip:not(:disabled)").first()).toBeVisible();
+  await expect(page.locator(".place-row").first()).toBeVisible();
+  const focused = () => page.evaluate(() => document.activeElement?.getAttribute("aria-label") ?? document.activeElement?.className ?? "");
+  await page.keyboard.press("Tab");
+  expect(await focused()).toMatch(/City/);
+  await page.keyboard.press("Tab");
+  expect(await focused()).toMatch(/Search/);
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".chip-gem")).toBeFocused();
+  await page.keyboard.press("ArrowRight");
+  await expect(page.locator(".chip").nth(1)).toBeFocused();
+  await page.keyboard.press("Tab");
+  expect(await page.evaluate(() => !!document.activeElement?.closest(".sheet")), "the next stop is in the sheet").toBe(true);
+  await page.keyboard.press("Shift+Tab");
+  await expect(page.locator(".chip").nth(1)).toBeFocused();
+});
