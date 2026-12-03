@@ -44,3 +44,13 @@ test("on a connection that hangs, a returning visit still opens the map from its
     .toBeGreaterThan(0);
   expect(Date.now() - t0, "well before the browser gives up on the request").toBeLessThan(12_000);
 });
+
+test("after one visit, another city opens with its places offline", async ({ page, context }) => {
+  await page.goto("/#/tokyo");
+  await expect
+    .poll(() => page.evaluate(async () => !!navigator.serviceWorker.controller && !!(await caches.match("/data/kyoto.pins.json"))), { message: "other cities' pins are kept", timeout: 45_000 })
+    .toBe(true);
+  await context.setOffline(true);
+  await page.goto("/#/kyoto");
+  await expect(page.getByRole("heading", { name: /places? (in view|in Kyoto)/ })).toBeVisible({ timeout: 20_000 });
+});
