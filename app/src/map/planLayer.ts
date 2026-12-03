@@ -50,6 +50,8 @@ export function installPlanLayer(map: MLMap): () => void {
     if (from) pts.push([from.lon, from.lat]);
     const lons = pts.map((p) => p[0]), lats = pts.map((p) => p[1]);
     const pad = S.mapPadding.peek();
+    // Framing a list is a move away from your dot: stop following it, or the next fix pulls the camera back.
+    S.geoEvent({ type: "userPanned" });
     map.setPadding(S.wide.peek() ? pad : { ...pad, bottom: S.detentPx("half") + 12 });
     map.fitBounds([Math.min(...lons), Math.min(...lats), Math.max(...lons), Math.max(...lats)], { padding: 40, maxZoom: 16, duration: matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 600 });
   });

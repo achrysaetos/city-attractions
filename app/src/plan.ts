@@ -233,9 +233,10 @@ function addDays(t: LocalTime, n: number): LocalTime {
 
 /**
  * Saved places as one plan per day: grouped by area so each day is a walk, balanced by time, and a
- * place shut on its day moves to a day it's open. One day when everything fits.
+ * place shut on its day moves to a day it's open. Later days set out from `home` when there is one.
+ * One day when everything fits.
  */
-export function planTrip(places: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number = visitMinutes, rivers: Barriers = []): Plan[] {
+export function planTrip(places: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number = visitMinutes, rivers: Barriers = [], home: LngLat | null = null): Plan[] {
   // Visits alone already overflow the day: skip planning it as one, which is the slow case.
   const rough = start.at + places.reduce((s, p) => s + visit(p) + 10, 0);
   const one = rough > DAY_END + 90 ? null : planWalk(places, start, scheduleOf, visit, rivers);
@@ -243,7 +244,7 @@ export function planTrip(places: readonly Place[], start: PlanStart, scheduleOf:
   const need = (one?.endsAt ?? rough) - DAY_START;
   let best: Plan[] = one ? [one] : [];
   for (let k = Math.min(7, places.length, Math.max(2, Math.ceil(need / (DAY_END - DAY_START)))); k <= Math.min(places.length, 7); k++) {
-    const starts = Array.from({ length: k }, (_, i): PlanStart => (i === 0 ? start : { day: addDays(start.day, i), at: DAY_START, from: null }));
+    const starts = Array.from({ length: k }, (_, i): PlanStart => (i === 0 ? start : { day: addDays(start.day, i), at: DAY_START, from: home }));
     let groups = cluster(places, k, visit, start.at > DAY_START + 60 ? (DAY_END - start.at) / (DAY_END - DAY_START) : 1);
     groups = orderDays(groups, start);
     groups = moveClosed(groups, starts, scheduleOf);

@@ -76,3 +76,7 @@ p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px
 .saved-row.is-been .place-name { color: var(--ink-2); }
 .saved-row.is-been .thumb, .saved-row.is-been img { opacity: 0.7; }
 .saved-section { margin: 14px 16px 2px; font-size: 0.8125rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
+
+/* Where days set out from. */
+.plan-home { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 0 16px 8px; font-size: 0.875rem; color: var(--ink-2); line-height: 1.4; }
+.plan-home svg { color: var(--ink-3); }

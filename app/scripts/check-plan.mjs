@@ -88,6 +88,11 @@ check(trip.every((d) => new Set(d.stops.map((s) => s.place.id[0])).size === 1), 
 check(trip.every((d) => d.endsAt <= DAY_END + 30), `each day ends by evening: ${trip.map((d) => d.endsAt)}`);
 check(trip[1].stops.length && trip[1].startsAt === 540, "day two starts at 9:00");
 
+// Later days set out from where you're staying: their first stop has a leg from there.
+const stay = { lon: 139.70, lat: 35.69 };
+const homeTrip = planTrip([...west, ...east], { day, at: 540, from: null }, sched, () => 100, [], stay);
+check(homeTrip.length >= 2 && homeTrip.slice(1).every((d) => d.start.from === stay && d.stops[0].leg !== null), "later days start from home");
+
 // A place shut on day one's weekday moves to a day it's open.
 const shutTue = place("W9", 139.601, 35.681, { hours: "Wed–Mon 9:00–17:00, closed Tue" });
 const moved = planTrip([...west, ...east, shutTue], { day, at: 540, from: null }, sched, () => 100);
