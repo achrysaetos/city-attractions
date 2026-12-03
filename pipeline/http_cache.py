@@ -47,9 +47,10 @@ def fetch(url, data=None, retries=8, validate=None, key=None):
         return None
     body = data.encode() if data else None
     host = urllib.parse.urlparse(url).netloc
-    for attempt in range(retries):
+    failures = 0
+    while True:
         _pace(host)
-        delay = 2 ** attempt * 2
+        delay = 2 ** failures * 2
         try:
             req = urllib.request.Request(url, data=body, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=300) as r:
@@ -61,20 +62,25 @@ def fetch(url, data=None, retries=8, validate=None, key=None):
             _slow(host, 0.95)
             return text
         except urllib.error.HTTPError as e:
+            err = e
             if e.code == 404:
                 _write(missing, "")
                 STATS["fetched"] += 1
                 return None
+            retry_after = e.headers.get("Retry-After", "")
             if e.code == 429:
+                # Being throttled is not failing: wait it out rather than abort a long build.
                 STATS["throttled"] += 1
                 _slow(host, 2)
-            if e.headers.get("Retry-After", "").isdigit():
-                delay = max(delay, int(e.headers["Retry-After"]))
-            if attempt == retries - 1:
-                raise
-        except Exception:
-            if attempt == retries - 1:
-                raise
+                time.sleep(int(retry_after) if retry_after.isdigit() else 10)
+                continue
+            if retry_after.isdigit():
+                delay = max(delay, int(retry_after))
+        except Exception as e:
+            err = e
+        failures += 1
+        if failures == retries:
+            raise err
         time.sleep(min(delay, 120))
 
 
