@@ -238,7 +238,15 @@ const loadEpoch = signal(0);
 /** Installs the load, history and title effects. Called once at boot, before the map exists, so the
  *  city fetch runs in parallel with the map code and style. */
 export function start(): void {
-  history.replaceState({ wander: "base" } satisfies HistoryMark, "", formatHash(_route.value));
+  const boot = _route.value;
+  const mark = history.state as HistoryMark | null;
+  if (boot.placeId && mark?.wander !== "pushed") {
+    // A cold deep link gets a city entry beneath it, so Back closes the place instead of leaving the app.
+    history.replaceState({ wander: "base" } satisfies HistoryMark, "", formatHash({ ...boot, placeId: null }));
+    history.pushState({ wander: "pushed" } satisfies HistoryMark, "", formatHash(boot));
+  } else {
+    history.replaceState(mark ?? ({ wander: "base" } satisfies HistoryMark), "", formatHash(boot));
+  }
 
   addEventListener("popstate", () => {
     const next = parseRoute(location.hash, cities);

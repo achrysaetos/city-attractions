@@ -110,7 +110,14 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
           <span />
         </button>
       )}
-      <div class="sheet-scroll">{children}</div>
+      <div
+        class="sheet-scroll"
+        onFocusIn={(e) => {
+          if (!wide && detent === "peek" && !(e.target as Element).closest("[data-sheet-head]")) S.setDetent("half");
+        }}
+      >
+        {children}
+      </div>
       {wide && <div class="panel-fab">{fab}</div>}
     </main>
   );
