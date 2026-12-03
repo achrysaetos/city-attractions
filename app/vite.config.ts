@@ -1,4 +1,5 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import preact from "@preact/preset-vite";
 import { defineConfig, type Plugin } from "vite";
 import { detailsPath, pinsPath, splitCity } from "./src/cityFiles.ts";
@@ -45,8 +46,24 @@ function splitCityData(): Plugin {
   };
 }
 
+/** Writes sw.js with this build's app shell to precache, versioned by the shell's file names. */
+function serviceWorker(): Plugin {
+  return {
+    name: "service-worker",
+    apply: "build",
+    writeBundle(options, bundle) {
+      const built = Object.keys(bundle).filter((f) => f === "index.html" || f.startsWith("assets/"));
+      const icons = readdirSync(new URL("./public/icons/", import.meta.url)).map((f) => `icons/${f}`);
+      const shell = [...built, ...icons, "manifest.webmanifest", "data/cities.json"].map((f) => `/${f}`).sort();
+      const version = createHash("sha256").update(shell.join("\n")).update(readdirSync(DATA).map((f) => readFileSync(new URL(f, DATA))).join("")).digest("hex").slice(0, 12);
+      const source = readFileSync(new URL("./sw.js", import.meta.url), "utf8").replace("__VERSION__", version).replace("__SHELL__", JSON.stringify(shell));
+      writeFileSync(`${options.dir}/sw.js`, source);
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [preact(), preloadMap(), splitCityData()],
+  plugins: [preact(), preloadMap(), splitCityData(), serviceWorker()],
   build: {
     rollupOptions: {
       output: { manualChunks: { maplibre: ["maplibre-gl"] } },
