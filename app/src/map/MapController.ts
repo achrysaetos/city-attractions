@@ -17,7 +17,7 @@ import * as S from "../state.ts";
 import { dark } from "../theme.ts";
 import { basemapStyle, tuneBasemap } from "./basemap.ts";
 import { tick } from "../ui/haptics.ts";
-import { drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
+import { drawPin, FILTERED_LAYERS, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, SELECTED_SOURCE, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
 
 
 const TAP_BOX = 44;
@@ -66,6 +66,8 @@ export class MapController {
     this.map.on("click", this.onClick);
     this.map.on("mousemove", this.onHover);
     this.map.on("moveend", this.publishViewport);
+    this.map.on("movestart", () => document.documentElement.classList.add("map-moving"));
+    this.map.on("moveend", () => document.documentElement.classList.remove("map-moving"));
     this.map.on("dragstart", () => S.geoEvent({ type: "userPanned" }));
     this.map.on("error", this.onError);
     this.map.on("data", this.onData);
@@ -75,7 +77,7 @@ export class MapController {
       this.map.getContainer().querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
     });
 
-    this.disposers.push(this.themeEffect(), this.cityEffect(), this.filterEffect(), this.cameraEffect(), this.geoEffect(), effect(() => {
+    this.disposers.push(this.themeEffect(), this.cityEffect(), this.filterEffect(), this.selectionEffect(), this.cameraEffect(), this.geoEffect(), effect(() => {
       void S.mapPadding.value;
       this.publishViewport();
     }));
@@ -89,9 +91,8 @@ export class MapController {
   private onStyleLoad = (): void => {
     this.muteBasemapPois();
     tuneBasemap(this.map, dark.peek());
-    const sel = S.route.peek().placeId;
-    if (!this.map.getSource(SOURCE)) this.map.addSource(SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-    const specs = layerSpecs(S.filters.peek(), sel, dark.peek());
+    for (const id of [SOURCE, SELECTED_SOURCE]) if (!this.map.getSource(id)) this.map.addSource(id, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+    const specs = layerSpecs(S.filters.peek(), dark.peek());
     for (const spec of specs) if (!this.map.getLayer(spec.id)) this.map.addLayer(spec);
     if (!this.map.getSource(ME_SOURCE)) this.map.addSource(ME_SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
     if (!this.map.getLayer(ME_LAYER))
@@ -208,9 +209,22 @@ export class MapController {
     return effect(() => {
       void this.styleEpoch.value;
       const f = S.filters.value;
-      const sel = S.route.value.placeId;
-      for (const id of Object.values(LAYERS)) if (this.map.getLayer(id)) this.map.setFilter(id, layerFilter(id, f, sel));
+      for (const id of FILTERED_LAYERS) if (this.map.getLayer(id)) this.map.setFilter(id, layerFilter(id, f));
       if (this.map.getLayer(LAYERS.rest)) this.map.setLayoutProperty(LAYERS.rest, "text-field", restText(f));
+    });
+  }
+
+  /** The selected place moves to its own one-feature source; its pin in the main source is hidden by feature state. */
+  private selectionEffect(): () => void {
+    return effect(() => {
+      void this.styleEpoch.value;
+      void S.data.value;
+      const p = S.selected.value;
+      const only = this.map.getSource<GeoJSONSource>(SELECTED_SOURCE);
+      if (!only || !this.map.getSource(SOURCE)) return;
+      only.setData(toFeatures(p ? [p] : []));
+      this.map.removeFeatureState({ source: SOURCE });
+      if (p) this.map.setFeatureState({ source: SOURCE, id: p.rank }, { selected: true });
     });
   }
 

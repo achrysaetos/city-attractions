@@ -86,7 +86,20 @@ export type CityEntry = {
   /** BCP 47 tag of local names, so screen readers and fonts pick the right script. */
   readonly lang: string;
   readonly directions: (p: Place) => string;
+  /** A multi-stop route in the city's maps app; null where that app has no such link. No origin means "from where I am". */
+  readonly route: ((origin: LngLat | null, stops: readonly LngLat[], walking: boolean) => string) | null;
 };
+
+/** Google Maps directions through up to four stops (three waypoints is what its mobile web page allows). */
+function googleRoute(origin: LngLat | null, stops: readonly LngLat[], walking: boolean): string {
+  const ll = (p: LngLat) => `${p.lat.toFixed(6)},${p.lon.toFixed(6)}`;
+  const q = new URLSearchParams({ api: "1" });
+  if (origin) q.set("origin", ll(origin));
+  q.set("destination", ll(stops.at(-1)!));
+  if (stops.length > 1) q.set("waypoints", stops.slice(0, -1).map(ll).join("|"));
+  if (walking) q.set("travelmode", "walking");
+  return `https://www.google.com/maps/dir/?${q}`;
+}
 
 const CITIES = {
   tokyo: {
@@ -97,6 +110,7 @@ const CITIES = {
     zone: "Asia/Tokyo",
     lang: "ja",
     directions: (p: Place) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`,
+    route: googleRoute,
   },
   shanghai: {
     name: "Shanghai",
@@ -107,6 +121,7 @@ const CITIES = {
     lang: "zh-CN",
     directions: (p: Place) =>
       `https://uri.amap.com/marker?position=${p.lon},${p.lat}&name=${encodeURIComponent(p.local ?? p.name)}&coordinate=wgs84&callnative=1`,
+    route: null,
   },
   kyoto: {
     name: "Kyoto",
@@ -116,6 +131,7 @@ const CITIES = {
     zone: "Asia/Tokyo",
     lang: "ja",
     directions: (p: Place) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`,
+    route: googleRoute,
   },
 } as const;
 

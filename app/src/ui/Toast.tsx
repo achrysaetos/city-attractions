@@ -41,7 +41,7 @@ export function MapStatus() {
       <div class={`progress${loading ? " is-on" : ""}`} aria-hidden="true" />
       {!online.value ? (
         <div class="map-issue is-quiet" role="status">
-          Offline · showing saved places
+          Offline · places and map still work
         </div>
       ) : issue && (
         <div class="map-issue" role="alert">

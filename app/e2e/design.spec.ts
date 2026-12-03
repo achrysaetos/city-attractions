@@ -73,6 +73,8 @@ test.describe("the sheet's content drags the sheet", () => {
     const sheet = page.locator(".sheet");
     await page.locator(".sheet-handle").click();
     await expect(sheet).toHaveClass(/is-half/);
+    // The class flips before the slide ends; measured mid-slide, the swipe starts off the row.
+    await sheet.evaluate((e) => Promise.all(e.getAnimations().map((a) => a.finished)));
     const row = (await page.locator(".place-row").first().boundingBox())!;
     const x = row.x + row.width / 2;
 
@@ -208,9 +210,44 @@ test("a place's photo opens full screen, and Escape closes only the photo", asyn
   await open.click();
   const viewer = page.getByRole("dialog", { name: /Photo of/ });
   await expect(viewer).toBeVisible();
-  await expect(viewer.locator("img")).toHaveJSProperty("complete", true);
+  await expect(viewer.locator("img.is-sharp")).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(viewer).toHaveCount(0);
   await expect(page.locator(".place-detail")).toBeVisible();
   await expect(open).toBeFocused();
+});
+
+test("Tab goes city, search, filters as one stop, then the sheet; arrows move between filters", async ({ page }) => {
+  await page.goto("/#tokyo");
+  await expect(page.locator(".chip:not(:disabled)").first()).toBeVisible();
+  await expect(page.locator(".place-row").first()).toBeVisible();
+  const focused = () => page.evaluate(() => document.activeElement?.getAttribute("aria-label") ?? document.activeElement?.className ?? "");
+  await page.keyboard.press("Tab");
+  expect(await focused()).toMatch(/City/);
+  await page.keyboard.press("Tab");
+  expect(await focused()).toMatch(/Search/);
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".chip-gem")).toBeFocused();
+  await page.keyboard.press("ArrowRight");
+  await expect(page.locator(".chip").nth(1)).toBeFocused();
+  await page.keyboard.press("Tab");
+  expect(await page.evaluate(() => !!document.activeElement?.closest(".sheet")), "the next stop is in the sheet").toBe(true);
+  await page.keyboard.press("Shift+Tab");
+  await expect(page.locator(".chip").nth(1)).toBeFocused();
+});
+
+test("when Commons refuses the large photo, the small one still opens full screen", async ({ page, context }) => {
+  test.setTimeout(60_000);
+  const png = readFileSync("public/icons/icon-512.png");
+  await context.route("https://upload.wikimedia.org/**", (r) =>
+    /\/250px-/.test(r.request().url()) ? r.fulfill({ body: png, contentType: "image/png", headers: { "access-control-allow-origin": "*" } }) : r.fulfill({ status: 429 }),
+  );
+  await page.goto("/#tokyo");
+  await page.waitForFunction(() => window.__wander?.map?.loaded());
+  await page.getByRole("combobox", { name: "Search places" }).fill("senso");
+  await expect(page.getByRole("option").first()).toBeVisible();
+  await page.keyboard.press("Enter");
+  await page.getByRole("button", { name: /View the photo of .* full screen/ }).click();
+  const viewer = page.getByRole("dialog", { name: /Photo of/ });
+  await expect(viewer.getByRole("img")).toHaveJSProperty("naturalWidth", 512);
 });

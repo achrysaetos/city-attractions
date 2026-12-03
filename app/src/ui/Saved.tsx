@@ -1,10 +1,11 @@
 import { useMemo } from "preact/hooks";
 import type { Place } from "../domain.ts";
 import { distanceM } from "../places.ts";
-import { dismissShared, openSaved, saveAll, savedIds, setSaved, sharedList, showList } from "../saved.ts";
+import { dismissShared, openSaved, saveAll, savedIds, setSaved, setVisited, sharedList, showList, visitedSet } from "../saved.ts";
 import { formatSharedList } from "../route.ts";
 import * as S from "../state.ts";
 import { PlaceButton } from "./Explore.tsx";
+import { tick } from "./haptics.ts";
 import { Icon } from "./icons.tsx";
 import { openWalk } from "../walk.ts";
 
@@ -15,6 +16,15 @@ export function Saved({ hidden }: { hidden: boolean }) {
   const me = S.here.value;
   const cityName = S.city.value.name;
   const places = useMemo(() => (data ? ids.map((id) => data.byId.get(id)).filter((p): p is Place => !!p) : []), [data, ids]);
+  const been = visitedSet.value;
+  const toSee = places.filter((p) => !been.has(p.id));
+  const seen = places.filter((p) => been.has(p.id));
+  const row = (p: Place) => (
+    <li key={p.id} class={`saved-row${been.has(p.id) ? " is-been" : ""}`}>
+      <PlaceButton place={p} m={me ? distanceM(me, p) : null} via="list" />
+      <BeenButton place={p} on={been.has(p.id)} />
+    </li>
+  );
 
   return (
     <section class="explore saved" aria-labelledby="saved-title" hidden={hidden}>
@@ -24,12 +34,14 @@ export function Saved({ hidden }: { hidden: boolean }) {
         </button>
         <div class="saved-titles">
           <h2 id="saved-title" class="explore-title">Saved in {cityName}</h2>
-          <p class="explore-sub">{places.length === 0 ? "Nothing saved yet" : `${places.length} ${places.length === 1 ? "place" : "places"} · kept on this device`}</p>
+          <p class="explore-sub">
+            {places.length === 0 ? "Nothing saved yet" : `${places.length} ${places.length === 1 ? "place" : "places"}${seen.length ? ` · ${seen.length} been` : ""} · kept on this device`}
+          </p>
         </div>
       </div>
       {places.length > 0 && (
         <div class="saved-actions">
-          {places.length >= 2 && (
+          {toSee.length >= 2 && (
             <button type="button" class="button primary" onClick={openWalk}>
               <Icon name="walk" size={18} /> Plan a walk
             </button>
@@ -44,15 +56,41 @@ export function Saved({ hidden }: { hidden: boolean }) {
           Tap <strong>Save</strong> on any place to keep it here. Saved places stay on the map whatever filters are on.
         </p>
       ) : (
-        <ul class="place-list" aria-label={`Saved places in ${cityName}, newest first`}>
-          {places.map((p) => (
-            <li key={p.id}>
-              <PlaceButton place={p} m={me ? distanceM(me, p) : null} via="list" />
-            </li>
-          ))}
-        </ul>
+        <>
+          {toSee.length > 0 && (
+            <ul class="place-list" aria-label={`Saved places in ${cityName}, newest first`}>
+              {toSee.map(row)}
+            </ul>
+          )}
+          {seen.length > 0 && (
+            <>
+              <h3 class="saved-section">Been there</h3>
+              <ul class="place-list" aria-label={`Places you've been in ${cityName}`}>
+                {seen.map(row)}
+              </ul>
+            </>
+          )}
+        </>
       )}
     </section>
+  );
+}
+
+/** Ticks a saved place off as visited, or back onto the list. */
+function BeenButton({ place, on }: { place: Place; on: boolean }) {
+  return (
+    <button
+      type="button"
+      class={`icon-button been${on ? " is-on" : ""}`}
+      aria-pressed={on}
+      aria-label={`Been to ${place.name}`}
+      onClick={() => {
+        tick();
+        setVisited(place.id, !on);
+      }}
+    >
+      <Icon name="check" size={18} />
+    </button>
   );
 }
 
@@ -78,6 +116,7 @@ export function SaveButton({ place }: { place: Place }) {
       class={`action save${on ? " is-on" : ""}`}
       aria-pressed={on}
       onClick={() => {
+        tick();
         setSavedWithToast(place, !on, cityName);
       }}
     >

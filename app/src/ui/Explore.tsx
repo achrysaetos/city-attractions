@@ -5,18 +5,21 @@ import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
 import { formatTrip } from "../places.ts";
 import * as S from "../state.ts";
 import { GemMark, Icon, TierMark } from "./icons.tsx";
+import { formatClock } from "../hours.ts";
 import { openLabel } from "../openNow.ts";
+import { awayFrom } from "./OpenStatus.tsx";
 import { Thumb } from "./Photo.tsx";
 import { SavedEntry } from "./Saved.tsx";
 
 const PAGE = 40;
+const SLOW_MS = 12_000;
 
 /** The keyboard and screen-reader route to every place on the map. Stays mounted under an open place,
  *  so closing it returns to the same scroll position and focus. */
 export function Explore({ hidden }: { hidden: boolean }) {
   const [limit, setLimit] = useState(PAGE);
   const load = S.load.value;
-  const { items, mustSee, gems } = S.explore.value;
+  const { items, mustSee, gems, shut } = S.explore.value;
   const cityName = S.city.value.name;
   const filtered = isActive(S.filters.value);
   const sort = S.sortOrder.value;
@@ -37,6 +40,16 @@ export function Explore({ hidden }: { hidden: boolean }) {
     setLimit(PAGE);
   });
 
+  // A download that stalls (a captive portal, one bar of signal) never errors, so offer a retry after a while.
+  const [slow, setSlow] = useState(false);
+  const loading = load.status === "loading";
+  useEffect(() => {
+    setSlow(false);
+    if (!loading) return;
+    const t = setTimeout(() => setSlow(true), SLOW_MS);
+    return () => clearTimeout(t);
+  }, [load]);
+
   if (load.status === "error") {
     return (
       <section class="explore" aria-labelledby="explore-title" hidden={hidden}>
@@ -56,7 +69,16 @@ export function Explore({ hidden }: { hidden: boolean }) {
       <section class="explore" aria-labelledby="explore-title" aria-busy="true" hidden={hidden}>
         <div class="sheet-head" data-sheet-head>
           <h2 id="explore-title" class="explore-title">Finding places in {cityName}…</h2>
-          <p class="explore-sub"><span class="shimmer-line" /></p>
+          {slow ? (
+            <>
+              <p class="explore-sub" role="status">This is taking longer than usual.</p>
+              <button type="button" class="button primary retry" onClick={S.retryLoad}>
+                <Icon name="retry" size={18} /> Try again
+              </button>
+            </>
+          ) : (
+            <p class="explore-sub"><span class="shimmer-line" /></p>
+          )}
         </div>
         <ul class="place-list skeleton" aria-hidden="true">
           {[62, 48, 70, 55, 44, 66].map((w, i) => (
@@ -73,6 +95,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
     );
   }
 
+  const where = S.viewport.value ? "in view" : `in ${cityName}`;
   const shown = items.slice(0, limit);
   const count = items.length;
   return (
@@ -80,8 +103,15 @@ export function Explore({ hidden }: { hidden: boolean }) {
       <div class="sheet-head" data-sheet-head>
         <SavedEntry />
         <h2 id="explore-title" class="explore-title">
-          {count === 0 ? `No ${noun(S.filters.value, 2)} in view` : `${count.toLocaleString()} ${noun(S.filters.value, count)} in view`}
+          {/* Until the map has drawn, the list holds the whole city, so it says so rather than "in view". */}
+          {count === 0 ? `No ${noun(S.filters.value, 2)} ${where}` : `${count.toLocaleString()} ${noun(S.filters.value, count)} ${where}`}
         </h2>
+        {S.filters.value.closed && (
+          <p class="explore-sub">
+            {shut > 0 ? `Hiding ${shut.toLocaleString()} closed at` : "Nothing here is closed at"} {formatClock(S.cityTime.value.min)}
+            {awayFrom(S.city.value.zone) && ` ${cityName} time`}
+          </p>
+        )}
         {count === 0 ? (
           <p class="explore-sub">{filtered ? "Nothing here matches your filters." : "Zoom out or move the map to find more."}</p>
         ) : (

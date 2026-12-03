@@ -11,7 +11,9 @@
  */
 import { batch, computed, effect, signal, type ReadonlySignal } from "@preact/signals";
 import { cityList, TIERS, type CityEntry, type CitySlug, type LngLat, type Place, type PlaceId } from "./domain.ts";
+import { now } from "./clock.ts";
 import { counts, matches, NO_FILTERS, type Filters } from "./filters.ts";
+import { localTime, openStatus, scheduleOf, type LocalTime } from "./hours.ts";
 import { endsWatch, step, watchPosition, type GeoEvent, type GeoState } from "./geo.ts";
 import { distanceM, formatDistance, loadCityData, type CityData } from "./places.ts";
 import { formatHash, initialRoute, parseRoute, rememberCity, type Route, type Via } from "./route.ts";
@@ -71,6 +73,20 @@ export const data = computed<CityData | null>(() => {
   return l.status === "ready" && l.data.slug === _route.value.city ? l.data : null;
 });
 
+/** Wall-clock time in the city on screen, ticking each minute. */
+export const cityTime: ReadonlySignal<LocalTime> = computed(() => localTime(city.value.zone, now.value));
+
+/** Places whose listed hours say they're shut right now. */
+export const closedNow: ReadonlySignal<ReadonlySet<string>> = computed(() => {
+  const t = cityTime.value;
+  const out = new Set<string>();
+  for (const p of data.value?.places ?? []) {
+    const s = scheduleOf(p);
+    if (s && openStatus(s, t).kind === "closed") out.add(p.id);
+  }
+  return out;
+});
+
 export const searchIndex = computed<SearchIndex | null>(() => (data.value ? buildIndex(data.value.places, [city.value.slug, city.value.name]) : null));
 
 export const selected = computed<Place | null>(() => {
@@ -90,16 +106,21 @@ export const explore = computed(() => {
   const f = _filters.value;
   const me = here.value;
   const items: ExploreItem[] = [];
-  let mustSee = 0, gems = 0;
+  let mustSee = 0, gems = 0, shut = 0;
+  const rest = { ...f, closed: null };
   for (const p of places) {
     if (v && (p.lat < v.south || p.lat > v.north || p.lon < v.west || p.lon > v.east)) continue;
-    if (!matches(p, f)) continue;
+    if (!matches(p, rest)) continue;
+    if (f.closed?.has(p.id)) {
+      shut++;
+      continue;
+    }
     if (p.tier === "icon") mustSee++;
     if (p.tier === "gem") gems++;
     items.push({ place: p, m: me ? distanceM(me, p) : null });
   }
   if (sortOrder.value === "near") items.sort((a, b) => a.m! - b.m!);
-  return { items, mustSee, gems };
+  return { items, mustSee, gems, shut };
 });
 
 export const chipCounts = computed(() => counts(data.value?.places ?? [], _filters.value));
@@ -174,6 +195,21 @@ export function setFilters(update: (f: Filters) => Filters): void {
   _filters.value = update(_filters.value);
 }
 
+/** "Open now" snapshots the closed set; the effect below keeps it current as the minutes pass. */
+export function toggleOpenNow(): void {
+  _filters.value = { ..._filters.value, closed: _filters.value.closed ? null : closedNow.value };
+}
+effect(() => {
+  const closed = closedNow.value;
+  const f = _filters.peek();
+  if (f.closed && !sameSet(f.closed, closed)) _filters.value = { ...f, closed };
+});
+function sameSet(a: ReadonlySet<string>, b: ReadonlySet<string>): boolean {
+  if (a.size !== b.size) return false;
+  for (const x of a) if (!b.has(x)) return false;
+  return true;
+}
+
 export function setSort(s: SortOrder): void {
   _sort.value = s;
 }
@@ -229,8 +265,9 @@ function toastOutside(pos: LngLat): void {
   showToast(`You're ${formatDistance(distanceM(pos, centre))} from ${c.name}, so the map stays here.`);
 }
 
+/** Starts the city download again after it failed, or when it has stalled. */
 export function retryLoad(): void {
-  if (_load.value.status === "error") loadEpoch.value++;
+  if (_load.value.status !== "ready") loadEpoch.value++;
 }
 
 const loadEpoch = signal(0);
@@ -272,7 +309,7 @@ export function start(): void {
     });
   });
 
-  addEventListener("online", retryLoad);
+  addEventListener("online", () => _load.peek().status === "error" && retryLoad());
 
   // Location already allowed: show where you are from the start, as a native maps app does.
   navigator.permissions
