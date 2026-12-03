@@ -19,10 +19,20 @@
   "note": "Hotel New Japan demolished 2013",
   "source": "https://en.wikipedia.org/wiki/Hotel_New_Japan"
  },
+ "Q11244797": {
+  "status": "closed",
+  "note": "Studio Coast closed 2022",
+  "source": "https://en.wikipedia.org/wiki/Studio_Coast"
+ },
  "Q11367443": {
   "status": "closed",
   "note": "Nakano Sun Plaza closed July 2023; building not reopened",
   "source": "https://www.businessinsider.jp/article/2603-tokyo-nakano-sunplaza-redevelopment-policy/"
+ },
+ "Q11475314": {
+  "status": "closed",
+  "note": "Iwanami Hall closed July 2022",
+  "source": "https://www.timeout.jp/tokyo/ja/news/iwanami-hall-close-011122"
  },
  "Q11501787": {
   "status": "closed",
@@ -33,6 +43,16 @@
   "status": "demolished",
   "note": "Open-air concert hall being demolished Sept 2025-Sept 2026 for rebuild; no reopening before 2027",
   "source": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/260722hibiya_daiongakudou_kouji"
+ },
+ "Q11632332": {
+  "status": "relocated",
+  "note": "Kyobashi Police Museum closed for redevelopment; temporarily relocated to Shinagawa",
+  "source": "https://kumanichi.com/articles/1984433"
+ },
+ "Q11661222": {
+  "status": "closed",
+  "note": "Aoyama Theatre closed 2015",
+  "source": "https://en.wikipedia.org/wiki/Aoyama_Theatre"
  },
  "Q1369225": {
   "status": "closed",
@@ -48,6 +68,11 @@
   "status": "closed",
   "note": "Zepp Blue Theater Roppongi closed 2017",
   "source": "https://corporate.pia.jp/news/files/%E3%80%90%E3%81%B4%E3%81%82%E3%80%91Zepp%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E9%96%89%E9%A4%A8_20170621.pdf"
+ },
+ "Q24834461": {
+  "status": "relocated",
+  "note": "Roppongi site closed Sept 2018; moved to Minami-Machida Grandberry Park, Machida (opened Dec 2019)",
+  "source": "https://nlab.itmedia.co.jp/cont/articles/3296078/amp/"
  },
  "Q28531358": {
   "status": "closed",
@@ -99,10 +124,20 @@
   "note": "Tokyo Kosei Nenkin Kaikan closed 2010",
   "source": "https://en.wikipedia.org/wiki/Tokyo_Kosei_Nenkin_Kaikan"
  },
+ "Q7827637": {
+  "status": "relocated",
+  "note": "Moved 2014 to Kawasaki as Toshiba Future Science Museum; public access ended June 2024",
+  "source": "https://www.bcnretail.com/market/detail/20240527_427127.html"
+ },
  "Q80704016": {
   "status": "closed",
   "note": "Display of Unicorn Gundam statue ended end of Aug 2026",
   "source": "https://trafficnews.jp/post/666749"
+ },
+ "Q98713242": {
+  "status": "closed",
+  "note": "Warehouse Kawasaki closed 2019",
+  "source": "https://en.wikipedia.org/wiki/Warehouse_Kawasaki"
  },
  "Q994171": {
   "status": "closed",

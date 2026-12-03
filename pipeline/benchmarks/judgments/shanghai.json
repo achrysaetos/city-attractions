@@ -266,9 +266,9 @@
 "by": "agent"
 },
 "Q10925316": {
-"verdict": "no",
-"reason": "Duplicate of the Sihang Warehouse Battle Memorial entry, with no separate sources",
-"by": "fact-check"
+"verdict": "yes",
+"reason": "Battle memorial museum in the 1931 warehouse (re-judged: the duplicate it was judged against is merged away)",
+"by": "review"
 },
 "Q109260108": {
 "verdict": "yes",
