@@ -52,6 +52,20 @@ REJECT = re.compile(INSTITUTION + "|" + PLACE)
 HARD_REJECT = re.compile(INSTITUTION)
 
 
+NAME_RULES = [
+    (r"former residence|memorial (hall|house)|故居|纪念馆|旧居|旧址", "historic"),
+    (r"ancient town|old town|old street|water town|古镇|老街|cultural street|art district|creative park", "neighborhood"),
+]
+
+
+def from_name(names):
+    text = " ".join(n.lower() for n in names if n)
+    for pattern, cat in NAME_RULES:
+        if re.search(pattern, text):
+            return cat
+    return None
+
+
 def from_osm(tags):
     for key, value, cat in OSM_RULES:
         if key in tags and (value is None or tags[key] == value):

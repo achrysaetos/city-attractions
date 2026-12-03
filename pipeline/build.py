@@ -192,7 +192,9 @@ def merge_duplicates(places):
 
 def category(p):
     labels = p.entity["class_labels"] if p.entity else []
-    cat = categories.from_osm(p.osm_tags) or categories.from_classes(labels)
+    specific = {k: v for k, v in p.osm_tags.items() if k != "building"}
+    cat = categories.from_osm(specific) or categories.from_name(p.names.values()) \
+        or categories.from_classes(labels) or categories.from_osm(p.osm_tags)
     if not cat and p.voyage:
         cat = categories.from_classes([p.voyage["name"], p.voyage["content"][:80]]) or "sight"
     if not cat and p.osm_tags.get("tourism") == "attraction":
