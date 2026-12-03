@@ -4,8 +4,8 @@ import { searchCases } from "../scripts/lib/cases.mjs";
 type Case = { q: string; how: string; expect: string; accept: string[]; name: string };
 type Place = { id: string; name: string };
 
-// The search algorithm hillclimbed in the decision log scores Tokyo 206/228 and Shanghai 205/238,
-// 88% over both cities; each floor is that city's score rounded down to a whole percent.
+// The search algorithm hillclimbed in the decision log scores Tokyo 212/228 and Shanghai 205/238 on the enriched data,
+// 89% over both cities; each floor is that city's score rounded down to a whole percent.
 const FLOOR = { tokyo: 0.9, shanghai: 0.86 } as const;
 const HOW_ORDER = ["folded", "compact", "prefix", "local"];
 const searchOptions = (page: Page) => page.getByRole("listbox").getByRole("option");

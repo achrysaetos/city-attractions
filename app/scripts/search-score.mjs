@@ -21,7 +21,7 @@ for (const slug of ["tokyo", "shanghai"]) {
   const old = score((q) => oldSearch(raw, q));
   console.log(`${slug}: old ${old.ok}/${cases.length}, new ${now.ok}/${cases.length} (${ms.toFixed(2)} ms/query)`);
   if (showMisses) for (const c of now.misses) console.log(`  miss: ${c.q} -> ${c.name} [got ${search(index, c.q, 3).map((p) => p.name).join("; ")}]`);
-  const floor = { tokyo: 206, shanghai: 205 }[slug];
+  const floor = { tokyo: 212, shanghai: 205 }[slug];
   if (now.ok < floor) {
     console.error(`  regression: ${slug} fell below ${floor}`);
     failed = true;

@@ -41,10 +41,30 @@ export function parseCityData(slug: CitySlug, json: unknown): CityData {
       why: cleanWhy(str(r.why)),
       wiki: str(r.wiki),
       img: str(r.img),
+      ...details(r),
     });
   }
   places.sort((a, b) => a.rank - b.rank);
   return { slug, places, byId: new Map(places.map((p) => [p.id, p])) };
+}
+
+const num = (v: unknown): number | null => (typeof v === "number" && Number.isFinite(v) ? v : null);
+const obj = (v: unknown): Row | null => (v && typeof v === "object" && !Array.isArray(v) ? (v as Row) : null);
+
+function details(r: Row): Partial<Place> {
+  const out: { -readonly [K in keyof Place]?: Place[K] } = {};
+  for (const k of ["hours", "fee", "asOf", "web", "heritage", "since", "best", "visit", "tip"] as const) {
+    const v = str(r[k]);
+    if (v) out[k] = cleanText(v);
+  }
+  if (out.web && !/^https?:\/\//.test(out.web)) delete out.web;
+  const ws = obj(r.whySrc), wsName = str(ws?.name), wsUrl = str(ws?.url);
+  if (wsName && wsUrl) out.whySrc = { name: wsName, url: wsUrl };
+  const ph = obj(r.photo), src = str(ph?.src), license = str(ph?.license), url = str(ph?.url), w = num(ph?.w), h = num(ph?.h);
+  if (src && license && url && w && h) out.photo = { src, by: str(ph?.by), license, url, w, h };
+  const st = obj(r.station), stName = str(st?.name), walk = num(st?.walk);
+  if (stName && walk !== null) out.station = { name: stName, local: str(st?.local), lines: Array.isArray(st?.lines) ? st.lines.filter((l): l is string => typeof l === "string") : [], walk };
+  return out;
 }
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", mdash: "—", ndash: "–", hellip: "…", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“" };

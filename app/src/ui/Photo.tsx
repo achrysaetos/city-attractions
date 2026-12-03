@@ -17,7 +17,7 @@ export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | 
       {place.img && status !== "failed" && (
         <img
           key={small ? "small" : "full"}
-          src={photoUrl(place.img, small ? 250 : 500)}
+          src={small ? photoUrl(place.img, 250) : (place.photo?.src ?? photoUrl(place.img, 500))}
           srcset={small ? undefined : photoSrcset(place.img)}
           sizes="(min-width: 768px) 380px, 100vw"
           alt=""
