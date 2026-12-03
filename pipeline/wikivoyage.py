@@ -5,6 +5,7 @@ from text import plain
 
 API = "https://en.wikivoyage.org/w/api.php"
 LISTING = re.compile(r"\{\{\s*(see|do|listing)\s*\|", re.I)
+HEADING = re.compile(r"^(={2,4})\s*([^=\n]+?)\s*={2,4}\s*$", re.M)
 
 
 def district_titles(prefix):
@@ -65,8 +66,11 @@ def page_texts(prefix):
 def fetch_listings(prefix):
     out = []
     for title, raw in page_texts(prefix):
+        heads = [(h.start(), plain(h.group(2)) if len(h.group(1)) > 2 else None) for h in HEADING.finditer(raw)]
         for m in LISTING.finditer(raw):
             tpl, _ = split_template(raw, m.start())
+            # The sub-heading a listing sits under: "Sensō-ji" heads the listings for its gates and halls.
+            section = next((h for at, h in reversed(heads) if at < m.start()), None)
             kind, f = parse_fields(tpl)
             if kind not in ("see", "do") or not f.get("name"):
                 continue
@@ -88,6 +92,7 @@ def fetch_listings(prefix):
                 "image": f.get("image") or None,
                 "lastedit": f.get("lastedit") or None,
                 "page": title,
+                "section": section,
             })
     return out
 

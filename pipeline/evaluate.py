@@ -149,18 +149,60 @@ def evaluate(slug, places=None):
     m["gem_tier_yes"] = round(gems.count("yes") / len(gems), 3) if gems else None
     m["gem_share"] = round(sum(1 for p in places if p["tier"] == "gem") / len(places), 3)
 
-    parts = [m["must_see_top100"], m["icon_tier_hit"], m["must_see_found"], m["notable_found"], m["gem_found"], m["area_found"],
+    cons = consensus(slug, places)
+    if cons:
+        m.update(cons[0])
+        x_cons = cons[1]
+    else:
+        x_cons = None
+    parts = [m.get("cons_found"), m.get("cons_top"), m["must_see_top100"], m["icon_tier_hit"], m["must_see_found"], m["notable_found"], m["gem_found"], m["area_found"],
              m["category_ok"], 1 - m["misplaced"] / max(1, len(matched)), 1 - m["closed_present"] / max(1, len(closed)),
              1 - min(1, m["dupes_top300"] / 30), m["p@100"], m["p@300"], m["gem_tier_yes"]]
     parts = [x for x in parts if x is not None]
     m["quality"] = round(sum(parts) / len(parts), 4)
-    return m, {"detail": detail, "misplaced": misplaced, "closed": closed, "outside": outside, "dups": dups,
+    return m, {"consensus": x_cons, "detail": detail, "misplaced": misplaced, "closed": closed, "outside": outside, "dups": dups,
                "judged": judged}
+
+
+CONSENSUS_MIN = 3   # publishers that make a place high-value
+CONSENSUS_TOP = 8   # publishers that make it a must-see, expected in the top 100
+
+
+def consensus(slug, places):
+    """Recall against benchmarks/consensus/<city>.json: every place that CONSENSUS_MIN or more independent publishers
+    recommend should be on the map, and the CONSENSUS_TOP+ ones in the top 100. A place folded into another (a gate
+    into its temple) counts as found when the other carries its name."""
+    path = ROOT / "benchmarks" / "consensus" / f"{slug}.json"
+    if not path.exists():
+        return None
+    rows = [r for r in json.loads(path.read_text())["places"] if r["votes"] >= CONSENSUS_MIN]
+    by_id = {p["id"]: p for p in places}
+
+    def locate(r):
+        if r["qid"] in by_id:
+            return by_id[r["qid"]]
+        if not r["coord"]:
+            return None
+        near = [p for p in places if km(tuple(r["coord"]), (p["lat"], p["lon"])) <= 1.0
+                and any(similar(norm(n), norm(a)) for n in r["names"] for a in [p["name"], p.get("local") or ""] + p["aka"])]
+        return min(near, key=lambda p: p["rank"]) if near else None
+
+    hits = [(r, locate(r)) for r in rows]
+    top = [(r, p) for r, p in hits if r["votes"] >= CONSENSUS_TOP]
+    ranks = sorted(p["rank"] for r, p in hits if p)
+    m = {"cons_n": len(rows), "cons_found": share(sum(1 for r, p in hits if p), len(rows)),
+         "cons_top_n": len(top), "cons_top": share(sum(1 for r, p in top if p and p["rank"] <= TOP), len(top)),
+         "cons_median_rank": ranks[len(ranks) // 2] if ranks else None}
+    return m, hits
 
 
 def report(slug, m, x):
     print(f"\n== {slug}: quality {m['quality']}  ({m['places']} places)")
     print("  " + "  ".join(f"{k}={v}" for k, v in m.items() if k not in ("quality", "places")))
+    for r, p in sorted(x["consensus"] or [], key=lambda t: -t[0]["votes"]):
+        if not p or (r["votes"] >= CONSENSUS_TOP and p["rank"] > TOP) or p["rank"] > 300:
+            tag = f"rank {p['rank']:5}" if p else "MISSING   "
+            print(f"  consensus {r['votes']:2}v {tag} {r['names'][0]}")
     for b, p in sorted(x["detail"]["must_see"], key=lambda t: t[1]["rank"] if t[1] else 10**6):
         tag = f"rank {p['rank']:5} {p['tier']:4} {p['cat'][:6]:6}" if p else "MISSING" + " " * 20
         print(f"  must-see {b['icon_votes']}v {tag} {b['names'][0]}")

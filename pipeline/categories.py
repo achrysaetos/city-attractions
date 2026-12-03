@@ -93,17 +93,28 @@ NEVER = re.compile(
     r"\bride\b|roller coaster|firework|musical work|nighttime spectacular|\bshow\b|attack|murder|incident|battle|"
     r"massacre|exhibition$|diocese|publishing house|company|business$|organi[sz]ation|sports club|team$|"
     r"festival|\bevent\b|demolished|destroyed|street circuit|stock exchange|disambiguation|wikimedia|"
-    r"private housing|residential|planned community|^human$|arson|crime|structure fire|animation studio"
+    r"private housing|residential|planned community|^human$|arson|crime|structure fire|animation studio|"
+    # Objects and bodies, not places: a museum piece, a train class, an archive, a society, a constituency.
+    r"archaeological record|grave good|bronze mirror|rolling stock|tram model|locomotive class|astronomical clock|"
+    r"komonjo|house archive|library fund|troupe|professional association|library association|research body|"
+    r"district of the house|electoral|fire department|detention house|gravitational-wave|interferometer"
 )
-ADMINISTRATIVE = re.compile(r"administrative|municipal district|new area|special ward|ward of|prefecture|county|city of japan")
+ADMINISTRATIVE = re.compile(r"administrative(?! territorial entity$)|municipal district|new area|special ward|ward of|prefecture|county|city of japan")
 LISTED = re.compile(
-    r"administrative|municipal district|sub-provincial|new area|township|special ward|ward of|prefecture|county|"
+    # "administrative territorial entity" alone is Wikidata's catch-all for a named area (Ginza), not a ward.
+    r"administrative(?! territorial entity$)|municipal district|sub-provincial|new area|township|special ward|ward of|prefecture|county|"
     r"city of japan|town of china|town in japan|hi-tech park|commercial district|business district|human settlement"
 )
-COMMERCIAL = re.compile(r"stadium|arena|sports|skyscraper|office|building complex|shopping (center|centre|mall|complex)|\bmall\b|department store|hotel|high-rise|commercial")
+COMMERCIAL = re.compile(r"stadium|arena|sports|skyscraper|office|building complex|shopping (center|centre|mall|complex)|\bmall\b|department store|hotel|high-rise|commercial|"
+                        # Somewhere you go for a ticketed show, or cannot enter at all: the show or the occupant is
+                        # the point, not the place, unless a guide lists it or it is a designated building.
+                        r"theat(re|er)|cinema|movie|live house|concert hall|music venue|multi-purpose hall|ice rink|"
+                        r"amusement center|strip club|official residence|ambassador|public administration|"
+                        r"government building|research institute|institute$|cultural center|^library$|special library|bunko|"
+                        r"combined facility|retail|flagship store|steakhouse|restaurant|live music")
 STREETLIKE = re.compile(r"thoroughfare|street|road|avenue|neighbo|quarter|alley|lane")
 CURATED = re.compile(
-    r"concert hall|multi-purpose hall|\bhall\b|bridge|thoroughfare|street|road|avenue|neighbo|"
+    r"\bhall\b|bridge|thoroughfare|street|road|avenue|neighbo|"
     r"district|town|village|quarter|station|campus|universit|school|hospital|library|built structure|^building$|"
     r"tower block|convention|exhibition (center|centre|hall)"
 )
@@ -129,9 +140,16 @@ AREA = re.compile(r"chōchō|ōaza|^town$|residential area")
 GONE = re.compile(r"demolished|destroyed")
 
 
+# Who runs a place or what is on in it, rather than the place: Kabuki-za is also "business" and "kabushiki gaisha",
+# teamLab Planets also "art exhibition". Such a label condemns an item only when it has no other class.
+OCCUPANT = re.compile(r"company|business|enterprise|kabushiki gaisha|kōkai gaisha|organi[sz]ation|exhibition$|"
+                      r"voluntary sector|publishing house|brand$")
+
+
 def policy(labels, curated=False):
     """curated: a guide lists it as a sight today, which outweighs Wikidata calling an older building on the site gone."""
     labels = [l.lower() for l in labels if l and not (curated and GONE.search(l.lower()))]
+    labels = [l for l in labels if not OCCUPANT.search(l)] or labels
     for rule, pattern in (("never", NEVER), ("listed", LISTED), ("area", AREA)):
         if any(pattern.search(l) for l in labels):
             return rule

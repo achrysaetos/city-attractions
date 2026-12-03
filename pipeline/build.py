@@ -6,7 +6,7 @@ import cities
 from area import city_area
 from osm import fetch_osm, locate_streets
 from pageviews import views_for
-from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, search_items, streets_in
+from wikidata import class_labels, fetch_entities, items_in_bbox, labelled_items_in_bbox, qids_for_enwiki, search_items, streets_in
 from wikivoyage import district_titles, fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
@@ -65,6 +65,7 @@ def gather(city):
     osm = fetch_osm(city)
     voyage = fetch_listings(city["wikivoyage_prefix"])
     box = items_in_bbox(city["bbox"])
+    link_untagged(osm, city)
     print(f"sources: osm={len(osm)} voyage={len(voyage)} wikidata_box={len(box)}", file=sys.stderr)
 
     titles = [v["wikipedia"] for v in voyage if v["wikipedia"] and not v["wikidata"]]
@@ -129,7 +130,9 @@ def gather(city):
     cls_labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
     for q, p in list(by_qid.items()):
         e = entities.get(q)
-        if not e or e["dissolved"]:
+        # A guide that lists it today outweighs Wikidata closing the item: Tsukiji's wholesale market moved in 2018,
+        # the outer market on the same item still trades.
+        if not e or (e["dissolved"] and not p.voyage):
             if not p.osm_ids and not p.voyage:
                 del by_qid[q]
             continue
@@ -152,11 +155,15 @@ def gather(city):
             p.coords["wikidata"] = e["coord"]
         for l, v in e["labels"].items():
             p.names.setdefault(f"wd:{l}", v)
+        if e["wiki"].get("en"):
+            # The article title is the name most visitors know ("Meiji Shrine" for the item labelled "Meiji Jingū").
+            p.names.setdefault("wiki:en", strip_disambiguation(e["wiki"]["en"]) or e["wiki"]["en"])
 
     for p in list(by_qid.values()) + loose:
         p.coords = {k: c for k, c in p.coords.items() if in_city(c)}
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
     attach_by_name([p for p in loose if p.voyage and not p.coord()], places)
+    places = adopt_sections(voyage, places)
     prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
     corpus = norm(" ".join(prose))
     districts = {norm(t.rsplit("/", 1)[-1]) for t in district_titles(city["wikivoyage_prefix"])[1:]}
@@ -164,6 +171,29 @@ def gather(city):
         p.mentioned = any(k in corpus for k in mention_keys(p, districts))
         p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
     return places, entities
+
+
+def link_untagged(osm, city):
+    """An OSM feature without a wikidata tag takes the one Wikidata item nearby whose label is its name: the map
+    often lacks the link (Intermediatheque, Jiyu Gakuen Myōnichikan) that both sides would agree on."""
+    lang = city["local_lang"]
+    untagged = [el for el in osm if not el["tags"].get("wikidata")
+                and (el["tags"].get("tourism") in OSM_TOURISM or el["tags"].get("historic") in OSM_HISTORIC)]
+    if not untagged:
+        return
+    grid, tiles = {}, sorted({(math.floor(el["lat"] * 20), math.floor(el["lon"] * 20)) for el in untagged})
+    items = {}
+    for a, b in tiles:  # 0.05° tiles: one query for the whole city times out
+        items.update(labelled_items_in_bbox([a / 20, b / 20, (a + 1) / 20, (b + 1) / 20], ["en", lang]))
+    for q, (lat, lon, labels) in items.items():
+        grid.setdefault((round(lat * 200), round(lon * 200)), []).append((q, (lat, lon), {norm(l) for l in labels}))
+    for el in untagged:
+        names = {norm(el["tags"].get(k)) for k in ("name", "name:en", f"name:{lang}")} - {""}
+        cell = (round(el["lat"] * 200), round(el["lon"] * 200))
+        hits = {q for dx in (-1, 0, 1) for dy in (-1, 0, 1) for q, c, labels in grid.get((cell[0] + dx, cell[1] + dy), [])
+                if names & labels and km(c, (el["lat"], el["lon"])) < 0.3}
+        if len(hits) == 1:
+            el["tags"] = {**el["tags"], "wikidata": hits.pop()}
 
 
 def identify_unplaced(voyage, in_city):
@@ -177,6 +207,35 @@ def identify_unplaced(voyage, in_city):
         inside = [q for q in hits[id(v)] if q in entities and entities[q]["coord"] and in_city(entities[q]["coord"])]
         if len(inside) == 1:
             v["wikidata"] = inside[0]
+
+
+def adopt_sections(voyage, places):
+    """A guide section headed by a place's name is about that place: Wikivoyage lists Sensō-ji's gates and halls
+    under a "Sensō-ji" heading and gives the temple no listing of its own. The place takes the section as its
+    listing, and halls and pagodas the guide lists there without a Wikidata link fold into it."""
+    holder = {id(p.voyage): p for p in places if p.voyage}
+    sections = {}
+    for v in voyage:
+        if v["section"] and id(v) in holder:
+            sections.setdefault((v["page"], v["section"]), []).append(holder[id(v)])
+    gone = set()
+    for (page, section), members in sections.items():
+        key = norm(section)
+        named = [p for p in places if key in full_names(p) and any(km(p.coord(), m.coord()) < 1 for m in members)]
+        if len(named) != 1:
+            continue
+        subject = named[0]
+        if subject.voyage is None:
+            subject.voyage = {"kind": "see", "name": section, "alt": "", "content": "", "lat": None, "lon": None,
+                              "wikidata": None, "wikipedia": None, "hours": None, "price": None, "url": None,
+                              "image": None, "lastedit": None, "page": page, "section": section}
+        for m in members:
+            labels = " ".join(filter(None, (m.voyage["name"], m.voyage["alt"]))).lower()
+            if m is not subject and not m.qid and BUILDING_PART.search(labels) and km(m.coord(), subject.coord()) < 0.6:
+                subject.parts.append(m)
+                subject.osm_ids += m.osm_ids
+                gone.add(id(m))
+    return [p for p in places if id(p) not in gone]
 
 
 def attach_by_name(unplaced, places):
@@ -218,6 +277,11 @@ def stripped(p):
     return {STATUE.sub("", n) for n in full_names(p)}
 
 
+def own_names(p):
+    """Names a place's Wikidata item and Wikipedia article give it, as opposed to names an OSM tag gives it."""
+    return {norm(v) for k, v in p.names.items() if k.startswith(("wd:", "wiki:")) and v}
+
+
 def wikidata_names(p):
     return {STATUE.sub("", norm(v)) for k, v in p.names.items() if k.startswith("wd:") and v}
 
@@ -256,12 +320,11 @@ def merge_duplicates(places):
     for p in places:
         c = p.coord()
         cell = (round(c[0] * 100), round(c[1] * 100))
-        match = None
-        for dx in (-2, -1, 0, 1, 2):
-            for dy in (-2, -1, 0, 1, 2):
-                for q in grid.get((cell[0] + dx, cell[1] + dy), []):
-                    if not match and same_place(p, q):
-                        match = q
+        matches = [q for dx in (-2, -1, 0, 1, 2) for dy in (-2, -1, 0, 1, 2)
+                   for q in grid.get((cell[0] + dx, cell[1] + dy), []) if same_place(p, q)]
+        # The guide's "Meiji Shrine" is the shrine, whose own names say so, not the garden an OSM tag also calls
+        # "Meiji Shrine"; failing that, the nearest.
+        match = min(matches, key=lambda q: (not (full_names(p) & own_names(q)), km(c, q.coord())), default=None)
         if match:
             match.osm_ids += p.osm_ids
             match.osm_tags = {**p.osm_tags, **match.osm_tags}
@@ -322,8 +385,9 @@ def worth_visiting(p, cat):
     if p.entity:
         e = p.entity
         return bool(e["heritage"]) or e["sitelinks"] >= 4 or p.views >= 3000 or bool(p.osm_tags.get("tourism"))
-    t = p.osm_tags
-    return bool(t.get("name:en") or t.get("website") or t.get("wikipedia") or t.get("tourism") in ("museum", "viewpoint"))
+    # A map feature that no encyclopedia covers and no guide lists is, judged by hand, mostly a zoo enclosure, a ride,
+    # a commercial gallery or a nameless lookout. It stays only when the guide's prose names it ("Ginza Crossing").
+    return p.mentioned
 
 
 def minor_street(p):

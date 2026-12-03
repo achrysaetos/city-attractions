@@ -46,6 +46,9 @@ def claim_amount(entity, prop):
     return None
 
 
+GONE_STATES = {"Q104664889", "Q56556915", "Q19860854", "Q63065035", "Q55570340"}  # permanently closed, demolished, demolished building, abandoned, closed to the public
+
+
 def fetch_entities(qids, langs):
     qids = sorted(set(qids))
     langs = list(dict.fromkeys(langs + (["zh-hans", "zh-cn"] if "zh" in langs else [])))
@@ -69,7 +72,9 @@ def fetch_entities(qids, langs):
                 "coord": coord(e),
                 "sitelinks": len(links),
                 "wiki": {l: links[f"{l}wiki"]["title"] for l in langs if f"{l}wiki" in links},
-                "dissolved": bool(claim_ids(e, "P576")),
+                # Dissolved, officially closed, or recorded as permanently closed or demolished.
+                "dissolved": bool(claim_ids(e, "P576") or e.get("claims", {}).get("P3999")
+                                  or set(claim_ids(e, "P5817")) & GONE_STATES),
                 "website": (claim_ids(e, "P856") or [None])[0],
                 "since": claim_time(e, "P1619") or claim_time(e, "P571"),
                 "height": claim_amount(e, "P2048"),
@@ -96,6 +101,28 @@ def items_in_bbox(bbox):
     data = fetch_json(SPARQL, {"query": q, "format": "json"})
     return {b["item"]["value"].rsplit("/", 1)[1]: b.get("classes", {}).get("value", "").split()
             for b in data["results"]["bindings"]}
+
+
+def labelled_items_in_bbox(bbox, langs):
+    """{qid: (lat, lon, [labels])} for every item with a coordinate in the box, labelled in langs."""
+    s, w, n, e = bbox
+    langs_sql = ", ".join(f'"{l}"' for l in langs)
+    q = f"""
+    SELECT ?item (SAMPLE(?c) AS ?coord) (GROUP_CONCAT(DISTINCT ?label; separator="|") AS ?labels) WHERE {{
+      SERVICE wikibase:box {{
+        ?item wdt:P625 ?c .
+        bd:serviceParam wikibase:cornerSouthWest "Point({w} {s})"^^geo:wktLiteral .
+        bd:serviceParam wikibase:cornerNorthEast "Point({e} {n})"^^geo:wktLiteral .
+      }}
+      ?item rdfs:label ?label . FILTER(LANG(?label) IN ({langs_sql}))
+    }} GROUP BY ?item"""
+    data = fetch_json(SPARQL, {"query": q, "format": "json"})
+    out = {}
+    for b in data["results"]["bindings"]:
+        m = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", b["coord"]["value"])
+        if m:
+            out[b["item"]["value"].rsplit("/", 1)[1]] = (float(m.group(2)), float(m.group(1)), b["labels"]["value"].split("|"))
+    return out
 
 
 def class_labels(qids):

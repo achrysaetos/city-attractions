@@ -1,0 +1,4865 @@
+{
+ "sources": [
+  {
+   "publisher": "japan-guide.com",
+   "title": "japan-guide.com - Tokyo: Top attractions in Tokyo (Recommended sort, by district)",
+   "url": "https://www.japan-guide.com/e/e2164.html",
+   "list_type": "icon",
+   "fetched": "curl (honest UA) + tag strip; ordered as shown by district (Central, Northern, Western, Southern, Outlying, Side trips). Events and side trips outside bbox (Nikko, Kamakura, Hakone, Yokohama, etc.), Tokyo Water Bus and Makuhari Messe (outside bbox) omitted. Dots = japan-guide recommendation level.",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tsukiji Outer Market",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "note": "market; 1 dot"
+    },
+    {
+     "rank": 2,
+     "name": "Akihabara",
+     "local_name": "秋葉原",
+     "wikipedia": "en:Akihabara",
+     "note": "district; 1 dot"
+    },
+    {
+     "rank": 3,
+     "name": "Koishikawa Korakuen",
+     "local_name": "小石川後楽園",
+     "wikipedia": "en:Koishikawa-Kōrakuen",
+     "note": "garden; 1 dot"
+    },
+    {
+     "rank": 4,
+     "name": "Hama Rikyu",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "note": "garden; 1 dot"
+    },
+    {
+     "rank": 5,
+     "name": "Imperial East Gardens",
+     "local_name": "皇居東御苑",
+     "wikipedia": "en:Imperial Palace East Garden",
+     "note": "Edo Castle grounds; 1 dot"
+    },
+    {
+     "rank": 6,
+     "name": "Imperial Palace",
+     "local_name": "皇居",
+     "wikipedia": "en:Tokyo Imperial Palace",
+     "note": "palace; 1 dot"
+    },
+    {
+     "rank": 7,
+     "name": "Ginza",
+     "local_name": "銀座",
+     "wikipedia": "en:Ginza",
+     "note": "district; 1 dot"
+    },
+    {
+     "rank": 8,
+     "name": "Nihonbashi",
+     "local_name": "日本橋",
+     "wikipedia": "en:Nihonbashi",
+     "note": "district; 1 dot"
+    },
+    {
+     "rank": 9,
+     "name": "Yasukuni Shrine",
+     "local_name": "靖国神社",
+     "wikipedia": "en:Yasukuni Shrine",
+     "note": "shrine"
+    },
+    {
+     "rank": 10,
+     "name": "Tokyo Dome City",
+     "local_name": "東京ドームシティ",
+     "wikipedia": "en:Tokyo Dome City",
+     "note": "entertainment district"
+    },
+    {
+     "rank": 11,
+     "name": "Tsukishima",
+     "local_name": "月島",
+     "wikipedia": "en:Tsukishima",
+     "note": "district"
+    },
+    {
+     "rank": 12,
+     "name": "Yurakucho",
+     "local_name": "有楽町",
+     "wikipedia": "en:Yūrakuchō",
+     "note": "district"
+    },
+    {
+     "rank": 13,
+     "name": "Marunouchi and Tokyo Station",
+     "local_name": "丸の内・東京駅",
+     "wikipedia": "en:Marunouchi",
+     "note": "district"
+    },
+    {
+     "rank": 14,
+     "name": "Kanda",
+     "local_name": "神田",
+     "wikipedia": "en:Kanda, Tokyo",
+     "note": "district"
+    },
+    {
+     "rank": 15,
+     "name": "State Guest House",
+     "local_name": "迎賓館赤坂離宮",
+     "wikipedia": "en:Akasaka Palace",
+     "note": "historic palace"
+    },
+    {
+     "rank": 16,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "note": "museum; 2 dots"
+    },
+    {
+     "rank": 17,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "note": "tower; 2 dots"
+    },
+    {
+     "rank": 18,
+     "name": "Asakusa",
+     "local_name": "浅草",
+     "wikipedia": "en:Asakusa",
+     "note": "district; 1 dot"
+    },
+    {
+     "rank": 19,
+     "name": "Sensoji Temple",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "note": "temple; 1 dot"
+    },
+    {
+     "rank": 20,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "note": "museum; 1 dot"
+    },
+    {
+     "rank": 21,
+     "name": "Rikugien",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en Gardens",
+     "note": "garden; 1 dot"
+    },
+    {
+     "rank": 22,
+     "name": "Ueno Park",
+     "local_name": "上野公園",
+     "wikipedia": "en:Ueno Park",
+     "note": "park; 1 dot"
+    },
+    {
+     "rank": 23,
+     "name": "Tokyo Solamachi",
+     "local_name": "東京ソラマチ",
+     "wikipedia": "ja:東京ソラマチ",
+     "note": "shopping complex; 1 dot"
+    },
+    {
+     "rank": 24,
+     "name": "Yanaka",
+     "local_name": "谷中",
+     "wikipedia": "en:Yanaka, Tokyo",
+     "note": "district"
+    },
+    {
+     "rank": 25,
+     "name": "Botanical Garden",
+     "local_name": "小石川植物園",
+     "wikipedia": "en:Koishikawa Botanical Garden",
+     "note": "Koishikawa Botanical Garden, Univ. of Tokyo"
+    },
+    {
+     "rank": 26,
+     "name": "Sumida Aquarium",
+     "local_name": "すみだ水族館",
+     "wikipedia": "en:Sumida Aquarium",
+     "note": "aquarium"
+    },
+    {
+     "rank": 27,
+     "name": "Sumida Hokusai Museum",
+     "local_name": "すみだ北斎美術館",
+     "wikipedia": "en:Sumida Hokusai Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 28,
+     "name": "Ameyoko",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "note": "market street"
+    },
+    {
+     "rank": 29,
+     "name": "Ikebukuro",
+     "local_name": "池袋",
+     "wikipedia": "en:Ikebukuro",
+     "note": "district"
+    },
+    {
+     "rank": 30,
+     "name": "Kappabashi Street",
+     "local_name": "かっぱ橋道具街",
+     "wikipedia": "en:Kappabashi-dori",
+     "note": "kitchenware street"
+    },
+    {
+     "rank": 31,
+     "name": "Ryogoku",
+     "local_name": "両国",
+     "wikipedia": "en:Ryōgoku",
+     "note": "district"
+    },
+    {
+     "rank": 32,
+     "name": "Sugamo",
+     "local_name": "巣鴨",
+     "wikipedia": "en:Sugamo",
+     "note": "district"
+    },
+    {
+     "rank": 33,
+     "name": "Shibuya",
+     "local_name": "渋谷",
+     "wikipedia": "en:Shibuya",
+     "note": "district; 2 dots"
+    },
+    {
+     "rank": 34,
+     "name": "Shinjuku",
+     "local_name": "新宿",
+     "wikipedia": "en:Shinjuku",
+     "note": "district; 2 dots"
+    },
+    {
+     "rank": 35,
+     "name": "Meiji Shrine",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "note": "shrine; 1 dot"
+    },
+    {
+     "rank": 36,
+     "name": "Shinjuku Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "note": "garden; 1 dot"
+    },
+    {
+     "rank": 37,
+     "name": "Harajuku",
+     "local_name": "原宿",
+     "wikipedia": "en:Harajuku",
+     "note": "district; 1 dot"
+    },
+    {
+     "rank": 38,
+     "name": "Yoyogi Park",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "note": "park"
+    },
+    {
+     "rank": 39,
+     "name": "Government Building",
+     "local_name": "東京都庁",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "note": "Tokyo Metropolitan Government Building observatory"
+    },
+    {
+     "rank": 40,
+     "name": "Nakano Broadway",
+     "local_name": "中野ブロードウェイ",
+     "wikipedia": "en:Nakano Broadway",
+     "note": "shopping complex"
+    },
+    {
+     "rank": 41,
+     "name": "Kagurazaka",
+     "local_name": "神楽坂",
+     "wikipedia": "en:Kagurazaka",
+     "note": "district"
+    },
+    {
+     "rank": 42,
+     "name": "Yebisu Garden Place",
+     "local_name": "恵比寿ガーデンプレイス",
+     "wikipedia": "en:Yebisu Garden Place",
+     "note": "complex"
+    },
+    {
+     "rank": 43,
+     "name": "Daikanyama",
+     "local_name": "代官山",
+     "wikipedia": "en:Daikanyamachō, Shibuya",
+     "note": "district"
+    },
+    {
+     "rank": 44,
+     "name": "Odaiba",
+     "local_name": "お台場",
+     "wikipedia": "en:Odaiba",
+     "note": "district; 1 dot"
+    },
+    {
+     "rank": 45,
+     "name": "Institute for Nature Study",
+     "local_name": "国立科学博物館附属自然教育園",
+     "wikipedia": "ja:国立科学博物館附属自然教育園",
+     "note": "nature park; 1 dot"
+    },
+    {
+     "rank": 46,
+     "name": "Roppongi Hills",
+     "local_name": "六本木ヒルズ",
+     "wikipedia": "en:Roppongi Hills",
+     "note": "complex; 1 dot"
+    },
+    {
+     "rank": 47,
+     "name": "Toyosu Market",
+     "local_name": "豊洲市場",
+     "wikipedia": "en:Toyosu Market",
+     "note": "fish market; 1 dot"
+    },
+    {
+     "rank": 48,
+     "name": "teamLab Borderless",
+     "local_name": null,
+     "wikipedia": "ja:森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス",
+     "note": "digital art museum; 1 dot"
+    },
+    {
+     "rank": 49,
+     "name": "teamLab Planets",
+     "local_name": null,
+     "wikipedia": "en:TeamLab Planets TOKYO DMM.com",
+     "note": "digital art museum; 1 dot"
+    },
+    {
+     "rank": 50,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "note": "tower"
+    },
+    {
+     "rank": 51,
+     "name": "Sengakuji Temple",
+     "local_name": "泉岳寺",
+     "wikipedia": "en:Sengaku-ji",
+     "note": "temple"
+    },
+    {
+     "rank": 52,
+     "name": "Zojoji Temple",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "note": "temple"
+    },
+    {
+     "rank": 53,
+     "name": "Kyu Shiba Rikyu",
+     "local_name": "旧芝離宮恩賜庭園",
+     "wikipedia": "en:Kyū Shiba Rikyū Garden",
+     "note": "garden"
+    },
+    {
+     "rank": 54,
+     "name": "Tokyo Midtown",
+     "local_name": "東京ミッドタウン",
+     "wikipedia": "en:Tokyo Midtown",
+     "note": "complex"
+    },
+    {
+     "rank": 55,
+     "name": "Roppongi",
+     "local_name": "六本木",
+     "wikipedia": "en:Roppongi",
+     "note": "district"
+    },
+    {
+     "rank": 56,
+     "name": "Akasaka Sacas",
+     "local_name": "赤坂サカス",
+     "wikipedia": "en:Akasaka Sacas",
+     "note": "complex"
+    },
+    {
+     "rank": 57,
+     "name": "Shiodome",
+     "local_name": "汐留",
+     "wikipedia": "en:Shiodome",
+     "note": "district"
+    },
+    {
+     "rank": 58,
+     "name": "Shinagawa",
+     "local_name": "品川",
+     "wikipedia": "en:Shinagawa",
+     "note": "district"
+    },
+    {
+     "rank": 59,
+     "name": "Toyosu",
+     "local_name": "豊洲",
+     "wikipedia": "en:Toyosu",
+     "note": "district"
+    },
+    {
+     "rank": 60,
+     "name": "Azabudai Hills",
+     "local_name": "麻布台ヒルズ",
+     "wikipedia": "en:Azabudai Hills",
+     "note": "complex"
+    },
+    {
+     "rank": 61,
+     "name": "Tokyo DisneySea",
+     "local_name": "東京ディズニーシー",
+     "wikipedia": "en:Tokyo DisneySea",
+     "note": "theme park; 2 dots"
+    },
+    {
+     "rank": 62,
+     "name": "Tokyo Disneyland",
+     "local_name": "東京ディズニーランド",
+     "wikipedia": "en:Tokyo Disneyland",
+     "note": "theme park; 2 dots"
+    },
+    {
+     "rank": 63,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "note": "museum; 1 dot"
+    },
+    {
+     "rank": 64,
+     "name": "Shibamata",
+     "local_name": "柴又",
+     "wikipedia": "en:Shibamata",
+     "note": "district; 1 dot"
+    },
+    {
+     "rank": 65,
+     "name": "Mount Mitake",
+     "local_name": "御岳山",
+     "wikipedia": "en:Mount Mitake (Tokyo)",
+     "note": "mountain/shrine; 1 dot"
+    },
+    {
+     "rank": 66,
+     "name": "Takaosan",
+     "local_name": "高尾山",
+     "wikipedia": "en:Mount Takao",
+     "note": "Mount Takao; 1 dot"
+    },
+    {
+     "rank": 67,
+     "name": "Kiyosumi Garden",
+     "local_name": "清澄庭園",
+     "wikipedia": "en:Kiyosumi Garden",
+     "note": "garden"
+    },
+    {
+     "rank": 68,
+     "name": "Edo Open Air Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "note": "open-air architecture museum"
+    },
+    {
+     "rank": 69,
+     "name": "Kichijoji",
+     "local_name": "吉祥寺",
+     "wikipedia": "en:Kichijōji",
+     "note": "district"
+    },
+    {
+     "rank": 70,
+     "name": "Showa Memorial Park",
+     "local_name": "国営昭和記念公園",
+     "wikipedia": "en:Showa Memorial Park",
+     "note": "park"
+    },
+    {
+     "rank": 71,
+     "name": "Todoroki Valley",
+     "local_name": "等々力渓谷",
+     "wikipedia": "ja:等々力渓谷",
+     "note": "ravine park"
+    },
+    {
+     "rank": 72,
+     "name": "Kasai Rinkai Koen",
+     "local_name": "葛西臨海公園",
+     "wikipedia": "en:Kasai Rinkai Park",
+     "note": "park"
+    },
+    {
+     "rank": 73,
+     "name": "Ikspiari Mall",
+     "local_name": "イクスピアリ",
+     "wikipedia": "ja:イクスピアリ",
+     "note": "mall at Tokyo Disney Resort"
+    },
+    {
+     "rank": 74,
+     "name": "The Making of Harry Potter",
+     "local_name": "ワーナー ブラザース スタジオツアー東京",
+     "wikipedia": "en:Warner Bros. Studio Tour Tokyo – The Making of Harry Potter",
+     "note": "Warner Bros. Studio Tour Tokyo"
+    },
+    {
+     "rank": 75,
+     "name": "Kawasaki",
+     "local_name": "川崎",
+     "wikipedia": "en:Kawasaki, Kanagawa",
+     "note": "side-trip city"
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO (Tokyo Convention & Visitors Bureau)",
+   "title": "GO TOKYO (Tokyo Convention & Visitors Bureau) - Top tourist attractions in Tokyo: the best sightseeing spots",
+   "url": "https://www.gotokyo.org/en/see-and-do/attractions/index.html",
+   "list_type": "icon",
+   "fetched": "curl (honest UA) + tag strip; headings plus places named in their blurbs, in page order",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Sensoji Temple",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "note": "temple"
+    },
+    {
+     "rank": 2,
+     "name": "Kaminarimon Gate",
+     "local_name": "雷門",
+     "wikipedia": "en:Kaminarimon",
+     "note": "temple gate"
+    },
+    {
+     "rank": 3,
+     "name": "Nakamise Dori",
+     "local_name": "仲見世通り",
+     "wikipedia": "ja:仲見世通り",
+     "note": "shopping street"
+    },
+    {
+     "rank": 4,
+     "name": "Meiji Jingu",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "note": "shrine"
+    },
+    {
+     "rank": 5,
+     "name": "Hamarikyu Gardens",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "note": "garden"
+    },
+    {
+     "rank": 6,
+     "name": "Edo-Tokyo Open Air Architectural Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 7,
+     "name": "New National Stadium",
+     "local_name": "国立競技場",
+     "wikipedia": "en:Japan National Stadium",
+     "note": "Olympic site"
+    },
+    {
+     "rank": 8,
+     "name": "Tokyo Metropolitan Gymnasium",
+     "local_name": "東京体育館",
+     "wikipedia": "en:Tokyo Metropolitan Gymnasium",
+     "note": "Olympic site"
+    },
+    {
+     "rank": 9,
+     "name": "Nippon Budokan",
+     "local_name": "日本武道館",
+     "wikipedia": "en:Nippon Budokan",
+     "note": "arena"
+    },
+    {
+     "rank": 10,
+     "name": "Ryogoku Kokugikan",
+     "local_name": "両国国技館",
+     "wikipedia": "en:Ryōgoku Kokugikan",
+     "note": "sumo arena"
+    },
+    {
+     "rank": 11,
+     "name": "TOKYO SKYTREE",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "note": "tower"
+    },
+    {
+     "rank": 12,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "note": "tower"
+    },
+    {
+     "rank": 13,
+     "name": "Sumida River",
+     "local_name": "隅田川",
+     "wikipedia": "en:Sumida River",
+     "note": "river (cruises)"
+    },
+    {
+     "rank": 14,
+     "name": "Ginza",
+     "local_name": "銀座",
+     "wikipedia": "en:Ginza",
+     "note": "district"
+    },
+    {
+     "rank": 15,
+     "name": "Odaiba",
+     "local_name": "お台場",
+     "wikipedia": "en:Odaiba",
+     "note": "district"
+    },
+    {
+     "rank": 16,
+     "name": "Rainbow Bridge",
+     "local_name": "レインボーブリッジ",
+     "wikipedia": "en:Rainbow Bridge (Tokyo)",
+     "note": "bridge"
+    },
+    {
+     "rank": 17,
+     "name": "Jiyugaoka",
+     "local_name": "自由が丘",
+     "wikipedia": "en:Jiyūgaoka",
+     "note": "district"
+    },
+    {
+     "rank": 18,
+     "name": "Daikanyama",
+     "local_name": "代官山",
+     "wikipedia": "en:Daikanyamachō, Shibuya",
+     "note": "district"
+    },
+    {
+     "rank": 19,
+     "name": "Shinbashi",
+     "local_name": "新橋",
+     "wikipedia": "en:Shinbashi",
+     "note": "district"
+    },
+    {
+     "rank": 20,
+     "name": "Kichijoji",
+     "local_name": "吉祥寺",
+     "wikipedia": "en:Kichijōji",
+     "note": "district"
+    },
+    {
+     "rank": 21,
+     "name": "Harmonica Alley",
+     "local_name": "ハモニカ横丁",
+     "wikipedia": "ja:ハーモニカ横丁",
+     "note": "alley of eateries"
+    },
+    {
+     "rank": 22,
+     "name": "Ikebukuro",
+     "local_name": "池袋",
+     "wikipedia": "en:Ikebukuro",
+     "note": "anime district"
+    },
+    {
+     "rank": 23,
+     "name": "Nakano",
+     "local_name": "中野",
+     "wikipedia": "en:Nakano, Tokyo",
+     "note": "anime district"
+    },
+    {
+     "rank": 24,
+     "name": "Akihabara",
+     "local_name": "秋葉原",
+     "wikipedia": "en:Akihabara",
+     "note": "anime district"
+    }
+   ]
+  },
+  {
+   "publisher": "Lonely Planet",
+   "title": "Lonely Planet - Explore Attractions in Tokyo (points of interest, top-ranked order)",
+   "url": "https://www.lonelyplanet.com/points-of-interest/in/japan/tokyo",
+   "list_type": "icon",
+   "fetched": "curl (honest UA) + tag strip; page 1 in LP's ranked order up to Zojo-ji, duplicates removed; the alphabetical tail of page 1 (Akagi-jinja onward) omitted as non-ranked",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Ghibli Museum, Mitaka",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 2,
+     "name": "Golden Gai",
+     "local_name": "ゴールデン街",
+     "wikipedia": "en:Shinjuku Golden Gai",
+     "note": "bar district"
+    },
+    {
+     "rank": 3,
+     "name": "Hama-Rikyū Onshi-Teien",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "note": "garden"
+    },
+    {
+     "rank": 4,
+     "name": "Imperial Palace",
+     "local_name": "皇居",
+     "wikipedia": "en:Tokyo Imperial Palace",
+     "note": "palace"
+    },
+    {
+     "rank": 5,
+     "name": "Meiji-Jingū",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "note": "shrine"
+    },
+    {
+     "rank": 6,
+     "name": "Roppongi Hills",
+     "local_name": "六本木ヒルズ",
+     "wikipedia": "en:Roppongi Hills",
+     "note": "complex"
+    },
+    {
+     "rank": 7,
+     "name": "Sensō-Ji",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "note": "temple"
+    },
+    {
+     "rank": 8,
+     "name": "Shibuya Crossing",
+     "local_name": "渋谷スクランブル交差点",
+     "wikipedia": "en:Shibuya Crossing",
+     "note": "intersection"
+    },
+    {
+     "rank": 9,
+     "name": "Shibuya Sky",
+     "local_name": "渋谷スカイ",
+     "wikipedia": "en:Shibuya Scramble Square",
+     "note": "observation deck"
+    },
+    {
+     "rank": 10,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 11,
+     "name": "Kabuki-Za",
+     "local_name": "歌舞伎座",
+     "wikipedia": "en:Kabuki-za",
+     "note": "kabuki theatre"
+    },
+    {
+     "rank": 12,
+     "name": "Tsukiji Market",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "note": "market"
+    },
+    {
+     "rank": 13,
+     "name": "Meguro-gawa",
+     "local_name": "目黒川",
+     "wikipedia": "en:Meguro River",
+     "note": "river (cherry blossoms)"
+    },
+    {
+     "rank": 14,
+     "name": "Ameya-Yokochō",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "note": "market street"
+    },
+    {
+     "rank": 15,
+     "name": "Nezu Museum",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 16,
+     "name": "Shinjuku-Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "note": "garden"
+    },
+    {
+     "rank": 17,
+     "name": "teamLab Borderless",
+     "local_name": null,
+     "wikipedia": "ja:森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス",
+     "note": "digital art museum"
+    },
+    {
+     "rank": 18,
+     "name": "Tokyo Station",
+     "local_name": "東京駅",
+     "wikipedia": "en:Tokyo Station",
+     "note": "historic station"
+    },
+    {
+     "rank": 19,
+     "name": "Akihabara",
+     "local_name": "秋葉原",
+     "wikipedia": "en:Akihabara",
+     "note": "district"
+    },
+    {
+     "rank": 20,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "note": "tower"
+    },
+    {
+     "rank": 21,
+     "name": "Koishikawa Kōrakuen",
+     "local_name": "小石川後楽園",
+     "wikipedia": "en:Koishikawa-Kōrakuen",
+     "note": "garden"
+    },
+    {
+     "rank": 22,
+     "name": "Tokyo Dome City",
+     "local_name": "東京ドームシティ",
+     "wikipedia": "en:Tokyo Dome City",
+     "note": "amusement complex"
+    },
+    {
+     "rank": 23,
+     "name": "Yebisu Garden Place",
+     "local_name": "恵比寿ガーデンプレイス",
+     "wikipedia": "en:Yebisu Garden Place",
+     "note": "complex"
+    },
+    {
+     "rank": 24,
+     "name": "Tokyo Midtown",
+     "local_name": "東京ミッドタウン",
+     "wikipedia": "en:Tokyo Midtown",
+     "note": "complex"
+    },
+    {
+     "rank": 25,
+     "name": "Mandarake Complex",
+     "local_name": "まんだらけコンプレックス",
+     "wikipedia": "en:Mandarake",
+     "note": "manga store, Akihabara"
+    },
+    {
+     "rank": 26,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 27,
+     "name": "Imperial Palace East Garden",
+     "local_name": "皇居東御苑",
+     "wikipedia": "en:Imperial Palace East Garden",
+     "note": "garden"
+    },
+    {
+     "rank": 28,
+     "name": "Nihonbashi",
+     "local_name": "日本橋",
+     "wikipedia": "en:Nihonbashi",
+     "note": "bridge/district"
+    },
+    {
+     "rank": 29,
+     "name": "Statue of Liberty",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "replica, Odaiba"
+    },
+    {
+     "rank": 30,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "note": "tower"
+    },
+    {
+     "rank": 31,
+     "name": "Yoyogi-kōen",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "note": "park"
+    },
+    {
+     "rank": 32,
+     "name": "Ryōgoku Kokugikan",
+     "local_name": "両国国技館",
+     "wikipedia": "en:Ryōgoku Kokugikan",
+     "note": "sumo arena"
+    },
+    {
+     "rank": 33,
+     "name": "Toyosu Fish Market",
+     "local_name": "豊洲市場",
+     "wikipedia": "en:Toyosu Market",
+     "note": "market"
+    },
+    {
+     "rank": 34,
+     "name": "21_21 Design Sight",
+     "local_name": null,
+     "wikipedia": "en:21 21 Design Sight",
+     "note": "design museum"
+    },
+    {
+     "rank": 35,
+     "name": "Chidori-ga-fuchi",
+     "local_name": "千鳥ヶ淵",
+     "wikipedia": "ja:千鳥ヶ淵",
+     "note": "moat (cherry blossoms)"
+    },
+    {
+     "rank": 36,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 37,
+     "name": "Nakano Broadway",
+     "local_name": "中野ブロードウェイ",
+     "wikipedia": "en:Nakano Broadway",
+     "note": "shopping complex"
+    },
+    {
+     "rank": 38,
+     "name": "Omotesandō",
+     "local_name": "表参道",
+     "wikipedia": "en:Omotesandō",
+     "note": "avenue"
+    },
+    {
+     "rank": 39,
+     "name": "Takeshita-dōri",
+     "local_name": "竹下通り",
+     "wikipedia": "ja:竹下通り",
+     "note": "street"
+    },
+    {
+     "rank": 40,
+     "name": "Tokyo Metropolitan Government Building",
+     "local_name": "東京都庁",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "note": "observatory"
+    },
+    {
+     "rank": 41,
+     "name": "Tokyo Dome",
+     "local_name": "東京ドーム",
+     "wikipedia": "en:Tokyo Dome",
+     "note": "stadium"
+    },
+    {
+     "rank": 42,
+     "name": "Tokyo Metropolitan Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 43,
+     "name": "Edo-Tokyo Open Air Architecture Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 44,
+     "name": "Inokashira-kōen",
+     "local_name": "井の頭恩賜公園",
+     "wikipedia": "en:Inokashira Park",
+     "note": "park"
+    },
+    {
+     "rank": 45,
+     "name": "National Art Center Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "note": "museum"
+    },
+    {
+     "rank": 46,
+     "name": "National Diet",
+     "local_name": "国会議事堂",
+     "wikipedia": "en:National Diet Building",
+     "note": "parliament building"
+    },
+    {
+     "rank": 47,
+     "name": "Zōjō-ji",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "note": "temple"
+    }
+   ]
+  },
+  {
+   "publisher": "Lonely Planet",
+   "title": "Lonely Planet - 16 Best Things to Do in Tokyo (article)",
+   "url": "https://www.lonelyplanet.com/japan/tokyo/attractions",
+   "list_type": "icon",
+   "fetched": "curl (honest UA; URL redirected to the article) + tag strip; physical places in article order; restaurants/bars/shops (Florilège, Nodaiwa, Super Potato etc.) and Kamakura sights (outside bbox) omitted",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Kabukiza theater",
+     "local_name": "歌舞伎座",
+     "wikipedia": "en:Kabuki-za",
+     "note": "#1"
+    },
+    {
+     "rank": 2,
+     "name": "Akihabara",
+     "local_name": "秋葉原",
+     "wikipedia": "en:Akihabara",
+     "note": "#2"
+    },
+    {
+     "rank": 3,
+     "name": "Tsukiji",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "note": "#3 outer market"
+    },
+    {
+     "rank": 4,
+     "name": "Toyosu Market",
+     "local_name": "豊洲市場",
+     "wikipedia": "en:Toyosu Market",
+     "note": "#3"
+    },
+    {
+     "rank": 5,
+     "name": "TeamLab Borderless",
+     "local_name": null,
+     "wikipedia": "ja:森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス",
+     "note": "#4"
+    },
+    {
+     "rank": 6,
+     "name": "Suntory Museum of Art",
+     "local_name": "サントリー美術館",
+     "wikipedia": "en:Suntory Museum of Art",
+     "note": "#4 tip"
+    },
+    {
+     "rank": 7,
+     "name": "National Art Center, Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "note": "#4 tip"
+    },
+    {
+     "rank": 8,
+     "name": "Omote-sandō",
+     "local_name": "表参道",
+     "wikipedia": "en:Omotesandō",
+     "note": "#5"
+    },
+    {
+     "rank": 9,
+     "name": "Tokyu Plaza",
+     "local_name": "東急プラザ表参道原宿",
+     "wikipedia": "",
+     "note": "#5"
+    },
+    {
+     "rank": 10,
+     "name": "Harajuku",
+     "local_name": "原宿",
+     "wikipedia": "en:Harajuku",
+     "note": "#5"
+    },
+    {
+     "rank": 11,
+     "name": "Ryōgoku Kokugikan",
+     "local_name": "両国国技館",
+     "wikipedia": "en:Ryōgoku Kokugikan",
+     "note": "#6 sumo"
+    },
+    {
+     "rank": 12,
+     "name": "Golden Gai",
+     "local_name": "ゴールデン街",
+     "wikipedia": "en:Shinjuku Golden Gai",
+     "note": "#7"
+    },
+    {
+     "rank": 13,
+     "name": "Nomiya Yokochō",
+     "local_name": "飲み屋横丁",
+     "wikipedia": "",
+     "note": "#7 Kita-Senju"
+    },
+    {
+     "rank": 14,
+     "name": "Harmonica Alley",
+     "local_name": "ハモニカ横丁",
+     "wikipedia": "ja:ハーモニカ横丁",
+     "note": "#7 Kichijoji"
+    },
+    {
+     "rank": 15,
+     "name": "Shibuya crossing",
+     "local_name": "渋谷スクランブル交差点",
+     "wikipedia": "en:Shibuya Crossing",
+     "note": "#9"
+    },
+    {
+     "rank": 16,
+     "name": "Yoyogi-kōen",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "note": "#10"
+    },
+    {
+     "rank": 17,
+     "name": "Sensō-ji",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "note": "#11"
+    },
+    {
+     "rank": 18,
+     "name": "Nakamise-dōri",
+     "local_name": "仲見世通り",
+     "wikipedia": "ja:仲見世通り",
+     "note": "#11"
+    },
+    {
+     "rank": 19,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "note": "#12"
+    },
+    {
+     "rank": 20,
+     "name": "Rikugi-en",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en Gardens",
+     "note": "#13"
+    },
+    {
+     "rank": 21,
+     "name": "Meiji-jingū",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "note": "#14"
+    },
+    {
+     "rank": 22,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "note": "#15"
+    },
+    {
+     "rank": 23,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "note": "#15"
+    },
+    {
+     "rank": 24,
+     "name": "Shiba Park",
+     "local_name": "芝公園",
+     "wikipedia": "en:Shiba Park",
+     "note": "#15"
+    },
+    {
+     "rank": 25,
+     "name": "Zōjō-ji",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "note": "#15"
+    },
+    {
+     "rank": 26,
+     "name": "Mt Takao",
+     "local_name": "高尾山",
+     "wikipedia": "en:Mount Takao",
+     "note": "#16 day trip"
+    }
+   ]
+  },
+  {
+   "publisher": "Condé Nast Traveler",
+   "title": "Condé Nast Traveler - The 28 Best Things to Do in Tokyo",
+   "url": "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+   "list_type": "icon",
+   "fetched": "curl (honest UA); item headings from page JSON, in order; cafes/coffee stands, shops-as-experiences, a tour company (Tokyo Confidential), a tea experience and a flea-market event omitted (Sakurai Tea Experience, Torahebi Coffee Stand, Azuki to Kouri, Kuge Crafts, Koffee Mameya Kakeru, Oedo Antique Market)",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Kuramae",
+     "local_name": "蔵前",
+     "wikipedia": "ja:蔵前",
+     "note": "district"
+    },
+    {
+     "rank": 2,
+     "name": "Shibuya Crossing",
+     "local_name": "渋谷スクランブル交差点",
+     "wikipedia": "en:Shibuya Crossing",
+     "note": "intersection"
+    },
+    {
+     "rank": 3,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "note": "tower"
+    },
+    {
+     "rank": 4,
+     "name": "Shinjuku Gyoen National Garden",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "note": "garden"
+    },
+    {
+     "rank": 5,
+     "name": "Senso-ji",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "note": "temple"
+    },
+    {
+     "rank": 6,
+     "name": "Harmonica Yokocho",
+     "local_name": "ハモニカ横丁",
+     "wikipedia": "ja:ハーモニカ横丁",
+     "note": "alley, Kichijoji"
+    },
+    {
+     "rank": 7,
+     "name": "Kappabashi Street",
+     "local_name": "かっぱ橋道具街",
+     "wikipedia": "en:Kappabashi-dori",
+     "note": "kitchenware street"
+    },
+    {
+     "rank": 8,
+     "name": "Yoyogi Park",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "note": "park"
+    },
+    {
+     "rank": 9,
+     "name": "Yayoi Kusama Museum",
+     "local_name": "草間彌生美術館",
+     "wikipedia": "en:Yayoi Kusama Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 10,
+     "name": "Azabudai Hills",
+     "local_name": "麻布台ヒルズ",
+     "wikipedia": "en:Azabudai Hills",
+     "note": "complex"
+    },
+    {
+     "rank": 11,
+     "name": "Ryogoku Kokugikan",
+     "local_name": "両国国技館",
+     "wikipedia": "en:Ryōgoku Kokugikan",
+     "note": "sumo arena"
+    },
+    {
+     "rank": 12,
+     "name": "Kyu Asakura House",
+     "local_name": "旧朝倉家住宅",
+     "wikipedia": "ja:旧朝倉家住宅",
+     "note": "historic house"
+    },
+    {
+     "rank": 13,
+     "name": "Nakano Broadway",
+     "local_name": "中野ブロードウェイ",
+     "wikipedia": "en:Nakano Broadway",
+     "note": "shopping complex"
+    },
+    {
+     "rank": 14,
+     "name": "Nakameguro",
+     "local_name": "中目黒",
+     "wikipedia": "en:Nakameguro",
+     "note": "district"
+    },
+    {
+     "rank": 15,
+     "name": "Isetan",
+     "local_name": "伊勢丹新宿店",
+     "wikipedia": "en:Isetan",
+     "note": "department store"
+    },
+    {
+     "rank": 16,
+     "name": "Kosugiyu Harajuku Harakado",
+     "local_name": "小杉湯原宿",
+     "wikipedia": "",
+     "note": "bathhouse"
+    },
+    {
+     "rank": 17,
+     "name": "Tsukiji Market",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "note": "market"
+    },
+    {
+     "rank": 18,
+     "name": "Nezu Museum",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 19,
+     "name": "Shimokitazawa",
+     "local_name": "下北沢",
+     "wikipedia": "en:Shimokitazawa",
+     "note": "district"
+    },
+    {
+     "rank": 20,
+     "name": "Monzen-Nakacho",
+     "local_name": "門前仲町",
+     "wikipedia": "ja:門前仲町",
+     "note": "district"
+    },
+    {
+     "rank": 21,
+     "name": "teamLab Borderless",
+     "local_name": null,
+     "wikipedia": "ja:森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス",
+     "note": "digital art museum"
+    }
+   ]
+  },
+  {
+   "publisher": "Rough Guides",
+   "title": "Rough Guides - Tokyo travel guide: 11 best things to do in Tokyo",
+   "url": "https://www.roughguides.com/japan/tokyo/",
+   "list_type": "icon",
+   "fetched": "curl (honest UA) + tag strip; places named in the 11 items and the 24-hours section, in order; Yokohama omitted (outside bbox)",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Imperial Palace",
+     "local_name": "皇居",
+     "wikipedia": "en:Tokyo Imperial Palace",
+     "note": "#1"
+    },
+    {
+     "rank": 2,
+     "name": "Marunouchi",
+     "local_name": "丸の内",
+     "wikipedia": "en:Marunouchi",
+     "note": "#1"
+    },
+    {
+     "rank": 3,
+     "name": "Asakusa",
+     "local_name": "浅草",
+     "wikipedia": "en:Asakusa",
+     "note": "#2"
+    },
+    {
+     "rank": 4,
+     "name": "Senso-ji temple",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "note": "#2"
+    },
+    {
+     "rank": 5,
+     "name": "Ueno Park",
+     "local_name": "上野公園",
+     "wikipedia": "en:Ueno Park",
+     "note": "#2"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "note": "#2"
+    },
+    {
+     "rank": 7,
+     "name": "Yanaka",
+     "local_name": "谷中",
+     "wikipedia": "en:Yanaka, Tokyo",
+     "note": "#2 (with Nezu, Sendagi)"
+    },
+    {
+     "rank": 8,
+     "name": "Kanda Myojin shrine",
+     "local_name": "神田明神",
+     "wikipedia": "en:Kanda Shrine",
+     "note": "#3"
+    },
+    {
+     "rank": 9,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "note": "#3"
+    },
+    {
+     "rank": 10,
+     "name": "National Sumo Stadium",
+     "local_name": "両国国技館",
+     "wikipedia": "en:Ryōgoku Kokugikan",
+     "note": "#3"
+    },
+    {
+     "rank": 11,
+     "name": "Akihabara",
+     "local_name": "秋葉原",
+     "wikipedia": "en:Akihabara",
+     "note": "#4"
+    },
+    {
+     "rank": 12,
+     "name": "Roppongi",
+     "local_name": "六本木",
+     "wikipedia": "en:Roppongi",
+     "note": "#5"
+    },
+    {
+     "rank": 13,
+     "name": "National Art Center",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "note": "#5"
+    },
+    {
+     "rank": 14,
+     "name": "Tokyo Midtown",
+     "local_name": "東京ミッドタウン",
+     "wikipedia": "en:Tokyo Midtown",
+     "note": "#5"
+    },
+    {
+     "rank": 15,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "note": "#5"
+    },
+    {
+     "rank": 16,
+     "name": "Roppongi Hills",
+     "local_name": "六本木ヒルズ",
+     "wikipedia": "en:Roppongi Hills",
+     "note": "#5"
+    },
+    {
+     "rank": 17,
+     "name": "Tsukiji Fish Market",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "note": "#6"
+    },
+    {
+     "rank": 18,
+     "name": "Hama Rikyu Onshi Teien",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "note": "#6"
+    },
+    {
+     "rank": 19,
+     "name": "Rainbow Bridge",
+     "local_name": "レインボーブリッジ",
+     "wikipedia": "en:Rainbow Bridge (Tokyo)",
+     "note": "#6"
+    },
+    {
+     "rank": 20,
+     "name": "Odaiba",
+     "local_name": "お台場",
+     "wikipedia": "en:Odaiba",
+     "note": "#6"
+    },
+    {
+     "rank": 21,
+     "name": "Miraikan",
+     "local_name": "日本科学未来館",
+     "wikipedia": "en:Miraikan",
+     "note": "#6"
+    },
+    {
+     "rank": 22,
+     "name": "Oedo Onsen Monogatari",
+     "local_name": "大江戸温泉物語",
+     "wikipedia": null,
+     "note": "#6 (bathhouse)"
+    },
+    {
+     "rank": 23,
+     "name": "Ginza",
+     "local_name": "銀座",
+     "wikipedia": "en:Ginza",
+     "note": "#7"
+    },
+    {
+     "rank": 24,
+     "name": "Shibuya Crossing",
+     "local_name": "渋谷スクランブル交差点",
+     "wikipedia": "en:Shibuya Crossing",
+     "note": "#8"
+    },
+    {
+     "rank": 25,
+     "name": "Harajuku",
+     "local_name": "原宿",
+     "wikipedia": "en:Harajuku",
+     "note": "#8"
+    },
+    {
+     "rank": 26,
+     "name": "Aoyama",
+     "local_name": "青山",
+     "wikipedia": "en:Aoyama, Tokyo",
+     "note": "#8"
+    },
+    {
+     "rank": 27,
+     "name": "Meiji-jingu shrine",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "note": "#8"
+    },
+    {
+     "rank": 28,
+     "name": "Nezu Museum",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "note": "#8"
+    },
+    {
+     "rank": 29,
+     "name": "Ota Memorial Museum of Art",
+     "local_name": "太田記念美術館",
+     "wikipedia": "en:Ukiyo-e Ōta Memorial Museum of Art",
+     "note": "#8"
+    },
+    {
+     "rank": 30,
+     "name": "Japan Folk Crafts Museum",
+     "local_name": "日本民藝館",
+     "wikipedia": "ja:日本民藝館",
+     "note": "#8"
+    },
+    {
+     "rank": 31,
+     "name": "Mount Takao",
+     "local_name": "高尾山",
+     "wikipedia": "en:Mount Takao",
+     "note": "#9"
+    },
+    {
+     "rank": 32,
+     "name": "Shinjuku",
+     "local_name": "新宿",
+     "wikipedia": "en:Shinjuku",
+     "note": "#10"
+    },
+    {
+     "rank": 33,
+     "name": "Tokyo Metropolitan Government Building",
+     "local_name": "東京都庁",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "note": "#10"
+    },
+    {
+     "rank": 34,
+     "name": "Shinjuku Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "note": "#10"
+    },
+    {
+     "rank": 35,
+     "name": "Kabukicho",
+     "local_name": "歌舞伎町",
+     "wikipedia": "en:Kabukichō",
+     "note": "#10"
+    },
+    {
+     "rank": 36,
+     "name": "Golden Gai",
+     "local_name": "ゴールデン街",
+     "wikipedia": "en:Shinjuku Golden Gai",
+     "note": "#11"
+    },
+    {
+     "rank": 37,
+     "name": "Nakamise Street",
+     "local_name": "仲見世通り",
+     "wikipedia": "ja:仲見世通り",
+     "note": "24h section"
+    },
+    {
+     "rank": 38,
+     "name": "Takeshita Street",
+     "local_name": "竹下通り",
+     "wikipedia": "ja:竹下通り",
+     "note": "24h section"
+    }
+   ]
+  },
+  {
+   "publisher": "PlanetWare",
+   "title": "PlanetWare - Tokyo's 10 Best Sights and Attractions for First-Time Visitors",
+   "url": "https://www.planetware.com/2035930/tokyo-japan-best-sights-attractions-first-time-visitors-explore/",
+   "list_type": "icon",
+   "fetched": "curl (honest UA) + tag strip; 10 headings in order plus sights named in their text (shops, restaurants, cafes and hotels omitted)",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shibuya Crossing",
+     "local_name": "渋谷スクランブル交差点",
+     "wikipedia": "en:Shibuya Crossing",
+     "note": "#1"
+    },
+    {
+     "rank": 2,
+     "name": "Shibuya Sky",
+     "local_name": "渋谷スカイ",
+     "wikipedia": "en:Shibuya Scramble Square",
+     "note": "#1 viewpoint"
+    },
+    {
+     "rank": 3,
+     "name": "Senso-ji Temple (Asakusa)",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "note": "#2"
+    },
+    {
+     "rank": 4,
+     "name": "Kaminarimon Gate",
+     "local_name": "雷門",
+     "wikipedia": "en:Kaminarimon",
+     "note": "#2"
+    },
+    {
+     "rank": 5,
+     "name": "Nakamise-dori",
+     "local_name": "仲見世通り",
+     "wikipedia": "ja:仲見世通り",
+     "note": "#2"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "note": "#3"
+    },
+    {
+     "rank": 7,
+     "name": "Solamachi",
+     "local_name": "東京ソラマチ",
+     "wikipedia": "ja:東京ソラマチ",
+     "note": "#3"
+    },
+    {
+     "rank": 8,
+     "name": "Meiji Shrine",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "note": "#4"
+    },
+    {
+     "rank": 9,
+     "name": "Yoyogi Park",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "note": "#4"
+    },
+    {
+     "rank": 10,
+     "name": "Tokyo Disney Resort",
+     "local_name": "東京ディズニーリゾート",
+     "wikipedia": "en:Tokyo Disney Resort",
+     "note": "#5"
+    },
+    {
+     "rank": 11,
+     "name": "Tokyo Disneyland",
+     "local_name": "東京ディズニーランド",
+     "wikipedia": "en:Tokyo Disneyland",
+     "note": "#5"
+    },
+    {
+     "rank": 12,
+     "name": "Tokyo DisneySea",
+     "local_name": "東京ディズニーシー",
+     "wikipedia": "en:Tokyo DisneySea",
+     "note": "#5"
+    },
+    {
+     "rank": 13,
+     "name": "Tsukiji Outer Market",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "note": "#6"
+    },
+    {
+     "rank": 14,
+     "name": "Harajuku and Takeshita Street",
+     "local_name": "原宿・竹下通り",
+     "wikipedia": null,
+     "note": "#7"
+    },
+    {
+     "rank": 15,
+     "name": "Imperial Palace and East Gardens",
+     "local_name": "皇居・皇居東御苑",
+     "wikipedia": null,
+     "note": "#8"
+    },
+    {
+     "rank": 16,
+     "name": "Museum of the Imperial Collections",
+     "local_name": "皇居三の丸尚蔵館",
+     "wikipedia": "en:Museum of the Imperial Collections",
+     "note": "#8"
+    },
+    {
+     "rank": 17,
+     "name": "Akihabara (Electric Town)",
+     "local_name": "秋葉原",
+     "wikipedia": "en:Akihabara",
+     "note": "#9"
+    },
+    {
+     "rank": 18,
+     "name": "Odaiba Island",
+     "local_name": "お台場",
+     "wikipedia": "en:Odaiba",
+     "note": "#10"
+    },
+    {
+     "rank": 19,
+     "name": "Legoland Discovery Center",
+     "local_name": null,
+     "wikipedia": "en:Legoland Discovery Centre",
+     "note": "#10 Odaiba"
+    },
+    {
+     "rank": 20,
+     "name": "National Museum of Emerging Science and Innovation",
+     "local_name": "日本科学未来館",
+     "wikipedia": "en:Miraikan",
+     "note": "#10 Miraikan"
+    },
+    {
+     "rank": 21,
+     "name": "Statue of Liberty replica",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "#10 Odaiba"
+    },
+    {
+     "rank": 22,
+     "name": "Tokyo Joypolis",
+     "local_name": "東京ジョイポリス",
+     "wikipedia": "en:Joypolis",
+     "note": "#10"
+    },
+    {
+     "rank": 23,
+     "name": "Aqua City",
+     "local_name": "アクアシティお台場",
+     "wikipedia": "ja:アクアシティお台場",
+     "note": "#10 mall"
+    },
+    {
+     "rank": 24,
+     "name": "Oedo Onsen Monogatari",
+     "local_name": "大江戸温泉物語",
+     "wikipedia": null,
+     "note": "#10"
+    },
+    {
+     "rank": 25,
+     "name": "Rainbow Bridge",
+     "local_name": "レインボーブリッジ",
+     "wikipedia": "en:Rainbow Bridge (Tokyo)",
+     "note": "#10"
+    }
+   ]
+  },
+  {
+   "publisher": "Trip.com Trip.Best",
+   "title": "Trip.com Trip.Best - Top 50 Best Things to Do in Tokyo (2026)",
+   "url": "https://www.trip.com/toplist/tripbest/tokyo-best-things-to-do-100000001060",
+   "list_type": "icon",
+   "fetched": "curl (honest UA); only the first 10 ranked entries are in the server-rendered HTML, rest load via JS",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo Disneyland",
+     "local_name": "东京迪士尼乐园",
+     "wikipedia": "en:Tokyo Disneyland",
+     "note": "#1"
+    },
+    {
+     "rank": 2,
+     "name": "Tokyo DisneySea",
+     "local_name": "东京迪士尼海洋",
+     "wikipedia": "en:Tokyo DisneySea",
+     "note": "#2"
+    },
+    {
+     "rank": 3,
+     "name": "SHIBUYA SKY",
+     "local_name": "渋谷スカイ",
+     "wikipedia": "en:Shibuya Scramble Square",
+     "note": "#3"
+    },
+    {
+     "rank": 4,
+     "name": "Sensō-ji",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "note": "#4"
+    },
+    {
+     "rank": 5,
+     "name": "Harry Potter Studio Tour Tokyo",
+     "local_name": "ワーナー ブラザース スタジオツアー東京",
+     "wikipedia": "en:Warner Bros. Studio Tour Tokyo – The Making of Harry Potter",
+     "note": "#5 Nerima"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Skytree",
+     "local_name": "东京晴空塔",
+     "wikipedia": "en:Tokyo Skytree",
+     "note": "#6"
+    },
+    {
+     "rank": 7,
+     "name": "Tokyo Tower",
+     "local_name": "东京塔",
+     "wikipedia": "en:Tokyo Tower",
+     "note": "#7"
+    },
+    {
+     "rank": 8,
+     "name": "TeamLab Planets TOKYO",
+     "local_name": null,
+     "wikipedia": "en:TeamLab Planets TOKYO DMM.com",
+     "note": "#8"
+    },
+    {
+     "rank": 9,
+     "name": "Tokyo National Museum",
+     "local_name": "东京国立博物馆",
+     "wikipedia": "en:Tokyo National Museum",
+     "note": "#9"
+    },
+    {
+     "rank": 10,
+     "name": "Roppongi Hills",
+     "local_name": "六本木新城",
+     "wikipedia": "en:Roppongi Hills",
+     "note": "#10"
+    }
+   ]
+  },
+  {
+   "publisher": "Atlas Obscura",
+   "title": "Atlas Obscura - Tokyo places (All Places in Tokyo + individual place pages)",
+   "url": "https://www.atlasobscura.com/things-to-do/tokyo-japan/places",
+   "list_type": "gem",
+   "fetched": "curl returned 403 (Cloudflare block), so this was not fetched. Place names come from WebSearch results (site:atlasobscura.com/places Tokyo queries; titles and URL slugs only). Order follows the search results, not Atlas Obscura's own order. Left out: places outside Tokyo (Kyoto, Osaka, Nikko, Kamakura, overseas), slugs whose location could not be confirmed, and places known to be gone (Nakagin Capsule Tower, Robot Restaurant, K-Museum, Tokyo Tower Wax Museum).",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Site of the Rokumeikan",
+     "local_name": "鹿鳴館跡",
+     "wikipedia": "en:Rokumeikan",
+     "note": "site of a Meiji-era Western-style hall"
+    },
+    {
+     "rank": 2,
+     "name": "Yayoi Archaeological Site",
+     "local_name": "弥生二丁目遺跡",
+     "wikipedia": "ja:弥生町遺跡",
+     "note": "spot that gave its name to the Yayoi period, Bunkyo"
+    },
+    {
+     "rank": 3,
+     "name": "Denkiya Hall",
+     "local_name": "デンキヤホール",
+     "wikipedia": "",
+     "note": "retro cafe in Asakusa"
+    },
+    {
+     "rank": 4,
+     "name": "Tokyo Metropolitan Medicinal Botanical Garden",
+     "local_name": "東京都薬用植物園",
+     "wikipedia": "ja:東京都薬用植物園",
+     "note": "medicinal plant garden in Kodaira"
+    },
+    {
+     "rank": 5,
+     "name": "Todoroki Valley",
+     "local_name": "等々力渓谷",
+     "wikipedia": "ja:等々力渓谷",
+     "note": "wooded ravine in Setagaya"
+    },
+    {
+     "rank": 6,
+     "name": "Shitamachi Museum",
+     "local_name": "下町風俗資料館",
+     "wikipedia": "en:Shitamachi Museum",
+     "note": "old-Tokyo life museum in Ueno"
+    },
+    {
+     "rank": 7,
+     "name": "Magokoro Tennyo (Goddess of Sincerity)",
+     "local_name": "天女像（まごころ）",
+     "wikipedia": "en:Mitsukoshi",
+     "note": "huge sculpture in Mitsukoshi Nihonbashi"
+    },
+    {
+     "rank": 8,
+     "name": "Shibamata Taishakuten's Sculpture Gallery",
+     "local_name": "柴又帝釈天 彫刻ギャラリー",
+     "wikipedia": "en:Shibamata Taishakuten",
+     "note": "carved temple hall"
+    },
+    {
+     "rank": 9,
+     "name": "Nihonbashi Kirin Statues",
+     "local_name": "日本橋 麒麟像",
+     "wikipedia": "ja:日本橋 (東京都中央区)",
+     "note": "bronze kirin on the bridge"
+    },
+    {
+     "rank": 10,
+     "name": "Kojo",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Tokyo place listed by Atlas Obscura"
+    },
+    {
+     "rank": 11,
+     "name": "Irugi Shrine",
+     "local_name": "居木神社",
+     "wikipedia": "ja:居木神社",
+     "note": "shrine in Shinagawa"
+    },
+    {
+     "rank": 12,
+     "name": "Mimeguri Shrine",
+     "local_name": "三囲神社",
+     "wikipedia": "ja:三囲神社",
+     "note": "shrine in Mukojima"
+    },
+    {
+     "rank": 13,
+     "name": "Shakaden Reiyukai Temple",
+     "local_name": "霊友会釈迦殿",
+     "wikipedia": "en:Reiyūkai",
+     "note": "futuristic temple, Azabudai"
+    },
+    {
+     "rank": 14,
+     "name": "Zenyoji Temple",
+     "local_name": "善養寺",
+     "wikipedia": "ja:善養寺 (江戸川区)",
+     "note": "temple with a huge pine, Edogawa"
+    },
+    {
+     "rank": 15,
+     "name": "Tsukiji Hongan-ji Temple",
+     "local_name": "築地本願寺",
+     "wikipedia": "en:Tsukiji Hongan-ji",
+     "note": "Indian-style temple"
+    },
+    {
+     "rank": 16,
+     "name": "Tamon-ji Tanuki Temple",
+     "local_name": "多聞寺",
+     "wikipedia": "ja:多聞寺 (墨田区)",
+     "note": "temple with tanuki legend, Sumida"
+    },
+    {
+     "rank": 17,
+     "name": "Kokoku-ji Ruriden Columbarium",
+     "local_name": "興国寺 瑠璃殿",
+     "wikipedia": "",
+     "note": "LED Buddha columbarium, Shinjuku"
+    },
+    {
+     "rank": 18,
+     "name": "Shofukuji Temple Jizodo Hall",
+     "local_name": "正福寺地蔵堂",
+     "wikipedia": "en:Shōfuku-ji (Higashimurayama)",
+     "note": "National Treasure hall, Higashimurayama"
+    },
+    {
+     "rank": 19,
+     "name": "Takao Inari Shrine",
+     "local_name": "高尾稲荷神社",
+     "wikipedia": "",
+     "note": "small shrine in Nihonbashi"
+    },
+    {
+     "rank": 20,
+     "name": "Hodo Inari Shrine",
+     "local_name": "宝藤稲荷神社",
+     "wikipedia": "",
+     "note": "Inari shrine in Tokyo"
+    },
+    {
+     "rank": 21,
+     "name": "Oiwa Inari Shrines",
+     "local_name": "於岩稲荷",
+     "wikipedia": "",
+     "note": "ghost-story shrines, Yotsuya"
+    },
+    {
+     "rank": 22,
+     "name": "Yakuo-in Temple",
+     "local_name": "高尾山薬王院",
+     "wikipedia": "ja:高尾山薬王院",
+     "note": "temple on Mount Takao"
+    },
+    {
+     "rank": 23,
+     "name": "Museum of Package Culture",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "packaging museum"
+    },
+    {
+     "rank": 24,
+     "name": "Intermediatheque",
+     "local_name": "インターメディアテク",
+     "wikipedia": "ja:東京大学総合研究博物館",
+     "note": "University of Tokyo museum in KITTE"
+    },
+    {
+     "rank": 25,
+     "name": "Japanese Sword Museum",
+     "local_name": "刀剣博物館",
+     "wikipedia": "en:Japanese Sword Museum",
+     "note": "sword museum, Ryogoku"
+    },
+    {
+     "rank": 26,
+     "name": "Minato City Local History Museum",
+     "local_name": "港区立郷土歴史館",
+     "wikipedia": "ja:港区立郷土歴史館",
+     "note": "museum in a 1938 public health building"
+    },
+    {
+     "rank": 27,
+     "name": "Ancient Egypt Museum of Tokyo",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "small Egyptology museum"
+    },
+    {
+     "rank": 28,
+     "name": "Fukagawa Edo Museum",
+     "local_name": "深川江戸資料館",
+     "wikipedia": "ja:深川江戸資料館",
+     "note": "full-size recreated Edo streets"
+    },
+    {
+     "rank": 29,
+     "name": "Tobacco & Salt Museum",
+     "local_name": "たばこと塩の博物館",
+     "wikipedia": "en:Tobacco and Salt Museum",
+     "note": "museum in Sumida"
+    },
+    {
+     "rank": 30,
+     "name": "Ancient Orient Museum",
+     "local_name": "古代オリエント博物館",
+     "wikipedia": "en:Ancient Orient Museum",
+     "note": "museum in Sunshine City, Ikebukuro"
+    },
+    {
+     "rank": 31,
+     "name": "Ad Museum Tokyo",
+     "local_name": "アドミュージアム東京",
+     "wikipedia": "en:Ad Museum Tokyo",
+     "note": "advertising museum, Shiodome"
+    },
+    {
+     "rank": 32,
+     "name": "Little Peeing Monk of Tokyo",
+     "local_name": "小便小僧（浜松町駅）",
+     "wikipedia": "",
+     "note": "costumed statue at Hamamatsucho Station"
+    },
+    {
+     "rank": 33,
+     "name": "Odaiba Statue of Liberty",
+     "local_name": "お台場 自由の女神像",
+     "wikipedia": "",
+     "note": "replica statue"
+    },
+    {
+     "rank": 34,
+     "name": "Ken Shimura Statue",
+     "local_name": "志村けん像",
+     "wikipedia": "",
+     "note": "comedian statue, Higashimurayama"
+    },
+    {
+     "rank": 35,
+     "name": "Moyai",
+     "local_name": "モヤイ像",
+     "wikipedia": "en:Moyai statue",
+     "note": "Easter Island-style statue at Shibuya"
+    },
+    {
+     "rank": 36,
+     "name": "Tora-san and His Sister",
+     "local_name": "寅さん・さくら像",
+     "wikipedia": "",
+     "note": "statues at Shibamata Station"
+    },
+    {
+     "rank": 37,
+     "name": "Ghost Buddha",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Buddha statue in Tokyo"
+    },
+    {
+     "rank": 38,
+     "name": "Tetsugakudo Park",
+     "local_name": "哲学堂公園",
+     "wikipedia": "ja:哲学堂公園",
+     "note": "philosophy-themed park, Nakano"
+    },
+    {
+     "rank": 39,
+     "name": "Roppongi Hills Garden Pond",
+     "local_name": "毛利庭園",
+     "wikipedia": "ja:毛利甲斐守邸跡",
+     "note": "garden pond at Roppongi Hills"
+    },
+    {
+     "rank": 40,
+     "name": "Garden of Unborn Children",
+     "local_name": "増上寺 西向観音",
+     "wikipedia": "en:Zōjō-ji",
+     "note": "jizo statues at Zojoji"
+    },
+    {
+     "rank": 41,
+     "name": "Stone Monuments of Hibiya Park",
+     "local_name": "日比谷公園",
+     "wikipedia": "en:Hibiya Park",
+     "note": "monuments in the park"
+    },
+    {
+     "rank": 42,
+     "name": "Hanegi Park",
+     "local_name": "羽根木公園",
+     "wikipedia": "ja:羽根木公園",
+     "note": "plum-blossom park, Setagaya"
+    },
+    {
+     "rank": 43,
+     "name": "Shirahatazuka Shiseki Park",
+     "local_name": "白旗塚史跡公園",
+     "wikipedia": "ja:白旗塚古墳",
+     "note": "ancient mound park, Adachi"
+    },
+    {
+     "rank": 44,
+     "name": "Shin-Nishiarai Octopus Slide",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "octopus playground slide, Adachi"
+    },
+    {
+     "rank": 45,
+     "name": "Gunkan Higashi Shinjuku",
+     "local_name": "軍艦マンション",
+     "wikipedia": "ja:GUNKAN東新宿ビル",
+     "note": "battleship-like apartment building"
+    },
+    {
+     "rank": 46,
+     "name": "Okuno Building Manual Elevator",
+     "local_name": "奥野ビル",
+     "wikipedia": "",
+     "note": "1932 Ginza building with a manual elevator"
+    },
+    {
+     "rank": 47,
+     "name": "Tokyo Night Light Projections",
+     "local_name": "東京都庁 プロジェクションマッピング",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "note": "projections on the Tokyo Metropolitan Government Building"
+    },
+    {
+     "rank": 48,
+     "name": "Waseda El Dorado",
+     "local_name": "早稲田 エル・ドラード",
+     "wikipedia": "",
+     "note": "Gaudi-like building"
+    },
+    {
+     "rank": 49,
+     "name": "Aoyama Technical School",
+     "local_name": "青山製図専門学校",
+     "wikipedia": "ja:青山製図専門学校",
+     "note": "Gundam-like school building"
+    },
+    {
+     "rank": 50,
+     "name": "Asakusa Twelve Stories Mural",
+     "local_name": "凌雲閣 壁画",
+     "wikipedia": "en:Ryōunkaku",
+     "note": "mural marking the lost Ryounkaku tower"
+    },
+    {
+     "rank": 51,
+     "name": "Reversible Destiny Lofts Mitaka",
+     "local_name": "三鷹天命反転住宅",
+     "wikipedia": "",
+     "note": "Arakawa+Gins housing"
+    },
+    {
+     "rank": 52,
+     "name": "Yanaka Cemetery",
+     "local_name": "谷中霊園",
+     "wikipedia": "en:Yanaka Cemetery",
+     "note": "cemetery"
+    },
+    {
+     "rank": 53,
+     "name": "Taira no Masakado's Grave",
+     "local_name": "将門塚",
+     "wikipedia": "ja:将門塚",
+     "note": "cursed grave, Otemachi"
+    },
+    {
+     "rank": 54,
+     "name": "Hanashi-zuka (Grave of Censored Stories)",
+     "local_name": "はなし塚",
+     "wikipedia": "",
+     "note": "monument at Honpo-ji, Asakusa"
+    },
+    {
+     "rank": 55,
+     "name": "Takagi Shrine",
+     "local_name": "高木神社",
+     "wikipedia": "ja:高木神社 (墨田区)",
+     "note": "shrine in Oshiage"
+    },
+    {
+     "rank": 56,
+     "name": "Senju Shrine Bomb Shelter",
+     "local_name": "千住神社",
+     "wikipedia": "ja:千住神社",
+     "note": "wartime shelter at a shrine"
+    },
+    {
+     "rank": 57,
+     "name": "Higashi-Fushimi Inari Shrine",
+     "local_name": "東伏見稲荷神社",
+     "wikipedia": "ja:東伏見稲荷神社",
+     "note": "torii tunnels, Nishitokyo"
+    },
+    {
+     "rank": 58,
+     "name": "Fox Fires of Oji",
+     "local_name": "装束稲荷神社",
+     "wikipedia": "ja:王子稲荷神社",
+     "note": "Oji fox legend site"
+    },
+    {
+     "rank": 59,
+     "name": "Mistral Bleu Train Bar",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "train-themed bar (Gastro Obscura)"
+    },
+    {
+     "rank": 60,
+     "name": "Kissa Laundry",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "cafe-laundromat"
+    },
+    {
+     "rank": 61,
+     "name": "Kagaya",
+     "local_name": "加賀屋",
+     "wikipedia": "",
+     "note": "quirky izakaya"
+    },
+    {
+     "rank": 62,
+     "name": "Cafe Paulista",
+     "local_name": "カフェーパウリスタ",
+     "wikipedia": "ja:カフェーパウリスタ",
+     "note": "historic Ginza coffee house"
+    },
+    {
+     "rank": 63,
+     "name": "Keihin Industrial Ward",
+     "local_name": "京浜工業地帯",
+     "wikipedia": "ja:京浜工業地帯",
+     "note": "Kawasaki factory district"
+    },
+    {
+     "rank": 64,
+     "name": "Asakusa Underground Street",
+     "local_name": "浅草地下街",
+     "wikipedia": "",
+     "note": "Japan's oldest underground shopping street"
+    },
+    {
+     "rank": 65,
+     "name": "Public Utility Conduits of Ginza",
+     "local_name": "銀座共同溝",
+     "wikipedia": null,
+     "note": "utility tunnels"
+    },
+    {
+     "rank": 66,
+     "name": "Kokudo Station",
+     "local_name": "国道駅",
+     "wikipedia": "en:Kokudō Station",
+     "note": "retro station under an overpass, Tsurumi, Yokohama (edge of the bounding box)"
+    },
+    {
+     "rank": 67,
+     "name": "Shinagawa Station",
+     "local_name": "品川駅",
+     "wikipedia": "en:Shinagawa Station",
+     "note": "listed by Atlas Obscura"
+    },
+    {
+     "rank": 68,
+     "name": "Hakubutsukan-Dobutsuen Station",
+     "local_name": "博物館動物園駅",
+     "wikipedia": "en:Hakubutsukan-Dōbutsuen Station",
+     "note": "abandoned station in Ueno"
+    },
+    {
+     "rank": 69,
+     "name": "Ghost Chimney Monument",
+     "local_name": "お化け煙突",
+     "wikipedia": "ja:千住火力発電所",
+     "note": "memorial to vanished chimneys, Adachi"
+    },
+    {
+     "rank": 70,
+     "name": "War-Damaged Utility Pole",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "wartime relic in Tokyo"
+    },
+    {
+     "rank": 71,
+     "name": "Jan Joosten Memorial",
+     "local_name": "ヤン・ヨーステン記念碑",
+     "wikipedia": "",
+     "note": "Yaesu"
+    },
+    {
+     "rank": 72,
+     "name": "First Flight Monument",
+     "local_name": "日本航空発始之地",
+     "wikipedia": "",
+     "note": "Yoyogi Park"
+    },
+    {
+     "rank": 73,
+     "name": "Kameido Zeniza Monument",
+     "local_name": "亀戸銭座跡",
+     "wikipedia": "",
+     "note": "site of an Edo mint"
+    },
+    {
+     "rank": 74,
+     "name": "Ikebukuro Shimento Pagoda",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "memorial pagoda in Ikebukuro"
+    },
+    {
+     "rank": 75,
+     "name": "Ikkoku Bridge Stone Marker for Lost Children",
+     "local_name": "一石橋迷子しらせ石標",
+     "wikipedia": "ja:一石橋",
+     "note": "Nihonbashi"
+    },
+    {
+     "rank": 76,
+     "name": "Alice on Wednesday",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Alice-themed shop, Harajuku"
+    },
+    {
+     "rank": 77,
+     "name": "Jimbocho Book Town",
+     "local_name": "神保町古書店街",
+     "wikipedia": "en:Kanda-Jinbōchō",
+     "note": "secondhand book district"
+    },
+    {
+     "rank": 78,
+     "name": "Kadokawa Musashino Museum",
+     "local_name": "角川武蔵野ミュージアム",
+     "wikipedia": "ja:ところざわサクラタウン",
+     "note": "Tokorozawa (inside the bounding box)"
+    },
+    {
+     "rank": 79,
+     "name": "Suzugamori Execution Grounds",
+     "local_name": "鈴ヶ森刑場跡",
+     "wikipedia": "en:Suzugamori execution grounds",
+     "note": "Shinagawa"
+    },
+    {
+     "rank": 80,
+     "name": "Lord Kira's Residence",
+     "local_name": "本所松坂町公園（吉良邸跡）",
+     "wikipedia": "ja:本所松坂町公園",
+     "note": "47 ronin site, Ryogoku"
+    },
+    {
+     "rank": 81,
+     "name": "Kozukappara Execution Grounds",
+     "local_name": "小塚原刑場跡",
+     "wikipedia": "en:Kozukappara execution grounds",
+     "note": "Minami-Senju"
+    },
+    {
+     "rank": 82,
+     "name": "Hachiko, Shibuya Station",
+     "local_name": "忠犬ハチ公像",
+     "wikipedia": "en:Hachikō",
+     "note": "statue"
+    },
+    {
+     "rank": 83,
+     "name": "Twelve Zodiacal Gods of Horikiri",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "statues in Horikiri, Katsushika"
+    },
+    {
+     "rank": 84,
+     "name": "Secret Cobblestones of Hide-and-Seek Alley",
+     "local_name": "かくれんぼ横丁",
+     "wikipedia": "",
+     "note": "Kagurazaka"
+    },
+    {
+     "rank": 85,
+     "name": "Omoide Yokocho",
+     "local_name": "思い出横丁",
+     "wikipedia": "en:Memory Lane (West Shinjuku)",
+     "note": "Shinjuku alley"
+    },
+    {
+     "rank": 86,
+     "name": "Astro Boy Mosaic",
+     "local_name": "鉄腕アトム",
+     "wikipedia": "",
+     "note": "Takadanobaba"
+    },
+    {
+     "rank": 87,
+     "name": "Hatsudai Bridge",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "bridge in Shibuya ward"
+    },
+    {
+     "rank": 88,
+     "name": "Shin-Ohashi Bridge",
+     "local_name": "新大橋",
+     "wikipedia": "ja:新大橋",
+     "note": "Sumida River bridge"
+    },
+    {
+     "rank": 89,
+     "name": "Kototoi Bridge",
+     "local_name": "言問橋",
+     "wikipedia": "ja:言問橋",
+     "note": "Sumida River bridge"
+    },
+    {
+     "rank": 90,
+     "name": "Harumi Bridge",
+     "local_name": "晴海橋梁",
+     "wikipedia": "ja:晴海橋梁",
+     "note": "disused railway bridge"
+    },
+    {
+     "rank": 91,
+     "name": "Kolner Aussicht",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Tokyo viewpoint"
+    },
+    {
+     "rank": 92,
+     "name": "Old Iwabuchi Watergate",
+     "local_name": "旧岩淵水門",
+     "wikipedia": "ja:岩淵水門",
+     "note": "red sluice gate, Kita"
+    },
+    {
+     "rank": 93,
+     "name": "Hachiman Bridge",
+     "local_name": "八幡橋",
+     "wikipedia": "ja:八幡橋",
+     "note": "Japan's oldest iron bridge, Koto"
+    },
+    {
+     "rank": 94,
+     "name": "Witch Hat Intake Tower",
+     "local_name": "村山下貯水池第一取水塔",
+     "wikipedia": "ja:村山貯水池",
+     "note": "Lake Tama"
+    },
+    {
+     "rank": 95,
+     "name": "Giant Gundam Robot",
+     "local_name": "実物大ユニコーンガンダム立像",
+     "wikipedia": "ja:ダイバーシティ東京",
+     "note": "Odaiba"
+    },
+    {
+     "rank": 96,
+     "name": "Niimi Jumbo Cook",
+     "local_name": "ニイミ洋食器店 ジャンボコック",
+     "wikipedia": "",
+     "note": "giant chef head in Kappabashi"
+    },
+    {
+     "rank": 97,
+     "name": "Meguro Parasitological Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "note": "museum"
+    },
+    {
+     "rank": 98,
+     "name": "I-Link Town Observation Deck",
+     "local_name": "アイ・リンクタウン展望施設",
+     "wikipedia": "",
+     "note": "free observation deck, Ichikawa (inside the bounding box)"
+    },
+    {
+     "rank": 99,
+     "name": "Myth of Tomorrow",
+     "local_name": "明日の神話",
+     "wikipedia": "ja:明日の神話",
+     "note": "Taro Okamoto mural, Shibuya"
+    },
+    {
+     "rank": 100,
+     "name": "Roppongi Hills Street Furniture",
+     "local_name": null,
+     "wikipedia": "en:Roppongi Hills",
+     "note": "design benches"
+    },
+    {
+     "rank": 101,
+     "name": "Azabu-Juban Smile Monuments",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "public art"
+    },
+    {
+     "rank": 102,
+     "name": "Origin of Ginza Monument",
+     "local_name": "銀座発祥の地",
+     "wikipedia": "",
+     "note": "marker"
+    },
+    {
+     "rank": 103,
+     "name": "Ariake Incineration Plant Clock Tower",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Koto"
+    }
+   ]
+  },
+  {
+   "publisher": "Time Out Tokyo",
+   "title": "Time Out Tokyo - Secret Tokyo",
+   "url": "https://www.timeout.com/tokyo/things-to-do/secret-tokyo",
+   "list_type": "gem",
+   "fetched": "curl. Listed: the 'Secret places to see', 'experiences' and 'after-dark' entries that are physical sights. Left out: restaurants, bars, shops, events, Shibuya stickers, and the World Trade Center observatory (closed in reality).",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Another Hachiko (University of Tokyo statue)",
+     "local_name": "ハチ公と上野英三郎博士像",
+     "wikipedia": "",
+     "note": "statue on the Tokyo University campus"
+    },
+    {
+     "rank": 2,
+     "name": "Intermediatheque",
+     "local_name": "インターメディアテク",
+     "wikipedia": "ja:東京大学総合研究博物館",
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Gotokuji",
+     "local_name": "豪徳寺",
+     "wikipedia": "en:Gōtoku-ji",
+     "note": "cat temple"
+    },
+    {
+     "rank": 4,
+     "name": "Sasu street art (Junkadelic mural)",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "mural in Yutenji/Nakameguro"
+    },
+    {
+     "rank": 5,
+     "name": "Kingyozaka",
+     "local_name": "金魚坂",
+     "wikipedia": "",
+     "note": "350-year-old goldfish farm and cafe, Hongo"
+    },
+    {
+     "rank": 6,
+     "name": "Kite Museum",
+     "local_name": "凧の博物館",
+     "wikipedia": "",
+     "note": "Nihonbashi"
+    },
+    {
+     "rank": 7,
+     "name": "Metropolitan Area Outer Underground Discharge Channel",
+     "local_name": "首都圏外郭放水路",
+     "wikipedia": null,
+     "note": "G-Cans, Kasukabe, Saitama (outside the bounding box)"
+    },
+    {
+     "rank": 8,
+     "name": "Meguro Parasitological Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "note": null
+    },
+    {
+     "rank": 9,
+     "name": "Nezu Museum Garden",
+     "local_name": "根津美術館 庭園",
+     "wikipedia": "en:Nezu Museum",
+     "note": null
+    },
+    {
+     "rank": 10,
+     "name": "Nippara Limestone Cave",
+     "local_name": "日原鍾乳洞",
+     "wikipedia": "ja:日原鍾乳洞",
+     "note": "Okutama"
+    },
+    {
+     "rank": 11,
+     "name": "Okutama Ootaki",
+     "local_name": "大滝",
+     "wikipedia": "",
+     "note": "waterfall on the Mt Otake trail"
+    },
+    {
+     "rank": 12,
+     "name": "Mukojima Hyakkaen",
+     "local_name": "向島百花園",
+     "wikipedia": "ja:向島百花園",
+     "note": "garden"
+    },
+    {
+     "rank": 13,
+     "name": "Roppongi Hills Rose Garden",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "rooftop garden"
+    },
+    {
+     "rank": 14,
+     "name": "Saru Island",
+     "local_name": "猿島",
+     "wikipedia": null,
+     "note": "Yokosuka (outside the bounding box)"
+    },
+    {
+     "rank": 15,
+     "name": "Tobacco & Salt Museum",
+     "local_name": "たばこと塩の博物館",
+     "wikipedia": "en:Tobacco and Salt Museum",
+     "note": null
+    },
+    {
+     "rank": 16,
+     "name": "Todoroki Valley",
+     "local_name": "等々力渓谷",
+     "wikipedia": "ja:等々力渓谷",
+     "note": null
+    },
+    {
+     "rank": 17,
+     "name": "Tokyo Camii",
+     "local_name": "東京ジャーミイ",
+     "wikipedia": "en:Tokyo Mosque",
+     "note": "mosque"
+    },
+    {
+     "rank": 18,
+     "name": "Android at Odaiba Tourist Information Centre",
+     "local_name": null,
+     "wikipedia": "ja:アクアシティお台場",
+     "note": "robot guide in Aqua City Odaiba"
+    },
+    {
+     "rank": 19,
+     "name": "Gingaza (Galaxy) Planetarium",
+     "local_name": "銀河座",
+     "wikipedia": "",
+     "note": "planetarium inside a temple, Tateishi"
+    },
+    {
+     "rank": 20,
+     "name": "Kamata Onsen",
+     "local_name": "蒲田温泉",
+     "wikipedia": "",
+     "note": "black-water bathhouse"
+    }
+   ]
+  },
+  {
+   "publisher": "Time Out Tokyo",
+   "title": "Time Out Tokyo - Tokyo's secret attractions",
+   "url": "https://www.timeout.com/tokyo/things-to-do/tokyo-secret-attractions",
+   "list_type": "gem",
+   "fetched": "curl. Left out: Nakagin Capsule Tower (demolished 2022) and Dialog in the Dark (an experience, not a place).",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Reversible Destiny Lofts Mitaka - In Memory of Helen Keller",
+     "local_name": "三鷹天命反転住宅",
+     "wikipedia": "",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Hamamatsucho Station (Manneken Pis statue)",
+     "local_name": "浜松町駅 小便小僧",
+     "wikipedia": null,
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Ueno Daibutsu (Kaneiji temple)",
+     "local_name": "上野大仏",
+     "wikipedia": "ja:上野大仏",
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "Tokyo Camii & Turkish Culture Center",
+     "local_name": "東京ジャーミイ",
+     "wikipedia": "en:Tokyo Mosque",
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Gotokuji",
+     "local_name": "豪徳寺",
+     "wikipedia": "en:Gōtoku-ji",
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Nakamise-dori (early AM or late PM)",
+     "local_name": "仲見世通り",
+     "wikipedia": "ja:仲見世通り",
+     "note": "painted shutters outside opening hours"
+    },
+    {
+     "rank": 7,
+     "name": "Izu Oshima",
+     "local_name": "伊豆大島",
+     "wikipedia": null,
+     "note": "Tokyo island (outside the bounding box)"
+    },
+    {
+     "rank": 8,
+     "name": "Another Hachiko",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "University of Tokyo statue"
+    },
+    {
+     "rank": 9,
+     "name": "Daiba Park",
+     "local_name": "台場公園",
+     "wikipedia": "ja:台場公園",
+     "note": "Edo-era cannon battery"
+    },
+    {
+     "rank": 10,
+     "name": "Fujimi-zaka (Yanaka)",
+     "local_name": "富士見坂（日暮里）",
+     "wikipedia": "",
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Time Out Tokyo",
+   "title": "Time Out Tokyo - 15 best off-the-radar gems in Tokyo",
+   "url": "https://www.timeout.com/tokyo/things-to-do/the-best-off-the-radar-gems-in-tokyo",
+   "list_type": "gem",
+   "fetched": "curl. Left out: the teamLab dining venue, the speakeasy bar, capsule-toy shops and convenience-store food hacks.",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Toyosu Senkyaku Banrai (Tokyo Toyosu Manyo Club)",
+     "local_name": "豊洲千客万来",
+     "wikipedia": "ja:豊洲 千客万来",
+     "note": "Edo-style complex with a rooftop footbath"
+    },
+    {
+     "rank": 2,
+     "name": "Hie Shrine",
+     "local_name": "日枝神社",
+     "wikipedia": "en:Hie Shrine",
+     "note": "torii staircase, Akasaka"
+    },
+    {
+     "rank": 3,
+     "name": "Kosugi-yu Harajuku",
+     "local_name": "小杉湯原宿",
+     "wikipedia": "",
+     "note": "basement sento"
+    },
+    {
+     "rank": 4,
+     "name": "Satologue",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "sauna and nature retreat near Okutama"
+    },
+    {
+     "rank": 5,
+     "name": "Samurai Ninja Museum Tokyo",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Asakusa"
+    },
+    {
+     "rank": 6,
+     "name": "Small Worlds",
+     "local_name": "スモールワールズ",
+     "wikipedia": "ja:スモールワールズ",
+     "note": "miniature museum, Ariake"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo Weekender - 5 Unusual, Surprising or Downright Weird Museums in Tokyo",
+   "url": "https://tokyoweekender.com/2021/10/5-weird-museums-in-tokyo",
+   "list_type": "gem",
+   "fetched": "curl",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Meguro Parasitology Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Tobacco and Salt Museum",
+     "local_name": "たばこと塩の博物館",
+     "wikipedia": "en:Tobacco and Salt Museum",
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Rainbow Sewer Museum",
+     "local_name": "東京都虹の下水道館",
+     "wikipedia": "ja:東京都虹の下水道館",
+     "note": "Ariake"
+    },
+    {
+     "rank": 4,
+     "name": "National Museum of Territory and Sovereignty",
+     "local_name": "領土・主権展示館",
+     "wikipedia": "en:National Museum of Territory and Sovereignty",
+     "note": "Kasumigaseki"
+    },
+    {
+     "rank": 5,
+     "name": "Kite Museum",
+     "local_name": "凧の博物館",
+     "wikipedia": "",
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo Weekender - Lesser-Known Art Museums in Tokyo",
+   "url": "https://www.tokyoweekender.com/things-to-do-in-tokyo/lesser-known-art-museums-in-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo Metropolitan Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Asakura Museum of Sculpture",
+     "local_name": "朝倉彫塑館",
+     "wikipedia": "en:Asakura Museum of Sculpture",
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Mitsubishi Ichigokan Museum of Art",
+     "local_name": "三菱一号館美術館",
+     "wikipedia": "en:Mitsubishi Ichigokan Museum, Tokyo",
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "Setagaya Art Museum",
+     "local_name": "世田谷美術館",
+     "wikipedia": "en:Setagaya Art Museum",
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Japan Folk Crafts Museum",
+     "local_name": "日本民藝館",
+     "wikipedia": "ja:日本民藝館",
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Watari-um",
+     "local_name": "ワタリウム美術館",
+     "wikipedia": "en:Watari Museum of Contemporary Art",
+     "note": null
+    },
+    {
+     "rank": 7,
+     "name": "Tokyo Photographic Art Museum",
+     "local_name": "東京都写真美術館",
+     "wikipedia": "en:Tokyo Photographic Art Museum",
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo Weekender - The Most Instagram-Worthy Spots in Tokyo (Without the Crowds)",
+   "url": "https://www.tokyoweekender.com/things-to-do-in-tokyo/the-most-instagram-worthy-spots-in-tokyo-without-the-crowds/",
+   "list_type": "gem",
+   "fetched": "curl",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Sukiyabashi Crossing",
+     "local_name": "数寄屋橋交差点",
+     "wikipedia": "ja:数寄屋橋",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Yanaka Ginza",
+     "local_name": "谷中銀座",
+     "wikipedia": "ja:谷中銀座商店街",
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Shimbashi's Izakaya Alleyways",
+     "local_name": null,
+     "wikipedia": "en:Shinbashi",
+     "note": "alleys around Shimbashi Station"
+    },
+    {
+     "rank": 4,
+     "name": "Zojoji Temple",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo Metropolitan Government Building Observation Deck",
+     "local_name": "東京都庁展望室",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Yayoi Kusama Museum",
+     "local_name": "草間彌生美術館",
+     "wikipedia": "en:Yayoi Kusama Museum",
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo Weekender - Weird Things To Do in Tokyo",
+   "url": "https://www.tokyoweekender.com/things-to-do-in-tokyo/weird-things-to-do-in-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl. Kept only the physical places; food experiences and services were left out.",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "The Unko Museum (Poop Museum)",
+     "local_name": "うんこミュージアム",
+     "wikipedia": "ja:うんこミュージアム",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Meguro Parasitological Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Cheapo - Go Beyond Tokyo's Guidebook Weirdness (weird Tokyo unique attractions)",
+   "url": "https://tokyocheapo.com/entertainment/weird-tokyo-unique-attractions/",
+   "list_type": "gem",
+   "fetched": "curl. Left out: the festival (Naki Sumo) and the virtual flight experience.",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Moyai statue (Shibuya Station)",
+     "local_name": "モヤイ像",
+     "wikipedia": "en:Moyai statue",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Chihira Junco info desk, Aqua City Odaiba",
+     "local_name": null,
+     "wikipedia": "ja:アクアシティお台場",
+     "note": "robot info clerk"
+    },
+    {
+     "rank": 3,
+     "name": "Tokyo Sewerage Museum Rainbow",
+     "local_name": "東京都虹の下水道館",
+     "wikipedia": "ja:東京都虹の下水道館",
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Cheapo - Weird Museums in Tokyo: From Wacky to Wonderful",
+   "url": "https://tokyocheapo.com/entertainment/museums-and-exhibitions/weird-museums-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl (headings only)",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Meguro Parasitological Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Unko Museum",
+     "local_name": "うんこミュージアム",
+     "wikipedia": "ja:うんこミュージアム",
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "The Criminal Materials Department at Meiji University Museum",
+     "local_name": "明治大学博物館 刑事部門",
+     "wikipedia": "en:Meiji University Museum",
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Atami Adult Museum",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Atami, Shizuoka (outside the bounding box)"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Cheapo - A Dark Tourist's Guide to Tokyo",
+   "url": "https://tokyocheapo.com/entertainment/dark-tourism-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Sengakuji",
+     "local_name": "泉岳寺",
+     "wikipedia": "en:Sengaku-ji",
+     "note": "graves of the 47 ronin and the head-washing well"
+    },
+    {
+     "rank": 2,
+     "name": "Suzugamori Execution Grounds",
+     "local_name": "鈴ヶ森刑場跡",
+     "wikipedia": "en:Suzugamori execution grounds",
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Kozukappara Execution Grounds",
+     "local_name": "小塚原刑場跡",
+     "wikipedia": "en:Kozukappara execution grounds",
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "Yoshiwara",
+     "local_name": "吉原",
+     "wikipedia": "en:Yoshiwara",
+     "note": "former pleasure district"
+    },
+    {
+     "rank": 5,
+     "name": "Otori Shrine",
+     "local_name": "鷲神社",
+     "wikipedia": "ja:鷲神社 (台東区)",
+     "note": "Asakusa, near Yoshiwara"
+    },
+    {
+     "rank": 6,
+     "name": "Meiji University Museum",
+     "local_name": "明治大学博物館",
+     "wikipedia": "en:Meiji University Museum",
+     "note": null
+    },
+    {
+     "rank": 7,
+     "name": "Hibiya Public Hall",
+     "local_name": "日比谷公会堂",
+     "wikipedia": "en:Hibiya Public Hall",
+     "note": "site of the 1960 Asanuma assassination"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo Community",
+   "title": "Tokyo Cheapo Community - Favourite off-the-beaten-path spots around Tokyo",
+   "url": "https://community.tokyocheapo.com/t/favourite-off-the-beaten-path-spots-around-tokyo/21",
+   "list_type": "gem",
+   "fetched": "curl (forum thread)",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Gokokuji Temple",
+     "local_name": "護国寺",
+     "wikipedia": "en:Gokoku-ji",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Meguro Sky Garden",
+     "local_name": "目黒天空庭園",
+     "wikipedia": "ja:目黒天空庭園",
+     "note": "park on top of a motorway interchange"
+    },
+    {
+     "rank": 3,
+     "name": "Koenji station under-bridge bars",
+     "local_name": null,
+     "wikipedia": "en:Kōenji",
+     "note": "bar strip under the tracks at Koenji"
+    },
+    {
+     "rank": 4,
+     "name": "Tennozu Isle (Bond Street murals)",
+     "local_name": "天王洲アイル",
+     "wikipedia": "en:Tennōzu Isle",
+     "note": "outdoor murals"
+    }
+   ]
+  },
+  {
+   "publisher": "Unseen Japan",
+   "title": "Unseen Japan - Tourists Love These 'Hidden' Travel Gems In Tokyo",
+   "url": "https://unseen-japan.com/hidden-travel-gems-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Nezu Shrine",
+     "local_name": "根津神社",
+     "wikipedia": "en:Nezu Shrine",
+     "note": "Bunkyo"
+    },
+    {
+     "rank": 2,
+     "name": "Mipig Cafe",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "micropig cafe (Harajuku and other branches)"
+    },
+    {
+     "rank": 3,
+     "name": "Joyful Minowa Shopping Street",
+     "local_name": "ジョイフル三ノ輪",
+     "wikipedia": "",
+     "note": "Arakawa"
+    }
+   ]
+  },
+  {
+   "publisher": "Erika's Travel Ventures",
+   "title": "Erika's Travel Ventures - 40 Hidden Gems in Tokyo to go Off-The-Beaten-Path",
+   "url": "https://erikastravelventures.com/off-the-beaten-path-places-in-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl. Left out: 'Ginza's hidden cocktail bars' (not a single place).",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shibamata",
+     "local_name": "柴又",
+     "wikipedia": "en:Shibamata",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Yanaka Ginza",
+     "local_name": "谷中銀座",
+     "wikipedia": "ja:谷中銀座商店街",
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Rikugien Gardens",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en Gardens",
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "Kichijoji",
+     "local_name": "吉祥寺",
+     "wikipedia": "en:Kichijōji",
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Todoroki Ravine Park",
+     "local_name": "等々力渓谷公園",
+     "wikipedia": "ja:等々力渓谷",
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Gotokuji Temple",
+     "local_name": "豪徳寺",
+     "wikipedia": "en:Gōtoku-ji",
+     "note": null
+    },
+    {
+     "rank": 7,
+     "name": "Kappabashi-Dori",
+     "local_name": "かっぱ橋道具街",
+     "wikipedia": "en:Kappabashi-dori",
+     "note": null
+    },
+    {
+     "rank": 8,
+     "name": "Mori Art Museum and Tokyo City View",
+     "local_name": "森美術館・東京シティビュー",
+     "wikipedia": "en:Mori Art Museum",
+     "note": null
+    },
+    {
+     "rank": 9,
+     "name": "Odaiba",
+     "local_name": "お台場",
+     "wikipedia": "en:Odaiba",
+     "note": null
+    },
+    {
+     "rank": 10,
+     "name": "Sugamo",
+     "local_name": "巣鴨",
+     "wikipedia": "en:Sugamo",
+     "note": null
+    },
+    {
+     "rank": 11,
+     "name": "Mt. Mitake",
+     "local_name": "御岳山",
+     "wikipedia": "en:Mount Mitake (Tokyo)",
+     "note": null
+    },
+    {
+     "rank": 12,
+     "name": "Kawagoe",
+     "local_name": "川越",
+     "wikipedia": null,
+     "note": "Saitama (just outside the bounding box)"
+    },
+    {
+     "rank": 13,
+     "name": "Hamarikyu Gardens",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "note": null
+    },
+    {
+     "rank": 14,
+     "name": "Nezu Shrine",
+     "local_name": "根津神社",
+     "wikipedia": "en:Nezu Shrine",
+     "note": null
+    },
+    {
+     "rank": 15,
+     "name": "Zojoji Temple",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "note": null
+    },
+    {
+     "rank": 16,
+     "name": "Jimbocho Book District",
+     "local_name": "神保町",
+     "wikipedia": "en:Kanda-Jinbōchō",
+     "note": null
+    },
+    {
+     "rank": 17,
+     "name": "Monja Street, Tsukishima",
+     "local_name": "月島もんじゃストリート",
+     "wikipedia": "en:Tsukishima",
+     "note": null
+    },
+    {
+     "rank": 18,
+     "name": "Kiyosumi-Shirakawa",
+     "local_name": "清澄白河",
+     "wikipedia": "ja:白河 (江東区)",
+     "note": null
+    },
+    {
+     "rank": 19,
+     "name": "Sangenjaya",
+     "local_name": "三軒茶屋",
+     "wikipedia": "en:Sangenjaya",
+     "note": null
+    },
+    {
+     "rank": 20,
+     "name": "Marunouchi House (7F)",
+     "local_name": "丸の内ハウス",
+     "wikipedia": "",
+     "note": "free terrace"
+    },
+    {
+     "rank": 21,
+     "name": "Hie Shrine",
+     "local_name": "日枝神社",
+     "wikipedia": "en:Hie Shrine",
+     "note": null
+    },
+    {
+     "rank": 22,
+     "name": "Edo-Tokyo Open Air Architectural Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "note": null
+    },
+    {
+     "rank": 23,
+     "name": "Inokashira Park",
+     "local_name": "井の頭恩賜公園",
+     "wikipedia": "en:Inokashira Park",
+     "note": null
+    },
+    {
+     "rank": 24,
+     "name": "Sunamachi Ginza Shopping Street",
+     "local_name": "砂町銀座商店街",
+     "wikipedia": "ja:砂町銀座商店街",
+     "note": null
+    },
+    {
+     "rank": 25,
+     "name": "Kiyosumi Garden",
+     "local_name": "清澄庭園",
+     "wikipedia": "en:Kiyosumi Garden",
+     "note": null
+    },
+    {
+     "rank": 26,
+     "name": "Futakotamagawa",
+     "local_name": "二子玉川",
+     "wikipedia": "ja:二子玉川",
+     "note": null
+    },
+    {
+     "rank": 27,
+     "name": "Tokyo Metropolitan Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "note": null
+    },
+    {
+     "rank": 28,
+     "name": "Koishikawa Botanical Garden",
+     "local_name": "小石川植物園",
+     "wikipedia": "en:Koishikawa Botanical Garden",
+     "note": null
+    },
+    {
+     "rank": 29,
+     "name": "Nakameguro Canal Walk",
+     "local_name": "目黒川",
+     "wikipedia": "en:Meguro River",
+     "note": "Meguro River promenade"
+    },
+    {
+     "rank": 30,
+     "name": "Tennozu Isle",
+     "local_name": "天王洲アイル",
+     "wikipedia": "en:Tennōzu Isle",
+     "note": null
+    },
+    {
+     "rank": 31,
+     "name": "Showa Memorial Park",
+     "local_name": "国営昭和記念公園",
+     "wikipedia": "en:Showa Memorial Park",
+     "note": null
+    },
+    {
+     "rank": 32,
+     "name": "Takagi Shrine",
+     "local_name": "高木神社",
+     "wikipedia": "ja:高木神社 (墨田区)",
+     "note": null
+    },
+    {
+     "rank": 33,
+     "name": "Nakano Broadway",
+     "local_name": "中野ブロードウェイ",
+     "wikipedia": "en:Nakano Broadway",
+     "note": null
+    },
+    {
+     "rank": 34,
+     "name": "Omiya Hachimangu Shrine",
+     "local_name": "大宮八幡宮",
+     "wikipedia": "ja:大宮八幡宮 (杉並区)",
+     "note": null
+    },
+    {
+     "rank": 35,
+     "name": "21_21 Design Sight and Hinoki-cho Park",
+     "local_name": "21_21 DESIGN SIGHT・檜町公園",
+     "wikipedia": "en:21 21 Design Sight",
+     "note": null
+    },
+    {
+     "rank": 36,
+     "name": "Tokyo Midtown Hibiya",
+     "local_name": "東京ミッドタウン日比谷",
+     "wikipedia": "en:Tokyo Midtown Hibiya",
+     "note": null
+    },
+    {
+     "rank": 37,
+     "name": "Yaechika",
+     "local_name": "八重洲地下街",
+     "wikipedia": "ja:八重洲地下街",
+     "note": "underground mall by Tokyo Station"
+    },
+    {
+     "rank": 38,
+     "name": "Seekbase Aki-Oka Manufacture",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "artisan arcade under the tracks"
+    },
+    {
+     "rank": 39,
+     "name": "2k540 Aki-Oka Artisan",
+     "local_name": null,
+     "wikipedia": "ja:2k540 AKI-OKA ARTISAN",
+     "note": "artisan arcade under the tracks"
+    }
+   ]
+  },
+  {
+   "publisher": "City Unscripted",
+   "title": "City Unscripted - Tokyo hidden gems",
+   "url": "https://www.cityunscripted.com/travel-magazine/hidden-gems-tokyo",
+   "list_type": "gem",
+   "fetched": "curl",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Yanaka",
+     "local_name": "谷中",
+     "wikipedia": "en:Yanaka, Tokyo",
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Sugamo",
+     "local_name": "巣鴨",
+     "wikipedia": "en:Sugamo",
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Nezu",
+     "local_name": "根津",
+     "wikipedia": "ja:根津",
+     "note": "shrine paths and side streets"
+    },
+    {
+     "rank": 4,
+     "name": "Jimbocho",
+     "local_name": "神保町",
+     "wikipedia": "en:Kanda-Jinbōchō",
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Shimokitazawa",
+     "local_name": "下北沢",
+     "wikipedia": "en:Shimokitazawa",
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Koenji",
+     "local_name": "高円寺",
+     "wikipedia": "en:Kōenji",
+     "note": null
+    },
+    {
+     "rank": 7,
+     "name": "Kiyosumi-Shirakawa",
+     "local_name": "清澄白河",
+     "wikipedia": "ja:白河 (江東区)",
+     "note": null
+    },
+    {
+     "rank": 8,
+     "name": "Harmonica Yokocho (Kichijoji)",
+     "local_name": "ハモニカ横丁",
+     "wikipedia": "ja:ハーモニカ横丁",
+     "note": null
+    },
+    {
+     "rank": 9,
+     "name": "Kagurazaka",
+     "local_name": "神楽坂",
+     "wikipedia": "en:Kagurazaka",
+     "note": null
+    },
+    {
+     "rank": 10,
+     "name": "Meguro Parasitological Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "note": null
+    },
+    {
+     "rank": 11,
+     "name": "Gotoku-ji Temple",
+     "local_name": "豪徳寺",
+     "wikipedia": "en:Gōtoku-ji",
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "japan-guide.com",
+   "title": "japan-guide.com - Tokyo Travel Guide, attractions list (Neighborhood and Shopping/market entries only; malls and complexes such as Tokyo Solamachi, Roppongi Hills, Tokyo Midtown, Azabudai Hills, Akasaka Sacas, Tokyo Dome City, Yebisu Garden Place and Ikspiari left out; Makuhari Messe is outside the bounding box)",
+   "url": "https://www.japan-guide.com/e/e2164.html",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, tags stripped with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tsukiji Outer Market",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "note": "market for fresh seafood and produce"
+    },
+    {
+     "rank": 2,
+     "name": "Akihabara",
+     "local_name": "秋葉原",
+     "wikipedia": "en:Akihabara",
+     "note": "electronics and otaku district"
+    },
+    {
+     "rank": 3,
+     "name": "Ginza",
+     "local_name": "銀座",
+     "wikipedia": "en:Ginza",
+     "note": "premier shopping district"
+    },
+    {
+     "rank": 4,
+     "name": "Nihonbashi",
+     "local_name": "日本橋",
+     "wikipedia": "en:Nihonbashi",
+     "note": "historic commercial district"
+    },
+    {
+     "rank": 5,
+     "name": "Tsukishima",
+     "local_name": "月島",
+     "wikipedia": "en:Tsukishima",
+     "note": "island district known for monjayaki street"
+    },
+    {
+     "rank": 6,
+     "name": "Yurakucho",
+     "local_name": "有楽町",
+     "wikipedia": "en:Yūrakuchō",
+     "note": "atmospheric dining area under the tracks next to Ginza"
+    },
+    {
+     "rank": 7,
+     "name": "Marunouchi and Tokyo Station",
+     "local_name": "丸の内",
+     "wikipedia": "en:Marunouchi",
+     "note": "business district in front of Tokyo Station"
+    },
+    {
+     "rank": 8,
+     "name": "Kanda",
+     "local_name": "神田",
+     "wikipedia": "en:Kanda, Tokyo",
+     "note": "central district with minor sights"
+    },
+    {
+     "rank": 9,
+     "name": "Asakusa",
+     "local_name": "浅草",
+     "wikipedia": "en:Asakusa",
+     "note": "old Tokyo atmosphere district"
+    },
+    {
+     "rank": 10,
+     "name": "Yanaka",
+     "local_name": "谷中",
+     "wikipedia": "en:Yanaka, Tokyo",
+     "note": "old Tokyo atmosphere district"
+    },
+    {
+     "rank": 11,
+     "name": "Ameyoko",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "note": "market street in Ueno"
+    },
+    {
+     "rank": 12,
+     "name": "Ikebukuro",
+     "local_name": "池袋",
+     "wikipedia": "en:Ikebukuro",
+     "note": "commercial district around busy station"
+    },
+    {
+     "rank": 13,
+     "name": "Kappabashi Street",
+     "local_name": "かっぱ橋道具街",
+     "wikipedia": "en:Kappabashi-dori",
+     "note": "kitchenware street for restaurant owners"
+    },
+    {
+     "rank": 14,
+     "name": "Ryogoku",
+     "local_name": "両国",
+     "wikipedia": "en:Ryōgoku",
+     "note": "sumo district"
+    },
+    {
+     "rank": 15,
+     "name": "Sugamo",
+     "local_name": "巣鴨",
+     "wikipedia": "en:Sugamo",
+     "note": "shopping district for the elderly (Jizo-dori)"
+    },
+    {
+     "rank": 16,
+     "name": "Shibuya",
+     "local_name": "渋谷",
+     "wikipedia": "en:Shibuya",
+     "note": "youth district"
+    },
+    {
+     "rank": 17,
+     "name": "Shinjuku",
+     "local_name": "新宿",
+     "wikipedia": "en:Shinjuku",
+     "note": "district around Japan's busiest station"
+    },
+    {
+     "rank": 18,
+     "name": "Harajuku",
+     "local_name": "原宿",
+     "wikipedia": "en:Harajuku",
+     "note": "teen fashion district"
+    },
+    {
+     "rank": 19,
+     "name": "Nakano Broadway",
+     "local_name": "中野ブロードウェイ",
+     "wikipedia": "en:Nakano Broadway",
+     "note": "shopping arcade building with anime and collectors' shops"
+    },
+    {
+     "rank": 20,
+     "name": "Kagurazaka",
+     "local_name": "神楽坂",
+     "wikipedia": "en:Kagurazaka",
+     "note": "district along a sloping street"
+    },
+    {
+     "rank": 21,
+     "name": "Daikanyama",
+     "local_name": "代官山",
+     "wikipedia": "en:Daikanyamachō, Shibuya",
+     "note": "hip neighborhood near Shibuya"
+    },
+    {
+     "rank": 22,
+     "name": "Odaiba",
+     "local_name": "お台場",
+     "wikipedia": "en:Odaiba",
+     "note": "man-made island district"
+    },
+    {
+     "rank": 23,
+     "name": "Toyosu Market",
+     "local_name": "豊洲市場",
+     "wikipedia": "en:Toyosu Market",
+     "note": "wholesale fish market that replaced Tsukiji"
+    },
+    {
+     "rank": 24,
+     "name": "Roppongi",
+     "local_name": "六本木",
+     "wikipedia": "en:Roppongi",
+     "note": "nightlife and art district"
+    },
+    {
+     "rank": 25,
+     "name": "Shiodome",
+     "local_name": "汐留",
+     "wikipedia": "en:Shiodome",
+     "note": "redeveloped commercial district"
+    },
+    {
+     "rank": 26,
+     "name": "Shinagawa",
+     "local_name": "品川",
+     "wikipedia": "en:Shinagawa",
+     "note": "transport hub district"
+    },
+    {
+     "rank": 27,
+     "name": "Toyosu",
+     "local_name": "豊洲",
+     "wikipedia": "en:Toyosu",
+     "note": "man-made island district"
+    },
+    {
+     "rank": 28,
+     "name": "Shibamata",
+     "local_name": "柴又",
+     "wikipedia": "en:Shibamata",
+     "note": "old-fashioned neighborhood around Taishakuten temple"
+    },
+    {
+     "rank": 29,
+     "name": "Kichijoji",
+     "local_name": "吉祥寺",
+     "wikipedia": "en:Kichijōji",
+     "note": "trendy neighborhood in west Tokyo"
+    }
+   ]
+  },
+  {
+   "publisher": "Time Out Tokyo",
+   "title": "Time Out Tokyo - The coolest neighbourhoods in Tokyo",
+   "url": "https://www.timeout.com/tokyo/things-to-do/coolest-neighbourhoods-in-tokyo",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Kagurazaka",
+     "local_name": "神楽坂",
+     "wikipedia": "en:Kagurazaka",
+     "note": "hillside former geisha district"
+    },
+    {
+     "rank": 2,
+     "name": "Shimokitazawa",
+     "local_name": "下北沢",
+     "wikipedia": "en:Shimokitazawa",
+     "note": "vintage and indie neighbourhood"
+    },
+    {
+     "rank": 3,
+     "name": "Tomigaya",
+     "local_name": "富ヶ谷",
+     "wikipedia": "en:Tomigaya",
+     "note": "cafe neighbourhood near Yoyogi Park"
+    },
+    {
+     "rank": 4,
+     "name": "Kichijoji",
+     "local_name": "吉祥寺",
+     "wikipedia": "en:Kichijōji",
+     "note": "west Tokyo district"
+    },
+    {
+     "rank": 5,
+     "name": "Kabutocho",
+     "local_name": "兜町",
+     "wikipedia": "en:Kabutochō",
+     "note": "former financial district turned bar and bistro hub"
+    },
+    {
+     "rank": 6,
+     "name": "Daikanyama",
+     "local_name": "代官山",
+     "wikipedia": "en:Daikanyamachō, Shibuya",
+     "note": "upmarket boutique neighbourhood"
+    }
+   ]
+  },
+  {
+   "publisher": "Time Out Tokyo",
+   "title": "Time Out Tokyo - Best streets to explore in Tokyo",
+   "url": "https://www.timeout.com/tokyo/things-to-do/best-streets-to-explore-in-tokyo",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Yanaka Ginza, Yanaka",
+     "local_name": "谷中銀座",
+     "wikipedia": "ja:谷中銀座商店街",
+     "note": "shotengai shopping street"
+    },
+    {
+     "rank": 2,
+     "name": "Chazawa-dori, Sangenjaya",
+     "local_name": "茶沢通り",
+     "wikipedia": "",
+     "note": "street of cafes and shops"
+    },
+    {
+     "rank": 3,
+     "name": "Cat Street, Shibuya",
+     "local_name": "キャットストリート",
+     "wikipedia": "ja:キャットストリート",
+     "note": "boutique street between Harajuku and Shibuya"
+    },
+    {
+     "rank": 4,
+     "name": "Omoide Yokocho, Shinjuku",
+     "local_name": "思い出横丁",
+     "wikipedia": "en:Memory Lane (West Shinjuku)",
+     "note": "yakitori alley"
+    },
+    {
+     "rank": 5,
+     "name": "Meguro Ginza Shotengai, Nakameguro",
+     "local_name": "目黒銀座商店街",
+     "wikipedia": "",
+     "note": "shopping street"
+    },
+    {
+     "rank": 6,
+     "name": "Kokusai-dori, Kuramae",
+     "local_name": "国際通り",
+     "wikipedia": "",
+     "note": "street in the Kuramae craft district"
+    },
+    {
+     "rank": 7,
+     "name": "Togoshi Ginza Shotengai, Shinagawa",
+     "local_name": "戸越銀座商店街",
+     "wikipedia": "ja:戸越銀座",
+     "note": "long shotengai"
+    }
+   ]
+  },
+  {
+   "publisher": "Time Out Tokyo",
+   "title": "Time Out Tokyo - Six of the best old-school shopping streets in Tokyo",
+   "url": "https://www.timeout.com/tokyo/shopping/six-of-the-best-old-school-shopping-streets-in-tokyo",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shiba Shotenkai",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "shopping street in Shiba, Minato"
+    },
+    {
+     "rank": 2,
+     "name": "Tenjin-dori Shotengai",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "shopping street"
+    },
+    {
+     "rank": 3,
+     "name": "Asakusa Chika Shotengai",
+     "local_name": "浅草地下商店街",
+     "wikipedia": "",
+     "note": "Japan's oldest underground shopping arcade"
+    },
+    {
+     "rank": 4,
+     "name": "Jujo Ginza Shotengai",
+     "local_name": "十条銀座商店街",
+     "wikipedia": "ja:十条銀座",
+     "note": "shopping street in Kita ward"
+    },
+    {
+     "rank": 5,
+     "name": "Togoshi Ginza",
+     "local_name": "戸越銀座",
+     "wikipedia": "ja:戸越銀座",
+     "note": "long shotengai"
+    },
+    {
+     "rank": 6,
+     "name": "Musashi Koyama Palm",
+     "local_name": "武蔵小山パルム",
+     "wikipedia": "ja:武蔵小山",
+     "note": "covered shopping arcade"
+    }
+   ]
+  },
+  {
+   "publisher": "Time Out Tokyo",
+   "title": "Time Out Tokyo - Tokyo's top yokocho (alleyway guide)",
+   "url": "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Nonbei Yokocho",
+     "local_name": "のんべい横丁",
+     "wikipedia": "",
+     "note": "Shibuya drinking alley"
+    },
+    {
+     "rank": 2,
+     "name": "Ebisu Yokocho",
+     "local_name": "恵比寿横丁",
+     "wikipedia": "",
+     "note": "covered food alley"
+    },
+    {
+     "rank": 3,
+     "name": "Golden Gai",
+     "local_name": "ゴールデン街",
+     "wikipedia": "en:Shinjuku Golden Gai",
+     "note": "Shinjuku tiny-bar district"
+    },
+    {
+     "rank": 4,
+     "name": "Omoide Yokocho",
+     "local_name": "思い出横丁",
+     "wikipedia": "en:Memory Lane (West Shinjuku)",
+     "note": "Shinjuku yakitori alley"
+    },
+    {
+     "rank": 5,
+     "name": "Harmonica Yokocho",
+     "local_name": "ハモニカ横丁",
+     "wikipedia": "ja:ハーモニカ横丁",
+     "note": "Kichijoji market alleys"
+    },
+    {
+     "rank": 6,
+     "name": "Sankaku Chitai",
+     "local_name": "三角地帯",
+     "wikipedia": "",
+     "note": "Sangenjaya bar triangle"
+    },
+    {
+     "rank": 7,
+     "name": "Daiichi Ichiba, Gado-shita",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "under-track market and bars"
+    },
+    {
+     "rank": 8,
+     "name": "Ameyoko",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "note": "Ueno market street"
+    },
+    {
+     "rank": 9,
+     "name": "Hoppy-Dori",
+     "local_name": "ホッピー通り",
+     "wikipedia": "",
+     "note": "Asakusa izakaya street"
+    },
+    {
+     "rank": 10,
+     "name": "Shinbashi Yurakucho Gado-shita",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "bars under the railway arches"
+    }
+   ]
+  },
+  {
+   "publisher": "Lonely Planet",
+   "title": "Lonely Planet - 12 Best Neighborhoods in Tokyo to Visit (sections plus the neighborhoods, streets and districts each section names)",
+   "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-tokyo",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, tags stripped with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Marunouchi",
+     "local_name": "丸の内",
+     "wikipedia": "en:Marunouchi",
+     "note": "section 1 business district"
+    },
+    {
+     "rank": 2,
+     "name": "Naka-dori",
+     "local_name": "仲通り",
+     "wikipedia": "ja:丸の内仲通り",
+     "note": "tree-lined Marunouchi street"
+    },
+    {
+     "rank": 3,
+     "name": "Nihombashi",
+     "local_name": "日本橋",
+     "wikipedia": "en:Nihonbashi",
+     "note": "section 1 historic district"
+    },
+    {
+     "rank": 4,
+     "name": "Ginza",
+     "local_name": "銀座",
+     "wikipedia": "en:Ginza",
+     "note": "section 2 luxury shopping"
+    },
+    {
+     "rank": 5,
+     "name": "Tsukiji (former Outer Market)",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "note": "section 2 food market area"
+    },
+    {
+     "rank": 6,
+     "name": "Roppongi",
+     "local_name": "六本木",
+     "wikipedia": "en:Roppongi",
+     "note": "section 3 nightlife"
+    },
+    {
+     "rank": 7,
+     "name": "Akasaka",
+     "local_name": "赤坂",
+     "wikipedia": "en:Akasaka, Tokyo",
+     "note": "section 3"
+    },
+    {
+     "rank": 8,
+     "name": "Ebisu",
+     "local_name": "恵比寿",
+     "wikipedia": "en:Ebisu, Shibuya",
+     "note": "section 4"
+    },
+    {
+     "rank": 9,
+     "name": "Meguro",
+     "local_name": "目黒",
+     "wikipedia": "en:Meguro",
+     "note": "section 4"
+    },
+    {
+     "rank": 10,
+     "name": "Daikanyama",
+     "local_name": "代官山",
+     "wikipedia": "en:Daikanyamachō, Shibuya",
+     "note": "section 4 boutiques"
+    },
+    {
+     "rank": 11,
+     "name": "Naka-Meguro",
+     "local_name": "中目黒",
+     "wikipedia": "en:Nakameguro",
+     "note": "section 4 boutiques"
+    },
+    {
+     "rank": 12,
+     "name": "Meguro-gawa",
+     "local_name": "目黒川",
+     "wikipedia": "en:Meguro River",
+     "note": "section 4 cherry-lined canal walk"
+    },
+    {
+     "rank": 13,
+     "name": "Shibuya",
+     "local_name": "渋谷",
+     "wikipedia": "en:Shibuya",
+     "note": "section 5"
+    },
+    {
+     "rank": 14,
+     "name": "Shibuya Center-gai",
+     "local_name": "センター街",
+     "wikipedia": "en:Center Gai",
+     "note": "section 5 street"
+    },
+    {
+     "rank": 15,
+     "name": "Harajuku",
+     "local_name": "原宿",
+     "wikipedia": "en:Harajuku",
+     "note": "section 6"
+    },
+    {
+     "rank": 16,
+     "name": "Aoyama",
+     "local_name": "青山",
+     "wikipedia": "en:Aoyama, Tokyo",
+     "note": "section 6"
+    },
+    {
+     "rank": 17,
+     "name": "Omote-sando",
+     "local_name": "表参道",
+     "wikipedia": "en:Omotesandō",
+     "note": "section 6 boulevard"
+    },
+    {
+     "rank": 18,
+     "name": "Takeshita-dori",
+     "local_name": "竹下通り",
+     "wikipedia": "ja:竹下通り",
+     "note": "section 6 teen shopping strip"
+    },
+    {
+     "rank": 19,
+     "name": "Nakano",
+     "local_name": "中野",
+     "wikipedia": "en:Nakano, Tokyo",
+     "note": "section 7 West Tokyo"
+    },
+    {
+     "rank": 20,
+     "name": "Koenji",
+     "local_name": "高円寺",
+     "wikipedia": "en:Kōenji",
+     "note": "section 7 West Tokyo"
+    },
+    {
+     "rank": 21,
+     "name": "Asagaya",
+     "local_name": "阿佐ヶ谷",
+     "wikipedia": "en:Asagaya",
+     "note": "section 7 West Tokyo"
+    },
+    {
+     "rank": 22,
+     "name": "Nishi-Ogikubo",
+     "local_name": "西荻窪",
+     "wikipedia": "en:Nishi-Ogikubo",
+     "note": "section 7 West Tokyo"
+    },
+    {
+     "rank": 23,
+     "name": "Shinjuku",
+     "local_name": "新宿",
+     "wikipedia": "en:Shinjuku",
+     "note": "section 8"
+    },
+    {
+     "rank": 24,
+     "name": "Nishi-Shinjuku",
+     "local_name": "西新宿",
+     "wikipedia": "en:Nishi-Shinjuku",
+     "note": "section 8 skyscraper district"
+    },
+    {
+     "rank": 25,
+     "name": "Shinjuku-nichome",
+     "local_name": "新宿二丁目",
+     "wikipedia": "en:Shinjuku Ni-chōme",
+     "note": "section 8 LGBTQ+ enclave"
+    },
+    {
+     "rank": 26,
+     "name": "Shinjuku-sanchome",
+     "local_name": "新宿三丁目",
+     "wikipedia": "",
+     "note": "section 8 izakaya area"
+    },
+    {
+     "rank": 27,
+     "name": "Golden Gai",
+     "local_name": "ゴールデン街",
+     "wikipedia": "en:Shinjuku Golden Gai",
+     "note": "section 8 tiny bars"
+    },
+    {
+     "rank": 28,
+     "name": "Kagurazaka",
+     "local_name": "神楽坂",
+     "wikipedia": "en:Kagurazaka",
+     "note": "section 9 old geisha district"
+    },
+    {
+     "rank": 29,
+     "name": "Korakuen",
+     "local_name": "後楽園",
+     "wikipedia": "ja:後楽",
+     "note": "section 9"
+    },
+    {
+     "rank": 30,
+     "name": "Jimbocho",
+     "local_name": "神保町",
+     "wikipedia": "en:Kanda-Jinbōchō",
+     "note": "section 9 bookstore district"
+    },
+    {
+     "rank": 31,
+     "name": "Kanda",
+     "local_name": "神田",
+     "wikipedia": "en:Kanda, Tokyo",
+     "note": "section 9"
+    },
+    {
+     "rank": 32,
+     "name": "Akihabara",
+     "local_name": "秋葉原",
+     "wikipedia": "en:Akihabara",
+     "note": "section 9"
+    },
+    {
+     "rank": 33,
+     "name": "Ueno",
+     "local_name": "上野",
+     "wikipedia": "en:Ueno",
+     "note": "section 10"
+    },
+    {
+     "rank": 34,
+     "name": "Yanesen (Yanaka, Nezu, Sendagi)",
+     "local_name": "谷根千",
+     "wikipedia": "en:Yanaka, Tokyo",
+     "note": "section 10 old-town area"
+    },
+    {
+     "rank": 35,
+     "name": "Komagome",
+     "local_name": "駒込",
+     "wikipedia": "",
+     "note": "section 10"
+    },
+    {
+     "rank": 36,
+     "name": "Asakusa",
+     "local_name": "浅草",
+     "wikipedia": "en:Asakusa",
+     "note": "section 11"
+    },
+    {
+     "rank": 37,
+     "name": "Ryogoku",
+     "local_name": "両国",
+     "wikipedia": "en:Ryōgoku",
+     "note": "section 11 sumo district"
+    },
+    {
+     "rank": 38,
+     "name": "Odaiba",
+     "local_name": "お台場",
+     "wikipedia": "en:Odaiba",
+     "note": "section 12"
+    },
+    {
+     "rank": 39,
+     "name": "Toyosu Market",
+     "local_name": "豊洲市場",
+     "wikipedia": "en:Toyosu Market",
+     "note": "section 12 wholesale market"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Cheapo - Time Travel Tokyo: The City's Best Old-World Districts (Kawagoe and Noge/Yokohama omitted as outside the bounding box)",
+   "url": "https://tokyocheapo.com/entertainment/sightseeing/shitamachi-old-tokyo-neighborhoods/",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Yanaka",
+     "local_name": "谷中",
+     "wikipedia": "en:Yanaka, Tokyo",
+     "note": "shitamachi district"
+    },
+    {
+     "rank": 2,
+     "name": "Yanaka Ginza",
+     "local_name": "谷中銀座",
+     "wikipedia": "ja:谷中銀座商店街",
+     "note": "shopping street mentioned in Yanaka section"
+    },
+    {
+     "rank": 3,
+     "name": "Shibamata",
+     "local_name": "柴又",
+     "wikipedia": "en:Shibamata",
+     "note": "old-town temple district"
+    },
+    {
+     "rank": 4,
+     "name": "Kagurazaka",
+     "local_name": "神楽坂",
+     "wikipedia": "en:Kagurazaka",
+     "note": "old geisha district"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Cheapo - Tokyo yokocho: a selection of yokocho in Tokyo",
+   "url": "https://tokyocheapo.com/food-and-drink/tokyo-yokocho",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Nonbei Yokocho in Shibuya",
+     "local_name": "のんべい横丁",
+     "wikipedia": "",
+     "note": "drinking alley"
+    },
+    {
+     "rank": 2,
+     "name": "Niku Yokocho in Shibuya",
+     "local_name": "肉横丁",
+     "wikipedia": "",
+     "note": "indoor meat-themed yokocho"
+    },
+    {
+     "rank": 3,
+     "name": "Omoide Yokocho in Shinjuku",
+     "local_name": "思い出横丁",
+     "wikipedia": "en:Memory Lane (West Shinjuku)",
+     "note": "yakitori alley"
+    },
+    {
+     "rank": 4,
+     "name": "Sanchoku Inshokugai in Yurakucho",
+     "local_name": "有楽町産直飲食街",
+     "wikipedia": "",
+     "note": "regional food alley"
+    },
+    {
+     "rank": 5,
+     "name": "Ebisu Yokocho",
+     "local_name": "恵比寿横丁",
+     "wikipedia": "",
+     "note": "covered food alley"
+    },
+    {
+     "rank": 6,
+     "name": "Willow Alley in Nishi-Ogikubo",
+     "local_name": "柳小路",
+     "wikipedia": "",
+     "note": "small alley of bars"
+    },
+    {
+     "rank": 7,
+     "name": "Sankaku chitai in Sangenjaya",
+     "local_name": "三角地帯",
+     "wikipedia": "",
+     "note": "bar triangle"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Cheapo - Cultural neighborhoods in Tokyo (Yokohama Chinatown omitted as outside the bounding box)",
+   "url": "https://tokyocheapo.com/entertainment/tokyo-cultural-neighborhoods/",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shin-Okubo",
+     "local_name": "新大久保",
+     "wikipedia": "en:Ōkubo, Tokyo",
+     "note": "Koreatown"
+    },
+    {
+     "rank": 2,
+     "name": "Nishi-Kasai",
+     "local_name": "西葛西",
+     "wikipedia": "ja:西葛西",
+     "note": "Little India"
+    },
+    {
+     "rank": 3,
+     "name": "Jiyugaoka",
+     "local_name": "自由が丘",
+     "wikipedia": "en:Jiyūgaoka",
+     "note": "European-style neighbourhood"
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO (Tokyo Convention & Visitors Bureau)",
+   "title": "GO TOKYO (Tokyo Convention & Visitors Bureau) - Visit Tokyo's bustling shotengai",
+   "url": "https://www.gotokyo.org/en/story/guide/neighborhood-shopping-streets/index.html",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Ueno Ameyoko Shotengai",
+     "local_name": "アメ横商店街",
+     "wikipedia": "en:Ameya-Yokochō",
+     "note": "market street"
+    },
+    {
+     "rank": 2,
+     "name": "Togoshi-Ginza Shotengai",
+     "local_name": "戸越銀座商店街",
+     "wikipedia": "ja:戸越銀座",
+     "note": "Tokyo's longest shotengai"
+    },
+    {
+     "rank": 3,
+     "name": "Sunamachi-Ginza Shotengai",
+     "local_name": "砂町銀座商店街",
+     "wikipedia": "ja:砂町銀座商店街",
+     "note": "shitamachi shopping street"
+    },
+    {
+     "rank": 4,
+     "name": "Sugamo Jizo-dori Shotengai",
+     "local_name": "巣鴨地蔵通り商店街",
+     "wikipedia": "en:Sugamo",
+     "note": "shopping street by temple"
+    },
+    {
+     "rank": 5,
+     "name": "Azabu-Juban Shotengai",
+     "local_name": "麻布十番商店街",
+     "wikipedia": "en:Azabu-Jūban",
+     "note": "gourmet shopping street"
+    },
+    {
+     "rank": 6,
+     "name": "Yanaka-Ginza Shotengai",
+     "local_name": "谷中銀座商店街",
+     "wikipedia": "ja:谷中銀座商店街",
+     "note": "shopping street"
+    },
+    {
+     "rank": 7,
+     "name": "Jujo-Ginza Shotengai",
+     "local_name": "十条銀座商店街",
+     "wikipedia": "ja:十条銀座",
+     "note": "shopping street"
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO",
+   "title": "GO TOKYO - Drink and dine like a local: a guide to exploring yokocho alleyways",
+   "url": "https://www.gotokyo.org/en/story/guide/drink-and-dine-like-a-local-a-guide-to-exploring-yokocho-alleyways/index.html",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, tags stripped with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Omoide Yokocho",
+     "local_name": "思い出横丁",
+     "wikipedia": "en:Memory Lane (West Shinjuku)",
+     "note": "Shinjuku"
+    },
+    {
+     "rank": 2,
+     "name": "Golden Gai",
+     "local_name": "ゴールデン街",
+     "wikipedia": "en:Shinjuku Golden Gai",
+     "note": "Shinjuku Kabukicho"
+    },
+    {
+     "rank": 3,
+     "name": "Shibuya Nonbei Yokocho",
+     "local_name": "のんべい横丁",
+     "wikipedia": "",
+     "note": "Shibuya"
+    },
+    {
+     "rank": 4,
+     "name": "Ebisu Yokocho",
+     "local_name": "恵比寿横丁",
+     "wikipedia": "",
+     "note": "Ebisu"
+    },
+    {
+     "rank": 5,
+     "name": "Ameyoko",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "note": "Ueno market street"
+    },
+    {
+     "rank": 6,
+     "name": "Harmonica Yokocho",
+     "local_name": "ハモニカ横丁",
+     "wikipedia": "ja:ハーモニカ横丁",
+     "note": "Kichijoji"
+    },
+    {
+     "rank": 7,
+     "name": "Shimbashi",
+     "local_name": "新橋",
+     "wikipedia": "en:Shinbashi",
+     "note": "office workers' drinking district"
+    },
+    {
+     "rank": 8,
+     "name": "Yurakucho Sanchoku Yokocho",
+     "local_name": "有楽町産直横丁",
+     "wikipedia": "",
+     "note": "Farm to Table Dining Alley"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo Weekender - 12 best yokocho alleys in Tokyo",
+   "url": "https://www.tokyoweekender.com/japan-life/things-to-do-in-tokyo/12-best-tokyo-yokocho-alleys-in-tokyo/",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Golden Gai",
+     "local_name": "ゴールデン街",
+     "wikipedia": "en:Shinjuku Golden Gai",
+     "note": "Shinjuku"
+    },
+    {
+     "rank": 2,
+     "name": "Omoide Yokocho",
+     "local_name": "思い出横丁",
+     "wikipedia": "en:Memory Lane (West Shinjuku)",
+     "note": "Shinjuku"
+    },
+    {
+     "rank": 3,
+     "name": "Omoide Nuke Road",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Shinjuku alley next to Omoide Yokocho"
+    },
+    {
+     "rank": 4,
+     "name": "Star Road, Asagaya",
+     "local_name": "スターロード",
+     "wikipedia": "",
+     "note": "Asagaya alley"
+    },
+    {
+     "rank": 5,
+     "name": "Ichou Koji, Asagaya",
+     "local_name": "いちょう小路",
+     "wikipedia": "",
+     "note": "Asagaya alley"
+    },
+    {
+     "rank": 6,
+     "name": "Sankaku Chitai, Sangenjaya",
+     "local_name": "三角地帯",
+     "wikipedia": "",
+     "note": "bar triangle"
+    },
+    {
+     "rank": 7,
+     "name": "Suzuran Road, Sangenjaya",
+     "local_name": "すずらん通り",
+     "wikipedia": "",
+     "note": "Sangenjaya alley"
+    },
+    {
+     "rank": 8,
+     "name": "Harmonica Yokocho, Kichijoji",
+     "local_name": "ハモニカ横丁",
+     "wikipedia": "ja:ハーモニカ横丁",
+     "note": "market alleys"
+    },
+    {
+     "rank": 9,
+     "name": "Mikuni Koji, Ikebukuro",
+     "local_name": "美久仁小路",
+     "wikipedia": "",
+     "note": "Ikebukuro alley"
+    },
+    {
+     "rank": 10,
+     "name": "Sakae Machi Road, Ikebukuro",
+     "local_name": "栄町通り",
+     "wikipedia": "",
+     "note": "Ikebukuro alley"
+    },
+    {
+     "rank": 11,
+     "name": "Kakurenbo Yokocho, Kagurazaka",
+     "local_name": "かくれんぼ横丁",
+     "wikipedia": "",
+     "note": "stone-paved alley"
+    },
+    {
+     "rank": 12,
+     "name": "Michikura Yokocho, Kagurazaka",
+     "local_name": null,
+     "wikipedia": null,
+     "note": "Kagurazaka alley"
+    },
+    {
+     "rank": 13,
+     "name": "High Colour Yokocho, Shibamata",
+     "local_name": "ハイカラ横丁",
+     "wikipedia": "",
+     "note": "retro alley (bonus)"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo Weekender - Top 5 shotengai shopping streets in Tokyo",
+   "url": "https://www.tokyoweekender.com/japan-life/top-5-shotengai-shopping-streets-tokyo/",
+   "list_type": "area",
+   "fetched": "curl with honest User-Agent, headings parsed with python3 -I",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Yanaka Ginza",
+     "local_name": "谷中銀座",
+     "wikipedia": "ja:谷中銀座商店街",
+     "note": "shotengai"
+    },
+    {
+     "rank": 2,
+     "name": "Ameya Yokocho",
+     "local_name": "アメヤ横丁",
+     "wikipedia": "en:Ameya-Yokochō",
+     "note": "Ueno market street"
+    },
+    {
+     "rank": 3,
+     "name": "Sugamo Jizo-dori",
+     "local_name": "巣鴨地蔵通り",
+     "wikipedia": "en:Sugamo",
+     "note": "shotengai"
+    },
+    {
+     "rank": 4,
+     "name": "Asagaya Pearl Center",
+     "local_name": "阿佐谷パールセンター",
+     "wikipedia": "ja:阿佐谷パールセンター",
+     "note": "covered shotengai"
+    },
+    {
+     "rank": 5,
+     "name": "Nakano Sun Mall",
+     "local_name": "中野サンモール",
+     "wikipedia": "ja:中野サンモール商店街",
+     "note": "covered shotengai"
+    },
+    {
+     "rank": 6,
+     "name": "Tateishi Shotengai",
+     "local_name": "立石商店街",
+     "wikipedia": "ja:立石 (葛飾区)",
+     "note": "shotengai in Katsushika"
+    },
+    {
+     "rank": 7,
+     "name": "Nakamise",
+     "local_name": "仲見世",
+     "wikipedia": "ja:立石 (葛飾区)",
+     "note": "listed with Tateishi; likely Tateishi Nakamise arcade"
+    }
+   ]
+  }
+ ]
+}
