@@ -1,0 +1,26 @@
+import { expect, test } from "@playwright/test";
+
+test("after one visit, the app opens offline with its places, pins and map", async ({ page, context }) => {
+  await page.goto("/#/tokyo");
+  await expect
+    .poll(
+      () =>
+        page.evaluate(async () => {
+          if (!navigator.serviceWorker.controller) return false;
+          const keys = await caches.keys();
+          const data = keys.find((k) => k.startsWith("data-"));
+          return !!data && (await (await caches.open(data)).keys()).map((r) => new URL(r.url).pathname).filter((p) => p.startsWith("/data/tokyo.")).length === 2;
+        }),
+      { message: "the worker keeps Tokyo's pins and details", timeout: 45_000 },
+    )
+    .toBe(true);
+
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.getByRole("heading", { name: /places? in view/ })).toBeVisible({ timeout: 20_000 });
+  await expect
+    .poll(() => page.evaluate(() => window.__wander.map?.queryRenderedFeatures({ layers: ["place-pins-must"] }).length ?? 0), { message: "pins draw offline", timeout: 30_000 })
+    .toBeGreaterThan(0);
+  await expect(page.getByRole("status").filter({ hasText: "Offline" }), "says it is offline").toBeVisible();
+  await expect(page.getByText(/couldn't load|aren't loading/), "no map error once the first view is kept").toBeHidden();
+});
