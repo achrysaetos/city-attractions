@@ -5,12 +5,18 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "node --experimental-strip-types --no-warnings scripts/search-score.mjs && node --experimental-strip-types --no-warnings scripts/check-filters.mjs",
+    "test:e2e": "npm run build && playwright test"
   },
   "dependencies": {
-    "maplibre-gl": "^5.24.1"
+    "@preact/signals": "^2.11.4",
+    "maplibre-gl": "^5.24.1",
+    "preact": "^11.2.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@preact/preset-vite": "^2.10.6",
     "typescript": "^5.9.3",
     "vite": "^6.4.6"
   }

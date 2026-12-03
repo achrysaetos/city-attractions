@@ -58,10 +58,10 @@ def plain(wikitext):
     t = re.sub(r"\[(?:https?:)?//\S+\]", "", t)
     t = re.sub(r"'{2,}", "", t)
     t = re.sub(r"<[^>]+>", "", t)
-    t = html.unescape(t).replace(" ", " ")
+    t = html.unescape(t)
     t = re.sub(r"\(\s*[,;]?\s*\)", "", t)
-    t = re.sub(r"\s+([,.;:!?])", r"\1", t)
-    return re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"[ \t\n\r]+([,.;:!?])", r"\1", t)
+    return re.sub(r"[ \t\n\r]+", " ", t).strip()
 
 
 def sentences(text):

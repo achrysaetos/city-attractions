@@ -1,4 +1,4 @@
-import type { Place } from "./domain";
+import type { Place } from "./domain.ts";
 
 export type FactKind = "visit" | "best" | "hours" | "fee" | "station" | "tip" | "heritage" | "since" | "web";
 
@@ -47,8 +47,4 @@ export function photoCredit(p: Place): { text: string; href: string } | null {
   if (!p.img || !p.photo) return null;
   const by = p.photo.by ? `${p.photo.by}, ` : "";
   return { text: `Photo: ${by}${p.photo.license}`, href: p.photo.url };
-}
-
-export function whySource(p: Place): { name: string; href: string } | null {
-  return p.whySrc ? { name: p.whySrc.name, href: p.whySrc.url } : null;
 }

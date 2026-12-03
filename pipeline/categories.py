@@ -52,6 +52,20 @@ REJECT = re.compile(INSTITUTION + "|" + PLACE)
 HARD_REJECT = re.compile(INSTITUTION)
 
 
+NAME_RULES = [
+    (r"former residence|memorial (hall|house)|故居|纪念馆|旧居|旧址", "historic"),
+    (r"ancient town|old town|old street|water town|古镇|老街|cultural street|art district|creative park", "neighborhood"),
+]
+
+
+def from_name(names):
+    text = " ".join(n.lower() for n in names if n)
+    for pattern, cat in NAME_RULES:
+        if re.search(pattern, text):
+            return cat
+    return None
+
+
 def from_osm(tags):
     for key, value, cat in OSM_RULES:
         if key in tags and (value is None or tags[key] == value):
@@ -66,6 +80,42 @@ def from_classes(labels):
     for pattern, cat in CLASS_KEYWORDS:
         if any(re.search(pattern, l) and not REJECT.search(l) for l in labels):
             return cat
+    return None
+
+
+# What a Wikidata class says about whether an item is a place to visit.
+# "never": not a place at all, or not one to visit (an event, a company, a ride inside a park, a demolished building).
+# "listed": an area that is only a destination when a guide lists it (a ward, a town; Zhujiajiao water town is listed).
+# "commercial": usually not worth a visit; kept with a guide listing, a heritage designation or a tourism tag
+#   (an office tower, a mall, a hotel). A skyscraper with an observation deck has a listing; Plaza 66 has none.
+# "curated": like commercial, but a mention in a guide's prose also counts (a road, a bridge, a stadium, a library).
+NEVER = re.compile(
+    r"\bride\b|roller coaster|firework|musical work|nighttime spectacular|\bshow\b|attack|murder|incident|battle|"
+    r"massacre|exhibition$|diocese|publishing house|company|business$|organi[sz]ation|sports club|team$|"
+    r"festival|\bevent\b|demolished|destroyed|street circuit|stock exchange|disambiguation|wikimedia|"
+    r"private housing|residential|planned community|^human$|arson|crime|structure fire|animation studio"
+)
+ADMINISTRATIVE = re.compile(r"administrative|municipal district|new area|special ward|ward of|prefecture|county|city of japan")
+LISTED = re.compile(
+    r"administrative|municipal district|sub-provincial|new area|township|special ward|ward of|prefecture|county|"
+    r"city of japan|town of china|town in japan|hi-tech park|commercial district|business district|human settlement"
+)
+COMMERCIAL = re.compile(r"stadium|arena|sports|skyscraper|office|building complex|shopping (center|centre|mall|complex)|\bmall\b|department store|hotel|high-rise|commercial")
+STREETLIKE = re.compile(r"thoroughfare|street|road|avenue|neighbo|quarter|alley|lane")
+CURATED = re.compile(
+    r"concert hall|multi-purpose hall|\bhall\b|bridge|thoroughfare|street|road|avenue|neighbo|"
+    r"district|town|village|quarter|station|campus|universit|school|hospital|library|built structure|^building$|"
+    r"tower block|convention|exhibition (center|centre|hall)"
+)
+
+
+def policy(labels):
+    labels = [l.lower() for l in labels if l]
+    for rule, pattern in (("never", NEVER), ("listed", LISTED)):
+        if any(pattern.search(l) for l in labels):
+            return rule
+    if labels and all(COMMERCIAL.search(l) or CURATED.search(l) for l in labels):
+        return "commercial" if any(COMMERCIAL.search(l) for l in labels) else "curated"
     return None
 
 

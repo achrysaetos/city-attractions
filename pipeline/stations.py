@@ -1,7 +1,6 @@
-import math, re, unicodedata, urllib.parse
+import math, re, unicodedata
 from collections import Counter
-from http_cache import fetch_json
-from osm import OVERPASS
+from osm import overpass
 
 # A stop with no in-service passenger track nearby has no trains. This one rule drops
 # freight terminals, park and theme-park railways, and lines still under construction,
@@ -49,7 +48,7 @@ def _query(city):
              f'(rel(bn.st)["public_transport"="stop_area"];rel(bw.st)["public_transport"="stop_area"];'
              f'rel.st["public_transport"="stop_area"];)->.area;.area out body;'
              f"(node(r.area);way(r.area);)->.m;(rel(bn.m){ROUTES};rel(bw.m){ROUTES};);out body;")
-    return fetch_json(OVERPASS, data="data=" + urllib.parse.quote(query))["elements"]
+    return overpass(query)["elements"]
 
 
 def _in_service(tags):
