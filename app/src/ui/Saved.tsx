@@ -5,6 +5,7 @@ import { openSaved, savedIds, setSaved, showList } from "../saved.ts";
 import * as S from "../state.ts";
 import { PlaceButton } from "./Explore.tsx";
 import { Icon } from "./icons.tsx";
+import { openWalk } from "../walk.ts";
 
 /** The traveller's own list for this city. Stays mounted under an open place, like Explore. */
 export function Saved({ hidden }: { hidden: boolean }) {
@@ -25,6 +26,13 @@ export function Saved({ hidden }: { hidden: boolean }) {
           <p class="explore-sub">{places.length === 0 ? "Nothing saved yet" : `${places.length} ${places.length === 1 ? "place" : "places"} · kept on this device`}</p>
         </div>
       </div>
+      {places.length >= 2 && (
+        <div class="saved-actions">
+          <button type="button" class="button primary" onClick={openWalk}>
+            <Icon name="walk" size={18} /> Plan a walk
+          </button>
+        </div>
+      )}
       {places.length === 0 ? (
         <p class="saved-empty">
           Tap <strong>Save</strong> on any place to keep it here. Saved places stay on the map whatever filters are on.

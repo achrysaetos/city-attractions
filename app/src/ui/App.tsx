@@ -8,6 +8,7 @@ import { photoCredit, placeFacts } from "../details.ts";
 import { PlaceDetail } from "./PlaceDetail.tsx";
 import { listView } from "../saved.ts";
 import { Saved } from "./Saved.tsx";
+import { Plan } from "./Plan.tsx";
 import { Sheet } from "./Sheet.tsx";
 import { MapStatus, Toast } from "./Toast.tsx";
 import { TopBar } from "./TopBar.tsx";
@@ -43,6 +44,7 @@ export function App() {
       <Sheet label={place ? place.name : `Places in ${cityName}`} fab={<LocateButton />}>
         <Explore hidden={!!place || listView.value !== "explore"} />
         <Saved hidden={!!place || listView.value !== "saved"} />
+        <Plan hidden={!!place || listView.value !== "plan"} />
         {place && <PlaceDetail key={place.id} place={place} facts={placeFacts(place)} credit={photoCredit(place)} />}
       </Sheet>
       <Toast />

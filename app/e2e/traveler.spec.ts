@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import type { GeoJSONSource } from "maplibre-gl";
 import tokyoData from "../public/data/tokyo.json" with { type: "json" };
 
 type Row = { id: string; name: string; tier: string; hours?: string };
@@ -42,4 +43,32 @@ test("saving a place keeps it on this device, lists it, and keeps it on the map 
   await expect(page.locator(".toast")).toContainText(`Removed ${SPOT.name}`);
   await page.getByRole("button", { name: "Undo" }).click();
   await expect(page.getByRole("button", { name: "Saved", exact: true })).toHaveAttribute("aria-pressed", "true");
+});
+
+test("Plan a walk orders the saved places, times each stop, and draws the route", async ({ page }) => {
+  const pick = ["Sensō-ji Temple", "Tokyo Skytree", "Ameya-Yokochō", "Tokyo National Museum"].map((n) => places.find((p) => p.name === n)!.id);
+  await page.clock.setFixedTime(new Date("2026-12-08T13:12:00+09:00"));
+  await page.addInitScript((ids) => localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick);
+  await page.goto("/#/tokyo");
+  await page.getByRole("button", { name: "Saved places, 4" }).click();
+  await page.getByRole("button", { name: "Plan a walk" }).click();
+
+  await expect(page.getByRole("heading", { name: "Your walk" })).toBeVisible();
+  await expect(page.locator(".plan .explore-sub").first()).toContainText("Today from 13:15 Tokyo time · 4 stops");
+  const times = await page.locator(".plan-time").allTextContents();
+  expect(times).toHaveLength(4);
+  const starts = times.map((t) => t.split("–")[0]!).map((t) => Number(t.split(":")[0]) * 60 + Number(t.split(":")[1]));
+  expect(starts[0]).toBe(13 * 60 + 15);
+  expect([...starts].sort((a, b) => a - b)).toEqual(starts);
+
+  const features = await page.waitForFunction(async () => {
+    const src = window.__wander.map?.getSource("walk") as GeoJSONSource | undefined;
+    const data = await src?.getData();
+    const n = data && "features" in data ? data.features.length : 0;
+    return n > 0 && n;
+  });
+  expect(await features.jsonValue()).toBe(5);
+
+  await page.getByRole("button", { name: "Back to saved places" }).click();
+  await expect(page.getByRole("heading", { name: "Saved in Tokyo" })).toBeVisible();
 });

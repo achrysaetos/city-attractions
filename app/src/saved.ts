@@ -2,7 +2,7 @@
  * Places the traveller saved, per city, kept on this device only. Newest first.
  * Another tab's change arrives through the storage event, so two open tabs never fight.
  */
-import { computed, signal, type ReadonlySignal } from "@preact/signals";
+import { computed, effect, signal, type ReadonlySignal } from "@preact/signals";
 import type { CitySlug, PlaceId } from "./domain.ts";
 import { cities, city, closePlace, detent, route, setDetent } from "./state.ts";
 
@@ -52,13 +52,17 @@ export function saveAll(ids: readonly PlaceId[]): number {
   return fresh.length;
 }
 
-export type ListView = "explore" | "saved";
+export type ListView = "explore" | "saved" | "plan";
 const _view = signal<ListView>("explore");
 /** Which list the sheet shows under a closed place. */
 export const listView: ReadonlySignal<ListView> = _view;
 export function showList(v: ListView): void {
   _view.value = v;
 }
+effect(() => {
+  void city.value.slug;
+  _view.value = "explore";
+});
 
 /** Shows the saved list at half height, closing an open place first. */
 export function openSaved(): void {

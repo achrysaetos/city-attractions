@@ -17,7 +17,7 @@ export function OpenStatus({ place }: { place: Place }) {
 }
 
 /** True when the phone's clock is set to another zone, so "opens 10:00" needs saying whose 10:00. */
-function awayFrom(zone: string): boolean {
+export function awayFrom(zone: string): boolean {
   const at = now.value;
   const offset = (tz: string) => new Date(at.toLocaleString("en-US", { timeZone: tz })).getTime();
   return offset(zone) !== offset(Intl.DateTimeFormat().resolvedOptions().timeZone);
