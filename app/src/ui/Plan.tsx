@@ -57,9 +57,9 @@ export function Plan({ hidden }: { hidden: boolean }) {
         </div>
       </div>
       {days.length > 1 && (
-        <div class="segmented plan-days" role="tablist" aria-label="Days">
+        <div class="segmented plan-days" role="tablist" aria-label="Days" onKeyDown={(e) => dayKey(e, dayIndex, days.length)}>
           {days.map((d, i) => (
-            <button key={i} type="button" role="tab" aria-selected={i === dayIndex} aria-pressed={i === dayIndex} onClick={() => showDay(i)}>
+            <button key={i} type="button" role="tab" aria-selected={i === dayIndex} tabIndex={i === dayIndex ? 0 : -1} onClick={() => showDay(i)}>
               Day {i + 1}
               <span class="plan-day-dow">{DAY[d.start.day.dow]!.slice(0, 3)}</span>
             </button>
@@ -92,6 +92,16 @@ export function Plan({ hidden }: { hidden: boolean }) {
       <p class="plan-note">Walking times are straight-line estimates with an allowance for streets. Hours are as listed, so check the ones that matter. Holidays can change them.</p>
     </section>
   );
+}
+
+/** Arrow keys move between day tabs, as tabs do, and focus follows. */
+function dayKey(e: KeyboardEvent, i: number, n: number): void {
+  const next = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? n - 1 : null;
+  if (next === null) return;
+  e.preventDefault();
+  const to = Math.max(0, Math.min(n - 1, next));
+  showDay(to);
+  requestAnimationFrame(() => document.querySelectorAll<HTMLElement>(".plan-days [role=tab]")[to]?.focus());
 }
 
 /** Today or tomorrow, with a nudge when today can't fit the saved places. Tomorrow-only after 18:00. */
