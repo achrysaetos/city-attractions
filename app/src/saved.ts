@@ -7,49 +7,61 @@ import type { CitySlug, PlaceId } from "./domain.ts";
 import { parseSharedList } from "./route.ts";
 import { cities, city, closePlace, detent, dismissToast, route, setDetent, toast } from "./state.ts";
 
-const key = (slug: CitySlug) => `wander.saved.${slug}`;
-
-function read(slug: CitySlug): readonly PlaceId[] {
-  try {
-    const v = JSON.parse(localStorage.getItem(key(slug)) ?? "[]");
-    return Array.isArray(v) ? v.filter((x): x is PlaceId => typeof x === "string" && /^[\w-]{1,64}$/.test(x)) : [];
-  } catch {
-    return [];
-  }
+/** A per-city list of place ids in localStorage under `wander.<name>.<city>`, synced across tabs. */
+function idStore(name: string) {
+  const key = (slug: CitySlug) => `wander.${name}.${slug}`;
+  const read = (slug: CitySlug): readonly PlaceId[] => {
+    try {
+      const v = JSON.parse(localStorage.getItem(key(slug)) ?? "[]");
+      return Array.isArray(v) ? v.filter((x): x is PlaceId => typeof x === "string" && /^[\w-]{1,64}$/.test(x)) : [];
+    } catch {
+      return [];
+    }
+  };
+  const all = signal<Readonly<Record<string, readonly PlaceId[]>>>(Object.fromEntries(cities.map((c) => [c.slug, read(c.slug)])));
+  addEventListener("storage", (e) => {
+    const c = cities.find((x) => e.key === key(x.slug));
+    if (c) all.value = { ...all.value, [c.slug]: read(c.slug) };
+  });
+  const write = (ids: readonly PlaceId[]): void => {
+    const slug = city.peek().slug;
+    all.value = { ...all.value, [slug]: ids };
+    try {
+      if (ids.length) localStorage.setItem(key(slug), JSON.stringify(ids));
+      else localStorage.removeItem(key(slug));
+    } catch {}
+  };
+  const ids: ReadonlySignal<readonly PlaceId[]> = computed(() => all.value[city.value.slug] ?? []);
+  return { ids, write };
 }
 
-const _saved = signal<Readonly<Record<string, readonly PlaceId[]>>>(Object.fromEntries(cities.map((c) => [c.slug, read(c.slug)])));
-
-function write(slug: CitySlug, ids: readonly PlaceId[]): void {
-  _saved.value = { ..._saved.value, [slug]: ids };
-  try {
-    if (ids.length) localStorage.setItem(key(slug), JSON.stringify(ids));
-    else localStorage.removeItem(key(slug));
-  } catch {}
-}
-
-addEventListener("storage", (e) => {
-  const c = cities.find((x) => e.key === key(x.slug));
-  if (c) _saved.value = { ..._saved.value, [c.slug]: read(c.slug) };
-});
+const saved = idStore("saved");
+const visited = idStore("visited");
 
 /** The current city's saved places, newest first. Ids the city data no longer has are kept, and skipped when shown. */
-export const savedIds: ReadonlySignal<readonly PlaceId[]> = computed(() => _saved.value[city.value.slug] ?? []);
+export const savedIds: ReadonlySignal<readonly PlaceId[]> = saved.ids;
 export const savedSet: ReadonlySignal<ReadonlySet<PlaceId>> = computed(() => new Set(savedIds.value));
 
+/** Places the traveller ticked off as been there, in this city. */
+export const visitedSet: ReadonlySignal<ReadonlySet<PlaceId>> = computed(() => new Set(visited.ids.value));
+
 export function setSaved(id: PlaceId, on: boolean): void {
-  const slug = city.peek().slug;
-  const cur = _saved.peek()[slug] ?? [];
+  const cur = saved.ids.peek();
   if (cur.includes(id) === on) return;
-  write(slug, on ? [id, ...cur] : cur.filter((x) => x !== id));
+  saved.write(on ? [id, ...cur] : cur.filter((x) => x !== id));
+}
+
+export function setVisited(id: PlaceId, on: boolean): void {
+  const cur = visited.ids.peek();
+  if (cur.includes(id) === on) return;
+  visited.write(on ? [id, ...cur] : cur.filter((x) => x !== id));
 }
 
 /** Adds the ids that aren't saved yet, keeping their order, and returns how many were new. */
 export function saveAll(ids: readonly PlaceId[]): number {
-  const slug = city.peek().slug;
-  const cur = _saved.peek()[slug] ?? [];
+  const cur = saved.ids.peek();
   const fresh = ids.filter((id) => !cur.includes(id));
-  if (fresh.length) write(slug, [...fresh, ...cur]);
+  if (fresh.length) saved.write([...fresh, ...cur]);
   return fresh.length;
 }
 

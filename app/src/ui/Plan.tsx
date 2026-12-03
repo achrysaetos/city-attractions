@@ -4,7 +4,8 @@ import { formatDistance } from "../places.ts";
 import { formatDuration, missedStops, planDay, type Issue, type Leg, type Plan as PlanT, type Stop } from "../plan.ts";
 import { showList } from "../saved.ts";
 import * as S from "../state.ts";
-import { planFrom, showDay, walk, walkDay, walkDays, walkStart } from "../walk.ts";
+import { markDone, planFrom, showDay, walk, walkDay, walkDays, walkStart } from "../walk.ts";
+import { setVisited } from "../saved.ts";
 import { Icon } from "./icons.tsx";
 import { awayFrom } from "./OpenStatus.tsx";
 import { Thumb } from "./Photo.tsx";
@@ -16,7 +17,21 @@ export function Plan({ hidden }: { hidden: boolean }) {
   const plan = walk.value;
   const start = walkStart.value;
   const city = S.city.value;
-  if (!plan || !start) return <section class="explore plan" hidden={hidden} aria-labelledby="plan-title" />;
+  if (!start) return <section class="explore plan" hidden={hidden} aria-labelledby="plan-title" />;
+  if (!plan)
+    return (
+      <section class="explore plan" hidden={hidden} aria-labelledby="plan-title">
+        <div class="sheet-head saved-head" data-sheet-head>
+          <button type="button" class="icon-button back" aria-label="Back to saved places" onClick={() => showList("saved")}>
+            <Icon name="back" size={20} />
+          </button>
+          <div class="saved-titles">
+            <h2 id="plan-title" class="explore-title">All done</h2>
+            <p class="explore-sub">You've been to every place on your {city.name} list.</p>
+          </div>
+        </div>
+      </section>
+    );
 
   const days = walkDays.value;
   const dayIndex = walkDay.value;
@@ -161,11 +176,25 @@ function StopRow({ stop, n, directions }: { stop: Stop; n: number; directions: s
           {issue && <span class={`plan-issue tone-${issue.tone}`}>{issue.text}</span>}
         </span>
       </button>
+      <button type="button" class="icon-button plan-done" aria-label={`Mark ${p.name} as visited`} onClick={() => done(p)}>
+        <Icon name="check" size={20} />
+      </button>
       <a class="icon-button plan-go" href={directions} target="_blank" rel="noopener" aria-label={`Directions to ${p.name}`}>
         <Icon name="directions" size={18} />
       </a>
     </div>
   );
+}
+
+function done(p: Place): void {
+  markDone(p);
+  S.showToast(`Been to ${p.name}`, {
+    label: "Undo",
+    run: () => {
+      setVisited(p.id, false);
+      if (walkStart.peek()?.startsNow) planFrom("now");
+    },
+  });
 }
 
 function ClosedRow({ place }: { place: Place }) {

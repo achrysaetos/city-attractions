@@ -35,10 +35,10 @@ test("saving a place keeps it on this device, lists it, and keeps it on the map 
 
   await page.getByRole("button", { name: "Saved places, 1" }).click();
   const list = page.getByRole("list", { name: /Saved places in Tokyo/ });
-  await expect(list.getByRole("button")).toHaveCount(1);
-  await expect(list.getByRole("button").first()).toContainText(SPOT.name);
+  await expect(list.locator(".place-row")).toHaveCount(1);
+  await expect(list.locator(".place-row").first()).toContainText(SPOT.name);
 
-  await list.getByRole("button").first().click();
+  await list.locator(".place-row").first().click();
   await page.getByRole("button", { name: "Saved", exact: true }).click();
   await expect(page.locator(".toast")).toContainText(`Removed ${SPOT.name}`);
   await page.getByRole("button", { name: "Undo" }).click();
@@ -86,7 +86,7 @@ test("a shared list link opens the list, and Save all adds it to this phone's li
   await expect(list.getByRole("button")).toHaveCount(2);
   await page.getByRole("button", { name: "Save all" }).click();
   await expect(page.getByRole("heading", { name: "Saved in Tokyo" })).toBeVisible();
-  await expect(page.getByRole("list", { name: /Saved places in Tokyo/ }).getByRole("button")).toHaveCount(2);
+  await expect(page.getByRole("list", { name: /Saved places in Tokyo/ }).locator(".place-row")).toHaveCount(2);
 
   // Sharing it back produces the same link.
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
@@ -171,4 +171,34 @@ test("Open now hides what is shut at this minute in the city, keeps places with 
   await expect(sub).toHaveText(/closed at 10:01 Tokyo time$/);
   const later = Number((await sub.textContent())!.match(/Hiding ([\d,]+)|Nothing/)![1]?.replace(/,/g, "") ?? 0);
   expect(later).toBeLessThan(hidden);
+});
+
+test("ticking off a stop re-plans the rest from now, and the saved list keeps what you've been to", async ({ page }) => {
+  const names = ["Sensō-ji Temple", "Tokyo Skytree", "Ameya-Yokochō"];
+  const pick = names.map((n) => places.find((p) => p.name === n)!.id);
+  await page.clock.install({ time: new Date("2026-12-08T10:12:00+09:00") });
+  await page.addInitScript((ids) => localStorage.getItem("wander.saved.tokyo") || localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick);
+  await page.goto("/#/tokyo");
+  await page.getByRole("button", { name: "Saved places, 3" }).click();
+  await page.getByRole("button", { name: "Plan a walk" }).click();
+  await expect(page.locator(".plan-time")).toHaveCount(3);
+
+  const first = (await page.locator(".plan-stop .place-name").first().textContent())!;
+  await page.clock.setSystemTime(new Date("2026-12-08T11:40:00+09:00"));
+  await page.getByRole("button", { name: `Mark ${first} as visited` }).click();
+  await expect(page.locator(".plan-time")).toHaveCount(2);
+  await expect(page.locator(".plan .explore-sub").first()).toContainText("Today from 11:40");
+  await expect(page.locator(".toast")).toContainText(`Been to ${first}`);
+  await page.getByRole("button", { name: "Undo" }).click();
+  await expect(page.locator(".plan-time")).toHaveCount(3);
+  await page.getByRole("button", { name: `Mark ${first} as visited` }).click();
+  await expect(page.locator(".plan-time")).toHaveCount(2);
+
+  await page.reload();
+  await page.getByRole("button", { name: "Saved places, 3" }).click();
+  await expect(page.getByRole("heading", { name: "Been there" })).toBeVisible();
+  await expect(page.getByRole("button", { name: `Been to ${first}` })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".explore-sub", { hasText: "1 been" })).toBeVisible();
+  await page.getByRole("button", { name: `Been to ${first}` }).click();
+  await expect(page.getByRole("heading", { name: "Been there" })).toHaveCount(0);
 });
