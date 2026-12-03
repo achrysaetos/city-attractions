@@ -61,13 +61,14 @@ export function SaveButton({ place }: { place: Place }) {
   return (
     <button
       type="button"
-      class={`button save${on ? " is-on" : ""}`}
+      class={`action save${on ? " is-on" : ""}`}
       aria-pressed={on}
       onClick={() => {
         setSavedWithToast(place, !on, cityName);
       }}
     >
-      <Icon name={on ? "bookmark-on" : "bookmark"} size={18} /> {on ? "Saved" : "Save"}
+      <Icon name={on ? "bookmark-on" : "bookmark"} size={22} />
+      <span>{on ? "Saved" : "Save"}</span>
     </button>
   );
 }

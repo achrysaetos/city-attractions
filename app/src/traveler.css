@@ -1,15 +1,14 @@
 .open-status { font-weight: 600; font-variant-numeric: tabular-nums; }
-.open-status.tone-open { color: #15803d; }
-.open-status.tone-soon { color: #b45309; }
-.open-status.tone-closed { color: #b91c1c; }
+:root { --open: #15803d; --soon: #b45309; --closed: #b91c1c; }
+@media (prefers-color-scheme: dark) { :root { --open: #4ade80; --soon: #fbbf24; --closed: #f87171; } }
+.open-status.tone-open { color: var(--open); }
+.open-status.tone-soon { color: var(--soon); }
+.open-status.tone-closed { color: var(--closed); }
 p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px 0 0; font-size: 0.875rem; }
 .open-dot { margin-right: 6px; width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex: none; }
 .open-tail { font-weight: 450; color: var(--ink-2); white-space: pre; }
 
-/* Place actions: one row of equal buttons, icon over label, so Save never wraps to a second line. */
-.detail-body .actions { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
-.detail-body .actions .button { flex-direction: column; gap: 3px; min-height: 58px; padding: 6px 4px; border-radius: 14px; font-size: 0.8125rem; }
-.button.save.is-on { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.action.save.is-on span { color: var(--accent); }
 
 .saved-entry { position: absolute; top: 4px; right: 16px; display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 0 12px 0 10px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--ink); font-size: 0.875rem; font-weight: 650; z-index: 1; }
 .saved-entry .icon { color: var(--accent); }
