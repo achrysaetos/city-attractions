@@ -1,12 +1,12 @@
 /** The walking plan the sheet shows: snapshotted start, live saved list. */
 import { computed, signal, type ReadonlySignal } from "@preact/signals";
 import type { Place } from "./domain.ts";
-import { cityTime, scheduleOf } from "./openNow.ts";
+import { scheduleOf } from "./hours.ts";
 import { insideBBox } from "./places.ts";
 import { planDay, planTrip, visitMinutes, type Plan, type PlanStart } from "./plan.ts";
 import { RIVERS } from "./rivers.ts";
 import { savedIds, showList } from "./saved.ts";
-import { city, data, here, setDetent } from "./state.ts";
+import { city, cityTime, data, here, setDetent } from "./state.ts";
 
 export type WalkStart = PlanStart & { readonly startsNow: boolean; readonly tomorrow: boolean };
 

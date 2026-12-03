@@ -7,6 +7,17 @@
  * Public holidays are not modelled: a "holidays" rule is ignored, so on a holiday the status can be off.
  */
 
+import type { Place } from "./domain.ts";
+
+const schedules = new WeakMap<Place, Schedule | null>();
+
+/** parseHours() of a place's hours, read once per place. */
+export function scheduleOf(p: Place): Schedule | null {
+  let s = schedules.get(p);
+  if (s === undefined) schedules.set(p, (s = parseHours(p.hours)));
+  return s;
+}
+
 /** Minutes from midnight. An end past 1440 runs into the next day. */
 export type Span = readonly [start: number, end: number];
 

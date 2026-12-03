@@ -2,7 +2,6 @@ import type { CityEntry, Place } from "../domain.ts";
 import { formatClock } from "../hours.ts";
 import { formatDistance } from "../places.ts";
 import { formatDuration, missedStops, planDay, type Issue, type Leg, type Plan as PlanT, type Stop } from "../plan.ts";
-import { cityTime } from "../openNow.ts";
 import { showList } from "../saved.ts";
 import * as S from "../state.ts";
 import { planFrom, showDay, walk, walkDay, walkDays, walkStart } from "../walk.ts";
@@ -82,7 +81,7 @@ export function Plan({ hidden }: { hidden: boolean }) {
 
 /** Today or tomorrow, with a nudge when today can't fit the saved places. Tomorrow-only after 18:00. */
 function DayChoice({ tomorrow, missed }: { tomorrow: boolean; missed: number }) {
-  const todayLeft = !planDay(cityTime.value).tomorrow;
+  const todayLeft = !planDay(S.cityTime.value).tomorrow;
   return (
     <div class="plan-day">
       {todayLeft && (
