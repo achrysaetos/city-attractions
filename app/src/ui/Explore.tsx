@@ -5,7 +5,9 @@ import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
 import { formatTrip } from "../places.ts";
 import * as S from "../state.ts";
 import { GemMark, Icon, TierMark } from "./icons.tsx";
+import { openLabel } from "../openNow.ts";
 import { Thumb } from "./Photo.tsx";
+import { SavedEntry } from "./Saved.tsx";
 
 const PAGE = 40;
 
@@ -55,6 +57,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
   return (
     <section class="explore" aria-labelledby="explore-title" hidden={hidden}>
       <div class="sheet-head" data-sheet-head>
+        <SavedEntry />
         <h2 id="explore-title" class="explore-title">
           {count === 0 ? `No ${noun(S.filters.value, 2)} in view` : `${count.toLocaleString()} ${noun(S.filters.value, count)} in view`}
         </h2>
@@ -126,11 +129,12 @@ function noun(f: Filters, n: number): string {
 export function PlaceButton({ place, m, via }: { place: Place; m: number | null; via: "list" | "nearby" }) {
   const cat = CATEGORIES[place.cat];
   const trip = m !== null ? formatTrip(m) : null;
+  const open = openLabel(place);
   return (
     <button
       type="button"
       class="place-row"
-      aria-label={`${place.name}, ${cat.label}, ${TIERS[place.tier].label}${trip ? `, ${trip}` : ""}`}
+      aria-label={`${place.name}, ${cat.label}, ${TIERS[place.tier].label}${trip ? `, ${trip}` : ""}${open ? `, ${open.short}` : ""}`}
       onClick={() => S.openPlace(place.id, via)}
     >
       <Thumb place={place} />
@@ -148,6 +152,7 @@ export function PlaceButton({ place, m, via }: { place: Place; m: number | null;
           </span>
           <span>{cat.label}</span>
           {trip && <span>{trip}</span>}
+          {open && <span class={`open-status tone-${open.tone}`} aria-hidden="true">{open.short}</span>}
         </span>
       </span>
     </button>
