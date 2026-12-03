@@ -299,12 +299,15 @@ export function start(): void {
     if (location.hash !== formatHash(next)) history.replaceState(history.state ?? ({ wander: "base" } satisfies HistoryMark), "", formatHash(next));
     batch(() => {
       const closing = !!_route.value.placeId && !next.placeId;
-      if (next.city !== _route.value.city) {
+      const newCity = next.city !== _route.value.city;
+      if (newCity) {
         _filters.value = NO_FILTERS;
         _viewport.value = null;
+        // A city's first view shows its map, whatever height the last city's sheet was left at.
+        _detent.value = returnDetent = "peek";
       }
       _route.value = { ...next, via: "history" };
-      if (closing) _detent.value = returnDetent;
+      if (closing && !newCity) _detent.value = returnDetent;
       else if (next.placeId && _detent.value === "peek") _detent.value = "half";
     });
   });

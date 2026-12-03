@@ -251,3 +251,12 @@ test("when Commons refuses the large photo, the small one still opens full scree
   const viewer = page.getByRole("dialog", { name: /Photo of/ });
   await expect(viewer.getByRole("img")).toHaveJSProperty("naturalWidth", 512);
 });
+
+test("a new city opens with its map showing, even when the last city's list was left at full", async ({ page }) => {
+  await page.goto("/#/kyoto");
+  await page.locator(".sheet-handle").click();
+  await page.locator(".sheet-handle").click();
+  await expect(page.locator(".sheet")).toHaveClass(/is-full/);
+  await page.evaluate(() => (location.hash = "#/shanghai"));
+  await expect(page.locator(".sheet")).toHaveClass(/is-peek/);
+});
