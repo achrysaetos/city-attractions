@@ -53,7 +53,6 @@ export const CITIES = {
     directions: (p: Place) =>
       `https://uri.amap.com/marker?position=${p.lon},${p.lat}&name=${encodeURIComponent(p.local ?? p.name)}&coordinate=wgs84&callnative=1`,
   },
-  paris: { name: "Paris", directions: google },
 } as const;
 
 export type CitySlug = keyof typeof CITIES;

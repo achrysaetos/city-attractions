@@ -5,6 +5,7 @@ CACHE = Path(__file__).parent / ".cache"
 UA = "city-attractions-pipeline/0.1 (https://github.com/achrysaetos/city-attractions)"
 MIN_INTERVAL = {"wikimedia.org": 0.04, "nominatim.openstreetmap.org": 1.0}
 DEFAULT_INTERVAL = 0.35
+_gap = {}
 STATS = collections.Counter()
 _last = {}
 _lock = threading.Lock()
@@ -12,11 +13,18 @@ _lock = threading.Lock()
 
 def _pace(host):
     with _lock:
-        gap = MIN_INTERVAL.get(host, DEFAULT_INTERVAL)
+        gap = _gap.get(host, MIN_INTERVAL.get(host, DEFAULT_INTERVAL))
         wait = _last.get(host, 0) + gap - time.time()
         _last[host] = max(time.time(), _last.get(host, 0) + gap)
     if wait > 0:
         time.sleep(wait)
+
+
+def _slow(host, factor):
+    # Back off the whole host on a 429, not just the throttled request; ease back on success.
+    base = MIN_INTERVAL.get(host, DEFAULT_INTERVAL)
+    with _lock:
+        _gap[host] = min(max(base, _gap.get(host, base) * factor), 5)
 
 
 def _write(path, text):
@@ -50,6 +58,7 @@ def fetch(url, data=None, retries=8, validate=None, key=None):
                 validate(text)
             _write(path, text)
             STATS["fetched"] += 1
+            _slow(host, 0.95)
             return text
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -58,6 +67,7 @@ def fetch(url, data=None, retries=8, validate=None, key=None):
                 return None
             if e.code == 429:
                 STATS["throttled"] += 1
+                _slow(host, 2)
             if e.headers.get("Retry-After", "").isdigit():
                 delay = max(delay, int(e.headers["Retry-After"]))
             if attempt == retries - 1:
