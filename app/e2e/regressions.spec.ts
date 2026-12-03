@@ -44,3 +44,21 @@ for (const colorScheme of ["light", "dark"] as const) {
     });
   });
 }
+
+test.describe("map credits on an iPhone-sized screen in dark mode", () => {
+  test.use({ ...iPhone, colorScheme: "dark" });
+
+  test("sit above the sheet as a dark (i) button that opens the credits", async ({ page }) => {
+    await page.goto("/#tokyo");
+    const credits = page.locator(".maplibregl-ctrl-attrib");
+    const button = page.locator(".maplibregl-ctrl-attrib-button");
+    await expect(credits).not.toHaveClass(/maplibregl-compact-show/);
+    const sheetTop = await page.locator(".sheet").evaluate((e) => e.getBoundingClientRect().top);
+    const box = (await button.boundingBox())!;
+    expect(box.y + box.height).toBeLessThanOrEqual(sheetTop);
+    await button.click();
+    await expect(credits).toContainText("OpenStreetMap");
+    const bg = await credits.evaluate((e) => getComputedStyle(e).backgroundColor);
+    expect(bg).not.toBe("rgb(255, 255, 255)");
+  });
+});
