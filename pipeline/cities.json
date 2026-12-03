@@ -7,7 +7,8 @@
     "local_lang": "ja",
     "extra_langs": ["zh"],
     "wikivoyage_prefix": "Tokyo",
-    "directions": "google"
+    "directions": "google",
+    "osm_boundary": "R1543125,R2679929"
   },
   "shanghai": {
     "name": "Shanghai",

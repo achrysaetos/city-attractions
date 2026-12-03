@@ -14,6 +14,7 @@ OUT = ROOT.parent / "app" / "public" / "data"
 ICONS = 25
 GEM_MAX_VIEWS = 10000
 GEM_MIN_RANK = 60
+AREA_MIN_VIEWS = 25000
 OSM_TOURISM = {"attraction", "museum", "gallery", "viewpoint", "zoo", "aquarium", "theme_park"}
 OSM_HISTORIC = {"castle", "ruins", "archaeological_site", "monument", "building", "manor", "tomb", "city_gate",
                 "temple", "shrine", "fort", "house", "monastery", "church", "pagoda", "palace"}
@@ -133,6 +134,19 @@ def gather(city):
             continue
         p.entity = e
         p.entity["class_labels"] = [cls_labels.get(c, "") for c in e["instance_of"]]
+        if p.voyage and "voyage" in p.coords and e["coord"] and km(p.coords["voyage"], e["coord"]) > 1.5:
+            # A listing linked to the wrong item: the guide's "Long Museum West Bund" pointed at the Pudong branch.
+            stray = Place()
+            stray.voyage, stray.coords["voyage"] = p.voyage, p.coords.pop("voyage")
+            stray.names = {k: p.names.pop(k) for k in ("voyage", "voyage_alt") if k in p.names}
+            loose.append(stray)
+            p.voyage = None
+        if p.voyage and is_area(p) and not any(norm(p.voyage["name"]) in norm(v) for v in e["labels"].values()):
+            # The guide's "Roppongi Crossing" or "Meguro Gajoen" linked to the whole neighbourhood's item: the
+            # listing is a spot inside it, so it stands alone rather than borrowing the area's fame.
+            p.qid, p.entity = None, None
+            loose.append(by_qid.pop(q))
+            continue
         if e["coord"]:
             p.coords["wikidata"] = e["coord"]
         for l, v in e["labels"].items():
@@ -195,6 +209,18 @@ def full_names(p):
     return {k for k in (norm(n) for n in p.names.values() if n) if len(k) >= 2}
 
 
+def is_area(p):
+    return any(categories.AREA.search(l.lower()) for l in labels_of(p))
+
+
+def stripped(p):
+    return {STATUE.sub("", n) for n in full_names(p)}
+
+
+def wikidata_names(p):
+    return {STATUE.sub("", norm(v)) for k, v in p.names.items() if k.startswith("wd:") and v}
+
+
 def similar_keys(a, b):
     """Some name of one is most of some name of the other ("sensoji" ~ "sensojitemple"; not "歌舞伎町" ~ a hotel named after it)."""
     for x in a:
@@ -212,7 +238,13 @@ def same_place(p, q):
     d = km(p.coord(), q.coord())
     same_name = bool(full_names(p) & full_names(q)) or bool({STATUE.sub("", n) for n in full_names(p)} & {STATUE.sub("", n) for n in full_names(q)})
     if p.qid and q.qid and p.qid != q.qid:
-        return same_name and d < 0.5
+        if is_area(p) != is_area(q):
+            return False  # a neighbourhood is not the temple or square named after it
+        # Two Wikidata items are one place only if one's Wikidata label names the other: an OSM tag can be wrong
+        # (Ueno Park's relation carries name:en "Ueno Zoological Gardens").
+        return bool(wikidata_names(p) & stripped(q) or stripped(p) & wikidata_names(q)) and d < 0.5
+    if is_area(p) or is_area(q):
+        return bool(full_names(p) & full_names(q)) and d < 1.5  # "Nihonbashi Bridge" is not Nihonbashi
     return (same_name and d < 1.5) or (d < 0.8 and similar_keys(p.keys(), q.keys()))
 
 
@@ -258,11 +290,13 @@ def category(p):
 def worth_visiting(p, cat):
     labels = p.entity["class_labels"] if p.entity else []
     curated = bool(p.voyage and p.voyage["kind"] == "see")
-    rule = categories.policy(labels)
+    rule = categories.policy(labels, curated)
     listed = bool(p.voyage) or p.district
     vouched = listed or bool(p.entity and p.entity["heritage"]) or p.osm_tags.get("tourism") in OSM_TOURISM - {"attraction"}
     if rule == "never" or (rule == "listed" and not listed) or (rule == "commercial" and not vouched) \
-            or (rule == "curated" and not (vouched or p.mentioned)):
+            or (rule == "curated" and not (vouched or p.mentioned)) \
+            or (rule == "area" and not (p.voyage or (p.district and p.views >= AREA_MIN_VIEWS / 2.5)
+                                        or (p.mentioned and p.views >= AREA_MIN_VIEWS))):
         return False
     if categories.rejected(labels, curated) and not p.osm_tags.get("tourism"):
         return False
@@ -330,20 +364,41 @@ def fold_parts(places):
     return kept
 
 
-def aliases(p, name):
-    """Other names a visitor might search for: the guide's and Wikipedia's names, local names, folded parts."""
+STATION_ALIAS = re.compile(r"station$|駅$|站$")
+
+
+def aliases(p, name, city_names):
+    """Other names a visitor might search for: the guide's and Wikipedia's names, local names, folded parts.
+    Not the city's own name ("Tokyo" split off "Old Cathedral of St. Joseph, Tokyo"), and not a station name
+    for a place that is not a station (Harajuku is not "Harajuku Station")."""
     names = [n for q in [p] + p.parts for n in q.names.values() if n]
-    seen, out = {norm(name)}, []
+    station = bool(STATION_ALIAS.search(norm(name)))
+    seen, out = {norm(name)} | city_names, []
     for n in names:
         for part in re.split(r"\s*[,;、/]\s*|\s*\(|\)|^or\s+", re.sub(r"[\u200b-\u200f]", "", n)):
             part = re.sub(r"^or\s+", "", part)
-            if part and norm(part) not in seen and len(norm(part)) >= 2:
+            if part and norm(part) not in seen and len(norm(part)) >= 2 and (station or not STATION_ALIAS.search(norm(part))):
                 seen.add(norm(part))
                 out.append(part.strip())
     return out[:14]
 
 
+def distinguish_from_areas(kept, out):
+    """Kōenji the neighbourhood is named after Kōen-ji the temple; give the temple its kind so the two read apart."""
+    areas = [(p.coord(), norm(x["name"])) for (p, _), x in zip(kept, out) if is_area(p)]
+    for (p, _), x in zip(kept, out):
+        if is_area(p) or x["cat"] != "religious":
+            continue
+        if any(n == norm(x["name"]) and km(c, p.coord()) < 0.4 for c, n in areas):
+            x["name"] += " Shrine" if re.search(r"(jinja|gū|shrine)$", norm(x["name"])) else " Temple"
+
+
 def display_name(p, lang):
+    guide, wiki = p.names.get("voyage"), p.names.get("wd:en")
+    if wiki and is_area(p):
+        return wiki  # the neighbourhood, not the guide's crossing or garden inside it
+    if guide and wiki and norm(wiki) in norm(guide) and len(guide) > len(wiki) + 12:
+        return wiki  # "The Bund" over the guide's section title "The Bund and the International Settlement"
     for k in ("voyage", "wd:en", "name:en", "name", f"wd:{lang}"):
         if p.names.get(k):
             return p.names[k]
@@ -384,6 +439,8 @@ def build(slug, city):
 
     places = fold_parts(places)
     gone = closures(slug)
+    city_entity = fetch_entities([city["wikidata"]], cities.label_langs(city)).get(city["wikidata"], {"labels": {}})
+    city_names = {norm(city["name"])} | {norm(v) for v in city_entity["labels"].values()}
     out, kept = [], []
     for p in places:
         cat = category(p)
@@ -405,21 +462,28 @@ def build(slug, city):
             "score": score(p),
             "views": p.views,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
-            "aka": aliases(p, name),
+            "aka": aliases(p, name, city_names),
             "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
             "_listed": bool(p.voyage),
         })
 
+    distinguish_from_areas(kept, out)
     ctx = details.Context({**city, "slug": slug}, [p for p, _ in kept])
     for entry, (p, name) in zip(out, kept):
         entry.update(details.describe(p, ctx, name))
     ctx.save_sources()
 
     out.sort(key=lambda x: (-x["score"], x["id"]))
+    read = sorted(x["views"] for x in out if "wikidata" in x["src"] and x["views"])
+    quiet_floor = read[len(read) // 4] if read else 0
     for i, x in enumerate(out):
         x["rank"] = i + 1
         listed = x.pop("_listed")
-        gem = listed and x["views"] < GEM_MAX_VIEWS and x["rank"] > GEM_MIN_RANK
+        # A hidden gem is listed by the guide, not famous, and still has something behind it: a heritage
+        # designation, or an encyclopedia article read at least as much as the city's lower quartile.
+        # Without that bar a gem was as often a local shrine or pocket park as a real find.
+        backed = bool(x.get("heritage")) or ("wikidata" in x["src"] and x["views"] >= quiet_floor)
+        gem = listed and backed and x["views"] < GEM_MAX_VIEWS and x["rank"] > GEM_MIN_RANK
         x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if gem else "spot"
     OUT.mkdir(parents=True, exist_ok=True)
     doc = {"city": slug, "name": city["name"], "center": city["center"], "bbox": city["bbox"], "places": out}

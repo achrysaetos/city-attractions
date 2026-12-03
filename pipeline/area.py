@@ -19,8 +19,9 @@ def city_area(city):
         return in_box
     data = fetch_json(NOMINATIM, {"osm_ids": city["osm_boundary"], "polygon_geojson": 1,
                                   "polygon_threshold": 0.0005, "format": "json"})
-    g = data[0]["geojson"]
-    polygons = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+    # osm_boundary may name several relations ("R1543125,R2679929": Tokyo Metropolis plus Urayasu, for Disney).
+    polygons = [poly for d in data for poly in
+                (d["geojson"]["coordinates"] if d["geojson"]["type"] == "MultiPolygon" else [d["geojson"]["coordinates"]])]
     return lambda c: in_box(c) and any(
         _in_ring(c[0], c[1], poly[0]) and not any(_in_ring(c[0], c[1], hole) for hole in poly[1:])
         for poly in polygons)
