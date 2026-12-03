@@ -131,8 +131,8 @@ body:has(.results:not([hidden])) .maplibregl-ctrl-bottom-right { display: none; 
 .sheet-scroll { flex: none; height: calc(var(--sheet-visible) - 22px - var(--safe-b)); overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
 .sheet.is-peek .sheet-scroll { overflow: hidden; }
 /* Not quite opaque: Chrome culls the map canvas under an opaque sticky layer inside the transformed sheet,
-   at the wrong offset, which left a blank band above the sheet at half. */
-.sheet-head { position: sticky; top: 0; z-index: 2; padding: 2px 16px 12px; background: var(--surface); touch-action: none; }
+   at the wrong offset, which left a blank band above the sheet at half. e2e/regressions.spec.ts catches it. */
+.sheet-head { position: sticky; top: 0; z-index: 2; padding: 2px 16px 12px; background: rgb(255 253 249 / 0.995); touch-action: none; }
 .sheet-fab { position: absolute; right: calc(12px); top: -64px; transition: opacity 200ms ease; }
 .sheet.is-full .sheet-fab { opacity: 0; visibility: hidden; }
 .sheet.is-panel { top: calc(var(--safe-t) + 12px + 52px + 10px); left: var(--gutter-l); bottom: calc(var(--safe-b) + 12px); width: var(--panel-w); height: auto; border-radius: var(--r-float); box-shadow: var(--shadow-2); padding-bottom: 0; touch-action: auto; transition: none; will-change: auto; }
