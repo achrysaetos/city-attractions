@@ -146,3 +146,29 @@ test("more saved than a day can hold splits into days by area, one walk a day on
   }, stops);
   expect(await points.jsonValue()).toBe(stops);
 });
+
+test("Open now hides what is shut at this minute in the city, keeps places with unknown hours, and lifts at opening", async ({ page }) => {
+  await page.clock.install({ time: new Date("2026-12-08T20:00:00+09:00") });
+  await page.goto("/#/tokyo");
+  const title = page.locator("#explore-title");
+  await expect(title).toHaveText(/^[\d,]+ places in /);
+  const before = Number((await title.textContent())!.replace(/[^\d]/g, ""));
+
+  await page.getByRole("button", { name: "Open now" }).click();
+  await expect(page.getByRole("button", { name: "Open now" })).toHaveAttribute("aria-pressed", "true");
+  const sub = page.locator(".explore .explore-sub", { hasText: "closed at" });
+  await expect(sub).toHaveText(/^Hiding [\d,]+ closed at 20:00 Tokyo time$/);
+  const hidden = Number((await sub.textContent())!.match(/Hiding ([\d,]+)/)![1]!.replace(/,/g, ""));
+  expect(hidden).toBeGreaterThan(50);
+  await expect(title).toHaveText(new RegExp(`^${(before - hidden).toLocaleString("en-US")} places in `));
+  await expect(page.locator(".explore .place-row .open-status.tone-closed")).toHaveCount(0);
+  // Tokyo Tower runs to 23:00, so it stays.
+  expect(await page.evaluate((id) => !window.__wander.state.filters.value.closed!.has(id), TOWER.id)).toBe(true);
+
+  // At 9:00 the museums open, and the filter follows the clock without a tap.
+  await page.clock.setSystemTime(new Date("2026-12-09T10:00:00+09:00"));
+  await page.clock.runFor(61_000);
+  await expect(sub).toHaveText(/closed at 10:01 Tokyo time$/);
+  const later = Number((await sub.textContent())!.match(/Hiding ([\d,]+)|Nothing/)![1]?.replace(/,/g, "") ?? 0);
+  expect(later).toBeLessThan(hidden);
+});

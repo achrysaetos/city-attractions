@@ -5,7 +5,9 @@ import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
 import { formatTrip } from "../places.ts";
 import * as S from "../state.ts";
 import { GemMark, Icon, TierMark } from "./icons.tsx";
+import { formatClock } from "../hours.ts";
 import { openLabel } from "../openNow.ts";
+import { awayFrom } from "./OpenStatus.tsx";
 import { Thumb } from "./Photo.tsx";
 import { SavedEntry } from "./Saved.tsx";
 
@@ -16,7 +18,7 @@ const PAGE = 40;
 export function Explore({ hidden }: { hidden: boolean }) {
   const [limit, setLimit] = useState(PAGE);
   const load = S.load.value;
-  const { items, mustSee, gems } = S.explore.value;
+  const { items, mustSee, gems, shut } = S.explore.value;
   const cityName = S.city.value.name;
   const filtered = isActive(S.filters.value);
   const sort = S.sortOrder.value;
@@ -84,6 +86,12 @@ export function Explore({ hidden }: { hidden: boolean }) {
           {/* Until the map has drawn, the list holds the whole city, so it says so rather than "in view". */}
           {count === 0 ? `No ${noun(S.filters.value, 2)} ${where}` : `${count.toLocaleString()} ${noun(S.filters.value, count)} ${where}`}
         </h2>
+        {S.filters.value.closed && (
+          <p class="explore-sub">
+            {shut > 0 ? `Hiding ${shut.toLocaleString()} closed at` : "Nothing here is closed at"} {formatClock(S.cityTime.value.min)}
+            {awayFrom(S.city.value.zone) && ` ${cityName} time`}
+          </p>
+        )}
         {count === 0 ? (
           <p class="explore-sub">{filtered ? "Nothing here matches your filters." : "Zoom out or move the map to find more."}</p>
         ) : (
