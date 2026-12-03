@@ -5,3 +5,22 @@
 p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px 0 0; font-size: 0.875rem; }
 .open-dot { margin-right: 6px; width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex: none; }
 .open-tail { font-weight: 450; color: var(--ink-2); white-space: pre; }
+
+/* Place actions: one row of equal buttons, icon over label, so Save never wraps to a second line. */
+.detail-body .actions { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+.detail-body .actions .button { flex-direction: column; gap: 3px; min-height: 58px; padding: 6px 4px; border-radius: 14px; font-size: 0.8125rem; }
+.button.save.is-on { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+
+.saved-entry { position: absolute; top: 4px; right: 16px; display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 0 12px 0 10px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--ink); font-size: 0.875rem; font-weight: 650; z-index: 1; }
+.saved-entry .icon { color: var(--accent); }
+.saved-entry .count { color: var(--ink-2); font-weight: 500; font-variant-numeric: tabular-nums; }
+.saved-entry:active { background: var(--hover); }
+.explore .sheet-head:has(.saved-entry) .explore-title { padding-right: 104px; }
+
+.saved-head { display: flex; align-items: flex-start; gap: 10px; }
+.saved-head .back { margin: 2px 0 0 -6px; background: none; }
+.saved-titles { flex: 1; min-width: 0; }
+.saved-empty { margin: 4px 16px 20px; color: var(--ink-2); font-size: 0.9375rem; line-height: 1.45; }
+
+.place-meta > .open-status { flex-basis: 100%; font-size: 0.8125rem; }
+.place-meta > .open-status::before { content: none; }

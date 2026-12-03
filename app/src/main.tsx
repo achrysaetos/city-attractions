@@ -16,9 +16,10 @@ S.start();
 window.__wander = { map: null, state: S };
 render(<App />, document.getElementById("ui")!);
 
-Promise.all([import("./map/MapController.ts"), import("maplibre-gl/dist/maplibre-gl.css")]).then(
-  ([{ MapController }]) => {
+Promise.all([import("./map/MapController.ts"), import("./map/savedLayer.ts"), import("maplibre-gl/dist/maplibre-gl.css")]).then(
+  ([{ MapController }, { installSavedLayer }]) => {
     const controller = new MapController(document.getElementById("map")!);
+    installSavedLayer(controller.map);
     window.__wander.map = controller.map;
   },
   () => S.setMapIssue("style"),

@@ -6,6 +6,7 @@ import * as S from "../state.ts";
 import { PlaceButton } from "./Explore.tsx";
 import { GemMark, Icon, PlaceDisc } from "./icons.tsx";
 import { OpenStatus } from "./OpenStatus.tsx";
+import { SaveButton } from "./Saved.tsx";
 import { Photo, type PhotoCredit } from "./Photo.tsx";
 
 export type FactRow = { readonly kind: string; readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
@@ -107,6 +108,7 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
           <a class="button primary" href={city.directions(place)} target="_blank" rel="noopener">
             <Icon name="directions" size={18} /> Directions
           </a>
+          <SaveButton place={place} />
           <button type="button" class="button" onClick={share}>
             <Icon name="share" size={18} /> Share
           </button>

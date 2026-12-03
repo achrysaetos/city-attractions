@@ -7,6 +7,7 @@ import * as S from "../state.ts";
 import { GemMark, Icon } from "./icons.tsx";
 import { openLabel } from "../openNow.ts";
 import { Thumb } from "./Photo.tsx";
+import { SavedEntry } from "./Saved.tsx";
 
 const PAGE = 40;
 
@@ -56,6 +57,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
   return (
     <section class="explore" aria-labelledby="explore-title" hidden={hidden}>
       <div class="sheet-head" data-sheet-head>
+        <SavedEntry />
         <h2 id="explore-title" class="explore-title">
           {count === 0 ? `No ${noun(S.filters.value, 2)} in view` : `${count.toLocaleString()} ${noun(S.filters.value, count)} in view`}
         </h2>

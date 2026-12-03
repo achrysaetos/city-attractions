@@ -37,7 +37,7 @@ export function GemMark({ size = 14 }: { size?: number }) {
   );
 }
 
-type IconName = "close" | "chevron" | "search" | "copy" | "share" | "directions" | "wiki" | "locate" | "locate-on" | "locate-off" | "check" | "retry";
+type IconName = "close" | "chevron" | "search" | "copy" | "share" | "directions" | "wiki" | "locate" | "locate-on" | "locate-off" | "check" | "retry" | "bookmark" | "bookmark-on" | "back" | "walk";
 
 const ICON_PATHS: Record<IconName, string> = {
   close: "M6 6l12 12M18 6L6 18",
@@ -52,10 +52,14 @@ const ICON_PATHS: Record<IconName, string> = {
   "locate-off": "M3 11l18-8-8 18-2-8z",
   check: "M5 12l5 5L19 7",
   retry: "M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5",
+  bookmark: "M6.5 3.5h11v17L12 16.2l-5.5 4.3z",
+  "bookmark-on": "M6.5 3.5h11v17L12 16.2l-5.5 4.3z",
+  back: "M15 5l-7 7 7 7",
+  walk: "M13 4.5a1.5 1.5 0 1 0 0-.01M9.5 21l2.5-7 3 3v5M8 12l2-4.5 4 1.5 2 3.5h3M12 14l-1.5-4",
 };
 
 export function Icon({ name, size = 20 }: { name: IconName; size?: number }) {
-  const filled = name === "locate-on";
+  const filled = name === "locate-on" || name === "bookmark-on";
   return (
     <svg class={`icon icon-${name}`} width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" fill={filled ? "currentColor" : "none"} stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d={ICON_PATHS[name]} />
