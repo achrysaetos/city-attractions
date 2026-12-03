@@ -12,16 +12,16 @@ const HUE = {
 } as const;
 
 export const CATEGORIES = {
-  religious: { label: "Temples & shrines", short: "Temples", color: HUE.faith, glyph: "religious-buddhist", words: ["temple", "temples", "shrine", "shrines", "church", "churches", "mosque", "religious", "pagoda"] },
-  museum: { label: "Museums", short: "Museums", color: HUE.art, glyph: "museum", words: ["museum", "museums", "gallery", "galleries", "art"] },
-  nature: { label: "Parks & gardens", short: "Parks", color: HUE.green, glyph: "park", words: ["park", "parks", "garden", "gardens", "nature"] },
-  view: { label: "Views", short: "Views", color: HUE.sights, glyph: "observation-tower", words: ["view", "views", "viewpoint", "observatory", "observation deck", "skyline"] },
-  historic: { label: "History", short: "History", color: HUE.heritage, glyph: "castle", words: ["history", "historic", "historical", "castle", "castles", "ruins", "memorial"] },
-  architecture: { label: "Architecture", short: "Architecture", color: HUE.heritage, glyph: "building-alt1", words: ["architecture", "building", "buildings", "skyscraper"] },
-  neighborhood: { label: "Streets & markets", short: "Streets", color: HUE.street, glyph: "shop", words: ["market", "markets", "street", "streets", "shopping", "neighborhood", "neighbourhood"] },
-  entertainment: { label: "Fun", short: "Fun", color: HUE.street, glyph: "amusement-park", words: ["fun", "entertainment", "theme park", "zoo", "aquarium", "amusement"] },
-  sight: { label: "Sights", short: "Sights", color: HUE.sights, glyph: "attraction", words: ["sight", "sights", "attraction", "attractions", "landmark", "landmarks"] },
-} as const satisfies Record<string, { label: string; short: string; color: string; glyph: Glyph; words: readonly string[] }>;
+  religious: { label: "Temples & shrines", short: "Temples", color: HUE.faith, nouns: ["temple or shrine", "temples & shrines"], glyph: "religious-buddhist", words: ["temple", "temples", "shrine", "shrines", "church", "churches", "mosque", "religious", "pagoda"] },
+  museum: { label: "Museums", short: "Museums", color: HUE.art, nouns: ["museum", "museums"], glyph: "museum", words: ["museum", "museums", "gallery", "galleries", "art"] },
+  nature: { label: "Parks & gardens", short: "Parks", color: HUE.green, nouns: ["park or garden", "parks & gardens"], glyph: "park", words: ["park", "parks", "garden", "gardens", "nature"] },
+  view: { label: "Views", short: "Views", color: HUE.sights, nouns: ["viewpoint", "viewpoints"], glyph: "observation-tower", words: ["view", "views", "viewpoint", "observatory", "observation deck", "skyline"] },
+  historic: { label: "History", short: "History", color: HUE.heritage, nouns: ["historic site", "historic sites"], glyph: "castle", words: ["history", "historic", "historical", "castle", "castles", "ruins", "memorial"] },
+  architecture: { label: "Architecture", short: "Architecture", color: HUE.heritage, nouns: ["notable building", "notable buildings"], glyph: "building-alt1", words: ["architecture", "building", "buildings", "skyscraper"] },
+  neighborhood: { label: "Streets & markets", short: "Streets", color: HUE.street, nouns: ["street or market", "streets & markets"], glyph: "shop", words: ["market", "markets", "street", "streets", "shopping", "neighborhood", "neighbourhood"] },
+  entertainment: { label: "Fun", short: "Fun", color: HUE.street, nouns: ["fun place", "fun places"], glyph: "amusement-park", words: ["fun", "entertainment", "theme park", "zoo", "aquarium", "amusement"] },
+  sight: { label: "Sights", short: "Sights", color: HUE.sights, nouns: ["sight", "sights"], glyph: "attraction", words: ["sight", "sights", "attraction", "attractions", "landmark", "landmarks"] },
+} as const satisfies Record<string, { label: string; short: string; color: string; nouns: readonly [one: string, many: string]; glyph: Glyph; words: readonly string[] }>;
 
 export type Category = keyof typeof CATEGORIES;
 export const CATEGORY_KEYS = Object.keys(CATEGORIES) as Category[];

@@ -1,7 +1,7 @@
 import { useSignalEffect } from "@preact/signals";
 import { useState } from "preact/hooks";
 import { CATEGORIES, TIERS, type Place } from "../domain.ts";
-import { isActive, NO_FILTERS } from "../filters.ts";
+import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
 import { formatTrip } from "../places.ts";
 import * as S from "../state.ts";
 import { GemMark, Icon } from "./icons.tsx";
@@ -56,11 +56,13 @@ export function Explore({ hidden }: { hidden: boolean }) {
     <section class="explore" aria-labelledby="explore-title" hidden={hidden}>
       <div class="sheet-head" data-sheet-head>
         <h2 id="explore-title" class="explore-title">
-          {count === 0 ? "No places in view" : `${count.toLocaleString()} ${count === 1 ? "place" : "places"} in view`}
+          {count === 0 ? `No ${noun(S.filters.value, 2)} in view` : `${count.toLocaleString()} ${noun(S.filters.value, count)} in view`}
         </h2>
-        <p class="explore-sub">
-          {count > 0 ? (
-            <>
+        {count === 0 ? (
+          <p class="explore-sub">{filtered ? "Nothing here matches your filters." : "Zoom out or move the map to find more."}</p>
+        ) : (
+          !filtered && (
+            <p class="explore-sub">
               {mustSee > 0 && <span class="sum-must">{mustSee} must-see</span>}
               {mustSee > 0 && gems > 0 && " · "}
               {gems > 0 && (
@@ -68,14 +70,10 @@ export function Explore({ hidden }: { hidden: boolean }) {
                   <GemMark size={12} /> {gems} hidden {gems === 1 ? "gem" : "gems"}
                 </span>
               )}
-              {mustSee + gems === 0 && (filtered ? "Matching your filters" : count < 8 ? "Zoom out to see more" : "Worth a look")}
-            </>
-          ) : filtered ? (
-            "Nothing here matches your filters."
-          ) : (
-            "Zoom out or move the map to find more."
-          )}
-        </p>
+              {mustSee + gems === 0 && (count < 8 ? "Zoom out to see more" : "Worth a look")}
+            </p>
+          )
+        )}
         {S.here.value && count > 0 && (
           <div class="segmented" role="group" aria-label="Sort places">
             <button type="button" aria-pressed={sort === "near"} onClick={() => S.setSort("near")}>Nearest</button>
@@ -107,6 +105,15 @@ export function Explore({ hidden }: { hidden: boolean }) {
       )}
     </section>
   );
+}
+
+/** What the places in view are, in the words of the active filter: "hidden gems", "museums". */
+function noun(f: Filters, n: number): string {
+  const i = n === 1 ? 0 : 1;
+  const cat = f.cats !== "all" && f.cats.size === 1 ? CATEGORIES[[...f.cats][0]!] : null;
+  if (cat) return f.gemsOnly ? `hidden-gem ${cat.nouns[i]}` : cat.nouns[i];
+  if (f.gemsOnly) return f.cats === "all" ? ["hidden gem", "hidden gems"][i]! : ["matching hidden gem", "matching hidden gems"][i]!;
+  return f.cats === "all" ? ["place", "places"][i]! : ["matching place", "matching places"][i]!;
 }
 
 export function PlaceButton({ place, m, via }: { place: Place; m: number | null; via: "list" | "nearby" }) {
