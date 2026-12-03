@@ -2,6 +2,7 @@ import json, math, re, sys, unicodedata
 from pathlib import Path
 
 import categories
+import cities
 from area import city_area
 from osm import fetch_osm, locate_streets
 from pageviews import views_for
@@ -126,7 +127,7 @@ def gather(city):
             p.coords["osm"] = located[name]
             p.names.setdefault("name", name)
 
-    entities = fetch_entities(list(by_qid), ["en", lang, "zh" if lang != "zh" else "ja"])
+    entities = fetch_entities(list(by_qid), cities.label_langs(city))
     cls_labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
     for q, p in list(by_qid.items()):
         e = entities.get(q)
@@ -357,7 +358,23 @@ def build(slug, city):
     return doc
 
 
+def write_city_index(config):
+    index = []
+    for slug, c in config.items():
+        path = OUT / f"{slug}.json"
+        if path.exists():
+            index.append({"slug": slug, "name": c["name"], "center": c["center"], "bbox": c["bbox"],
+                          "count": len(json.loads(path.read_text())["places"]),
+                          "directions": cities.DIRECTIONS[c["directions"]]})
+    lines = ",\n".join(" " + json.dumps(e, ensure_ascii=False) for e in index)
+    (OUT / "cities.json").write_text(f"[\n{lines}\n]\n")
+
+
 if __name__ == "__main__":
-    cities = json.loads((ROOT / "cities.json").read_text())
-    for slug in sys.argv[1:] or cities:
-        build(slug, cities[slug])
+    config = cities.load()
+    unknown = [s for s in sys.argv[1:] if s not in config]
+    if unknown:
+        sys.exit(f"unknown city {', '.join(unknown)}; add it to cities.json (python3 add_city.py <name>)")
+    for slug in sys.argv[1:] or config:
+        build(slug, config[slug])
+    write_city_index(config)

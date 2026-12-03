@@ -1,7 +1,11 @@
-import re, urllib.parse
+import re, sys, urllib.parse
 from http_cache import fetch_json
 
-OVERPASS = "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+OVERPASS = [
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+]
 STREET_HIGHWAYS = "primary|secondary|tertiary|unclassified|residential|living_street|pedestrian|footway"
 
 SELECTORS = [
@@ -17,11 +21,20 @@ SELECTORS = [
 ]
 
 
+def overpass(query):
+    for i, endpoint in enumerate(OVERPASS):
+        try:
+            return fetch_json(endpoint, data="data=" + urllib.parse.quote(query), key=query, retries=3)
+        except Exception as e:
+            if i == len(OVERPASS) - 1:
+                raise
+            print(f"overpass: {endpoint} failed ({e}), trying the next mirror", file=sys.stderr)
+
+
 def fetch_osm(city):
     s, w, n, e = city["bbox"]
     body = "".join(f"{sel}({s},{w},{n},{e});" for sel in SELECTORS)
-    query = f"[out:json][timeout:600];({body});out center tags;"
-    data = fetch_json(OVERPASS, data="data=" + urllib.parse.quote(query))
+    data = overpass(f"[out:json][timeout:600];({body});out center tags;")
     places = []
     for el in data["elements"]:
         tags = el.get("tags", {})
@@ -44,7 +57,7 @@ def locate_streets(names, bbox):
     rx = "|".join(sorted({re.escape(x) for x in names}))
     q = (f'[out:json][timeout:300];way["highway"~"^({STREET_HIGHWAYS})$"]["name"~"^({rx})$"]'
          f'({s},{w},{n},{e});out center tags;')
-    data = fetch_json(OVERPASS, data="data=" + urllib.parse.quote(q))
+    data = overpass(q)
     by_name = {}
     for el in data["elements"]:
         c = el.get("center")

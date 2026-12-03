@@ -2,18 +2,31 @@
   "tokyo": {
     "name": "Tokyo",
     "wikidata": "Q1490",
-    "bbox": [35.50, 138.94, 35.90, 139.93],
+    "bbox": [35.5, 138.94, 35.9, 139.93],
     "center": [139.75, 35.68],
     "local_lang": "ja",
-    "wikivoyage_prefix": "Tokyo"
+    "extra_langs": ["zh"],
+    "wikivoyage_prefix": "Tokyo",
+    "directions": "google"
   },
   "shanghai": {
     "name": "Shanghai",
     "wikidata": "Q8686",
-    "bbox": [30.68, 120.85, 31.88, 122.00],
+    "bbox": [30.68, 120.85, 31.88, 122.0],
     "center": [121.47, 31.23],
     "local_lang": "zh",
+    "extra_langs": ["ja"],
     "wikivoyage_prefix": "Shanghai",
+    "directions": "amap",
     "osm_boundary": "R913067"
+  },
+  "kyoto": {
+    "name": "Kyoto",
+    "wikidata": "Q34600",
+    "bbox": [34.87, 135.55, 35.33, 135.88],
+    "center": [135.768, 35.012],
+    "local_lang": "ja",
+    "wikivoyage_prefix": "Kyoto",
+    "directions": "google"
   }
 }

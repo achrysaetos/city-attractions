@@ -1,4 +1,5 @@
-import re, time
+import re
+from urllib.parse import quote
 from http_cache import fetch, fetch_json
 
 API = "https://en.wikivoyage.org/w/api.php"
@@ -60,18 +61,14 @@ def clean(text):
 
 def page_texts(prefix):
     for title in district_titles(prefix):
-        raw = fetch(f"https://en.wikivoyage.org/w/index.php?title={title.replace(' ', '_')}&action=raw")
+        raw = fetch(f"https://en.wikivoyage.org/w/index.php?title={quote(title.replace(' ', '_'))}&action=raw")
         if raw:
             yield title, raw
 
 
 def fetch_listings(prefix):
     out = []
-    for title in district_titles(prefix):
-        raw = fetch(f"https://en.wikivoyage.org/w/index.php?title={title.replace(' ', '_')}&action=raw")
-        time.sleep(0.2)
-        if not raw:
-            continue
+    for title, raw in page_texts(prefix):
         for m in LISTING.finditer(raw):
             tpl, _ = split_template(raw, m.start())
             kind, f = parse_fields(tpl)

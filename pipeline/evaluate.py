@@ -73,6 +73,19 @@ def duplicates(places, top):
     return pairs
 
 
+def full(b):
+    """A hand-written entry ({"names", "lat", "lon", "kind": "icon" | "gem"}) in the resolved form."""
+    if b["kind"] not in ("icon", "gem"):
+        return b
+    icon = b["kind"] == "icon"
+    return {**b, "kind": "place", "must_see": icon, "icon_votes": 3 if icon else 0, "gem_votes": 0 if icon else 1,
+            "area_votes": 0, "cats_ok": None, "radius_m": 0, "confirmed": False}
+
+
+def share(hits, total):
+    return round(hits / total, 3) if total else None
+
+
 def votes(b):
     return b["icon_votes"] + b["gem_votes"] + b["area_votes"]
 
@@ -81,7 +94,7 @@ def evaluate(slug, places=None):
     city = json.loads((ROOT / "cities.json").read_text())[slug]
     if places is None:
         places = json.loads((OUT / f"{slug}.json").read_text())["places"]
-    bench = json.loads((ROOT / "benchmarks" / f"{slug}.json").read_text())
+    bench = [full(b) for b in json.loads((ROOT / "benchmarks" / f"{slug}.json").read_text())]
     jpath = ROOT / "benchmarks" / "judgments" / f"{slug}.json"
     judged = json.loads(jpath.read_text()) if jpath.exists() else {}
 
@@ -98,15 +111,16 @@ def evaluate(slug, places=None):
     for g, items in groups.items():
         hits = [(b, find(b, places)) for b in items]
         found = [(b, p) for b, p in hits if p]
-        m[f"{g}_found"] = round(len(found) / len(items), 3)
+        m[f"{g}_found"] = share(len(found), len(items))
         detail[g] = hits
     ms = detail["must_see"]
-    m["must_see_top100"] = round(sum(1 for b, p in ms if p and p["rank"] <= TOP) / len(ms), 3)
+    m["must_see_top100"] = share(sum(1 for b, p in ms if p and p["rank"] <= TOP), len(ms))
     ranks = sorted(p["rank"] for b, p in ms if p)
     m["must_see_median_rank"] = ranks[len(ranks) // 2] if ranks else None
 
     matched = [(b, p) for g in ("must_see", "notable", "gem", "area") for b, p in detail[g] if p]
-    m["category_ok"] = round(sum(1 for b, p in matched if p["cat"] in b["cats_ok"]) / len(matched), 3)
+    typed = [(b, p) for b, p in matched if b["cats_ok"]]
+    m["category_ok"] = share(sum(1 for b, p in typed if p["cat"] in b["cats_ok"]), len(typed))
     misplaced = [(b, p, placement_error_km(b, p)) for b, p in matched
                  if b["confirmed"] and placement_error_km(b, p) > SLACK_KM]
     m["misplaced"] = len(misplaced)
@@ -136,9 +150,9 @@ def evaluate(slug, places=None):
     m["gem_share"] = round(sum(1 for p in places if p["tier"] == "gem") / len(places), 3)
 
     parts = [m["must_see_top100"], m["icon_tier_hit"], m["must_see_found"], m["notable_found"], m["gem_found"], m["area_found"],
-             m["category_ok"], 1 - m["misplaced"] / len(matched), 1 - m["closed_present"] / max(1, len(closed)),
-             1 - min(1, m["dupes_top300"] / 30)]
-    parts += [m[k] for k in ("p@100", "p@300", "gem_tier_yes") if m[k] is not None]
+             m["category_ok"], 1 - m["misplaced"] / max(1, len(matched)), 1 - m["closed_present"] / max(1, len(closed)),
+             1 - min(1, m["dupes_top300"] / 30), m["p@100"], m["p@300"], m["gem_tier_yes"]]
+    parts = [x for x in parts if x is not None]
     m["quality"] = round(sum(parts) / len(parts), 4)
     return m, {"detail": detail, "misplaced": misplaced, "closed": closed, "outside": outside, "dups": dups,
                "judged": judged}
@@ -155,7 +169,7 @@ def report(slug, m, x):
         print(f"  {g} missing ({len(miss)}): {', '.join(miss)}")
     for b, p, err in sorted(x["misplaced"], key=lambda t: -t[2]):
         print(f"  misplaced {err:5.2f} km  {p['name']} (rank {p['rank']}, bench {b.get('coord_src')})")
-    wrong = [(b, p) for g in x["detail"].values() for b, p in g if p and p["cat"] not in b["cats_ok"]]
+    wrong = [(b, p) for g in x["detail"].values() for b, p in g if p and b["cats_ok"] and p["cat"] not in b["cats_ok"]]
     for b, p in wrong:
         print(f"  category {p['cat']:13} want {'/'.join(b['cats_ok'])}: {p['name']}")
     for b, p in x["closed"]:
@@ -183,7 +197,7 @@ if __name__ == "__main__":
             print(json.dumps({"city": slug, **m}))
         else:
             report(slug, m, x)
-        if m["must_see_found"] < MIN_MUST_SEE:
+        if (m["must_see_found"] or 0) < MIN_MUST_SEE:
             short.append(slug)
     if short:
         sys.exit(f"must-see recall below {MIN_MUST_SEE:.0%} for: {', '.join(short)}")
