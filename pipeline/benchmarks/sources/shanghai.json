@@ -15257,7 +15257,13 @@
    ],
    "icon_sources": [
     "Frommer's - Frommer's Favorite Experiences in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.229706,
+    "lon": 121.488017,
+    "why": "audit 2026-12-03: Cang Bao Lou antiques building by Yu Garden; bench point right. The market trades on as 新藏宝楼 in the adjacent Fumin building (w389701788) (yicai 2026).",
+    "osm": "w428179913"
+   }
   },
   {
    "names": [
@@ -15606,7 +15612,11 @@
    "area_sources": [
     "Frommer's - Walking Tour 1 in Shanghai: The Bund",
     "SmartShanghai - Touring Jewish Shanghai with Dvir Bar-Gal"
-   ]
+   ],
+   "audit": {
+    "qid": "Q11140758",
+    "why": "audit 2026-12-03: the Peace Hotel's historic north building is Sassoon House (Q11140758); Q377875 is the Fairmont hotel business"
+   }
   },
   {
    "names": [
@@ -15992,7 +16002,14 @@
    ],
    "topic_sources": [
     "Frommer's - Temples, Mosques and Churches in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.217528,
+    "lon": 121.469284,
+    "why": "audit 2026-12-03: Church (基督教诸圣堂, 425 Fuxing Middle Rd) not in app; Wikidata coord matches OSM way.",
+    "osm": "w405416231",
+    "qid": "Q16322342"
+   }
   },
   {
    "names": [
@@ -16114,7 +16131,8 @@
     "湖心亭茶楼",
     "Huxinting Teahouse Huxinting Chashi",
     "Huxinting (Mid-Lake Pavilion) Teahouse",
-    "湖心亭"
+    "湖心亭",
+    "Hu Xin Ting (Mid-Lake Pavilion Teahouse)"
    ],
    "kind": "icon_candidate",
    "category": "historic",
@@ -16133,7 +16151,12 @@
    ],
    "area_sources": [
     "Frommer's - Walking Tour 3 in Shanghai: Nanshi (Old Chinese City)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App has Hu Xin Ting (Mid-Lake Pavilion Teahouse) 湖心亭 in Yu Garden lake; names already match, but bench coord/osm (n12290048060, a chess-and-card teahouse '申城茶楼棋牌' in Pudong countryside) is wrong. Fix bench lat/lon to the app point.",
+    "lat": 31.228658,
+    "lon": 121.487421
+   }
   },
   {
    "names": [
@@ -16181,7 +16204,14 @@
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)",
     "SmartShanghai - Shanghai is More Than Money: These Nine Temples Prove It (2020)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.219817,
+    "lon": 121.477001,
+    "why": "audit 2026-12-03: Buddhist temple at 271 Ji'an Rd, Huangpu; OSM and Wikidata agree with bench point.",
+    "osm": "w508909419",
+    "qid": "Q59599688"
+   }
   },
   {
    "names": [
@@ -16938,7 +16968,13 @@
    "what": "Night market in Qibao, Minhang District",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.14478,
+    "lon": 121.35666,
+    "why": "audit 2026-12-03: The OSM marketplace node 'Night market' is about 1.3 km south of Qibao old town, the only mapped candidate. It is listed only in SmartShanghai's market listings, and its current operation is unconfirmed. The app's Qibao ancient town entry is a different place.",
+    "osm": "n13738812501"
+   }
   },
   {
    "names": [
@@ -16983,7 +17019,14 @@
    ],
    "icon_sources": [
     "Y Travel Blog - Things to do in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.216043,
+    "lon": 121.464372,
+    "why": "audit 2026-12-03: Sinan Mansions villa block; bench point right. App has Sinan Road (street), not the estate.",
+    "osm": "w494309300",
+    "qid": "Q16928527"
+   }
   },
   {
    "names": [
@@ -17012,7 +17055,14 @@
    ],
    "gem_sources": [
     "Culture Trip - An Alternative Guide to Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2435,
+    "lon": 121.47,
+    "why": "audit 2026-12-03: Suzhou Creek not in app; bench coordinate is Wikidata's point in Suzhou city (Jiangsu). Central Shanghai stretch near Sihang Warehouse given.",
+    "osm": "r9064903",
+    "qid": "Q907674"
+   }
   },
   {
    "names": [
@@ -17135,7 +17185,13 @@
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)",
     "Lonely Planet - Must-see attractions in French Concession"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2084,
+    "lon": 121.4344,
+    "why": "audit 2026-12-03: Ferguson Lane (武康庭), 376 Wukang Rd; bench osm n9854733755 is a bus stop at Wuning S Rd/Kangding Rd.",
+    "osm": "w621175030"
+   }
   },
   {
    "names": [
@@ -17222,7 +17278,14 @@
    ],
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2405,
+    "lon": 121.4955,
+    "why": "audit 2026-12-03: Riverside promenade facing the Bund is the Lujiazui stretch of 滨江大道 (Q15940438); bench way w1155731212 is a 滨江大道 segment 3 km south at Tangqiao. Not in app (Lujiazui Green is a different park). OSM has the promenade only as several highway segments named 滨江大道.",
+    "osm": "w165166862",
+    "qid": "Q15940438"
+   }
   },
   {
    "names": [
@@ -17537,7 +17600,14 @@
    "area_sources": [
     "Culture Trip - The Ultimate Neighbourhood Guide to Shanghai",
     "Cathay Pacific - The traveller's guide to Shanghai neighbourhoods"
-   ]
+   ],
+   "audit": {
+    "lat": 31.266442,
+    "lon": 121.500779,
+    "why": "audit 2026-12-03: Hongkou district (incl. North Bund) not in app; app's 'North Bund and Shikumen Houses' is a narrower Wikivoyage listing 1.6 km away. District-level area entry.",
+    "osm": "n244080559",
+    "qid": "Q661364"
+   }
   },
   {
    "names": [
@@ -17609,7 +17679,13 @@
    "what": "Song-dynasty themed show park in the former Expo site, Pudong",
    "icon_sources": [
     "Trip.com - Top 50 Best Things to Do in Shanghai (Trip.Best ranking)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.1855,
+    "lon": 121.4805,
+    "why": "audit 2026-12-03: Shanghai Songcheng is in the Expo Park at 1750 Shibo Ave (former Expo Grand Stage / No.3 Steel rolling workshop), ~200 m from Shibo Avenue metro (smartshanghai, offpeaktrip). Bench osm w107039362 is Songjiang University Town station. Not mapped in OSM (no 宋城 feature found near Expo); coordinate approximate.",
+    "qid": "Q109417895"
+   }
   },
   {
    "names": [
@@ -17794,7 +17870,14 @@
    "gem_sources": [
     "Qunar 去哪儿攻略 - 上海榜单: 网红拍照地，张张都能当壁纸 (18.9W views)",
     "Qunar 去哪儿攻略 - 上海榜单: 上海文艺之旅 (8.6W views)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.233315,
+    "lon": 121.468213,
+    "why": "audit 2026-12-03: MoCA Shanghai glasshouse in People's Park; OSM/Wikidata at bench point. Still listed as a venue (Wikipedia, smartshanghai), no closure found.",
+    "osm": "w40324703",
+    "qid": "Q3329586"
+   }
   },
   {
    "names": [
@@ -17815,7 +17898,13 @@
    ],
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.213774,
+    "lon": 121.495192,
+    "why": "audit 2026-12-03: Benchmark point is the OSM building itself (399 Lujiabang Rd). No app place within 0.5 km under any market name. Four icon-list mentions (NatGeo, AFAR, TripAdvisor, Wanderlog) as the place to get clothes tailored.",
+    "osm": "w197403279"
+   }
   },
   {
    "names": [
@@ -18014,7 +18103,14 @@
    "what": "Water park in Minhang District",
    "icon_sources": [
     "Frommer's - Shanghai Attractions (63 results, alphabetical, not ranked)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.141103,
+    "lon": 121.367625,
+    "why": "audit 2026-12-03: Dino Beach water park (热带风暴水上乐园), 78 Xinzhen Rd, Minhang; bench point is the OSM way.",
+    "osm": "w888883225",
+    "qid": "Q109365346"
+   }
   },
   {
    "names": [
@@ -18108,7 +18204,13 @@
    "what": "Concert hall of the Shanghai Conservatory of Music, Xuhui District",
    "icon_sources": [
     "Frommer's - Shanghai Attractions (63 results, alphabetical, not ranked)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.215325,
+    "lon": 121.449398,
+    "why": "audit 2026-12-03: He Luting Concert Hall, Shanghai Conservatory, 20 Fenyang Rd; OSM node at bench point. No Wikidata item found.",
+    "osm": "n5311531524"
+   }
   },
   {
    "names": [
@@ -18358,7 +18460,14 @@
    "what": "Theatre in the Shanghai Centre on West Nanjing Road, Jing'an District",
    "icon_sources": [
     "Frommer's - Shanghai Attractions (63 results, alphabetical, not ranked)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.228717,
+    "lon": 121.447269,
+    "why": "audit 2026-12-03: Theatre inside the Shanghai Centre (上海商城), 1376 W Nanjing Rd; no separate OSM theatre element, so the host complex w255637434 (shop=mall) is the best match. Bench QID Q7488411 is the Shanghai Centre complex, not the theatre.",
+    "osm": "w255637434",
+    "qid": "Q7488411"
+   }
   },
   {
    "names": [
@@ -18405,7 +18514,14 @@
    "what": "Concert arena, Xuhui District",
    "icon_sources": [
     "Frommer's - Shanghai Attractions (63 results, alphabetical, not ranked)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.183313,
+    "lon": 121.433707,
+    "why": "audit 2026-12-03: 上海大舞台 is the Shanghai Indoor Stadium (上海体育馆), Xujiahui; OSM stadium way carries Q3272710.",
+    "osm": "w47229124",
+    "qid": "Q3272710"
+   }
   },
   {
    "names": [
@@ -18588,7 +18704,14 @@
    ],
    "official_sources": [
     "Shanghai International Services Portal - Ultimate guide to Huangpu's riverside wonders (2025)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.172,
+    "lon": 121.458,
+    "why": "audit 2026-12-03: Nominatim gave a residential compound, 滨江小区 (w1431485135), at the south end. OSM has no polygon for the West Bund (徐汇滨江) itself; its spine is Longteng Avenue, and the museum cluster (West Bund Museum, West Bund Art Center, Long Museum, Yuz) sits around 31.165-31.186. Nine mentions in the benchmark (Culture Trip, Independent, Time Out, Cathay, Mr & Mrs Smith, SmartShanghai parks). Caution: once moved here, the evaluator will match 'West Bund' to the app's 'West Bund Museum' by containment, which is a part, not the district. Add the district as its own place.",
+    "osm": "w233044103",
+    "qid": "Q7488430"
+   }
   },
   {
    "names": [
@@ -18645,7 +18768,8 @@
    "names": [
     "Yifu Theatre",
     "Tianchan Theatre",
-    "逸夫舞台"
+    "逸夫舞台",
+    "Tianchan Beijing Opera Center and Yifu Theater"
    ],
    "kind": "icon_candidate",
    "category": "entertainment",
@@ -18653,7 +18777,12 @@
    "what": "Peking opera theatre near People's Square, Huangpu District",
    "icon_sources": [
     "Frommer's - Shanghai Attractions (63 results, alphabetical, not ranked)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App has the Wikivoyage listing 'Tianchan Beijing Opera Center and Yifu Theater' at Fuzhou Rd 701, ~70 m from bench; 'Yifu Theatre' vs 'Theater' spelling blocks the containment match.",
+    "lat": 31.23388,
+    "lon": 121.47309
+   }
   },
   {
    "names": [
@@ -18806,7 +18935,8 @@
    "gem_sources": [
     "Atlas Obscura - Shanghai places (things-to-do/shanghai-china and individual place pages)",
     "Culture Trip - 16 Alternative And Unique Things To Do In Shanghai"
-   ]
+   ],
+   "excluded": "not_a_place: InterContinental Shanghai Wonderland is a hotel (OSM tourism=hotel)."
   },
   {
    "names": [
@@ -18855,7 +18985,13 @@
    ],
    "icon_sources": [
     "TripAdvisor - Things to Do in Shanghai, Top Attractions (2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.221869,
+    "lon": 121.538819,
+    "why": "audit 2026-12-03: OSM node sits at the Science & Technology Museum metro station, the right spot. SmartShanghai lists it as open daily, 10am-8pm. It is a knock-off market that TripAdvisor and Atlas Obscura send tourists to. The app has only the museum, 170 m away.",
+    "osm": "n14059298677"
+   }
   },
   {
    "names": [
@@ -19010,7 +19146,13 @@
    "what": "Jackie Chan film memorabilia museum, Putuo District",
    "gem_sources": [
     "SmartShanghai - Offbeat Museums (Apr 2019)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.224064,
+    "lon": 121.39366,
+    "why": "audit 2026-12-03: Jackie Chan Film Gallery, Changfeng Ecological Business Hub, Putuo (Shanghai Daily); Wikidata coordinate in Changfeng area. No OSM element found and current opening status could not be confirmed.",
+    "qid": "Q48915108"
+   }
   },
   {
    "names": [
@@ -19087,7 +19229,8 @@
    "names": [
     "City God Temple (Zhujiajiao)",
     "Zhujiajiao City God Temple",
-    "朱家角城隍庙"
+    "朱家角城隍庙",
+    "The Town God Temple"
    ],
    "kind": "gem",
    "category": "religious",
@@ -19095,7 +19238,12 @@
    "what": "Town City God temple in Zhujiajiao, Qingpu District",
    "gem_sources": [
     "SmartShanghai - [Outbound]: The Hermit's Guide To Zhujiajiao (Nov 2019)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App's Wikivoyage 'The Town God Temple' (Chenghuangmiao) in Zhujiajiao sits at the same point as OSM n5388179122 (Q134613489).",
+    "lat": 31.110475,
+    "lon": 121.048967
+   }
   },
   {
    "names": [
@@ -19217,7 +19365,14 @@
    "what": "Low-lying estuary island with wetlands, Chongming District",
    "gem_sources": [
     "Culture Trip - 16 Alternative And Unique Things To Do In Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.323068,
+    "lon": 121.951561,
+    "why": "audit 2026-12-03: Hengsha Island not in app; OSM island relation carries Q1834296.",
+    "osm": "r3292766",
+    "qid": "Q1834296"
+   }
   },
   {
    "names": [
@@ -19262,7 +19417,13 @@
    "gem_sources": [
     "Culture Trip - 10 Incredible Places in Shanghai Only Locals Know About",
     "Culture Trip - 16 Alternative And Unique Things To Do In Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2265,
+    "lon": 121.4649,
+    "why": "audit 2026-12-03: The dragon pillar stands at the Yan'an Rd / North-South Elevated interchange (延安东路立交); bench osm r17021174 is Zhulong community boundary in Songjiang. No OSM element for the pillar itself; junction way given.",
+    "osm": "w1472885128"
+   }
   },
   {
    "names": [
@@ -19309,7 +19470,14 @@
     "Afar - Exploring Shanghai's Outskirts (2020)",
     "Time Out Shanghai - The best day trips, weekend getaways and short breaks from Shanghai",
     "Culture Trip - The 17 Best Day Trips From Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.65923,
+    "lon": 121.589325,
+    "why": "audit 2026-12-03: Chongming Island not in app (only places on it, e.g. Dongping Forest Park, Chongming Confucian Temple). OSM place=island relation carries Q378223; Wikidata point lies on the island.",
+    "osm": "r3292765",
+    "qid": "Q378223"
+   }
   },
   {
    "names": [
@@ -19404,7 +19572,8 @@
    "what": "Bookshop with secret back garden on Hunan Road, Xuhui District",
    "gem_sources": [
     "Time Out Shanghai - Shanghai Walks: Hidden French Concession"
-   ]
+   ],
+   "excluded": "not_a_place: 1984 Bookstore is a bookshop (shop); bench osm n3684766682 is the Foreign Languages Bookstore on Fuzhou Rd, a different shop."
   },
   {
    "names": [
@@ -19420,7 +19589,8 @@
    "what": "Former consulate villa and garden on Yongfu Road, Xuhui District",
    "gem_sources": [
     "Time Out Shanghai - Shanghai Walks: Hidden French Concession"
-   ]
+   ],
+   "excluded": "not_a_place: Yongfoo Elite is a private members' club/restaurant (200 Yongfu Rd); bench osm w1243362838 is a housing estate in Fengxian."
   },
   {
    "names": [
@@ -19466,7 +19636,14 @@
    ],
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.270904,
+    "lon": 121.480636,
+    "why": "audit 2026-12-03: Correct road; one of the 12 central heritage zones (Lu Xun's residence is at Lane 132). The app has the Lu Xun sites but not the street itself.",
+    "osm": "w1005002200",
+    "qid": "Q15943979"
+   }
   },
   {
    "names": [
@@ -19595,7 +19772,14 @@
    "topic_sources": [
     "Lonely Planet - Must-see attractions in Hongkou & North Shanghai",
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.266476,
+    "lon": 121.477307,
+    "why": "audit 2026-12-03: H.H. Kung mansion (孔公馆), 250 Duolun Rd; OSM node tourism=attraction at bench point.",
+    "osm": "n9949050742",
+    "qid": "Q55694617"
+   }
   },
   {
    "names": [
@@ -19626,7 +19810,14 @@
    "what": "Street of 1914 red-brick garden houses, Hongkou District",
    "gem_sources": [
     "That's Shanghai - Lovely Lanes (Hongkou literary lanes, 2013)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.256229,
+    "lon": 121.486233,
+    "why": "audit 2026-12-03: Correct road (Hongkou). Mentioned only in a 2013 That's Shanghai lanes piece.",
+    "osm": "w1329967878",
+    "qid": "Q15929423"
+   }
   },
   {
    "names": [
@@ -19710,7 +19901,13 @@
    "what": "Half-abandoned rural village, Jiading District",
    "gem_sources": [
     "RADII - Halloween Special: Ghosts Still Haunt this Abandoned Town in Rural Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.496376,
+    "lon": 121.24533,
+    "why": "audit 2026-12-03: OSM hamlet 陶家村 in north Jiading at bench point; could not confirm from web sources that this is the 'half-abandoned village' meant. Low confidence.",
+    "osm": "n10217134121"
+   }
   },
   {
    "names": [
@@ -19728,7 +19925,13 @@
    "what": "Ming-era Taoist temple behind a Nanjing Road door, Huangpu District",
    "gem_sources": [
     "Sixth Tone - The Many Lives of Hong Temple"
-   ]
+   ],
+   "audit": {
+    "lat": 31.238238,
+    "lon": 121.476217,
+    "why": "audit 2026-12-03: Hong Temple (虹庙), Taoist, off Nanjing E Rd; OSM node at bench point. No Wikidata item found.",
+    "osm": "n11101896468"
+   }
   },
   {
    "names": [
@@ -19766,7 +19969,14 @@
    "what": "Shikumen-lined street in Jing'an District",
    "area_sources": [
     "Lonely Planet - Discover the best neighborhoods to visit in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.229966,
+    "lon": 121.454772,
+    "why": "audit 2026-12-03: Correct road. Mentioned in passing by LP.",
+    "osm": "w240666069",
+    "qid": "Q16928542"
+   }
   },
   {
    "names": [
@@ -19831,7 +20041,13 @@
    ],
    "topic_sources": [
     "Mafengwo 马蜂窝 - 上海攻略 overview (unranked places mentioned)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.204016,
+    "lon": 121.433137,
+    "why": "audit 2026-12-03: Correct road (Xuhui, by Wukang Mansion). It is only mentioned in passing by Lonely Planet and Mafengwo.",
+    "osm": "w657297357"
+   }
   },
   {
    "names": [
@@ -19859,7 +20075,13 @@
     "The Telegraph - 48 hours in... Shanghai, an insider guide (Lee Cobaj, Jan 2020, via Yahoo syndication)",
     "Time Out Shanghai - Things to Do hub: featured Shanghai museums and parks (2024)",
     "Qunar 去哪儿攻略 - 上海榜单: 上海小长假周末必玩榜 (度假研究所, 20.7W views, last edited 2020-11-23)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: The app has Changle Road (Q15917322, 长乐路) but pins it 1.7 km west, so the name match fails the 1 km reach. The benchmark QID Q32172573 is a zh disambiguation page. Set the benchmark qid to Q15917322, or move the app point east, and it will match.",
+    "qid": "Q15917322",
+    "lat": 31.216802,
+    "lon": 121.437375
+   }
   },
   {
    "names": [
@@ -19875,7 +20097,14 @@
    "area_sources": [
     "Lonely Planet - Top things to do in Shanghai",
     "Lonely Planet - Discover the best neighborhoods to visit in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.218647,
+    "lon": 121.451683,
+    "why": "audit 2026-12-03: Correct road. Lonely Planet mentions it only for the street-food corner at Changle Rd.",
+    "osm": "w13866211",
+    "qid": "Q110105835"
+   }
   },
   {
    "names": [
@@ -19902,7 +20131,13 @@
    "what": "Old City street near Yu Garden, Huangpu District",
    "area_sources": [
     "Lonely Planet - Discover the best neighborhoods to visit in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.228499,
+    "lon": 121.486321,
+    "why": "audit 2026-12-03: Correct pedestrian street into the Yuyuan bazaar. The app already covers the area through Yu Garden and Old City.",
+    "osm": "w33683251"
+   }
   },
   {
    "names": [
@@ -19914,7 +20149,13 @@
    "what": "Street near People's Square, Huangpu District",
    "area_sources": [
     "Lonely Planet - Top things to do in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.23679,
+    "lon": 121.47338,
+    "why": "audit 2026-12-03: LP places 'Jinhua Rd' street-food stalls on East Nanjing Rd. OSM has a short 金华路 just north of Nanjing E Rd. Nominatim found a convenience store in Qingpu (n11141583520).",
+    "osm": "w51317415"
+   }
   },
   {
    "names": [
@@ -19930,7 +20171,14 @@
    "what": "Old street beside Sinan Road, Huangpu District",
    "area_sources": [
     "China Highlights - Top 5 Old Streets in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.218706,
+    "lon": 121.461145,
+    "why": "audit 2026-12-03: Correct road (St Nicholas Church is on it). From China Highlights' old-streets list.",
+    "osm": "w47226288",
+    "qid": "Q16928535"
+   }
   },
   {
    "names": [
@@ -19963,7 +20211,14 @@
    "what": "Old residential street, Jing'an District",
    "area_sources": [
     "China Highlights - Top 5 Old Streets in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.228359,
+    "lon": 121.430845,
+    "why": "audit 2026-12-03: Correct road. From China Highlights' old-streets list.",
+    "osm": "w47087474",
+    "qid": "Q112207666"
+   }
   },
   {
    "names": [
@@ -19989,7 +20244,14 @@
    "icon_sources": [
     "National Geographic Traveller (UK) - How to spend the perfect day in Shanghai, China's rapidly transforming megacity (Nov 2025 issue)",
     "Time Out Shanghai - Things to Do hub: featured Shanghai museums and parks (2024)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.216649,
+    "lon": 121.442273,
+    "why": "audit 2026-12-03: Correct road (other ways: w492977116, w1117800969). NatGeo, Time Out, SCMP and China Highlights all feature it as the FFC's café and boutique street. Not in the app at all.",
+    "osm": "w438516308",
+    "qid": "Q109343143"
+   }
   },
   {
    "names": [
@@ -20026,12 +20288,19 @@
    "what": "Lane district street in the Former French Concession, Huangpu District",
    "area_sources": [
     "China Highlights - Shanghai walking tours"
-   ]
+   ],
+   "audit": {
+    "lat": 31.208828,
+    "lon": 121.462556,
+    "why": "audit 2026-12-03: Correct road. One China Highlights walking tour mentions its alleys.",
+    "osm": "w1064398313"
+   }
   },
   {
    "names": [
     "Huaihai Fang",
-    "淮海坊"
+    "淮海坊",
+    "Xiafeifang Former Site"
    ],
    "kind": "area",
    "category": "historic",
@@ -20042,7 +20311,12 @@
    "what": "New-style lilong at Lane 927 Huaihai Middle Road, Huangpu District",
    "area_sources": [
     "China Highlights - Inside Shanghai's Lilongs"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: 霞飞坊 is the old name of 淮海坊 (OSM old_name). The app's 'Xiafeifang Former Site' is 80 m from the benchmark polygon.",
+    "lat": 31.218476,
+    "lon": 121.455297
+   }
   },
   {
    "names": [
@@ -20059,7 +20333,13 @@
    "what": "Shikumen lilong at 100 Nanchang Road, Huangpu District",
    "area_sources": [
     "China Highlights - Inside Shanghai's Lilongs"
-   ]
+   ],
+   "audit": {
+    "lat": 31.22142,
+    "lon": 121.46429,
+    "why": "audit 2026-12-03: Nominatim gave a university building in Pudong (w180252134). 老渔阳里 is Lane 100 Nanchang Rd. Its No. 2 house is the New Youth editorial office and CPC founding-group site, now a small museum, which OSM maps.",
+    "osm": "w693448183"
+   }
   },
   {
    "names": [
@@ -20100,7 +20380,14 @@
    ],
    "official_sources": [
     "Shanghai Municipal People's Government English portal - Travel in Shanghai > Places to Go > Scenic Spots ('Must-Visit Attractions', 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.209022,
+    "lon": 121.45785,
+    "why": "audit 2026-12-03: Correct heritage polygon (1930 shikumen lane, Shaanxi S Rd at Jianguo W Rd). Not in the app.",
+    "osm": "w488963050",
+    "qid": "Q11123748"
+   }
   },
   {
    "names": [
@@ -20116,7 +20403,13 @@
    "what": "Lilong lane compound in the Former French Concession",
    "area_sources": [
     "China Highlights - Inside Shanghai's Lilongs"
-   ]
+   ],
+   "audit": {
+    "lat": 31.22152,
+    "lon": 121.454,
+    "why": "audit 2026-12-03: 长乐村 (Cathay Cottages, Lane 39 Shaanxi S Rd / Changle Rd). The QID coordinate matches the spot. OSM has no element named 长乐村 there, so the lane would need mapping or a coordinate-only entry. Only the China Highlights lilong article mentions it.",
+    "qid": "Q19853919"
+   }
   },
   {
    "names": [
@@ -20134,7 +20427,14 @@
    "area_sources": [
     "China Highlights - Inside Shanghai's Lilongs",
     "SmartShanghai - Walking into the lanes of Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.229821,
+    "lon": 121.45363,
+    "why": "audit 2026-12-03: Correct heritage polygon (Lane 1025, Nanjing W Rd). Lane guides from China Highlights and SmartShanghai cover it.",
+    "osm": "w475007710",
+    "qid": "Q15919193"
+   }
   },
   {
    "names": [
@@ -20154,7 +20454,12 @@
    "area_sources": [
     "Shanghai Daily - Walks through the city's history",
     "China Highlights - The Former French Concession"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: The source (China Highlights) says 'Fuxing Road', which is exactly the app's Wikivoyage entry 复兴路. The benchmark is pinned to the West Fuxing section, 1.63 km from the app point on Middle Fuxing Rd, beyond the 1 km reach. Caveat: if the benchmark strictly means 复兴西路 (its QID), the app entry is the wider road, not the same item. Fix by widening the radius or using the app coordinate.",
+    "lat": 31.2142,
+    "lon": 121.4516
+   }
   },
   {
    "names": [
@@ -20177,7 +20482,14 @@
    ],
    "official_sources": [
     "Shanghai Municipal Administration of Culture and Tourism - 4A级旅游景区名录 (national AAAA tourist attractions, page dated 2026-11-12, 69 rows) plus 5 new 4A sites announced 2026-11-30"
-   ]
+   ],
+   "audit": {
+    "lat": 31.0389,
+    "lon": 120.9167,
+    "why": "audit 2026-12-03: The town node sits about 0.3 km from the old-town core (museums at 31.036,120.915), close enough. OSM has no polygon for the 4A 金泽古镇 scenic area (visitor centre 33 Yingxiang St). Known for its Song-Yuan stone bridges. The QID is the town. The app has no Jinze place.",
+    "osm": "n4192673178",
+    "qid": "Q13694319"
+   }
   },
   {
    "names": [
@@ -20197,7 +20509,13 @@
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)",
     "Lonely Planet - Must-see attractions in Hongkou & North Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.251277,
+    "lon": 121.482867,
+    "why": "audit 2026-12-03: OSM building 景林庐 at Kunshan Rd / Zhapu Rd matches LP's Young Allen Court. A small lane, listed only in the LP Hongkou directory.",
+    "osm": "w494547086"
+   }
   },
   {
    "names": [
@@ -20214,7 +20532,14 @@
    "what": "1947 lane apartment compound at Lane 580 Yongjia Road, Xuhui District",
    "area_sources": [
     "SmartShanghai - Walking into the lanes of Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.207916,
+    "lon": 121.445306,
+    "why": "audit 2026-12-03: Correct heritage polygon (Lane 580 Yongjia Rd). Only a SmartShanghai lanes piece mentions it.",
+    "osm": "w490322214",
+    "qid": "Q15692747"
+   }
   },
   {
    "names": [
@@ -20230,7 +20555,14 @@
    "what": "1876 shikumen lane on Henan Middle Road, Huangpu District",
    "area_sources": [
     "SmartShanghai - Walking into the lanes of Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.241441,
+    "lon": 121.478646,
+    "why": "audit 2026-12-03: Correct heritage polygon on Henan Middle Rd. Only a SmartShanghai lanes piece mentions it.",
+    "osm": "w494958239",
+    "qid": "Q60991130"
+   }
   },
   {
    "names": [
@@ -20244,7 +20576,14 @@
    "what": "Wholesale clothing market street, Huangpu/Jing'an District",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.24746,
+    "lon": 121.475596,
+    "why": "audit 2026-12-03: Correct road. The wholesale clothing malls line it. The QID is the road item.",
+    "osm": "w175300780",
+    "qid": "Q10864684"
+   }
   },
   {
    "names": [
@@ -20257,7 +20596,13 @@
    "what": "Camera equipment market, Jing'an District",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.205186,
+    "lon": 121.469975,
+    "why": "audit 2026-12-03: Correct building (288 Luban Rd). A specialist camera market listed only by SmartShanghai, so of borderline interest to visitors.",
+    "osm": "w1159133087"
+   }
   },
   {
    "names": [
@@ -20269,7 +20614,13 @@
    "what": "Flower and bird market, Hongqiao area",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.18638,
+    "lon": 121.366697,
+    "why": "audit 2026-12-03: Correct OSM market. Only SmartShanghai's market listings mention it.",
+    "osm": "w164555481"
+   }
   },
   {
    "names": [
@@ -20296,7 +20647,13 @@
    "what": "Wholesale seafood market, Baoshan District",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.35545,
+    "lon": 121.44766,
+    "why": "audit 2026-12-03: Nominatim gave a car park in Jiaxing. The Jiangyang seafood market is the aquatic-products hall of the 江杨农产品市场 wholesale market on Jiangyang S Rd, Baoshan. A wholesale market listed only by SmartShanghai.",
+    "osm": "w1557573997"
+   }
   },
   {
    "names": [
@@ -20322,7 +20679,13 @@
    "what": "Tea market building, Changning District",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.214783,
+    "lon": 121.40709,
+    "why": "audit 2026-12-03: Correct building (Zhongshan W Rd). Only SmartShanghai's market listings mention it.",
+    "osm": "w443640063"
+   }
   },
   {
    "names": [
@@ -20388,7 +20751,12 @@
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)",
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Themed city walk routes to discover Shanghai (I) (2024)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2147,
+    "lon": 121.4415,
+    "why": "audit 2026-12-03: Nominatim gave a business club in Jing'an (w1366773096). 乌中市集 is at 318 Wulumuqi Middle Rd near Wuyuan Rd, Xuhui (SmartShanghai; on route 1 of the city's walks). It is a renovated wet market. OSM has no element for it, so the coordinate comes from the address."
+   }
   },
   {
    "names": [
@@ -20487,7 +20855,13 @@
    "what": "Market, Shanghai",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.14446,
+    "lon": 121.4287,
+    "why": "audit 2026-12-03: 嘉陵菜市场 is at 508 Jialing Rd near Baise Rd, Xuhui (SmartShanghai, 'Carb Road' breakfast street food). The benchmark OSM building, oddly named 'Baisi Wet Market' (Baise Rd), sits on that corner. Location correct.",
+    "osm": "w377358424"
+   }
   },
   {
    "names": [
@@ -20512,7 +20886,13 @@
    "what": "Night market in Sijing, Songjiang District",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.1193,
+    "lon": 121.25551,
+    "why": "audit 2026-12-03: Nominatim gave a stream polygon '塘泗泾' in Minhang (w294518211). The night market is in Sanxiang Square, 2 Sibao Rd, by Sijing metro exit 3, Songjiang (SmartShanghai 2026 guide; city portal). OSM has no night-market element, so the square stands in.",
+    "osm": "w850785772"
+   }
   },
   {
    "names": [
@@ -20525,7 +20905,13 @@
    "what": "Night market in Zhoupu, Pudong",
    "area_sources": [
     "SmartShanghai - Markets listings (pages 1-2)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.12084,
+    "lon": 121.57458,
+    "why": "audit 2026-12-03: Nominatim gave a school in Changshu, Jiangsu (w499573272). SmartShanghai's 2026 guide puts the Zhoupu night market at 1624-1626 Kangshen Rd, on Little Shanghai pedestrian street (小上海步行街), Zhoupu, Pudong. OSM has no night-market element; the nearest mapped match is the 小上海休闲广场 retail polygon.",
+    "osm": "w1303647793"
+   }
   },
   {
    "names": [
@@ -20610,7 +20996,12 @@
    "what": "Wet market in Changqiao, Xuhui District",
    "area_sources": [
     "Time Out Shanghai - The best wet markets in Shanghai (2019)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.1378,
+    "lon": 121.4372,
+    "why": "audit 2026-12-03: The benchmark reused the Jialing market building (w377358424). Time Out gives Changqiao Market as 105 Longchuan Rd near Luoxiang Rd, Xuhui (150+ stalls). OSM has no market element there, so the coordinate is the Longchuan/Luoxiang Rd junction."
+   }
   },
   {
    "names": [
@@ -20656,7 +21047,14 @@
    ],
    "icon_sources": [
     "National Geographic Traveller (UK) - How to spend the perfect day in Shanghai, China's rapidly transforming megacity (Nov 2025 issue)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.219414,
+    "lon": 121.459511,
+    "why": "audit 2026-12-03: Correct road. NatGeo uses it as the cocktail street, and the city's 'most beautiful corner' list includes it.",
+    "osm": "w40140141",
+    "qid": "Q10908092"
+   }
   },
   {
    "names": [
@@ -20674,7 +21072,14 @@
    ],
    "icon_sources": [
     "The Broke Backpacker - The Ultimate Shanghai Itinerary (2019, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.213936,
+    "lon": 121.441608,
+    "why": "audit 2026-12-03: Correct road (the OSM way carries the QID). A single backpacker-itinerary mention.",
+    "osm": "w47451506",
+    "qid": "Q10878245"
+   }
   },
   {
    "names": [
@@ -20728,7 +21133,14 @@
    "what": "Boutique street, Jing'an District",
    "area_sources": [
     "Time Out (Asia) - Centric guide to Zhongshan Park"
-   ]
+   ],
+   "audit": {
+    "lat": 31.220523,
+    "lon": 121.446863,
+    "why": "audit 2026-12-03: Correct road. A Time Out Zhongshan Park guide mentions it.",
+    "osm": "w424580476",
+    "qid": "Q109410734"
+   }
   },
   {
    "names": [
@@ -20766,7 +21178,13 @@
    "what": "Fashion street as named by source, Changning District",
    "area_sources": [
     "Time Out (Asia) - Centric guide to Zhongshan Park"
-   ]
+   ],
+   "audit": {
+    "lat": 31.222236,
+    "lon": 121.434913,
+    "why": "audit 2026-12-03: A real small street (永源路) by Yuyuan Rd, not a misspelling. Only Time Out mentions it, as a fashion street.",
+    "osm": "w45173848"
+   }
   },
   {
    "names": [
@@ -20781,7 +21199,14 @@
    "area_sources": [
     "Time Out (Asia) - Centric guide to Zhongshan Park",
     "Cathay Pacific - The traveller's guide to Shanghai neighbourhoods"
-   ]
+   ],
+   "audit": {
+    "lat": 31.208707,
+    "lon": 121.41935,
+    "why": "audit 2026-12-03: Correct road (Changning food street). Only Cathay's neighbourhood guide mentions it.",
+    "osm": "w85686605",
+    "qid": "Q135852708"
+   }
   },
   {
    "names": [
@@ -20797,7 +21222,14 @@
    "what": "Quiet historic street in the Former French Concession, Huangpu District",
    "area_sources": [
     "Shanghai Daily - Walks through the city's history"
-   ]
+   ],
+   "audit": {
+    "lat": 31.211254,
+    "lon": 121.459431,
+    "why": "audit 2026-12-03: Correct road (a quiet publishing street). Only a Shanghai Daily walks piece mentions it.",
+    "osm": "w72233381",
+    "qid": "Q16928547"
+   }
   },
   {
    "names": [
@@ -20816,7 +21248,14 @@
    ],
    "icon_sources": [
     "Qunar 去哪儿攻略 - 上海榜单: 上海小长假周末必玩榜 (度假研究所, 20.7W views, last edited 2020-11-23)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.21046,
+    "lon": 121.44521,
+    "why": "audit 2026-12-03: Nominatim found a 东平路 in Jiangsu (31.43,120.91; w97248482). The Shanghai villa street runs between Hengshan Rd and Yueyang Rd in Xuhui.",
+    "osm": "w10677242",
+    "qid": "Q10870237"
+   }
   },
   {
    "names": [
@@ -20830,7 +21269,14 @@
    "what": "Lovers' road with love-poem walls, Hongkou District",
    "area_sources": [
     "Shanghai Daily - Walks through the city's history"
-   ]
+   ],
+   "audit": {
+    "lat": 31.268328,
+    "lon": 121.479176,
+    "why": "audit 2026-12-03: Correct road with the love-poem walls, a popular photo street beside the Lu Xun residence.",
+    "osm": "w24474664",
+    "qid": "Q15920604"
+   }
   },
   {
    "names": [
@@ -20846,7 +21292,14 @@
    ],
    "icon_sources": [
     "The Broke Backpacker - The Ultimate Shanghai Itinerary (2019, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.214278,
+    "lon": 121.440516,
+    "why": "audit 2026-12-03: Correct road. A single backpacker-itinerary mention.",
+    "osm": "w15478839",
+    "qid": "Q10881566"
+   }
   },
   {
    "names": [
@@ -20884,7 +21337,14 @@
    "what": "Villa street in the Former French Concession, Xuhui District",
    "area_sources": [
     "Shanghai Daily - Architecture, history come alive on city walks"
-   ]
+   ],
+   "audit": {
+    "lat": 31.204691,
+    "lon": 121.443251,
+    "why": "audit 2026-12-03: Correct road. Only a Shanghai Daily walks piece mentions it.",
+    "osm": "w10045779",
+    "qid": "Q130753870"
+   }
   },
   {
    "names": [
@@ -20903,7 +21363,14 @@
    ],
    "topic_sources": [
     "Mafengwo 马蜂窝 - 上海攻略 overview (unranked places mentioned)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.210322,
+    "lon": 121.436902,
+    "why": "audit 2026-12-03: Correct road (the Ba Jin residence is on it). Mentioned in passing by Mafengwo.",
+    "osm": "w144504787",
+    "qid": "Q16928536"
+   }
   },
   {
    "names": [
@@ -20916,7 +21383,13 @@
    "what": "Lane complex of bars and restaurants, Jing'an District",
    "area_sources": [
     "Cathay Pacific - The traveller's guide to Shanghai neighbourhoods"
-   ]
+   ],
+   "audit": {
+    "lat": 31.23746,
+    "lon": 121.44535,
+    "why": "audit 2026-12-03: The benchmark's 善庆里 is a mistranslation. Cathay's 'Shankang Li' is 陕康里, the converted building-materials market at 808 Shaanxi North Rd near Kangding Rd, Jing'an (SmartShanghai). Nominatim gave a villa estate in Jiaxing.",
+    "osm": "w1468447867"
+   }
   },
   {
    "names": [
@@ -20930,7 +21403,14 @@
    "what": "Street in Jing'an District",
    "area_sources": [
     "Cathay Pacific - The traveller's guide to Shanghai neighbourhoods"
-   ]
+   ],
+   "audit": {
+    "lat": 31.229388,
+    "lon": 121.444897,
+    "why": "audit 2026-12-03: Correct road. The QID is 'Hardoon Road' (哈同路), its old name. Only Cathay's guide mentions it.",
+    "osm": "w1327579159",
+    "qid": "Q9643165"
+   }
   },
   {
    "names": [
@@ -20944,7 +21424,14 @@
    "what": "Street in Jing'an District",
    "area_sources": [
     "Cathay Pacific - The traveller's guide to Shanghai neighbourhoods"
-   ]
+   ],
+   "audit": {
+    "lat": 31.23814,
+    "lon": 121.44613,
+    "why": "audit 2026-12-03: The benchmark point is Jiangning Road metro station (n5306477814), on the road. Radius 731 m, so it is acceptable. Cathay mentions the road only for the Design Republic store, so this is really a shop mention.",
+    "osm": "w1068434252",
+    "qid": "Q11134218"
+   }
   },
   {
    "names": [
@@ -20964,13 +21451,21 @@
    ],
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.20088,
+    "lon": 121.42798,
+    "why": "audit 2026-12-03: The benchmark point is the '交通大学' metro stop (n3800185705), about 0.4 km from the historic Xuhui campus polygon, which carries the same QID. Close enough that the location is right. The app has no SJTU entry, and LP and Cathay mention the old campus only briefly.",
+    "osm": "w144183801",
+    "qid": "Q525169"
+   }
   },
   {
    "names": [
     "Xingfu Li",
     "Xingfu Li (Panyu Lu)",
-    "幸福里"
+    "幸福里",
+    "Happiness Alley"
    ],
    "kind": "area",
    "category": "neighborhood",
@@ -20978,7 +21473,12 @@
    "what": "Lane complex on Panyu Road, Changning District",
    "area_sources": [
     "Cathay Pacific - The traveller's guide to Shanghai neighbourhoods"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: 幸福里 means 'Happiness Lane'. The app's Wikivoyage entry 'Happiness Alley' ('the alley-shortcut between Panyu Road and Xingfu Road' with cafés) is 30 m from OSM 幸福里 (Lane 381 Panyu Rd). Nominatim put the benchmark at a Pudong housing estate (w1211631424), so the coordinate must move too.",
+    "lat": 31.20639,
+    "lon": 121.42552
+   }
   },
   {
    "names": [
@@ -20992,7 +21492,14 @@
    "what": "Commercial hub neighbourhood, Yangpu District",
    "area_sources": [
     "Culture Trip - The Ultimate Neighbourhood Guide to Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.30169,
+    "lon": 121.5112,
+    "why": "audit 2026-12-03: The benchmark point is the Wujiaochang metro station (n5306444971), 0.3 km from the place=quarter node, which is close enough. The app has only the 'Coloured Egg' sculpture in the square. A shopping hub that only Culture Trip's neighbourhood guide covers.",
+    "osm": "n9270687236",
+    "qid": "Q10882164"
+   }
   },
   {
    "names": [
@@ -21006,7 +21513,13 @@
    "what": "Cafe street near Fudan University, Yangpu District",
    "area_sources": [
     "Culture Trip - The Ultimate Neighbourhood Guide to Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.306375,
+    "lon": 121.506118,
+    "why": "audit 2026-12-03: Correct road (Yangpu, by Fudan), a café and student street. The benchmark QID Q9889675 is Chengdu's Daxue Road, and Q98074534 is Zhengzhou's. I found no Wikidata item for the Shanghai street, so drop the QID.",
+    "osm": "w1355163990"
+   }
   },
   {
    "names": [
@@ -21020,7 +21533,14 @@
    "what": "Expat residential neighbourhood, Changning District",
    "area_sources": [
     "Culture Trip - The Ultimate Neighbourhood Guide to Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.19149,
+    "lon": 121.40269,
+    "why": "audit 2026-12-03: The benchmark point is a 古北 housing estate (古北虹苑2期) inside Gubei, so the location is right. OSM has no place node for Gubei. The neighbourhood's pedestrian spine is Huangjincheng Avenue. An expat residential area that only Culture Trip's neighbourhood guide covers.",
+    "osm": "w148223085",
+    "qid": "Q5614440"
+   }
   },
   {
    "names": [
@@ -21035,7 +21555,13 @@
    ],
    "wikipedia": "",
    "what": "Bar street on Hongmei Road, Minhang District",
-   "area_sources": []
+   "area_sources": [],
+   "audit": {
+    "lat": 31.193171,
+    "lon": 121.382918,
+    "why": "audit 2026-12-03: Correct pedestrian bar street (Lane 3338 Hongmei Rd). The app has only its '101 Train' bar node, which is a part of the street, not the street.",
+    "osm": "w52057267"
+   }
   },
   {
    "names": [
@@ -21049,7 +21575,13 @@
    "area_sources": [
     "Afar - A Local's Take on the Shanghai Neighborhoods You Need to Know",
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Themed city walk routes to discover Shanghai (I) (2024)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.211951,
+    "lon": 121.451361,
+    "why": "audit 2026-12-03: Correct road. A former bar street that is now cafés, on the city's themed-walk route 1.",
+    "osm": "w760475718"
+   }
   },
   {
    "names": [
@@ -21085,7 +21617,13 @@
    "what": "Old street in Chuansha, Pudong",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.1982,
+    "lon": 121.70074,
+    "why": "audit 2026-12-03: The benchmark point is the 川沙新镇 town node, about 0.8 km SW of the old street. 中市街 is beside the Huang Yanpei residence, the Soong family residence and the city-wall park. The QID Q11055386 is the town, not the block. The app has no Chuansha place.",
+    "osm": "w711024732"
+   }
   },
   {
    "names": [
@@ -21103,7 +21641,13 @@
    "what": "Old town, Pudong",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.34601,
+    "lon": 121.5769,
+    "why": "audit 2026-12-03: The benchmark point is the 高桥镇 town node, about 0.6 km SW of 高桥老街. The QID Q3372973 is the town. The app has Yangxian Hall (仰贤堂), which is one museum in this old street, so this is a part and not present.",
+    "osm": "w711015394"
+   }
   },
   {
    "names": [
@@ -21121,7 +21665,12 @@
    "what": "Old town, Jinshan District",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 30.8037,
+    "lon": 121.2813,
+    "why": "audit 2026-12-03: The benchmark point is the 张堰镇 town node, 1.2 km east of the old core. The block centres on Yao Guang's former residence (w709876614) and the Nanshe memorial hall (w709876615) on 新华路. OSM has no polygon for the block, and the QID Q11066726 is the town."
+   }
   },
   {
    "names": [
@@ -21139,7 +21688,12 @@
    "what": "Old town, Baoshan District",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.4125,
+    "lon": 121.345,
+    "why": "audit 2026-12-03: The benchmark point is the 罗店镇 node at 31.397, about 1.7 km south of the old town. The Wikidata town coordinate (31.417,121.342), the '罗店' suburb node n9060567629 and the historic Ma Bridge (马桥, 31.413,121.349) all put the old Luodian core near 31.412,121.345. Confidence is moderate, since OSM has no polygon or old-street way."
+   }
   },
   {
    "names": [
@@ -21157,7 +21711,14 @@
    "what": "Old town, Jiading District",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.4199,
+    "lon": 121.20159,
+    "why": "audit 2026-12-03: The town node marks Loutang's small old centre. OSM has no old-street way to refine it. A minor Jiading heritage block that only the city's heritage-zone list mentions.",
+    "osm": "n13801662735",
+    "qid": "Q18652475"
+   }
   },
   {
    "names": [
@@ -21179,7 +21740,14 @@
    ],
    "topic_sources": [
     "Travel China Guide - 8 Best Water Towns near Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.00889,
+    "lon": 121.04106,
+    "why": "audit 2026-12-03: The benchmark point is the 练塘镇 town node (n4192673177), about 1 km SE of the old canal streets. OSM maps the old street as 练塘老街. The QID is the town, not the heritage block. A quiet water town, Chen Yun's birthplace, which the app already has as a separate place.",
+    "osm": "w1286478085",
+    "qid": "Q13694174"
+   }
   },
   {
    "names": [
@@ -21198,7 +21766,14 @@
    "what": "Old walled town, Fengxian District",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 30.91554,
+    "lon": 121.64208,
+    "why": "audit 2026-12-03: The town node is on 奉城南街 inside the old walled town (West, South and East streets: w300658693, w300658687, w300658800), so the location is right. Only the city's heritage-zone list mentions it. The app's Ten Thousand Buddha Pavilion (0.7 km away) is a single building, not the old town.",
+    "osm": "n3041297216",
+    "qid": "Q10942288"
+   }
   },
   {
    "names": [
@@ -21283,7 +21858,13 @@
    "what": "Historic villa district along Hongqiao Road, Changning District",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.1955,
+    "lon": 121.385,
+    "why": "audit 2026-12-03: The benchmark point is Hongqiao Road metro station in Xuhui (n5306444958). The city's heritage page says the block is in Changning, bounded by Gubei Rd, W Yan'an Rd, Huanxi Ave, Jinbang Rd and Qingxi Rd, with villas at 1430/1440, 2310 and 2409 (Sassoon) Hongqiao Rd. That centres near the zoo and Xijiao stretch. The QID is the road.",
+    "qid": "Q15928549"
+   }
   },
   {
    "names": [
@@ -21301,7 +21882,13 @@
    "what": "Historic district in Hongkou/Yangpu",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.311,
+    "lon": 121.519,
+    "why": "audit 2026-12-03: The 江湾历史文化风貌区 is the 1930s Greater Shanghai Plan civic centre in Yangpu: the old city hall inside Shanghai University of Sport, the old library and museum, and Jiangwan Stadium. The benchmark used the Hongkou 江湾镇街道 node (n9270762179) 5 km west, and its QID is that subdistrict. OSM has no polygon for the zone, so the coordinate is the zone's centre. The app's Jiangwan Stadium is only one part. Note: at this coordinate the evaluator name-matches 'Jiangwan' to the app's Jiangwan Stadium (0.7 km), and the app's Former Shanghai Library (Q10867888) is 20 m away. Both are parts of the zone, not the zone.",
+    "osm": "r12990323"
+   }
   },
   {
    "names": [
@@ -21421,7 +22008,12 @@
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)",
     "Lonely Planet - Must-see attractions in Shanghai Old City"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2193,
+    "lon": 121.5008,
+    "why": "audit 2026-12-03: Cool Docks (老码头), 505 S Zhongshan Rd by Dongjiadu; bench osm n12495814891 is a restaurant in Jiashan, Zhejiang. Not in OSM under 老码头; coordinate approximate from address."
+   }
   },
   {
    "names": [
@@ -21436,7 +22028,14 @@
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)",
     "Frommer's - Temples, Mosques and Churches in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.226079,
+    "lon": 121.448491,
+    "why": "audit 2026-12-03: Shanghai Exhibition Centre, 1000 Yan'an Middle Rd; bench point correct.",
+    "osm": "r7469147",
+    "qid": "Q3481394"
+   }
   },
   {
    "names": [
@@ -21516,7 +22115,14 @@
    "added_by": "ingest",
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.187,
+    "lon": 121.4322,
+    "why": "audit 2026-12-03: Tou-Se-We (Tushanwan) Museum, 55 Puhuitang Rd; bench osm n8356886422 is the Shanghai Film Museum. Museum not mapped; nearest OSM is place=quarter 土山湾 n11127466614; coordinate approximate.",
+    "osm": "n11127466614",
+    "qid": "Q3542420"
+   }
   },
   {
    "names": [
@@ -21534,7 +22140,13 @@
    ],
    "area_sources": [
     "City News Service (Shanghai Daily) - Shanghai unveils outstanding urban renewal projects, seeks balance with cultural memory (2025)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2303,
+    "lon": 121.4561,
+    "why": "audit 2026-12-03: Zhang Yuan (张园) shikumen block off W Nanjing Rd/Taixing Rd, Jing'an; bench osm w44354955 is Changfeng Park. OSM has it as 张家花园 (landuse=retail).",
+    "osm": "w475007709"
+   }
   },
   {
    "names": [
@@ -21567,7 +22179,13 @@
    ],
    "area_sources": [
     "Frommer's - Walking Tour 1 in Shanghai: The Bund"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: Same building (OSM w11618012) as the app's Former Consulate-General of the United Kingdom; name wording differs.",
+    "qid": "Q5470093",
+    "lat": 31.24436,
+    "lon": 121.484585
+   }
   },
   {
    "names": [
@@ -21708,7 +22326,14 @@
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)",
     "Frommer's - Temples, Mosques and Churches in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.233454,
+    "lon": 121.448267,
+    "why": "audit 2026-12-03: Ohel Rachel Synagogue, 500 N Shaanxi Rd; OSM at bench point (Wikidata coordinate is off by ~0.5 km).",
+    "osm": "w206515891",
+    "qid": "Q11077044"
+   }
   },
   {
    "names": [
@@ -21774,7 +22399,12 @@
    "added_by": "ingest",
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App has Shanghai Gallery of Art (Three on the Bund) with the same name; bench osm n4280503191 is 'New Gallery of Art' in Minhang (an app place too). Fix bench lat/lon.",
+    "lat": 31.23616,
+    "lon": 121.48655
+   }
   },
   {
    "names": [
@@ -21792,7 +22422,14 @@
    ],
    "official_sources": [
     "Shanghai Municipal People's Government English portal - Travel in Shanghai > Places to Go > Scenic Spots ('Must-Visit Attractions', 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 30.821,
+    "lon": 121.5538,
+    "why": "audit 2026-12-03: Sunny Beach (碧海金沙) in Fengxian Haiwan; bench osm n12154099369 is a bus stop ~900 m away; beach resort is w394889609.",
+    "osm": "w394889609",
+    "qid": "Q17039730"
+   }
   },
   {
    "names": [
@@ -21806,7 +22443,14 @@
    "added_by": "ingest",
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.232351,
+    "lon": 121.464979,
+    "why": "audit 2026-12-03: Tomorrow Square skyscraper; bench correct.",
+    "osm": "w445161727",
+    "qid": "Q926767"
+   }
   },
   {
    "names": [
@@ -21873,7 +22517,14 @@
    ],
    "icon_sources": [
     "National Geographic Traveller (UK) - How to spend the perfect day in Shanghai, China's rapidly transforming megacity (Nov 2025 issue)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2188,
+    "lon": 121.4521,
+    "why": "audit 2026-12-03: Xiangyang Park (襄阳公园, Huaihai Middle Rd/Xiangyang Rd) not in app. Bench osm n9812043021 is a bus stop ~280 m south of the park centre; the park is way w72233364.",
+    "osm": "w72233364",
+    "qid": "Q97191229"
+   }
   },
   {
    "names": [
@@ -21903,7 +22554,14 @@
    ],
    "area_sources": [
     "Frommer's - Walking Tour 1 in Shanghai: The Bund"
-   ]
+   ],
+   "audit": {
+    "lat": 31.244521,
+    "lon": 121.483644,
+    "why": "audit 2026-12-03: Yuanmingyuan Road heritage street behind the Bund; OSM pedestrian way at bench point.",
+    "osm": "w475071623",
+    "qid": "Q10926515"
+   }
   },
   {
    "names": [
@@ -22049,7 +22707,13 @@
    "added_by": "ingest",
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App's 'Guangqi Park and Memorial Hall' (Tomb of Xu Guangqi) is in Guangqi Park, same point; OSM park w256259778 has its own item Q41940.",
+    "qid": "Q19825547",
+    "lat": 31.191501,
+    "lon": 121.430165
+   }
   },
   {
    "names": [
@@ -22096,7 +22760,14 @@
    "icon_sources": [
     "Fodor's - 54 Best Sights in Shanghai, China",
     "Wanderlog - The 50 most historic buildings and sites in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2255,
+    "lon": 121.4394,
+    "why": "audit 2026-12-03: Paramount (百乐门), 218 Yuyuan Rd, Jing'an, not in app. Bench osm n12672362325 is a hardware shop called 百乐门 in Jiaxing, Zhejiang.",
+    "osm": "w206349164",
+    "qid": "Q23890"
+   }
   },
   {
    "names": [
@@ -22123,7 +22794,13 @@
    "added_by": "ingest",
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: 上海天文博物馆 is the museum in the old Sheshan Observatory; the app entry Sheshan Observatory is described as 'now a museum around its restored refractor'. Bench osm n5019789109 is the Natural History Museum, so the coordinate must also move.",
+    "qid": "Q10886470",
+    "lat": 31.096366,
+    "lon": 121.188727
+   }
   },
   {
    "names": [
@@ -22146,7 +22823,13 @@
    ],
    "official_sources": [
     "Shanghai Municipal Administration of Culture and Tourism - 4A级旅游景区名录 (national AAAA tourist attractions, page dated 2026-11-12, 69 rows) plus 5 new 4A sites announced 2026-11-30"
-   ]
+   ],
+   "audit": {
+    "lat": 31.102994,
+    "lon": 121.201664,
+    "why": "audit 2026-12-03: Moon Lake (Yuehu) Sculpture Park, Sheshan, Songjiang; bench point is the OSM park way. No Wikidata item found.",
+    "osm": "w413325154"
+   }
   },
   {
    "names": [
@@ -22204,7 +22887,14 @@
    ],
    "area_sources": [
     "Wander in China - Wukang Road and Anfu Road: A Self-Guided Shanghai City Walk"
-   ]
+   ],
+   "audit": {
+    "lat": 31.207676,
+    "lon": 121.434499,
+    "why": "audit 2026-12-03: Tourist information centre housed in Huang Xing's former residence, 393 Wukang Rd (thepaper.cn); app has Wukang Road the street but not this villa. Wikidata Q55694252 (黄兴旧居) sits at the same point.",
+    "osm": "n14200856811",
+    "qid": "Q55694252"
+   }
   },
   {
    "names": [
@@ -22222,7 +22912,14 @@
     "Lonely Planet - Must-see attractions in Hongkou & North Shanghai",
     "SmartShanghai - Shanghai is More Than Money: These Nine Temples Prove It (2020)",
     "Travel China Guide - Top 10 Famous Temples in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.257488,
+    "lon": 121.502381,
+    "why": "audit 2026-12-03: Xiahai Temple, 73 Kunming Rd, Hongkou; OSM at bench point.",
+    "osm": "w404719083",
+    "qid": "Q10868623"
+   }
   },
   {
    "names": [
@@ -22289,7 +22986,13 @@
    "added_by": "ingest",
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2426,
+    "lon": 121.4844,
+    "why": "audit 2026-12-03: Art+ Shanghai gallery is at Yifeng Galleria (益丰·外滩源), 99 Beijing E Rd (smartshanghai); bench osm w43927310 is the Oriental Art Center. Gallery not mapped separately; host building given.",
+    "osm": "w177930861"
+   }
   },
   {
    "names": [
@@ -22364,7 +23067,14 @@
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)",
     "Lonely Planet - Must-see attractions in Hongkou & North Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2638,
+    "lon": 121.478,
+    "why": "audit 2026-12-03: Hongde Church (Fitch Memorial Church), 59 Duolun Rd; bench osm w501032175 is Zhangpuqiao church in Songjiang.",
+    "osm": "w1085786138",
+    "qid": "Q11174557"
+   }
   },
   {
    "names": [
@@ -22472,7 +23182,14 @@
    "added_by": "ingest",
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.238258,
+    "lon": 121.506782,
+    "why": "audit 2026-12-03: Shanghai Securities Exchange Building, Lujiazui; bench point is right but bench osm n5465586259 is a consulting office inside it. The correct OSM element is w1274074066 (amenity=stock_exchange), whose wikidata Q3481400 is the 上海证券大厦 tower item.",
+    "osm": "w1274074066",
+    "qid": "Q3481400"
+   }
   },
   {
    "names": [
@@ -22513,7 +23230,14 @@
    ],
    "official_sources": [
     "Shanghai Municipal People's Government English portal - Travel in Shanghai > Places to Go > Scenic Spots ('Must-Visit Attractions', 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.097897,
+    "lon": 121.190688,
+    "why": "audit 2026-12-03: Xiudaozhe Pagoda on West Sheshan; OSM at bench point.",
+    "osm": "w1210317258",
+    "qid": "Q16928585"
+   }
   },
   {
    "names": [
@@ -22598,7 +23322,13 @@
    "topic_sources": [
     "Frommer's - Temples, Mosques and Churches in Shanghai",
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App has Christ the King Church 君王堂 (Q4504693); names match but bench osm n11896706353 is a construction company in Qingpu. Fix bench lat/lon.",
+    "qid": "Q4504693",
+    "lat": 31.2227,
+    "lon": 121.46
+   }
   },
   {
    "names": [
@@ -22700,7 +23430,13 @@
    "added_by": "ingest",
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.249568,
+    "lon": 121.444135,
+    "why": "audit 2026-12-03: Pata Gallery, commercial art gallery in M50; OSM node (shop=art) at bench point.",
+    "osm": "n6561316715"
+   }
   },
   {
    "names": [
@@ -22714,7 +23450,14 @@
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)",
     "Mr & Mrs Smith - Shanghai for art lovers: the museums, galleries and cultural hotspots to know (2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.243247,
+    "lon": 121.4686,
+    "why": "audit 2026-12-03: ShanghART Suhe gallery on Wen'an Rd by Suzhou Creek; OSM gallery node at bench point. Wikidata Q28413885 is the ShanghART gallery organisation.",
+    "osm": "n13081627663",
+    "qid": "Q28413885"
+   }
   },
   {
    "names": [
@@ -22786,7 +23529,13 @@
    "added_by": "ingest",
    "icon_sources": [
     "Frommer's - Frommer's Favorite Experiences in Shanghai"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App's 'Shanghai Expo Park' (上海世博公园) is described as 'Grounds of the 2010 World Expo'; within 1 km of bench point. Bench osm w48759637 is the Expo Axis / River Mall, not the grounds. Borderline: the app item is the riverside Expo park, standing in for the whole site.",
+    "qid": "Q7488439",
+    "lat": 31.189302,
+    "lon": 121.479965
+   }
   },
   {
    "names": [
@@ -22821,7 +23570,13 @@
    ],
    "topic_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Guide to Shanghai's best art museums (2025, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.263779,
+    "lon": 121.478504,
+    "why": "audit 2026-12-03: Duolun MoMA, 27 Duolun Rd, Hongkou; OSM gallery node at bench point. No Wikidata item found.",
+    "osm": "n4724337190"
+   }
   },
   {
    "names": [
@@ -22847,7 +23602,13 @@
    ],
    "topic_sources": [
     "Lonely Planet - Top Shanghai Attractions (points-of-interest directory, 4 pages, 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App has Q1055130 圣母大堂 at 55 Xinle Rd (Xuhui), the former Russian Orthodox Cathedral facing Xiangyang Park; names match exactly but bench coord/osm (w877452882, a Catholic church in Pudong) is wrong, and bench QID Q1899619 is a disambiguation page. Fix bench lat/lon (and QID to Q1055130).",
+    "qid": "Q1055130",
+    "lat": 31.21938,
+    "lon": 121.450954
+   }
   },
   {
    "names": [
@@ -22865,11 +23626,19 @@
    ],
    "official_sources": [
     "Shanghai International Services Portal - Ultimate guide to Huangpu's riverside wonders (2025)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.239084,
+    "lon": 121.464911,
+    "why": "audit 2026-12-03: Huanghe Road food street north of People's Park; bench is the OSM road way. Street-type entry.",
+    "osm": "w238477350",
+    "qid": "Q11177876"
+   }
   },
   {
    "names": [
-    "Fotografiska Shanghai"
+    "Fotografiska Shanghai",
+    "Fotografiska Image Artistic Center"
    ],
    "kind": "candidate",
    "category": null,
@@ -22884,7 +23653,12 @@
    ],
    "area_sources": [
     "Cathay Pacific - Exploring Shanghai's Suzhou Creek (year not shown)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: Same OSM way w1209450920 as the app place; app name lacks 'Shanghai' so neither name contains the other.",
+    "lat": 31.241656,
+    "lon": 121.465271
+   }
   },
   {
    "names": [
@@ -22922,7 +23696,13 @@
    "topic_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Guide to Shanghai's best art museums (2025, upd. 2026)",
     "Mr & Mrs Smith - Shanghai for art lovers: the museums, galleries and cultural hotspots to know (2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App has West Bund Museum Q85852944 at 31.1696,121.4593; names match but bench osm n3126004579 is Long Museum West Bund 1.8 km north. Fix bench lat/lon.",
+    "qid": "Q85852944",
+    "lat": 31.169624,
+    "lon": 121.459294
+   }
   },
   {
    "names": [
@@ -22940,7 +23720,14 @@
    ],
    "topic_sources": [
     "Culture Trip - The Best Parks and Green Spaces in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.208611,
+    "lon": 121.427828,
+    "why": "audit 2026-12-03: Huashan Greenland (华山绿地), Huashan Rd, Changning/Xuhui; OSM park at bench point.",
+    "osm": "w444342095",
+    "qid": "Q109345703"
+   }
   },
   {
    "names": [
@@ -22954,7 +23741,8 @@
    "added_by": "ingest",
    "icon_sources": [
     "Time Out Shanghai - 50 things to do in Shanghai: Activities & Attractions (c.2016-2018; page shows 18 items)"
-   ]
+   ],
+   "excluded": "closed: Wanshang Flower & Bird Market at Xizang S Rd closed in 2017 (Shanghai Daily, 'City waves goodbye to its largest downtown flower market'); bench osm w940772994 is a different market, Lanling (岚灵花鸟市场), which itself closed in April 2026 (huxiu)."
   },
   {
    "names": [
@@ -23015,11 +23803,19 @@
    "icon_sources": [
     "Time Out Shanghai - 50 things to do in Shanghai: Activities & Attractions (c.2016-2018; page shows 18 items)",
     "Wanderlog - The 47 best sights in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.27331,
+    "lon": 121.476339,
+    "why": "audit 2026-12-03: Hongkou Football Stadium, bench point correct; not in app.",
+    "osm": "w24448592",
+    "qid": "Q201773"
+   }
   },
   {
    "names": [
-    "Shanghai Animation Museum"
+    "Shanghai Animation Museum",
+    "Shanghai Animation & Comics Museum"
    ],
    "kind": "candidate",
    "category": null,
@@ -23028,7 +23824,12 @@
    "added_by": "ingest",
    "icon_sources": [
     "Time Out Shanghai - 50 things to do in Shanghai: Activities & Attractions (c.2016-2018; page shows 18 items)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: Same OSM node as app place; 'Animation Museum' is not a substring of 'Animation & Comics Museum'.",
+    "lat": 31.214979,
+    "lon": 121.607369
+   }
   },
   {
    "names": [
@@ -23042,7 +23843,14 @@
    "added_by": "ingest",
    "icon_sources": [
     "Time Out Shanghai - Things to Do hub: featured Shanghai museums and parks (2024)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.230134,
+    "lon": 121.437029,
+    "why": "audit 2026-12-03: Yanping Road, Jing'an; street-type area entry, bench is the OSM road.",
+    "osm": "w424580488",
+    "qid": "Q107998925"
+   }
   },
   {
    "names": [
@@ -23101,7 +23909,14 @@
    ],
    "topic_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Guide to Shanghai's best art museums (2025, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.228867,
+    "lon": 121.493566,
+    "why": "audit 2026-12-03: Fosun Foundation arts centre at the Bund Finance Center; bench point right, but bench QID Q42955896 is the BFC complex; the foundation is Q141280961.",
+    "osm": "w520214798",
+    "qid": "Q141280961"
+   }
   },
   {
    "names": [
@@ -23118,7 +23933,13 @@
    ],
    "official_sources": [
     "Shanghai Municipal People's Government English portal - Travel in Shanghai > Places to Go > Scenic Spots ('Must-Visit Attractions', 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.71898,
+    "lon": 121.50586,
+    "why": "audit 2026-12-03: OSM has a 前卫村 relation and node, with the bus stop beside them, in Chongming. The benchmark point is the bus stop, so the location is right. An agritourism village; Time Out and the city portal mention it for Chongming day trips.",
+    "osm": "r18299816"
+   }
   },
   {
    "names": [
@@ -23143,7 +23964,8 @@
     "Xisha Pearl Lake Scenic Spot",
     "西沙明珠湖",
     "Xisha Pearl Lake Scenic Area",
-    "Xisha Wetland Park"
+    "Xisha Wetland Park",
+    "Mingzhu Lake Wetland Park"
    ],
    "kind": "area",
    "category": null,
@@ -23156,7 +23978,12 @@
    ],
    "icon_sources": [
     "The Broke Backpacker - The Ultimate Shanghai Itinerary (2019, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: 明珠湖 = Pearl Lake. The app's Mingzhu Lake Wetland Park is the core of the 西沙明珠湖 scenic area and lies 2.2 km from the benchmark point, inside the 3.07 km reach. Only the names fail to match. The benchmark OSM element is the adjoining Xisha wetland (r13745975), part of the same 4A scenic area.",
+    "lat": 31.740558,
+    "lon": 121.253175
+   }
   },
   {
    "names": [
@@ -23217,7 +24044,8 @@
    "added_by": "ingest",
    "icon_sources": [
     "Wanderlog - The 50 most historic buildings and sites in Shanghai"
-   ]
+   ],
+   "excluded": "not_a_place: The Nest is a bar/restaurant on the Bund (OSM n5517571721 amenity=bar)."
   },
   {
    "names": [
@@ -23265,7 +24093,14 @@
    "added_by": "ingest",
    "icon_sources": [
     "TripAdvisor - Things to Do in Shanghai, Top Attractions (2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.25087,
+    "lon": 121.440886,
+    "why": "audit 2026-12-03: 1000 Trees (天安千树) mall by Heatherwick next to M50; OSM tagged shop=mall but it is visited as architecture.",
+    "osm": "w1078943456",
+    "qid": "Q116985598"
+   }
   },
   {
    "names": [
@@ -23292,7 +24127,8 @@
    "added_by": "ingest",
    "icon_sources": [
     "TripAdvisor - Things to Do in Shanghai, Top Attractions (2026)"
-   ]
+   ],
+   "excluded": "not_a_place: Hongqiao Pearl City is a shopping mall (OSM w164555180 shop=mall)."
   },
   {
    "names": [
@@ -23327,7 +24163,14 @@
    "added_by": "ingest",
    "icon_sources": [
     "Ctrip 携程 (desktop rank 1-15, mobile, list p2, and Wing On Travel's Ctrip-group ranking, merged as one publisher)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.142319,
+    "lon": 121.656926,
+    "why": "audit 2026-12-03: Disneytown retail/dining district of the Disney Resort; app has the Resort and Disneyland Park but not Disneytown. Retail district, so it could also be judged not_a_place.",
+    "osm": "w495825377",
+    "qid": "Q3030506"
+   }
   },
   {
    "names": [
@@ -23359,7 +24202,13 @@
    "added_by": "ingest",
    "icon_sources": [
     "Ctrip 携程 (desktop rank 1-15, mobile, list p2, and Wing On Travel's Ctrip-group ranking, merged as one publisher)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.140777,
+    "lon": 121.6627,
+    "why": "audit 2026-12-03: Wishing Star Park, lakeside park in Shanghai Disney Resort; OSM park at bench point. No Wikidata item found.",
+    "osm": "w490617201"
+   }
   },
   {
    "names": [
@@ -23373,7 +24222,13 @@
    "added_by": "ingest",
    "icon_sources": [
     "Ctrip 携程 (desktop rank 1-15, mobile, list p2, and Wing On Travel's Ctrip-group ranking, merged as one publisher)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.148667,
+    "lon": 121.666986,
+    "why": "audit 2026-12-03: Bright Eco-Park (光明生态园) near Disney Resort, Pudong; OSM leisure=park at bench point. No Wikidata item found; low-profile place.",
+    "osm": "w414785510"
+   }
   },
   {
    "names": [
@@ -23415,7 +24270,13 @@
    "added_by": "ingest",
    "icon_sources": [
     "Ctrip 携程 (desktop rank 1-15, mobile, list p2, and Wing On Travel's Ctrip-group ranking, merged as one publisher)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.244857,
+    "lon": 121.498368,
+    "why": "audit 2026-12-03: Shanghai Shipyard riverside green, Lujiazui; OSM park relation at bench point.",
+    "osm": "r12981054"
+   }
   },
   {
    "names": [
@@ -23481,7 +24342,13 @@
    "official_sources": [
     "Shanghai Municipal Administration of Culture and Tourism - 4A级旅游景区名录 (national AAAA tourist attractions, page dated 2026-11-12, 69 rows) plus 5 new 4A sites announced 2026-11-30",
     "Shanghai Municipal People's Government English portal - Travel in Shanghai > Places to Go > Scenic Spots ('Must-Visit Attractions', 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App has Oriental Land 东方绿舟 in Qingpu; names match but bench osm w495675825 is a Bank of China warehouse in Jing'an. Fix bench lat/lon.",
+    "qid": "Q6395154",
+    "lat": 31.114247,
+    "lon": 121.004171
+   }
   },
   {
    "names": [
@@ -23530,7 +24397,13 @@
    ],
    "official_sources": [
     "Shanghai Municipal Administration of Culture and Tourism - 4A级旅游景区名录 (national AAAA tourist attractions, page dated 2026-11-12, 69 rows) plus 5 new 4A sites announced 2026-11-30"
-   ]
+   ],
+   "audit": {
+    "lat": 30.863148,
+    "lon": 121.685923,
+    "why": "audit 2026-12-03: Shanghai Haiwan National Forest Park, Fengxian; OSM park relation at bench point. No Wikidata item found.",
+    "osm": "r20263193"
+   }
   },
   {
    "names": [
@@ -23561,7 +24434,13 @@
    ],
    "official_sources": [
     "Shanghai Municipal People's Government English portal - Travel in Shanghai > Places to Go > Scenic Spots ('Must-Visit Attractions', 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: Same OSM relation r6262914 (大宁灵石公园) as the app place; 'Daning Park' is not contained in 'Daning Lingshi Park'.",
+    "qid": "Q10934825",
+    "lat": 31.276995,
+    "lon": 121.439298
+   }
   },
   {
    "names": [
@@ -23587,7 +24466,13 @@
     "Shanghai Municipal Administration of Culture and Tourism - 4A级旅游景区名录 (national AAAA tourist attractions, page dated 2026-11-12, 69 rows) plus 5 new 4A sites announced 2026-11-30",
     "Meet in Shanghai (Shanghai Municipal Administration of Culture and Tourism official tourism site) - Attraction / A-Class Tourist Attractions: Scenic Areas (English edition, 2026)",
     "Shanghai Municipal People's Government English portal - Travel in Shanghai > Places to Go > Scenic Spots ('Must-Visit Attractions', 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.5192,
+    "lon": 121.9449,
+    "why": "audit 2026-12-03: Bench osm n11849677715 is a bus stop; the wetland park is OSM w1016002075 (崇明东滩湿地公园, leisure=nature_reserve) ~1 km east. Not in app.",
+    "osm": "w1016002075"
+   }
   },
   {
    "names": [
@@ -23655,7 +24540,13 @@
    "added_by": "ingest",
    "gem_sources": [
     "Qunar 去哪儿攻略 - 上海榜单: 上海文艺之旅 (8.6W views)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: App's K11 Sky Garden (Q1626937, K11 tower) is described as the art mall at the foot of the tower; same point as OSM K11 Art Mall w48872919.",
+    "qid": "Q1626937",
+    "lat": 31.225488,
+    "lon": 121.468964
+   }
   },
   {
    "names": [
@@ -23721,7 +24612,14 @@
    "added_by": "ingest",
    "area_sources": [
     "Culture Trip - The Ultimate Neighbourhood Guide to Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.29806,
+    "lon": 121.49792,
+    "why": "audit 2026-12-03: Correct campus relation. Culture Trip mentions it only as the Daxue Rd/Wujiaochang neighbourhood anchor.",
+    "osm": "r3936746",
+    "qid": "Q495015"
+   }
   },
   {
    "names": [
@@ -23738,7 +24636,14 @@
    ],
    "topic_sources": [
     "Mr & Mrs Smith - Shanghai for art lovers: the museums, galleries and cultural hotspots to know (2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.22871,
+    "lon": 121.45123,
+    "why": "audit 2026-12-03: Nominatim gave '朱梦荣宅' in Xinchang (n12288601044). Prada Rong Zhai is at 186 Shaanxi North Rd. The OSM building there has old_name 荣家老宅 and still carries the name of its former Star TV tenant. It is a Prada-restored 1918 mansion open for exhibitions.",
+    "osm": "w490439590",
+    "qid": "Q48997325"
+   }
   },
   {
    "names": [
@@ -23752,7 +24657,13 @@
    "added_by": "ingest",
    "area_sources": [
     "Cathay Pacific - The traveller's guide to Shanghai neighbourhoods"
-   ]
+   ],
+   "audit": {
+    "lat": 31.212592,
+    "lon": 121.424431,
+    "why": "audit 2026-12-03: Correct road (Columbia Circle and 幸福里 are on it). Only Cathay mentions it.",
+    "osm": "w1073731398"
+   }
   },
   {
    "names": [
@@ -23780,7 +24691,13 @@
    "added_by": "ingest",
    "area_sources": [
     "Frommer's - Walking Tour 1 in Shanghai: The Bund"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: The app's Palace Hotel (和平饭店南楼, aka 汇中饭店大楼) is this building; the name already matches by containment. Nominatim put the benchmark at '爱华饭店' (n6886373985) in Xuhui, 5 km away. Only the coordinate needs fixing.",
+    "qid": "Q11133012",
+    "lat": 31.240613,
+    "lon": 121.484834
+   }
   },
   {
    "names": [
@@ -23841,7 +24758,8 @@
   {
    "names": [
     "Bridge of Nine Turnings",
-    "九曲桥"
+    "九曲桥",
+    "Jiu Qu Qiao Bridge"
    ],
    "kind": "area",
    "category": null,
@@ -23850,7 +24768,12 @@
    "added_by": "ingest",
    "area_sources": [
     "Frommer's - Walking Tour 3 in Shanghai: Nanshi (Old Chinese City)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: Frommer's Old City walk means Yu Garden's zigzag bridge, which the app has (wv:jiuquqiaobridge). The benchmark coordinate is a 九曲桥 road in Kunshan (w1020122480) and must move too.",
+    "lat": 31.228398,
+    "lon": 121.487168
+   }
   },
   {
    "names": [
@@ -23864,7 +24787,13 @@
    "added_by": "ingest",
    "area_sources": [
     "Frommer's - Walking Tour 3 in Shanghai: Nanshi (Old Chinese City)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.22696,
+    "lon": 121.48091,
+    "why": "audit 2026-12-03: Correct road by Dajing Pavilion. Frommer's Old City walk calls the street a market. I could not confirm the street market is still running after Old City redevelopment.",
+    "osm": "w40035606"
+   }
   },
   {
    "names": [
@@ -23892,7 +24821,13 @@
    "added_by": "ingest",
    "area_sources": [
     "Frommer's - Walking Tour 4 in Shanghai: French Concession"
-   ]
+   ],
+   "audit": {
+    "lat": 31.214366,
+    "lon": 121.458444,
+    "why": "audit 2026-12-03: Correct road. It is one stop on Frommer's FFC walk.",
+    "osm": "w39838789"
+   }
   },
   {
    "names": [
@@ -23906,7 +24841,14 @@
    "added_by": "ingest",
    "area_sources": [
     "Frommer's - Walking Tour 4 in Shanghai: French Concession"
-   ]
+   ],
+   "audit": {
+    "lat": 31.22083,
+    "lon": 121.45554,
+    "why": "audit 2026-12-03: Nominatim gave the old Huangpu government building on the Bund (w292718777). The hotel is at 58 Maoming S Rd. Its podium is the 1926 Cercle Sportif Français, which is why Frommer's lists it. It is a working hotel; keep it only if the app wants historic hotels (it has Astor House and Hengshan Picardie).",
+    "osm": "w764041127",
+    "qid": "Q15910272"
+   }
   },
   {
    "names": [
@@ -23920,7 +24862,14 @@
    "added_by": "ingest",
    "area_sources": [
     "Frommer's - Walking Tour 4 in Shanghai: French Concession"
-   ]
+   ],
+   "audit": {
+    "lat": 31.22157,
+    "lon": 121.4568,
+    "why": "audit 2026-12-03: The location is right (59 Maoming S Rd, Cathay Mansions, where the 1972 Shanghai Communiqué was signed). The benchmark QID Q123410041 is an enwiki disambiguation page; the correct item is Q1068235 (Shanghai Jinjiang Hotel). It is a working hotel and a Frommer's walk stop.",
+    "osm": "w488780172",
+    "qid": "Q1068235"
+   }
   },
   {
    "names": [
@@ -23934,7 +24883,14 @@
    "added_by": "ingest",
    "area_sources": [
     "Frommer's - Walking Tour 4 in Shanghai: French Concession"
-   ]
+   ],
+   "audit": {
+    "lat": 31.21553,
+    "lon": 121.45019,
+    "why": "audit 2026-12-03: The benchmark coordinate comes from Wikidata (31.1714,121.3222), which is wrong: that is Minhang. The historic campus on Frommer's FFC walk is 20 Fenyang Rd. The app's Oriental Musical Instruments Museum is part of the conservatory, not the same place. Wikidata P625 should also be corrected.",
+    "osm": "w533589793",
+    "qid": "Q2994526"
+   }
   },
   {
    "names": [
@@ -23948,7 +24904,12 @@
    "added_by": "ingest",
    "area_sources": [
     "Frommer's - Walking Tour 4 in Shanghai: French Concession"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2068,
+    "lon": 121.4512,
+    "why": "audit 2026-12-03: Nominatim gave a bus stop in Jiading ('众百南路桂园别墅'). Taiyuan Villa (太原别墅) is at 160 Taiyuan Rd, Xuhui, between Yongjia Rd and Jianguo W Rd. It is George Marshall's 1946 residence, now a Ruijin Hotel annex. OSM does not map it, so the coordinate is approximate from the address. A working hotel and a Frommer's walk stop."
+   }
   },
   {
    "names": [
@@ -23988,7 +24949,14 @@
    "added_by": "ingest",
    "area_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Themed city walk routes to discover Shanghai (I) (2024)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.218509,
+    "lon": 121.457459,
+    "why": "audit 2026-12-03: Correct building (Astrid Apartments, 1933). It appears only on the city's Nanchang Rd walk route.",
+    "osm": "w488956322",
+    "qid": "Q15913299"
+   }
   },
   {
    "names": [
@@ -24033,7 +25001,13 @@
    "added_by": "ingest",
    "area_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Themed city walk routes to discover Shanghai (I) (2024)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.220528,
+    "lon": 121.463261,
+    "why": "audit 2026-12-03: The OSM node named 林风眠故居 is at 53 Nanchang Rd, the right spot, but it is mis-tagged shop=funeral_directors. Only the city's Nanchang Rd walk mentions it.",
+    "osm": "n6878130741"
+   }
   },
   {
    "names": [
@@ -24047,7 +25021,13 @@
    "added_by": "ingest",
    "area_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Themed city walk routes to discover Shanghai (I) (2024)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: Same building (王伯群住宅), 0 m away. The benchmark name has 'District' in it, so containment fails.",
+    "qid": "Q15939088",
+    "lat": 31.221532,
+    "lon": 121.422529
+   }
   },
   {
    "names": [
@@ -24061,7 +25041,12 @@
    "added_by": "ingest",
    "area_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Themed city walk routes to discover Shanghai (I) (2024)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.22145,
+    "lon": 121.42385,
+    "why": "audit 2026-12-03: Nominatim gave a bus stop '余项' in Kunshan, Jiangsu. 愚巷 is a stop on the city's Yuyuan Road Lifestyle walk (route 3) between the Changning Children's Palace (1136 Yuyuan Rd) and the Yuyuan library. I could not find a precise address. The coordinate is Lane 1088 Yuyuan Rd (w488959992) next to the Children's Palace and is approximate."
+   }
   },
   {
    "names": [
@@ -24093,7 +25078,8 @@
    "names": [
     "Sijing Xiatang Historical and Cultural Block",
     "泗泾下塘",
-    "泗泾下塘历史文化风貌区"
+    "泗泾下塘历史文化风貌区",
+    "Sijing Ancient Town"
    ],
    "kind": "area",
    "category": null,
@@ -24102,7 +25088,12 @@
    "added_by": "ingest",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: The 泗泾下塘 block is the preserved old-town core of Sijing on Kaijiang Middle Rd, which the app already lists as 'Sijing Ancient Town' (w1212781235). Nominatim put the benchmark at an industrial site in Qingpu (w1288631494), so the coordinate must move too.",
+    "lat": 31.114721,
+    "lon": 121.273496
+   }
   },
   {
    "names": [
@@ -24117,7 +25108,13 @@
    "added_by": "ingest",
    "area_sources": [
     "Shanghai Municipal Government English portal - Heritage Zones (Historical and Cultural Blocks)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.00691,
+    "lon": 121.20522,
+    "why": "audit 2026-12-03: Nominatim gave a theme-park grass area in Taicang, Jiangsu. The 仓城 block is west of old Songjiang town along W Zhongshan Rd and the Dacang Bridge, mapped in OSM as the 仓桥 quarter node.",
+    "osm": "n14165520220"
+   }
   },
   {
    "names": [
@@ -24131,7 +25128,14 @@
    "added_by": "ingest",
    "area_sources": [
     "Wander in China - Wukang Road and Anfu Road: A Self-Guided Shanghai City Walk"
-   ]
+   ],
+   "audit": {
+    "lat": 31.21562,
+    "lon": 121.43652,
+    "why": "audit 2026-12-03: Correct site (288 Anfu Rd). The QID is the theatre company, which runs this venue.",
+    "osm": "w1158212666",
+    "qid": "Q19840734"
+   }
   },
   {
    "names": [
@@ -24145,7 +25149,13 @@
    "added_by": "ingest",
    "area_sources": [
     "South China Morning Post - Coolest place in Shanghai? Check out Anfu Road"
-   ]
+   ],
+   "audit": {
+    "lat": 31.21626,
+    "lon": 121.444224,
+    "why": "audit 2026-12-03: Correct road. SCMP's Anfu Rd piece mentions it in passing.",
+    "osm": "w1068144850"
+   }
   },
   {
    "names": [
@@ -24159,7 +25169,13 @@
    "added_by": "ingest",
    "area_sources": [
     "SmartShanghai - Touring Jewish Shanghai with Dvir Bar-Gal"
-   ]
+   ],
+   "audit": {
+    "lat": 31.260352,
+    "lon": 121.500043,
+    "why": "audit 2026-12-03: 'Chusan' is the old spelling of Zhoushan. The alley is in the Tilanqiao Jewish-ghetto streets on 舟山路, and the benchmark way is that road. The exact lane is not mapped. The app has the nearby Jewish Refugees Museum but not the street.",
+    "osm": "w39693695"
+   }
   },
   {
    "names": [
@@ -24254,7 +25270,13 @@
    "added_by": "ingest",
    "topic_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Guide to Shanghai's best art museums (2025, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.246904,
+    "lon": 121.584852,
+    "why": "audit 2026-12-03: Being Art Museum (碧云美术馆), Jinqiao, Pudong; OSM gallery at bench point.",
+    "osm": "w1342657811"
+   }
   },
   {
    "names": [
@@ -24324,7 +25346,14 @@
    "added_by": "ingest",
    "topic_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Guide to Shanghai's best art museums (2025, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.27636,
+    "lon": 121.481612,
+    "why": "audit 2026-12-03: Zhu Qizhan Art Museum, 580 Ouyang Rd, Hongkou; OSM at bench point.",
+    "osm": "w1068916220",
+    "qid": "Q97178380"
+   }
   },
   {
    "names": [
@@ -24380,7 +25409,13 @@
    "added_by": "ingest",
    "topic_sources": [
     "Shanghai Municipal Government (english.shanghai.gov.cn) - Guide to Shanghai's best art museums (2025, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.1764,
+    "lon": 121.368,
+    "why": "audit 2026-12-03: Pearl Art Museum (明珠美术馆) is on the top floor of Aegean Place mall, 1588 Wuzhong Rd, Minhang; bench osm w803292747 is the Museum of Art Pudong. Museum not mapped separately; host mall given.",
+    "osm": "r3999520"
+   }
   },
   {
    "names": [
@@ -24435,7 +25470,13 @@
    "added_by": "ingest",
    "topic_sources": [
     "Mr & Mrs Smith - Shanghai for art lovers: the museums, galleries and cultural hotspots to know (2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.250356,
+    "lon": 121.44454,
+    "why": "audit 2026-12-03: BROWNIE/Project gallery in M50 (ArchDaily, Art Basel listing); OSM node tagged amenity=cafe at bench point. Part of M50 but its own gallery.",
+    "osm": "n6444724805"
+   }
   },
   {
    "names": [
@@ -24542,7 +25583,14 @@
    "added_by": "ingest",
    "topic_sources": [
     "Culture Trip - The Best Parks and Green Spaces in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.202483,
+    "lon": 121.437523,
+    "why": "audit 2026-12-03: Hengshan Park, Xuhui; OSM at bench point.",
+    "osm": "w164050136",
+    "qid": "Q4745937"
+   }
   },
   {
    "names": [
@@ -24643,7 +25691,14 @@
    "added_by": "ingest",
    "topic_sources": [
     "SmartShanghai - Shanghai is More Than Money: These Nine Temples Prove It (2020)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.226299,
+    "lon": 121.481873,
+    "why": "audit 2026-12-03: Cixiu Nunnery (慈修庵), Old City, heritage-listed; OSM at bench point (Wikidata coordinate 31.2295,121.4932 disagrees, OSM trusted).",
+    "osm": "w494395699",
+    "qid": "Q59510286"
+   }
   },
   {
    "names": [
@@ -24703,7 +25758,14 @@
    ],
    "area_sources": [
     "SmartShanghai - Touring Jewish Shanghai with Dvir Bar-Gal"
-   ]
+   ],
+   "audit": {
+    "lat": 31.255476,
+    "lon": 121.506702,
+    "why": "audit 2026-12-03: Huoshan Park (Jewish refugee memorial plaque), Hongkou; OSM at bench point.",
+    "osm": "w449072575",
+    "qid": "Q55694236"
+   }
   },
   {
    "names": [
@@ -24742,7 +25804,13 @@
    "added_by": "ingest",
    "topic_sources": [
     "Frommer's - Temples, Mosques and Churches in Shanghai"
-   ]
+   ],
+   "audit": {
+    "lat": 31.2312,
+    "lon": 121.449,
+    "why": "audit 2026-12-03: Grace Church (怀恩堂), 375 N Shaanxi Rd; bench osm w490278585 is a different church (新恩堂, New Grace Church, Urumqi N Rd). Not found in OSM; coordinate approximate from address.",
+    "qid": "Q11072477"
+   }
   },
   {
    "names": [
@@ -24794,7 +25862,13 @@
     "Shanghai International Services Portal - Ultimate guide to Huangpu's riverside wonders (2025)",
     "Shanghai Municipal Administration of Culture and Tourism - 4A级旅游景区名录 (national AAAA tourist attractions, page dated 2026-11-12, 69 rows) plus 5 new 4A sites announced 2026-11-30",
     "Shanghai Municipal People's Government English portal - Travel in Shanghai > Places to Go > Scenic Spots ('Must-Visit Attractions', 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.24825,
+    "lon": 121.49235,
+    "why": "audit 2026-12-03: Shanghai Port International Cruise Terminal at the North Bund; bench osm n5306464714 is the metro station, ~400 m from the terminal (within radius 731). Terminal not mapped as an element (only its car parks).",
+    "qid": "Q109343678"
+   }
   },
   {
    "names": [
@@ -24820,7 +25894,8 @@
    "added_by": "ingest",
    "topic_sources": [
     "China Highlights - Shanghai, centre of Art Deco"
-   ]
+   ],
+   "excluded": "not_a_place: Pei Mansion at 170 Nanyang Rd operates as the Pei Mansion Hotel (OSM tourism=hotel)."
   },
   {
    "names": [
@@ -24833,7 +25908,8 @@
    "added_by": "ingest",
    "topic_sources": [
     "Expedia Singapore blog - Travel back in time in Art Deco Shanghai (2015)"
-   ]
+   ],
+   "excluded": "not_a_place: The Peninsula Shanghai is a hotel."
   },
   {
    "names": [
@@ -24980,11 +26056,18 @@
    "added_by": "ingest",
    "icon_sources": [
     "The Broke Backpacker - The Ultimate Shanghai Itinerary (2019, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: Benchmark says 'at Dajing Pavilion': the Guandi temple is the Dajing Ge (大境阁/大境关帝庙) building, which the app has as 'Old City Wall' with alias Dajing Ge Pavilion. Bench osm w1173209964 is Zhuzhai Guandi Temple in Minhang, so the coordinate must also be moved.",
+    "qid": "Q5209879",
+    "lat": 31.226606,
+    "lon": 121.478884
+   }
   },
   {
    "names": [
-    "Zhang Leping Museum"
+    "Zhang Leping Museum",
+    "Zhang Leping Former Residence"
    ],
    "kind": "candidate",
    "category": null,
@@ -24993,7 +26076,12 @@
    "added_by": "ingest",
    "icon_sources": [
     "The Broke Backpacker - The Ultimate Shanghai Itinerary (2019, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "why": "audit 2026-12-03: Same OSM node as app place (张乐平, Zhang Leping Former Residence museum).",
+    "lat": 31.214393,
+    "lon": 121.437434
+   }
   },
   {
    "names": [
@@ -25046,7 +26134,14 @@
    "added_by": "ingest",
    "icon_sources": [
     "The Broke Backpacker - The Ultimate Shanghai Itinerary (2019, upd. 2026)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.156592,
+    "lon": 121.352918,
+    "why": "audit 2026-12-03: Qibao Temple (七宝寺/七宝教寺) in Qibao, Minhang; app has Qibao ancient town but not the temple. OSM node at bench point.",
+    "osm": "n3536826681",
+    "qid": "Q109347288"
+   }
   },
   {
    "names": [
@@ -25681,7 +26776,13 @@
    "added_by": "ingest",
    "area_sources": [
     "Cathay Pacific - Exploring Shanghai's Suzhou Creek (year not shown)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.24413,
+    "lon": 121.48338,
+    "why": "audit 2026-12-03: Correct polygon for the restored Rockbund block behind the north Bund. The app has only the Rockbund Art Museum, one building in it.",
+    "osm": "w1156202214"
+   }
   },
   {
    "names": [
@@ -25708,7 +26809,13 @@
    "added_by": "ingest",
    "area_sources": [
     "City News Service (Shanghai Daily) - Shanghai unveils outstanding urban renewal projects, seeks balance with cultural memory (2025)"
-   ]
+   ],
+   "audit": {
+    "lat": 31.214549,
+    "lon": 121.410498,
+    "why": "audit 2026-12-03: Correct road. It appears on a list of urban-renewal awards.",
+    "osm": "w1119184690"
+   }
   },
   {
    "names": [

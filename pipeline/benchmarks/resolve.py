@@ -109,6 +109,8 @@ def resolve(slug):
     must_see_votes = src.get("must_see_votes", MUST_SEE_VOTES)
     entries = []
     for m in src["merged"]:
+        if m.get("excluded"):  # an audit found a hotel, bar, shop or closed place: "not_a_place: ..." / "closed: ..."
+            continue
         votes = len(set(m.get("icon_sources") or []))
         entries.append({
             "names": m["names"],
@@ -122,6 +124,7 @@ def resolve(slug):
             "cats_ok": sorted({m["category"], *(m.get("also_ok_categories") or [])}) if m["category"] else None,
             "wikipedia": m.get("wikipedia") or None,
             "what": m.get("what"),
+            "_audit": m.get("audit"),  # an audit checked the place: {"qid", "lat", "lon", "osm", "why"}
         })
     for c in closed:
         names = [c["name"].split(" (")[0]] + ([c["local_name"]] if c.get("local_name") else [])
@@ -136,12 +139,17 @@ def resolve(slug):
     for e in entries:
         hit = by_ref.get(e["wikipedia"]) if e["wikipedia"] else None
         e["qid"] = hit["qid"] if hit else None
+        if (e.get("_audit") or {}).get("qid"):
+            e["qid"] = e["_audit"]["qid"]
         e["_wd_coord"] = hit["coord"] if hit else None
     osm = osm_by_qid({e["qid"] for e in entries if e["qid"]}, bbox)
 
     for e in entries:
+        audit = e.pop("_audit", None) or {}
         loc = osm.get(e["qid"]) if e["qid"] else None
         source = "osm-wikidata"
+        if audit.get("lat") is not None:  # a name search lands "Cool Docks" on a restaurant; the audit's point wins
+            loc, source = {"coord": (audit["lat"], audit["lon"]), "bounds": None, "osm": audit.get("osm")}, "audit"
         if not loc:
             loc = nominatim(local_first(e["names"]), bbox)
             source = "nominatim"
@@ -155,7 +163,7 @@ def resolve(slug):
             e["radius_m"] = radius_m(loc["bounds"])
             e["osm"] = loc["osm"]
         e["coord_src"] = source if loc else None
-        e["confirmed"] = source == "osm-wikidata" or bool(loc and wd and source == "nominatim" and km(loc["coord"], wd) < 0.5)
+        e["confirmed"] = source in ("osm-wikidata", "audit") or bool(loc and wd and source == "nominatim" and km(loc["coord"], wd) < 0.5)
         if loc and wd and km(loc["coord"], wd) > 1:
             e["note"] = f"wikidata coordinate is {km(loc['coord'], wd):.1f} km away"
 
