@@ -411,6 +411,8 @@ GENERIC = {"the", "of", "old", "city", "grand", "new", "national", "university",
            "building", "institute", "library", "gallery", "centre", "center", "history", "historical", "tokyo",
            "shanghai", "kyoto"}
 
+REMAINS = re.compile(r"\bruins?\b|\bremains\b|\bsite of\b|\bformer\b")
+
 
 def strip_disambiguation(title):
     """"Kanda Shrine (Tokyo)" -> "Kanda Shrine"; None when the suffix is what tells the place apart."""
@@ -429,6 +431,8 @@ def wiki_title(p):
     if not title or words(title) <= GENERIC:
         return None  # "Old City" or "Grand Theatre" alone could be anywhere
     label = p.names.get("wd:en") or ""
+    if REMAINS.search(label.lower()) and not REMAINS.search(title.lower()):
+        return None  # "Sūfuku-ji Temple Ruins": the article is about the temple, the place is what is left of it
     # A title that shares no word with the label is a translation ("Memory Lane" for Omoide Yokochō).
     return title if words(title) & words(label) or not label else None
 
