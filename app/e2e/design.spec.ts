@@ -200,7 +200,7 @@ test("a place's photo opens full screen, and Escape closes only the photo", asyn
   const png = readFileSync("public/icons/icon-512.png");
   await context.route("https://upload.wikimedia.org/**", (r) => r.fulfill({ body: png, contentType: "image/png", headers: { "access-control-allow-origin": "*" } }));
   await page.goto("/#tokyo");
-  await mapIdle(page);
+  await page.waitForFunction(() => window.__wander?.map?.loaded());
   await page.getByRole("combobox", { name: "Search places" }).fill("senso");
   await expect(page.getByRole("option").first()).toBeVisible();
   await page.keyboard.press("Enter");
