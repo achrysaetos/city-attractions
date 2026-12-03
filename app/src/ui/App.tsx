@@ -6,6 +6,9 @@ import { Explore } from "./Explore.tsx";
 import { LocateButton } from "./LocateButton.tsx";
 import { photoCredit, placeFacts } from "../details.ts";
 import { PlaceDetail } from "./PlaceDetail.tsx";
+import { listView } from "../saved.ts";
+import { Saved, Shared } from "./Saved.tsx";
+import { Plan } from "./Plan.tsx";
 import { Sheet } from "./Sheet.tsx";
 import { MapStatus, Toast } from "./Toast.tsx";
 import { TopBar } from "./TopBar.tsx";
@@ -39,7 +42,10 @@ export function App() {
       <Chips />
       <MapStatus />
       <Sheet label={place ? place.name : `Places in ${cityName}`} fab={<LocateButton />}>
-        <Explore hidden={!!place} />
+        <Explore hidden={!!place || listView.value !== "explore"} />
+        {listView.value === "saved" && <Saved hidden={!!place} />}
+        {listView.value === "plan" && <Plan hidden={!!place} />}
+        {listView.value === "shared" && <Shared hidden={!!place} />}
         {place && <PlaceDetail key={place.id} place={place} facts={placeFacts(place)} credit={photoCredit(place)} />}
       </Sheet>
       <Toast />

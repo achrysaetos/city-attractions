@@ -1,0 +1,45 @@
+.open-status { font-weight: 600; font-variant-numeric: tabular-nums; }
+:root { --open: #15803d; --soon: #b45309; --closed: #b91c1c; }
+@media (prefers-color-scheme: dark) { :root { --open: #4ade80; --soon: #fbbf24; --closed: #f87171; } }
+.open-status.tone-open { color: var(--open); }
+.open-status.tone-soon { color: var(--soon); }
+.open-status.tone-closed { color: var(--closed); }
+p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px 0 0; font-size: 0.875rem; }
+.open-dot { margin-right: 6px; width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex: none; }
+.open-tail { font-weight: 450; color: var(--ink-2); white-space: pre; }
+
+.action.save.is-on span { color: var(--accent); }
+
+.saved-entry { position: absolute; top: 4px; right: 16px; display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 0 12px 0 10px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--ink); font-size: 0.875rem; font-weight: 650; z-index: 1; }
+.saved-entry .icon { color: var(--accent); }
+.saved-entry .count { color: var(--ink-2); font-weight: 500; font-variant-numeric: tabular-nums; }
+.saved-entry:active { background: var(--hover); }
+.explore .sheet-head:has(.saved-entry) .explore-title { padding-right: 104px; }
+
+.saved-head { display: flex; align-items: flex-start; gap: 10px; }
+.saved-head .back { margin: 2px 0 0 -6px; background: none; }
+.saved-titles { flex: 1; min-width: 0; }
+.saved-empty { margin: 4px 16px 20px; color: var(--ink-2); font-size: 0.9375rem; line-height: 1.45; }
+
+.place-meta > .open-status { flex-basis: 100%; font-size: 0.8125rem; }
+.place-meta > .open-status::before { content: none; }
+
+.saved-actions { display: flex; gap: 8px; padding: 0 16px 12px; }
+.saved-actions .button { flex: 1; }
+.plan .explore-sub + .explore-sub { margin-top: 2px; }
+.plan-stops { list-style: none; margin: 0; padding: 0 0 4px; }
+.plan-leg { display: flex; align-items: center; gap: 6px; margin: 0; padding: 4px 16px 4px 30px; color: var(--ink-3); font-size: 0.8125rem; position: relative; }
+.plan-leg::before { content: ""; position: absolute; left: 27px; top: 0; bottom: 0; border-left: 2px dotted var(--line); }
+.plan-leg .icon { flex: none; background: var(--surface); position: relative; }
+.plan-leg.is-long { color: var(--soon); }
+.plan-stop { display: flex; align-items: center; gap: 4px; padding-right: 12px; }
+.plan-stop-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 8px 4px 8px 16px; border: 0; background: none; text-align: left; color: inherit; font: inherit; border-radius: 12px; }
+.plan-stop-main:active { background: var(--hover); }
+.plan-num { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 0.8125rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.plan-time { font-size: 0.875rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.plan-issue { font-size: 0.8125rem; font-weight: 600; }
+.plan-issue.tone-soon { color: var(--soon); }
+.plan-issue.tone-closed { color: var(--closed); }
+.plan-go { margin: 0; color: var(--accent); }
+.plan-closed h3 { margin: 12px 16px 2px; font-size: 0.8125rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
+.plan-note { margin: 12px 16px 24px; color: var(--ink-3); font-size: 0.8125rem; line-height: 1.4; }

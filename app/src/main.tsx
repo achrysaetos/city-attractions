@@ -1,5 +1,6 @@
 import { render } from "preact";
 import "./style.css";
+import "./traveler.css";
 import { basemapStyle } from "./map/basemap.ts";
 import { loadFirstStyle } from "./map/firstStyle.ts";
 import { registerServiceWorker } from "./offline.ts";
@@ -22,9 +23,11 @@ render(<App />, document.getElementById("ui")!);
 
 /** Offline at launch leaves the list and search working; the map comes up when the connection returns. */
 function bootMap(): void {
-  Promise.all([import("./map/MapController.ts"), loadFirstStyle(basemapStyle(dark.peek())), import("maplibre-gl/dist/maplibre-gl.css")]).then(
-    ([{ MapController }, basemap]) => {
+  Promise.all([import("./map/MapController.ts"), loadFirstStyle(basemapStyle(dark.peek())), import("./map/savedLayer.ts"), import("./map/planLayer.ts"), import("maplibre-gl/dist/maplibre-gl.css")]).then(
+    ([{ MapController }, basemap, { installSavedLayer }, { installPlanLayer }]) => {
       const controller = new MapController(document.getElementById("map")!, basemap);
+      installSavedLayer(controller.map);
+      installPlanLayer(controller.map);
       window.__wander.map = controller.map;
       controller.map.once("idle", () => setTimeout(registerServiceWorker, 1000));
     },
