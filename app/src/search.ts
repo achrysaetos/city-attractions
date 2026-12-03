@@ -100,7 +100,7 @@ export function buildIndex(places: readonly Place[], cityWords: readonly string[
     optional: new Set(cityWords.flatMap(tokens)),
     entries: places.map((p) => ({
       p,
-      fields: [p.name, p.local].filter((n): n is string => !!n).map((n) => {
+      fields: [p.name, p.local, ...(p.aka ?? [])].filter((n): n is string => !!n).map((n) => {
         const toks = tokens(n);
         return { toks, flat: toks.join("") };
       }),

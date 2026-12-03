@@ -44,6 +44,7 @@ export function parseCityData(slug: CitySlug, json: unknown): CityData {
       id: id as PlaceId,
       name: cleanText(name),
       local: str(r.local),
+      aka: Array.isArray(r.aka) ? r.aka.filter((a): a is string => typeof a === "string") : [],
       lat,
       lon,
       cat,

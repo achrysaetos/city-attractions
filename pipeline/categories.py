@@ -26,13 +26,13 @@ OSM_RULES = [
 ]
 
 CLASS_KEYWORDS = [
-    (r"temple|shrine|church|cathedral|mosque|pagoda|synagogue|monastery|religious|worship|jinja|inari|hachiman|tenmang", "religious"),
+    (r"temple|shrine|church|cathedral|mosque|pagoda|synagogue|monastery|religious|worship|jinja|inari|hachiman|tenmang|tatchū|nunnery|kaisan-dō", "religious"),
     (r"museum|gallery|exhibition|memorial hall", "museum"),
-    (r"park|garden|nature|forest|mountain|waterfall|valley|gorge|wetland|botanical|lake|beach", "nature"),
+    (r"park|garden|nature|forest|mountain|waterfall|valley|gorge|wetland|botanical|lake|beach|remarkable tree|giant tree|chinju no mori|green space", "nature"),
     (r"observation|tower|viewpoint|observatory deck", "view"),
-    (r"castle|ruin|tomb|grave|cemetery|mausoleum|monument|memorial|archaeolog|historic|heritage|former residence|kofun|gate|fort", "historic"),
-    (r"skyscraper|bridge|building|architecture|pavilion|house|villa|mansion|residence|structure|library", "architecture"),
-    (r"street|thoroughfare|market|neighbo|district|quarter|old town|water town|shopping|alley|lane|square|plaza", "neighborhood"),
+    (r"castle|ruin|tomb|grave|cemetery|mausoleum|monument|memorial|archaeolog|historic|heritage|former residence|kofun|gate|fort|shukuba|ghetto|kominka|shell midden|statue|sculpture", "historic"),
+    (r"skyscraper|bridge|building|architecture|pavilion|house|villa|mansion|residence|structure|library|aqueduct", "architecture"),
+    (r"street|thoroughfare|market|neighbo|district|quarter|old town|water town|shopping|alley|lane|square|plaza|concession|kagai|monzenmachi|prosperous area", "neighborhood"),
     (r"zoo|aquarium|amusement|theme park|theatre|theater|stadium|arena|concert|onsen|bath|circus|opera", "entertainment"),
 ]
 
@@ -107,6 +107,20 @@ CURATED = re.compile(
     r"district|town|village|quarter|station|campus|universit|school|hospital|library|built structure|^building$|"
     r"tower block|convention|exhibition (center|centre|hall)"
 )
+
+
+# Names that describe an event or a photo angle rather than a place ("Roppongi Hills Christmas Illumination",
+# "View of Tokyo Skytree across Sumida river").
+EVENT_NAME = re.compile(r"festival|matsuri|illumination|parade|carnival|bon odori|\bart night\b|awa odori|countdown")
+VIEW_NAME = re.compile(r"^view(point)? (of|from|on)\b|photo spot|\b(across|from) the\b|\bviewpoint \d+f\b|& .* viewpoint")
+
+
+def named_like_event(names):
+    return any(EVENT_NAME.search(n.lower()) for n in names if n)
+
+
+def named_like_view(names):
+    return any(VIEW_NAME.search(n.lower()) for n in names if n)
 
 
 def policy(labels):
