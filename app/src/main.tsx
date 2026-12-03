@@ -2,6 +2,7 @@ import { render } from "preact";
 import "./style.css";
 import { basemapStyle } from "./map/basemap.ts";
 import { loadFirstStyle } from "./map/firstStyle.ts";
+import { registerServiceWorker } from "./offline.ts";
 import * as S from "./state.ts";
 import { dark } from "./theme.ts";
 import { App } from "./ui/App.tsx";
@@ -25,6 +26,7 @@ function bootMap(): void {
     ([{ MapController }, basemap]) => {
       const controller = new MapController(document.getElementById("map")!, basemap);
       window.__wander.map = controller.map;
+      controller.map.once("idle", () => setTimeout(registerServiceWorker, 1000));
     },
     () => {
       S.setMapIssue("style");

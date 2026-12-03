@@ -1,4 +1,5 @@
 import { useEffect } from "preact/hooks";
+import { online } from "../offline.ts";
 import * as S from "../state.ts";
 import { Icon } from "./icons.tsx";
 
@@ -38,7 +39,11 @@ export function MapStatus() {
   return (
     <>
       <div class={`progress${loading ? " is-on" : ""}`} aria-hidden="true" />
-      {issue && (
+      {!online.value ? (
+        <div class="map-issue is-quiet" role="status">
+          Offline · showing saved places
+        </div>
+      ) : issue && (
         <div class="map-issue" role="alert">
           <Icon name="retry" size={16} />
           {issue === "style" ? "The map couldn't load. Places still work in the list and search." : "Map tiles aren't loading. Check your connection."}
