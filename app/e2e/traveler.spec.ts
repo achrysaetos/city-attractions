@@ -131,13 +131,15 @@ test("more saved than a day can hold splits into days by area, one walk a day on
   await page.getByRole("button", { name: "Plan a walk" }).click();
 
   await expect(page.getByRole("heading", { name: new RegExp(`^${pick.length} places over \\d days$`) })).toBeVisible();
+  // "All days" comes first; a walk opens on its first day.
   const tabs = page.getByRole("tab");
-  expect(await tabs.count()).toBeGreaterThan(1);
-  await expect(tabs.first()).toHaveAttribute("aria-selected", "true");
+  expect(await tabs.count()).toBeGreaterThan(2);
+  await expect(tabs.first()).toHaveText("All days");
+  await expect(tabs.nth(1)).toHaveAttribute("aria-selected", "true");
   await expect(page.locator(".plan .explore-sub").first()).toContainText("Today from 8:30");
 
-  await tabs.nth(1).click();
-  await expect(tabs.nth(1)).toHaveAttribute("aria-selected", "true");
+  await tabs.nth(2).click();
+  await expect(tabs.nth(2)).toHaveAttribute("aria-selected", "true");
   await expect(page.locator(".plan .explore-sub").first()).toContainText("Wednesday from 9:00");
   await expect(page.getByRole("button", { name: "Tomorrow" })).toHaveCount(0);
   const stops = await page.locator(".plan-time").count();
@@ -146,7 +148,7 @@ test("more saved than a day can hold splits into days by area, one walk a day on
       page.evaluate(async () => {
         const src = window.__wander.map?.getSource("walk") as GeoJSONSource | undefined;
         const data = await src?.getData();
-        return data && "features" in data ? data.features.filter((f) => f.geometry.type === "Point").length : 0;
+        return data && "features" in data ? data.features.filter((f) => f.geometry.type === "Point" && f.properties?.on).length : 0;
       }),
     )
     .toBe(stops);

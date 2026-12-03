@@ -1,5 +1,5 @@
 .open-status { font-weight: 600; font-variant-numeric: tabular-nums; }
-:root { --open: #15803d; --soon: #b45309; --closed: #b91c1c; }
+:root { --open: #166534; --soon: #92400e; --closed: #b91c1c; }
 @media (prefers-color-scheme: dark) { :root { --open: #4ade80; --soon: #fbbf24; --closed: #f87171; } }
 .open-status.tone-open { color: var(--open); }
 .open-status.tone-soon { color: var(--soon); }
@@ -81,3 +81,35 @@ p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px
 .plan-home { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 0 16px 8px; font-size: 0.875rem; color: var(--ink-2); line-height: 1.4; }
 .plan-home svg { color: var(--ink-3); }
 .plan-switch { margin: -2px 0 0; font-size: 0.875rem; }
+
+/* Trip length: "How many days?" in the sheet's header, a tap from every place to a trip. */
+.trip-days { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+.trip-days-label { flex: none; font-size: 0.875rem; font-weight: 600; color: var(--ink-2); }
+.trip-days .segmented { margin: 0; flex: 1; max-width: 300px; }
+.trip-days .segmented button { flex: 1; min-width: 36px; padding: 0 6px; font-variant-numeric: tabular-nums; font-size: 0.9375rem; }
+.saved-titles .trip-days { margin-left: -2px; }
+
+/* Days: each has a colour, shared by its route, its tab and its stop numbers. */
+.plan .plan-num { background: var(--day, var(--accent)); color: var(--on-day); }
+.day-dot { flex: none; align-self: center; width: 10px; height: 10px; border-radius: 50%; background: var(--day); box-shadow: 0 0 0 2px var(--surface); }
+.plan-days button { align-items: center; }
+.plan-day-when { margin: 0 16px 6px; color: var(--ink-2); font-size: 0.875rem; }
+
+.trip-overview { list-style: none; margin: 0; padding: 0 0 4px; }
+.trip-overview > li + li { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 6px; }
+.trip-day-head { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 8px 16px; border: 0; background: none; text-align: left; color: inherit; font: inherit; }
+.trip-day-head:active { background: var(--hover); }
+.trip-day-head .day-dot { width: 14px; height: 14px; }
+.trip-day-head .icon { flex: none; color: var(--ink-3); transform: rotate(-90deg); }
+.trip-day-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.trip-day-title { font-size: 1.0625rem; font-weight: 700; }
+.trip-day-sub { font-size: 0.8125rem; color: var(--ink-2); }
+.trip-day-stops { list-style: none; margin: 0; padding: 0 8px 4px; }
+.trip-stop { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 6px 8px 6px 12px; border: 0; border-radius: 12px; background: none; text-align: left; color: inherit; font: inherit; }
+.trip-stop:active { background: var(--hover); }
+.trip-stop .plan-num { width: 22px; height: 22px; font-size: 0.75rem; }
+.trip-stop-name { flex: 1; min-width: 0; font-size: 0.9375rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.trip-head .trip-days { margin-top: 8px; }
+.trip-head .plan-days { max-width: 100%; margin: 8px 0 0; }
+.trip-head .plan-days button { min-height: 40px; }
