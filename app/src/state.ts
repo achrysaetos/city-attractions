@@ -274,6 +274,12 @@ export function start(): void {
 
   addEventListener("online", retryLoad);
 
+  // Location already allowed: show where you are from the start, as a native maps app does.
+  navigator.permissions
+    ?.query({ name: "geolocation" })
+    .then((p) => p.state === "granted" && geoEvent({ type: "resume" }))
+    .catch(() => {});
+
   let controller: AbortController | null = null;
   effect(() => {
     const slug = _route.value.city;
