@@ -1,4 +1,5 @@
 import { CATEGORIES, TIERS, type Category, type CitySlug, type LngLat, type Place, type PlaceId, type Tier } from "./domain.ts";
+import { detailsPath, pinsPath } from "./cityFiles.ts";
 import type { Glyph } from "./glyphs.ts";
 import { md5 } from "./md5.ts";
 
@@ -9,10 +10,21 @@ export type CityData = {
   readonly byId: ReadonlyMap<PlaceId, Place>;
 };
 
-export async function loadCityData(slug: CitySlug, signal?: AbortSignal): Promise<CityData> {
-  const res = await fetch(`/data/${slug}.json`, { signal });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${slug}`);
-  return parseCityData(slug, await res.json());
+/** The pins file, so the map and list fill as early as possible, and `details()`, which downloads the
+ *  same places with what the place card reads. A details download that fails retries once back online. */
+export async function loadCityData(slug: CitySlug, signal?: AbortSignal): Promise<{ data: CityData; details: () => Promise<CityData> }> {
+  const pins = await getJson<{ places: Row[] }>(pinsPath(slug), signal);
+  const data = parseCityData(slug, pins);
+  const merge = (more: Record<string, Row>) => parseCityData(slug, { places: pins.places.map((r) => ({ ...r, ...more[r.id as string] })) });
+  const fetchDetails = () => getJson<Record<string, Row>>(detailsPath(slug), signal).then(merge);
+  const details = () => fetchDetails().catch(() => new Promise<void>((ok) => addEventListener("online", () => ok(), { once: true })).then(fetchDetails));
+  return { data, details };
+}
+
+async function getJson<T>(url: string, signal?: AbortSignal): Promise<T> {
+  const res = await fetch(url, { signal });
+  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+  return res.json() as Promise<T>;
 }
 
 type Row = Record<string, unknown>;
@@ -32,6 +44,7 @@ export function parseCityData(slug: CitySlug, json: unknown): CityData {
       id: id as PlaceId,
       name: cleanText(name),
       local: str(r.local),
+      aka: Array.isArray(r.aka) ? r.aka.filter((a): a is string => typeof a === "string") : [],
       lat,
       lon,
       cat,

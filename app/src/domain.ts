@@ -45,6 +45,8 @@ export type Place = LngLat & {
   readonly id: PlaceId;
   readonly name: string;
   readonly local: string | null;
+  /** Other names people search for: guide and local names, and parts folded in ("Golden Pavilion" on Kinkaku-ji). */
+  readonly aka?: readonly string[];
   readonly cat: Category;
   readonly tier: Tier;
   /** 1 is best. Drives collision priority, list order and search tie-breaks. */
@@ -79,6 +81,8 @@ export type CityEntry = {
   readonly center: readonly [number, number];
   readonly bbox: BBox;
   readonly timeZones: readonly string[];
+  /** IANA zone the city's clocks follow, for open-now. */
+  readonly zone: string;
   /** BCP 47 tag of local names, so screen readers and fonts pick the right script. */
   readonly lang: string;
   readonly directions: (p: Place) => string;
@@ -90,6 +94,7 @@ const CITIES = {
     center: [139.75, 35.68],
     bbox: [35.5, 138.94, 35.9, 139.93],
     timeZones: ["Asia/Tokyo"],
+    zone: "Asia/Tokyo",
     lang: "ja",
     directions: (p: Place) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`,
   },
@@ -98,6 +103,7 @@ const CITIES = {
     center: [121.47, 31.23],
     bbox: [30.68, 120.85, 31.88, 122.0],
     timeZones: ["Asia/Shanghai", "Asia/Chongqing", "Asia/Harbin", "Asia/Urumqi", "Asia/Hong_Kong", "Asia/Macau", "Asia/Taipei"],
+    zone: "Asia/Shanghai",
     lang: "zh-CN",
     directions: (p: Place) =>
       `https://uri.amap.com/marker?position=${p.lon},${p.lat}&name=${encodeURIComponent(p.local ?? p.name)}&coordinate=wgs84&callnative=1`,
@@ -107,6 +113,7 @@ const CITIES = {
     center: [135.768, 35.012],
     bbox: [34.87, 135.55, 35.33, 135.88],
     timeZones: [],
+    zone: "Asia/Tokyo",
     lang: "ja",
     directions: (p: Place) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`,
   },

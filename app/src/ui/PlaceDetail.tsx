@@ -5,6 +5,8 @@ import { formatHash } from "../route.ts";
 import * as S from "../state.ts";
 import { PlaceButton } from "./Explore.tsx";
 import { GemMark, Icon, PlaceDisc } from "./icons.tsx";
+import { OpenStatus } from "./OpenStatus.tsx";
+import { SaveButton } from "./Saved.tsx";
 import { Photo, type PhotoCredit } from "./Photo.tsx";
 
 export type FactRow = { readonly kind: string; readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
@@ -94,6 +96,7 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
             <span>{cat.label}</span>
             {m !== null && <span class="trip">{formatTrip(m)}</span>}
           </p>
+          <OpenStatus place={place} />
         </div>
         <button type="button" class="icon-button close" aria-label="Close place" onClick={S.closePlace}>
           <Icon name="close" size={20} />
@@ -102,18 +105,24 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
 
       <div class="detail-body">
         <div class="actions">
-          <a class="button primary" href={city.directions(place)} target="_blank" rel="noopener">
-            <Icon name="directions" size={18} /> Directions
+          <a class="action primary" href={city.directions(place)} target="_blank" rel="noopener">
+            <Icon name="directions" size={22} />
+            <span>Directions</span>
           </a>
-          <button type="button" class="button" onClick={share}>
-            <Icon name="share" size={18} /> Share
-          </button>
+          <SaveButton place={place} />
           {place.wiki && (
-            <a class="button" href={place.wiki} target="_blank" rel="noopener">
-              <Icon name="wiki" size={18} /> Wikipedia
+            <a class="action" href={place.wiki} target="_blank" rel="noopener">
+              <Icon name="wiki" size={22} />
+              <span>Wikipedia</span>
             </a>
           )}
+          <button type="button" class="action" onClick={share}>
+            <Icon name="share" size={22} />
+            <span>Share</span>
+          </button>
         </div>
+
+        <Photo key={place.id} place={place} credit={credit} />
 
         {place.why ? (
           <p class="why">
@@ -134,8 +143,6 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
               : `${TIERS[place.tier].label} in ${city.name}.`}
           </p>
         )}
-
-        <Photo key={place.id} place={place} credit={credit} />
 
         {facts.length > 0 && (
           <dl class="facts">

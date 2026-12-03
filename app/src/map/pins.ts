@@ -10,33 +10,59 @@ export const SOURCE = "places";
  *  avoid every must-see pin; then gems and spots collide by rank, each carrying its own name with
  *  text-optional. So a name only ever appears beside its own pin and yields before its pin does.
  *  Measured against one bottom label layer, which mostly showed names whose pins had lost the collision. */
-export const LAYERS = { rest: "place-pins", mustLabels: "place-labels-must", must: "place-pins-must" } as const;
+export const LAYERS = { rest: "place-pins", mustLabels: "place-labels-must", must: "place-pins-must", selected: "place-selected-space" } as const;
 export type LayerId = (typeof LAYERS)[keyof typeof LAYERS];
 export const TAP_LAYERS: readonly LayerId[] = [LAYERS.must, LAYERS.mustLabels, LAYERS.rest];
 
 export type PinImageId = `pin|${Glyph}|${Category}|${Tier}`;
-export type PinProps = { id: string; name: string; label: string; cat: Category; tier: Tier; rank: number; pin: PinImageId };
+export type PinProps = { id: string; name: string; label: string; cat: Category; tier: Tier; rank: number; pin: PinImageId; crowd: number };
 
 export function toFeatures(places: readonly Place[]): FeatureCollection<Point, PinProps> {
+  const crowd = crowdZooms(places);
   return {
     type: "FeatureCollection",
     features: places.map((p) => ({
       type: "Feature",
       id: p.rank,
       geometry: { type: "Point", coordinates: [p.lon, p.lat] },
-      properties: { id: p.id, name: p.name, label: shortLabel(p.name), cat: p.cat, tier: p.tier, rank: p.rank, pin: `pin|${p.glyph}|${p.cat}|${p.tier}` },
+      properties: { id: p.id, name: p.name, label: shortLabel(p.name), cat: p.cat, tier: p.tier, rank: p.rank, pin: `pin|${p.glyph}|${p.cat}|${p.tier}`, crowd: crowd.get(p.id) ?? 0 },
     })),
   };
 }
 
-const LABEL_MAX = 26;
+/** Centres closer than this, in pixels, read as one blob of discs. */
+const CROWD_PX = 24;
 
-/** Map names stay within two lines: long names are cut at a word and end in an ellipsis. */
-export function shortLabel(name: string): string {
-  if (name.length <= LABEL_MAX) return name;
-  const cut = name.slice(0, LABEL_MAX);
+/** For each must-see, the zoom below which it would sit on a better-ranked must-see. Must-sees always
+ *  show, so below that zoom it is drawn small instead of piling onto its neighbour. */
+export function crowdZooms(places: readonly Place[]): Map<string, number> {
+  const must = places.filter((p) => p.tier === "icon").sort((a, b) => a.rank - b.rank);
+  const out = new Map<string, number>();
+  must.forEach((p, i) => {
+    let nearest = Infinity;
+    for (let j = 0; j < i; j++) nearest = Math.min(nearest, metres(p, must[j]!));
+    if (nearest === Infinity) return;
+    const metresPerPxZ0 = (40075016.686 * Math.cos((p.lat * Math.PI) / 180)) / 512;
+    out.set(p.id, Math.log2((CROWD_PX * metresPerPxZ0) / Math.max(1, nearest)));
+  });
+  return out;
+}
+
+function metres(a: Place, b: Place): number {
+  const k = Math.PI / 180;
+  const x = (b.lon - a.lon) * k * Math.cos(((a.lat + b.lat) / 2) * k);
+  const y = (b.lat - a.lat) * k;
+  return Math.hypot(x, y) * 6371008.8;
+}
+
+/** Map names: parenthetical asides dropped, and long names cut at a word with an ellipsis. Pin names
+ *  stay short to leave room for pins; the selected place's name below its marker can run longer. */
+export function shortLabel(full: string, max = 30): string {
+  const name = full.length > 20 ? full.replace(/\s*\([^)]*\)/g, "") || full : full;
+  if (name.length <= max) return name;
+  const cut = name.slice(0, max);
   const space = cut.lastIndexOf(" ");
-  return `${(space > LABEL_MAX / 2 ? cut.slice(0, space) : cut).replace(/[\s,(:-]+$/, "")}…`;
+  return `${(space > max / 2 ? cut.slice(0, space) : cut).replace(/[\s,(:-]+$/, "")}…`;
 }
 
 export function parsePinImageId(id: string): { glyph: Glyph; cat: Category; tier: Tier } | null {
@@ -51,10 +77,12 @@ const tierIs = (t: Tier): ExpressionSpecification => ["==", ["get", "tier"], t];
 const SORT_KEY: ExpressionSpecification = ["case", tierIs("gem"), ["/", ["get", "rank"], 4], ["get", "rank"]];
 
 export function layerFilter(layer: LayerId, f: Filters, selectedId: string | null): FilterSpecification {
+  if (layer === LAYERS.selected) return ["==", ["get", "id"], selectedId ?? ""];
   return ["all", toExpression(f), ["!=", ["get", "id"], selectedId ?? ""], layer !== LAYERS.rest ? tierIs("icon") : ["!=", ["get", "tier"], "icon"]];
 }
 
-const LABEL_COLOR: ExpressionSpecification = ["match", ["get", "cat"], ...Object.entries(CATEGORIES).flatMap(([k, v]) => [k, darken(v.color, 0.35)]), "#1f2937"] as unknown as ExpressionSpecification;
+const labelColor = (dark: boolean): ExpressionSpecification =>
+  ["match", ["get", "cat"], ...Object.entries(CATEGORIES).flatMap(([k, v]) => [k, dark ? lighten(v.color, 0.55) : darken(v.color, 0.35)]), dark ? "#e7e5e4" : "#1f2937"] as unknown as ExpressionSpecification;
 
 const textCommon = (size: number | ExpressionSpecification, discPx: number | ExpressionSpecification) =>
   ({
@@ -69,7 +97,8 @@ const textCommon = (size: number | ExpressionSpecification, discPx: number | Exp
     "text-padding": 2,
   }) satisfies SymbolLayerSpecification["layout"];
 
-const textPaint = { "text-color": LABEL_COLOR, "text-halo-color": "rgba(255,255,255,0.95)", "text-halo-width": 1.6, "text-halo-blur": 0.4 } satisfies SymbolLayerSpecification["paint"];
+const textPaint = (dark: boolean) =>
+  ({ "text-color": labelColor(dark), "text-halo-color": dark ? "rgba(18,17,16,0.92)" : "rgba(255,255,255,0.95)", "text-halo-width": 1.6, "text-halo-blur": 0.4 }) satisfies SymbolLayerSpecification["paint"];
 
 const restDisc: ExpressionSpecification = ["case", tierIs("gem"), TIERS.gem.disc, TIERS.spot.disc];
 
@@ -79,7 +108,15 @@ export function restText(f: Filters): ExpressionSpecification {
   return ["step", ["zoom"], "", z, ["case", tierIs("gem"), ["get", "label"], ""], z + 1, ["get", "label"]];
 }
 
-export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSpecification[] {
+/** Full size from z13, 0.84 at z10, and a small dot wherever the pin would sit on a better must-see. */
+const mustSize = [
+  "step",
+  ["zoom"],
+  ["case", [">", ["get", "crowd"], 8], 0.45, 0.84],
+  ...Array.from({ length: 21 }, (_, i) => 8 + (i + 1) * 0.5).flatMap((z) => [z, ["case", [">", ["get", "crowd"], z], 0.45, Math.min(1, 0.84 + Math.max(0, z - 10) * (0.16 / 3))]]),
+] as unknown as ExpressionSpecification;
+
+export function layerSpecs(f: Filters, selectedId: string | null, dark: boolean): SymbolLayerSpecification[] {
   const base = (id: LayerId) => ({ id, type: "symbol" as const, source: SOURCE, filter: layerFilter(id, f, selectedId) });
   const rest: SymbolLayerSpecification = {
     ...base(LAYERS.rest),
@@ -92,21 +129,44 @@ export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSp
       "text-field": restText(f),
       "text-optional": true,
     },
-    paint: textPaint,
+    paint: textPaint(dark),
   };
   const mustLabels: SymbolLayerSpecification = {
     ...base(LAYERS.mustLabels),
     // A separate layer collides with its own pin, so the name sits clear of the disc and its shadow padding.
     layout: { ...textCommon(13, TIERS.icon.disc), "text-radial-offset": ["interpolate", ["linear"], ["zoom"], 10, 1.55, 13, 1.8], "text-variable-anchor": ["top", "bottom", "right", "left", "top-right", "bottom-right", "top-left", "bottom-left"], "text-size": ["interpolate", ["linear"], ["zoom"], 10, 12, 13, 13], "symbol-sort-key": ["get", "rank"] },
-    paint: { ...textPaint, "text-halo-width": 2 },
+    paint: { ...textPaint(dark), "text-halo-width": 2 },
   };
   const must: SymbolLayerSpecification = {
     ...base(LAYERS.must),
     // Smaller at city scale, where must-sees in one district (the Bund, Ueno) would otherwise stack into a blob,
     // but never below the gems around them.
-    layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "icon-size": ["interpolate", ["linear"], ["zoom"], 10, 0.84, 13, 1], "symbol-sort-key": ["-", 0, ["get", "rank"]] },
+    layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "icon-size": mustSize, "symbol-sort-key": ["-", 0, ["get", "rank"]] },
   };
-  return [rest, mustLabels, must];
+  // Invisible, on top so it is placed first: clears other names out from under the selected marker,
+  // a DOM element the collision engine can't see. Sized to its tall pin and the name below it.
+  const selected: SymbolLayerSpecification = {
+    id: LAYERS.selected,
+    type: "symbol",
+    source: SOURCE,
+    filter: layerFilter(LAYERS.selected, f, selectedId),
+    layout: {
+      "icon-image": ["get", "pin"],
+      "icon-size": 1.7,
+      "icon-anchor": "bottom",
+      "icon-allow-overlap": true,
+      "text-field": ["get", "name"],
+      "text-font": ["Noto Sans Bold"],
+      "text-size": 14,
+      "text-max-width": 12,
+      "text-anchor": "top",
+      "text-offset": [0, 0.3],
+      "text-padding": 10,
+      "text-allow-overlap": true,
+    },
+    paint: { "icon-opacity": 0, "text-opacity": 0 },
+  };
+  return [rest, mustLabels, must, selected];
 }
 
 /** Disc in the category colour with a white ring (gold plus a spark for gems), white Maki glyph,
@@ -160,7 +220,18 @@ function drawSpark(g: CanvasRenderingContext2D, x: number, y: number, r: number)
 }
 
 export function darken(hex: string, amount: number): string {
+  return mix(hex, 0, amount);
+}
+
+export function lighten(hex: string, amount: number): string {
+  return mix(hex, 255, amount);
+}
+
+function mix(hex: string, toward: number, amount: number): string {
   const n = parseInt(hex.slice(1), 16);
-  const ch = (s: number) => Math.round(((n >> s) & 255) * (1 - amount)).toString(16).padStart(2, "0");
+  const ch = (s: number) => {
+    const c = (n >> s) & 255;
+    return Math.round(c + (toward - c) * amount).toString(16).padStart(2, "0");
+  };
   return `#${ch(16)}${ch(8)}${ch(0)}`;
 }

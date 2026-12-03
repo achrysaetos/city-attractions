@@ -17,12 +17,27 @@ LOGISTICS = re.compile(
     r"\b(exit|station|subway|metro line|bus(es)?|take the|minutes?'? walk|min walk|walk from|get off|"
     r"admission|tickets?|entrance fee|¥|yuan|rmb|open(s|ing)? (daily|from|at|hours)|closed (on|for|until)|"
     r"renovat\w*|reservations?|book(ing)? ahead|under construction|currently|as of \d{4}|in \d{4}, (it|the)|"
-    r"phone|website|e-?mail|address|located (at|on|near)|is (at|on) the \d)\b", re.I)
+    r"phone|website|e-?mail|address|located (at|on|near)|is (at|on) the \d|costs? ¥?\d|takes (about )?\d+ ?min)\b", re.I)
+# "Next to the Confucius Temple." says where, not why.
+WHERE_ONLY = re.compile(r"^(?:next to|near|behind|opposite|across from|beside|located|situated)\b", re.I)
+IMPERATIVE = re.compile(r"^(?:buy|take|get|go|use|walk|head|turn|exit|pay|ask|bring|check|call|book)\b", re.I)
+# A building that is gone: "X was a Muromachi-period castle" -> "Site of a Muromachi-period castle".
+LOST = re.compile(r"^an? \b[^.]{0,80}?\b(castle|temple|shrine|palace|fort|fortress|residence|mansion|gate|pagoda|"
+                  r"kofun|mound|tomb|monastery|church|prison)\b", re.I)
 APPEAL = re.compile(
     r"\b(oldest|largest|biggest|tallest|best|finest|famous|grand\w*|beautiful|stunning|spectacular|"
     r"iconic|symbol|landmark|unique|historic|ancient|traditional|classic|collection|views?|panoram\w*|"
     r"garden|built|founded|dating|houses|home to|dedicated|treasures?|masterpiece|worth|must|popular|"
     r"quiet|peaceful|charming|atmospher\w*|lively|festival|blossoms?|illuminat\w*)\b", re.I)
+
+
+# Complaints are honest but do not tell a traveler why to go.
+NEGATIVE = re.compile(
+    r"\b(choked|crowded|overcrowded|overrated|tourist trap|disappoint\w*|underwhelm\w*|not (much|worth)|"
+    r"nothing (much|special)|skip (it|this))\b", re.I)
+# Verdicts with nothing behind them ("Definitely worth a visit.").
+EMPTY = re.compile(r"^(?:definitely |well |certainly |really )?(?:worth (?:a|the) (?:visit|look|trip|detour)|"
+                   r"a must(?:-see)?|recommended|highly recommended)\b", re.I)
 
 
 def _split_args(inner):
@@ -80,6 +95,12 @@ def _sentence_score(s, i):
     score += 1.2 * min(2, len(APPEAL.findall(s)))
     score -= 2.5 * len(LOGISTICS.findall(s))
     if words < 5 or words > 45: score -= 1.5
+    if words < 7 and EMPTY.match(s): score -= 4
+    if words < 12 and WHERE_ONLY.match(s): score -= 3
+    if IMPERATIVE.match(s): score -= 3
+    score -= 2.5 * len(NEGATIVE.findall(s))
+    # A listing whose subject was the bolded name starts mid-sentence: ", with its ..." / "with its ...".
+    if not s[:1].isupper() and not s[:1].isdigit() and s[:1] not in "'\"‘“(": score -= 5
     if re.match(r"(it|this|they|the (area|site|building)) (is|was|has|are) (also )?(currently|now|under|closed)", s, re.I):
         score -= 2
     return score
@@ -100,6 +121,7 @@ def why_line(text, limit=200):
 
 
 def clip(s, limit):
+    s = re.sub(r"\s*:$", ".", s)
     if len(s) <= limit:
         return s
     cut = s[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:—–- ")
@@ -118,7 +140,8 @@ PREPOSITION_START = re.compile(r"(?:for|to|from|by|about|where)\b", re.I)
 def predicate(sentence, names):
     """'Sensō-ji (浅草寺), also known as Asakusa Kannon, is Tokyo's largest temple.' -> 'Tokyo's largest temple.'"""
     m = SUBJECT.match(sentence)
-    if not m or m.group("verb").lower() not in ("is", "are", "opened"):
+    verb = m and m.group("verb").lower()
+    if not m or not (verb in ("is", "are", "opened") or verb == "was" and LOST.match(m.group("rest"))):
         return sentence
     subj = re.sub(r"\W+", "", m.group("subj").lower())
     keys = [k for k in (re.sub(r"\W+", "", x.lower()) for x in names) if len(k) >= 4]
@@ -130,5 +153,7 @@ def predicate(sentence, names):
         return sentence
     if m.group("verb").lower() == "opened":
         rest = "opened " + rest
+    if m.group("verb").lower() == "was":
+        rest = "site of " + rest
     rest = re.sub(r"^(?:one of|also|now|currently)\s+", lambda x: x.group(0) if x.group(0).lower().startswith("one") else "", rest)
     return rest[0].upper() + rest[1:]

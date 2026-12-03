@@ -1,0 +1,43 @@
+import { expect, test, type Page } from "@playwright/test";
+
+const PIXEL = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=", "base64");
+
+async function countThumbs(page: Page): Promise<() => number> {
+  const urls = new Set<string>();
+  await page.route("https://upload.wikimedia.org/**", (route) => {
+    urls.add(route.request().url());
+    return route.fulfill({ contentType: "image/png", body: PIXEL });
+  });
+  return () => urls.size;
+}
+
+test("a collapsed sheet downloads only the thumbnails near its visible rows", async ({ page }) => {
+  const thumbs = await countThumbs(page);
+  await page.goto("/#/tokyo");
+  await expect(page.locator(".place-row").first()).toBeAttached({ timeout: 30_000 });
+  await page.waitForTimeout(1500);
+  expect(thumbs(), "thumbnails fetched behind the collapsed sheet").toBeLessThanOrEqual(8);
+
+  await page.getByRole("button", { name: "Expand panel" }).click();
+  await page.getByRole("button", { name: "Expand panel" }).click();
+  await expect.poll(thumbs, { message: "rows on screen get their photos once the sheet opens" }).toBeGreaterThan(8);
+});
+
+test("pins draw from the pins file alone, and a place card fills in from the details file", async ({ page }) => {
+  let releaseDetails = () => {};
+  const held = new Promise<void>((ok) => (releaseDetails = ok));
+  await page.route("**/data/tokyo.details.json", async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.goto("/#/tokyo");
+  await expect
+    .poll(() => page.evaluate(() => window.__wander.map?.queryRenderedFeatures({ layers: ["place-pins-must"] }).length ?? 0), { message: "must-see pins drawn while details are held", timeout: 30_000 })
+    .toBeGreaterThan(0);
+
+  await page.getByRole("combobox", { name: "Search places" }).fill("Tokyo Tower");
+  await page.getByRole("option").filter({ hasText: "Tokyo Tower" }).first().click();
+  await expect(page.getByRole("heading", { name: "Tokyo Tower" }), "the card opens before its details arrive").toBeVisible();
+  releaseDetails();
+  await expect(page.locator(".sheet"), "hours arrive with the details file").toContainText("9:00");
+});

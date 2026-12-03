@@ -1,11 +1,13 @@
 import { useSignalEffect } from "@preact/signals";
-import { useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
 import { CATEGORIES, TIERS, type Place } from "../domain.ts";
 import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
 import { formatTrip } from "../places.ts";
 import * as S from "../state.ts";
-import { GemMark, Icon } from "./icons.tsx";
+import { GemMark, Icon, TierMark } from "./icons.tsx";
+import { openLabel } from "../openNow.ts";
 import { Thumb } from "./Photo.tsx";
+import { SavedEntry } from "./Saved.tsx";
 
 const PAGE = 40;
 
@@ -18,6 +20,16 @@ export function Explore({ hidden }: { hidden: boolean }) {
   const cityName = S.city.value.name;
   const filtered = isActive(S.filters.value);
   const sort = S.sortOrder.value;
+
+  const more = useRef<HTMLDivElement>(null);
+  // Scrolling near the end loads the next page, as a native list would; the button stays for keyboards.
+  useEffect(() => {
+    const el = more.current;
+    if (!el) return;
+    const io = new IntersectionObserver((e) => e[0]?.isIntersecting && setLimit((n) => n + PAGE), { root: el.closest(".sheet-scroll"), rootMargin: "0px 0px 400px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  });
 
   useSignalEffect(() => {
     void S.viewport.value;
@@ -55,6 +67,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
   return (
     <section class="explore" aria-labelledby="explore-title" hidden={hidden}>
       <div class="sheet-head" data-sheet-head>
+        <SavedEntry />
         <h2 id="explore-title" class="explore-title">
           {count === 0 ? `No ${noun(S.filters.value, 2)} in view` : `${count.toLocaleString()} ${noun(S.filters.value, count)} in view`}
         </h2>
@@ -62,15 +75,22 @@ export function Explore({ hidden }: { hidden: boolean }) {
           <p class="explore-sub">{filtered ? "Nothing here matches your filters." : "Zoom out or move the map to find more."}</p>
         ) : (
           !filtered && (
-            <p class="explore-sub">
-              {mustSee > 0 && <span class="sum-must">{mustSee} must-see</span>}
-              {mustSee > 0 && gems > 0 && " · "}
-              {gems > 0 && (
-                <span class="sum-gem">
-                  <GemMark size={12} /> {gems} hidden {gems === 1 ? "gem" : "gems"}
+            <p class="explore-sub tier-key">
+              {mustSee > 0 && (
+                <span class="sum-must">
+                  <TierMark tier="icon" /> {mustSee} must-see
                 </span>
               )}
-              {mustSee + gems === 0 && (count < 8 ? "Zoom out to see more" : "Worth a look")}
+              {gems > 0 && (
+                <span class="sum-gem">
+                  <TierMark tier="gem" /> {gems} hidden {gems === 1 ? "gem" : "gems"}
+                </span>
+              )}
+              {count - mustSee - gems > 0 && (
+                <span class="sum-spot">
+                  <TierMark tier="spot" /> {(count - mustSee - gems).toLocaleString()} {mustSee + gems === 0 ? "worth a look" : "more"}
+                </span>
+              )}
             </p>
           )
         )}
@@ -96,7 +116,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
         </ul>
       )}
       {count > limit && (
-        <div class="more">
+        <div class="more" ref={more}>
           <button type="button" class="button" onClick={() => setLimit(limit + PAGE)}>
             Show {Math.min(PAGE, count - limit)} more
           </button>
@@ -119,11 +139,12 @@ function noun(f: Filters, n: number): string {
 export function PlaceButton({ place, m, via }: { place: Place; m: number | null; via: "list" | "nearby" }) {
   const cat = CATEGORIES[place.cat];
   const trip = m !== null ? formatTrip(m) : null;
+  const open = openLabel(place);
   return (
     <button
       type="button"
       class="place-row"
-      aria-label={`${place.name}, ${cat.label}, ${TIERS[place.tier].label}${trip ? `, ${trip}` : ""}`}
+      aria-label={`${place.name}, ${cat.label}, ${TIERS[place.tier].label}${trip ? `, ${trip}` : ""}${open ? `, ${open.short}` : ""}`}
       onClick={() => S.openPlace(place.id, via)}
     >
       <Thumb place={place} />
@@ -141,6 +162,7 @@ export function PlaceButton({ place, m, via }: { place: Place; m: number | null;
           </span>
           <span>{cat.label}</span>
           {trip && <span>{trip}</span>}
+          {open && <span class={`open-status tone-${open.tone}`} aria-hidden="true">{open.short}</span>}
         </span>
       </span>
     </button>

@@ -14,9 +14,12 @@ import type { CityEntry, Place, PlaceId } from "../domain.ts";
 import { CATEGORIES } from "../domain.ts";
 import { GLYPHS } from "../glyphs.ts";
 import * as S from "../state.ts";
-import { darken, drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
+import { dark } from "../theme.ts";
+import { basemapStyle, tuneBasemap } from "./basemap.ts";
+import { tick } from "../ui/haptics.ts";
+import type { Basemap } from "./firstStyle.ts";
+import { drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
 
-export const BASEMAP_STYLE = "https://tiles.openfreemap.org/styles/positron";
 
 const TAP_BOX = 44;
 const CITY_ZOOM = 11.5;
@@ -34,12 +37,13 @@ export class MapController {
   /** Bumped on every style.load, so effects that need layers rerun once they exist. */
   private readonly styleEpoch = signal(0);
   private loadedSlug: string | null = null;
+  private readonly standIns = new Set<string>();
 
-  constructor(container: HTMLElement) {
+  constructor(container: HTMLElement, basemap: Basemap) {
     const c = S.city.value;
     this.map = new maplibregl.Map({
       container,
-      style: BASEMAP_STYLE,
+      style: basemap.style,
       center: [...c.center],
       zoom: CITY_ZOOM,
       maxBounds: cityBounds(c),
@@ -67,8 +71,14 @@ export class MapController {
     this.map.on("dragstart", () => S.geoEvent({ type: "userPanned" }));
     this.map.on("error", this.onError);
     this.map.on("data", this.onData);
+    this.map.once("idle", () => {
+      S.mapIdle();
+      if (basemap.sprite) this.restoreSprite(basemap.sprite);
+      // Phones get the credits as an (i) button above the sheet, as MapLibre does after the first drag, not a bar across the map.
+      this.map.getContainer().querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
+    });
 
-    this.disposers.push(this.cityEffect(), this.filterEffect(), this.cameraEffect(), this.geoEffect(), effect(() => {
+    this.disposers.push(this.themeEffect(), this.cityEffect(), this.filterEffect(), this.cameraEffect(), this.geoEffect(), effect(() => {
       void S.mapPadding.value;
       this.publishViewport();
     }));
@@ -81,9 +91,10 @@ export class MapController {
 
   private onStyleLoad = (): void => {
     this.muteBasemapPois();
+    tuneBasemap(this.map, dark.peek());
     const sel = S.route.peek().placeId;
     if (!this.map.getSource(SOURCE)) this.map.addSource(SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-    const specs = layerSpecs(S.filters.peek(), sel);
+    const specs = layerSpecs(S.filters.peek(), sel, dark.peek());
     for (const spec of specs) if (!this.map.getLayer(spec.id)) this.map.addLayer(spec);
     if (!this.map.getSource(ME_SOURCE)) this.map.addSource(ME_SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
     if (!this.map.getLayer(ME_LAYER))
@@ -100,9 +111,16 @@ export class MapController {
     }
   }
 
+  /** Basemap icons asked for before the sprite arrives get a transparent stand-in, removed when the
+   *  sprite lands so the tiles that use them redraw with the real image. */
   private onImageMissing = (e: { id: string }): void => {
+    if (this.map.hasImage(e.id)) return;
     const pin = parsePinImageId(e.id);
-    if (!pin || this.map.hasImage(e.id)) return;
+    if (!pin) {
+      this.standIns.add(e.id);
+      this.map.addImage(e.id, { width: 1, height: 1, data: new Uint8Array(4) });
+      return;
+    }
     const { image, pixelRatio } = drawPin(pin.glyph, pin.cat, pin.tier, Math.max(2, Math.ceil(devicePixelRatio)));
     this.map.addImage(e.id, image, { pixelRatio });
   };
@@ -111,7 +129,10 @@ export class MapController {
    *  A miss closes an open place. */
   private onClick = (e: MapMouseEvent): void => {
     const hit = this.pinAt(e.point.x, e.point.y);
-    if (hit) S.openPlace(hit, "pin");
+    if (hit) {
+      tick();
+      S.openPlace(hit, "pin");
+    }
     else if (S.route.peek().placeId) S.closePlace();
   };
 
@@ -134,6 +155,13 @@ export class MapController {
     return best?.id ?? null;
   }
 
+  private restoreSprite(sprite: string): void {
+    if (this.map.getStyle().sprite) return;
+    for (const id of this.standIns) this.map.removeImage(id);
+    this.standIns.clear();
+    this.map.setSprite(sprite);
+  }
+
   private publishViewport = (): void => {
     // Measured as if the sheet were at peek, so raising the sheet never reshuffles the list under a reader's focus.
     const pad = S.layout.peek().panel > 0 ? S.mapPadding.peek() : { ...S.mapPadding.peek(), bottom: S.detentPx("peek", S.layout.peek()) + 12 };
@@ -154,6 +182,16 @@ export class MapController {
   private onData = (e: { dataType?: string; tile?: unknown }): void => {
     if (e.dataType === "source" && e.tile && S.mapIssue.peek() === "tiles") S.setMapIssue(null);
   };
+
+  /** A full reload, not a diff: style.load then re-adds our sources and layers with the matching label paint. */
+  private themeEffect(): () => void {
+    let shown = dark.peek();
+    return effect(() => {
+      if (dark.value === shown) return;
+      shown = dark.value;
+      this.map.setStyle(basemapStyle(shown), { diff: false });
+    });
+  }
 
   private cityEffect(): () => void {
     let shownSlug: string | null = null;
@@ -268,8 +306,8 @@ function paintSelected(el: HTMLElement, p: Place): void {
   el.innerHTML = `<svg viewBox="0 0 44 56" width="44" height="56"><path d="M22 54c-1.2 0-2-1-2.6-2.2C14 41 4 33.5 4 22a18 18 0 0 1 36 0c0 11.5-10 19-15.4 29.8C24 53 23.2 54 22 54z" fill="${color}" stroke="#fff" stroke-width="3"/><g transform="translate(12.5 12.5) scale(1.27)"><path fill="#fff" d="${GLYPHS[p.glyph]}"/></g>${p.tier === "gem" ? '<path d="M37 2.5l1.6 4.1 4.1 1.6-4.1 1.6L37 14l-1.6-4.2-4.1-1.6 4.1-1.6z" fill="#e0a100" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/>' : ""}</svg>`;
   const label = document.createElement("span");
   label.className = "selected-label";
-  label.style.color = darken(color, 0.35);
-  label.textContent = shortLabel(p.name);
+  el.style.setProperty("--cat", color);
+  label.textContent = shortLabel(p.name, 48);
   el.append(label);
   el.classList.remove("drop");
   void el.offsetWidth;

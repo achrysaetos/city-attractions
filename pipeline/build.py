@@ -205,9 +205,12 @@ def similar_keys(a, b):
     return False
 
 
+STATUE = re.compile(r"^statueof|statue$")
+
+
 def same_place(p, q):
     d = km(p.coord(), q.coord())
-    same_name = bool(full_names(p) & full_names(q))
+    same_name = bool(full_names(p) & full_names(q)) or bool({STATUE.sub("", n) for n in full_names(p)} & {STATUE.sub("", n) for n in full_names(q)})
     if p.qid and q.qid and p.qid != q.qid:
         return same_name and d < 0.5
     return (same_name and d < 1.5) or (d < 0.8 and similar_keys(p.keys(), q.keys()))
@@ -302,7 +305,9 @@ def score(p):
     return round(0.5 * pop + 0.2 * notab + 0.2 * editorial + 0.07 * heritage + 0.03 * tourism, 4)
 
 
-SEPARATE_VISIT = re.compile(r"tatchū|sub-?temple|^(buddhist )?temple$|shrine$|museum|garden|park|zoo|aquarium")
+# Only a building or room of a place folds into it; a pond, shrine or sub-temple inside a park or temple is its own visit.
+BUILDING_PART = re.compile(r"\bhall\b|pavilion|\bgate\b|\bmon\b|pagoda|honden|haiden|hondō|kondō|gonden|\bbuilding\b|"
+                           r"structure|tea ?house|louge|kannon-d|sanmon|rōmon|karamon|belfry|bell tower|storehouse|treasure house|palace|shoin|main hall|room")
 
 
 def fold_parts(places):
@@ -311,7 +316,7 @@ def fold_parts(places):
     by_qid = {p.qid: p for p in places if p.qid}
     kept = []
     for p in places:
-        if any(SEPARATE_VISIT.search(l.lower()) for l in labels_of(p)):
+        if not labels_of(p) or not all(BUILDING_PART.search(l.lower()) for l in labels_of(p)):
             kept.append(p)
             continue
         parents = [by_qid[q] for q in (p.entity["part_of"] if p.entity else []) if q in by_qid and q != p.qid]
@@ -335,7 +340,7 @@ def aliases(p, name):
             if part and norm(part) not in seen and len(norm(part)) >= 2:
                 seen.add(norm(part))
                 out.append(part.strip())
-    return out[:10]
+    return out[:14]
 
 
 def display_name(p, lang):
@@ -348,7 +353,21 @@ def closures(slug):
     """IDs a fact-check found closed, demolished or moved away, each with a cited source (curation/<city>.json)."""
     path = ROOT / "curation" / f"{slug}.json"
     checked = json.loads(path.read_text()) if path.exists() else {}
-    return {i for i, c in checked.items() if c["status"] in ("closed", "demolished", "relocated") and c.get("source")}
+    gone = {i for i, c in checked.items() if c["status"] in ("closed", "demolished", "relocated") and c.get("source")}
+    return gone | skipped(slug)
+
+
+# Skip reasons that say a visitor cannot go there. Other reasons ("office tower", "district name") are taste,
+# which the class policy decides, and some name a better entry the build may not have.
+GONE = re.compile(r"closed|demolish|no longer|nothing (of it )?(left|stands)|not open|no (regular )?public access|"
+                  r"never built|moved to|relocat|no sightseeing|ride inside|umbrella|unesco listing|not a place|^a person|sunk in", re.I)
+
+
+def skipped(slug):
+    """IDs the hand-checked editorial overlay found closed, gone or shut to visitors (editorial/GUIDE.md, `skip`)."""
+    path = ROOT / "editorial" / f"{slug}.json"
+    overlay = json.loads(path.read_text()) if path.exists() else {}
+    return {i for i, e in overlay.items() if isinstance(e, dict) and GONE.search(e.get("skip") or "")}
 
 
 def build(slug, city):

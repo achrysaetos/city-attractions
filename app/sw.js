@@ -1,0 +1,113 @@
+// Service worker template. vite.config.ts fills in the build version and app shell list at build
+// time and emits it as /sw.js; the dev server never registers it.
+//
+//   app shell (html, hashed js/css, icons)   precached per build, served from cache
+//   city data (/data/*.json)                 cached per build on first use, served from cache
+//   basemap style and tile index             network first, cache when offline
+//   tiles, fonts, sprites, Commons photos    cache first, oldest entries trimmed past a cap
+
+const VERSION = "__VERSION__";
+const SHELL = __SHELL__;
+const SHELL_CACHE = `shell-${VERSION}`;
+const DATA_CACHE = `data-${VERSION}`;
+const MAP_CACHE = "map";
+const PHOTO_CACHE = "photos";
+const CAPS = { [MAP_CACHE]: 1000, [PHOTO_CACHE]: 400 };
+const KEEP = new Set([SHELL_CACHE, DATA_CACHE, MAP_CACHE, PHOTO_CACHE]);
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(
+    caches
+      .open(SHELL_CACHE)
+      .then((c) => c.addAll(SHELL))
+      .then(() => self.skipWaiting()),
+  );
+});
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) => Promise.all(keys.filter((k) => !KEEP.has(k)).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+/** Where a request is kept and how it is served; null leaves it to the network. */
+function route(req) {
+  const url = new URL(req.url);
+  if (url.origin === self.location.origin) {
+    if (req.mode === "navigate") return { cache: SHELL_CACHE, serve: shell };
+    if (url.pathname.startsWith("/data/")) return { cache: DATA_CACHE, serve: cacheFirst };
+    return { cache: SHELL_CACHE, serve: shell };
+  }
+  if (url.host === "tiles.openfreemap.org") {
+    // The style and tile index name the current tile set, so they stay fresh while online.
+    const fresh = url.pathname.startsWith("/styles/") || !/\.(pbf|png|json)$/.test(url.pathname);
+    return { cache: MAP_CACHE, serve: fresh ? networkFirst : cacheFirst };
+  }
+  if (url.host === "upload.wikimedia.org") return { cache: PHOTO_CACHE, serve: cacheFirst };
+  return null;
+}
+
+self.addEventListener("fetch", (event) => {
+  if (event.request.method !== "GET") return;
+  const r = route(event.request);
+  if (r) event.respondWith(r.serve(r.cache, event.request));
+});
+
+// The first visit fetched the city files and the first map view before this worker took control;
+// the page hands their URLs over so a second launch works offline. Most come from the HTTP cache.
+self.addEventListener("message", (event) => {
+  if (event.data?.type !== "keep" || !Array.isArray(event.data.urls)) return;
+  const kept = event.data.urls.map((u) => {
+    const req = new Request(u);
+    const r = route(req);
+    if (!r || r.serve === shell) return null;
+    return caches.open(r.cache).then((c) => c.match(req, { ignoreVary: true }).then((hit) => hit || c.add(req).catch(() => {})));
+  });
+  event.waitUntil(Promise.all(kept));
+});
+
+async function shell(name, req) {
+  const key = req.mode === "navigate" ? "/index.html" : req;
+  return (await caches.match(key, { cacheName: name, ignoreVary: true })) || fetch(req);
+}
+
+async function cacheFirst(name, req) {
+  const cache = await caches.open(name);
+  const hit = await cache.match(req, { ignoreVary: true });
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (res.ok) {
+    await cache.put(req, res.clone());
+    trimSoon(name);
+  }
+  return res;
+}
+
+async function networkFirst(name, req) {
+  const cache = await caches.open(name);
+  try {
+    const res = await fetch(req);
+    if (res.ok) await cache.put(req, res.clone());
+    return res;
+  } catch (e) {
+    const hit = await cache.match(req, { ignoreVary: true });
+    if (hit) return hit;
+    throw e;
+  }
+}
+
+const trimming = new Set();
+function trimSoon(name) {
+  const cap = CAPS[name];
+  if (!cap || trimming.has(name)) return;
+  trimming.add(name);
+  setTimeout(async () => {
+    const cache = await caches.open(name);
+    const keys = await cache.keys();
+    await Promise.all(keys.slice(0, Math.max(0, keys.length - cap)).map((k) => cache.delete(k)));
+    trimming.delete(name);
+  }, 5000);
+}

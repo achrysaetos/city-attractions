@@ -1,0 +1,1752 @@
+{
+"Q1013399": {
+"verdict": "yes",
+"reason": "Nijō Castle, shogun's palace with nightingale floors and gardens",
+"by": "judge"
+},
+"Q1018001": {
+"verdict": "no",
+"reason": "Kyoto Butoh-kan theatre closed May 2021 (https://butohkan.jp/)",
+"by": "judge"
+},
+"Q102045484": {
+"verdict": "yes",
+"reason": "Fukuda Art Museum, Nihonga in Arashiyama",
+"by": "judge"
+},
+"Q1037429": {
+"verdict": "meh",
+"reason": "Kameyama Castle site, mostly religious grounds",
+"by": "judge"
+},
+"Q1045971": {
+"verdict": "meh",
+"reason": "Hōkō-ji, temple with the inscribed great bell",
+"by": "judge"
+},
+"Q1046403": {
+"verdict": "yes",
+"reason": "Tō-ji, temple with Japan's tallest wooden pagoda",
+"by": "judge"
+},
+"Q1055628": {
+"verdict": "yes",
+"reason": "National Museum of Modern Art, Kyoto",
+"by": "judge"
+},
+"Q1058324": {
+"verdict": "meh",
+"reason": "Sōken-in, Daitoku-ji sub-temple, special openings",
+"by": "judge"
+},
+"Q1060771": {
+"verdict": "yes",
+"reason": "Rokuhara Mitsu-ji, temple with famous Kūya statue",
+"by": "judge"
+},
+"Q1060966": {
+"verdict": "yes",
+"reason": "Sennyū-ji, imperial family temple with Yōkihi Kannon",
+"by": "judge"
+},
+"Q1072538": {
+"verdict": "yes",
+"reason": "Sanzen-in, Ōhara's main temple with moss gardens",
+"by": "judge"
+},
+"Q1072965": {
+"verdict": "meh",
+"reason": "Hōjū-ji, small temple",
+"by": "judge"
+},
+"Q1075034": {
+"verdict": "yes",
+"reason": "Jingo-ji, mountain temple in Takao, autumn leaves and kawarake throwing",
+"by": "judge"
+},
+"Q1082935": {
+"verdict": "yes",
+"reason": "Mibu-dera, temple linked to Shinsengumi and kyōgen",
+"by": "judge"
+},
+"Q10877355": {
+"verdict": "meh",
+"reason": "Tanba Kokubun-ji ruins in Kameoka",
+"by": "judge"
+},
+"Q10885331": {
+"verdict": "meh",
+"reason": "Emperor Meiji's mausoleum, grand stair approach",
+"by": "judge"
+},
+"Q1089231": {
+"verdict": "yes",
+"reason": "Shinnyo-dō, temple with pagoda and autumn colours",
+"by": "judge"
+},
+"Q10896675": {
+"verdict": "meh",
+"reason": "Izumo-daijingū, shrine in Kameoka",
+"by": "judge"
+},
+"Q1089767": {
+"verdict": "yes",
+"reason": "Nanzen-ji, Zen temple with sanmon gate and aqueduct",
+"by": "judge"
+},
+"Q10919351": {
+"verdict": "meh",
+"reason": "Gyōgan-ji, small Teramachi temple",
+"by": "judge"
+},
+"Q10927539": {
+"verdict": "yes",
+"reason": "Entsū-ji, garden borrowing Mount Hiei view",
+"by": "judge"
+},
+"Q10928238": {
+"verdict": "no",
+"reason": "Part of Q221716 Kiyomizu-dera",
+"by": "judge"
+},
+"Q10934650": {
+"verdict": "meh",
+"reason": "Daihōon-ji (Senbon Shakadō), oldest building in central Kyoto",
+"by": "judge"
+},
+"Q10938466": {
+"verdict": "meh",
+"reason": "Daiun-in (Gion-kaku), exterior only",
+"by": "judge"
+},
+"Q10940452": {
+"verdict": "meh",
+"reason": "Tennōzan, hill hike in Ōyamazaki",
+"by": "judge"
+},
+"Q10942951": {
+"verdict": "meh",
+"reason": "Nyoigatake hill hike",
+"by": "judge"
+},
+"Q10943054": {
+"verdict": "meh",
+"reason": "Myōhō-in, temple rarely open",
+"by": "judge"
+},
+"Q10943057": {
+"verdict": "meh",
+"reason": "Myōman-ji, temple with garden and bell",
+"by": "judge"
+},
+"Q10952442": {
+"verdict": "meh",
+"reason": "Jakkō-ji, small temple",
+"by": "judge"
+},
+"Q10956279": {
+"verdict": "meh",
+"reason": "Takaragaike Park, pond park",
+"by": "judge"
+},
+"Q11028481": {
+"verdict": "meh",
+"reason": "Seigan-ji, small temple off Shinkyōgoku",
+"by": "judge"
+},
+"Q11054653": {
+"verdict": "yes",
+"reason": "Saga Toriimoto, preserved thatched-roof street",
+"by": "judge"
+},
+"Q11060322": {
+"verdict": "yes",
+"reason": "Jōjakkō-ji, hillside Sagano temple with maples",
+"by": "judge"
+},
+"Q11064894": {
+"verdict": "meh",
+"reason": "Rozan-ji, temple with Genji garden",
+"by": "judge"
+},
+"Q1108695": {
+"verdict": "yes",
+"reason": "Maruyama Park, Kyoto's famous cherry blossom park",
+"by": "judge"
+},
+"Q11090279": {
+"verdict": "yes",
+"reason": "Chishaku-in, temple with Tōhaku screens and garden",
+"by": "judge"
+},
+"Q11093340": {
+"verdict": "meh",
+"reason": "Honkoku-ji, Yamashina temple, autumn colours",
+"by": "judge"
+},
+"Q11123495": {
+"verdict": "meh",
+"reason": "Shōbō-ji, rural Nishikyō temple with stone garden",
+"by": "judge"
+},
+"Q11126319": {
+"verdict": "yes",
+"reason": "Bishamon-dō, temple with maple steps",
+"by": "judge"
+},
+"Q11143738": {
+"verdict": "yes",
+"reason": "Hōkongō-in, temple with lotus pond garden",
+"by": "judge"
+},
+"Q11263444": {
+"verdict": "no",
+"reason": "Utoro, residential district; peace museum listed separately",
+"by": "judge"
+},
+"Q11269244": {
+"verdict": "meh",
+"reason": "Sekizan Zen-in, temple near Shūgakuin",
+"by": "judge"
+},
+"Q11283175": {
+"verdict": "yes",
+"reason": "Asahi Oyamazaki Villa Museum, Monet and Tadao Ando wing",
+"by": "judge"
+},
+"Q11294371": {
+"verdict": "meh",
+"reason": "St Joseph Church, parish church",
+"by": "judge"
+},
+"Q11298062": {
+"verdict": "meh",
+"reason": "GEAR, long-running non-verbal show; a performance not a place",
+"by": "judge"
+},
+"Q11339416": {
+"verdict": "meh",
+"reason": "Ponpon-yama, hill hike",
+"by": "judge"
+},
+"Q11352834": {
+"verdict": "meh",
+"reason": "Ichijō-dōri, street with yōkai-themed shops",
+"by": "judge"
+},
+"Q11355140": {
+"verdict": "yes",
+"reason": "Mimuroto-ji, flower temple in Uji",
+"by": "judge"
+},
+"Q11359018": {
+"verdict": "meh",
+"reason": "Kamigoryō Shrine",
+"by": "judge"
+},
+"Q11360904": {
+"verdict": "meh",
+"reason": "Shimogoryō Shrine",
+"by": "judge"
+},
+"Q11372742": {
+"verdict": "meh",
+"reason": "Goryūkaku, Taishō Western-style villa, now a café",
+"by": "judge"
+},
+"Q11375001": {
+"verdict": "meh",
+"reason": "Museum of School History, small museum",
+"by": "judge"
+},
+"Q11375124": {
+"verdict": "meh",
+"reason": "Kyoto City Archaeological Museum, small free museum",
+"by": "judge"
+},
+"Q11375592": {
+"verdict": "yes",
+"reason": "The Museum of Kyoto, city history and film",
+"by": "judge"
+},
+"Q11375621": {
+"verdict": "yes",
+"reason": "Kyoto Aquarium in Umekōji Park",
+"by": "judge"
+},
+"Q11392320": {
+"verdict": "meh",
+"reason": "Rokusonnō Shrine, small shrine",
+"by": "judge"
+},
+"Q11394816": {
+"verdict": "meh",
+"reason": "Enman-in, temple next to Mii-dera",
+"by": "judge"
+},
+"Q11400336": {
+"verdict": "meh",
+"reason": "Shōji-ji, cherry blossom temple, remote",
+"by": "judge"
+},
+"Q11400358": {
+"verdict": "meh",
+"reason": "Shōrin-in, Ōhara temple",
+"by": "judge"
+},
+"Q11402029": {
+"verdict": "meh",
+"reason": "Kitamura Museum, tea art, seasonal opening",
+"by": "judge"
+},
+"Q11405369": {
+"verdict": "meh",
+"reason": "Senkō-ji, hillside temple with river views",
+"by": "judge"
+},
+"Q11405679": {
+"verdict": "meh",
+"reason": "Chitose Kurumazuka Kofun in Kameoka",
+"by": "judge"
+},
+"Q11408325": {
+"verdict": "yes",
+"reason": "Nanzen-in, Nanzen-ji sub-temple with Kamakura garden",
+"by": "judge"
+},
+"Q11415986": {
+"verdict": "meh",
+"reason": "Mukō Shrine, local shrine",
+"by": "judge"
+},
+"Q11418947": {
+"verdict": "meh",
+"reason": "Zenshō-ji, small temple",
+"by": "judge"
+},
+"Q11422904": {
+"verdict": "meh",
+"reason": "Entoku-in, Kōdai-ji sub-temple",
+"by": "judge"
+},
+"Q11423484": {
+"verdict": "no",
+"reason": "Tsuchimikado-dono, vanished residence; inside Gyoen",
+"by": "judge"
+},
+"Q11424695": {
+"verdict": "meh",
+"reason": "Jizō-in, bamboo temple in Nishikyō",
+"by": "judge"
+},
+"Q11426034": {
+"verdict": "yes",
+"reason": "Jōnan-gū, shrine with seasonal gardens",
+"by": "judge"
+},
+"Q11437266": {
+"verdict": "no",
+"reason": "Ōtsu Castle, no remains",
+"by": "judge"
+},
+"Q11439104": {
+"verdict": "meh",
+"reason": "Nishi Ōtani, Shinran mausoleum",
+"by": "judge"
+},
+"Q11439141": {
+"verdict": "meh",
+"reason": "Higashi Ōtani mausoleum, Shinran's tomb and cemetery",
+"by": "judge"
+},
+"Q11442478": {
+"verdict": "meh",
+"reason": "Amazuka Kofun, burial mound",
+"by": "judge"
+},
+"Q11446865": {
+"verdict": "meh",
+"reason": "Myōki-an, Taian teahouse by reservation",
+"by": "judge"
+},
+"Q11447007": {
+"verdict": "meh",
+"reason": "Myōren-ji, Nichiren temple with rock garden",
+"by": "judge"
+},
+"Q11447037": {
+"verdict": "meh",
+"reason": "Myōgaku-ji, small Nichiren temple",
+"by": "judge"
+},
+"Q11447077": {
+"verdict": "meh",
+"reason": "Myōken-ji, Nichiren temple",
+"by": "judge"
+},
+"Q11448099": {
+"verdict": "meh",
+"reason": "Kohō-an, Daitoku-ji sub-temple, special openings only",
+"by": "judge"
+},
+"Q11450246": {
+"verdict": "yes",
+"reason": "Yasui Konpira-gū, relationship-cutting stone",
+"by": "judge"
+},
+"Q11450871": {
+"verdict": "meh",
+"reason": "Anraku-ji, seasonal opening temple",
+"by": "judge"
+},
+"Q11451144": {
+"verdict": "meh",
+"reason": "Anshō-ji, Yamashina temple, rarely open",
+"by": "judge"
+},
+"Q11452598": {
+"verdict": "yes",
+"reason": "Hōsen-in, Ōhara temple framed bamboo garden view",
+"by": "judge"
+},
+"Q11452661": {
+"verdict": "meh",
+"reason": "Hōshaku-ji, temple on Tennōzan",
+"by": "judge"
+},
+"Q11452667": {
+"verdict": "yes",
+"reason": "Hōkyō-in, maple garden temple",
+"by": "judge"
+},
+"Q11452823": {
+"verdict": "meh",
+"reason": "Jissō-in, temple with reflective floor maples",
+"by": "judge"
+},
+"Q11458635": {
+"verdict": "meh",
+"reason": "Shōgun-yama castle ruins, hike",
+"by": "judge"
+},
+"Q1146038": {
+"verdict": "yes",
+"reason": "Nishi Hongan-ji, UNESCO head temple with Momoyama halls",
+"by": "judge"
+},
+"Q11472971": {
+"verdict": "meh",
+"reason": "Okazaki Shrine, small rabbit shrine",
+"by": "judge"
+},
+"Q11476799": {
+"verdict": "meh",
+"reason": "Shimadzu Foundation Memorial Museum, small science museum",
+"by": "judge"
+},
+"Q11477101": {
+"verdict": "meh",
+"reason": "Sūfuku-ji ruins, archaeological hike",
+"by": "judge"
+},
+"Q11477104": {
+"verdict": "meh",
+"reason": "Sudō Shrine, local shrine",
+"by": "judge"
+},
+"Q11477322": {
+"verdict": "meh",
+"reason": "Sagano, area of temples; sights listed separately",
+"by": "judge"
+},
+"Q11482406": {
+"verdict": "no",
+"reason": "Part of Q385141 Heian Shrine (its garden)",
+"by": "judge"
+},
+"Q11488867": {
+"verdict": "meh",
+"reason": "Odoi, surviving fragments of Hideyoshi's earthen city wall",
+"by": "judge"
+},
+"Q11489010": {
+"verdict": "meh",
+"reason": "Emperor Tenji's mausoleum in Yamashina",
+"by": "judge"
+},
+"Q11497535": {
+"verdict": "no",
+"reason": "Statue on Kyoto University campus, student prank object",
+"by": "judge"
+},
+"Q11501300": {
+"verdict": "yes",
+"reason": "Shinkyōgoku, popular covered arcade",
+"by": "judge"
+},
+"Q11502342": {
+"verdict": "meh",
+"reason": "Imahie Jingū, shrine near Sanjūsangen-dō",
+"by": "judge"
+},
+"Q11505052": {
+"verdict": "meh",
+"reason": "Hiyoshi Tōshō-gū, small shrine in Sakamoto",
+"by": "judge"
+},
+"Q11512447": {
+"verdict": "meh",
+"reason": "Myōō-in, remote temple north of Ōtsu",
+"by": "judge"
+},
+"Q11516217": {
+"verdict": "meh",
+"reason": "Tsukiyomi Shrine, small shrine near Matsunoo",
+"by": "judge"
+},
+"Q11518370": {
+"verdict": "meh",
+"reason": "Konoshima Shrine, triple torii",
+"by": "judge"
+},
+"Q11520503": {
+"verdict": "meh",
+"reason": "Honpō-ji, temple with Tōhaku painting, small",
+"by": "judge"
+},
+"Q11521041": {
+"verdict": "meh",
+"reason": "Honryū-ji, Nichiren temple",
+"by": "judge"
+},
+"Q11521049": {
+"verdict": "meh",
+"reason": "Hongan-ji Fushimi branch temple, minor",
+"by": "judge"
+},
+"Q11523758": {
+"verdict": "meh",
+"reason": "Raigō-in, quiet Ōhara temple",
+"by": "judge"
+},
+"Q11526330": {
+"verdict": "meh",
+"reason": "Kannon-ji, small temple near Kitano",
+"by": "judge"
+},
+"Q11532219": {
+"verdict": "meh",
+"reason": "Shōkadō Garden and Art Museum in Yawata",
+"by": "judge"
+},
+"Q11536768": {
+"verdict": "meh",
+"reason": "Keishun-in, Myōshin-ji sub-temple with gardens",
+"by": "judge"
+},
+"Q11537917": {
+"verdict": "meh",
+"reason": "Sakurai post station site, small historic park",
+"by": "judge"
+},
+"Q11538444": {
+"verdict": "meh",
+"reason": "Umekōji Park, local park; aquarium and railway museum listed separately",
+"by": "judge"
+},
+"Q11538748": {
+"verdict": "meh",
+"reason": "Nashinoki Shrine, small shrine with spring water",
+"by": "judge"
+},
+"Q11541116": {
+"verdict": "meh",
+"reason": "Yōkoku-ji, eye-cure temple, Yanagidani Kannon",
+"by": "judge"
+},
+"Q11541542": {
+"verdict": "meh",
+"reason": "Rakurakuso, ryokan with garden in Kameoka",
+"by": "judge"
+},
+"Q11541932": {
+"verdict": "no",
+"reason": "Makishima Castle, no remains",
+"by": "judge"
+},
+"Q11543574": {
+"verdict": "meh",
+"reason": "Katagihara temple ruins, archaeological site",
+"by": "judge"
+},
+"Q11544846": {
+"verdict": "meh",
+"reason": "Ōkoku Bunko, painter's archive open 1-2 times a year",
+"by": "judge"
+},
+"Q11545557": {
+"verdict": "meh",
+"reason": "Shōbō-ji, small temple in Yawata",
+"by": "judge"
+},
+"Q11545558": {
+"verdict": "meh",
+"reason": "Iwama-dera, mountain temple in Ōtsu",
+"by": "judge"
+},
+"Q11555257": {
+"verdict": "yes",
+"reason": "Hōnen-in, mossy temple with sand mounds",
+"by": "judge"
+},
+"Q11555272": {
+"verdict": "yes",
+"reason": "Hōkai-ji, temple with Heian Amida Hall",
+"by": "judge"
+},
+"Q11555353": {
+"verdict": "yes",
+"reason": "Yasaka Pagoda (Hōkan-ji), iconic Higashiyama pagoda",
+"by": "judge"
+},
+"Q11559693": {
+"verdict": "no",
+"reason": "Older Yodo Castle site, no remains",
+"by": "judge"
+},
+"Q11559695": {
+"verdict": "meh",
+"reason": "Yodo Castle ruins, stone walls in park",
+"by": "judge"
+},
+"Q11561923": {
+"verdict": "yes",
+"reason": "Togetsukyō Bridge, Arashiyama's iconic bridge",
+"by": "judge"
+},
+"Q11564007": {
+"verdict": "yes",
+"reason": "Genkō-an, temple with famous round window",
+"by": "judge"
+},
+"Q11564678": {
+"verdict": "no",
+"reason": "Biwako Hall, performance venue in Ōtsu",
+"by": "judge"
+},
+"Q11572672": {
+"verdict": "no",
+"reason": "Gyokurin-in, Daitoku-ji sub-temple not open to public",
+"by": "judge"
+},
+"Q11573878": {
+"verdict": "yes",
+"reason": "Zuihō-in, Daitoku-ji sub-temple with dry gardens",
+"by": "judge"
+},
+"Q11573899": {
+"verdict": "meh",
+"reason": "Zuisen-ji, small temple off Kiyamachi",
+"by": "judge"
+},
+"Q11574990": {
+"verdict": "yes",
+"reason": "Sannenzaka, historic stone-paved street to Kiyomizu",
+"by": "judge"
+},
+"Q1157535": {
+"verdict": "yes",
+"reason": "Daigo-ji, large temple complex with five-storey pagoda",
+"by": "judge"
+},
+"Q1157585": {
+"verdict": "yes",
+"reason": "Daikaku-ji, former imperial villa temple with Ōsawa pond",
+"by": "judge"
+},
+"Q11577577": {
+"verdict": "meh",
+"reason": "Yuki Shrine, shrine on Kurama ascent",
+"by": "judge"
+},
+"Q11579925": {
+"verdict": "yes",
+"reason": "Hakusasonsō, painter's garden and museum",
+"by": "judge"
+},
+"Q11583037": {
+"verdict": "meh",
+"reason": "Shinnyo-ji, small Zen temple",
+"by": "judge"
+},
+"Q11583323": {
+"verdict": "meh",
+"reason": "Shinju-an, Daitoku-ji sub-temple, special openings",
+"by": "judge"
+},
+"Q11584591": {
+"verdict": "meh",
+"reason": "Hyakumanben Chion-ji, temple with handicraft market",
+"by": "judge"
+},
+"Q11588451": {
+"verdict": "yes",
+"reason": "Giō-ji, mossy Sagano temple",
+"by": "judge"
+},
+"Q11589589": {
+"verdict": "meh",
+"reason": "Kabusan-ji, temple in Takatsuki",
+"by": "judge"
+},
+"Q11590468": {
+"verdict": "meh",
+"reason": "Shinsen-en, small remnant of the Heian imperial garden",
+"by": "judge"
+},
+"Q11606115": {
+"verdict": "yes",
+"reason": "Hosomi Museum, Japanese art collection",
+"by": "judge"
+},
+"Q11612891": {
+"verdict": "meh",
+"reason": "Sakatoke Shrine, local shrine",
+"by": "judge"
+},
+"Q11613411": {
+"verdict": "meh",
+"reason": "Kōshō-ji, temple near Nishi Hongan-ji",
+"by": "judge"
+},
+"Q11613456": {
+"verdict": "yes",
+"reason": "Kōshō-ji, Uji Zen temple with Kotozaka approach",
+"by": "judge"
+},
+"Q11613461": {
+"verdict": "meh",
+"reason": "Kōrin-in, Daitoku-ji sub-temple, special openings",
+"by": "judge"
+},
+"Q11614050": {
+"verdict": "yes",
+"reason": "Funaoka Onsen, historic public bath",
+"by": "judge"
+},
+"Q11614735": {
+"verdict": "meh",
+"reason": "Akutagawayama Castle ruins, mountain hike",
+"by": "judge"
+},
+"Q11615791": {
+"verdict": "meh",
+"reason": "Hōshun-in, Daitoku-ji sub-temple, special openings only",
+"by": "judge"
+},
+"Q11620048": {
+"verdict": "yes",
+"reason": "Suzumushi-dera, cricket temple with talks",
+"by": "judge"
+},
+"Q11622794": {
+"verdict": "meh",
+"reason": "Yūrinkan, private museum open 1st and 3rd Sundays",
+"by": "judge"
+},
+"Q11624431": {
+"verdict": "meh",
+"reason": "Fujinomori Shrine, local shrine with hydrangeas",
+"by": "judge"
+},
+"Q11625508": {
+"verdict": "meh",
+"reason": "Hebizuka Kofun, exposed burial chamber",
+"by": "judge"
+},
+"Q11628291": {
+"verdict": "meh",
+"reason": "Saikyō-ji, temple in Sakamoto",
+"by": "judge"
+},
+"Q11628431": {
+"verdict": "yes",
+"reason": "Saimyō-ji, Takao temple with maples",
+"by": "judge"
+},
+"Q11629958": {
+"verdict": "meh",
+"reason": "Nishijin, weaving district with machiya",
+"by": "judge"
+},
+"Q11630596": {
+"verdict": "meh",
+"reason": "Imakumano Kannon-ji, small Sennyū-ji sub-temple",
+"by": "judge"
+},
+"Q11630696": {
+"verdict": "yes",
+"reason": "Sumiya, preserved ageya pleasure house, seasonal opening",
+"by": "judge"
+},
+"Q11632526": {
+"verdict": "meh",
+"reason": "Goō Shrine, boar shrine opposite Imperial Palace",
+"by": "judge"
+},
+"Q11637305": {
+"verdict": "meh",
+"reason": "Kurumazaki Shrine, small arts shrine",
+"by": "judge"
+},
+"Q11637742": {
+"verdict": "meh",
+"reason": "Wachigaiya, working okiya, exterior only",
+"by": "judge"
+},
+"Q11644462": {
+"verdict": "no",
+"reason": "Part of Q3471686 Sanbō-in (its garden)",
+"by": "judge"
+},
+"Q11645680": {
+"verdict": "meh",
+"reason": "Nomura Art Museum, small, seasonal",
+"by": "judge"
+},
+"Q11646614": {
+"verdict": "yes",
+"reason": "Konchi-in, Nanzen-ji sub-temple with crane-and-turtle garden",
+"by": "judge"
+},
+"Q11650434": {
+"verdict": "yes",
+"reason": "Nishiki Market, Kyoto's famous food market",
+"by": "judge"
+},
+"Q11652030": {
+"verdict": "meh",
+"reason": "Nagaoka Tenmangū, shrine with azaleas",
+"by": "judge"
+},
+"Q11657420": {
+"verdict": "meh",
+"reason": "Amida-ji, remote Ōhara temple",
+"by": "judge"
+},
+"Q11658779": {
+"verdict": "no",
+"reason": "Yōmei Bunko, private archive not open to public",
+"by": "judge"
+},
+"Q11658945": {
+"verdict": "yes",
+"reason": "Zuishin-in, Ono no Komachi temple with plum garden",
+"by": "judge"
+},
+"Q11659484": {
+"verdict": "meh",
+"reason": "Rikyū Hachimangū, local shrine",
+"by": "judge"
+},
+"Q11660652": {
+"verdict": "no",
+"reason": "Part of Q3146371 Hōrin-ji (shrine in its grounds)",
+"by": "judge"
+},
+"Q11666843": {
+"verdict": "yes",
+"reason": "Yōgen-in, temple with blood ceiling and Sōtatsu paintings",
+"by": "judge"
+},
+"Q11677239": {
+"verdict": "meh",
+"reason": "Rokuō-in, small Saga temple with moss garden",
+"by": "judge"
+},
+"Q11679216": {
+"verdict": "yes",
+"reason": "Ryōgin-an, Tōfuku-ji sub-temple, seasonal",
+"by": "judge"
+},
+"Q1196273": {
+"verdict": "meh",
+"reason": "Fushimi Momoyama Castle, replica keep closed inside since 2003; park grounds only",
+"by": "judge"
+},
+"Q1201304": {
+"verdict": "yes",
+"reason": "Kyoto Tower, observation deck over the city",
+"by": "judge"
+},
+"Q1202239": {
+"verdict": "yes",
+"reason": "Kyoto Imperial Palace, open to visitors without booking",
+"by": "judge"
+},
+"Q1202871": {
+"verdict": "yes",
+"reason": "Ninna-ji, imperial temple with late cherries and pagoda",
+"by": "judge"
+},
+"Q123091932": {
+"verdict": "meh",
+"reason": "Utoro Peace Memorial Museum, small museum",
+"by": "judge"
+},
+"Q123114940": {
+"verdict": "meh",
+"reason": "Nyakuōji Shrine at start of Philosopher's Path",
+"by": "judge"
+},
+"Q123124346": {
+"verdict": "yes",
+"reason": "Nintendo Museum in Uji, by lottery ticket",
+"by": "judge"
+},
+"Q124947044": {
+"verdict": "meh",
+"reason": "Bukkyō University religious culture museum, small",
+"by": "judge"
+},
+"Q12742788": {
+"verdict": "meh",
+"reason": "Uji Shrine, small shrine near Ujigami",
+"by": "judge"
+},
+"Q129949871": {
+"verdict": "no",
+"reason": "Ashikaga Nijō Palace, vanished; marker only",
+"by": "judge"
+},
+"Q1306606": {
+"verdict": "no",
+"reason": "Duplicate of Q700448 Kamigamo Shrine (umbrella for Kamo shrines, same coords)",
+"by": "judge"
+},
+"Q134484362": {
+"verdict": "no",
+"reason": "Part of Q1089767 Nanzen-ji (aqueduct in its grounds)",
+"by": "judge"
+},
+"Q135714": {
+"verdict": "no",
+"reason": "Sai-ji, vanished temple; site is a park",
+"by": "judge"
+},
+"Q138315086": {
+"verdict": "meh",
+"reason": "Chisō Gallery, small textile gallery",
+"by": "judge"
+},
+"Q1391664": {
+"verdict": "meh",
+"reason": "Rokudō Chinnō-ji, small temple with underworld lore",
+"by": "judge"
+},
+"Q143683": {
+"verdict": "meh",
+"reason": "Funaokayama, small hill park",
+"by": "judge"
+},
+"Q1440954": {
+"verdict": "yes",
+"reason": "Kennin-ji, Kyoto's oldest Zen temple with twin dragons ceiling",
+"by": "judge"
+},
+"Q147286": {
+"verdict": "yes",
+"reason": "Kyoto National Museum, major collection of Japanese art",
+"by": "judge"
+},
+"Q1510488": {
+"verdict": "yes",
+"reason": "Philosopher's Path, canal-side cherry walk",
+"by": "judge"
+},
+"Q1516753": {
+"verdict": "yes",
+"reason": "Saihō-ji moss garden, visit by advance reservation",
+"by": "judge"
+},
+"Q15229013": {
+"verdict": "yes",
+"reason": "Iwatayama Monkey Park, hilltop with city views",
+"by": "judge"
+},
+"Q15717263": {
+"verdict": "no",
+"reason": "Part of Q917195 Enryaku-ji (main hall)",
+"by": "judge"
+},
+"Q1627016": {
+"verdict": "no",
+"reason": "Umbrella name for Hongan-ji; Q1146038 Nishi Hongan-ji and Q910281 Higashi listed",
+"by": "judge"
+},
+"Q1652745": {
+"verdict": "meh",
+"reason": "Hōtō-ji, small Fushimi temple",
+"by": "judge"
+},
+"Q169621": {
+"verdict": "yes",
+"reason": "Yoshimine-dera, hillside temple with views and long pine",
+"by": "judge"
+},
+"Q17212014": {
+"verdict": "meh",
+"reason": "Shichijō Bridge, historic bridge",
+"by": "judge"
+},
+"Q17213428": {
+"verdict": "yes",
+"reason": "Kiyomizu Sannenzaka Museum, Meiji crafts",
+"by": "judge"
+},
+"Q17214048": {
+"verdict": "no",
+"reason": "Ryōkō-in, Daitoku-ji sub-temple closed to public",
+"by": "judge"
+},
+"Q17224626": {
+"verdict": "meh",
+"reason": "Daishō-ji, small temple",
+"by": "judge"
+},
+"Q17230147": {
+"verdict": "meh",
+"reason": "Museum of Furuta Oribe, small museum",
+"by": "judge"
+},
+"Q1736808": {
+"verdict": "yes",
+"reason": "Katsura Imperial Villa, supreme stroll garden, tours by booking",
+"by": "judge"
+},
+"Q1756307": {
+"verdict": "yes",
+"reason": "Mii-dera, large temple complex in Ōtsu",
+"by": "judge"
+},
+"Q1759226": {
+"verdict": "yes",
+"reason": "Tenryū-ji, Arashiyama Zen temple with Musō Soseki garden",
+"by": "judge"
+},
+"Q1786709": {
+"verdict": "yes",
+"reason": "Shōkoku-ji, Zen temple with dragon ceiling",
+"by": "judge"
+},
+"Q17990723": {
+"verdict": "yes",
+"reason": "Keage Incline, cherry-lined rail slope",
+"by": "judge"
+},
+"Q18337620": {
+"verdict": "yes",
+"reason": "Namikawa Cloisonné Museum",
+"by": "judge"
+},
+"Q18378681": {
+"verdict": "meh",
+"reason": "Myōan-ji, small sub-temple",
+"by": "judge"
+},
+"Q20043881": {
+"verdict": "meh",
+"reason": "Gion Kōbu Kaburenjō, theatre for Miyako Odori",
+"by": "judge"
+},
+"Q21019667": {
+"verdict": "meh",
+"reason": "Kawaramachi Catholic Church",
+"by": "judge"
+},
+"Q21190901": {
+"verdict": "meh",
+"reason": "Ōtani University Museum, small university museum",
+"by": "judge"
+},
+"Q2166743": {
+"verdict": "yes",
+"reason": "Tōfuku-ji, Zen temple famed for Tsūten-kyō and gardens",
+"by": "judge"
+},
+"Q22119290": {
+"verdict": "meh",
+"reason": "Takiguchi-dera, small temple near Giō-ji",
+"by": "judge"
+},
+"Q221716": {
+"verdict": "yes",
+"reason": "Kiyomizu-dera, hillside temple with famous wooden stage",
+"by": "judge"
+},
+"Q2223611": {
+"verdict": "yes",
+"reason": "Shūgakuin Imperial Villa, hillside gardens by tour",
+"by": "judge"
+},
+"Q23579173": {
+"verdict": "yes",
+"reason": "Arashiyama Bamboo Grove",
+"by": "judge"
+},
+"Q2380134": {
+"verdict": "yes",
+"reason": "Eikan-dō, temple famous for autumn colour",
+"by": "judge"
+},
+"Q24014029": {
+"verdict": "yes",
+"reason": "Kyoto Railway Museum",
+"by": "judge"
+},
+"Q2413893": {
+"verdict": "meh",
+"reason": "Bukkō-ji, temple with café",
+"by": "judge"
+},
+"Q257473": {
+"verdict": "yes",
+"reason": "Ginkaku-ji, Silver Pavilion temple and gardens",
+"by": "judge"
+},
+"Q26791586": {
+"verdict": "yes",
+"reason": "Kyoto State Guest House, public tours",
+"by": "judge"
+},
+"Q2702064": {
+"verdict": "yes",
+"reason": "Kōdai-ji, Hideyoshi's widow's temple with gardens",
+"by": "judge"
+},
+"Q270983": {
+"verdict": "yes",
+"reason": "Kinkaku-ji, Golden Pavilion temple and pond garden",
+"by": "judge"
+},
+"Q276779": {
+"verdict": "yes",
+"reason": "Kifune Shrine, lantern-lined mountain shrine",
+"by": "judge"
+},
+"Q276781": {
+"verdict": "meh",
+"reason": "Umenomiya Taisha, shrine with plum garden",
+"by": "judge"
+},
+"Q276830": {
+"verdict": "yes",
+"reason": "Seimei Shrine, Abe no Seimei shrine",
+"by": "judge"
+},
+"Q27921552": {
+"verdict": "meh",
+"reason": "Ogurayama, hill hike",
+"by": "judge"
+},
+"Q2824122": {
+"verdict": "yes",
+"reason": "Adashino Nenbutsu-ji, temple of thousands of stone Buddhas",
+"by": "judge"
+},
+"Q2852420": {
+"verdict": "meh",
+"reason": "Anrakuju-in, Fushimi temple",
+"by": "judge"
+},
+"Q2859566": {
+"verdict": "yes",
+"reason": "Arashiyama, scenic district with temples, river and bamboo grove",
+"by": "judge"
+},
+"Q2970702": {
+"verdict": "meh",
+"reason": "Shōryūji Castle Park, reconstructed castle grounds",
+"by": "judge"
+},
+"Q2975204": {
+"verdict": "yes",
+"reason": "Mount Atago, popular hike to Atago Shrine",
+"by": "judge"
+},
+"Q3012166": {
+"verdict": "yes",
+"reason": "Daisen-in, Daitoku-ji sub-temple with famous dry garden",
+"by": "judge"
+},
+"Q3015355": {
+"verdict": "meh",
+"reason": "Danrin-ji, small temple, limited opening",
+"by": "judge"
+},
+"Q3028486": {
+"verdict": "yes",
+"reason": "Shisen-dō, poet's hermitage with raked garden",
+"by": "judge"
+},
+"Q3054422": {
+"verdict": "yes",
+"reason": "Enkō-ji, temple with maple garden",
+"by": "judge"
+},
+"Q3074317": {
+"verdict": "meh",
+"reason": "Manju-ji, small Zen temple near Tōfuku-ji",
+"by": "judge"
+},
+"Q3076920": {
+"verdict": "yes",
+"reason": "Kōryū-ji, oldest temple with Miroku Bosatsu statue",
+"by": "judge"
+},
+"Q3076940": {
+"verdict": "yes",
+"reason": "Manshu-in, temple with fine garden",
+"by": "judge"
+},
+"Q3076987": {
+"verdict": "yes",
+"reason": "Kōtō-in, Daitoku-ji sub-temple with maple approach",
+"by": "judge"
+},
+"Q3080421": {
+"verdict": "yes",
+"reason": "Otagi Nenbutsu-ji, temple of 1,200 rakan statues",
+"by": "judge"
+},
+"Q3082076": {
+"verdict": "meh",
+"reason": "Tenson Shrine, local Ōtsu shrine",
+"by": "judge"
+},
+"Q30928191": {
+"verdict": "meh",
+"reason": "Ōjiyama Kofun, burial mound",
+"by": "judge"
+},
+"Q3095172": {
+"verdict": "meh",
+"reason": "Gangyō-ji, small Yamashina temple",
+"by": "judge"
+},
+"Q3096514": {
+"verdict": "yes",
+"reason": "Nison-in, Sagano temple with maple approach",
+"by": "judge"
+},
+"Q3106834": {
+"verdict": "yes",
+"reason": "Kyoto Botanical Garden",
+"by": "judge"
+},
+"Q3138637": {
+"verdict": "yes",
+"reason": "Tōji-in, Ashikaga temple with garden",
+"by": "judge"
+},
+"Q3140297": {
+"verdict": "meh",
+"reason": "Honzen-ji, small temple",
+"by": "judge"
+},
+"Q3141015": {
+"verdict": "no",
+"reason": "Hosshō-ji, vanished Heian temple; only marker",
+"by": "judge"
+},
+"Q3146358": {
+"verdict": "no",
+"reason": "Hōjō-ji, vanished Heian temple; marker only",
+"by": "judge"
+},
+"Q3146371": {
+"verdict": "meh",
+"reason": "Hōrin-ji, temple above Togetsukyō, small",
+"by": "judge"
+},
+"Q3188311": {
+"verdict": "meh",
+"reason": "Jukō-in, Daitoku-ji sub-temple, special openings",
+"by": "judge"
+},
+"Q3195151": {
+"verdict": "meh",
+"reason": "Kenkun Shrine, Nobunaga shrine on Funaokayama",
+"by": "judge"
+},
+"Q3196329": {
+"verdict": "yes",
+"reason": "Kibune, mountain village with riverside dining",
+"by": "judge"
+},
+"Q3198741": {
+"verdict": "meh",
+"reason": "Konpuku-ji, small temple near Shisen-dō",
+"by": "judge"
+},
+"Q3201026": {
+"verdict": "yes",
+"reason": "Ryōzen Gokoku Shrine, graves of Sakamoto Ryōma and others",
+"by": "judge"
+},
+"Q3328153": {
+"verdict": "yes",
+"reason": "Murin-an, Yamagata Aritomo's villa garden",
+"by": "judge"
+},
+"Q3329667": {
+"verdict": "meh",
+"reason": "Ryōzen Museum of History, Bakumatsu-era museum",
+"by": "judge"
+},
+"Q3330657": {
+"verdict": "yes",
+"reason": "Kyoto City Kyocera Museum of Art",
+"by": "judge"
+},
+"Q3390824": {
+"verdict": "meh",
+"reason": "Ōeyama, hill in Nishikyō",
+"by": "judge"
+},
+"Q3454075": {
+"verdict": "yes",
+"reason": "Ryōgen-in, Daitoku-ji sub-temple with small gardens",
+"by": "judge"
+},
+"Q3471686": {
+"verdict": "yes",
+"reason": "Sanbō-in, Daigo-ji sub-temple with Hideyoshi's garden",
+"by": "judge"
+},
+"Q3478488": {
+"verdict": "yes",
+"reason": "Sen-oku Hakukokan, Chinese bronzes museum",
+"by": "judge"
+},
+"Q3514106": {
+"verdict": "yes",
+"reason": "Taizō-in, Myōshin-ji sub-temple with gardens and zazen",
+"by": "judge"
+},
+"Q3541649": {
+"verdict": "meh",
+"reason": "Imperial mausoleum at Sennyū-ji, view from gate",
+"by": "judge"
+},
+"Q3547079": {
+"verdict": "meh",
+"reason": "Tōrin-in, Myōshin-ji sub-temple, seasonal openings",
+"by": "judge"
+},
+"Q3551943": {
+"verdict": "yes",
+"reason": "Unryū-in, Sennyū-ji sub-temple with window views",
+"by": "judge"
+},
+"Q3571897": {
+"verdict": "yes",
+"reason": "Yasaka Kōshin-dō, colourful kukurizaru temple",
+"by": "judge"
+},
+"Q3594011": {
+"verdict": "meh",
+"reason": "Ōbai-in, Daitoku-ji sub-temple, seasonal openings",
+"by": "judge"
+},
+"Q3594020": {
+"verdict": "meh",
+"reason": "Ōharano Shrine, rural shrine in Nishikyō",
+"by": "judge"
+},
+"Q376288": {
+"verdict": "yes",
+"reason": "Myōshin-ji, large Zen complex with sub-temples",
+"by": "judge"
+},
+"Q377386": {
+"verdict": "yes",
+"reason": "Shōren-in, Tendai temple with fine gardens",
+"by": "judge"
+},
+"Q385141": {
+"verdict": "yes",
+"reason": "Heian Shrine, vermilion shrine with Shin'en garden",
+"by": "judge"
+},
+"Q385407": {
+"verdict": "meh",
+"reason": "Ōmi Jingū, shrine in Ōtsu known for karuta",
+"by": "judge"
+},
+"Q410132": {
+"verdict": "yes",
+"reason": "Mount Kurama, hike from Kurama-dera to Kibune",
+"by": "judge"
+},
+"Q4329967": {
+"verdict": "meh",
+"reason": "Kwasan Observatory, open on event days only",
+"by": "judge"
+},
+"Q4802803": {
+"verdict": "yes",
+"reason": "Kōmyō-ji, Nagaokakyō temple with famous maples",
+"by": "judge"
+},
+"Q500955": {
+"verdict": "yes",
+"reason": "Imamiya Shrine, shrine with historic aburi-mochi shops",
+"by": "judge"
+},
+"Q501266": {
+"verdict": "yes",
+"reason": "Nonomiya Shrine, small shrine with black torii in bamboo grove",
+"by": "judge"
+},
+"Q534101": {
+"verdict": "yes",
+"reason": "Seiryō-ji (Saga Shakadō), temple with national treasure Buddha",
+"by": "judge"
+},
+"Q5359359": {
+"verdict": "no",
+"reason": "Part of Q701620 Shimogamo Shrine (its forest grounds)",
+"by": "judge"
+},
+"Q536881": {
+"verdict": "yes",
+"reason": "Pontochō, lantern-lit alley of restaurants by the Kamo",
+"by": "judge"
+},
+"Q54152981": {
+"verdict": "yes",
+"reason": "Rurikō-in, temple with reflective maples, seasonal",
+"by": "judge"
+},
+"Q5677900": {
+"verdict": "yes",
+"reason": "Tale of Genji Museum in Uji",
+"by": "judge"
+},
+"Q576318": {
+"verdict": "yes",
+"reason": "Manpuku-ji, Ming-style Ōbaku temple in Uji",
+"by": "judge"
+},
+"Q583589": {
+"verdict": "yes",
+"reason": "Ujigami Shrine, oldest shrine building, UNESCO",
+"by": "judge"
+},
+"Q587371": {
+"verdict": "yes",
+"reason": "Ryōan-ji, famous rock garden",
+"by": "judge"
+},
+"Q5926928": {
+"verdict": "meh",
+"reason": "Medicinal plants garden, university garden",
+"by": "judge"
+},
+"Q599378": {
+"verdict": "yes",
+"reason": "Rokkaku-dō, hexagonal temple downtown",
+"by": "judge"
+},
+"Q608668": {
+"verdict": "yes",
+"reason": "Kurama-dera, mountain temple and hike to Kibune",
+"by": "judge"
+},
+"Q60987195": {
+"verdict": "meh",
+"reason": "Saga Arashiyama Museum of Arts and Culture, small museum",
+"by": "judge"
+},
+"Q61094": {
+"verdict": "yes",
+"reason": "Byōdō-in, Phoenix Hall temple in Uji",
+"by": "judge"
+},
+"Q6134090": {
+"verdict": "yes",
+"reason": "Kurodani Konkaikōmyō-ji, large hillside temple",
+"by": "judge"
+},
+"Q6149959": {
+"verdict": "meh",
+"reason": "St Agnes Cathedral",
+"by": "judge"
+},
+"Q626535": {
+"verdict": "meh",
+"reason": "Honnō-ji, rebuilt temple linked to Nobunaga's death",
+"by": "judge"
+},
+"Q6378172": {
+"verdict": "no",
+"reason": "Katsura, residential district; villa listed separately",
+"by": "judge"
+},
+"Q6452114": {
+"verdict": "meh",
+"reason": "Kyoto Art Center, art venue in former school",
+"by": "judge"
+},
+"Q6452176": {
+"verdict": "yes",
+"reason": "Kyoto City Zoo in Okazaki",
+"by": "judge"
+},
+"Q6452177": {
+"verdict": "meh",
+"reason": "Kyoto Museum for World Peace, university museum",
+"by": "judge"
+},
+"Q65247874": {
+"verdict": "meh",
+"reason": "Mio Shrine, small Ōtsu shrine",
+"by": "judge"
+},
+"Q65248501": {
+"verdict": "meh",
+"reason": "Kyoto Ebisu Shrine, small shrine near Kennin-ji",
+"by": "judge"
+},
+"Q653319": {
+"verdict": "yes",
+"reason": "Sanjūsangen-dō, hall of 1,001 Kannon statues",
+"by": "judge"
+},
+"Q6540880": {
+"verdict": "meh",
+"reason": "Gokōnomiya Shrine, local Fushimi shrine",
+"by": "judge"
+},
+"Q656451": {
+"verdict": "yes",
+"reason": "Hiyoshi Taisha, large shrine at foot of Mount Hiei",
+"by": "judge"
+},
+"Q662176": {
+"verdict": "yes",
+"reason": "Kitano Tenman-gū, major shrine with plum garden and flea market",
+"by": "judge"
+},
+"Q669494": {
+"verdict": "yes",
+"reason": "Shunkō-in, Myōshin-ji sub-temple with English zazen",
+"by": "judge"
+},
+"Q692714": {
+"verdict": "yes",
+"reason": "Yasaka Shrine, major shrine at the end of Shijō in Gion",
+"by": "judge"
+},
+"Q69785213": {
+"verdict": "no",
+"reason": "Yasaka Hall, now Imperial Hotel Kyoto since 2026 (https://travel.watch.impress.co.jp/docs/news/2093269.html)",
+"by": "judge"
+},
+"Q700448": {
+"verdict": "yes",
+"reason": "Kamigamo Shrine, ancient UNESCO shrine",
+"by": "judge"
+},
+"Q701620": {
+"verdict": "yes",
+"reason": "Shimogamo Shrine, ancient shrine in Tadasu no Mori forest",
+"by": "judge"
+},
+"Q705121": {
+"verdict": "meh",
+"reason": "Minase Jingū, shrine with spring water in Osaka",
+"by": "judge"
+},
+"Q705635": {
+"verdict": "meh",
+"reason": "Shiramine Jingū, shrine of sports",
+"by": "judge"
+},
+"Q707668": {
+"verdict": "meh",
+"reason": "Mimizuka, ear mound memorial",
+"by": "judge"
+},
+"Q709822": {
+"verdict": "meh",
+"reason": "Toyokuni Shrine, Hideyoshi shrine with national treasure gate",
+"by": "judge"
+},
+"Q710098": {
+"verdict": "yes",
+"reason": "Iwashimizu Hachimangū, national treasure hilltop shrine",
+"by": "judge"
+},
+"Q710302": {
+"verdict": "yes",
+"reason": "Matsunoo Taisha, ancient shrine with Shigemori gardens",
+"by": "judge"
+},
+"Q713021": {
+"verdict": "meh",
+"reason": "Atago Shrine, summit shrine; hike listed separately",
+"by": "judge"
+},
+"Q713177": {
+"verdict": "yes",
+"reason": "Yoshida Shrine, hilltop shrine known for Setsubun",
+"by": "judge"
+},
+"Q714828": {
+"verdict": "yes",
+"reason": "Fushimi Inari, shrine with torii-lined mountain trails",
+"by": "judge"
+},
+"Q7348557": {
+"verdict": "no",
+"reason": "Yamashina Hongan-ji, destroyed 1532; earthwork traces only",
+"by": "judge"
+},
+"Q735084": {
+"verdict": "yes",
+"reason": "Kamishichiken, oldest geisha district",
+"by": "judge"
+},
+"Q7385349": {
+"verdict": "meh",
+"reason": "Ryōzen Kannon, large war memorial statue",
+"by": "judge"
+},
+"Q738971": {
+"verdict": "yes",
+"reason": "Hirano Shrine, famous cherry blossom shrine",
+"by": "judge"
+},
+"Q748040": {
+"verdict": "yes",
+"reason": "Mount Hiei, mountain with Enryaku-ji, cable cars and views",
+"by": "judge"
+},
+"Q7496524": {
+"verdict": "yes",
+"reason": "Shijō Kawaramachi, central shopping hub",
+"by": "judge"
+},
+"Q7496525": {
+"verdict": "meh",
+"reason": "Shijō-dōri, main east-west street; sights listed separately",
+"by": "judge"
+},
+"Q7701558": {
+"verdict": "yes",
+"reason": "Teramachi, covered shopping arcade",
+"by": "judge"
+},
+"Q772598": {
+"verdict": "yes",
+"reason": "Kajū-ji, temple with pond garden",
+"by": "judge"
+},
+"Q783923": {
+"verdict": "yes",
+"reason": "Kyoto International Manga Museum",
+"by": "judge"
+},
+"Q795048": {
+"verdict": "yes",
+"reason": "Shōsei-en, Higashi Hongan-ji garden near station",
+"by": "judge"
+},
+"Q801046": {
+"verdict": "meh",
+"reason": "Kyoto Station, transport hub; notable building with Skyway and rooftop terraces",
+"by": "judge"
+},
+"Q80622906": {
+"verdict": "yes",
+"reason": "Ninenzaka, historic stone-paved street",
+"by": "judge"
+},
+"Q8081591": {
+"verdict": "yes",
+"reason": "Ōkōchi Sansō, actor's villa garden with views",
+"by": "judge"
+},
+"Q840969": {
+"verdict": "meh",
+"reason": "Shimabara, former pleasure quarter with gate, Sumiya and Wachigaiya",
+"by": "judge"
+},
+"Q843854": {
+"verdict": "yes",
+"reason": "Kyoto Gyoen, large park around Imperial Palace",
+"by": "judge"
+},
+"Q8664338": {
+"verdict": "meh",
+"reason": "Shōgo-in, temple with Yamabushi links, limited access",
+"by": "judge"
+},
+"Q873645": {
+"verdict": "yes",
+"reason": "Chion-in, head Jōdo temple with huge sanmon gate",
+"by": "judge"
+},
+"Q874027": {
+"verdict": "no",
+"reason": "Umbrella UNESCO listing; component sites listed separately",
+"by": "judge"
+},
+"Q901256": {
+"verdict": "yes",
+"reason": "Daitoku-ji, Zen complex with sub-temple gardens",
+"by": "judge"
+},
+"Q909444": {
+"verdict": "yes",
+"reason": "Sentō Imperial Palace, garden by guided tour",
+"by": "judge"
+},
+"Q910041": {
+"verdict": "no",
+"reason": "Hideyoshi's palace demolished 1595; only markers",
+"by": "judge"
+},
+"Q910281": {
+"verdict": "yes",
+"reason": "Higashi Hongan-ji, huge head temple with Goei-dō hall",
+"by": "judge"
+},
+"Q911985": {
+"verdict": "yes",
+"reason": "Jakkō-in, Ōhara nunnery with Heike history",
+"by": "judge"
+},
+"Q917195": {
+"verdict": "yes",
+"reason": "Enryaku-ji, Tendai head temple on Mount Hiei",
+"by": "judge"
+},
+"Q919524": {
+"verdict": "yes",
+"reason": "Minami-za, historic kabuki theatre in Gion",
+"by": "judge"
+},
+"Q926312": {
+"verdict": "yes",
+"reason": "Gion, geisha district with historic streets",
+"by": "judge"
+},
+"Q986750": {
+"verdict": "yes",
+"reason": "Kōzan-ji, mountain temple with Chōjū-giga scrolls",
+"by": "judge"
+}
+}
