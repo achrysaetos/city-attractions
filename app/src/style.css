@@ -19,6 +19,7 @@
   --accent-ink: #ffffff;
   --gem: #e0a100;
   --gem-ink: #7a4d00;
+  --on-gem: #1c1917;
   --link: #1d4ed8;
   --me: #2563eb;
   --shimmer-a: #eee9df;
@@ -172,6 +173,9 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .chip .count { font-weight: 500; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .chip[aria-pressed="true"] .chip-face { background: var(--accent); color: var(--accent-ink); }
 .chip[aria-pressed="true"] .count { color: color-mix(in srgb, var(--accent-ink) 80%, transparent); }
+.chip-gem[aria-pressed="true"] .chip-face { background: var(--gem); color: var(--on-gem); }
+.chip-gem[aria-pressed="true"] .count { color: color-mix(in srgb, var(--on-gem) 75%, transparent); }
+.chip-gem[aria-pressed="true"] .gem-mark polygon { fill: #fff; stroke: var(--on-gem); }
 .chip[aria-pressed="true"] .pin-disc circle:first-child { fill: #fff; }
 .chip-gem .chip-face { padding-left: 10px; }
 .chip-reset .chip-face { width: 36px; padding: 0; justify-content: center; color: var(--ink-2); }
