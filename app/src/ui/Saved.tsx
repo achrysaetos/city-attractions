@@ -5,6 +5,7 @@ import { dismissShared, openSaved, saveAll, savedIds, setSaved, sharedList, show
 import { formatSharedList } from "../route.ts";
 import * as S from "../state.ts";
 import { PlaceButton } from "./Explore.tsx";
+import { tick } from "./haptics.ts";
 import { Icon } from "./icons.tsx";
 import { openWalk } from "../walk.ts";
 
@@ -78,6 +79,7 @@ export function SaveButton({ place }: { place: Place }) {
       class={`action save${on ? " is-on" : ""}`}
       aria-pressed={on}
       onClick={() => {
+        tick();
         setSavedWithToast(place, !on, cityName);
       }}
     >
