@@ -33,25 +33,30 @@ type Token =
   | { t: "spans"; span: Span }
   | { t: "days"; days: number[] }
   | { t: "holidays" }
-  | { t: "closed" };
+  | { t: "closed" }
+  | { t: "until"; min: number };
 
 const LEXER: [RegExp, (m: RegExpExecArray) => Token | null][] = [
   [/^(?:open 24 hours|24 hours daily|daily 24 ?hrs|always open|all day|24\/7)/, () => ({ t: "always" })],
-  [new RegExp(String.raw`^\(?(?:last (?:entry|entrance|admission)|no entry after)(?: at)? (${TIME})\)?`), (m) => ({ t: "last", min: clock(m[1]!) })],
+  [new RegExp(String.raw`^\(?(?:last (?:entry|entrance|admission)|no entry after|tickets until|ticket sales end)(?: at)? (${TIME})\)?`), (m) => ({ t: "last", min: clock(m[1]!) })],
   [new RegExp(String.raw`^\(?last exit at ${TIME}\)?`), () => null],
   [new RegExp(String.raw`^(${MONTH}) (\d{1,2})\s?-\s?(?:(${MONTH}) )?(\d{1,2})\b`), (m) => ({ t: "dates", sel: { from: md(m[1]!, m[2]!), to: md(m[3] ?? m[1]!, m[4]!) } })],
   [new RegExp(String.raw`^(${MONTH}) (\d{1,2})\b(?!:)`), (m) => ({ t: "dates", sel: { from: md(m[1]!, m[2]!), to: md(m[1]!, m[2]!) } })],
   [new RegExp(String.raw`^(${MONTH})(?:\s?-\s?(${MONTH}))?:?`), (m) => ({ t: "dates", sel: { from: md(m[1]!, "1"), to: md(m[2] ?? m[1]!, "31") } })],
   [new RegExp(String.raw`^(${TIME})\s?-\s?(${TIME})(?: next day)?`), (m) => ({ t: "spans", span: span(clock(m[1]!), clock(m[2]!)) })],
+  [new RegExp(String.raw`^${DAY} if ${DAY} is a (?:public )?holiday`), () => null],
   [new RegExp(String.raw`^(${DAY})(?:\s?-\s?(${DAY}))?`), (m) => ({ t: "days", days: dayRange(m[1]!, m[2] ?? m[1]!) })],
   [/^(?:daily|everyday|every day)\b/, () => ({ t: "days", days: [0, 1, 2, 3, 4, 5, 6] })],
   [/^(?:public )?holidays\b|^ph\b/, () => ({ t: "holidays" })],
   [/^(?:closed|off)\b/, () => ({ t: "closed" })],
+  [new RegExp(String.raw`^(?:to|until) (${TIME})`), (m) => ({ t: "until", min: clock(m[1]!) })],
+  [/^except (?:on )?(?:public )?holidays\b|^open on (?:public )?holidays\b/, () => null],
   [/^(?:[,;.:]|and\b|on\b|open\b|all year round\b)/, () => null],
 ];
 
 function tokenize(text: string): Token[] | null {
-  let s = text.toLowerCase().replace(/[–—~]/g, "-").replace(/\s+/g, " ").trim();
+  // A parenthesis is read as its own clause: "(last entry 16:30)", "(Fri to 20:00)".
+  let s = text.toLowerCase().replace(/[–—~]/g, "-").replace(/[()]/g, ",").replace(/\s+/g, " ").trim();
   if (s.endsWith("…")) return null;
   const out: Token[] = [];
   while (s) {
@@ -91,7 +96,7 @@ export function parseHours(text: string | undefined): Schedule | null {
     cur = blank();
   };
 
-  for (const tok of tokens) {
+  for (const [i, tok] of tokens.entries()) {
     switch (tok.t) {
       case "always":
         always = true;
@@ -104,7 +109,7 @@ export function parseHours(text: string | undefined): Schedule | null {
         cur.spans.push(tok.span);
         break;
       case "closed":
-        if (cur.spans.length) push();
+        if (cur.spans.length || (cur.closed !== "none" && (cur.days || cur.dates))) push();
         if (cur.closed !== "none") return null;
         cur.closed = cur.days || cur.dates || cur.holidays ? "trail" : "lead";
         break;
@@ -112,13 +117,24 @@ export function parseHours(text: string | undefined): Schedule | null {
       case "days": {
         // "closed Mon and Dec 29-Jan 2" is two closures, not Mondays between those dates.
         const lead = cur.closed === "lead";
-        if (finished(cur)) push();
+        // "closed Mon–Wed, Thu–Sun 10:00–16:30": days that lead into times start a new rule.
+        const next = tokens.slice(i + 1).find((t) => t.t !== "days" && t.t !== "holidays");
+        if (lead && cur.days && tok.t === "days" && (next?.t === "spans" || next?.t === "until")) {
+          push();
+        } else if (finished(cur)) push();
         else if (lead && (tok.t === "dates" ? cur.days : cur.dates)) {
           push();
           cur.closed = "lead";
         }
         if (tok.t === "dates") (cur.dates ??= []).push(tok.sel);
         else for (const d of tok.days) (cur.days ??= new Set()).add(d);
+        break;
+      }
+      case "until": {
+        // "Fri to 20:00": the usual opening time, a different closing time on the days named.
+        const base = [...drafts].reverse().find((d) => d.spans.length);
+        if (!base || cur.spans.length || cur.closed !== "none" || !(cur.days || cur.dates)) return null;
+        cur.spans = base.spans.map(([a]) => span(a, tok.min));
         break;
       }
       case "holidays":
@@ -140,6 +156,7 @@ export function parseHours(text: string | undefined): Schedule | null {
   }
   const rules: Rule[] = [];
   for (const d of drafts) {
+    if (d.holidays && !d.days && !d.dates && !d.spans.length && d.closed === "none") continue;
     if (!d.spans.length && d.closed === "none") return null;
     if (d.closed !== "none" && !d.days && !d.dates && !d.holidays) return null;
     const r = toRule(d);
