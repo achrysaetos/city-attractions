@@ -65,7 +65,7 @@ export function saveAll(ids: readonly PlaceId[]): number {
   return fresh.length;
 }
 
-export type ListView = "explore" | "saved" | "plan" | "shared";
+export type ListView = "explore" | "saved" | "plan" | "shared" | "trip";
 export type SharedList = { readonly city: CitySlug; readonly ids: readonly PlaceId[] };
 
 /** A list from someone's share link, read once at launch. start() then rewrites the address to the city. */

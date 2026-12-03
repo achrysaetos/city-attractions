@@ -5,7 +5,7 @@ import { onlyCategory } from "../filters.ts";
 import { formatTrip, distanceM } from "../places.ts";
 import { categoryFor, fold, search } from "../search.ts";
 import * as S from "../state.ts";
-import { GemMark, Icon, PinDisc, PlaceDisc } from "./icons.tsx";
+import { GemMark, Icon, KIND_COLOR, PinDisc, PlaceDisc } from "./icons.tsx";
 
 export function TopBar() {
   return (
@@ -253,7 +253,7 @@ function CategoryRow({ cat, count }: { cat: Category; count: number }) {
   return (
     <>
       <span class="result-icon">
-        <PinDisc glyph={c.glyph} color={c.color} size={32} />
+        <PinDisc glyph={c.glyph} color={KIND_COLOR} size={32} />
       </span>
       <span class="result-text">
         <span class="result-name">Show all {c.label.toLowerCase()}</span>

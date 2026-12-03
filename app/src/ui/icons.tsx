@@ -1,4 +1,4 @@
-import { CATEGORIES, type Place, type Tier } from "../domain.ts";
+import { LEVELS, levelOf, type Place, type Tier } from "../domain.ts";
 import { GLYPHS, type Glyph } from "../glyphs.ts";
 
 /** The map pin as a DOM element: the same disc, ring and glyph, so the list and the map read as one legend. */
@@ -6,7 +6,7 @@ export function PinDisc({ glyph, color, tier = "spot", size = 28 }: { glyph: Gly
   const gem = tier === "gem";
   return (
     <svg class="pin-disc" width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <circle cx="16" cy="16" r="15" fill={gem ? "#f2b705" : "#fff"} />
+      <circle cx="16" cy="16" r="15" fill={gem ? LEVELS.gem.ring : "#fff"} />
       <circle cx="16" cy="16" r={gem ? 12.6 : 13} fill={color} />
       <g transform="translate(7.6 7.6) scale(1.12)">
         <path fill="#fff" d={GLYPHS[glyph]} />
@@ -16,8 +16,11 @@ export function PinDisc({ glyph, color, tier = "spot", size = 28 }: { glyph: Gly
   );
 }
 
+/** A kind of place, not a place: the glyph on a neutral disc, since colour on the map means value. */
+export const KIND_COLOR = "#6b7280";
+
 export function PlaceDisc({ place, size }: { place: Place; size?: number }) {
-  return <PinDisc glyph={place.glyph} color={CATEGORIES[place.cat].color} tier={place.tier} size={size} />;
+  return <PinDisc glyph={place.glyph} color={LEVELS[levelOf(place)].fill} tier={place.tier} size={size} />;
 }
 
 export function Spark({ x, y, r }: { x: number; y: number; r: number }) {

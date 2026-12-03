@@ -34,6 +34,24 @@ export const TIERS = {
   spot: { label: "Worth a look", disc: 18 },
 } as const;
 export type Tier = keyof typeof TIERS;
+
+/**
+ * How a place is drawn: value, read at a glance by size and colour together. Must-sees are the
+ * big accent discs, gems the gold-ringed amber ones, the best of the rest slate, and everything else a
+ * quiet dot, so a city of 1,700 places reads as a few dozen worth the trip. The glyph names the kind.
+ * Colours hold white glyphs at 3:1 and separate by lightness as well as hue, so size and lightness
+ * still rank them for colour-blind eyes.
+ */
+export const LEVELS = {
+  must: { label: "Must-see", disc: 34, fill: "#c2410c", ring: "#ffffff", ink: "#9a3412", darkInk: "#ffb38a" },
+  gem: { label: "Hidden gem", disc: 26, fill: "#a86a00", ring: "#f2b705", ink: "#7a4d00", darkInk: "#f5c64a" },
+  top: { label: "Worth a look", disc: 20, fill: "#4b5966", ring: "#ffffff", ink: "#334155", darkInk: "#d6dde4" },
+  more: { label: "More", disc: 11, fill: "#8b95a0", ring: "#ffffff", ink: "#475569", darkInk: "#b8c0c8" },
+} as const;
+export type Level = keyof typeof LEVELS;
+/** Places ranked this high or better that aren't must-sees or gems still get a glyph. */
+export const TOP_RANK = 120;
+export const levelOf = (p: Pick<Place, "tier" | "rank">): Level => (p.tier === "icon" ? "must" : p.tier === "gem" ? "gem" : p.rank <= TOP_RANK ? "top" : "more");
 export const TIER_KEYS = Object.keys(TIERS) as Tier[];
 
 export type PlaceId = string & { readonly __brand: "PlaceId" };
