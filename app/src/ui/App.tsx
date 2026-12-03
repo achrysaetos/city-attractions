@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect } from "preact/hooks";
 import * as S from "../state.ts";
+import { Chips } from "./Chips.tsx";
 import { Explore } from "./Explore.tsx";
 import { PlaceDetail } from "./PlaceDetail.tsx";
 import { Sheet } from "./Sheet.tsx";
@@ -27,6 +28,7 @@ export function App() {
   return (
     <>
       <TopBar />
+      <Chips />
       <Sheet label={place ? place.name : `Places in ${cityName}`} fab={null}>
         <Explore hidden={!!place} />
         {place && <PlaceDetail key={place.id} place={place} />}
