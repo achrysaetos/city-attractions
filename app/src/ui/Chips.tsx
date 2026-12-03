@@ -27,7 +27,12 @@ export function Chips() {
             <GemMark size={16} /> Hidden gems {!loading && <Count n={c.gems} />}
           </span>
         </button>
-        {f.gemsOnly && lastPressed === null && <Reset />}
+        <button type="button" class="chip chip-open" tabIndex={-1} aria-pressed={f.closed !== null} disabled={loading} onClick={S.toggleOpenNow}>
+          <span class="chip-face">
+            <Icon name="clock" size={16} /> Open now
+          </span>
+        </button>
+        {(f.gemsOnly || f.closed !== null) && lastPressed === null && <Reset />}
         {order.map((k) => {
           const cat = CATEGORIES[k];
           const n = c.byCat[k];

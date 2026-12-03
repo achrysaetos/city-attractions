@@ -7,11 +7,14 @@ export type Filters = {
   /** "all" is explicit, so no chip pressed and every chip pressed are different states. A set is never empty. */
   readonly cats: "all" | ReadonlySet<Category>;
   readonly gemsOnly: boolean;
+  /** "Open now": the places whose listed hours say they're shut at this minute, or null when off.
+   *  Places with no hours, or hours the app can't read, stay: unknown is not closed. */
+  readonly closed: ReadonlySet<string> | null;
 };
 
-export const NO_FILTERS: Filters = { cats: "all", gemsOnly: false };
+export const NO_FILTERS: Filters = { cats: "all", gemsOnly: false, closed: null };
 
-export const isActive = (f: Filters): boolean => f.cats !== "all" || f.gemsOnly;
+export const isActive = (f: Filters): boolean => f.cats !== "all" || f.gemsOnly || f.closed !== null;
 
 export const isPressed = (f: Filters, cat: Category): boolean => f.cats !== "all" && f.cats.has(cat);
 
@@ -26,8 +29,9 @@ export const onlyCategory = (f: Filters, cat: Category): Filters => ({ ...f, cat
 
 export const toggleGems = (f: Filters): Filters => ({ ...f, gemsOnly: !f.gemsOnly });
 
-export function matches(p: Pick<Place, "cat" | "tier">, f: Filters): boolean {
+export function matches(p: Pick<Place, "id" | "cat" | "tier">, f: Filters): boolean {
   if (f.gemsOnly && p.tier !== "gem") return false;
+  if (f.closed?.has(p.id)) return false;
   return f.cats === "all" || f.cats.has(p.cat);
 }
 
@@ -36,17 +40,19 @@ export function toExpression(f: Filters): ExpressionSpecification {
   const parts: ExpressionSpecification[] = [];
   if (f.gemsOnly) parts.push(["==", ["get", "tier"], "gem"]);
   if (f.cats !== "all") parts.push(["in", ["get", "cat"], ["literal", [...f.cats]]]);
+  if (f.closed?.size) parts.push(["!", ["in", ["get", "id"], ["literal", [...f.closed]]]]);
   return ["all", true, ...parts];
 }
 
 export type Counts = { readonly byCat: Readonly<Record<Category, number>>; readonly gems: number; readonly shown: number };
 
-/** A chip's count is what the map would show with that chip pressed alone on top of the gems toggle.
- *  `gems` is what the gems toggle would show under the current categories. */
+/** A chip's count is what the map would show with that chip pressed alone on top of the gems and
+ *  open-now toggles. `gems` is what the gems toggle would show under the other filters. */
 export function counts(places: readonly Place[], f: Filters): Counts {
   const byCat = Object.fromEntries(CATEGORY_KEYS.map((c) => [c, 0])) as Record<Category, number>;
   let gems = 0, shown = 0;
   for (const p of places) {
+    if (f.closed?.has(p.id)) continue;
     if (!f.gemsOnly || p.tier === "gem") byCat[p.cat]++;
     if (p.tier === "gem" && (f.cats === "all" || f.cats.has(p.cat))) gems++;
     if (matches(p, f)) shown++;

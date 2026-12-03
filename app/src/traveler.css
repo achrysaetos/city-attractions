@@ -61,3 +61,8 @@ p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px
 .plan-route-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--fill); color: var(--accent); font-size: 0.9375rem; font-weight: 600; text-decoration: none; }
 .plan-route-link:active { transform: scale(0.97); }
 .plan-route-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* "Open now" filter chip: the clock takes the open colour, and white on the pressed accent. */
+.chip-open .chip-face { padding-left: 10px; }
+.chip-open .chip-face svg { color: var(--open); }
+.chip-open[aria-pressed="true"] .chip-face svg { color: currentColor; }
