@@ -61,13 +61,16 @@ test("Plan a walk orders the saved places, times each stop, and draws the route"
   expect(starts[0]).toBe(10 * 60 + 15);
   expect([...starts].sort((a, b) => a - b)).toEqual(starts);
 
-  const features = await page.waitForFunction(async () => {
-    const src = window.__wander.map?.getSource("walk") as GeoJSONSource | undefined;
-    const data = await src?.getData();
-    const n = data && "features" in data ? data.features.length : 0;
-    return n > 0 && n;
-  });
-  expect(await features.jsonValue()).toBe(7);
+  // Not waitForFunction: it takes an async predicate's pending promise as truthy and returns early.
+  await expect
+    .poll(() =>
+      page.evaluate(async () => {
+        const src = window.__wander.map?.getSource("walk") as GeoJSONSource | undefined;
+        const data = await src?.getData();
+        return data && "features" in data ? data.features.length : 0;
+      }),
+    )
+    .toBe(7);
 
   const route = new URL((await page.getByRole("link", { name: "Open in Google Maps" }).getAttribute("href"))!);
   expect(route.searchParams.get("waypoints")?.split("|")).toHaveLength(2);
@@ -138,13 +141,15 @@ test("more saved than a day can hold splits into days by area, one walk a day on
   await expect(page.locator(".plan .explore-sub").first()).toContainText("Wednesday from 9:00");
   await expect(page.getByRole("button", { name: "Tomorrow" })).toHaveCount(0);
   const stops = await page.locator(".plan-time").count();
-  const points = await page.waitForFunction(async (want) => {
-    const src = window.__wander.map?.getSource("walk") as GeoJSONSource | undefined;
-    const data = await src?.getData();
-    const n = data && "features" in data ? data.features.filter((f) => f.geometry.type === "Point").length : 0;
-    return n === want && n;
-  }, stops);
-  expect(await points.jsonValue()).toBe(stops);
+  await expect
+    .poll(() =>
+      page.evaluate(async () => {
+        const src = window.__wander.map?.getSource("walk") as GeoJSONSource | undefined;
+        const data = await src?.getData();
+        return data && "features" in data ? data.features.filter((f) => f.geometry.type === "Point").length : 0;
+      }),
+    )
+    .toBe(stops);
 });
 
 test("Open now hides what is shut at this minute in the city, keeps places with unknown hours, and lifts at opening", async ({ page }) => {
