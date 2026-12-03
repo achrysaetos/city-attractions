@@ -4,19 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#f7f5f0" />
+    <meta name="description" content="Every attraction worth visiting in Tokyo and Shanghai, from famous landmarks to hidden gems, on one map." />
     <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
     <title>Wander</title>
   </head>
   <body>
     <div id="map"></div>
     <header class="bar">
-      <select id="city" aria-label="City"></select>
-      <input id="search" type="search" placeholder="Search places" autocomplete="off" />
-      <ul id="results" hidden></ul>
+      <div class="city"><select id="city" aria-label="City"></select></div>
+      <div class="search">
+        <input id="search" type="search" placeholder="Search places" autocomplete="off" enterkeyhint="search"
+          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-label="Search places" />
+        <ul id="results" role="listbox" aria-label="Search results" hidden></ul>
+      </div>
     </header>
     <nav id="filters" class="chips" aria-label="Filters"></nav>
-    <button id="locate" class="fab" aria-label="Show my location">◎</button>
-    <section id="sheet" class="sheet" hidden aria-live="polite"></section>
+    <button id="locate" class="fab" aria-label="Show my location">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm8.94 3A9 9 0 0 0 13 3.06V1h-2v2.06A9 9 0 0 0 3.06 11H1v2h2.06A9 9 0 0 0 11 20.94V23h2v-2.06A9 9 0 0 0 20.94 13H23v-2h-2.06ZM12 19a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg>
+    </button>
+    <section id="panel" class="panel" aria-label="Places"></section>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
