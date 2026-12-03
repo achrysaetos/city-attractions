@@ -368,7 +368,8 @@ def worth_visiting(p, cat):
                                         or (p.mentioned and p.views >= AREA_MIN_VIEWS))):
         return False
     # A station, school or office is no sight, unless it is a designated landmark the guide talks about (Tokyo Station).
-    landmark = bool(p.entity and p.entity["heritage"]) and (p.mentioned or bool(p.voyage))
+    # The map marking it historic counts too: Jiyu Gakuen Myōnichikan is a "former school building".
+    landmark = bool(p.entity and p.entity["heritage"]) and (p.mentioned or bool(p.voyage) or "historic" in p.osm_tags)
     if categories.rejected(labels, curated) and not p.osm_tags.get("tourism") and not landmark:
         return False
     if any(TRANSIT_STATION.search(l) for l in labels) and not (landmark or curated):
