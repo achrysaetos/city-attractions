@@ -12,6 +12,7 @@ import { Thumb } from "./Photo.tsx";
 import { SavedEntry } from "./Saved.tsx";
 
 const PAGE = 40;
+const SLOW_MS = 12_000;
 
 /** The keyboard and screen-reader route to every place on the map. Stays mounted under an open place,
  *  so closing it returns to the same scroll position and focus. */
@@ -39,6 +40,16 @@ export function Explore({ hidden }: { hidden: boolean }) {
     setLimit(PAGE);
   });
 
+  // A download that stalls (a captive portal, one bar of signal) never errors, so offer a retry after a while.
+  const [slow, setSlow] = useState(false);
+  const loading = load.status === "loading";
+  useEffect(() => {
+    setSlow(false);
+    if (!loading) return;
+    const t = setTimeout(() => setSlow(true), SLOW_MS);
+    return () => clearTimeout(t);
+  }, [load]);
+
   if (load.status === "error") {
     return (
       <section class="explore" aria-labelledby="explore-title" hidden={hidden}>
@@ -58,7 +69,16 @@ export function Explore({ hidden }: { hidden: boolean }) {
       <section class="explore" aria-labelledby="explore-title" aria-busy="true" hidden={hidden}>
         <div class="sheet-head" data-sheet-head>
           <h2 id="explore-title" class="explore-title">Finding places in {cityName}…</h2>
-          <p class="explore-sub"><span class="shimmer-line" /></p>
+          {slow ? (
+            <>
+              <p class="explore-sub" role="status">This is taking longer than usual.</p>
+              <button type="button" class="button primary retry" onClick={S.retryLoad}>
+                <Icon name="retry" size={18} /> Try again
+              </button>
+            </>
+          ) : (
+            <p class="explore-sub"><span class="shimmer-line" /></p>
+          )}
         </div>
         <ul class="place-list skeleton" aria-hidden="true">
           {[62, 48, 70, 55, 44, 66].map((w, i) => (
