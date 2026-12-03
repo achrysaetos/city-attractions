@@ -300,7 +300,7 @@ def describe(p, ctx, name):
         "hoursAsOf": listed if hours_listed else None,
         "fee": facts.tidy_fee(fee_text),
         "feeAsOf": listed if fee_listed else None,
-        "web": website(p),
+        "web": ed["web"] or None if "web" in ed else website(p),
         "station": station,
         "heritage": heritage(p, ctx),
         "since": ed.get("since") or since(p),

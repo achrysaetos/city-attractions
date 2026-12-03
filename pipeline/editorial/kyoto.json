@@ -12,6 +12,15 @@
  "Q1018001": {
   "skip": "Butoh theater closed since May 2021; the QID is the dance form, not a venue"
  },
+ "Q1037429": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kameyama_Castle_(Kyoto)",
+   "https://ja.wikipedia.org/wiki/亀山城_(丹波国)"
+  ],
+  "tip": "The site belongs to Oomoto; ask at the entrance reception for permission to look around.",
+  "visit": "30 min",
+  "why": "Akechi Mitsuhide built this castle in 1578 and set out from it in 1582 to attack Nobunaga at Honnō-ji; its rebuilt stone walls now stand in the Oomoto religion's headquarters."
+ },
  "Q1045971": {
   "sources": [
    "https://en.wikipedia.org/wiki/Hōkō-ji_(Kyoto)"
@@ -49,18 +58,25 @@
   "skip": "Daitoku-ji sub-temple normally closed to the public; opens only for special viewings"
  },
  "Q1060771": {
+  "fee": "Grounds free; museum ¥700",
+  "hours": "Gate 8:30–16:30; museum 9:00–16:15 (last entry 16:00)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/Higashiyama",
-   "https://en.wikipedia.org/wiki/Rokuharamitsu-ji"
+   "https://en.wikipedia.org/wiki/Rokuharamitsu-ji",
+   "http://www.rokuhara.or.jp/"
   ],
   "visit": "30–45 min",
   "why": "Its museum holds the Kamakura-era statue of the monk Kūya with six tiny Buddhas emerging from his mouth, one for each syllable of his chant."
  },
  "Q1060966": {
+  "fee": "¥500; Gozasho hall and garden ¥500 extra",
+  "hours": "9:00–17:00 (Dec–Feb to 16:30); last entry 30 min before closing",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/South",
-   "https://en.wikipedia.org/wiki/Sennyū-ji"
+   "https://en.wikipedia.org/wiki/Sennyū-ji",
+   "https://mitera.org/guide/"
   ],
+  "tip": "The treasure hall, Shinshōden, is closed on the fourth Monday of each month.",
   "visit": "1 hour",
   "why": "The imperial family's temple, holding the tombs of Emperor Shijō and many emperors after him, in a quiet wooded corner of southeast Kyoto."
  },
@@ -91,10 +107,15 @@
  },
  "Q1082935": {
   "best": "Setsubun in early February, for the temple's festival",
+  "fee": "Grounds free; Mibuzuka and history room ¥400",
+  "hours": "8:30–17:00 (Mibuzuka 9:00–16:00)",
   "sources": [
    "https://en.wikipedia.org/wiki/Mibu-dera",
    "https://en.wikivoyage.org/wiki/Kyoto/Central",
-   "https://www.mibudera.com/"
+   "https://www.mibudera.com/",
+   "https://ja.kyoto.travel/tourism/article/asakanko-yorukanko/post/single.php?id=85",
+   "https://rurubu.jp/andmore/spot/80026462/hatsumode",
+   "https://www.mibudera.com/precincts.html"
   ],
   "visit": "30–45 min",
   "why": "Founded in 991, the temple keeps the graves of Shinsengumi members in its Mibuzuka and stages the masked Mibu Kyōgen, an Important Intangible Folk Cultural Property."
@@ -109,6 +130,14 @@
   "tip": "The grounds are free except from 18 November to 7 December, when entry costs ¥500; the main hall is extra.",
   "visit": "1 hour",
   "why": "Tendai temple founded in 984 by a monk from Enryaku-ji, whose maples make it one of Kyoto's popular autumn-foliage spots."
+ },
+ "Q10896675": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Izumo-daijingū",
+   "http://izumo-d.org/"
+  ],
+  "visit": "30 min",
+  "why": "Called Moto-Izumo, the 'original Izumo', this ancient chief shrine of Tanba sits at the foot of sacred Mt Mikage, with a main hall said to have been rebuilt by Ashikaga Takauji in 1345."
  },
  "Q1089767": {
   "fee": "Grounds free; Sanmon gate ¥600, Hōjō ¥600",
@@ -187,10 +216,15 @@
   "why": "Kyoto's main cherry-blossom park, centered on a tall weeping cherry that is lit up at night, behind Yasaka Shrine."
  },
  "Q11090279": {
+  "fee": "Garden ¥500; treasure hall ¥500",
+  "hours": "9:00–16:30 (last entry 16:00); garden closed Dec 29–31",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/Higashiyama",
-   "https://en.wikipedia.org/wiki/Chishaku-in"
+   "https://en.wikipedia.org/wiki/Chishaku-in",
+   "https://chisan.or.jp/worship/",
+   "https://chisan.or.jp/worship/artifact/"
   ],
+  "tip": "The Tōhaku-school National Treasure paintings are in the treasure hall, ticketed separately from the garden.",
   "visit": "45 min",
   "why": "Momoyama-era screen paintings of maple and cherry by Hasegawa Tōhaku's school, and a garden said to have been a favourite of Sen no Rikyū."
  },
@@ -296,11 +330,13 @@
  },
  "Q11426034": {
   "best": "Late February to mid-March, for the weeping plums",
+  "fee": "Garden ¥800; ¥1,000 Feb 18–Mar 22; ¥300 Jul–Aug (north garden only)",
+  "hours": "9:00–16:30 (last entry 16:00)",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/South",
-   "http://www.jonangu.com"
+   "http://www.jonangu.com",
+   "http://www.jonangu.com/garden.html"
   ],
-  "tip": "Last entry to the garden is 16:00.",
   "visit": "1 hour",
   "why": "Gardens planted with flowers from the Tale of Genji, best known for weeping plums, at a shrine founded with the Heian capital in 794."
  },
@@ -311,6 +347,15 @@
   ],
   "visit": "20–30 min",
   "why": "Shinran, founder of Jōdo Shinshū, rests here with successive Honganji heads, at the head of a hillside cemetery; the mausoleum moved to this site in 1670."
+ },
+ "Q11446865": {
+  "sources": [
+   "https://ja.wikipedia.org/wiki/妙喜庵",
+   "http://www.eonet.ne.jp/~myoukian-no2/"
+  ],
+  "tip": "Visits are Sunday mornings only, by advance application on a return postcard (ōfuku hagaki); no phone bookings.",
+  "visit": "30 min",
+  "why": "Home of Taian, a two-mat National Treasure tea room that is Japan's oldest and the only surviving one credibly attributed to Sen no Rikyū."
  },
  "Q11447007": {
   "sources": [
@@ -347,10 +392,13 @@
   "why": "Founded in 848 for an emperor's mother; its 252 cm Eleven-faced Kannon, carved from a single block of kaya wood, is an Important Cultural Property."
  },
  "Q11452598": {
+  "fee": "¥1,000, including matcha and a sweet",
+  "hours": "9:00–17:00 (last entry 16:30)",
   "sources": [
    "https://en.wikipedia.org/wiki/Hōsen-in",
    "https://en.wikivoyage.org/wiki/Kyoto/North",
-   "http://www.hosenin.net/"
+   "http://www.hosenin.net/",
+   "http://www.hosenin.net/haikan/"
   ],
   "visit": "45 min",
   "why": "A ceiling made from Fushimi Castle floorboards still bears the blood of Torii Mototada's men; green tea comes with the ticket, served before a garden framed by the hall's pillars."
@@ -390,11 +438,15 @@
  },
  "Q11482406": {
   "best": "Early to mid April, for the weeping cherries",
+  "fee": "¥600",
+  "hours": "8:30–17:00 (Mar 1–14 and Oct to 17:30; Mar 15–Sep to 18:00)",
   "sources": [
    "https://en.wikipedia.org/wiki/Heian_Shrine",
-   "http://www.heianjingu.or.jp/shrine/garden.html"
+   "http://www.heianjingu.or.jp/shrine/garden.html",
+   "https://www.japan-guide.com/e/e3904.html"
   ],
-  "visit": "45 min–1 hour",
+  "tip": "Last entry is 30 minutes before closing; the shrine grounds outside the garden are free.",
+  "visit": "45–60 min",
   "why": "Stroll gardens by Ogawa Jihei VII wrapping around the back of Heian Shrine, with weeping cherries in spring and stepping stones across the pond."
  },
  "Q11488867": {
@@ -404,9 +456,12 @@
   "skip": "Headquarters of a small breakaway Shin sect; nothing specific for visitors"
  },
  "Q11523758": {
+  "fee": "¥400",
+  "hours": "9:00–16:00",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/North",
-   "https://ja.wikipedia.org/wiki/来迎院_(京都市左京区)"
+   "https://ja.wikipedia.org/wiki/来迎院_(京都市左京区)",
+   "https://www.japan-guide.com/e/e3932.html"
   ],
   "visit": "30 min",
   "why": "Known for its Buddhist chanting, a quiet branch temple of Enryaku-ji up a lane in Ōhara, with a Yakushi Buddha as its main image."
@@ -417,6 +472,31 @@
   ],
   "visit": "15 min",
   "why": "Once the Buddhist temple of Kitano Tenmangū, founded by tradition in 806; its Eleven-faced Kannon is said to have been carved by Sugawara no Michizane."
+ },
+ "Q11545557": {
+  "fee": "¥700",
+  "hours": "Set weekends only (8 days in 2026), 10:00–15:00",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/正法寺_(八幡市)",
+   "http://shoboji.or.jp/",
+   "http://shoboji.or.jp/2019/12/22/2019%e5%b9%b4-%e5%85%ac%e9%96%8b%e6%97%a5%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/",
+   "http://shoboji.or.jp/%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9/"
+  ],
+  "tip": "Open only on a few spring and autumn weekends listed on its website; groups of 10 or more can ask for other days.",
+  "visit": "45 min",
+  "why": "Family temple of Okame no Kata, mother of the first Owari Tokugawa lord, who gave its main hall, Chinese gate and great abbot's hall around 1629."
+ },
+ "Q11545558": {
+  "fee": "¥700",
+  "hours": "9:00–16:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shōhō-ji_(Ōtsu)",
+   "https://ja.wikipedia.org/wiki/正法寺_(大津市)",
+   "http://iwama-dera.or.jp/info/"
+  ],
+  "tip": "The shuttle bus is suspended for now, and the temple is about 6 km from Ishiyamadera Station; plan on a taxi or car.",
+  "visit": "45 min",
+  "why": "Keeps the 'Sweating Kannon', a tiny secret Buddha said to rescue souls in the hells each night, and a pond where Bashō is said to have written his frog haiku."
  },
  "Q11555257": {
   "sources": [
@@ -430,10 +510,15 @@
  },
  "Q11555353": {
   "best": "Early morning, for an uncrowded view up the street",
+  "fee": "¥400 to enter the pagoda",
+  "hours": "Irregular opening days, 10:00–15:00",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/Higashiyama",
-   "https://en.wikipedia.org/wiki/Yasaka_Pagoda"
+   "https://en.wikipedia.org/wiki/Yasaka_Pagoda",
+   "https://www.gltjp.com/ja/directory/item/17413/",
+   "https://rurubu.jp/andmore/spot/80026733"
   ],
+  "tip": "On open days visitors can go inside up to the second level; children below junior high age are not admitted.",
   "visit": "15 min",
   "why": "A 46 m five-storey pagoda of the 15th century rises over the old wooden houses of Yasaka-dōri, the last remnant of the ancient Hōkan-ji."
  },
@@ -446,6 +531,12 @@
   "tip": "The bridge's footpaths are one-way.",
   "visit": "15–30 min",
   "why": "Arashiyama's landmark bridge over the river, first built in the Heian period and last rebuilt in the 1930s, set against forested mountains."
+ },
+ "Q11564678": {
+  "skip": "Concert and opera hall; worth a visit only with a ticket for a performance",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Biwako_Hall_Center_for_the_Performing_Arts,_Shiga"
+  ]
  },
  "Q11573899": {
   "sources": [
@@ -503,10 +594,13 @@
   "why": "A moss garden under maples at a small nunnery from the Tale of the Heike, where the dancer Giō and her sister Ginyo retired from the world."
  },
  "Q11590468": {
+  "fee": "Free",
+  "hours": "6:30–20:00",
   "sources": [
    "https://en.wikipedia.org/wiki/Shinsenen",
    "https://en.wikivoyage.org/wiki/Kyoto/Central",
-   "https://www.shinsenen.org/"
+   "https://www.shinsenen.org/",
+   "https://www.shinsenen.org/access.html"
   ],
   "visit": "20–30 min",
   "why": "The pond and garden are the last surviving piece of the Heian Palace and the oldest garden in Kyoto, where Emperor Saga held a flower banquet in the early 800s."
@@ -520,13 +614,18 @@
   "why": "A private collection of about a thousand works, from haniwa and tea utensils to Itō Jakuchū and Hokusai, shown in four or five rotating exhibitions a year near Okazaki Park."
  },
  "Q11614050": {
+  "fee": "¥550",
+  "hours": "15:00–23:30 (Sun from 8:00); closed Tue",
   "sources": [
    "https://en.wikipedia.org/wiki/Funaoka_Onsen",
    "https://en.wikivoyage.org/wiki/Kyoto",
-   "https://ja.wikipedia.org/wiki/船岡温泉"
+   "https://ja.wikipedia.org/wiki/船岡温泉",
+   "https://1010.kyoto/spot/funaokaonsen/",
+   "https://1010.kyoto/"
   ],
   "tip": "Despite the 'onsen' name, the water is not from a natural hot spring.",
   "visit": "1 hour",
+  "web": "",
   "why": "A working neighborhood bathhouse in a 1923 wooden building registered as a Tangible Cultural Property, popular with locals and visitors alike."
  },
  "Q11615791": {
@@ -541,11 +640,22 @@
   "visit": "1 hour",
   "why": "Bell crickets kept chirping all year, heard over tea and sweets during a priest's talk, and a Jizō in straw sandals said to grant one wish."
  },
+ "Q11628291": {
+  "sources": [
+   "https://ja.wikipedia.org/wiki/西教寺"
+  ],
+  "visit": "45–60 min",
+  "why": "Akechi Mitsuhide helped rebuild this temple after Nobunaga burned it in 1571; his memorial and his wife's grave stand near a guest hall moved here from Fushimi Castle."
+ },
  "Q11628431": {
   "best": "November, for the Takao maples",
+  "fee": "¥500",
+  "hours": "9:00–17:00 (last entry 16:30); closed Dec 31–Jan 1",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/North",
-   "https://ja.wikipedia.org/wiki/西明寺_(京都市)"
+   "https://ja.wikipedia.org/wiki/西明寺_(京都市)",
+   "https://www.saimyoji.or.jp/",
+   "https://www.japan-guide.com/e/e3940.html"
   ],
   "visit": "30 min",
   "why": "On the riverside path between Jingo-ji and Kōzan-ji, one of Takao's three mountain temples, reached by a bridge over the Kiyotaki River."
@@ -600,6 +710,15 @@
   "tip": "Many shops close on Wednesday or Sunday.",
   "visit": "1 hour",
   "why": "Narrow lane of food shops known as Kyoto's kitchen, renowned for the city's local foods; fish has been sold here under official license since 1615."
+ },
+ "Q11652030": {
+  "best": "Late April to early May, for the kirishima azaleas",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Kyoto/South",
+   "https://ja.wikipedia.org/wiki/長岡天満宮"
+  ],
+  "visit": "30–45 min",
+  "why": "Kirishima azaleas up to 170 years old line the causeway across Hachijō pond at this shrine to the scholar Sugawara no Michizane, turning it vivid red in spring."
  },
  "Q11657420": {
   "sources": [
@@ -696,6 +815,16 @@
   "tip": "Tickets are allotted by advance lottery with a Nintendo Account, in the visitor's name; ID is checked on entry.",
   "visit": "2–3 hours",
   "why": "Nintendo's own museum, opened in October 2024, displaying products from across the company's history."
+ },
+ "Q12742788": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uji_Shrine",
+   "http://uji-jinja.com/",
+   "https://www.japan-guide.com/e/e3978.html"
+  ],
+  "tip": "Ujigami Shrine, once the upper half of the same shrine, is a short walk north; see both together.",
+  "visit": "15–20 min",
+  "why": "Rabbit motifs recall the legend of a rabbit that guided Prince Uji no Wakiiratsuko here; the main hall, an Important Cultural Property, dates from the Kamakura period."
  },
  "Q1306606": {
   "skip": "Umbrella term for Kamigamo and Shimogamo shrines, which are visited separately"
@@ -798,6 +927,17 @@
   "tip": "Tours only: book online days ahead or at the Imperial Household Agency's Kyoto office; a few same-day tickets from 8:40.",
   "visit": "1 hour",
   "why": "Guided walks wind through a 17th-century imperial stroll garden of ponds, bridges and tea houses, around the villa's restrained shoin buildings."
+ },
+ "Q1756307": {
+  "fee": "¥800",
+  "hours": "9:00–16:30 (last entry 16:00)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mii-dera",
+   "http://www.shiga-miidera.or.jp/",
+   "http://www.shiga-miidera.or.jp/guide/index.htm"
+  ],
+  "visit": "1–1.5 hours",
+  "why": "Enryaku-ji's great rival, burned by its warrior monks four times in the 11th century, this head temple of Tendai's Jimon branch spreads 40 buildings over the foot of Mount Hiei."
  },
  "Q1759226": {
   "best": "At 8:30 opening, before Arashiyama fills up",
@@ -1033,12 +1173,11 @@
   "why": "Tendai monzeki temple whose dry garden, a Place of Scenic Beauty, has a 400-year-old pine; rooms hold paintings attributed to Kanō Tan'yū and Kanō Eitoku."
  },
  "Q3076987": {
-  "best": "Mid to late November, for the maples",
+  "skip": "Closed to visitors indefinitely",
   "sources": [
-   "https://en.wikipedia.org/wiki/Kōtō-in"
-  ],
-  "visit": "30 min",
-  "why": "Founded by Hosokawa Tadaoki, with the Shōkō-ken tea house and a garden known for its autumn maples."
+   "https://en.wikipedia.org/wiki/Kōtō-in",
+   "https://www.japan-guide.com/e/e3910.html"
+  ]
  },
  "Q3080421": {
   "fee": "¥1,000",
@@ -1213,6 +1352,15 @@
   "visit": "1 hour",
   "why": "A giant torii and vermilion halls modelled on the Heian-era palace, built in 1895; behind them, the Shin'en pond garden of weeping cherries."
  },
+ "Q385407": {
+  "hours": "Grounds 6:00–18:00; clock museum 9:30–16:30 (last entry 16:00)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omi_Shrine",
+   "http://oumijingu.org/"
+  ],
+  "visit": "30–45 min",
+  "why": "Emperor Tenji, whose poem opens the Hyakunin Isshu, is enshrined here, so Japan's karuta championships are played here each January; a clock museum honours his water clock."
+ },
  "Q410132": {
   "best": "November, for autumn leaves",
   "sources": [
@@ -1263,6 +1411,30 @@
   "tip": "Most places open around 17:00; book riverside platforms ahead for Fridays and Saturdays.",
   "visit": "1–2 hours",
   "why": "Narrow lantern-lit alley of restaurants, teahouses and bars between Shijō and Sanjō, one of Kyoto's geiko districts, with river-view tables on the east side."
+ },
+ "Q576318": {
+  "fee": "¥500",
+  "hours": "9:00–17:00 (last entry 16:30)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manpuku-ji",
+   "https://www.japan-guide.com/e/e3924.html",
+   "https://www.obakusan.or.jp/access/",
+   "https://www.obakusan.or.jp/eat/"
+  ],
+  "tip": "Fucha ryōri, the Chinese-style vegetarian cuisine Ingen brought to Japan, is served here by reservation only.",
+  "visit": "45–60 min",
+  "why": "Founded in 1661 by the Chinese monk Ingen, the head temple of Ōbaku Zen keeps the look of a Ming-dynasty monastery, down to the wooden fish board struck to mark the hours."
+ },
+ "Q583589": {
+  "fee": "Free",
+  "hours": "9:00–16:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ujigami_Shrine",
+   "https://www.japan-guide.com/e/e3978.html"
+  ],
+  "tip": "Uji Shrine, once the lower half of the same shrine, stands about 100 m south; see both on one walk.",
+  "visit": "20–30 min",
+  "why": "Tree rings date its main hall to about 1060, making it the oldest surviving Shinto shrine building in Japan; it was built as the guardian shrine of nearby Byōdō-in."
  },
  "Q587371": {
   "best": "At opening, before the viewing veranda fills",
@@ -1351,6 +1523,17 @@
   "visit": "30–45 min",
   "why": "1,001 gilded wooden statues of Kannon stand in ranks down a 120 m hall, Japan's longest wooden building, founded in 1164."
  },
+ "Q656451": {
+  "best": "November, for about 3,000 maples and evening illuminations",
+  "fee": "¥500",
+  "hours": "9:00–16:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hiyoshi_Taisha",
+   "http://hiyoshitaisha.jp/"
+  ],
+  "visit": "1–1.5 hours",
+  "why": "Head of some 3,800 Hie and Sannō shrines, rebuilt after Nobunaga burned it in 1571, with two National Treasure main halls and gates in the triangle-topped Sannō torii style."
+ },
  "Q662176": {
   "best": "February to March for plum blossom, or the 25th for the market",
   "sources": [
@@ -1375,6 +1558,8 @@
  },
  "Q692714": {
   "best": "Evening, when the lanterns are lit",
+  "fee": "Free",
+  "hours": "Open 24 hours",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/Higashiyama",
    "https://en.wikipedia.org/wiki/Yasaka_Shrine",
@@ -1405,6 +1590,14 @@
   "visit": "45 min",
   "why": "One of Japan's oldest shrines, reached through Tadasu no Mori, a preserved forest with trees up to 600 years old."
  },
+ "Q705121": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Minase_Shrine",
+   "https://ja.wikipedia.org/wiki/水無瀬神宮"
+  ],
+  "visit": "30 min",
+  "why": "Just over the border in Osaka, a shrine to three exiled emperors on the site of Go-Toba's villa, whose spring, Rikyū no Mizu, is listed among Japan's 100 best waters."
+ },
  "Q707668": {
   "sources": [
    "https://en.wikipedia.org/wiki/Mimizuka"
@@ -1418,6 +1611,16 @@
   ],
   "visit": "20–30 min",
   "why": "Toyotomi Hideyoshi's shrine, closed by the Tokugawa and restored in 1868, entered through a National Treasure karamon gate believed to come from Fushimi Castle."
+ },
+ "Q710098": {
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iwashimizu_Hachimangū",
+   "https://ja.wikipedia.org/wiki/石清水八幡宮",
+   "https://iwashimizu.or.jp/access/"
+  ],
+  "tip": "The shrine is on the summit of Mt Otoko; ride the sandō cable car up to Hachimangū-sanjō, then walk 5 minutes.",
+  "visit": "1–1.5 hours",
+  "why": "Guardian of the capital's southwest since 860, atop Mt Otoko, with ten National Treasure buildings and a memorial to Edison, who used the shrine's bamboo for light bulb filaments."
  },
  "Q710302": {
   "hours": "Garden: 9:00–16:00 (Sun & holidays to 16:30)",
@@ -1439,9 +1642,11 @@
  },
  "Q713177": {
   "best": "Early February, for Setsubun",
+  "fee": "Free",
   "sources": [
    "https://en.wikivoyage.org/wiki/Kyoto/Higashiyama",
-   "https://en.wikipedia.org/wiki/Yoshida_Shrine"
+   "https://en.wikipedia.org/wiki/Yoshida_Shrine",
+   "https://www.yoshidajinja.com/"
   ],
   "visit": "30 min",
   "why": "Hillside shrine founded in 859 by the Fujiwara clan, busiest during the Setsubun festival in early February."
@@ -1562,11 +1767,15 @@
  },
  "Q843854": {
   "best": "Late March to mid-April, for weeping cherries by Konoe Pond",
+  "fee": "Free",
+  "hours": "Open at all times",
   "sources": [
    "https://en.wikipedia.org/wiki/Kyoto_Gyoen_National_Garden",
    "https://en.wikivoyage.org/wiki/Kyoto/Central",
-   "https://www.japan-guide.com/e/e3917.html"
+   "https://www.japan-guide.com/e/e3917.html",
+   "https://www.env.go.jp/garden/kyotogyoen/1_intro/index.html"
   ],
+  "tip": "The Imperial Palace inside is free to enter but closed on Mondays; last entry is 40 minutes before closing.",
   "visit": "1–2 hours",
   "why": "A 1.3 km by 700 m park of gravel avenues, lawns and groves around the Imperial Palace, on the site of former court nobles' mansions."
  },
@@ -1646,9 +1855,10 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Enryaku-ji",
    "https://www.hieizan.or.jp/tickets/",
-   "https://www.hieizan.or.jp/"
+   "https://www.hieizan.or.jp/",
+   "https://www.japan-guide.com/e/e3911.html"
   ],
-  "tip": "The main hall, Konpon Chūdō, is under major renovation; one ticket covers the Tōtō, Saitō and Yokawa areas.",
+  "tip": "The main hall, Konpon Chūdō, is under scaffolding and closed inside for most of 2026–27; one ticket covers all areas.",
   "visit": "Half a day",
   "why": "Mountaintop headquarters of Tendai Buddhism, founded in 788 by Saichō and razed by Oda Nobunaga in 1571, with halls spread over three areas of Mount Hiei."
  },

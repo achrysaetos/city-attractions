@@ -6,7 +6,7 @@ from pathlib import Path
 
 EDITORIAL = Path(__file__).resolve().parent.parent / "editorial"
 DATA = Path(__file__).resolve().parents[2] / "app" / "public" / "data"
-FIELDS = {"why", "best", "visit", "tip", "hours", "fee", "since", "skip", "sources"}
+FIELDS = {"why", "best", "visit", "tip", "hours", "fee", "since", "web", "skip", "sources"}
 LIMITS = {"why": 200, "best": 80, "tip": 120, "hours": 80, "fee": 80}
 MARKETING = re.compile(r"\b(stunning|must-see|must see|breathtaking|hidden gem|world-class|unmissable|amazing)\b", re.I)
 

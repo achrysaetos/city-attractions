@@ -15,6 +15,7 @@ Every field is optional. Omit a field rather than guess.
 - `visit`: time to allow on site, excluding travel: "30 min", "1–2 hours", "Half a day", "Full day".
 - `tip`: one practical thing a first-time visitor would want to know, at most 120 characters: a closing day, a booking requirement, the best entrance. Omit it when there is nothing beyond the hours and fee already on the card.
 - `hours`, `fee`, `since`: replace the extracted opening hours, admission or year when a current source shows the extracted one is wrong.
+- `web`: replace the extracted website when it is dead or wrong; an empty string removes it.
 - `skip`: the reason a place is not something visitors go to (a district, an office tower, a closed museum). The pipeline uses no other field of a skipped entry.
 - `sources`: the pages that support the facts in `why`, `best` and `tip`.
 
