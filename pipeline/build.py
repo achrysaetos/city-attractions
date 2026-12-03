@@ -6,7 +6,7 @@ import cities
 from area import city_area
 from osm import fetch_osm, locate_streets
 from pageviews import views_for
-from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, streets_in
+from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, search_items, streets_in
 from wikivoyage import district_titles, fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
@@ -46,6 +46,7 @@ class Place:
         self.views = 0
         self.mentioned = False
         self.district = False
+        self.parts = []
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -70,6 +71,8 @@ def gather(city):
     for v in voyage:
         if not v["wikidata"] and v["wikipedia"] in by_title:
             v["wikidata"] = by_title[v["wikipedia"]]
+    in_city = city_area(city)
+    identify_unplaced(voyage, in_city)
 
     labels = class_labels([c for cs in box.values() for c in cs])
     box_ok = {q for q, cs in box.items()
@@ -135,10 +138,10 @@ def gather(city):
         for l, v in e["labels"].items():
             p.names.setdefault(f"wd:{l}", v)
 
-    in_city = city_area(city)
     for p in list(by_qid.values()) + loose:
         p.coords = {k: c for k, c in p.coords.items() if in_city(c)}
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
+    attach_by_name([p for p in loose if p.voyage and not p.coord()], places)
     prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
     corpus = norm(" ".join(prose))
     districts = {norm(t.rsplit("/", 1)[-1]) for t in district_titles(city["wikivoyage_prefix"])[1:]}
@@ -146,6 +149,28 @@ def gather(city):
         p.mentioned = any(k in corpus for k in mention_keys(p, districts))
         p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
     return places, entities
+
+
+def identify_unplaced(voyage, in_city):
+    """A guide listing with no Wikidata link and no coordinates is otherwise lost ("Bund Sightseeing Tunnel").
+    Take the Wikidata item whose label or alias is exactly the listing's name and which stands in the city."""
+    unplaced = [v for v in voyage if not v["wikidata"] and v["lat"] is None]
+    hits = {id(v): [q for q, text in search_items(v["name"].replace('"', "")) if norm(text) == norm(v["name"])]
+            for v in unplaced}
+    entities = fetch_entities([q for qs in hits.values() for q in qs], ["en"])
+    for v in unplaced:
+        inside = [q for q in hits[id(v)] if q in entities and entities[q]["coord"] and in_city(entities[q]["coord"])]
+        if len(inside) == 1:
+            v["wikidata"] = inside[0]
+
+
+def attach_by_name(unplaced, places):
+    """A listing still without a place joins the one candidate with its exact name ("Yoyogi Park")."""
+    for u in unplaced:
+        same = [p for p in places if full_names(u) & full_names(p)]
+        if len(same) == 1 and (same[0].voyage is None or same[0].voyage["kind"] != "see"):
+            same[0].voyage = u.voyage
+            same[0].names.setdefault("voyage", u.voyage["name"])
 
 
 PRACTICAL = re.compile(r"\|\s*(address|directions|phone|tollfree|fax|email|url|hours|price|lat|long|checkin|checkout|lastedit|image|wikidata|wikipedia)\s*=[^|}]*")
@@ -180,9 +205,12 @@ def similar_keys(a, b):
     return False
 
 
+STATUE = re.compile(r"^statueof|statue$")
+
+
 def same_place(p, q):
     d = km(p.coord(), q.coord())
-    same_name = bool(full_names(p) & full_names(q))
+    same_name = bool(full_names(p) & full_names(q)) or bool({STATUE.sub("", n) for n in full_names(p)} & {STATUE.sub("", n) for n in full_names(q)})
     if p.qid and q.qid and p.qid != q.qid:
         return same_name and d < 0.5
     return (same_name and d < 1.5) or (d < 0.8 and similar_keys(p.keys(), q.keys()))
@@ -238,6 +266,9 @@ def worth_visiting(p, cat):
         return False
     if categories.rejected(labels, curated) and not p.osm_tags.get("tourism"):
         return False
+    names = [p.names.get(k) for k in ("voyage", "wd:en", "name:en", "name")]
+    if categories.named_like_event(names) or (not p.qid and not p.voyage and categories.named_like_view(names)):
+        return False
     if p.voyage and p.voyage["kind"] == "see":
         return True
     if not cat:
@@ -274,6 +305,44 @@ def score(p):
     return round(0.5 * pop + 0.2 * notab + 0.2 * editorial + 0.07 * heritage + 0.03 * tourism, 4)
 
 
+# Only a building or room of a place folds into it; a pond, shrine or sub-temple inside a park or temple is its own visit.
+BUILDING_PART = re.compile(r"\bhall\b|pavilion|\bgate\b|\bmon\b|pagoda|honden|haiden|hondō|kondō|gonden|\bbuilding\b|"
+                           r"structure|tea ?house|louge|kannon-d|sanmon|rōmon|karamon|belfry|bell tower|storehouse|treasure house|palace|shoin|main hall|room")
+
+
+def fold_parts(places):
+    """A hall or pavilion that Wikidata calls part of a nearby, better-known place is that place: the Golden
+    Pavilion is Kinkaku-ji. Its names stay on the parent so a search for "golden pavilion" still finds it."""
+    by_qid = {p.qid: p for p in places if p.qid}
+    kept = []
+    for p in places:
+        if not labels_of(p) or not all(BUILDING_PART.search(l.lower()) for l in labels_of(p)):
+            kept.append(p)
+            continue
+        parents = [by_qid[q] for q in (p.entity["part_of"] if p.entity else []) if q in by_qid and q != p.qid]
+        parent = next((q for q in parents if km(p.coord(), q.coord()) <= 0.4 and q.views >= p.views
+                       and not (p.voyage and p.voyage["kind"] == "see" and not q.voyage)), None)
+        if not parent:
+            kept.append(p)
+            continue
+        parent.osm_ids += p.osm_ids
+        parent.parts.append(p)
+    return kept
+
+
+def aliases(p, name):
+    """Other names a visitor might search for: the guide's and Wikipedia's names, local names, folded parts."""
+    names = [n for q in [p] + p.parts for n in q.names.values() if n]
+    seen, out = {norm(name)}, []
+    for n in names:
+        for part in re.split(r"\s*[,;、/]\s*|\s*\(|\)|^or\s+", re.sub(r"[\u200b-\u200f]", "", n)):
+            part = re.sub(r"^or\s+", "", part)
+            if part and norm(part) not in seen and len(norm(part)) >= 2:
+                seen.add(norm(part))
+                out.append(part.strip())
+    return out[:14]
+
+
 def display_name(p, lang):
     for k in ("voyage", "wd:en", "name:en", "name", f"wd:{lang}"):
         if p.names.get(k):
@@ -284,7 +353,21 @@ def closures(slug):
     """IDs a fact-check found closed, demolished or moved away, each with a cited source (curation/<city>.json)."""
     path = ROOT / "curation" / f"{slug}.json"
     checked = json.loads(path.read_text()) if path.exists() else {}
-    return {i for i, c in checked.items() if c["status"] in ("closed", "demolished", "relocated") and c.get("source")}
+    gone = {i for i, c in checked.items() if c["status"] in ("closed", "demolished", "relocated") and c.get("source")}
+    return gone | skipped(slug)
+
+
+# Skip reasons that say a visitor cannot go there. Other reasons ("office tower", "district name") are taste,
+# which the class policy decides, and some name a better entry the build may not have.
+GONE = re.compile(r"closed|demolish|no longer|nothing (of it )?(left|stands)|not open|no (regular )?public access|"
+                  r"never built|moved to|relocat|no sightseeing|ride inside|umbrella|unesco listing|not a place|^a person|sunk in", re.I)
+
+
+def skipped(slug):
+    """IDs the hand-checked editorial overlay found closed, gone or shut to visitors (editorial/GUIDE.md, `skip`)."""
+    path = ROOT / "editorial" / f"{slug}.json"
+    overlay = json.loads(path.read_text()) if path.exists() else {}
+    return {i for i, e in overlay.items() if isinstance(e, dict) and GONE.search(e.get("skip") or "")}
 
 
 def build(slug, city):
@@ -299,6 +382,7 @@ def build(slug, city):
         if p.entity:
             p.views = sum(views.get((l, t), 0) for l, t in p.entity["wiki"].items() if l in ("en", lang))
 
+    places = fold_parts(places)
     gone = closures(slug)
     out, kept = [], []
     for p in places:
@@ -321,6 +405,7 @@ def build(slug, city):
             "score": score(p),
             "views": p.views,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
+            "aka": aliases(p, name),
             "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
             "_listed": bool(p.voyage),
         })

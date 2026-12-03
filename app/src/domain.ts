@@ -45,6 +45,8 @@ export type Place = LngLat & {
   readonly id: PlaceId;
   readonly name: string;
   readonly local: string | null;
+  /** Other names people search for: guide and local names, and parts folded in ("Golden Pavilion" on Kinkaku-ji). */
+  readonly aka?: readonly string[];
   readonly cat: Category;
   readonly tier: Tier;
   /** 1 is best. Drives collision priority, list order and search tie-breaks. */
