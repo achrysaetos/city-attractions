@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 import type { Map as MlMap } from "maplibre-gl";
 
@@ -88,4 +89,62 @@ test.describe("the sheet's content drags the sheet", () => {
     await swipe(page, x, mid.y + 140, mid.y + 420);
     await expect(sheet).not.toHaveClass(/is-full/);
   });
+});
+
+async function axeViolations(page: Page) {
+  const path = process.env.AXE_PATH ?? "/tmp/claude-0/axe/axe.min.js";
+  const source = existsSync(path) ? readFileSync(path, "utf8") : await (await fetch("https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js")).text();
+  if (!(await page.evaluate(() => "axe" in window))) await page.addScriptTag({ content: source });
+  const violations = await page.evaluate(async () => {
+    const axe = (window as unknown as { axe: { run(ctx: Document, opts: object): Promise<{ violations: { id: string; impact: string; nodes: { target: string[] }[] }[] }> } }).axe;
+    return (await axe.run(document, { resultTypes: ["violations"] })).violations;
+  });
+  return violations.filter((v) => v.impact === "serious" || v.impact === "critical").map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).slice(0, 5).join(", ")}`);
+}
+
+test.describe("in dark mode", () => {
+  test.use({ colorScheme: "dark" });
+
+  test("no serious axe violations on the map, the full list, search and a place", async ({ page }) => {
+    await page.goto("/#tokyo");
+    await mapIdle(page);
+    expect(await axeViolations(page), "map").toEqual([]);
+    await page.locator(".sheet-handle").click();
+    await page.locator(".sheet-handle").click();
+    await expect(page.locator(".sheet")).toHaveClass(/is-full/);
+    expect(await axeViolations(page), "full list").toEqual([]);
+    await page.getByRole("combobox", { name: "Search places" }).fill("senso");
+    await expect(page.getByRole("option").first()).toBeVisible();
+    expect(await axeViolations(page), "search").toEqual([]);
+    await page.keyboard.press("Enter");
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await page.waitForTimeout(800);
+    expect(await axeViolations(page), "place").toEqual([]);
+  });
+});
+
+test("other names clear out from under the selected place's marker and name", async ({ page }) => {
+  await page.goto("/#tokyo");
+  await mapIdle(page);
+  await page.getByRole("combobox", { name: "Search places" }).fill("senso");
+  await expect(page.getByRole("option").first()).toBeVisible();
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".selected-label")).toBeVisible();
+  await page.waitForFunction(() => !window.__wander.map.isMoving());
+  await mapIdle(page);
+  const covered = () =>
+    page.evaluate(() => {
+      const map = window.__wander.map;
+      const canvas = map.getCanvas().getBoundingClientRect();
+      return [".selected-marker svg", ".selected-label"].flatMap((sel) => {
+        const r = document.querySelector(sel)!.getBoundingClientRect();
+        const box: [[number, number], [number, number]] = [
+          [r.left - canvas.left + 4, r.top - canvas.top + 4],
+          [r.right - canvas.left - 4, r.bottom - canvas.top - 4],
+        ];
+        return map.queryRenderedFeatures(box, { layers: ["place-pins", "place-labels-must"] }).map((f) => `${sel}: ${f.properties?.label}`);
+      });
+    });
+  // Placement settles a few frames after the camera does.
+  await expect.poll(covered, { timeout: 4000 }).toEqual([]);
 });

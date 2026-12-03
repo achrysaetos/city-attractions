@@ -10,7 +10,7 @@ export const SOURCE = "places";
  *  avoid every must-see pin; then gems and spots collide by rank, each carrying its own name with
  *  text-optional. So a name only ever appears beside its own pin and yields before its pin does.
  *  Measured against one bottom label layer, which mostly showed names whose pins had lost the collision. */
-export const LAYERS = { rest: "place-pins", mustLabels: "place-labels-must", must: "place-pins-must" } as const;
+export const LAYERS = { rest: "place-pins", mustLabels: "place-labels-must", must: "place-pins-must", selected: "place-selected-space" } as const;
 export type LayerId = (typeof LAYERS)[keyof typeof LAYERS];
 export const TAP_LAYERS: readonly LayerId[] = [LAYERS.must, LAYERS.mustLabels, LAYERS.rest];
 
@@ -51,6 +51,7 @@ const tierIs = (t: Tier): ExpressionSpecification => ["==", ["get", "tier"], t];
 const SORT_KEY: ExpressionSpecification = ["case", tierIs("gem"), ["/", ["get", "rank"], 4], ["get", "rank"]];
 
 export function layerFilter(layer: LayerId, f: Filters, selectedId: string | null): FilterSpecification {
+  if (layer === LAYERS.selected) return ["==", ["get", "id"], selectedId ?? ""];
   return ["all", toExpression(f), ["!=", ["get", "id"], selectedId ?? ""], layer !== LAYERS.rest ? tierIs("icon") : ["!=", ["get", "tier"], "icon"]];
 }
 
@@ -108,7 +109,30 @@ export function layerSpecs(f: Filters, selectedId: string | null, dark: boolean)
     // but never below the gems around them.
     layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "icon-size": ["interpolate", ["linear"], ["zoom"], 10, 0.84, 13, 1], "symbol-sort-key": ["-", 0, ["get", "rank"]] },
   };
-  return [rest, mustLabels, must];
+  // Invisible, on top so it is placed first: clears other names out from under the selected marker,
+  // a DOM element the collision engine can't see. Sized to its tall pin and the name below it.
+  const selected: SymbolLayerSpecification = {
+    id: LAYERS.selected,
+    type: "symbol",
+    source: SOURCE,
+    filter: layerFilter(LAYERS.selected, f, selectedId),
+    layout: {
+      "icon-image": ["get", "pin"],
+      "icon-size": 1.7,
+      "icon-anchor": "bottom",
+      "icon-allow-overlap": true,
+      "text-field": ["get", "label"],
+      "text-font": ["Noto Sans Bold"],
+      "text-size": 14,
+      "text-max-width": 12,
+      "text-anchor": "top",
+      "text-offset": [0, 0.3],
+      "text-padding": 10,
+      "text-allow-overlap": true,
+    },
+    paint: { "icon-opacity": 0, "text-opacity": 0 },
+  };
+  return [rest, mustLabels, must, selected];
 }
 
 /** Disc in the category colour with a white ring (gold plus a spark for gems), white Maki glyph,

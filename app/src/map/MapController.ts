@@ -16,6 +16,7 @@ import { GLYPHS } from "../glyphs.ts";
 import * as S from "../state.ts";
 import { dark } from "../theme.ts";
 import { basemapStyle, tuneBasemap } from "./basemap.ts";
+import { tick } from "../ui/haptics.ts";
 import type { Basemap } from "./firstStyle.ts";
 import { drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
 
@@ -70,7 +71,12 @@ export class MapController {
     this.map.on("dragstart", () => S.geoEvent({ type: "userPanned" }));
     this.map.on("error", this.onError);
     this.map.on("data", this.onData);
-    if (basemap.sprite) this.map.once("idle", () => this.restoreSprite(basemap.sprite!));
+    this.map.once("idle", () => {
+      S.mapIdle();
+      if (basemap.sprite) this.restoreSprite(basemap.sprite);
+      // Phones get the credits as an (i) button above the sheet, as MapLibre does after the first drag, not a bar across the map.
+      this.map.getContainer().querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
+    });
 
     this.disposers.push(this.themeEffect(), this.cityEffect(), this.filterEffect(), this.cameraEffect(), this.geoEffect(), effect(() => {
       void S.mapPadding.value;
@@ -123,7 +129,10 @@ export class MapController {
    *  A miss closes an open place. */
   private onClick = (e: MapMouseEvent): void => {
     const hit = this.pinAt(e.point.x, e.point.y);
-    if (hit) S.openPlace(hit, "pin");
+    if (hit) {
+      tick();
+      S.openPlace(hit, "pin");
+    }
     else if (S.route.peek().placeId) S.closePlace();
   };
 
