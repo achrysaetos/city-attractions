@@ -76,6 +76,16 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
           <h2 id={titleId} ref={heading} tabIndex={-1}>
             {place.name}
           </h2>
+          {place.local && place.local !== place.name && (
+            <p class="detail-local">
+              <span class="local" lang={city.lang}>
+                {place.local}
+              </span>
+              <button type="button" class="copy-local" onClick={copyLocal} aria-label="Copy local name">
+                <Icon name="copy" size={16} />
+              </button>
+            </p>
+          )}
           <p class="detail-meta">
             <span class={`tier-badge tier-${place.tier}`}>
               {place.tier === "gem" && <GemMark size={11} />}
@@ -91,18 +101,19 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
       </div>
 
       <div class="detail-body">
-        {place.local && place.local !== place.name && (
-          <div class="local-row">
-            <span class="local" lang={S.city.value.lang}>
-              {place.local}
-            </span>
-            <button type="button" class="chip-button" onClick={copyLocal} aria-label={`Copy local name ${place.local}`}>
-              <Icon name="copy" size={16} /> Copy
-            </button>
-          </div>
-        )}
-
-        <Photo key={place.id} place={place} credit={credit} />
+        <div class="actions">
+          <a class="button primary" href={city.directions(place)} target="_blank" rel="noopener">
+            <Icon name="directions" size={18} /> Directions
+          </a>
+          <button type="button" class="button" onClick={share}>
+            <Icon name="share" size={18} /> Share
+          </button>
+          {place.wiki && (
+            <a class="button" href={place.wiki} target="_blank" rel="noopener">
+              <Icon name="wiki" size={18} /> Wikipedia
+            </a>
+          )}
+        </div>
 
         {place.why ? (
           <p class="why">{place.why}</p>
@@ -113,6 +124,8 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
               : `${TIERS[place.tier].label} in ${city.name}.`}
           </p>
         )}
+
+        <Photo key={place.id} place={place} credit={credit} />
 
         {facts.length > 0 && (
           <dl class="facts">
@@ -133,20 +146,6 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
             ))}
           </dl>
         )}
-
-        <div class="actions">
-          <a class="button primary" href={city.directions(place)} target="_blank" rel="noopener">
-            <Icon name="directions" size={18} /> Directions
-          </a>
-          <button type="button" class="button" onClick={share}>
-            <Icon name="share" size={18} /> Share
-          </button>
-          {place.wiki && (
-            <a class="button" href={place.wiki} target="_blank" rel="noopener">
-              <Icon name="wiki" size={18} /> Wikipedia
-            </a>
-          )}
-        </div>
 
         {near.length > 0 && (
           <section class="nearby" aria-labelledby={`${titleId}-near`}>

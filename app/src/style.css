@@ -191,10 +191,11 @@ a { color: inherit; }
 .icon-button { flex: none; width: 44px; height: 44px; display: grid; place-items: center; margin: -2px -6px 0 0; border: 0; border-radius: 50%; background: #f0ebe2; color: var(--ink-2); }
 .icon-button:active { background: #e6dfd3; }
 .detail-body { padding: 0 16px 24px; }
-.local-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
-.local { font-size: 1.125rem; font-weight: 500; }
-.chip-button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); font-size: 0.875rem; font-weight: 600; color: var(--ink-2); }
-.photo { position: relative; margin: 0 0 14px; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: color-mix(in srgb, var(--tint) 12%, #fff); }
+.detail-local { display: flex; align-items: center; gap: 2px; margin: -4px 0 2px; }
+.local { font-size: 0.9375rem; color: var(--ink-2); }
+.copy-local { flex: none; width: 36px; height: 36px; margin: -4px 0; display: grid; place-items: center; border: 0; border-radius: 50%; background: none; color: var(--ink-3); }
+.copy-local:active { background: var(--hover); }
+.photo { position: relative; margin: 0 0 16px; aspect-ratio: 2 / 1; border-radius: 16px; overflow: hidden; background: color-mix(in srgb, var(--tint) 12%, #fff); }
 .photo img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity 320ms ease; }
 .photo.is-loaded img { opacity: 1; }
 .photo.is-loading { background: linear-gradient(90deg, #eee9df 25%, #f8f4ec 50%, #eee9df 75%); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
@@ -207,9 +208,9 @@ a { color: inherit; }
 .fact dt { color: var(--ink-2); }
 .fact dd { margin: 0; overflow-wrap: anywhere; }
 .fact-note { display: block; font-size: 0.8125rem; color: var(--ink-2); }
-.why { margin: 0 0 16px; font-size: 1rem; line-height: 1.5; }
+.why { margin: 0 0 14px; font-size: 1rem; line-height: 1.5; }
 .why-fallback { color: var(--ink-2); }
-.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 14px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 16px; border: 1px solid var(--line); border-radius: 23px; background: var(--surface); font-size: 0.9375rem; font-weight: 650; text-decoration: none; color: var(--ink); }
 .button:active { transform: scale(0.97); }
 .button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
