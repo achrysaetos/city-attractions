@@ -1,4 +1,4 @@
-import { useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
 import { CATEGORIES, type Place } from "../domain.ts";
 import { commonsPage, photoSrcset, photoUrl } from "../places.ts";
 import { PlaceDisc } from "./icons.tsx";
@@ -46,14 +46,32 @@ export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | 
 
 export function Thumb({ place }: { place: Place }) {
   const [status, setStatus] = useState<Status>(place.img ? "loading" : "failed");
+  const ref = useRef<HTMLSpanElement>(null);
+  const near = useNearScrollport(ref);
   return (
-    <span class={`thumb is-${status}`} style={{ "--tint": CATEGORIES[place.cat].color }} aria-hidden="true">
-      {place.img && status !== "failed" && (
-        <img src={photoUrl(place.img, 250)} alt="" crossOrigin="anonymous" loading="lazy" decoding="async" onLoad={() => setStatus("loaded")} onError={() => setStatus("failed")} />
+    <span ref={ref} class={`thumb is-${status}`} style={{ "--tint": CATEGORIES[place.cat].color }} aria-hidden="true">
+      {place.img && near && status !== "failed" && (
+        <img src={photoUrl(place.img, 250)} alt="" crossOrigin="anonymous" decoding="async" onLoad={() => setStatus("loaded")} onError={() => setStatus("failed")} />
       )}
       <span class="thumb-badge">
         <PlaceDisc place={place} size={status === "failed" ? 30 : 22} />
       </span>
     </span>
   );
+}
+
+/** True once the element comes within a screen of its scroll container's visible box. `loading="lazy"`
+ *  measures against the window, so it fetched every row of a collapsed sheet at launch: about 40
+ *  thumbnails competing with the map and city data on a phone connection. */
+function useNearScrollport(ref: { current: HTMLElement | null }): boolean {
+  const [near, setNear] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || near) return;
+    const root = el.closest<HTMLElement>(".sheet-scroll");
+    const io = new IntersectionObserver((entries) => entries.some((e) => e.isIntersecting) && setNear(true), { root, rootMargin: "300px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [near]);
+  return near;
 }

@@ -28,17 +28,19 @@ async function longestFlatBand(page: Page, png: Buffer, fromCss: number, toCss: 
   }, [png.toString("base64"), fromCss, toCss] as const);
 }
 
-test.describe("on an iPhone-sized screen", () => {
-  test.use(iPhone);
+for (const colorScheme of ["light", "dark"] as const) {
+  test.describe(`on an iPhone-sized screen in ${colorScheme} mode`, () => {
+    test.use({ ...iPhone, colorScheme });
 
-test("the map stays drawn above the sheet at half height", async ({ page }) => {
-  await page.goto("/#tokyo");
-  await expect(page.locator("canvas.maplibregl-canvas")).toBeVisible();
-  await page.waitForFunction(() => (window as unknown as { __wander: { map: { areTilesLoaded(): boolean } | null } }).__wander.map?.areTilesLoaded());
-  await page.getByRole("button", { name: "Expand panel" }).click();
-  await page.waitForTimeout(800);
-  const sheetTop = await page.locator(".sheet-head").evaluate((e) => e.getBoundingClientRect().top);
-  const shot = await page.screenshot();
-  expect(await longestFlatBand(page, shot, 140, sheetTop - 20)).toBeLessThan(40);
-});
-});
+    test("the map stays drawn above the sheet at half height", async ({ page }) => {
+      await page.goto("/#tokyo");
+      await expect(page.locator("canvas.maplibregl-canvas")).toBeVisible();
+      await page.waitForFunction(() => (window as unknown as { __wander: { map: { areTilesLoaded(): boolean } | null } }).__wander.map?.areTilesLoaded());
+      await page.getByRole("button", { name: "Expand panel" }).click();
+      await page.waitForTimeout(800);
+      const sheetTop = await page.locator(".sheet-head").evaluate((e) => e.getBoundingClientRect().top);
+      const shot = await page.screenshot();
+      expect(await longestFlatBand(page, shot, 140, sheetTop - 20)).toBeLessThan(40);
+    });
+  });
+}
