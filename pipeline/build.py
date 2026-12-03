@@ -248,6 +248,13 @@ def local_name(p, lang, name):
             return v
 
 
+def closures(slug):
+    """IDs a fact-check found closed, demolished or moved away, each with a cited source (curation/<city>.json)."""
+    path = ROOT / "curation" / f"{slug}.json"
+    checked = json.loads(path.read_text()) if path.exists() else {}
+    return {i for i, c in checked.items() if c["status"] in ("closed", "demolished", "relocated") and c.get("source")}
+
+
 def build(slug, city):
     lang = city["local_lang"]
     places, _ = gather(city)
@@ -260,10 +267,13 @@ def build(slug, city):
         if p.entity:
             p.views = sum(views.get((l, t), 0) for l, t in p.entity["wiki"].items() if l in ("en", lang))
 
+    gone = closures(slug)
     out = []
     for p in places:
         cat = category(p)
         if not worth_visiting(p, cat):
+            continue
+        if {p.qid, *p.osm_ids} & gone:
             continue
         name = display_name(p, lang)
         if not name:

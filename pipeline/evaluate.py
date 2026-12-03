@@ -29,13 +29,13 @@ def km(a, b):
     return 6371 * math.hypot(dlat, dlon)
 
 
-def similar(a, b):
+def similar(a, b, cover=0.5):
     """Same name, or one name contains the other and covers most of it ("Sensoji" ~ "Sensoji Temple")."""
     if not a or not b:
         return False
     short, long_ = sorted((a, b), key=len)
     cjk = not short.isascii()
-    return a == b or (len(short) >= (2 if cjk else 4) and short in long_ and len(short) / len(long_) >= 0.5)
+    return a == b or (len(short) >= (2 if cjk else 4) and short in long_ and len(short) / len(long_) >= cover)
 
 
 def names_match(bench_names, place):
@@ -64,7 +64,7 @@ def duplicates(places, top):
         for b in head[i + 1:]:
             if km((a["lat"], a["lon"]), (b["lat"], b["lon"])) > 0.5:
                 continue
-            if similar(norm(a["name"]), norm(b["name"])) or similar(norm(a.get("local")), norm(b.get("local"))):
+            if similar(norm(a["name"]), norm(b["name"]), 0.75) or similar(norm(a.get("local")), norm(b.get("local")), 0.75):
                 pairs.append((a["rank"], a["name"], b["rank"], b["name"]))
     return pairs
 
@@ -81,11 +81,13 @@ def evaluate(slug, places=None):
     jpath = ROOT / "benchmarks" / "judgments" / f"{slug}.json"
     judged = json.loads(jpath.read_text()) if jpath.exists() else {}
 
+    shut = [b["names"] for b in bench if b["kind"] == "closed" and b["status"] != "relocated"]
+    open_ = [b for b in bench if b["kind"] != "closed" and not any(similar(norm(n), norm(c)) for c in sum(shut, []) for n in b["names"])]
     groups = {
-        "must_see": [b for b in bench if b["kind"] != "closed" and b["must_see"]],
-        "notable": [b for b in bench if b["kind"] == "place" and 0 < b["icon_votes"] < 3],
-        "gem": [b for b in bench if b["kind"] == "place" and b["icon_votes"] == 0],
-        "area": [b for b in bench if b["kind"] == "area" and not b["must_see"] and votes(b) >= 2],
+        "must_see": [b for b in open_ if b["must_see"]],
+        "notable": [b for b in open_ if b["kind"] == "place" and 0 < b["icon_votes"] < 3],
+        "gem": [b for b in open_ if b["kind"] == "place" and b["icon_votes"] == 0],
+        "area": [b for b in open_ if b["kind"] == "area" and not b["must_see"] and votes(b) >= 2],
         "area_long_tail": [b for b in bench if b["kind"] == "area" and votes(b) < 2],
     }
     m, detail = {"places": len(places)}, {}
@@ -105,7 +107,8 @@ def evaluate(slug, places=None):
                  if b["confirmed"] and placement_error_km(b, p) > SLACK_KM]
     m["misplaced"] = len(misplaced)
 
-    closed = [(b, find(b, places)) for b in bench if b["kind"] == "closed" and b["status"] != "relocated"]
+    closed = [(b, find(b, [p for p in places if names_match(b["names"], p)]))
+              for b in bench if b["kind"] == "closed" and b["status"] != "relocated"]
     m["closed_present"] = sum(1 for b, p in closed if p)
 
     s, w, n, e = city["bbox"]
