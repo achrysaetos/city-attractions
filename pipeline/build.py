@@ -4,9 +4,9 @@ from pathlib import Path
 import categories, details
 import cities
 from area import city_area
-from osm import fetch_osm, locate_streets
+from osm import enclosures, fetch_osm, inside, locate_streets
 from pageviews import views_for
-from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki, search_items, streets_in
+from wikidata import class_labels, wiki_items, fetch_entities, items_in_bbox, qids_for_enwiki, search_items, streets_in
 from wikivoyage import district_titles, fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
@@ -48,6 +48,7 @@ class Place:
         self.mentioned = False
         self.district = False
         self.parts = []
+        self.within = set()
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -157,13 +158,64 @@ def gather(city):
         p.coords = {k: c for k, c in p.coords.items() if in_city(c)}
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
     attach_by_name([p for p in loose if p.voyage and not p.coord()], places)
+    grounds = enclosures(city["bbox"])
+    for p in places:
+        if only_osm(p):
+            p.within = {kind for kind, oid, rings in grounds if oid not in p.osm_ids and inside(p.coord(), rings)}
     prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
     corpus = norm(" ".join(prose))
     districts = {norm(t.rsplit("/", 1)[-1]) for t in district_titles(city["wikivoyage_prefix"])[1:]}
     for p in places:
         p.mentioned = any(k in corpus for k in mention_keys(p, districts))
         p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
+    places += district_areas(city, places, in_city)
     return places, entities
+
+
+GEO = re.compile(r"\{\{\s*geo\s*\|\s*(-?[\d.]+)\s*\|\s*(-?[\d.]+)", re.I)
+
+
+def district_areas(city, places, in_city):
+    """A neighbourhood the guide gives its own article is a destination even when no map or Wikidata coordinate
+    puts it on the map: the French Concession is a dissolved concession with no point, so without this it was
+    missing and a search for it found only a courthouse. The article's title finds the Wikipedia article
+    ("Shanghai French Concession"); wards and directional regions ("East") find none or an administrative one."""
+    name = city["name"]
+    found = {n for p in places for n in full_names(p)}
+    by_qid = {p.qid: p for p in places if p.qid}
+    pages = {t: raw for t, raw in page_texts(city["wikivoyage_prefix"]) if "/" in t}
+    wanted = {t: t.rsplit("/", 1)[1] for t in pages if norm(t.rsplit("/", 1)[1]) not in found}
+    tries = {t: [f"{name} {a}", f"{a}, {name}", f"{a} ({name})", f"{a} of {name}"] for t, a in wanted.items()}
+    items = wiki_items([x for xs in tries.values() for x in xs])
+    qids = {t: next((items[x] for x in xs if x in items), None) for t, xs in tries.items()}
+    entities = fetch_entities([q for q in qids.values() if q], cities.label_langs(city))
+    labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
+    out = []
+    for t, q in sorted(qids.items()):
+        e = entities.get(q)
+        if not e:
+            continue
+        e["class_labels"] = [labels.get(c, "") for c in e["instance_of"]]
+        if categories.policy(e["class_labels"]) in ("never", "listed"):
+            continue
+        geo = GEO.search(pages[t])
+        point = (float(geo.group(1)), float(geo.group(2))) if geo else e["coord"]
+        if not point or not in_city(point):
+            continue
+        p = by_qid.get(q)
+        if p is None:
+            p = Place()
+            p.qid, p.entity = q, e
+            p.coords["voyage"] = point
+            for l, v in e["labels"].items():
+                p.names.setdefault(f"wd:{l}", v)
+            out.append(p)
+        p.voyage = p.voyage or {"name": wanted[t], "alt": "", "kind": "see", "lat": point[0], "lon": point[1],
+                                "wikidata": q, "wikipedia": None, "content": "", "hours": None, "price": None,
+                                "url": None, "image": None, "lastedit": None, "page": t}
+        p.names["voyage"] = wanted[t]
+        p.district = p.mentioned = True
+    return out
 
 
 def identify_unplaced(voyage, in_city):
@@ -293,6 +345,20 @@ def category(p):
     return cat
 
 
+def only_osm(p):
+    return not p.qid and not p.voyage
+
+
+def osm_only_worth(p):
+    """A map feature no guide or encyclopedia knows needs a name a traveller can read, and must not be a piece of
+    a bigger visit: a ride inside Disneyland, a campus history hall, a flower bed or pavilion inside a park. A
+    museum or gallery in a park is still its own visit."""
+    t = p.osm_tags
+    readable = t.get("name:en") or (t.get("name") or "").isascii()
+    museum = t.get("tourism") in ("museum", "gallery")
+    return bool(readable) and not ({"theme_park", "campus"} & p.within) and ("park" not in p.within or museum)
+
+
 def worth_visiting(p, cat):
     labels = p.entity["class_labels"] if p.entity else []
     curated = bool(p.voyage and p.voyage["kind"] == "see")
@@ -323,6 +389,8 @@ def worth_visiting(p, cat):
         e = p.entity
         return bool(e["heritage"]) or e["sitelinks"] >= 4 or p.views >= 3000 or bool(p.osm_tags.get("tourism"))
     t = p.osm_tags
+    if not osm_only_worth(p):
+        return False
     return bool(t.get("name:en") or t.get("website") or t.get("wikipedia") or t.get("tourism") in ("museum", "viewpoint"))
 
 
