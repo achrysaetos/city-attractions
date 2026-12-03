@@ -104,7 +104,8 @@ def gather(city):
         p.coords.setdefault("osm", (el["lat"], el["lon"]))
         for k in ("name", "name:en", f"name:{lang}"):
             if t.get(k):
-                p.names.setdefault(k, t[k])
+                # Two map features on one item can name it differently; keep both ("Peace Hotel South Building").
+                p.names.setdefault(k if p.names.get(k, t[k]) == t[k] else f"{k}@{el['osm_id']}", t[k])
 
     for v in voyage:
         p = place_for(v["wikidata"])

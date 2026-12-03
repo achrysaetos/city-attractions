@@ -46,7 +46,8 @@ def claim_amount(entity, prop):
     return None
 
 
-GONE_STATES = {"Q104664889", "Q56556915", "Q19860854", "Q63065035", "Q55570340"}  # permanently closed, demolished, demolished building, abandoned, closed to the public
+GONE_STATES = {"Q104664889", "Q56556915", "Q19860854", "Q63065035"}  # permanently closed, demolished, demolished building, abandoned
+# Not "closed to the public": Shanghai's Orthodox cathedral is a listed building seen from the street.
 
 
 def fetch_entities(qids, langs):
@@ -72,9 +73,9 @@ def fetch_entities(qids, langs):
                 "coord": coord(e),
                 "sitelinks": len(links),
                 "wiki": {l: links[f"{l}wiki"]["title"] for l in langs if f"{l}wiki" in links},
-                # Dissolved, officially closed, or recorded as permanently closed or demolished.
-                "dissolved": bool(claim_ids(e, "P576") or e.get("claims", {}).get("P3999")
-                                  or set(claim_ids(e, "P5817")) & GONE_STATES),
+                # Dissolved, or recorded as permanently closed or demolished. Not "date of official closure":
+                # that closes the institution, and Shanghai's Orthodox cathedral stopped holding services in 1966.
+                "dissolved": bool(claim_ids(e, "P576") or set(claim_ids(e, "P5817")) & GONE_STATES),
                 "website": (claim_ids(e, "P856") or [None])[0],
                 "since": claim_time(e, "P1619") or claim_time(e, "P571"),
                 "height": claim_amount(e, "P2048"),

@@ -99,10 +99,10 @@ NEVER = re.compile(
     r"komonjo|house archive|library fund|troupe|professional association|library association|research body|"
     r"district of the house|electoral|fire department|detention house|gravitational-wave|interferometer"
 )
-ADMINISTRATIVE = re.compile(r"administrative(?! territorial entity$)|municipal district|new area|special ward|ward of|prefecture|county|city of japan")
+ADMINISTRATIVE = re.compile(r"^(?!administrative territorial entity$).*administrative|municipal district|new area|special ward|ward of|prefecture|county|city of japan")
 LISTED = re.compile(
     # "administrative territorial entity" alone is Wikidata's catch-all for a named area (Ginza), not a ward.
-    r"administrative(?! territorial entity$)|municipal district|sub-provincial|new area|township|special ward|ward of|prefecture|county|"
+    r"^(?!administrative territorial entity$).*administrative|municipal district|sub-provincial|new area|township|special ward|ward of|prefecture|county|"
     r"city of japan|town of china|town in japan|hi-tech park|commercial district|business district|human settlement"
 )
 COMMERCIAL = re.compile(r"stadium|arena|sports|skyscraper|office|building complex|shopping (center|centre|mall|complex)|\bmall\b|department store|hotel|high-rise|commercial|"
