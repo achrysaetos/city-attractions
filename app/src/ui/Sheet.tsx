@@ -62,6 +62,13 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
         setTimeout(() => (suppressClick.current = false), 0);
         if (t - d.t > 120) d.v = 0;
         const at = visible + (y0 - y);
+        // Pulled well below peek with a place open: put the place away, as Maps does.
+        if (at < lo - 48 && S.route.peek().placeId) {
+          tick();
+          S.closePlace();
+          place(visible, true);
+          return;
+        }
         const stops = DETENTS.map((k) => ({ k, px: S.detentPx(k, l) }));
         let next: S.Detent;
         if (Math.abs(d.v) > FLICK) {
