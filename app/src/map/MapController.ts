@@ -66,6 +66,8 @@ export class MapController {
     this.map.on("click", this.onClick);
     this.map.on("mousemove", this.onHover);
     this.map.on("moveend", this.publishViewport);
+    this.map.on("movestart", () => document.documentElement.classList.add("map-moving"));
+    this.map.on("moveend", () => document.documentElement.classList.remove("map-moving"));
     this.map.on("dragstart", () => S.geoEvent({ type: "userPanned" }));
     this.map.on("error", this.onError);
     this.map.on("data", this.onData);

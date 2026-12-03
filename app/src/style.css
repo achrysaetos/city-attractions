@@ -335,6 +335,9 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
    the search bar: a backdrop-filter makes its element a backdrop root, so a nested one would blur nothing. */
 @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .search-pill, .chip-face, .fab, .toast, .map-issue { background: var(--material); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); }
+  /* A blur over the WebGL map is redone every frame the map moves, about a dozen times over with the
+     chips. While it moves, the material stands alone; the frost returns when it settles. */
+  .map-moving :is(.search-pill, .chip-face, .fab, .toast, .map-issue) { -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 @media (prefers-reduced-transparency: reduce) {
   .search-pill, .chip-face, .fab, .toast, .map-issue { background: var(--toast-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
