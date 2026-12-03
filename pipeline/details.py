@@ -239,7 +239,8 @@ def website(p):
         url = (url or "").split(";")[0].strip()
         host = urllib.parse.urlparse(url).hostname or ""
         if re.match(r"https?://", url) and "." in host.strip(".") and not re.search(r"\s", url):
-            return url.rstrip(".")
+            # "https://www.teamlab.art./jp" carries the DNS root dot, which the card's hostname would show.
+            return re.sub(r"^(https?://[^/]+?)\.(?=/|$)", r"\1", url.rstrip("."))
 
 
 def heritage(p, ctx):
