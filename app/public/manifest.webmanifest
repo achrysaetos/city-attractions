@@ -38,5 +38,27 @@
       "type": "image/svg+xml",
       "purpose": "any"
     }
+  ],
+  "launch_handler": {
+    "client_mode": [
+      "navigate-existing",
+      "auto"
+    ]
+  },
+  "screenshots": [
+    {
+      "src": "/screenshots/map.jpg",
+      "sizes": "824x1678",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Every place worth visiting in Tokyo, on one map"
+    },
+    {
+      "src": "/screenshots/place.jpg",
+      "sizes": "824x1678",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "A place card with directions, photo and why it's worth the trip"
+    }
   ]
 }
