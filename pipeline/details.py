@@ -25,6 +25,7 @@ HERITAGE_RANK = [
     (r"registered tangible cultural property", "Registered Cultural Property"),
     (r".", None),
 ]
+ORDINAL = {"1": "1st", "2": "2nd", "3": "3rd", "4": "4th", "5": "5th", "-1": "last"}
 DAYS = {"Mo": "Mon", "Tu": "Tue", "We": "Wed", "Th": "Thu", "Fr": "Fri", "Sa": "Sat", "Su": "Sun"}
 
 
@@ -77,6 +78,9 @@ def thumb_url(file, width=500):
 def local_name(p, lang, name):
     for k in LOCAL_NAME_KEYS.get(lang, (f"wd:{lang}", f"name:{lang}", "name")):
         v = (p.names.get(k) or "").split(";")[0].strip()
+        if k == "voyage_alt":
+            v = next((seg.strip() for seg in re.split(r"[,;(（]", v) if CJK.search(seg)), "")
+            v = re.sub(r"(\s+[A-Za-z\u00c0-\u024f\u1e00-\u1eff'’.-]+)+$", "", v)
         if v and v != name and CJK.search(v):
             return v
 
@@ -94,8 +98,10 @@ def why(p, ctx, names):
         return line, ("Wikivoyage", _voyage_url(page))
     title = p.entity["wiki"].get("en") if p.entity else None
     if title and ctx.extracts.get(title):
-        lead = text.sentences(_drop_parens(ctx.extracts[title].split("\n")[0]))
-        if lead:
+        intro = re.sub(r"\s*\[[a-z]{2,3}\]", "", ctx.extracts[title].split("\n")[0])
+        lead = text.sentences(_drop_parens(intro))
+        keys = [_key(n) for n in names if len(_key(n)) >= 4]
+        if lead and (text.predicate(lead[0], names) != lead[0] or any(k in _key(lead[0]) for k in keys)):
             line = text.predicate(lead[0], names)
             if len(line) < 70 and len(lead) > 1 and len(line) + len(lead[1]) < 220:
                 line += " " + lead[1]
@@ -138,59 +144,58 @@ def _voyage_url(page):
 
 
 def hours(p):
-    oh = p.osm_tags.get("opening_hours")
-    if oh:
-        return humanize_hours(oh)
-    if p.voyage and p.voyage.get("hours"):
-        h = re.sub(r"\b0(\d):", r"\1:", p.voyage["hours"])
-        return text.clip(re.sub(r"(?<=\d)\s*(?:-|to)\s*(?=\d)", "–", h), 80)
-
-
-def listing_year(p, ed):
-    """Year a Wikivoyage listing's hours or price were last edited, when the card shows them unchecked."""
-    if not (p.voyage and p.voyage.get("lastedit")) or (ed.get("hours") and ed.get("fee")):
-        return None
-    if p.osm_tags.get("opening_hours") and p.osm_tags.get("fee"):
-        return None
-    if not (p.voyage.get("hours") or p.voyage.get("price")):
-        return None
-    return p.voyage["lastedit"][:4]
+    """(text, from_listing): OSM opening_hours when it reads cleanly, else the Wikivoyage listing."""
+    oh = humanize_hours(p.osm_tags.get("opening_hours", ""))
+    listing = p.voyage and p.voyage.get("hours")
+    if oh and not (listing and re.search(r"[\[\]\"]|\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b", oh)):
+        return oh, False
+    if listing:
+        h = re.sub(r"\b0(\d):", r"\1:", listing)
+        return text.clip(re.sub(r"(?<=\d)\s*(?:-|to)\s*(?=\d)", "–", h), 80), True
+    return oh, False
 
 
 def humanize_hours(oh):
     oh = oh.strip()
+    if not oh:
+        return None
     if oh in ("24/7", "Mo-Su 00:00-24:00", "00:00-24:00"):
         return "Open 24 hours"
     s = re.sub(r"\b(Mo|Tu|We|Th|Fr|Sa|Su)\b", lambda m: DAYS[m.group(1)], oh)
+    s = re.sub(r"(\w{3})\[([\d,]+)\]", lambda m: " and ".join(ORDINAL.get(n, n) for n in m.group(2).split(",")) + " " + m.group(1), s)
     s = re.sub(r"\bMon-Sun\b", "Daily", s)
     s = re.sub(r"\b0(\d):", r"\1:", s)
     s = re.sub(r"(?<=\d)-(?=\d)", "–", s)
     s = re.sub(r"(?<=[a-z])-(?=[A-Z])", "–", s)
     s = re.sub(r"\boff\b|\bclosed\b", "closed", s)
-    s = s.replace("PH", "holidays").replace(";", ",")
-    return text.clip(s, 80)
+    s = s.replace("PH", "holidays").replace(";", ",").replace('"', "")
+    return text.clip(re.sub(r"\s+", " ", s).strip(" ,"), 80)
 
 
 def fee(p):
+    """(text, from_listing)."""
     t = p.osm_tags
     if t.get("fee") == "no":
-        return "Free"
+        return "Free", False
     if t.get("charge"):
-        return t["charge"].replace("元", " yuan") if not t["charge"].startswith("¥") else t["charge"]
+        return (t["charge"].replace("元", " yuan") if not t["charge"].startswith("¥") else t["charge"]), False
     price = p.voyage.get("price") if p.voyage else None
     if price:
         if re.fullmatch(r"(?i)(free|none|no charge|free of charge|free admission)\.?", price):
-            return "Free"
-        return text.clip(price, 80)
+            return "Free", True
+        return text.clip(price, 80), True
     if t.get("fee") == "yes":
-        return "Admission charged"
+        return "Admission charged", False
+    return None, False
 
 
 def website(p):
     for url in ((p.entity or {}).get("website"), p.osm_tags.get("website"), p.osm_tags.get("contact:website"),
                 p.voyage and p.voyage.get("url")):
-        if url and re.match(r"https?://", url):
-            return url
+        url = (url or "").split(";")[0].strip()
+        host = urllib.parse.urlparse(url).hostname or ""
+        if re.match(r"https?://", url) and "." in host.strip(".") and not re.search(r"\s", url):
+            return url.rstrip(".")
 
 
 def heritage(p, ctx):
@@ -225,10 +230,13 @@ def describe(p, ctx, name):
     file = photo_file(p)
     photo = ctx.photos.get(file) if file else None
     if photo:
-        photo = {**photo, "src": thumb_url(file)}
+        photo = {**photo, "src": thumb_url(urllib.parse.unquote(photo["url"].split("File:", 1)[1]))}
     station = stations.nearest(ctx.stations, *p.coord())
     if station and station["name"].isupper():
         station = {**station, "name": station["name"].title()}
+    hours_text, hours_listed = (ed["hours"], False) if ed.get("hours") else hours(p)
+    fee_text, fee_listed = (ed["fee"], False) if ed.get("fee") else fee(p)
+    listed = (p.voyage.get("lastedit") or "")[:4] or None if p.voyage else None
     title = p.entity["wiki"].get("en") if p.entity else None
     ctx.sources[p.qid or name] = {
         "name": name,
@@ -244,9 +252,10 @@ def describe(p, ctx, name):
         "whySrc": {"name": src[0], "url": src[1]} if src else None,
         "img": file if photo else None,
         "photo": photo,
-        "hours": ed.get("hours") or hours(p),
-        "fee": ed.get("fee") or fee(p),
-        "asOf": listing_year(p, ed),
+        "hours": hours_text,
+        "hoursAsOf": listed if hours_listed else None,
+        "fee": fee_text,
+        "feeAsOf": listed if fee_listed else None,
         "web": website(p),
         "station": station,
         "heritage": heritage(p, ctx),

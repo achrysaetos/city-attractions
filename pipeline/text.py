@@ -53,7 +53,7 @@ def plain(wikitext):
         prev = t
         t = re.sub(r"\[\[(?:File|Image):(?:[^\[\]]|\[\[[^\]]*\]\])*\]\]", "", t, flags=re.I)
         t = re.sub(r"\{\{((?:[^{}])*)\}\}", _render_template, t)
-    t = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", t)
+    t = re.sub(r"\[\[(?::?[a-z-]{1,12}:)?(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", t)
     t = re.sub(r"\[(?:https?:)?//\S+\s+([^\]]*)\]", r"\1", t)
     t = re.sub(r"\[(?:https?:)?//\S+\]", "", t)
     t = re.sub(r"'{2,}", "", t)
@@ -68,7 +68,7 @@ def sentences(text):
     out, buf = [], ""
     for piece in re.split(r"(?<=[.!?])\s+", text or ""):
         buf = f"{buf} {piece}".strip()
-        if ABBREV.search(buf) or re.search(r"\b[A-Z]\.$", buf):
+        if ABBREV.search(piece) or re.search(r"\b[A-Z]\.$", piece):
             continue
         out.append(buf); buf = ""
     return out + ([buf] if buf else [])
@@ -107,8 +107,8 @@ def clip(s, limit):
 
 
 SUBJECT = re.compile(
-    r"^(?:the\s+)?(?P<subj>[^,.()]{2,80}?)\s*(?:\([^)]*\)\s*)?(?:,[^,]{2,90},\s*)?"
-    r"(?P<verb>is|was|are|were)\s+(?P<rest>.+)$", re.I)
+    r"^(?:the\s+)?(?P<subj>[^,.()]{3,80}?)(?:\s*\([^)]*\))?(?:,[^,]{2,90},)?"
+    r"\s+(?P<verb>is|was|are|were)\s+(?P<rest>.+)$", re.I)
 
 
 def predicate(sentence, names):
@@ -117,7 +117,8 @@ def predicate(sentence, names):
     if not m or m.group("verb").lower() not in ("is", "are"):
         return sentence
     subj = re.sub(r"\W+", "", m.group("subj").lower())
-    if not any(n and (subj in n or n in subj) for n in (re.sub(r"\W+", "", x.lower()) for x in names)):
+    keys = [k for k in (re.sub(r"\W+", "", x.lower()) for x in names) if len(k) >= 4]
+    if len(subj) < 4 or not any(subj in k or k in subj for k in keys):
         return sentence
     rest = m.group("rest")
     rest = re.sub(r"^(?:one of|also|now|currently)\s+", lambda x: x.group(0) if x.group(0).lower().startswith("one") else "", rest)

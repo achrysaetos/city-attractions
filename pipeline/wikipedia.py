@@ -13,11 +13,13 @@ def lead_extracts(titles):
                                 "exsentences": 3, "exlimit": 20, "redirects": 1, "titles": "|".join(batch),
                                 "format": "json", "formatversion": 2})
         q = data.get("query", {})
-        alias = {n["to"]: n["from"] for n in q.get("normalized", []) + q.get("redirects", [])}
+        alias = {n["to"]: n["from"] for n in q.get("normalized", [])}
+        redirected = {r["to"] for r in q.get("redirects", [])}
         for page in q.get("pages", []):
             title = page.get("title")
-            while title in alias and title not in batch:
-                title = alias[title]
+            if title in redirected:
+                continue  # a redirect lands on a parent article, whose lead describes something else
+            title = alias.get(title, title)
             if page.get("extract"):
                 out[title] = page["extract"].strip()
     return out
