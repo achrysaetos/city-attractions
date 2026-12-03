@@ -121,10 +121,17 @@ def evaluate(slug, places=None):
         m[f"p@{k}"] = round(sum(1 for v in known if v != "no") / len(known), 3) if known else None
         m[f"unjudged@{k}"] = len(head) - len(known)
 
-    parts = [m["must_see_top100"], m["must_see_found"], m["notable_found"], m["gem_found"], m["area_found"],
+    voted = {id(p) for g in ("must_see", "notable", "area") for b, p in detail[g] if p and b["icon_votes"]}
+    icons = [p for p in places if p["tier"] == "icon"]
+    m["icon_tier_hit"] = round(sum(1 for p in icons if id(p) in voted) / max(1, len(icons)), 3)
+    gems = [judged[p["id"]]["verdict"] for p in places if p["tier"] == "gem" and p["id"] in judged]
+    m["gem_tier_yes"] = round(gems.count("yes") / len(gems), 3) if gems else None
+    m["gem_share"] = round(sum(1 for p in places if p["tier"] == "gem") / len(places), 3)
+
+    parts = [m["must_see_top100"], m["icon_tier_hit"], m["must_see_found"], m["notable_found"], m["gem_found"], m["area_found"],
              m["category_ok"], 1 - m["misplaced"] / len(matched), 1 - m["closed_present"] / max(1, len(closed)),
              1 - min(1, m["dupes_top300"] / 30)]
-    parts += [m[k] for k in ("p@100", "p@300") if m[k] is not None]
+    parts += [m[k] for k in ("p@100", "p@300", "gem_tier_yes") if m[k] is not None]
     m["quality"] = round(sum(parts) / len(parts), 4)
     return m, {"detail": detail, "misplaced": misplaced, "closed": closed, "outside": outside, "dups": dups,
                "judged": judged}
