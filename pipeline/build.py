@@ -12,6 +12,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT.parent / "app" / "public" / "data"
 ICONS = 25
 GEM_MAX_VIEWS = 10000
+GEM_MIN_RANK = 60
 OSM_TOURISM = {"attraction", "museum", "gallery", "viewpoint", "zoo", "aquarium", "theme_park"}
 OSM_HISTORIC = {"castle", "ruins", "archaeological_site", "monument", "building", "manor", "tomb", "city_gate",
                 "temple", "shrine", "fort", "house", "monastery", "church", "pagoda", "palace"}
@@ -283,14 +284,15 @@ def build(slug, city):
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
             "img": p.entity["image"] if p.entity else None,
             "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
-            "_quality": bool(p.voyage and p.voyage["kind"] == "see") or p.mentioned or bool(p.entity and p.entity["heritage"]),
+            "_listed": bool(p.voyage),
         })
 
     out.sort(key=lambda x: (-x["score"], x["id"]))
     for i, x in enumerate(out):
         x["rank"] = i + 1
-        quality = x.pop("_quality")
-        x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if quality and x["views"] < GEM_MAX_VIEWS else "spot"
+        listed = x.pop("_listed")
+        gem = listed and x["views"] < GEM_MAX_VIEWS and x["rank"] > GEM_MIN_RANK
+        x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if gem else "spot"
     OUT.mkdir(parents=True, exist_ok=True)
     doc = {"city": slug, "name": city["name"], "center": city["center"], "bbox": city["bbox"], "places": out}
     (OUT / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
