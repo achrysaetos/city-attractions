@@ -90,3 +90,21 @@ def qids_for_enwiki(titles):
             if qid.startswith("Q"):
                 out[e["sitelinks"]["enwiki"]["title"]] = qid
     return out
+
+
+STREET_CLASSES = "Q79007 Q83620 Q207934 Q2338524 Q7543083 Q1054201 Q3240715 Q12731"
+
+
+def streets_in(city_qid, lang):
+    """Named streets in the city that Wikipedia covers. Most carry no coordinate, so the box query misses them."""
+    q = f"""
+    SELECT ?item ?label WHERE {{
+      VALUES ?cls {{ {" ".join("wd:" + c for c in STREET_CLASSES.split())} }}
+      ?item wdt:P31 ?cls ; wdt:P131* wd:{city_qid} ; wikibase:sitelinks ?n .
+      FILTER(?n >= 2)
+      FILTER NOT EXISTS {{ ?item wdt:P576 ?end }}
+      ?item rdfs:label ?label FILTER(LANG(?label) = "{lang}")
+    }}"""
+    data = fetch_json(SPARQL, {"query": q, "format": "json"})
+    return {b["item"]["value"].rsplit("/", 1)[1]: b["label"]["value"].split(" (")[0]
+            for b in data["results"]["bindings"]}
