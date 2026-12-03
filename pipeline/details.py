@@ -74,7 +74,7 @@ def local_name(p, lang, name):
 def why(p, ctx, names):
     ed = ctx.editorial.get(p.qid or "")
     if ed and ed.get("why"):
-        return ed["why"], None
+        return ed["why"], (_site_name(ed["sources"][0]), ed["sources"][0]) if ed.get("sources") else None
     if p.voyage and p.voyage["content"]:
         line = text.why_line(p.voyage["content"])
         if line:
@@ -94,6 +94,11 @@ def why(p, ctx, names):
         d = p.entity["description"]
         return d[0].upper() + d[1:], None
     return None, None
+
+
+def _site_name(url):
+    host = re.sub(r"^https?://(www\.)?|/.*$", "", url)
+    return {"en.wikivoyage.org": "Wikivoyage", "en.wikipedia.org": "Wikipedia"}.get(host, host)
 
 
 def _prose_line(p, ctx, names):
@@ -214,11 +219,11 @@ def describe(p, ctx, name):
         "img": file if photo else None,
         "photo": photo,
         "hours": hours(p),
-        "fee": fee(p),
+        "fee": ed.get("fee") or fee(p),
         "web": website(p),
         "station": station,
         "heritage": heritage(p, ctx),
-        "since": since(p),
+        "since": ed.get("since") or since(p),
         "best": ed.get("best"),
         "visit": ed.get("visit"),
         "tip": ed.get("tip"),
