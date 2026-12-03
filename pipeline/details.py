@@ -2,7 +2,7 @@
 import hashlib, json, re, urllib.parse
 from pathlib import Path
 
-import commons, stations, text, wikipedia, wikivoyage
+import commons, facts, stations, text, wikipedia, wikivoyage
 from wikidata import class_labels
 
 ROOT = Path(__file__).parent
@@ -11,19 +11,34 @@ LOCAL_NAME_KEYS = {
     "zh": ("wd:zh-hans", "wd:zh-cn", "name:zh-Hans", "name", "name:zh", "wd:zh", "voyage_alt"),
     "ja": ("wd:ja", "name:ja", "name", "voyage_alt"),
 }
+# Best designation first. Wikidata's labels are lowercase and often say "of Japan" where the city already does.
 HERITAGE_RANK = [
     (r"world heritage", "UNESCO World Heritage Site"),
     (r"national treasure", "National Treasure"),
-    (r"special historic site|special place of scenic beauty", None),
+    (r"special historic site", "Special Historic Site"),
+    (r"special place of scenic beauty", "Special Place of Scenic Beauty"),
     (r"major historical and cultural site protected at the national level", "National heritage site"),
+    (r"important preservation district", "Preserved historic district"),
     (r"important cultural property", "Important Cultural Property"),
     (r"national key buddhist temple", "National key Buddhist temple"),
-    (r"historic site|place of scenic beauty|natural monument", None),
-    (r"shanghai municipal|cultural heritage site protected at the provincial", "Shanghai heritage site"),
-    (r"excellent historical building", "Shanghai historic building"),
-    (r"tokyo metropolitan", "Tokyo heritage site"),
-    (r"registered tangible cultural property", "Registered Cultural Property"),
-    (r".", None),
+    (r"special natural monument", "Special Natural Monument"),
+    (r"^historic site of japan|^national historic(al)? (site|landmark)", "Historic Site"),
+    (r"^place of scenic beauty", "Place of Scenic Beauty"),
+    (r"^natural monument", "Natural Monument"),
+    (r"ramsar", "Ramsar wetland"),
+    (r"war of resistance against japanese aggression", "National war memorial site"),
+    (r"shanghai (municipal|cultural relics)|cultural heritage site protected at the provincial", "Shanghai heritage site"),
+    (r"(excellent|outstanding) historical building", "Shanghai historic building"),
+    (r"tokyo metropolitan|historic sites of tokyo", "Tokyo heritage site"),
+    (r"prefectural historic site", "Prefectural Historic Site"),
+    (r"jsce civil engineering heritage", "Civil Engineering Heritage"),
+    (r"japan heritage", "Japan Heritage"),
+    (r"registered tangible cultural property|^cultural property of japan|tangible cultural property of japan",
+     "Registered Cultural Property"),
+    (r"registered (tangible folk cultural property|monument)|^monument of japan", "Registered Monument"),
+    (r"important landscape structure", "Important Landscape Structure"),
+    (r"municipal (historic site|natural monument)|municipal government designated", "Local heritage site"),
+    (r"maisons des illustres", "Maison des Illustres"),
 ]
 ORDINAL = {"1": "1st", "2": "2nd", "3": "3rd", "4": "4th", "5": "5th", "-1": "last"}
 DAYS = {"Mo": "Mon", "Tu": "Tue", "We": "Wed", "Th": "Thu", "Fr": "Fri", "Sa": "Sat", "Su": "Sun"}
@@ -106,10 +121,16 @@ def why(p, ctx, names):
             if len(line) < 70 and len(lead) > 1 and len(line) + len(lead[1]) < 220:
                 line += " " + lead[1]
             return text.clip(line, 220), ("Wikipedia", "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"))
-    if p.entity and p.entity["description"]:
-        d = p.entity["description"]
+    if p.entity and p.entity["description"] and not _generic(p.entity["description"]):
+        d = re.sub(r"\s+in\s+[^,]+(?:,\s*[^,]+)*,\s*(?:Japan|China)$", "", p.entity["description"])
         return d[0].upper() + d[1:], None
     return None, None
+
+
+def _generic(description):
+    """'Shinto shrine in Tokyo, Japan' repeats the category and the city the card already shows."""
+    head = re.split(r"\s+in\s+", description, maxsplit=1)[0]
+    return len(head.split()) <= 3 and not re.search(r"\d", head)
 
 
 def _site_name(url):
@@ -135,8 +156,8 @@ def _prose_line(p, ctx, names):
 def _drop_parens(s):
     prev = None
     while prev != s:
-        prev, s = s, re.sub(r"\s*\([^()]*\)", "", s)
-    return re.sub(r"\s+([,.;])", r"\1", s)
+        prev, s = s, re.sub(r"\s*\([^()]*\)(?=(\w)?)", lambda m: " " if m.group(1) else "", s)
+    return re.sub(r" {2,}", " ", re.sub(r"\s+([,.;])", r"\1", s))
 
 
 def _voyage_url(page):
@@ -149,10 +170,31 @@ def hours(p):
     listing = p.voyage and p.voyage.get("hours")
     if oh and not (listing and re.search(r"[\[\]\"]|\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b", oh)):
         return oh, False
+    listing = listing and _lead_clauses(listing, _schedule_like)
     if listing:
         h = re.sub(r"\b0(\d):", r"\1:", listing)
         return text.clip(re.sub(r"(?<=\d)\s*(?:-|to)\s*(?=\d)", "–", h), 80), True
     return oh, False
+
+
+DAY = r"(?:mon|tue|wed|thu|fri|sat|sun)\w*"
+SCHEDULE = re.compile(rf"\d{{1,2}}[:.]\d{{2}}|\d\s*[ap]\.?m\b|24 ?h(?:ou)?rs|all day|always open|\b{DAY}\b", re.I)
+ADVICE = re.compile(r"\b(you|your|listed)\b", re.I)
+
+
+def _lead_clauses(s, keep):
+    """The leading sentences of a listing field that pass `keep`: '¥550; peanuts cost extra, but you ...' -> '¥550'."""
+    out = []
+    for part in re.split(r"(?<=[.;])\s+", s.strip()):
+        if not keep(part):
+            break
+        out.append(part)
+    return " ".join(out).rstrip(";. ") or None
+
+
+def _schedule_like(s):
+    """'Daily 8:30–17:00' is a schedule; 'No times are listed, but if you arrive before 8:00 ...' is advice."""
+    return bool(SCHEDULE.search(s)) and not ADVICE.search(s)
 
 
 def humanize_hours(oh):
@@ -183,7 +225,9 @@ def fee(p):
     if price:
         if re.fullmatch(r"(?i)(free|none|no charge|free of charge|free admission)\.?", price):
             return "Free", True
-        return text.clip(price, 80), True
+        price = _lead_clauses(price, lambda c: not ADVICE.search(c))
+        if price:
+            return text.clip(price, 80), True
     if t.get("fee") == "yes":
         return "Admission charged", False
     return None, False
@@ -203,7 +247,7 @@ def heritage(p, ctx):
     for pattern, display in HERITAGE_RANK:
         for l in labels:
             if l and re.search(pattern, l):
-                return display or l[0].upper() + l[1:]
+                return display
 
 
 def since(p):
@@ -252,11 +296,11 @@ def describe(p, ctx, name):
         "whySrc": {"name": src[0], "url": src[1]} if src else None,
         "img": file if photo else None,
         "photo": photo,
-        "hours": hours_text,
+        "hours": facts.tidy_hours(hours_text),
         "hoursAsOf": listed if hours_listed else None,
-        "fee": fee_text,
+        "fee": facts.tidy_fee(fee_text),
         "feeAsOf": listed if fee_listed else None,
-        "web": website(p),
+        "web": ed["web"] or None if "web" in ed else website(p),
         "station": station,
         "heritage": heritage(p, ctx),
         "since": ed.get("since") or since(p),
