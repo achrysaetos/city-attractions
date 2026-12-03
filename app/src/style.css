@@ -225,6 +225,11 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .explore-empty, .more { padding: 8px 16px 16px; }
 .more .hint { margin: 8px 0 0; font-size: 0.8125rem; color: var(--ink-3); }
 
+.skeleton { pointer-events: none; }
+.skeleton .place-text { gap: 10px; }
+.skeleton .shimmer-line { display: block; height: 0.85em; }
+.skeleton .shimmer-line.short { width: 34%; height: 0.7em; }
+.skeleton .place-row:nth-child(n + 4) { opacity: 0.6; }
 .place-list { list-style: none; margin: 0; padding: 0 8px 8px; }
 .place-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 72px; padding: 8px; border: 0; background: none; border-radius: 14px; text-align: left; }
 .place-row:hover { background: var(--hover); }

@@ -58,6 +58,17 @@ export function Explore({ hidden }: { hidden: boolean }) {
           <h2 id="explore-title" class="explore-title">Finding places in {cityName}…</h2>
           <p class="explore-sub"><span class="shimmer-line" /></p>
         </div>
+        <ul class="place-list skeleton" aria-hidden="true">
+          {[62, 48, 70, 55, 44, 66].map((w, i) => (
+            <li key={i} class="place-row">
+              <span class="thumb is-loading" />
+              <span class="place-text">
+                <span class="shimmer-line" style={{ width: `${w}%` }} />
+                <span class="shimmer-line short" />
+              </span>
+            </li>
+          ))}
+        </ul>
       </section>
     );
   }
