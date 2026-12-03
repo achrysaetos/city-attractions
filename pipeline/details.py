@@ -2,7 +2,7 @@
 import hashlib, json, re, urllib.parse
 from pathlib import Path
 
-import commons, stations, text, wikipedia, wikivoyage
+import commons, facts, stations, text, wikipedia, wikivoyage
 from wikidata import class_labels
 
 ROOT = Path(__file__).parent
@@ -106,10 +106,16 @@ def why(p, ctx, names):
             if len(line) < 70 and len(lead) > 1 and len(line) + len(lead[1]) < 220:
                 line += " " + lead[1]
             return text.clip(line, 220), ("Wikipedia", "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"))
-    if p.entity and p.entity["description"]:
-        d = p.entity["description"]
+    if p.entity and p.entity["description"] and not _generic(p.entity["description"]):
+        d = re.sub(r"\s+in\s+[^,]+(?:,\s*[^,]+)*,\s*(?:Japan|China)$", "", p.entity["description"])
         return d[0].upper() + d[1:], None
     return None, None
+
+
+def _generic(description):
+    """'Shinto shrine in Tokyo, Japan' repeats the category and the city the card already shows."""
+    head = re.split(r"\s+in\s+", description, maxsplit=1)[0]
+    return len(head.split()) <= 3 and not re.search(r"\d", head)
 
 
 def _site_name(url):
@@ -135,8 +141,8 @@ def _prose_line(p, ctx, names):
 def _drop_parens(s):
     prev = None
     while prev != s:
-        prev, s = s, re.sub(r"\s*\([^()]*\)", "", s)
-    return re.sub(r"\s+([,.;])", r"\1", s)
+        prev, s = s, re.sub(r"\s*\([^()]*\)(?=(\w)?)", lambda m: " " if m.group(1) else "", s)
+    return re.sub(r" {2,}", " ", re.sub(r"\s+([,.;])", r"\1", s))
 
 
 def _voyage_url(page):
@@ -149,10 +155,31 @@ def hours(p):
     listing = p.voyage and p.voyage.get("hours")
     if oh and not (listing and re.search(r"[\[\]\"]|\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b", oh)):
         return oh, False
+    listing = listing and _lead_clauses(listing, _schedule_like)
     if listing:
         h = re.sub(r"\b0(\d):", r"\1:", listing)
         return text.clip(re.sub(r"(?<=\d)\s*(?:-|to)\s*(?=\d)", "–", h), 80), True
     return oh, False
+
+
+DAY = r"(?:mon|tue|wed|thu|fri|sat|sun)\w*"
+SCHEDULE = re.compile(rf"\d{{1,2}}[:.]\d{{2}}|\d\s*[ap]\.?m\b|24 ?h(?:ou)?rs|all day|always open|\b{DAY}\b", re.I)
+ADVICE = re.compile(r"\b(you|your|listed)\b", re.I)
+
+
+def _lead_clauses(s, keep):
+    """The leading sentences of a listing field that pass `keep`: '¥550; peanuts cost extra, but you ...' -> '¥550'."""
+    out = []
+    for part in re.split(r"(?<=[.;])\s+", s.strip()):
+        if not keep(part):
+            break
+        out.append(part)
+    return " ".join(out).rstrip(";. ") or None
+
+
+def _schedule_like(s):
+    """'Daily 8:30–17:00' is a schedule; 'No times are listed, but if you arrive before 8:00 ...' is advice."""
+    return bool(SCHEDULE.search(s)) and not ADVICE.search(s)
 
 
 def humanize_hours(oh):
@@ -183,7 +210,9 @@ def fee(p):
     if price:
         if re.fullmatch(r"(?i)(free|none|no charge|free of charge|free admission)\.?", price):
             return "Free", True
-        return text.clip(price, 80), True
+        price = _lead_clauses(price, lambda c: not ADVICE.search(c))
+        if price:
+            return text.clip(price, 80), True
     if t.get("fee") == "yes":
         return "Admission charged", False
     return None, False
@@ -252,9 +281,9 @@ def describe(p, ctx, name):
         "whySrc": {"name": src[0], "url": src[1]} if src else None,
         "img": file if photo else None,
         "photo": photo,
-        "hours": hours_text,
+        "hours": facts.tidy_hours(hours_text),
         "hoursAsOf": listed if hours_listed else None,
-        "fee": fee_text,
+        "fee": facts.tidy_fee(fee_text),
         "feeAsOf": listed if fee_listed else None,
         "web": website(p),
         "station": station,

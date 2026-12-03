@@ -344,7 +344,7 @@
   "skip": "Neighborhood name, not a single visitor site"
  },
  "Q1191042": {
-  "fee": "Permanent exhibition: adults ¥800, 65+ ¥400, university students ¥480, high school ¥300, junior high and younger free",
+  "fee": "Adults ¥800, 65+ ¥400, junior high and younger free",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
    "https://en.wikipedia.org/wiki/Edo-Tokyo_Museum",
@@ -1081,7 +1081,7 @@
   "why": "One of only two Edo-period daimyō mansion gates left in Tokyo, built in 1827 at the University of Tokyo's Hongo campus."
  },
  "Q4925165": {
-  "hours": "09:30–17:00 (tickets until 16:00); closed Wed (Thu if Wed is a holiday) and Dec 29–Jan 1",
+  "hours": "9:30–17:00, closed Wed and Dec 29–Jan 1",
   "sources": [
    "https://en.wikipedia.org/wiki/Tokyo_Sea_Life_Park",
    "https://en.wikivoyage.org/wiki/Tokyo/East",
