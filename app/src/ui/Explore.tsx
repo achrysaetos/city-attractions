@@ -4,7 +4,7 @@ import { CATEGORIES, TIERS, type Place } from "../domain.ts";
 import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
 import { formatTrip } from "../places.ts";
 import * as S from "../state.ts";
-import { GemMark, Icon } from "./icons.tsx";
+import { GemMark, Icon, TierMark } from "./icons.tsx";
 import { Thumb } from "./Photo.tsx";
 
 const PAGE = 40;
@@ -62,15 +62,22 @@ export function Explore({ hidden }: { hidden: boolean }) {
           <p class="explore-sub">{filtered ? "Nothing here matches your filters." : "Zoom out or move the map to find more."}</p>
         ) : (
           !filtered && (
-            <p class="explore-sub">
-              {mustSee > 0 && <span class="sum-must">{mustSee} must-see</span>}
-              {mustSee > 0 && gems > 0 && " · "}
-              {gems > 0 && (
-                <span class="sum-gem">
-                  <GemMark size={12} /> {gems} hidden {gems === 1 ? "gem" : "gems"}
+            <p class="explore-sub tier-key">
+              {mustSee > 0 && (
+                <span class="sum-must">
+                  <TierMark tier="icon" /> {mustSee} must-see
                 </span>
               )}
-              {mustSee + gems === 0 && (count < 8 ? "Zoom out to see more" : "Worth a look")}
+              {gems > 0 && (
+                <span class="sum-gem">
+                  <TierMark tier="gem" /> {gems} hidden {gems === 1 ? "gem" : "gems"}
+                </span>
+              )}
+              {count - mustSee - gems > 0 && (
+                <span class="sum-spot">
+                  <TierMark tier="spot" /> {(count - mustSee - gems).toLocaleString()} {mustSee + gems === 0 ? "worth a look" : "more"}
+                </span>
+              )}
             </p>
           )
         )}
