@@ -1,5 +1,8 @@
 import { expect, test, type Page } from "@playwright/test";
 
+// Requests a service worker makes bypass page.route, and the worker registers a second after the map settles.
+test.use({ serviceWorkers: "block" });
+
 const PIXEL = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=", "base64");
 
 async function countThumbs(page: Page): Promise<() => number> {

@@ -161,3 +161,34 @@ test("scrolling to the end of the list loads more places without a tap", async (
   await page.locator(".sheet-scroll").evaluate((e) => (e.scrollTop = e.scrollHeight));
   await expect.poll(() => rows.count()).toBeGreaterThan(first);
 });
+
+test.describe("a place card", () => {
+  test.use({ hasTouch: true, isMobile: true });
+
+  test("pulled down past peek, it closes", async ({ page }) => {
+    await page.goto("/#tokyo");
+    await mapIdle(page);
+    await page.keyboard.press("/");
+    await expect(page.getByRole("combobox", { name: "Search places" })).toBeFocused();
+    await page.keyboard.type("senso");
+    await expect(page.getByRole("option").first()).toBeVisible();
+    await page.keyboard.press("Enter");
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await expect(page.locator(".sheet")).toHaveClass(/is-half/);
+    await page.waitForTimeout(400);
+    const handle = (await page.locator(".sheet-handle").boundingBox())!;
+    const x = handle.x + handle.width / 2;
+    const cdp = await page.context().newCDPSession(page);
+    const touch = (type: "touchStart" | "touchMove" | "touchEnd", y?: number) =>
+      cdp.send("Input.dispatchTouchEvent", { type, touchPoints: y === undefined ? [] : [{ x, y, id: 1 }] });
+    const to = page.viewportSize()!.height - 4;
+    await touch("touchStart", handle.y + 10);
+    for (let i = 1; i <= 20; i++) {
+      await touch("touchMove", handle.y + 10 + ((to - handle.y - 10) * i) / 20);
+      await page.waitForTimeout(16);
+    }
+    await page.waitForTimeout(200);
+    await touch("touchEnd");
+    await expect(page.getByRole("dialog")).toHaveCount(0);
+  });
+});
