@@ -15,6 +15,15 @@ def claim_ids(entity, prop):
     return out
 
 
+def monolingual(entity, prop):
+    out = []
+    for c in entity.get("claims", {}).get(prop, []):
+        v = c["mainsnak"].get("datavalue", {}).get("value")
+        if isinstance(v, dict) and "text" in v:
+            out.append({"text": v["text"], "language": v["language"]})
+    return out
+
+
 def coord(entity):
     for c in entity.get("claims", {}).get("P625", []):
         v = c["mainsnak"].get("datavalue", {}).get("value")
@@ -29,7 +38,7 @@ def fetch_entities(qids, langs):
     for i in range(0, len(qids), 50):
         data = fetch_json(API, {
             "action": "wbgetentities", "ids": "|".join(qids[i:i + 50]), "format": "json",
-            "props": "labels|descriptions|claims|sitelinks", "languages": "|".join(langs),
+            "props": "labels|aliases|descriptions|claims|sitelinks", "languages": "|".join(langs),
         })
         for qid, e in data.get("entities", {}).items():
             if "missing" in e:
@@ -38,6 +47,7 @@ def fetch_entities(qids, langs):
             out[qid] = {
                 "qid": qid,
                 "labels": {l: v["value"] for l, v in e.get("labels", {}).items()},
+                "aliases": {l: [a["value"] for a in v] for l, v in e.get("aliases", {}).items()},
                 "description": e.get("descriptions", {}).get("en", {}).get("value"),
                 "instance_of": claim_ids(e, "P31"),
                 "heritage": claim_ids(e, "P1435"),
@@ -46,6 +56,8 @@ def fetch_entities(qids, langs):
                 "sitelinks": len(links),
                 "wiki": {l: links[f"{l}wiki"]["title"] for l in langs if f"{l}wiki" in links},
                 "dissolved": bool(claim_ids(e, "P576")),
+                "addresses": monolingual(e, "P6375"),
+                "kana": (claim_ids(e, "P1814") or [None])[0],
             }
     return out
 

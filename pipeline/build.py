@@ -2,6 +2,7 @@ import json, math, re, sys, unicodedata
 from pathlib import Path
 
 import categories
+import names
 from osm import fetch_osm
 from pageviews import views_for
 from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki
@@ -114,7 +115,7 @@ def gather(city):
     for q in box_ok:
         place_for(q).qid = q
 
-    entities = fetch_entities(list(by_qid), ["en", lang, "zh" if lang != "zh" else "ja"])
+    entities = fetch_entities(list(by_qid), ["en", "ja", "zh", "zh-hans", "zh-cn"])
     cls_labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
     for q, p in list(by_qid.items()):
         e = entities.get(q)
@@ -128,6 +129,8 @@ def gather(city):
             p.coords["wikidata"] = e["coord"]
         for l, v in e["labels"].items():
             p.names.setdefault(f"wd:{l}", v)
+        if e["kana"]:
+            p.names.setdefault("wd:kana", e["kana"])
 
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
     corpus = norm(" ".join(raw for _, raw in page_texts(city["wikivoyage_prefix"])))
@@ -201,16 +204,10 @@ def score(p):
     return round(0.5 * pop + 0.2 * notab + 0.2 * editorial + 0.07 * heritage + 0.03 * tourism, 4)
 
 
-def display_name(p, lang):
-    for k in ("voyage", "wd:en", "name:en", "name", f"wd:{lang}"):
-        if p.names.get(k):
-            return p.names[k]
-
-
-def local_name(p, lang, name):
-    for k in (f"name:{lang}", f"wd:{lang}", "name", "voyage_alt"):
+def english_name(p):
+    for k in ("voyage", "wd:en", "name:en", "name"):
         v = p.names.get(k)
-        if v and v != name:
+        if v and re.search(r"[A-Za-z]", v) and not re.search(r"[\u3040-\u30ff\u3400-\u9fff]", v):
             return v
 
 
@@ -231,7 +228,8 @@ def build(slug, city):
         cat = category(p)
         if not worth_visiting(p, cat):
             continue
-        name = display_name(p, lang)
+        n = names.resolve({**p.osm_tags, **p.names}, p.osm_tags, p.entity, lang, english_name(p))
+        name = n["name"]
         if not name:
             continue
         lat, lon = p.coord()
@@ -243,7 +241,8 @@ def build(slug, city):
         out.append({
             "id": p.qid or (p.osm_ids[0] if p.osm_ids else "wv:" + norm(name)),
             "name": name,
-            "local": local_name(p, lang, name),
+            "local": n["local"],
+            **{k: n[k] for k in ("roman", "kana", "addr", "alt") if n[k]},
             "lat": round(lat, 6), "lon": round(lon, 6),
             "cat": cat,
             "score": score(p),
