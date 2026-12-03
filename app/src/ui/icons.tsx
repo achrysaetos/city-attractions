@@ -29,6 +29,18 @@ export function Spark({ x, y, r }: { x: number; y: number; r: number }) {
   return <polygon points={pts} fill="#e0a100" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" />;
 }
 
+/** The map's tier language in miniature: a big ringed disc, a gold-ringed disc with a spark, a small dot. */
+export function TierMark({ tier }: { tier: Tier }) {
+  const r = tier === "icon" ? 6.5 : tier === "gem" ? 5 : 3.6;
+  return (
+    <svg class={`tier-mark tier-mark-${tier}`} width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+      <circle cx="8" cy="8" r={r + 1.5} class="tier-mark-ring" />
+      <circle cx="8" cy="8" r={r} class="tier-mark-fill" />
+      {tier === "gem" && <Spark x={13} y={3} r={3} />}
+    </svg>
+  );
+}
+
 export function GemMark({ size = 14 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 14 14" aria-hidden="true" class="gem-mark">
