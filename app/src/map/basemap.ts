@@ -54,6 +54,11 @@ export function tuneBasemap(map: MLMap, dark: boolean): void {
     if (!hit) continue;
     const [, role, prop] = hit;
     map.setPaintProperty(layer.id, prop, colours[role]);
+    // The dark style draws woods as a grey hatch at 40% from z13, which hides the colour; draw them flat as positron does.
+    if (role === "wood") {
+      map.setPaintProperty(layer.id, "fill-pattern", undefined);
+      map.setPaintProperty(layer.id, "fill-opacity", ["interpolate", ["linear"], ["zoom"], 8, 0, 12, 1]);
+    }
     if (role === "building" && layer.type === "fill") map.setPaintProperty(layer.id, "fill-outline-color", colours.casing);
   }
 }
