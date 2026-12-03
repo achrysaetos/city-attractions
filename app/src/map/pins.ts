@@ -63,8 +63,11 @@ const textPaint = { "text-color": LABEL_COLOR, "text-halo-color": "rgba(255,255,
 
 const restDisc: ExpressionSpecification = ["case", tierIs("gem"), TIERS.gem.disc, TIERS.spot.disc];
 
-/** Gem names from z12, spot names from z13. */
-const restText: ExpressionSpecification = ["step", ["zoom"], "", 12, ["case", tierIs("gem"), ["get", "name"], ""], 13, ["get", "name"]];
+/** Gem names from z12, spot names from z13; one zoom sooner when a filter has thinned the map. */
+export function restText(f: Filters): ExpressionSpecification {
+  const z = f.gemsOnly || f.cats !== "all" ? 11 : 12;
+  return ["step", ["zoom"], "", z, ["case", tierIs("gem"), ["get", "name"], ""], z + 1, ["get", "name"]];
+}
 
 export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSpecification[] {
   const base = (id: LayerId) => ({ id, type: "symbol" as const, source: SOURCE, filter: layerFilter(id, f, selectedId) });
@@ -75,7 +78,7 @@ export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSp
       "icon-padding": 3,
       "symbol-sort-key": SORT_KEY,
       ...textCommon(["case", tierIs("gem"), 12, 11.5], restDisc),
-      "text-field": restText,
+      "text-field": restText(f),
       "text-optional": true,
     },
     paint: textPaint,
@@ -83,12 +86,13 @@ export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSp
   const mustLabels: SymbolLayerSpecification = {
     ...base(LAYERS.mustLabels),
     // A separate layer collides with its own pin, so the name sits clear of the disc and its shadow padding.
-    layout: { ...textCommon(13, TIERS.icon.disc), "text-radial-offset": 1.75, "symbol-sort-key": ["get", "rank"] },
+    layout: { ...textCommon(13, TIERS.icon.disc), "text-radial-offset": ["interpolate", ["linear"], ["zoom"], 10, 1.35, 13.5, 1.75], "symbol-sort-key": ["get", "rank"] },
     paint: { ...textPaint, "text-halo-width": 2 },
   };
   const must: SymbolLayerSpecification = {
     ...base(LAYERS.must),
-    layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "symbol-sort-key": ["-", 0, ["get", "rank"]] },
+    // Smaller at city scale, where must-sees in one district (the Bund, Ueno) would otherwise stack into a blob.
+    layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "icon-size": ["interpolate", ["linear"], ["zoom"], 10, 0.72, 13.5, 1], "symbol-sort-key": ["-", 0, ["get", "rank"]] },
   };
   return [rest, mustLabels, must];
 }

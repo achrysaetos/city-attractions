@@ -14,7 +14,7 @@ import type { CityEntry, Place, PlaceId } from "../domain.ts";
 import { CATEGORIES } from "../domain.ts";
 import { GLYPHS } from "../glyphs.ts";
 import * as S from "../state.ts";
-import { drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
+import { drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
 
 export const BASEMAP_STYLE = "https://tiles.openfreemap.org/styles/positron";
 
@@ -180,6 +180,7 @@ export class MapController {
       const f = S.filters.value;
       const sel = S.route.value.placeId;
       for (const id of Object.values(LAYERS)) if (this.map.getLayer(id)) this.map.setFilter(id, layerFilter(id, f, sel));
+      if (this.map.getLayer(LAYERS.rest)) this.map.setLayoutProperty(LAYERS.rest, "text-field", restText(f));
     });
   }
 
