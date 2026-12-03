@@ -17,7 +17,7 @@ test("after one visit, the app opens offline with its places, pins and map", asy
 
   await context.setOffline(true);
   await page.reload();
-  await expect(page.getByRole("heading", { name: /places? in view/ })).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByRole("heading", { name: /^[\d,]+ .*in view/ })).toBeVisible({ timeout: 20_000 });
   await expect
     .poll(() => page.evaluate(() => window.__wander.map?.queryRenderedFeatures({ layers: ["place-pins-must"] }).length ?? 0), { message: "pins draw offline", timeout: 30_000 })
     .toBeGreaterThan(0);
@@ -52,5 +52,20 @@ test("after one visit, another city opens with its places offline", async ({ pag
     .toBe(true);
   await context.setOffline(true);
   await page.goto("/#/kyoto");
-  await expect(page.getByRole("heading", { name: /places? (in view|in Kyoto)/ })).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByRole("heading", { name: /^[\d,]+ .*(in view|in Kyoto)/ })).toBeVisible({ timeout: 20_000 });
+});
+
+test.describe("a stalled first download", () => {
+  test.use({ serviceWorkers: "block" });
+
+  test("offers to try again, and trying again loads the places", async ({ page }) => {
+    let hang = true;
+    await page.route("**/data/tokyo.pins.json", (route) => (hang ? new Promise(() => {}) : route.continue()));
+    await page.goto("/#/tokyo");
+    const again = page.getByRole("button", { name: "Try again" });
+    await expect(again, "a retry appears while the download hangs").toBeVisible({ timeout: 20_000 });
+    hang = false;
+    await again.click();
+    await expect(page.getByRole("heading", { name: /^[\d,]+ .*(in view|in Tokyo)/ })).toBeVisible({ timeout: 20_000 });
+  });
 });
