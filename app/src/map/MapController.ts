@@ -68,6 +68,8 @@ export class MapController {
     this.map.on("dragstart", () => S.geoEvent({ type: "userPanned" }));
     this.map.on("error", this.onError);
     this.map.on("data", this.onData);
+    // Phones get the credits as an (i) button above the sheet, as MapLibre does after the first drag, not a bar across the map.
+    this.map.once("idle", () => this.map.getContainer().querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show"));
 
     this.disposers.push(this.themeEffect(), this.cityEffect(), this.filterEffect(), this.cameraEffect(), this.geoEffect(), effect(() => {
       void S.mapPadding.value;
