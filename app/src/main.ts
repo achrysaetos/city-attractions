@@ -28,7 +28,7 @@ const map = new maplibregl.Map({
   style: BASEMAP,
   center: [139.75, 35.68],
   zoom: 11,
-  attributionControl: { compact: true, customAttribution: "Places from OpenStreetMap, Wikidata and Wikivoyage (CC BY-SA)" },
+  attributionControl: { compact: true, customAttribution: "Places from OpenStreetMap, Wikidata, Wikivoyage and Wikipedia (CC BY-SA)" },
 });
 
 const colorExpr = ["match", ["get", "cat"], ...Object.entries(CATEGORIES).flatMap(([k, v]) => [k, v.color]), "#333"];
@@ -283,34 +283,36 @@ function setListOpen(open: boolean) {
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const awayFromMe = (p: Place) => (state.me ? formatDistance(distanceKm(state.me, p)) : null);
 
-function renderPanel() {
+let panelHtml = "";
+
+function paintPanel(kind: "list" | "open" | "place", html: string) {
   const panel = $("panel");
-  panel.className = "panel";
+  panel.className = `panel ${kind}`;
+  if (html === panelHtml) return;
+  panelHtml = html;
+  panel.innerHTML = html;
+}
+
+function renderPanel() {
   if (state.failed) {
-    panel.innerHTML = `<div class="peek"><span>Couldn't load places.</span><button class="link" data-retry>Try again</button></div>`;
-    return;
+    return paintPanel("list", `<div class="peek"><span>Couldn't load places.</span><button class="link" data-retry>Try again</button></div>`);
   }
   if (state.loading || !state.city) {
-    panel.innerHTML = `<div class="peek"><span class="muted">Loading ${CITIES[state.loading ?? "tokyo"].name}…</span></div>`;
-    return;
+    return paintPanel("list", `<div class="peek"><span class="muted">Loading ${CITIES[state.loading ?? "tokyo"].name}…</span></div>`);
   }
-  if (state.selected) {
-    panel.classList.add("place");
-    panel.innerHTML = placeCard(state.selected, state.city);
-    return;
-  }
+  if (state.selected) return paintPanel("place", placeCard(state.selected, state.city));
   const bounds = map.getBounds();
   const inView = shownPlaces().filter((p) => bounds.contains([p.lon, p.lat]));
   const noun = state.filter.gemsOnly ? ["hidden gem", "hidden gems"] : ["place", "places"];
   const heading = inView.length ? `${inView.length} ${noun[inView.length === 1 ? 0 : 1]} in view` : `No ${noun[1]} in view`;
-  panel.classList.toggle("open", state.listOpen && inView.length > 0);
-  panel.innerHTML = `
-    <button class="peek" data-toggle aria-expanded="${state.listOpen}">
+  const open = state.listOpen && inView.length > 0;
+  paintPanel(open ? "open" : "list", `
+    <button class="peek" data-toggle aria-expanded="${open}">
       <span class="grab"></span>
       <strong>${heading}</strong>
-      <span class="muted">${inView.length ? (state.listOpen ? "Hide list" : "Show list") : "Zoom out or change filters"}</span>
+      <span class="muted">${inView.length ? (open ? "Hide list" : "Show list") : "Zoom out or change filters"}</span>
     </button>
-    ${state.listOpen && inView.length ? `<ol class="list">${inView.slice(0, LIST_LIMIT).map(row).join("")}</ol>` : ""}`;
+    ${open ? `<ol class="list">${inView.slice(0, LIST_LIMIT).map(row).join("")}</ol>` : ""}`);
 }
 
 function row(p: Place): string {
@@ -337,6 +339,11 @@ function placeCard(p: Place, city: City): string {
         <a class="credit" href="${esc(pic.page)}" target="_blank" rel="noopener">Photo · Wikimedia Commons</a></figure>`
     : "";
   const near = nearby(city.places.filter((x) => state.filter.cats.has(x.cat)), p);
+  const facts = [
+    p.book && `<dt>Booking</dt><dd><b>Reserve ahead</b></dd>`,
+    p.hours && `<dt>Hours</dt><dd>${esc(p.hours)}</dd>`,
+    p.price && `<dt>Entry</dt><dd>${esc(p.price)}</dd>`,
+  ].filter(Boolean);
   const links = [
     p.web && `<a href="${esc(p.web)}" target="_blank" rel="noopener">Official site</a>`,
     p.wiki && `<a href="${esc(p.wiki)}" target="_blank" rel="noopener">Wikipedia</a>`,
@@ -349,6 +356,7 @@ function placeCard(p: Place, city: City): string {
       <h2 tabindex="-1">${esc(p.name)}</h2>
       ${p.local ? `<button class="local" data-copy="${esc(p.local)}" title="Copy">${esc(p.local)}<span class="copied" hidden>Copied</span></button>` : ""}
       ${p.why ? `<p class="why">${esc(p.why)}</p>` : ""}
+      ${facts.length ? `<dl class="facts">${facts.join("")}</dl>` : ""}
       ${links.length ? `<p class="links">${links.join("")}</p>` : ""}
       <div class="actions">
         <a class="primary" href="${esc(CITIES[city.city].directions(p))}" target="_blank" rel="noopener">Directions</a>

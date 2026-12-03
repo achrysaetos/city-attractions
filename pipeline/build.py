@@ -1,10 +1,11 @@
-import json, math, re, sys, unicodedata
+import hashlib, json, math, re, sys, unicodedata
 from pathlib import Path
 
 import categories
 from osm import fetch_osm
 from pageviews import views_for
 from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki
+from wikipedia import intros
 from wikivoyage import fetch_listings, page_texts
 
 ROOT = Path(__file__).parent
@@ -31,11 +32,74 @@ def km(a, b):
     return 6371 * math.hypot(dlat, dlon)
 
 
-def first_sentence(text, limit=180):
-    text = (text or "").strip()
-    m = re.match(r"(.+?[.!?])(\s|$)", text)
-    s = m.group(1) if m else text
-    return s if len(s) <= limit else s[:limit - 1].rsplit(" ", 1)[0] + "…"
+ABBREVIATION = re.compile(r"(?:\b(?:Mt|St|Dr|Mr|Mrs|Ms|No|approx|ca|c|e\.g|i\.e|vs|Jr|Ave|Rd|Bros|Co|Ltd|Inc)|\b[A-Z])\.$")
+PHOTO = re.compile(r"\.(jpe?g|png|webp)$", re.I)
+
+
+def sentences(text):
+    out, start = [], 0
+    for m in re.finditer(r"[.!?](?=[\"'”’)]?\s+[\"“'(A-Z0-9\u3000-\u9fff])", text):
+        if ABBREVIATION.search(text[start:m.end()]):
+            continue
+        out.append(text[start:m.end()].strip())
+        start = m.end()
+    tail = text[start:].strip()
+    return out + [tail] if tail else out
+
+
+def summary(text, limit=240):
+    parts = sentences(re.sub(r"\s+", " ", text or "").strip())
+    parts = [x for x in parts if not x.endswith(":")] or parts
+    if not parts:
+        return None
+    s = parts[0]
+    for nxt in parts[1:]:
+        if len(s) + 1 + len(nxt) > limit:
+            break
+        s += " " + nxt
+    if len(s) > limit + 40:
+        s = s[:limit].rsplit(" ", 1)[0].rstrip(",;:—–- ") + "…"
+    return s if not s.endswith(":") else s[:-1] + "."
+
+
+def lead(extract):
+    text = re.sub(r"\s*\([^()]*(?:\([^()]*\)[^()]*)*\)", "", extract or "")
+    return summary(text.split("\n")[0])
+
+
+DAYS = {"Mo": "Mon", "Tu": "Tue", "We": "Wed", "Th": "Thu", "Fr": "Fri", "Sa": "Sat", "Su": "Sun", "PH": "holidays"}
+
+
+def osm_hours(value):
+    if not value or len(value) > 80:
+        return None
+    if value.strip() == "24/7":
+        return "Open 24 hours"
+    text = re.sub(r"\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b", lambda m: DAYS[m.group(1)], value)
+    text = re.sub(r"\boff\b|\bclosed\b", "closed", text)
+    text = re.sub(r"(?<=[a-z\d])-(?=[a-zA-Z\d])", "–", text)
+    return re.sub(r",(?=\S)", ", ", re.sub(r"\s*;\s*", "; ", text))
+
+
+def short(text, limit=90):
+    if not text or len(text) <= limit:
+        return text
+    head = re.split(r"(?<=[.;])\s", text)[0]
+    return head if len(head) <= limit else text[:limit].rsplit(" ", 1)[0].rstrip(",;: ") + "…"
+
+
+def website(p):
+    for url in (p.voyage and p.voyage.get("url"), p.osm_tags.get("website"), p.osm_tags.get("contact:website")):
+        if url and re.match(r"https?://[^\s|]+$", url.strip()):
+            return url.strip()
+
+
+def commons_path(file):
+    if not file or not PHOTO.search(file):
+        return None
+    name = file.replace(" ", "_")
+    md5 = hashlib.md5(name.encode()).hexdigest()
+    return f"{md5[0]}/{md5[:2]}/{name}"
 
 
 class Place:
@@ -136,20 +200,26 @@ def gather(city):
     return places, entities
 
 
+def full_names(p):
+    return {k for k in (norm(n) for n in p.names.values() if n) if len(k) >= 2}
+
+
+def same_place(p, q):
+    d = km(p.coord(), q.coord())
+    same_name = bool(full_names(p) & full_names(q))
+    if p.qid and q.qid and p.qid != q.qid:
+        return same_name and d < 0.5
+    return (same_name and d < 1.5) or (bool(p.keys() & q.keys()) and d < 0.8)
+
+
 def merge_duplicates(places):
-    places.sort(key=lambda p: (p.qid is None, -len(p.osm_ids)))
+    places.sort(key=lambda p: (p.qid is None, -(p.entity["sitelinks"] if p.entity else 0), -len(p.osm_ids)))
     grid, kept = {}, []
     for p in places:
         c = p.coord()
         cell = (round(c[0] * 100), round(c[1] * 100))
-        match = None
-        for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
-                for q in grid.get((cell[0] + dx, cell[1] + dy), []):
-                    if p.qid and q.qid and p.qid != q.qid:
-                        continue
-                    if p.keys() & q.keys() and km(c, q.coord()) < 0.8:
-                        match = q
+        near = [q for dx in range(-2, 3) for dy in range(-2, 3) for q in grid.get((cell[0] + dx, cell[1] + dy), [])]
+        match = min((q for q in near if same_place(p, q)), key=lambda q: km(c, q.coord()), default=None)
         if match:
             match.osm_ids += p.osm_ids
             match.osm_tags = {**p.osm_tags, **match.osm_tags}
@@ -222,6 +292,7 @@ def build(slug, city):
         if p.entity:
             pairs += [(l, t) for l, t in p.entity["wiki"].items() if l in ("en", lang)]
     views = views_for(pairs)
+    leads = intros([p.entity["wiki"]["en"] for p in places if p.entity and "en" in p.entity["wiki"]])
     for p in places:
         if p.entity:
             p.views = sum(views.get((l, t), 0) for l, t in p.entity["wiki"].items() if l in ("en", lang))
@@ -235,32 +306,39 @@ def build(slug, city):
         if not name:
             continue
         lat, lon = p.coord()
-        why = first_sentence(p.voyage["content"]) if p.voyage and p.voyage["content"] else None
+        wiki = p.entity["wiki"].get("en") if p.entity else None
+        why = summary(p.voyage["content"]) if p.voyage else None
+        if not why and wiki:
+            why = lead(leads.get(wiki))
         if not why and p.entity and p.entity["description"]:
             d = p.entity["description"]
             why = d[0].upper() + d[1:]
-        wiki = p.entity["wiki"].get("en") if p.entity else None
         out.append({
             "id": p.qid or (p.osm_ids[0] if p.osm_ids else "wv:" + norm(name)),
             "name": name,
             "local": local_name(p, lang, name),
             "lat": round(lat, 6), "lon": round(lon, 6),
             "cat": cat,
-            "score": score(p),
-            "views": p.views,
             "why": why,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
-            "img": p.entity["image"] if p.entity else None,
-            "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
+            "web": website(p),
+            "hours": (p.voyage and p.voyage.get("hours")) or osm_hours(p.osm_tags.get("opening_hours")),
+            "price": short(p.voyage and p.voyage.get("price")),
+            "book": p.osm_tags.get("reservation") == "required" or None,
+            "img": commons_path(p.entity["image"]) if p.entity else None,
+            "_score": score(p),
+            "_views": p.views,
             "_quality": bool(p.voyage and p.voyage["kind"] == "see") or p.mentioned or bool(p.entity and p.entity["heritage"]),
         })
 
-    out.sort(key=lambda x: -x["score"])
+    out.sort(key=lambda x: -x["_score"])
     for i, x in enumerate(out):
         x["rank"] = i + 1
-        quality = x.pop("_quality")
-        x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if quality and x["views"] < GEM_MAX_VIEWS else "spot"
+        quality, views = x.pop("_quality"), x.pop("_views")
+        del x["_score"]
+        x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if quality and views < GEM_MAX_VIEWS and x["why"] else "spot"
     OUT.mkdir(parents=True, exist_ok=True)
+    out = [{k: v for k, v in x.items() if v is not None} for x in out]
     doc = {"city": slug, "name": city["name"], "center": city["center"], "bbox": city["bbox"], "places": out}
     (OUT / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
     print(f"{slug}: {len(out)} places", file=sys.stderr)

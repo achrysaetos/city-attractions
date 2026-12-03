@@ -1,4 +1,4 @@
-import re, time
+import html, re, time
 from http_cache import fetch, fetch_json
 
 API = "https://en.wikivoyage.org/w/api.php"
@@ -50,12 +50,32 @@ def parse_fields(tpl):
     return kind, fields
 
 
+FILE_LINK = re.compile(r"\[\[(?:File|Image):[^\[\]]*(?:\[\[[^\[\]]*\]\][^\[\]]*)*\]\]", re.I)
+
+
 def clean(text):
+    text = FILE_LINK.sub("", text)
     text = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", text)
     text = re.sub(r"\[https?://\S+ ([^\]]*)\]", r"\1", text)
-    text = re.sub(r"\{\{[^{}]*\}\}", "", text)
+    text = re.sub(r"\[https?://\S+\]", "", text)
+    while re.search(r"\{\{[^{}]*\}\}", text):
+        text = re.sub(r"\{\{[^{}]*\}\}", "", text)
+    text = re.sub(r"<br\s*/?>", " ", text)
+    text = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<!--.*?-->", "", text, flags=re.S)
+    text = re.sub(r"</?\w+[^>]*>", "", text)
     text = re.sub(r"'{2,}", "", text)
+    text = html.unescape(text).replace("\xa0", " ")
+    text = re.sub(r"\s+([,.;:!?])", r"\1", text)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def trailing_prose(raw, end):
+    para = re.split(r"\n\s*\n|\n(?=[*#=:{])", raw[end:].lstrip(" \t\n"), maxsplit=1)[0]
+    return "" if para.startswith(("{{", "*", "#", "=", "|", "[[File", "[[Image")) else clean(para)
+
+
+def description(content, prose):
+    return prose if len(content) < 60 and len(prose) > len(content) else content
 
 
 def page_texts(prefix):
@@ -73,7 +93,7 @@ def fetch_listings(prefix):
         if not raw:
             continue
         for m in LISTING.finditer(raw):
-            tpl, _ = split_template(raw, m.start())
+            tpl, end = split_template(raw, m.start())
             kind, f = parse_fields(tpl)
             if kind not in ("see", "do") or not f.get("name"):
                 continue
@@ -88,7 +108,10 @@ def fetch_listings(prefix):
                 "lat": lat, "lon": lon,
                 "wikidata": f.get("wikidata") or None,
                 "wikipedia": f.get("wikipedia") or None,
-                "content": clean(f.get("content", "")),
+                "url": f.get("url") or None,
+                "hours": clean(f.get("hours", "")) or None,
+                "price": clean(f.get("price", "")) or None,
+                "content": description(clean(f.get("content", "")), trailing_prose(raw, end)),
                 "page": title,
             })
     return out

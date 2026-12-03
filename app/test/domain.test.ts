@@ -2,8 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { fold, formatDistance, photo, indexPlaces, nearby, parseRoute, search, type Place } from "../src/domain.ts";
 
-const place = (id: string, name: string, local: string | null, rank: number, lat = 35.7, lon = 139.79): Place => ({
-  id, name, local, rank, lat, lon, cat: "religious", tier: "spot", why: null, wiki: null, web: null, img: null,
+const place = (id: string, name: string, local: string, rank: number, lat = 35.7, lon = 139.79): Place => ({
+  id, name, local, rank, lat, lon, cat: "religious", tier: "spot",
 });
 
 const places = [

@@ -23,16 +23,19 @@ export type Tier = keyof typeof TIERS;
 export type Place = {
   id: string;
   name: string;
-  local: string | null;
+  local?: string;
   lat: number;
   lon: number;
   cat: Category;
   tier: Tier;
   rank: number;
-  why: string | null;
-  wiki: string | null;
-  web: string | null;
-  img: string | null;
+  why?: string;
+  wiki?: string;
+  web?: string;
+  img?: string;
+  hours?: string;
+  price?: string;
+  book?: true;
 };
 
 export type City = {
