@@ -205,6 +205,14 @@ a { color: inherit; }
 .nearby h3 { margin: 4px 0 4px; font-size: 0.8125rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
 .nearby .place-list { padding: 0; margin: 0 -8px; }
 
+/* Status */
+.toast-region { position: fixed; z-index: 60; left: var(--gutter-l); right: var(--gutter-r); top: calc(var(--safe-t) + 118px); display: flex; justify-content: center; pointer-events: none; }
+.wide .toast-region { left: calc(var(--panel-w) + 24px); top: auto; bottom: calc(var(--safe-b) + 24px); }
+.toast { pointer-events: auto; display: flex; align-items: center; gap: 12px; max-width: 460px; padding: 12px 8px 12px 16px; border-radius: 16px; background: #292524; color: #fafaf9; font-size: 0.9375rem; line-height: 1.35; box-shadow: var(--shadow-2); animation: toast-in 260ms var(--spring); }
+.toast:not(:has(.toast-action)) { padding-right: 16px; }
+.toast-action { flex: none; min-height: 44px; padding: 0 12px; border: 0; border-radius: 12px; background: rgba(255, 255, 255, 0.12); color: #fed7aa; font-weight: 700; }
+@keyframes toast-in { from { transform: translateY(-8px); opacity: 0; } }
+
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
