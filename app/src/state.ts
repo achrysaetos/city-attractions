@@ -265,8 +265,9 @@ function toastOutside(pos: LngLat): void {
   showToast(`You're ${formatDistance(distanceM(pos, centre))} from ${c.name}, so the map stays here.`);
 }
 
+/** Starts the city download again after it failed, or when it has stalled. */
 export function retryLoad(): void {
-  if (_load.value.status === "error") loadEpoch.value++;
+  if (_load.value.status !== "ready") loadEpoch.value++;
 }
 
 const loadEpoch = signal(0);
@@ -308,7 +309,7 @@ export function start(): void {
     });
   });
 
-  addEventListener("online", retryLoad);
+  addEventListener("online", () => _load.peek().status === "error" && retryLoad());
 
   // Location already allowed: show where you are from the start, as a native maps app does.
   navigator.permissions
