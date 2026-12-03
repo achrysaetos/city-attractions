@@ -88,7 +88,7 @@ export function layerSpecs(f: Filters, selectedId: string | null): SymbolLayerSp
   };
   const must: SymbolLayerSpecification = {
     ...base(LAYERS.must),
-    layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "symbol-sort-key": ["get", "rank"] },
+    layout: { "icon-image": ["get", "pin"], "icon-allow-overlap": true, "symbol-sort-key": ["-", 0, ["get", "rank"]] },
   };
   return [rest, mustLabels, must];
 }

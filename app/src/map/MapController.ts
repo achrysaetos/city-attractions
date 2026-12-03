@@ -135,7 +135,8 @@ export class MapController {
   }
 
   private publishViewport = (): void => {
-    const pad = S.mapPadding.peek();
+    // Measured as if the sheet were at peek, so raising the sheet never reshuffles the list under a reader's focus.
+    const pad = S.layout.peek().panel > 0 ? S.mapPadding.peek() : { ...S.mapPadding.peek(), bottom: S.detentPx("peek", S.layout.peek()) + 12 };
     const canvas = this.map.getCanvas();
     const w = canvas.clientWidth, h = canvas.clientHeight;
     if (!w || !h) return;

@@ -79,6 +79,7 @@ a { color: inherit; }
 .search { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; padding-left: 12px; border-left: 1px solid var(--line); }
 .search > .icon { color: var(--ink-3); flex: none; }
 .search input { flex: 1; min-width: 0; height: 52px; border: 0; background: none; font-size: 1rem; outline: none; padding: 0; }
+.search input:focus-visible { box-shadow: none; }
 .search input::placeholder { color: var(--ink-3); }
 .search input::-webkit-search-cancel-button { display: none; }
 .search-pill:has(input:focus) { box-shadow: var(--shadow-2), 0 0 0 2px rgba(37, 99, 235, 0.55); }
