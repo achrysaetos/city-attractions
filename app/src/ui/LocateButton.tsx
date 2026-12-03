@@ -13,7 +13,7 @@ const LOCATE_LABEL: Record<string, string> = {
 
 export function LocateButton() {
   const g = S.geo.value;
-  const key = g.kind === "on" ? (g.follow ? "follow" : "on") : g.kind === "error" ? g.reason : g.kind;
+  const key = g.kind === "on" ? (g.follow ? "follow" : "on") : g.kind === "error" ? g.reason : g.kind === "locating" && g.quiet ? "off" : g.kind;
   return (
     <button
       type="button"
@@ -21,7 +21,7 @@ export function LocateButton() {
       aria-label={LOCATE_LABEL[key]}
       title={LOCATE_LABEL[key]}
       aria-pressed={g.kind === "on" && g.follow}
-      aria-busy={g.kind === "locating"}
+      aria-busy={g.kind === "locating" && !g.quiet}
       onClick={() => S.geoEvent({ type: "press" })}
     >
       <Icon name={g.kind === "on" && g.follow ? "locate-on" : g.kind === "on" ? "locate-off" : "locate"} size={22} />

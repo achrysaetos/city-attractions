@@ -9,7 +9,7 @@
  *   tap (44 px)    -> openPlace | closePlace;  moveend -> setViewport;  drag -> geo userPanned
  */
 import { effect, signal } from "@preact/signals";
-import maplibregl, { type GeoJSONSource, type LngLatBoundsLike, type Map as MLMap, type MapMouseEvent, type Marker } from "maplibre-gl";
+import maplibregl, { type GeoJSONSource, type LngLatBoundsLike, type Map as MLMap, type MapMouseEvent, type Marker, type StyleSpecification } from "maplibre-gl";
 import type { CityEntry, Place, PlaceId } from "../domain.ts";
 import { CATEGORIES } from "../domain.ts";
 import { GLYPHS } from "../glyphs.ts";
@@ -17,7 +17,6 @@ import * as S from "../state.ts";
 import { dark } from "../theme.ts";
 import { basemapStyle, tuneBasemap } from "./basemap.ts";
 import { tick } from "../ui/haptics.ts";
-import type { Basemap } from "./firstStyle.ts";
 import { drawPin, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
 
 
@@ -37,13 +36,12 @@ export class MapController {
   /** Bumped on every style.load, so effects that need layers rerun once they exist. */
   private readonly styleEpoch = signal(0);
   private loadedSlug: string | null = null;
-  private readonly standIns = new Set<string>();
 
-  constructor(container: HTMLElement, basemap: Basemap) {
+  constructor(container: HTMLElement, style: StyleSpecification) {
     const c = S.city.value;
     this.map = new maplibregl.Map({
       container,
-      style: basemap.style,
+      style,
       center: [...c.center],
       zoom: CITY_ZOOM,
       maxBounds: cityBounds(c),
@@ -73,7 +71,6 @@ export class MapController {
     this.map.on("data", this.onData);
     this.map.once("idle", () => {
       S.mapIdle();
-      if (basemap.sprite) this.restoreSprite(basemap.sprite);
       // Phones get the credits as an (i) button above the sheet, as MapLibre does after the first drag, not a bar across the map.
       this.map.getContainer().querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
     });
@@ -111,16 +108,9 @@ export class MapController {
     }
   }
 
-  /** Basemap icons asked for before the sprite arrives get a transparent stand-in, removed when the
-   *  sprite lands so the tiles that use them redraw with the real image. */
   private onImageMissing = (e: { id: string }): void => {
-    if (this.map.hasImage(e.id)) return;
     const pin = parsePinImageId(e.id);
-    if (!pin) {
-      this.standIns.add(e.id);
-      this.map.addImage(e.id, { width: 1, height: 1, data: new Uint8Array(4) });
-      return;
-    }
+    if (!pin || this.map.hasImage(e.id)) return;
     const { image, pixelRatio } = drawPin(pin.glyph, pin.cat, pin.tier, Math.max(2, Math.ceil(devicePixelRatio)));
     this.map.addImage(e.id, image, { pixelRatio });
   };
@@ -153,13 +143,6 @@ export class MapController {
       if (!best || d < best.d - 0.5 || (Math.abs(d - best.d) <= 0.5 && props.rank < best.rank)) best = { id: props.id as PlaceId, d, rank: props.rank };
     }
     return best?.id ?? null;
-  }
-
-  private restoreSprite(sprite: string): void {
-    if (this.map.getStyle().sprite) return;
-    for (const id of this.standIns) this.map.removeImage(id);
-    this.standIns.clear();
-    this.map.setSprite(sprite);
   }
 
   private publishViewport = (): void => {
@@ -200,10 +183,19 @@ export class MapController {
       const d = S.data.value;
       const c = S.city.value;
       if (shownSlug !== c.slug) {
+        const switching = shownSlug !== null;
         shownSlug = c.slug;
         this.map.setMaxBounds(null);
-        if (!S.route.peek().placeId) this.map.jumpTo({ center: [...c.center], zoom: CITY_ZOOM });
-        this.map.setMaxBounds(cityBounds(c));
+        const bound = () => shownSlug === c.slug && this.map.setMaxBounds(cityBounds(c));
+        if (S.route.peek().placeId) bound();
+        else if (switching && !reducedMotion()) {
+          // Flying between cities shows where the new one is; the map stays unbounded until it lands.
+          this.map.flyTo({ center: [...c.center], zoom: CITY_ZOOM, duration: 1800, essential: true });
+          this.map.once("moveend", bound);
+        } else {
+          this.map.jumpTo({ center: [...c.center], zoom: CITY_ZOOM });
+          bound();
+        }
       }
       const source = this.map.getSource<GeoJSONSource>(SOURCE);
       if (!d || !source || this.loadedSlug === d.slug) return;

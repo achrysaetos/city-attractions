@@ -129,9 +129,11 @@
   "why": "Shops, restaurants, a cinema and an art museum clustered around the 54-storey Mori Tower."
  },
  "Q1075966": {
+  "best": "Early April, when hundreds of cherry trees bloom along the moats",
   "sources": [
    "https://en.wikipedia.org/wiki/Kitanomaru_Park",
-   "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
+   "https://www.japan-guide.com/e/e3050.html"
   ],
   "visit": "1 hour",
   "why": "Wooded park just north of the Imperial Palace, holding the Nippon Budōkan, the Science Museum and the National Museum of Modern Art."
@@ -147,8 +149,10 @@
   "why": "Four floors of hands-on displays on science and technology, from bicycles to construction and energy, in Kitanomaru Park."
  },
  "Q10856007": {
+  "best": "Afternoon, as many small shops open only late morning or after noon",
   "sources": [
-   "https://en.wikipedia.org/wiki/Nakano_Broadway"
+   "https://en.wikipedia.org/wiki/Nakano_Broadway",
+   "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
   ],
   "visit": "1–2 hours",
   "why": "Floors of small shops selling manga, anime goods, figures and collectibles, in a 1966 mall that became an otaku hub."
@@ -223,12 +227,13 @@
   "why": "Shops, restaurants, a hotel and open plazas, opened in 1994 on the site of Sapporo's former Ebisu beer factory."
  },
  "Q11271253": {
-  "fee": "¥300 adults, ¥100 students and over-65s",
+  "fee": "¥300 adults and university students; ¥100 ages 65+ and school pupils",
   "hours": "10:00–17:00, closed Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
    "https://en.wikipedia.org/wiki/Tobacco_and_Salt_Museum",
-   "https://www.tokyoartbeat.com/venues/-/0DAE123B"
+   "https://www.tokyoartbeat.com/venues/-/0DAE123B",
+   "https://www.tabashio.jp/info/index.html"
   ],
   "visit": "1 hour",
   "why": "Run by Japan Tobacco, it traces the history and culture of tobacco and salt, both once state monopolies in Japan."
@@ -313,8 +318,10 @@
  "Q11534647": {
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/East",
-   "https://en.wikipedia.org/wiki/Shibamata"
+   "https://en.wikipedia.org/wiki/Shibamata",
+   "https://www.japan-guide.com/e/e3047.html"
   ],
+  "tip": "The Yagiri ferry (¥300 one way) runs 10:00–16:00, but not on weekdays from December to mid-March.",
   "visit": "Half a day",
   "why": "Home of the Tora-san films, with Taishakuten temple at the end of an old shopping street and a hand-rowed ferry across the Edo River."
  },
@@ -324,8 +331,11 @@
  "Q11561670": {
   "sources": [
    "https://en.wikipedia.org/wiki/Shibuya_Hikarie",
-   "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
+   "https://en.wikivoyage.org/wiki/Tokyo/Shibuya",
+   "https://www.timeout.com/tokyo/things-to-do/where-to-get-the-best-views-of-shibuya-crossing",
+   "https://www.hikarie.jp/floorguide/index.html"
   ],
+  "tip": "The 11th-floor Sky Lobby, outside the Tokyu Theatre Orb, looks over Shibuya Crossing without a theatre ticket.",
   "visit": "1 hour",
   "why": "A 183 m tower on the east side of Shibuya Station with restaurants, galleries and a theatre stacked above the shops."
  },
@@ -413,11 +423,14 @@
   "skip": "Residential and university neighbourhood, not a single sight"
  },
  "Q117148543": {
+  "fee": "From ¥6,600 (junior ¥5,500, child ¥4,000); prices vary by date",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/North",
    "https://en.wikipedia.org/wiki/Warner_Bros._Studio_Tour_Tokyo_–_The_Making_of_Harry_Potter",
-   "https://www.wbstudiotour.jp/"
+   "https://www.wbstudiotour.jp/",
+   "https://www.wbstudiotour.jp/en/tickets/"
   ],
+  "tip": "Book a dated, timed slot online; the ticket office also sells on site, but popular times sell out.",
   "visit": "Half a day",
   "why": "Walk-through tour of the sets, costumes and props from the Harry Potter films, the first such studio tour in Asia."
  },
@@ -1030,8 +1043,10 @@
  },
  "Q2977163": {
   "sources": [
-   "https://en.wikipedia.org/wiki/Kappabashi-dori"
+   "https://en.wikipedia.org/wiki/Kappabashi-dori",
+   "https://www.japan-guide.com/e/e3020.html"
   ],
+  "tip": "Many shops close on Sundays and public holidays; most open at least 10:00–17:00.",
   "visit": "1–2 hours",
   "why": "A street of shops for the restaurant trade, selling knives, crockery and the plastic display food seen outside Japanese restaurants."
  },
@@ -1083,10 +1098,12 @@
   "why": "Built from 1718 as a memorial to Yūten, a chief priest of Zōjō-ji, this Edo-style Pure Land temple near Naka-Meguro is a Meguro City historic site."
  },
  "Q3090685": {
+  "hours": "9:30–17:00 (last entry 16:30); closed 2nd and 4th Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/East",
    "https://en.wikipedia.org/wiki/Fukagawa_Edo_Museum",
-   "https://www.kcf.or.jp/fukagawa/"
+   "https://www.kcf.or.jp/fukagawa/",
+   "https://www.kcf.or.jp/fukagawa/outline/"
   ],
   "visit": "1 hour",
   "why": "Walk through a life-size covered replica of a Fukagawa neighborhood of around 1840, where lights and sound pass from day to night in minutes."
@@ -1169,9 +1186,12 @@
   "why": "Nihonga, Japanese-style painting, is the whole focus here, from a collection that includes 105 works by Hayami Gyoshū, shown in 7 or 8 exhibitions a year."
  },
  "Q3329874": {
+  "fee": "¥1,000 (¥1,500 in special shows); students ¥500; junior high and under free",
+  "hours": "9:30–17:00 (last entry 16:30), closed Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-   "https://en.wikipedia.org/wiki/Japanese_Sword_Museum"
+   "https://en.wikipedia.org/wiki/Japanese_Sword_Museum",
+   "https://www.touken.or.jp/museum/information/admission.html"
   ],
   "visit": "1 hour",
   "why": "Japanese art swords and fittings, some centuries old, displayed by the society that preserves them, beside the Kyū Yasuda Garden."
@@ -1179,8 +1199,10 @@
  "Q3342690": {
   "sources": [
    "https://en.wikipedia.org/wiki/Nogi_Shrine_(Tokyo)",
-   "https://en.wikipedia.org/wiki/Nogi_Maresuke"
+   "https://en.wikipedia.org/wiki/Nogi_Maresuke",
+   "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1101nogi.html"
   ],
+  "tip": "The general's house in neighbouring Nogi Park opens inside only a few days a year, with free timed tickets on the day.",
   "visit": "20–30 min",
   "why": "Built within the former residence of General Nogi Maresuke and his wife, who took their own lives there in 1912 after the Meiji Emperor's death."
  },
@@ -1204,10 +1226,14 @@
   "skip": "Museum closed in 2021 and moved to Gunma Prefecture"
  },
  "Q3788646": {
+  "fee": "¥900; 65+ ¥800; high school and university ¥500; children ¥400",
+  "hours": "10:00–17:30 (last entry 16:30), closed Mon and between exhibitions",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
-   "https://en.wikipedia.org/wiki/Hasegawa_Machiko_Art_Museum"
+   "https://en.wikipedia.org/wiki/Hasegawa_Machiko_Art_Museum",
+   "https://www.hasegawamachiko.jp/"
   ],
+  "tip": "The same ticket covers the separate Machiko Hasegawa Memorial Hall.",
   "visit": "1 hour",
   "why": "Original drawings, clay dolls and paintings by Machiko Hasegawa, creator of the long-running Sazae-san comic strip."
  },
@@ -1237,18 +1263,25 @@
   "why": "Seasonal exhibitions and a collection that includes Primitivist painters such as Henri Rousseau."
  },
  "Q3915461": {
+  "fee": "¥210 (¥200 by IC card); children 4+ ¥100",
+  "hours": "10:00–16:30 (last entry 16:00), closed Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-   "https://en.wikipedia.org/wiki/Tobu_Museum"
+   "https://en.wikipedia.org/wiki/Tobu_Museum",
+   "https://www.tobu.co.jp/museum/guide/open/"
   ],
+  "tip": "The SL show on the No. 5 steam locomotive is held at 11:00, 13:40, 14:40 and 16:00.",
   "visit": "1 hour",
   "why": "Tobu Railway's trains and buses, with windows onto trains running through Higashi-Mukōjima Station directly above."
  },
  "Q3915464": {
+  "fee": "¥300; school-age children ¥100",
+  "hours": "9:30–16:30 (last entry 16:00), closed Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
    "https://en.wikipedia.org/wiki/Shitamachi_Museum",
-   "https://www.taitogeibun.net/shitamachi/"
+   "https://www.taitogeibun.net/shitamachi/",
+   "https://www.taitogeibun.net/shitamachi/kannai/riyou/"
   ],
   "visit": "30 min–1 hour",
   "why": "Re-created early 20th-century houses and shops of Tokyo's old shitamachi neighborhoods, on the shore of Shinobazu Pond."
@@ -1375,14 +1408,15 @@
   "why": "One of the island forts built against Commodore Perry's warships, now a grassy park where gun emplacements, a powder magazine and barracks foundations survive."
  },
  "Q496733": {
-  "fee": "Adults ¥800, students ¥500, children ¥200",
+  "fee": "Adults ¥800; 65+ and high school/university ¥500; children ¥200",
   "hours": "10:00–17:00 (18:00 on Tokyo Dome game days), closed Mon",
   "sources": [
    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
    "https://en.wikipedia.org/wiki/Japanese_Baseball_Hall_of_Fame",
-   "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html"
+   "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html",
+   "https://baseball-museum.or.jp/visit/"
   ],
-  "tip": "It is inside the Tokyo Dome complex.",
+  "tip": "The entrance is beside Gate 21 of Tokyo Dome.",
   "visit": "1 hour",
   "why": "Japanese baseball's hall of fame, with uniforms of every league team and Sadaharu Oh's 800th home-run bat."
  },
@@ -1490,14 +1524,16 @@
   "skip": "Music venue permanently closed in September 2020"
  },
  "Q555255": {
-  "fee": "¥1,500",
+  "fee": "¥1,800 main building and garden; ¥2,300 with the Japanese annex",
   "hours": "10:00–17:00, closed Wed",
   "sources": [
    "https://en.wikipedia.org/wiki/Akasaka_Palace",
    "https://www.geihinkan.go.jp/akasaka/",
-   "https://www.gotokyo.org/jp/spot/1695/index.html"
+   "https://www.gotokyo.org/jp/spot/1695/index.html",
+   "https://www.geihinkan.go.jp/en/akasaka/visit/",
+   "https://www.geihinkan.go.jp/akasaka/visit/visit_fees/"
   ],
-  "tip": "No booking needed for the main building and garden: go straight to the West Gate.",
+  "tip": "No booking needed for the main building and garden; the Japanese-style annex needs an advance reservation.",
   "visit": "1–2 hours",
   "why": "Japan's state guest house, a National Treasure built in 1909 as the Crown Prince's palace, with its state rooms open to visitors most days."
  },
@@ -1522,9 +1558,13 @@
   "why": "The Tokyo Dome ballpark, an 80 m roller coaster, a hubless Ferris wheel, the LaQua spa and Korakuen Hall's wrestling and martial-arts bouts share one central block."
  },
  "Q564646": {
+  "fee": "Free entry; rides ¥600–1,800 each, one-day pass from ¥4,900",
   "sources": [
-   "https://en.wikipedia.org/wiki/Tokyo_Dome_City_Attractions"
+   "https://en.wikipedia.org/wiki/Tokyo_Dome_City_Attractions",
+   "https://www.tokyo-dome.co.jp/at-raku/schedule-price",
+   "https://www.tokyo-dome.co.jp/at-raku/stop"
   ],
+  "tip": "Rides take turns closing for maintenance; the official site lists each day's suspended rides in advance.",
   "visit": "2–4 hours",
   "why": "Rides packed in beside Tokyo Dome in central Tokyo, in the amusement park that was called Korakuen until 2003."
  },

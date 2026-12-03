@@ -161,3 +161,56 @@ test("scrolling to the end of the list loads more places without a tap", async (
   await page.locator(".sheet-scroll").evaluate((e) => (e.scrollTop = e.scrollHeight));
   await expect.poll(() => rows.count()).toBeGreaterThan(first);
 });
+
+test.describe("a place card", () => {
+  test.use({ hasTouch: true, isMobile: true });
+
+  test("pulled down past peek, it closes", async ({ page }) => {
+    await page.goto("/#tokyo");
+    await mapIdle(page);
+    await page.keyboard.press("/");
+    await expect(page.getByRole("combobox", { name: "Search places" })).toBeFocused();
+    await page.keyboard.type("senso");
+    await expect(page.getByRole("option").first()).toBeVisible();
+    await page.keyboard.press("Enter");
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await expect(page.locator(".sheet")).toHaveClass(/is-half/);
+    await page.waitForTimeout(400);
+    const handle = (await page.locator(".sheet-handle").boundingBox())!;
+    const x = handle.x + handle.width / 2;
+    const cdp = await page.context().newCDPSession(page);
+    const touch = (type: "touchStart" | "touchMove" | "touchEnd", y?: number) =>
+      cdp.send("Input.dispatchTouchEvent", { type, touchPoints: y === undefined ? [] : [{ x, y, id: 1 }] });
+    const to = page.viewportSize()!.height - 4;
+    await touch("touchStart", handle.y + 10);
+    for (let i = 1; i <= 20; i++) {
+      await touch("touchMove", handle.y + 10 + ((to - handle.y - 10) * i) / 20);
+      await page.waitForTimeout(16);
+    }
+    await page.waitForTimeout(200);
+    await touch("touchEnd");
+    await expect(page.getByRole("dialog")).toHaveCount(0);
+  });
+});
+
+test("a place's photo opens full screen, and Escape closes only the photo", async ({ page, context }) => {
+  test.setTimeout(60_000);
+  // Commons rate-limits test runs; any image will do. The context route also covers the service
+  // worker, which fetches photos itself once it controls the page.
+  const png = readFileSync("public/icons/icon-512.png");
+  await context.route("https://upload.wikimedia.org/**", (r) => r.fulfill({ body: png, contentType: "image/png", headers: { "access-control-allow-origin": "*" } }));
+  await page.goto("/#tokyo");
+  await page.waitForFunction(() => window.__wander?.map?.loaded());
+  await page.getByRole("combobox", { name: "Search places" }).fill("senso");
+  await expect(page.getByRole("option").first()).toBeVisible();
+  await page.keyboard.press("Enter");
+  const open = page.getByRole("button", { name: /View the photo of .* full screen/ });
+  await open.click();
+  const viewer = page.getByRole("dialog", { name: /Photo of/ });
+  await expect(viewer).toBeVisible();
+  await expect(viewer.locator("img")).toHaveJSProperty("complete", true);
+  await page.keyboard.press("Escape");
+  await expect(viewer).toHaveCount(0);
+  await expect(page.locator(".place-detail")).toBeVisible();
+  await expect(open).toBeFocused();
+});

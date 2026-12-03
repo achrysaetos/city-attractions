@@ -26,6 +26,9 @@ export function App() {
       if (e.key === "Escape" && !e.defaultPrevented && S.route.peek().placeId) {
         e.preventDefault();
         S.closePlace();
+      } else if (e.key === "/" && !e.metaKey && !e.ctrlKey && !(e.target as Element).closest("input, textarea, [contenteditable]")) {
+        e.preventDefault();
+        document.querySelector<HTMLInputElement>(".search input")?.focus();
       }
     };
     addEventListener("keydown", onKey);
