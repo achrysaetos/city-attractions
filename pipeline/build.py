@@ -140,19 +140,40 @@ def gather(city):
     return places, entities
 
 
+def full_names(p):
+    return {k for k in (norm(n) for n in p.names.values() if n) if len(k) >= 2}
+
+
+def similar_keys(a, b):
+    """Some name of one is most of some name of the other ("sensoji" ~ "sensojitemple"; not "歌舞伎町" ~ a hotel named after it)."""
+    for x in a:
+        for y in b:
+            short, long_ = sorted((x, y), key=len)
+            if short == long_ or (short in long_ and len(short) / len(long_) >= 0.5):
+                return True
+    return False
+
+
+def same_place(p, q):
+    d = km(p.coord(), q.coord())
+    same_name = bool(full_names(p) & full_names(q))
+    if p.qid and q.qid and p.qid != q.qid:
+        return same_name and d < 0.5
+    return (same_name and d < 1.5) or (d < 0.8 and similar_keys(p.keys(), q.keys()))
+
+
 def merge_duplicates(places):
-    places.sort(key=lambda p: (p.qid is None, -len(p.osm_ids), p.qid or "", sorted(p.osm_ids), p.names.get("voyage") or ""))
+    places.sort(key=lambda p: (p.qid is None, -(p.entity["sitelinks"] if p.entity else 0), -len(p.osm_ids),
+                               p.qid or "", sorted(p.osm_ids), p.names.get("voyage") or ""))
     grid, kept = {}, []
     for p in places:
         c = p.coord()
         cell = (round(c[0] * 100), round(c[1] * 100))
         match = None
-        for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
+        for dx in (-2, -1, 0, 1, 2):
+            for dy in (-2, -1, 0, 1, 2):
                 for q in grid.get((cell[0] + dx, cell[1] + dy), []):
-                    if p.qid and q.qid and p.qid != q.qid:
-                        continue
-                    if p.keys() & q.keys() and km(c, q.coord()) < 0.8:
+                    if not match and same_place(p, q):
                         match = q
         if match:
             match.osm_ids += p.osm_ids
