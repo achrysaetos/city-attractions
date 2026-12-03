@@ -4,6 +4,7 @@
  */
 import { computed, effect, signal, type ReadonlySignal } from "@preact/signals";
 import type { CitySlug, PlaceId } from "./domain.ts";
+import { parseSharedList } from "./route.ts";
 import { cities, city, closePlace, detent, route, setDetent } from "./state.ts";
 
 const key = (slug: CitySlug) => `wander.saved.${slug}`;
@@ -52,15 +53,29 @@ export function saveAll(ids: readonly PlaceId[]): number {
   return fresh.length;
 }
 
-export type ListView = "explore" | "saved" | "plan";
-const _view = signal<ListView>("explore");
+export type ListView = "explore" | "saved" | "plan" | "shared";
+export type SharedList = { readonly city: CitySlug; readonly ids: readonly PlaceId[] };
+
+/** A list from someone's share link, read once at launch. start() then rewrites the address to the city. */
+const opened = parseSharedList(location.hash, cities);
+const _shared = signal<SharedList | null>(opened);
+export const sharedList: ReadonlySignal<SharedList | null> = _shared;
+export function dismissShared(): void {
+  _shared.value = null;
+  if (_view.peek() === "shared") _view.value = "explore";
+}
+
+const _view = signal<ListView>(opened ? "shared" : "explore");
+if (opened) setDetent("half");
 /** Which list the sheet shows under a closed place. */
 export const listView: ReadonlySignal<ListView> = _view;
 export function showList(v: ListView): void {
   _view.value = v;
 }
+let shownCity = city.peek().slug;
 effect(() => {
-  void city.value.slug;
+  if (city.value.slug === shownCity) return;
+  shownCity = city.value.slug;
   _view.value = "explore";
 });
 

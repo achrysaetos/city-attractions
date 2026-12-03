@@ -1,7 +1,8 @@
 import { useMemo } from "preact/hooks";
 import type { Place } from "../domain.ts";
 import { distanceM } from "../places.ts";
-import { openSaved, savedIds, setSaved, showList } from "../saved.ts";
+import { dismissShared, openSaved, saveAll, savedIds, setSaved, sharedList, showList } from "../saved.ts";
+import { formatSharedList } from "../route.ts";
 import * as S from "../state.ts";
 import { PlaceButton } from "./Explore.tsx";
 import { Icon } from "./icons.tsx";
@@ -26,10 +27,15 @@ export function Saved({ hidden }: { hidden: boolean }) {
           <p class="explore-sub">{places.length === 0 ? "Nothing saved yet" : `${places.length} ${places.length === 1 ? "place" : "places"} · kept on this device`}</p>
         </div>
       </div>
-      {places.length >= 2 && (
+      {places.length > 0 && (
         <div class="saved-actions">
-          <button type="button" class="button primary" onClick={openWalk}>
-            <Icon name="walk" size={18} /> Plan a walk
+          {places.length >= 2 && (
+            <button type="button" class="button primary" onClick={openWalk}>
+              <Icon name="walk" size={18} /> Plan a walk
+            </button>
+          )}
+          <button type="button" class="button" onClick={() => shareList(places)}>
+            <Icon name="share" size={18} /> Share list
           </button>
         </div>
       )}
@@ -85,4 +91,73 @@ function setSavedWithToast(place: Place, on: boolean, cityName: string): void {
   setSaved(place.id, on);
   if (on) S.showToast(`Saved to your ${cityName} list`, { label: "View", run: openSaved });
   else S.showToast(`Removed ${place.name}`, { label: "Undo", run: () => setSaved(place.id, true) });
+}
+
+/** A link that opens this list on another phone, where it can be saved in one tap. */
+async function shareList(places: readonly Place[]): Promise<void> {
+  const c = S.city.peek();
+  const url = `${location.origin}${location.pathname}${formatSharedList(c.slug, places.map((p) => p.id))}`;
+  const title = `${places.length} ${places.length === 1 ? "place" : "places"} in ${c.name}`;
+  try {
+    if (navigator.share) {
+      await navigator.share({ title, text: `${title}: ${places.slice(0, 3).map((p) => p.name).join(", ")}${places.length > 3 ? "…" : ""}`, url });
+      return;
+    }
+  } catch (e) {
+    if ((e as DOMException).name === "AbortError") return;
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    S.showToast("Link to your list copied");
+  } catch {
+    S.showToast(url);
+  }
+}
+
+/** A list someone shared, opened from their link. Saving merges it into this phone's list. */
+export function Shared({ hidden }: { hidden: boolean }) {
+  const shared = sharedList.value;
+  const data = S.data.value;
+  const city = S.city.value;
+  const places = shared && data && shared.city === city.slug ? shared.ids.map((id) => data.byId.get(id)).filter((p): p is Place => !!p) : [];
+  if (!shared || shared.city !== city.slug) return null;
+  const saved = new Set(savedIds.value);
+  const fresh = places.filter((p) => !saved.has(p.id)).length;
+  return (
+    <section class="explore saved" aria-labelledby="shared-title" hidden={hidden}>
+      <div class="sheet-head saved-head" data-sheet-head>
+        <button type="button" class="icon-button back" aria-label="Close shared list" onClick={dismissShared}>
+          <Icon name="back" size={20} />
+        </button>
+        <div class="saved-titles">
+          <h2 id="shared-title" class="explore-title">A list for {city.name}</h2>
+          <p class="explore-sub">{data ? `${places.length} ${places.length === 1 ? "place" : "places"} shared with you` : "Loading…"}</p>
+        </div>
+      </div>
+      {places.length > 0 && (
+        <div class="saved-actions">
+          <button
+            type="button"
+            class="button primary"
+            disabled={fresh === 0}
+            onClick={() => {
+              const n = saveAll(places.map((p) => p.id));
+              dismissShared();
+              openSaved();
+              S.showToast(`Saved ${n} ${n === 1 ? "place" : "places"} to your ${city.name} list`);
+            }}
+          >
+            <Icon name="bookmark-on" size={18} /> {fresh === 0 ? "All saved" : fresh === places.length ? "Save all" : `Save ${fresh} new`}
+          </button>
+        </div>
+      )}
+      <ul class="place-list" aria-label={`Shared places in ${city.name}`}>
+        {places.map((p) => (
+          <li key={p.id}>
+            <PlaceButton place={p} m={S.here.value ? distanceM(S.here.value, p) : null} via="list" />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
 }

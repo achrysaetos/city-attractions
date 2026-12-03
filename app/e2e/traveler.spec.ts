@@ -72,3 +72,23 @@ test("Plan a walk orders the saved places, times each stop, and draws the route"
   await page.getByRole("button", { name: "Back to saved places" }).click();
   await expect(page.getByRole("heading", { name: "Saved in Tokyo" })).toBeVisible();
 });
+
+test("a shared list link opens the list, and Save all adds it to this phone's list", async ({ page, context }) => {
+  const pick = ["Sensō-ji Temple", "Tokyo Skytree"].map((n) => places.find((p) => p.name === n)!);
+  await page.goto(`/#/tokyo/list/${pick.map((p) => p.id).join(",")}`);
+  await expect(page.getByRole("heading", { name: "A list for Tokyo" })).toBeVisible();
+  await expect(page).toHaveURL(/#\/tokyo$/);
+  const list = page.getByRole("list", { name: "Shared places in Tokyo" });
+  await expect(list.getByRole("button")).toHaveCount(2);
+  await page.getByRole("button", { name: "Save all" }).click();
+  await expect(page.getByRole("heading", { name: "Saved in Tokyo" })).toBeVisible();
+  await expect(page.getByRole("list", { name: /Saved places in Tokyo/ }).getByRole("button")).toHaveCount(2);
+
+  // Sharing it back produces the same link.
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.evaluate(() => Object.defineProperty(navigator, "share", { value: undefined }));
+  await page.getByRole("button", { name: "Share list" }).click();
+  await expect(page.locator(".toast")).toContainText("Link to your list copied");
+  const url = await page.evaluate(() => navigator.clipboard.readText());
+  expect(url).toMatch(new RegExp(`#/tokyo/list/(${pick[0]!.id},${pick[1]!.id}|${pick[1]!.id},${pick[0]!.id})$`));
+});

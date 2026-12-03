@@ -4,7 +4,7 @@
  */
 import { effect } from "@preact/signals";
 import type { ExpressionSpecification, FilterSpecification, Map as MLMap } from "maplibre-gl";
-import { listView, savedIds } from "../saved.ts";
+import { listView, savedIds, sharedList } from "../saved.ts";
 import * as S from "../state.ts";
 import { SOURCE } from "./pins.ts";
 
@@ -50,11 +50,13 @@ export function installSavedLayer(map: MLMap): () => void {
     if (!map.getLayer(PINS)) add();
     for (const id of [PINS, BADGES]) if (map.getLayer(id)) map.setFilter(id, f);
   });
-  // Opening the saved list frames every saved place, so the list and the map show the same set.
+  // Opening the saved or a shared list frames its places, so the list and the map show the same set.
   const frame = effect(() => {
-    if (listView.value !== "saved") return;
+    const view = listView.value;
+    if (view !== "saved" && view !== "shared") return;
     const d = S.data.value;
-    const pts = savedIds.peek().flatMap((id) => {
+    const ids = view === "saved" ? savedIds.peek() : (sharedList.peek()?.ids ?? []);
+    const pts = ids.flatMap((id) => {
       const p = d?.byId.get(id);
       return p ? [[p.lon, p.lat] as [number, number]] : [];
     });
