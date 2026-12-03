@@ -20,7 +20,7 @@ All sources are open and free to redistribute.
 | OpenStreetMap (Overpass) | Precise coordinates, and long-tail places such as small museums, viewpoints and historic sites |
 | Wikidata | Identity, multilingual names, notability (sitelink count), heritage designations, images |
 | Wikipedia pageviews | Popularity over the last 12 months, in English and the local language |
-| Wikivoyage "See" and "Do" listings | Editorial curation, and the one-line description shown on each place |
+| Wikivoyage | Editorial curation. "See" and "Do" listings, plus places named in the guide's prose, and the one-line description shown on each place |
 
 ### Curation
 
@@ -28,8 +28,8 @@ All sources are open and free to redistribute.
 2. Merge duplicates that share a name within 400 m.
 3. Classify each place into a category from its OSM tags or its Wikidata classes (`pipeline/categories.py`). Stations, schools, offices and similar places are rejected.
 4. Keep a place if Wikivoyage lists it, or if it has a heritage designation, enough sitelinks, enough pageviews, or an OSM tourism tag.
-5. Score each place on popularity, notability, editorial mentions and heritage, then rank it.
-6. Assign a tier. The 30 most viewed places are **Must-see**. A place with strong quality signals and below-median popularity is a **Hidden gem**. Everything else is **Worth a look**.
+5. Score each place on popularity, notability, editorial mentions and heritage, then rank it. A Wikivoyage listing and a prose mention both count as editorial evidence, because the guide covers some major sights only in prose.
+6. Assign a tier. The 30 most viewed places are **Must-see**. A place that Wikivoyage covers or that holds a heritage designation, with under 10,000 yearly page views, is a **Hidden gem**. Everything else is **Worth a look**.
 
 The map shows more places as you zoom in, in rank order. Must-see places are always visible.
 
