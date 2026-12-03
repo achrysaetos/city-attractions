@@ -359,6 +359,9 @@ def osm_only_worth(p):
     return bool(readable) and not ({"theme_park", "campus"} & p.within) and ("park" not in p.within or museum)
 
 
+SCHOOL_NAME = re.compile(r"universit|college|\bschool\b", re.I)
+
+
 def worth_visiting(p, cat):
     labels = p.entity["class_labels"] if p.entity else []
     curated = bool(p.voyage and p.voyage["kind"] == "see")
@@ -370,13 +373,16 @@ def worth_visiting(p, cat):
             or (rule == "area" and not (p.voyage or (p.district and p.views >= AREA_MIN_VIEWS / 2.5)
                                         or (p.mentioned and p.views >= AREA_MIN_VIEWS))):
         return False
-    # A station, school or office is no sight, unless it is a designated landmark the guide talks about (Tokyo Station).
+    # A station, school or office is no sight, unless it is a designated landmark the guide talks about (Tokyo Station)
+    # or the guide lists it as a thing to see or do (the Bund Sightseeing Tunnel is a tunnel).
     landmark = bool(p.entity and p.entity["heritage"]) and (p.mentioned or bool(p.voyage))
-    if categories.rejected(labels, curated) and not p.osm_tags.get("tourism") and not landmark:
+    if categories.rejected(labels, curated, bool(p.voyage)) and not p.osm_tags.get("tourism") and not landmark:
         return False
     if any(TRANSIT_STATION.search(l) for l in labels) and not (landmark or curated):
         return False  # an ordinary stop is how you get there, not where you go; Kyoto Station is a listed sight
     names = [p.names.get(k) for k in ("voyage", "wd:en", "name:en", "name")]
+    if not labels and p.voyage and SCHOOL_NAME.search(p.voyage["name"]):
+        return False  # the guide's "Learn" section lists universities; with no Wikidata class only the name says so
     if categories.named_like_event(names) or (not p.qid and not p.voyage and categories.named_like_view(names)):
         return False
     if p.voyage and p.voyage["kind"] == "see":
@@ -515,6 +521,7 @@ def words(text):
 
 def display_name(p, lang):
     guide, label = p.names.get("voyage"), p.names.get("wd:en")
+    guide = guide and re.sub(r'["“”]', "", guide)  # the guide's ironic Bund "Sightseeing" Tunnel
     wiki = wiki_title(p) or label
     if wiki and is_area(p):
         return wiki  # the neighbourhood, not the guide's crossing or garden inside it
@@ -522,7 +529,7 @@ def display_name(p, lang):
         return label  # "The Bund" over the guide's section title "The Bund and the International Settlement"
     plain = label and strip_disambiguation(label)
     extra = norm(plain).replace(norm(guide), "", 1) if guide and plain and norm(guide) in norm(plain) else ""
-    if len(extra) > 4 and extra not in GENERIC:
+    if len(extra) > 4 and re.sub(r"^(of|the|in)", "", extra) not in GENERIC:  # "French concession of Shanghai"
         return plain  # the garden inside Meiji Shrine, not a second "Meiji Shrine"; but not "Tokyo Opera City Tower"
     if guide or wiki:
         return guide or wiki

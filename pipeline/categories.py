@@ -140,7 +140,15 @@ def policy(labels, curated=False):
     return None
 
 
-def rejected(labels, curated=False):
+# Infrastructure that is itself the ride when a guide lists it (the Bund Sightseeing Tunnel, the Maglev).
+RIDE = re.compile(r"tunnel|cable|railway|\bline\b|ship|vessel|ferry")
+
+
+def rejected(labels, curated=False, listed=False):
+    """listed: a guide lists it to see or do. Then an island, road or town class no longer rules it out, nor does a
+    ridden tunnel or railway; a school, station, office or zone still does."""
     labels = [l.lower() for l in labels if l]
+    if listed:
+        return bool(labels) and all(HARD_REJECT.search(l) and not RIDE.search(l) for l in labels)
     pattern = HARD_REJECT if curated else REJECT
     return bool(labels) and all(pattern.search(l) for l in labels)

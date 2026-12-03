@@ -101,6 +101,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10867792": {
+"verdict": "yes",
+"reason": "kitsch light-show tram under the Huangpu; listed by six publishers",
+"by": "judge"
+},
 "Q10867798": {
 "verdict": "yes",
 "by": "fact-check"
@@ -109,6 +114,11 @@
 "verdict": "meh",
 "reason": "Greater Shanghai Plan-era library building in Jiangwan",
 "by": "agent"
+},
+"Q10867891": {
+"verdict": "no",
+"reason": "working secondary school; no visitor access",
+"by": "judge"
 },
 "Q10867930": {
 "verdict": "yes",
@@ -511,6 +521,11 @@
 "reason": "modern library",
 "by": "agent"
 },
+"Q11151766": {
+"verdict": "meh",
+"reason": "residential shikumen lane off West Nanjing Road",
+"by": "judge"
+},
 "Q11175428": {
 "verdict": "yes",
 "reason": "Bund heritage building",
@@ -638,6 +653,11 @@
 "reason": "Shikumen Open House Museum in Xintiandi",
 "by": "agent"
 },
+"Q13714801": {
+"verdict": "yes",
+"reason": "Shanghai's largest forest park, on Chongming; listed by several guides",
+"by": "judge"
+},
 "Q15046355": {
 "verdict": "yes",
 "by": "fact-check"
@@ -660,6 +680,11 @@
 "verdict": "meh",
 "reason": "historic lane houses",
 "by": "agent"
+},
+"Q15709505": {
+"verdict": "yes",
+"reason": "former power plant turned riverside relics park on the Yangpu waterfront",
+"by": "judge"
 },
 "Q15893841": {
 "verdict": "yes",
@@ -1155,6 +1180,11 @@
 "reason": "Tennis arena open only for events",
 "by": "fact-check"
 },
+"Q2571993": {
+"verdict": "yes",
+"reason": "the French Concession: plane-tree streets, villas and lanes; a top neighbourhood in every guide",
+"by": "judge"
+},
 "Q2582044": {
 "verdict": "yes",
 "reason": "historic St Joseph's Church, Sichuan Rd",
@@ -1194,6 +1224,11 @@
 "Q2859205": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q287380": {
+"verdict": "meh",
+"reason": "rural island of orchards and a country park; a long trip for a modest visit",
+"by": "judge"
 },
 "Q289901": {
 "verdict": "yes",
@@ -1313,6 +1348,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q36102": {
+"verdict": "no",
+"reason": "prison; no visitor access",
+"by": "judge"
+},
 "Q368017": {
 "verdict": "no",
 "reason": "office towers",
@@ -1349,6 +1389,11 @@
 "Q4165412": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q41695": {
+"verdict": "meh",
+"reason": "small memorial of the Socialist Youth League in a French Concession lane",
+"by": "judge"
 },
 "Q41712": {
 "verdict": "yes",
@@ -1745,6 +1790,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q7338612": {
+"verdict": "meh",
+"reason": "1930s stadium of the Greater Shanghai Plan, now a sports park",
+"by": "judge"
+},
 "Q739528": {
 "verdict": "no",
 "reason": "Football stadium with no regular public access beyond match days",
@@ -1827,6 +1877,11 @@
 "reason": "office skyscraper",
 "by": "agent"
 },
+"Q7896293": {
+"verdict": "meh",
+"reason": "historic campus buildings inside a working university",
+"by": "judge"
+},
 "Q8035728": {
 "verdict": "no",
 "reason": "office tower",
@@ -1835,6 +1890,11 @@
 "Q8045094": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q8045242": {
+"verdict": "no",
+"reason": "working secondary school; no visitor access",
+"by": "judge"
 },
 "Q8075048": {
 "verdict": "yes",
@@ -1899,6 +1959,11 @@
 "verdict": "no",
 "reason": "organisation (diocese)",
 "by": "agent"
+},
+"Q877527": {
+"verdict": "yes",
+"reason": "historic hotel by Waibaidu Bridge, now a securities museum",
+"by": "judge"
 },
 "Q894641": {
 "verdict": "yes",
