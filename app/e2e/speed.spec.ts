@@ -44,3 +44,26 @@ test("pins draw from the pins file alone, and a place card fills in from the det
   releaseDetails();
   await expect(page.locator(".sheet"), "hours arrive with the details file").toContainText("9:00");
 });
+
+test("opening and closing a place never lays out the city's pins again", async ({ page }) => {
+  await page.goto("/#/tokyo");
+  await page.waitForFunction(() => window.__wander.map?.loaded() && window.__wander.state.data.value, null, { timeout: 30_000 });
+  await page.waitForTimeout(1500);
+  const reloads = await page.evaluate(async () => {
+    const m = window.__wander.map!;
+    const S = window.__wander.state;
+    let n = 0;
+    const count = (e: { sourceId?: string; tile?: unknown }) => e.sourceId === "places" && e.tile && n++;
+    m.on("sourcedataloading", count);
+    const ids = S.data.value!.places.slice(0, 3).map((p) => p.id);
+    for (const id of ids) {
+      S.openPlace(id, "list");
+      await new Promise((r) => setTimeout(r, 500));
+    }
+    S.closePlace();
+    await new Promise((r) => setTimeout(r, 800));
+    m.off("sourcedataloading", count);
+    return n;
+  });
+  expect(reloads, "tiles of the 'places' source reloaded").toBe(0);
+});
