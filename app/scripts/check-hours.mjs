@@ -25,6 +25,15 @@ const week = [
   ["Daily 9:00–17:00, Tue closed, holidays 9:00–17:00", ["9:00-17:00", "closed", "9:00-17:00", "9:00-17:00", "9:00-17:00", "9:00-17:00", "9:00-17:00"]],
   ["Mon–Wed closed, Thu–Sun,holidays 11:00–17:30", ["closed", "closed", "closed", "11:00-17:30", "11:00-17:30", "11:00-17:30", "11:00-17:30"]],
   ["10:00–18:00, no entry after 17:00, closed on Mondays", ["closed", ...Array(6).fill("10:00-18:00")]],
+  ["9:30–17:00, Fri–Sat to 20:00; closed Mon", ["closed", "9:30-17:00", "9:30-17:00", "9:30-17:00", "9:30-20:00", "9:30-20:00", "9:30-17:00"]],
+  ["10:00–18:00 (Fri to 20:00), closed Mon", ["closed", "10:00-18:00", "10:00-18:00", "10:00-18:00", "10:00-20:00", "10:00-18:00", "10:00-18:00"]],
+  ["10:00–17:00, closed Mon, closed Dec 28–Jan 4", ["closed", ...Array(6).fill("10:00-17:00")]],
+  ["9:00–17:00 (last entry 16:00), closed Mon except public holidays", ["closed", ...Array(6).fill("9:00-17:00")]],
+  ["9:30–16:00; closed Mon (Tue if Mon is a holiday)", ["closed", ...Array(6).fill("9:30-16:00")]],
+  ["closed Mon–Wed, Thu–Sun 10:00–16:30", ["closed", "closed", "closed", "10:00-16:30", "10:00-16:30", "10:00-16:30", "10:00-16:30"]],
+  ["Tue–Sat 9:30–16:30, closed Sun–Mon", ["closed", "9:30-16:30", "9:30-16:30", "9:30-16:30", "9:30-16:30", "9:30-16:30", "closed"]],
+  ["Mon–Fri 11:00–19:00, Sat 11:00–17:00, closed Sun, holidays", ["11:00-19:00", "11:00-19:00", "11:00-19:00", "11:00-19:00", "11:00-19:00", "11:00-17:00", "closed"]],
+  ["9:30–16:30 (last entry 16:00); closed Mon and Thu", ["closed", "9:30-16:30", "9:30-16:30", "closed", "9:30-16:30", "9:30-16:30", "9:30-16:30"]],
 ];
 let failures = 0;
 const fail = (msg) => {
@@ -55,6 +64,9 @@ const dated = [
   ["Daily,holidays 10:00–19:00, Dec 31 10:00–17:30, Jan 01 closed", 12, 31, 4, "10:00-17:30"],
   ["Daily,holidays 10:00–19:00, Dec 31 10:00–17:30, Jan 01 closed", 1, 1, 5, "closed"],
   ["Mar 21-Sep 22 Daily 9:00–18:00, Sep 23-Mar 20 Daily 9:00–17:00", 1, 10, 6, "9:00-17:00"],
+  ["9:30–17:00 (Nov–Feb to 16:30), closed Mon", 1, 14, 3, "9:30-16:30"],
+  ["9:30–17:00 (Nov–Feb to 16:30), closed Mon", 6, 10, 3, "9:30-17:00"],
+  ["10:00–17:00, closed Mon, closed Dec 28–Jan 4", 1, 2, 5, "closed"],
 ];
 for (const [text, month, day, dow, want] of dated) {
   const s = parseHours(text);
@@ -64,7 +76,7 @@ for (const [text, month, day, dow, want] of dated) {
 
 for (const text of [
   "Tue-Sun",
-  "9:30–17:00, Fri–Sat to 20:00; closed Mon",
+  "9:30–17:00 (to 16:00 in winter); closed Aug 13–17 and Dec 29–31",
   "9:00–17:00, 2nd and 4th Mon closed",
   "Mon-Sat 5:00–17:00; closed holidays and most Wednesdays",
   "Observation Deck 10:09–21:00 (last admission 20:30)",

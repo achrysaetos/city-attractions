@@ -64,7 +64,7 @@ export function installSavedLayer(map: MLMap): () => void {
     const pad = S.mapPadding.peek();
     const lons = pts.map((p) => p[0]), lats = pts.map((p) => p[1]);
     // fitBounds pads on top of the map's own padding, which the place camera leaves set to the sheet.
-    map.setPadding({ ...pad, bottom: S.detentPx("half") + 12 });
+    map.setPadding(S.wide.peek() ? pad : { ...pad, bottom: S.detentPx("half") + 12 });
     map.fitBounds([Math.min(...lons), Math.min(...lats), Math.max(...lons), Math.max(...lats)], { padding: 36, maxZoom: 15, duration: matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 600 });
   });
   return () => {

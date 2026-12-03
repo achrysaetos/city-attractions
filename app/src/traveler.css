@@ -31,7 +31,7 @@ p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px
 .plan-leg { display: flex; align-items: center; gap: 6px; margin: 0; padding: 4px 16px 4px 30px; color: var(--ink-3); font-size: 0.8125rem; position: relative; }
 .plan-leg::before { content: ""; position: absolute; left: 27px; top: 0; bottom: 0; border-left: 2px dotted var(--line); }
 .plan-leg .icon { flex: none; background: var(--surface); position: relative; }
-.plan-leg.is-long { color: var(--soon); }
+.plan-leg.is-ride { color: var(--ink-2); font-weight: 550; }
 .plan-stop { display: flex; align-items: center; gap: 4px; padding-right: 12px; }
 .plan-stop-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 8px 4px 8px 16px; border: 0; background: none; text-align: left; color: inherit; font: inherit; border-radius: 12px; }
 .plan-stop-main:active { background: var(--hover); }
@@ -43,3 +43,21 @@ p.open-status { display: flex; align-items: center; flex-wrap: wrap; margin: 4px
 .plan-go { margin: 0; color: var(--accent); }
 .plan-closed h3 { margin: 12px 16px 2px; font-size: 0.8125rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
 .plan-note { margin: 12px 16px 24px; color: var(--ink-3); font-size: 0.8125rem; line-height: 1.4; }
+
+.plan-day { padding: 0 16px 8px; }
+.plan-day .segmented { margin: 0 0 6px; }
+.plan-nudge { margin: 4px 0 0; font-size: 0.875rem; color: var(--soon); line-height: 1.4; }
+.link-button { padding: 0; border: 0; background: none; color: var(--link); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Day tabs of a multi-day plan: they scroll sideways when a week doesn't fit. */
+.plan-days { display: flex; width: max-content; max-width: calc(100% - 32px); margin: 0 16px 10px; overflow-x: auto; scrollbar-width: none; }
+.plan-days::-webkit-scrollbar { display: none; }
+.plan-days button { flex: none; display: inline-flex; align-items: baseline; gap: 5px; }
+.plan-day-dow { font-weight: 500; color: var(--ink-3); }
+.plan-days button[aria-pressed="true"] .plan-day-dow { color: var(--ink-2); }
+
+/* Hand the day's walk to the maps app. */
+.plan-route { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 16px 0; }
+.plan-route-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--fill); color: var(--accent); font-size: 0.9375rem; font-weight: 600; text-decoration: none; }
+.plan-route-link:active { transform: scale(0.97); }
+.plan-route-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
