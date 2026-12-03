@@ -9,9 +9,8 @@ import { Thumb } from "./Photo.tsx";
 
 const PAGE = 40;
 
-/** Places in view that pass the filters, ranked, with distance once location is known. This list is
- *  also the keyboard and screen-reader route to every place on the map. */
-/** Stays mounted under an open place, so closing it returns to the same scroll position and focus. */
+/** The keyboard and screen-reader route to every place on the map. Stays mounted under an open place,
+ *  so closing it returns to the same scroll position and focus. */
 export function Explore({ hidden }: { hidden: boolean }) {
   const [limit, setLimit] = useState(PAGE);
   const load = S.load.value;

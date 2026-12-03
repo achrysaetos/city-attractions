@@ -2,7 +2,7 @@ import type { ExpressionSpecification } from "maplibre-gl";
 import { CATEGORY_KEYS, type Category, type Place } from "./domain.ts";
 
 /** Filter semantics defined once and emitted twice: matches() for the list and counts,
- *  toExpression() for the pin layers. scripts/check-filters.ts proves they agree. */
+ *  toExpression() for the pin layers. scripts/check-filters.mjs proves they agree. */
 export type Filters = {
   /** "all" is explicit, so no chip pressed and every chip pressed are different states. A set is never empty. */
   readonly cats: "all" | ReadonlySet<Category>;

@@ -17,13 +17,14 @@ export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | 
       {place.img && status !== "failed" && (
         <img
           key={small ? "small" : "full"}
-          src={photoUrl(place.img, 500)}
+          src={photoUrl(place.img, small ? 250 : 500)}
           srcset={small ? undefined : photoSrcset(place.img)}
           sizes="(min-width: 768px) 380px, 100vw"
           alt=""
+          crossOrigin="anonymous"
           decoding="async"
           onLoad={() => setStatus("loaded")}
-          // Commons rate-limits large thumbnails (429); the 500 px one is the most often cached.
+          // Commons rate-limits thumbnails (429); the list row has usually cached the 250 px one already.
           onError={() => (small ? setStatus("failed") : setSmall(true))}
         />
       )}
@@ -45,11 +46,10 @@ export function Photo({ place, credit }: { place: Place; credit?: PhotoCredit | 
 
 export function Thumb({ place }: { place: Place }) {
   const [status, setStatus] = useState<Status>(place.img ? "loading" : "failed");
-  const [small, setSmall] = useState(false);
   return (
     <span class={`thumb is-${status}`} style={{ "--tint": CATEGORIES[place.cat].color }} aria-hidden="true">
       {place.img && status !== "failed" && (
-        <img src={photoUrl(place.img, 250)} alt="" loading="lazy" decoding="async" onLoad={() => setStatus("loaded")} onError={() => setStatus("failed")} />
+        <img src={photoUrl(place.img, 250)} alt="" crossOrigin="anonymous" loading="lazy" decoding="async" onLoad={() => setStatus("loaded")} onError={() => setStatus("failed")} />
       )}
       <span class="thumb-badge">
         <PlaceDisc place={place} size={status === "failed" ? 30 : 22} />

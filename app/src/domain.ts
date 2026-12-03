@@ -91,7 +91,7 @@ const CITIES = {
   },
 } as const;
 
-/** The one place the app learns which cities exist. A later loadCities() replaces this body. */
+/** The one place the app learns which cities exist. */
 export function cityList(): readonly CityEntry[] {
   return Object.entries(CITIES).map(([slug, c]) => ({ ...c, slug: slug as CitySlug }));
 }

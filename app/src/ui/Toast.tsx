@@ -32,7 +32,6 @@ export function Toast() {
   );
 }
 
-/** A thin progress bar while the city loads, and a pill when the basemap is failing. */
 export function MapStatus() {
   const loading = S.load.value.status === "loading";
   const issue = S.mapIssue.value;
