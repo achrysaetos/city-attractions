@@ -307,7 +307,7 @@ function paintSelected(el: HTMLElement, p: Place): void {
   const label = document.createElement("span");
   label.className = "selected-label";
   el.style.setProperty("--cat", color);
-  label.textContent = shortLabel(p.name);
+  label.textContent = shortLabel(p.name, 48);
   el.append(label);
   el.classList.remove("drop");
   void el.offsetWidth;
