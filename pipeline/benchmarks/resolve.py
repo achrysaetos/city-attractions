@@ -4,12 +4,12 @@ Each benchmark entry gets a ground-truth WGS84 location from OpenStreetMap (by W
 Nominatim name search inside the city box), falling back to the Wikidata coordinate, plus a radius
 that reflects the feature's size so large parks and streets are judged fairly.
 """
-import json, math, sys, urllib.parse
+import json, math, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from http_cache import fetch_json
-from osm import OVERPASS
+from osm import overpass
 
 ROOT = Path(__file__).parent
 CITIES = json.loads((ROOT.parent / "cities.json").read_text())
@@ -67,7 +67,7 @@ def osm_by_qid(qids, bbox):
     for i in range(0, len(qids), 150):
         rx = "|".join(qids[i:i + 150])
         q = f'[out:json][timeout:300];nwr["wikidata"~"^({rx})$"]({s},{w},{n},{e});out center bb tags;'
-        data = fetch_json(OVERPASS, data="data=" + urllib.parse.quote(q))
+        data = overpass(q)
         for el in data["elements"]:
             c = el.get("center") or {"lat": el.get("lat"), "lon": el.get("lon")}
             if c.get("lat") is None:

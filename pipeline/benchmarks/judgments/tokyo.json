@@ -4,6 +4,11 @@
 "reason": "Historic Nihonbashi bridge",
 "by": "fact-check"
 },
+"Q1014298": {
+"verdict": "meh",
+"reason": "Tamagawa Aqueduct, the Edo-period canal; its tree-lined path is a pleasant local walk",
+"by": "judge"
+},
 "Q1030463": {
 "verdict": "meh",
 "reason": "Distinctive cocoon skyscraper, exterior only",
@@ -377,6 +382,11 @@
 "Q11442008": {
 "verdict": "meh",
 "reason": "Otori Shrine in Adachi (35.809), small local shrine",
+"by": "judge"
+},
+"Q11446931": {
+"verdict": "meh",
+"reason": "Myōshōji River, a small river walk through residential Nakano and Suginami",
 "by": "judge"
 },
 "Q11447015": {
@@ -1922,6 +1932,11 @@
 "Q5926934": {
 "verdict": "meh",
 "reason": "Teikyo medicinal garden, small, limited access",
+"by": "judge"
+},
+"Q595153": {
+"verdict": "yes",
+"reason": "Shibuya, the shopping and nightlife district around the Scramble Crossing",
 "by": "judge"
 },
 "Q602942": {

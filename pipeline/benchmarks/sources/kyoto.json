@@ -1,0 +1,4723 @@
+{
+ "gathered": [
+  {
+   "kind": "icon",
+   "sources": [
+    {
+     "source": "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+     "url": "https://www.japan-guide.com/e/e2158.html",
+     "obtained_via": "curl (honest UA) + tag strip; ordered as shown by district (Central, Eastern, Southern, Northern, Western). The visible list per district before 'Show All'; Events (Gion, Aoi, Jidai Matsuri) and Side Trips (Koyasan, Nara, Kinosaki, Osaka, Himeji, Uji) left out. Dots = japan-guide recommendation level. Eastern Kyoto item 4 is absent from the served HTML and is not guessed.",
+     "places": [
+      {
+       "name": "Nijo Castle",
+       "local_name": "二条城",
+       "note": "castle; 2 dots"
+      },
+      {
+       "name": "Kyoto Railway Museum",
+       "local_name": "京都鉄道博物館",
+       "note": "museum; 1 dot"
+      },
+      {
+       "name": "Sento Palace",
+       "local_name": "仙洞御所",
+       "note": "garden; 1 dot"
+      },
+      {
+       "name": "Nishiki Market",
+       "local_name": "錦市場",
+       "note": "shopping; 1 dot"
+      },
+      {
+       "name": "Kyoto Imperial Palace",
+       "local_name": "京都御所",
+       "note": "park; 1 dot"
+      },
+      {
+       "name": "Pontocho",
+       "local_name": "先斗町",
+       "note": "food and drink; 1 dot"
+      },
+      {
+       "name": "Nijo Jinya",
+       "local_name": "二条陣屋",
+       "note": "historic site; 1 dot"
+      },
+      {
+       "name": "Honganji Temples",
+       "local_name": "西本願寺",
+       "note": "temples; 1 dot; counted for both Nishi and Higashi Honganji"
+      },
+      {
+       "name": "teamLab Biovortex",
+       "local_name": "チームラボ バイオヴォルテックス 京都",
+       "note": "museum"
+      },
+      {
+       "name": "Kyoto Manga Museum",
+       "local_name": "京都国際マンガミュージアム",
+       "note": "manga and anime"
+      },
+      {
+       "name": "Kyoto Aquarium",
+       "local_name": "京都水族館",
+       "note": "zoo/wildlife"
+      },
+      {
+       "name": "Kyoto Station",
+       "local_name": "京都駅",
+       "note": "shopping"
+      },
+      {
+       "name": "Kyoto Tower",
+       "local_name": "京都タワー",
+       "note": "viewpoint/tower"
+      },
+      {
+       "name": "Kiyomizudera",
+       "local_name": "清水寺",
+       "note": "temple; 3 dots"
+      },
+      {
+       "name": "Higashiyama",
+       "local_name": "東山",
+       "note": "neighborhood; 3 dots"
+      },
+      {
+       "name": "Ginkakuji",
+       "local_name": "銀閣寺",
+       "note": "temple; 3 dots"
+      },
+      {
+       "name": "Nanzenji Temple",
+       "local_name": "南禅寺",
+       "note": "temple; 2 dots"
+      },
+      {
+       "name": "Kyoto National Museum",
+       "local_name": "京都国立博物館",
+       "note": "museum; 2 dots"
+      },
+      {
+       "name": "Kenninji Temple",
+       "local_name": "建仁寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Philosopher's Path",
+       "local_name": "哲学の道",
+       "note": "cherry blossoms; 1 dot"
+      },
+      {
+       "name": "Kodaiji Temple",
+       "local_name": "高台寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Shorenin Temple",
+       "local_name": "青蓮院",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Heian Shrine",
+       "local_name": "平安神宮",
+       "note": "shrine; 1 dot"
+      },
+      {
+       "name": "Chionin Temple",
+       "local_name": "知恩院",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Eikando Temple",
+       "local_name": "永観堂",
+       "note": "temple"
+      },
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": "historic site (geisha district)"
+      },
+      {
+       "name": "Shogunzuka Mound",
+       "local_name": "将軍塚青龍殿",
+       "note": "temple with observation deck"
+      },
+      {
+       "name": "Shinnyodo Temple",
+       "local_name": "真如堂",
+       "note": "temple"
+      },
+      {
+       "name": "Yasaka Shrine",
+       "local_name": "八坂神社",
+       "note": "shrine"
+      },
+      {
+       "name": "Maruyama Park",
+       "local_name": "円山公園",
+       "note": "park"
+      },
+      {
+       "name": "Fushimi Inari Shrine",
+       "local_name": "伏見稲荷大社",
+       "note": "shrine; 3 dots"
+      },
+      {
+       "name": "Daigoji Temple",
+       "local_name": "醍醐寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Tofukuji Temple",
+       "local_name": "東福寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Toji Temple",
+       "local_name": "東寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Fushimi Sake District",
+       "local_name": "",
+       "note": "food and drink"
+      },
+      {
+       "name": "Kinkakuji",
+       "local_name": "金閣寺",
+       "note": "temple; 3 dots"
+      },
+      {
+       "name": "Shugakuin Villa",
+       "local_name": "修学院離宮",
+       "note": "garden; 2 dots"
+      },
+      {
+       "name": "Ninnaji Temple",
+       "local_name": "仁和寺",
+       "note": "temple; 2 dots"
+      },
+      {
+       "name": "Kibune",
+       "local_name": "",
+       "note": "town with shrine; 1 dot; counted for the village and Kifune Shrine"
+      },
+      {
+       "name": "Kurama",
+       "local_name": "鞍馬山",
+       "note": "rural town with temple; 1 dot; counted for the village and Kurama-dera"
+      },
+      {
+       "name": "Ohara",
+       "local_name": "大原",
+       "note": "neighborhood; 1 dot"
+      },
+      {
+       "name": "Ryoanji Temple",
+       "local_name": "龍安寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Sanzenin Temple",
+       "local_name": "三千院",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Takao",
+       "local_name": "高雄",
+       "note": "wooded valley with temples; 1 dot"
+      },
+      {
+       "name": "Hieizan",
+       "local_name": "延暦寺",
+       "note": "mountain temple complex; 1 dot"
+      },
+      {
+       "name": "Daitokuji Temple",
+       "local_name": "大徳寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Kamo Shrines",
+       "local_name": "下鴨神社",
+       "note": "shrines; 1 dot; counted for both"
+      },
+      {
+       "name": "Kitano Tenmangu",
+       "local_name": "北野天満宮",
+       "note": "shrine; 1 dot"
+      },
+      {
+       "name": "Enkoji Temple",
+       "local_name": "圓光寺",
+       "note": "temple"
+      },
+      {
+       "name": "Manshuin Temple",
+       "local_name": "曼殊院",
+       "note": "temple"
+      },
+      {
+       "name": "Arashiyama",
+       "local_name": "嵐山",
+       "note": "neighborhood; 2 dots"
+      },
+      {
+       "name": "Kokedera",
+       "local_name": "西芳寺",
+       "note": "temple; 2 dots"
+      },
+      {
+       "name": "Katsura Villa",
+       "local_name": "桂離宮",
+       "note": "garden; 2 dots"
+      },
+      {
+       "name": "Yoshiminedera",
+       "local_name": "善峯寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Daikakuji Temple",
+       "local_name": "大覚寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Tenryuji Temple",
+       "local_name": "天龍寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Myoshinji Temple",
+       "local_name": "妙心寺",
+       "note": "temple; 1 dot"
+      },
+      {
+       "name": "Uzumasa Kyoto Village",
+       "local_name": "東映太秦映画村",
+       "note": "amusement park; 1 dot"
+      },
+      {
+       "name": "Hozugawa Cruise",
+       "local_name": "保津川下り",
+       "note": "scenic ride"
+      },
+      {
+       "name": "Sagano Railway",
+       "local_name": "嵯峨野観光鉄道",
+       "note": "scenic ride"
+      },
+      {
+       "name": "Yamazaki Whisky Distillery",
+       "local_name": "サントリー山崎蒸溜所",
+       "note": "food and drink"
+      },
+      {
+       "name": "Muko Bamboo Path",
+       "local_name": "竹の径",
+       "note": "agriculture"
+      }
+     ]
+    },
+    {
+     "source": "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+     "url": "https://www.lonelyplanet.com/points-of-interest/in/japan/kyoto",
+     "obtained_via": "curl (honest UA) + tag strip; card titles parsed from the server-rendered directory, page 1 only (59 cards), in order.",
+     "places": [
+      {
+       "name": "Fushimi Inari-Taisha",
+       "local_name": "伏見稲荷大社",
+       "note": ""
+      },
+      {
+       "name": "Nijō-Jō",
+       "local_name": "二条城",
+       "note": ""
+      },
+      {
+       "name": "Arashiyama Bamboo Grove",
+       "local_name": "竹林の小径",
+       "note": ""
+      },
+      {
+       "name": "Nishiki Market",
+       "local_name": "錦市場",
+       "note": ""
+      },
+      {
+       "name": "Katsura Rikyū",
+       "local_name": "桂離宮",
+       "note": ""
+      },
+      {
+       "name": "Kyoto Imperial Palace",
+       "local_name": "京都御所",
+       "note": ""
+      },
+      {
+       "name": "Arashiyama Monkey Park Iwatayama",
+       "local_name": "嵐山モンキーパークいわたやま",
+       "note": ""
+      },
+      {
+       "name": "Byōdō-in",
+       "local_name": "平等院",
+       "note": "Uji"
+      },
+      {
+       "name": "Chion-in",
+       "local_name": "知恩院",
+       "note": ""
+      },
+      {
+       "name": "Daigo-ji",
+       "local_name": "醍醐寺",
+       "note": ""
+      },
+      {
+       "name": "Daitoku-ji",
+       "local_name": "大徳寺",
+       "note": ""
+      },
+      {
+       "name": "Eikan-dō",
+       "local_name": "永観堂",
+       "note": ""
+      },
+      {
+       "name": "Enryaku-ji",
+       "local_name": "延暦寺",
+       "note": "Mt Hiei"
+      },
+      {
+       "name": "Ginkaku-ji",
+       "local_name": "銀閣寺",
+       "note": ""
+      },
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": ""
+      },
+      {
+       "name": "Heian-jingū",
+       "local_name": "平安神宮",
+       "note": ""
+      },
+      {
+       "name": "Higashi Hongan-ji",
+       "local_name": "東本願寺",
+       "note": ""
+      },
+      {
+       "name": "Kennin-ji",
+       "local_name": "建仁寺",
+       "note": ""
+      },
+      {
+       "name": "Kinkaku-ji",
+       "local_name": "金閣寺",
+       "note": ""
+      },
+      {
+       "name": "Kiyomizu-dera",
+       "local_name": "清水寺",
+       "note": ""
+      },
+      {
+       "name": "Kōdai-ji",
+       "local_name": "高台寺",
+       "note": ""
+      },
+      {
+       "name": "Kyoto Imperial Palace Park",
+       "local_name": "京都御苑",
+       "note": ""
+      },
+      {
+       "name": "Kyoto International Manga Museum",
+       "local_name": "京都国際マンガミュージアム",
+       "note": ""
+      },
+      {
+       "name": "Kyoto Railway Museum",
+       "local_name": "京都鉄道博物館",
+       "note": ""
+      },
+      {
+       "name": "Kyoto Station",
+       "local_name": "京都駅",
+       "note": ""
+      },
+      {
+       "name": "Nanzen-ji",
+       "local_name": "南禅寺",
+       "note": ""
+      },
+      {
+       "name": "Philosopher's Path",
+       "local_name": "哲学の道",
+       "note": ""
+      },
+      {
+       "name": "Ponto-chō",
+       "local_name": "先斗町",
+       "note": ""
+      },
+      {
+       "name": "Ryōan-ji",
+       "local_name": "龍安寺",
+       "note": ""
+      },
+      {
+       "name": "Sanjūsangen-dō",
+       "local_name": "三十三間堂",
+       "note": ""
+      },
+      {
+       "name": "Shimogamo-jinja",
+       "local_name": "下鴨神社",
+       "note": ""
+      },
+      {
+       "name": "Tenryū-ji",
+       "local_name": "天龍寺",
+       "note": ""
+      },
+      {
+       "name": "Tōfuku-ji",
+       "local_name": "東福寺",
+       "note": ""
+      },
+      {
+       "name": "Togetsu-kyō",
+       "local_name": "渡月橋",
+       "note": ""
+      },
+      {
+       "name": "Yasaka-jinja",
+       "local_name": "八坂神社",
+       "note": ""
+      },
+      {
+       "name": "Saihō-ji",
+       "local_name": "西芳寺",
+       "note": ""
+      },
+      {
+       "name": "Funaoka Onsen",
+       "local_name": "船岡温泉",
+       "note": ""
+      },
+      {
+       "name": "Kamigamo-jinja",
+       "local_name": "上賀茂神社",
+       "note": ""
+      },
+      {
+       "name": "Kyoto Botanical Gardens",
+       "local_name": "京都府立植物園",
+       "note": ""
+      },
+      {
+       "name": "National Museum of Modern Art",
+       "local_name": "京都国立近代美術館",
+       "note": ""
+      },
+      {
+       "name": "Nonomiya-jinja",
+       "local_name": "野宮神社",
+       "note": ""
+      },
+      {
+       "name": "Ōkōchi Sansō",
+       "local_name": "大河内山荘",
+       "note": ""
+      },
+      {
+       "name": "Kyoto City KYOCERA Museum of Art",
+       "local_name": "京都市京セラ美術館",
+       "note": ""
+      },
+      {
+       "name": "Gekkeikan Sake Ōkura Museum",
+       "local_name": "月桂冠大倉記念館",
+       "note": ""
+      },
+      {
+       "name": "Jingo-ji",
+       "local_name": "神護寺",
+       "note": ""
+      },
+      {
+       "name": "Kitano Tenman-gū",
+       "local_name": "北野天満宮",
+       "note": ""
+      },
+      {
+       "name": "Kyoto State Guest House",
+       "local_name": "京都迎賓館",
+       "note": ""
+      },
+      {
+       "name": "Maruyama-kōen",
+       "local_name": "円山公園",
+       "note": ""
+      },
+      {
+       "name": "Myōshin-ji",
+       "local_name": "妙心寺",
+       "note": ""
+      },
+      {
+       "name": "Ninna-ji",
+       "local_name": "仁和寺",
+       "note": ""
+      },
+      {
+       "name": "Nishi Hongan-ji",
+       "local_name": "西本願寺",
+       "note": ""
+      },
+      {
+       "name": "Sentō Imperial Palace",
+       "local_name": "仙洞御所",
+       "note": ""
+      },
+      {
+       "name": "Shōren-in",
+       "local_name": "青蓮院",
+       "note": ""
+      },
+      {
+       "name": "Shūgaku-in Rikyū Imperial Villa",
+       "local_name": "修学院離宮",
+       "note": ""
+      },
+      {
+       "name": "Tōei Kyoto Studio Park",
+       "local_name": "東映太秦映画村",
+       "note": ""
+      },
+      {
+       "name": "Tō-ji",
+       "local_name": "東寺",
+       "note": ""
+      },
+      {
+       "name": "Adashino Nenbutsu-ji",
+       "local_name": "化野念仏寺",
+       "note": ""
+      },
+      {
+       "name": "Giō-ji",
+       "local_name": "祇王寺",
+       "note": ""
+      },
+      {
+       "name": "Kōryū-ji",
+       "local_name": "広隆寺",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+     "url": "https://www.lonelyplanet.com/articles/best-things-to-do-in-kyoto",
+     "obtained_via": "curl (honest UA) + tag strip; section headings in order; activity-only sections (ramen, matcha, souvenirs, ryokan, onsen) have no single place and are left out.",
+     "places": [
+      {
+       "name": "Kinkaku-ji",
+       "local_name": "金閣寺",
+       "note": "1"
+      },
+      {
+       "name": "Fushimi Inari-Taisha",
+       "local_name": "伏見稲荷大社",
+       "note": "2"
+      },
+      {
+       "name": "Kiyomizu-dera",
+       "local_name": "清水寺",
+       "note": "3"
+      },
+      {
+       "name": "Nijō-jō",
+       "local_name": "二条城",
+       "note": "4"
+      },
+      {
+       "name": "Saihō-ji (Koke-dera)",
+       "local_name": "西芳寺",
+       "note": "5"
+      },
+      {
+       "name": "Nishiki Market",
+       "local_name": "錦市場",
+       "note": "8"
+      },
+      {
+       "name": "Ōkōchi Sansō",
+       "local_name": "大河内山荘",
+       "note": "9"
+      },
+      {
+       "name": "Arashiyama",
+       "local_name": "嵐山",
+       "note": "13"
+      },
+      {
+       "name": "Ōsawa Pond",
+       "local_name": "大覚寺",
+       "note": "14; the pond at Daikaku-ji"
+      },
+      {
+       "name": "Gion district",
+       "local_name": "祇園",
+       "note": "15"
+      }
+     ]
+    },
+    {
+     "source": "Condé Nast Traveler - The Best Things to Do in Kyoto",
+     "url": "https://www.cntraveler.com/gallery/best-things-to-do-in-kyoto",
+     "obtained_via": "curl (honest UA) + tag strip; gallery entries in order (dated 2025-08-25); a café, a gin bar, a cocktail bar and a lacquer workshop (Blue Bottle Studio, House of Ki No Bi, Nokishita 77, Cocoo) left out as businesses.",
+     "places": [
+      {
+       "name": "Saihō-ji Temple",
+       "local_name": "西芳寺",
+       "note": ""
+      },
+      {
+       "name": "Shakusui-en Garden at Four Seasons Kyoto",
+       "local_name": "積翠園",
+       "note": ""
+      },
+      {
+       "name": "Philosopher's Path",
+       "local_name": "哲学の道",
+       "note": ""
+      },
+      {
+       "name": "Toji Temple Flea Market",
+       "local_name": "東寺",
+       "note": "Kobo-san market on the 21st"
+      },
+      {
+       "name": "Kamigamo Jinja Shrine",
+       "local_name": "上賀茂神社",
+       "note": ""
+      },
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+     "url": "https://www.roughguides.com/japan/kyoto/",
+     "obtained_via": "curl (honest UA) + tag strip; places named in 'What to see in Kyoto' followed by the guide's own sight sections (Katsura Rikyu, Nijo-jo and Nijo-jin'ya, Ryoan-ji, Saiho-ji, Shugaku-in Rikyu, Toei Film Studio Park, Ohara, Hiei-zan). Amanohashidate and Miho Museum are outside the box.",
+     "places": [
+      {
+       "name": "Higashiyama",
+       "local_name": "東山",
+       "note": ""
+      },
+      {
+       "name": "Kiyomizu-dera",
+       "local_name": "清水寺",
+       "note": ""
+      },
+      {
+       "name": "Ginkaku-ji",
+       "local_name": "銀閣寺",
+       "note": ""
+      },
+      {
+       "name": "Daitoku-ji",
+       "local_name": "大徳寺",
+       "note": ""
+      },
+      {
+       "name": "Ryōan-ji",
+       "local_name": "龍安寺",
+       "note": ""
+      },
+      {
+       "name": "Kinkaku-ji",
+       "local_name": "金閣寺",
+       "note": "Golden Pavilion"
+      },
+      {
+       "name": "Nijō-jō",
+       "local_name": "二条城",
+       "note": ""
+      },
+      {
+       "name": "Nijō-jin'ya",
+       "local_name": "二条陣屋",
+       "note": ""
+      },
+      {
+       "name": "Shūgaku-in Rikyū",
+       "local_name": "修学院離宮",
+       "note": ""
+      },
+      {
+       "name": "Katsura Rikyū",
+       "local_name": "桂離宮",
+       "note": ""
+      },
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": ""
+      },
+      {
+       "name": "Kyoto International Museum of Manga",
+       "local_name": "京都国際マンガミュージアム",
+       "note": ""
+      },
+      {
+       "name": "Saihō-ji",
+       "local_name": "西芳寺",
+       "note": ""
+      },
+      {
+       "name": "Tōei Film Studio Park",
+       "local_name": "東映太秦映画村",
+       "note": ""
+      },
+      {
+       "name": "Ōhara",
+       "local_name": "大原",
+       "note": "Around Kyoto"
+      },
+      {
+       "name": "Hiei-zan",
+       "local_name": "延暦寺",
+       "note": "Around Kyoto"
+      }
+     ]
+    },
+    {
+     "source": "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary",
+     "url": "https://www.planetware.com/2038357/kyoto-japan-most-amazing-tourist-attractions-add-to-itinerary/",
+     "obtained_via": "curl (honest UA) + tag strip; the requested URL (planetware.com/tourist-attractions-/kyoto-jpn-ks-kyo.htm) redirects here; headings in order (2025-11-28).",
+     "places": [
+      {
+       "name": "Fushimi Inari Taisha",
+       "local_name": "伏見稲荷大社",
+       "note": ""
+      },
+      {
+       "name": "Kinkaku-ji (The Golden Pavilion)",
+       "local_name": "金閣寺",
+       "note": ""
+      },
+      {
+       "name": "Arashiyama Bamboo Grove",
+       "local_name": "竹林の小径",
+       "note": ""
+      },
+      {
+       "name": "Kiyomizu-dera Temple",
+       "local_name": "清水寺",
+       "note": ""
+      },
+      {
+       "name": "Gion District",
+       "local_name": "祇園",
+       "note": ""
+      },
+      {
+       "name": "Nishiki Market",
+       "local_name": "錦市場",
+       "note": ""
+      },
+      {
+       "name": "Tetsugaku no michi (Philosopher's Path)",
+       "local_name": "哲学の道",
+       "note": ""
+      },
+      {
+       "name": "Nijo Castle",
+       "local_name": "二条城",
+       "note": ""
+      },
+      {
+       "name": "Fushimi Sake District",
+       "local_name": "",
+       "note": ""
+      },
+      {
+       "name": "Okochi-Sansō Villa",
+       "local_name": "大河内山荘",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)",
+     "url": "https://au.trip.com/toplist/tripbest/kyoto-best-things-to-do-100000000493",
+     "obtained_via": "curl (honest UA) + tag strip; the ten ranked entries present in the server-rendered page, in order.",
+     "places": [
+      {
+       "name": "Fushimi Inari Taisha",
+       "local_name": "伏見稲荷大社",
+       "note": "1"
+      },
+      {
+       "name": "Arashiyama Sagano Romantic Train",
+       "local_name": "嵯峨野観光鉄道",
+       "note": "2"
+      },
+      {
+       "name": "Kiyomizu-dera Temple",
+       "local_name": "清水寺",
+       "note": "3"
+      },
+      {
+       "name": "Sannenzaka & Ninenzaka",
+       "local_name": "産寧坂",
+       "note": "4; counted for both lanes"
+      },
+      {
+       "name": "Kyoto Railway Museum",
+       "local_name": "京都鉄道博物館",
+       "note": "5"
+      },
+      {
+       "name": "Yasaka Shrine",
+       "local_name": "八坂神社",
+       "note": "6"
+      },
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": "7"
+      },
+      {
+       "name": "Kinkaku-ji",
+       "local_name": "金閣寺",
+       "note": "8"
+      },
+      {
+       "name": "Kifune Shrine",
+       "local_name": "貴船神社",
+       "note": "9"
+      },
+      {
+       "name": "Kyoto Aquarium",
+       "local_name": "京都水族館",
+       "note": "10"
+      }
+     ]
+    },
+    {
+     "source": "Frommer's - Kyoto Attractions",
+     "url": "https://www.frommers.com/destinations/kyoto/attractions",
+     "obtained_via": "curl (honest UA) + tag strip; all 17 attraction results (alphabetical on the site).",
+     "places": [
+      {
+       "name": "Ginkakuji (The Temple of the Silver Pavilion)",
+       "local_name": "銀閣寺",
+       "note": ""
+      },
+      {
+       "name": "Heian Shrine",
+       "local_name": "平安神宮",
+       "note": ""
+      },
+      {
+       "name": "Hosomi Museum (Hosomi Bijitsukan)",
+       "local_name": "細見美術館",
+       "note": ""
+      },
+      {
+       "name": "Kinkakuji (Temple of the Golden Pavilion)",
+       "local_name": "金閣寺",
+       "note": ""
+      },
+      {
+       "name": "Kiyomizu Temple (Kiyomizudera)",
+       "local_name": "清水寺",
+       "note": ""
+      },
+      {
+       "name": "Kodai-ji Temple",
+       "local_name": "高台寺",
+       "note": ""
+      },
+      {
+       "name": "Kyoto Imperial Palace (Kyoto Gosho)",
+       "local_name": "京都御所",
+       "note": ""
+      },
+      {
+       "name": "Kyoto International Manga Museum",
+       "local_name": "京都国際マンガミュージアム",
+       "note": ""
+      },
+      {
+       "name": "Kyoto Museum of Traditional Crafts (Fureaikan)",
+       "local_name": "京都伝統産業ミュージアム",
+       "note": "renamed Kyoto Museum of Crafts and Design in 2020"
+      },
+      {
+       "name": "Kyoto National Museum (Kokuritsu Hakubutsukan)",
+       "local_name": "京都国立博物館",
+       "note": ""
+      },
+      {
+       "name": "Museum of Kyoto (Kyoto Bunka Hakubutsukan)",
+       "local_name": "京都文化博物館",
+       "note": ""
+      },
+      {
+       "name": "Nijo Castle (Nijojo)",
+       "local_name": "二条城",
+       "note": ""
+      },
+      {
+       "name": "Nishijin Textile Center (Nishijin-Ori Kaikan)",
+       "local_name": "西陣織会館",
+       "note": ""
+      },
+      {
+       "name": "Nomura Art Museum (Nomura Bijitsukan)",
+       "local_name": "野村美術館",
+       "note": ""
+      },
+      {
+       "name": "Ryoanji Temple",
+       "local_name": "龍安寺",
+       "note": ""
+      },
+      {
+       "name": "Sanjusangendo Hall",
+       "local_name": "三十三間堂",
+       "note": ""
+      },
+      {
+       "name": "Toei Kyoto Studio Park/Movie Land (Toei Uzumasa Eigamura)",
+       "local_name": "東映太秦映画村",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "Time Out - The best sights and museums of Kyoto",
+     "url": "https://www.timeout.com/tokyo/art/the-best-sights-and-museums-of-kyoto",
+     "obtained_via": "curl (honest UA) + tag strip; timeout.com/kyoto redirects to the Tokyo edition's Kyoto section; this list dates from 2016. Three small private galleries (Galerie 16, Ii Museum, Sfera Archive) left out because their current status could not be confirmed.",
+     "places": [
+      {
+       "name": "Kyoto National Museum",
+       "local_name": "京都国立博物館",
+       "note": "museums"
+      },
+      {
+       "name": "Kyoto International Manga Museum",
+       "local_name": "京都国際マンガミュージアム",
+       "note": "museums"
+      },
+      {
+       "name": "National Museum of Modern Art, Kyoto",
+       "local_name": "京都国立近代美術館",
+       "note": "museums"
+      },
+      {
+       "name": "Kiyomizu-dera",
+       "local_name": "清水寺",
+       "note": "temples and shrines"
+      },
+      {
+       "name": "Kitano Tenmangu",
+       "local_name": "北野天満宮",
+       "note": "temples and shrines"
+      },
+      {
+       "name": "Nanzen-ji",
+       "local_name": "南禅寺",
+       "note": "temples and shrines"
+      },
+      {
+       "name": "Toji",
+       "local_name": "東寺",
+       "note": "temples and shrines"
+      },
+      {
+       "name": "Kaleidoscope Museum of Kyoto",
+       "local_name": "京都万華鏡ミュージアム",
+       "note": "best for kids"
+      },
+      {
+       "name": "Monkey Park Iwatayama",
+       "local_name": "嵐山モンキーパークいわたやま",
+       "note": "best for kids"
+      },
+      {
+       "name": "Toei Kyoto Studio Park",
+       "local_name": "東映太秦映画村",
+       "note": "best for kids"
+      }
+     ]
+    },
+    {
+     "source": "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)",
+     "url": "https://www.fodors.com/world/asia/japan/kyoto/things-to-do/sights",
+     "obtained_via": "WebFetch (curl got 403); only the sights marked Fodor's Choice, which the page lists first, alphabetically; the remaining sights are an unranked alphabetical directory and are left out.",
+     "places": [
+      {
+       "name": "Adashino Nembutsu-ji Temple",
+       "local_name": "化野念仏寺",
+       "note": ""
+      },
+      {
+       "name": "Byodo-in Temple",
+       "local_name": "平等院",
+       "note": "Uji"
+      },
+      {
+       "name": "Enryaku-ji Temple",
+       "local_name": "延暦寺",
+       "note": ""
+      },
+      {
+       "name": "Fushimi Inari Shrine",
+       "local_name": "伏見稲荷大社",
+       "note": ""
+      },
+      {
+       "name": "Ginkaku-ji Temple",
+       "local_name": "銀閣寺",
+       "note": ""
+      },
+      {
+       "name": "Katsura Imperial Villa",
+       "local_name": "桂離宮",
+       "note": ""
+      },
+      {
+       "name": "Kinkaku-ji Temple",
+       "local_name": "金閣寺",
+       "note": ""
+      },
+      {
+       "name": "Kiyomizu-dera Temple",
+       "local_name": "清水寺",
+       "note": ""
+      },
+      {
+       "name": "Koryu-ji Temple",
+       "local_name": "広隆寺",
+       "note": ""
+      },
+      {
+       "name": "Nijo Castle",
+       "local_name": "二条城",
+       "note": ""
+      },
+      {
+       "name": "Ryoan-ji Temple",
+       "local_name": "龍安寺",
+       "note": ""
+      },
+      {
+       "name": "Saiho-ji Temple",
+       "local_name": "西芳寺",
+       "note": ""
+      },
+      {
+       "name": "Sanjusangen-do Hall",
+       "local_name": "三十三間堂",
+       "note": ""
+      },
+      {
+       "name": "Tenryu-ji Temple",
+       "local_name": "天龍寺",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "AFAR - The Best Things to Do in Kyoto",
+     "url": "https://www.afar.com/travel-tips/the-best-things-to-do-in-kyoto",
+     "obtained_via": "curl (honest UA) + tag strip; the place cards rendered in the page, in order (one card without a place name left out).",
+     "places": [
+      {
+       "name": "Kyoto Imperial Palace Park",
+       "local_name": "京都御苑",
+       "note": ""
+      },
+      {
+       "name": "Kiyomizu-dera Temple",
+       "local_name": "清水寺",
+       "note": ""
+      },
+      {
+       "name": "Fushimi Inari Taisha",
+       "local_name": "伏見稲荷大社",
+       "note": ""
+      },
+      {
+       "name": "Koke-dera (Moss Temple)",
+       "local_name": "西芳寺",
+       "note": ""
+      },
+      {
+       "name": "Kinkaku-ji (Golden Pavilion)",
+       "local_name": "金閣寺",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "gem",
+   "sources": [
+    {
+     "source": "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots",
+     "url": "https://www.insidekyoto.com/kyoto-secret-spots",
+     "obtained_via": "curl (honest UA) + tag strip; every spot named in bold, in order.",
+     "places": [
+      {
+       "name": "Honen-in Temple",
+       "local_name": "法然院",
+       "note": ""
+      },
+      {
+       "name": "Shisen-do Temple",
+       "local_name": "詩仙堂",
+       "note": ""
+      },
+      {
+       "name": "Manshu-in Temple",
+       "local_name": "曼殊院",
+       "note": "named as a nearby extra"
+      },
+      {
+       "name": "Nanzen Okunoin",
+       "local_name": "南禅寺奥の院",
+       "note": "grotto above Nanzen-ji"
+      },
+      {
+       "name": "Gio-ji Temple",
+       "local_name": "祇王寺",
+       "note": ""
+      },
+      {
+       "name": "Saimyo-ji Temple",
+       "local_name": "西明寺",
+       "note": "Takao"
+      },
+      {
+       "name": "Koto-in Subtemple at Daitoku-ji Temple",
+       "local_name": "高桐院",
+       "note": "closed indefinitely per japan-guide"
+      },
+      {
+       "name": "Tenju-an Subtemple at Nanzen-ji Temple",
+       "local_name": "天授庵",
+       "note": ""
+      },
+      {
+       "name": "Murin-an Villa",
+       "local_name": "無鄰菴",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss",
+     "url": "https://www.theinvisibletourist.com/kyoto-hidden-gems/",
+     "obtained_via": "curl (honest UA) + tag strip; section headings in order (updated 2026-12-01). Vague entries without a single place (hidden pubs along Ponto-cho, bamboo groves around Fushimi Inari, backstreets of Arashiyama) left out.",
+     "places": [
+      {
+       "name": "Breathtaking artworks of Kennin-ji",
+       "local_name": "建仁寺",
+       "note": ""
+      },
+      {
+       "name": "Colourful 'pom poms' of Yasaka Kōshin-dō",
+       "local_name": "八坂庚申堂",
+       "note": ""
+      },
+      {
+       "name": "Crowd-free bamboo groves of Kodai-ji",
+       "local_name": "高台寺",
+       "note": ""
+      },
+      {
+       "name": "Tranquil scenery at Daigo-ji",
+       "local_name": "醍醐寺",
+       "note": ""
+      },
+      {
+       "name": "Adorable rabbits of Okazaki Shrine",
+       "local_name": "岡崎神社",
+       "note": ""
+      },
+      {
+       "name": "Forgotten Fushimi Momoyama Castle",
+       "local_name": "伏見桃山城",
+       "note": ""
+      },
+      {
+       "name": "Stunning azaleas at local Nagaoka Tenmangu Shrine",
+       "local_name": "長岡天満宮",
+       "note": "Nagaokakyo"
+      },
+      {
+       "name": "Scattered Daruma dolls at Daruma-dera",
+       "local_name": "達磨寺",
+       "note": ""
+      },
+      {
+       "name": "Rare golden torii of Mikane Shrine",
+       "local_name": "御金神社",
+       "note": ""
+      },
+      {
+       "name": "Lush moss gardens of Gio-ji",
+       "local_name": "祇王寺",
+       "note": ""
+      },
+      {
+       "name": "Unique meaning of Adashino-Nenbutsu-ji",
+       "local_name": "化野念仏寺",
+       "note": ""
+      },
+      {
+       "name": "Incredible aqueduct of Nanzen-ji",
+       "local_name": "水路閣",
+       "note": ""
+      },
+      {
+       "name": "Hiding in plain sight: Shimbashi (Shirakawa Minami-dori)",
+       "local_name": "白川南通",
+       "note": "bonus"
+      }
+     ]
+    },
+    {
+     "source": "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan",
+     "url": "https://www.travelcaffeine.com/hidden-gems-kyoto-japan/",
+     "obtained_via": "curl (honest UA) + tag strip; headings in order (2019).",
+     "places": [
+      {
+       "name": "Yoshida Shrine",
+       "local_name": "吉田神社",
+       "note": ""
+      },
+      {
+       "name": "Komyo-in Temple",
+       "local_name": "光明院",
+       "note": "Tofuku-ji subtemple"
+      },
+      {
+       "name": "Shinnyodo Temple",
+       "local_name": "真如堂",
+       "note": ""
+      },
+      {
+       "name": "Kurodani Temple",
+       "local_name": "金戒光明寺",
+       "note": ""
+      },
+      {
+       "name": "Enkoji Temple",
+       "local_name": "圓光寺",
+       "note": ""
+      },
+      {
+       "name": "Honenin Temple",
+       "local_name": "法然院",
+       "note": ""
+      },
+      {
+       "name": "Jojakko-ji Temple",
+       "local_name": "常寂光寺",
+       "note": ""
+      },
+      {
+       "name": "Hojo Garden at Tofukuji Temple",
+       "local_name": "東福寺",
+       "note": ""
+      },
+      {
+       "name": "Eikando Temple",
+       "local_name": "永観堂",
+       "note": ""
+      },
+      {
+       "name": "Otagi Nenbutsu-ji Temple",
+       "local_name": "愛宕念仏寺",
+       "note": ""
+      },
+      {
+       "name": "Daitokuji Temple",
+       "local_name": "大徳寺",
+       "note": ""
+      },
+      {
+       "name": "Daikakuji Temple",
+       "local_name": "大覚寺",
+       "note": ""
+      },
+      {
+       "name": "Yoshiminedera Temple",
+       "local_name": "善峯寺",
+       "note": ""
+      },
+      {
+       "name": "Kuramadera Temple",
+       "local_name": "鞍馬寺",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "Never Ending Voyage - 32 Unforgettable Things to Do in Kyoto (Quieter Temples to Visit in Kyoto section)",
+     "url": "https://www.neverendingvoyage.com/things-to-do-in-kyoto-japan/",
+     "obtained_via": "curl (honest UA) + tag strip; only the 'Quieter Temples' section; 'Yoshida Hill Temples and Shrines' is a walk, recorded as Yoshida Hill.",
+     "places": [
+      {
+       "name": "Otagi Nenbutsu-ji Temple",
+       "local_name": "愛宕念仏寺",
+       "note": "10"
+      },
+      {
+       "name": "Jojakko-ji Temple",
+       "local_name": "常寂光寺",
+       "note": "11"
+      },
+      {
+       "name": "Kodai-ji Temple",
+       "local_name": "高台寺",
+       "note": "12"
+      },
+      {
+       "name": "Entoku-in Temple",
+       "local_name": "圓徳院",
+       "note": "13"
+      },
+      {
+       "name": "Kennin-ji Temple",
+       "local_name": "建仁寺",
+       "note": "14"
+      },
+      {
+       "name": "Yoshida Hill Temples and Shrines",
+       "local_name": "吉田山",
+       "note": "15"
+      },
+      {
+       "name": "Saihoji Moss Temple",
+       "local_name": "西芳寺",
+       "note": "16"
+      }
+     ]
+    },
+    {
+     "source": "City Unscripted - Hidden gems in Kyoto (temples section)",
+     "url": "https://www.cityunscripted.com/travel-magazine/hidden-gems-in-kyoto",
+     "obtained_via": "curl (honest UA) + tag strip; 'Temples That Feel Different Before the Crowds Arrive' headings; its neighbourhood and walk sections are recorded under area sources.",
+     "places": [
+      {
+       "name": "Gio-ji Temple",
+       "local_name": "祇王寺",
+       "note": ""
+      },
+      {
+       "name": "Otagi Nenbutsu-ji Temple",
+       "local_name": "愛宕念仏寺",
+       "note": ""
+      },
+      {
+       "name": "Shisen-do",
+       "local_name": "詩仙堂",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "Japan Web Magazine - 12 Best Hidden Gems in Kyoto",
+     "url": "https://jw-webmagazine.com/tips/hidden-gems-in-kyoto/",
+     "obtained_via": "curl (honest UA) + tag strip; headings in order (updated 2025-12-11). A tea-ceremony business, a generic 'sake brewery', a Starbucks, a sento-cafe and a cafe village (Maikoya, Sagano-yu, Dreamton Village) left out.",
+     "places": [
+      {
+       "name": "Nishiki Market",
+       "local_name": "錦市場",
+       "note": "2"
+      },
+      {
+       "name": "Samurai and Ninja Museum",
+       "local_name": "サムライ忍者ミュージアム京都",
+       "note": "3"
+      },
+      {
+       "name": "Tofukuji Temple",
+       "local_name": "東福寺",
+       "note": "4"
+      },
+      {
+       "name": "Aqueduct at Nanzenji Temple",
+       "local_name": "水路閣",
+       "note": "5"
+      },
+      {
+       "name": "Rurikoin Temple",
+       "local_name": "瑠璃光院",
+       "note": "7"
+      },
+      {
+       "name": "Shogun Mound Observatory Deck and Seiryuden Temple",
+       "local_name": "将軍塚青龍殿",
+       "note": "10"
+      },
+      {
+       "name": "Kyoto Botanical Gardens",
+       "local_name": "京都府立植物園",
+       "note": "12"
+      }
+     ]
+    },
+    {
+     "source": "Japan Wonder Travel - Hidden Gem Locations in Kyoto",
+     "url": "https://blog.japanwondertravel.com/hidden-gem-locations-in-kyoto-60589",
+     "obtained_via": "curl (honest UA) + tag strip; the Temples/Shrines chapter (2024-07-30). Day trips (Wazuka, Miyama) are outside the box and shops/cafes are left out.",
+     "places": [
+      {
+       "name": "Rokkakudo",
+       "local_name": "六角堂",
+       "note": ""
+      },
+      {
+       "name": "Nonomiya Shrine",
+       "local_name": "野宮神社",
+       "note": ""
+      },
+      {
+       "name": "Eikando",
+       "local_name": "永観堂",
+       "note": ""
+      },
+      {
+       "name": "Wakamiya Hachimangu Shrine",
+       "local_name": "",
+       "note": "not benchmarked: OpenStreetMap and Wikidata searches return only same-named shrines elsewhere"
+      }
+     ]
+    },
+    {
+     "source": "Tokyo Weekender - Kyoto: Off the Tourist Path",
+     "url": "https://www.tokyoweekender.com/travel/kyoto-off-the-tourist-path/",
+     "obtained_via": "curl (honest UA) + tag strip; headings; a tea house, a sake bar, a cafe and a soba restaurant left out as businesses.",
+     "places": [
+      {
+       "name": "Mount Kurama",
+       "local_name": "鞍馬山",
+       "note": ""
+      },
+      {
+       "name": "Hosomi Museum",
+       "local_name": "細見美術館",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "SoraNews24 - Escape the Kyoto crowds at these lesser-known spots in Arashiyama",
+     "url": "https://soranews24.com/2023/06/29/escape-the-kyoto-crowds-at-these-lesser-known-spots-in-arashiyama/",
+     "obtained_via": "curl (honest UA) + tag strip; places visited in the article (2023-06-29); the Kyo-Suiran hotel restaurant left out as a business.",
+     "places": [
+      {
+       "name": "Arashiyama Yusaitei",
+       "local_name": "嵐山祐斎亭",
+       "note": "dye artist Yusai Okuda's gallery"
+      }
+     ]
+    },
+    {
+     "source": "TripZilla - 10 Hidden Gems in Kyoto, Japan You Can't Afford to Miss",
+     "url": "https://www.tripzilla.com/kyoto-hidden-gem/12934",
+     "obtained_via": "curl (honest UA) + tag strip; headings. Kanabiki Falls, Miyama and Taiza Onsen are outside the box; a tea shop, a cafe, a confectioner and a clothing brand left out as businesses.",
+     "places": [
+      {
+       "name": "Muko-jinja Shrine",
+       "local_name": "向日神社",
+       "note": "Muko"
+      },
+      {
+       "name": "Okochi Sanso Villa",
+       "local_name": "大河内山荘",
+       "note": ""
+      },
+      {
+       "name": "Kyoto Botanical Gardens",
+       "local_name": "京都府立植物園",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "area",
+   "sources": [
+    {
+     "source": "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+     "url": "https://www.japan-guide.com/e/e2158.html",
+     "obtained_via": "curl (honest UA) + tag strip; same page as the icon list, keeping the entries typed Neighborhood, Shopping (market streets), Food and Drink (districts), Historic Site (Gion) and the mountain villages; the station building is left out.",
+     "places": [
+      {
+       "name": "Nishiki Market",
+       "local_name": "錦市場",
+       "note": "shopping"
+      },
+      {
+       "name": "Pontocho",
+       "local_name": "先斗町",
+       "note": "food and drink"
+      },
+      {
+       "name": "Higashiyama",
+       "local_name": "東山",
+       "note": "neighborhood"
+      },
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": "historic site"
+      },
+      {
+       "name": "Fushimi Sake District",
+       "local_name": "",
+       "note": "food and drink"
+      },
+      {
+       "name": "Kibune",
+       "local_name": "",
+       "note": ""
+      },
+      {
+       "name": "Kurama",
+       "local_name": "鞍馬山",
+       "note": ""
+      },
+      {
+       "name": "Ohara",
+       "local_name": "大原",
+       "note": "neighborhood"
+      },
+      {
+       "name": "Takao",
+       "local_name": "高雄",
+       "note": ""
+      },
+      {
+       "name": "Arashiyama",
+       "local_name": "嵐山",
+       "note": "neighborhood"
+      }
+     ]
+    },
+    {
+     "source": "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)",
+     "url": "https://www.lonelyplanet.com/articles/best-neighborhoods-in-kyoto",
+     "obtained_via": "curl (honest UA) + tag strip; the five sections in order and the lanes and markets named inside them.",
+     "places": [
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": "1"
+      },
+      {
+       "name": "Higashiyama",
+       "local_name": "東山",
+       "note": "2"
+      },
+      {
+       "name": "Sannen-zaka",
+       "local_name": "産寧坂",
+       "note": "named in Higashiyama"
+      },
+      {
+       "name": "Ninen-zaka",
+       "local_name": "二寧坂",
+       "note": "named in Higashiyama"
+      },
+      {
+       "name": "Path of Philosophy",
+       "local_name": "哲学の道",
+       "note": "named in Higashiyama"
+      },
+      {
+       "name": "Ponto-chō",
+       "local_name": "先斗町",
+       "note": "3"
+      },
+      {
+       "name": "Fushimi",
+       "local_name": "",
+       "note": "4"
+      },
+      {
+       "name": "Nakagyō",
+       "local_name": "中京区",
+       "note": "5"
+      },
+      {
+       "name": "Nishiki Market",
+       "local_name": "錦市場",
+       "note": "named in Nakagyo"
+      }
+     ]
+    },
+    {
+     "source": "Rakuten Travel - A Guide to Kyoto's Key Neighborhoods",
+     "url": "https://travel.rakuten.com/contents/usa/en-us/guide/kyoto-neighborhood-guide/",
+     "obtained_via": "curl (honest UA) + tag strip; headings in order.",
+     "places": [
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": "1"
+      },
+      {
+       "name": "Arashiyama",
+       "local_name": "嵐山",
+       "note": "2"
+      },
+      {
+       "name": "Fushimi",
+       "local_name": "",
+       "note": "3"
+      },
+      {
+       "name": "Higashiyama",
+       "local_name": "東山",
+       "note": "4"
+      }
+     ]
+    },
+    {
+     "source": "Kyoto In Your Pocket - Kyoto neighbourhood guide",
+     "url": "https://www.inyourpocket.com/japan/kyoto/articles/kyoto-neighbourhood-guide",
+     "obtained_via": "curl (honest UA) + tag strip; district headings (2026-11). Broad station/downtown/central/northwest headings left out as not locatable districts; Northern Higashiyama is recorded as Higashiyama.",
+     "places": [
+      {
+       "name": "Southern Higashiyama",
+       "local_name": "東山",
+       "note": ""
+      },
+      {
+       "name": "Gion",
+       "local_name": "祇園",
+       "note": ""
+      },
+      {
+       "name": "Pontocho",
+       "local_name": "先斗町",
+       "note": "with Downtown"
+      },
+      {
+       "name": "Okazaki",
+       "local_name": "岡崎公園",
+       "note": "with Northern Higashiyama"
+      },
+      {
+       "name": "Arashiyama",
+       "local_name": "嵐山",
+       "note": ""
+      },
+      {
+       "name": "Sagano",
+       "local_name": "嵯峨野",
+       "note": ""
+      },
+      {
+       "name": "Fushimi",
+       "local_name": "",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "My Japan Notes (japan365days) - Five Geisha Districts (Gokagai) in Kyoto",
+     "url": "https://www.japan365days.com/five_geisha_districts_in_kyoto.php",
+     "obtained_via": "curl (honest UA) + tag strip; the five hanamachi headings.",
+     "places": [
+      {
+       "name": "Gion Kobu",
+       "local_name": "祇園",
+       "note": ""
+      },
+      {
+       "name": "Gion Higashi",
+       "local_name": "祇園東",
+       "note": ""
+      },
+      {
+       "name": "Pontocho",
+       "local_name": "先斗町",
+       "note": ""
+      },
+      {
+       "name": "Miyagawacho",
+       "local_name": "宮川町",
+       "note": ""
+      },
+      {
+       "name": "Kamishichiken",
+       "local_name": "上七軒",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "Wakaabuja - A Traditional Street in Kyoto, Japan: 7 Real Streets Worth Walking",
+     "url": "https://wakaabuja.com/traditional-street-kyoto-japan/",
+     "obtained_via": "curl (honest UA) + tag strip; numbered streets (2026-10); 'the lanes around Yasaka Shrine' left out as vague.",
+     "places": [
+      {
+       "name": "Hanamikoji, Gion",
+       "local_name": "花見小路通",
+       "note": "1"
+      },
+      {
+       "name": "Shirakawa-dori",
+       "local_name": "白川南通",
+       "note": "2"
+      },
+      {
+       "name": "Pontocho",
+       "local_name": "先斗町",
+       "note": "3"
+      },
+      {
+       "name": "Ninenzaka",
+       "local_name": "二寧坂",
+       "note": "4"
+      },
+      {
+       "name": "Sannenzaka",
+       "local_name": "産寧坂",
+       "note": "5"
+      },
+      {
+       "name": "Ishibei-koji",
+       "local_name": "石塀小路",
+       "note": "6"
+      }
+     ]
+    },
+    {
+     "source": "Maikoya - Shopping Streets and Shopping Districts in Kyoto",
+     "url": "https://mai-ko.com/travel/japan/souvenir-shops-and-gift-shops/shopping-streets-and-shopping-districts-in-kyoto/",
+     "obtained_via": "curl (honest UA) + tag strip; districts, markets and streets named in the five sections; department stores and malls left out.",
+     "places": [
+      {
+       "name": "Teramachi",
+       "local_name": "寺町京極商店街",
+       "note": "downtown"
+      },
+      {
+       "name": "Shinkyogoku",
+       "local_name": "新京極",
+       "note": "downtown"
+      },
+      {
+       "name": "Nishiki Market",
+       "local_name": "錦市場",
+       "note": "downtown"
+      },
+      {
+       "name": "Kobo-san market at To-ji",
+       "local_name": "東寺",
+       "note": "flea market on the 21st"
+      },
+      {
+       "name": "Tenjin-san market at Kitano Tenmangu",
+       "local_name": "北野天満宮",
+       "note": "flea market on the 25th"
+      },
+      {
+       "name": "Higashiyama District",
+       "local_name": "東山",
+       "note": ""
+      },
+      {
+       "name": "Kawaramachi street",
+       "local_name": "河原町",
+       "note": ""
+      },
+      {
+       "name": "Shijo Street",
+       "local_name": "四条通",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "MagicalTrip - Best Kyoto shopping streets and places to go shopping",
+     "url": "https://www.magical-trip.com/media/best-kyoto-shopping-streets-places-to-go-shopping/",
+     "obtained_via": "curl (honest UA) + tag strip; headings; individual stores and the station building left out.",
+     "places": [
+      {
+       "name": "Nishiki Ichiba",
+       "local_name": "錦市場",
+       "note": ""
+      },
+      {
+       "name": "Shinkyogoku Arcade",
+       "local_name": "新京極",
+       "note": ""
+      },
+      {
+       "name": "Shijo Kawaramachi",
+       "local_name": "河原町",
+       "note": "entertainment district"
+      },
+      {
+       "name": "Shijo Dori",
+       "local_name": "四条通",
+       "note": ""
+      },
+      {
+       "name": "Kawaramachi Dori",
+       "local_name": "河原町",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "source": "Kyoto City Official Travel Guide (kyoto.travel) - Hidden Gems of Kyoto",
+     "url": "https://kyoto.travel/en/hidden-gems/",
+     "obtained_via": "curl (honest UA) + tag strip; the six outskirts districts the city promotes as 'Hidden Gems of Kyoto'.",
+     "places": [
+      {
+       "name": "Keihoku Area",
+       "local_name": "京北",
+       "note": ""
+      },
+      {
+       "name": "Ohara Area",
+       "local_name": "大原",
+       "note": ""
+      },
+      {
+       "name": "Takao Area",
+       "local_name": "高雄",
+       "note": ""
+      },
+      {
+       "name": "Yamashina Area",
+       "local_name": "山科",
+       "note": ""
+      },
+      {
+       "name": "Nishikyo Area",
+       "local_name": "西京区",
+       "note": ""
+      },
+      {
+       "name": "Fushimi Area",
+       "local_name": "",
+       "note": "inland port town with canals and sake breweries"
+      }
+     ]
+    },
+    {
+     "source": "City Unscripted - Hidden gems in Kyoto (neighbourhood and walk sections)",
+     "url": "https://www.cityunscripted.com/travel-magazine/hidden-gems-in-kyoto",
+     "obtained_via": "curl (honest UA) + tag strip; 'Kyoto Neighborhoods That Still Move at Their Own Pace' and 'Walks That Show a Quieter Side of Kyoto' headings (2026-06).",
+     "places": [
+      {
+       "name": "Fushimi",
+       "local_name": "",
+       "note": "sake streets and canals"
+      },
+      {
+       "name": "Nishijin",
+       "local_name": "西陣",
+       "note": "textile streets"
+      },
+      {
+       "name": "Demachiyanagi",
+       "local_name": "出町柳",
+       "note": ""
+      },
+      {
+       "name": "Lake Biwa Canal",
+       "local_name": "琵琶湖疏水",
+       "note": "walk"
+      },
+      {
+       "name": "Kurama and Kibune",
+       "local_name": "鞍馬山",
+       "note": "walk; counted for both villages"
+      },
+      {
+       "name": "Yoshida Hill",
+       "local_name": "吉田山",
+       "note": "walk"
+      }
+     ]
+    },
+    {
+     "source": "Inside Kyoto - Kyoto District Map",
+     "url": "https://www.insidekyoto.com/kyoto-secret-spots",
+     "obtained_via": "curl (honest UA) + tag strip; the district list in the site's sidebar (same on every page). Central Kyoto, Northwest Kyoto, Downtown Kyoto, Kyoto Station Area and South East Kyoto left out as not locatable districts; Northern and Southern Higashiyama recorded as Higashiyama.",
+     "places": [
+      {
+       "name": "Arashiyama",
+       "local_name": "嵐山",
+       "note": ""
+      },
+      {
+       "name": "Nishijin",
+       "local_name": "西陣",
+       "note": ""
+      },
+      {
+       "name": "Northern Higashiyama",
+       "local_name": "東山",
+       "note": ""
+      },
+      {
+       "name": "Southern Higashiyama",
+       "local_name": "東山",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "closed",
+   "closed": [
+    {
+     "name": "Koto-in (Daitoku-ji subtemple)",
+     "local_name": "高桐院",
+     "status": "closed",
+     "year": null,
+     "evidence_url": "https://www.japan-guide.com/e/e3910.html",
+     "note": "japan-guide's Daitokuji page: 'Kotoin (currently closed indefinitely)'; Inside Kyoto's secret-spots list and Lonely Planet's POI directory still list it."
+    },
+    {
+     "name": "Kyoto Tower Bathhouse Yuu (Kyoto Tower basement public bath)",
+     "local_name": null,
+     "status": "closed",
+     "year": "2021",
+     "evidence_url": "https://soranews24.com/2021/05/19/iconic-kyoto-tower-bathhouse-closes-due-to-coronavirus/",
+     "note": "the basement public bath under Kyoto Tower closed for good; name chosen so evaluate.py's name match does not shadow Kyoto Tower itself (no Japanese name for the same reason)."
+    },
+    {
+     "name": "Umekoji Steam Locomotive Museum",
+     "local_name": "梅小路蒸気機関車館",
+     "status": "relocated",
+     "year": "2015",
+     "relocated_to": "Kyoto Railway Museum (京都鉄道博物館), same site, opened 2016",
+     "evidence_url": "https://www.railwaymagazine.co.uk/435/kyoto-museum-reopens-bigger-and-better/"
+    },
+    {
+     "name": "Kyoto Museum of Traditional Crafts (Fureaikan)",
+     "local_name": null,
+     "status": "relocated",
+     "year": "2020",
+     "relocated_to": "renamed Kyoto Museum of Crafts and Design (京都伝統産業ミュージアム) in the same Miyako Messe basement",
+     "evidence_url": "https://kmtc.jp/en/news/2019/08/13/3079/",
+     "note": "Frommer's still lists the old name."
+    }
+   ]
+  }
+ ],
+ "merged": [
+  {
+   "names": [
+    "Nijo Castle",
+    "Nijō Castle",
+    "Nijō-jō",
+    "Nijo-jo",
+    "二条城"
+   ],
+   "kind": "icon_candidate",
+   "category": "historic",
+   "also_ok_categories": [
+    "architecture"
+   ],
+   "wikipedia": "en:Nijō Castle",
+   "what": "Tokugawa shogun's castle and Ninomaru Palace, Nakagyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary",
+    "Frommer's - Kyoto Attractions",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto Railway Museum",
+    "京都鉄道博物館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "en:Kyoto Railway Museum",
+   "what": "JR West railway museum, Shimogyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)"
+   ]
+  },
+  {
+   "names": [
+    "Sento Imperial Palace",
+    "Sento Gosho",
+    "Sentō Imperial Palace",
+    "仙洞御所"
+   ],
+   "kind": "icon_candidate",
+   "category": "historic",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:仙洞御所",
+   "what": "retired emperors' palace garden, Kamigyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Nishiki Market",
+    "Nishiki Ichiba",
+    "錦市場"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "entertainment"
+   ],
+   "wikipedia": "en:Nishiki Market",
+   "what": "covered food market street, Nakagyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary"
+   ],
+   "gem_sources": [
+    "Japan Web Magazine - 12 Best Hidden Gems in Kyoto"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)",
+    "Maikoya - Shopping Streets and Shopping Districts in Kyoto",
+    "MagicalTrip - Best Kyoto shopping streets and places to go shopping"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto Imperial Palace",
+    "Kyoto Gosho",
+    "京都御所"
+   ],
+   "kind": "icon_candidate",
+   "category": "historic",
+   "also_ok_categories": [
+    "architecture"
+   ],
+   "wikipedia": "en:Kyoto Imperial Palace",
+   "what": "former imperial palace, Kamigyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Frommer's - Kyoto Attractions"
+   ]
+  },
+  {
+   "names": [
+    "Pontocho",
+    "Ponto-chō",
+    "Pontochō",
+    "先斗町"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "entertainment",
+    "historic"
+   ],
+   "wikipedia": "en:Pontochō",
+   "what": "narrow dining lane and geisha district by the Kamo river, Nakagyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)",
+    "Kyoto In Your Pocket - Kyoto neighbourhood guide",
+    "My Japan Notes (japan365days) - Five Geisha Districts (Gokagai) in Kyoto",
+    "Wakaabuja - A Traditional Street in Kyoto, Japan: 7 Real Streets Worth Walking"
+   ]
+  },
+  {
+   "names": [
+    "Nijo Jinya",
+    "Nijō Jin'ya",
+    "二条陣屋"
+   ],
+   "kind": "icon_candidate",
+   "category": "historic",
+   "also_ok_categories": [
+    "architecture"
+   ],
+   "wikipedia": "ja:二条陣屋",
+   "what": "Edo-period inn with hidden defences, Nakagyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)"
+   ]
+  },
+  {
+   "names": [
+    "Nishi Hongan-ji",
+    "Nishi Honganji",
+    "西本願寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Nishi Hongan-ji",
+   "what": "head temple of Jodo Shinshu Honganji-ha, Shimogyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Higashi Hongan-ji",
+    "Higashi Honganji",
+    "東本願寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Higashi Hongan-ji",
+   "what": "head temple of Jodo Shinshu Otani-ha, Shimogyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "teamLab Biovortex Kyoto",
+    "teamLab Biovortex",
+    "チームラボ バイオヴォルテックス 京都"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [
+    "entertainment"
+   ],
+   "wikipedia": "",
+   "what": "immersive digital art museum (2025), Minami",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto International Manga Museum",
+    "Kyoto Manga Museum",
+    "京都国際マンガミュージアム"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "en:Kyoto International Manga Museum",
+   "what": "manga museum in a former school, Nakagyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "Frommer's - Kyoto Attractions",
+    "Time Out - The best sights and museums of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto Aquarium",
+    "京都水族館"
+   ],
+   "kind": "icon_candidate",
+   "category": "entertainment",
+   "also_ok_categories": [
+    "museum",
+    "nature"
+   ],
+   "wikipedia": "en:Kyoto Aquarium",
+   "what": "aquarium in Umekoji Park, Shimogyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto Station",
+    "Kyoto Station Building",
+    "京都駅"
+   ],
+   "kind": "icon_candidate",
+   "category": "architecture",
+   "also_ok_categories": [
+    "view"
+   ],
+   "wikipedia": "en:Kyoto Station",
+   "what": "futuristic station building, Shimogyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto Tower",
+    "京都タワー"
+   ],
+   "kind": "icon_candidate",
+   "category": "view",
+   "also_ok_categories": [
+    "architecture"
+   ],
+   "wikipedia": "en:Kyoto Tower",
+   "what": "observation tower opposite the station, Shimogyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ]
+  },
+  {
+   "names": [
+    "Kiyomizu-dera",
+    "Kiyomizudera",
+    "Kiyomizu Temple",
+    "清水寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic",
+    "view"
+   ],
+   "wikipedia": "en:Kiyomizu-dera",
+   "what": "temple with a wooden stage over the hillside, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)",
+    "Frommer's - Kyoto Attractions",
+    "Time Out - The best sights and museums of Kyoto",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)",
+    "AFAR - The Best Things to Do in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Higashiyama",
+    "Higashiyama District",
+    "Southern Higashiyama",
+    "東山"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Higashiyama-ku, Kyoto",
+   "what": "historic district around Kiyomizu-dera and Gion",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)",
+    "Rakuten Travel - A Guide to Kyoto's Key Neighborhoods",
+    "Kyoto In Your Pocket - Kyoto neighbourhood guide",
+    "Maikoya - Shopping Streets and Shopping Districts in Kyoto",
+    "Inside Kyoto - Kyoto District Map"
+   ]
+  },
+  {
+   "names": [
+    "Ginkaku-ji",
+    "Ginkakuji",
+    "Silver Pavilion",
+    "Jisho-ji",
+    "銀閣寺",
+    "慈照寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Ginkaku-ji",
+   "what": "Silver Pavilion temple and garden, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "Frommer's - Kyoto Attractions",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Nanzen-ji",
+    "Nanzenji",
+    "南禅寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Nanzen-ji",
+   "what": "Zen head temple with the brick aqueduct, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Time Out - The best sights and museums of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto National Museum",
+    "京都国立博物館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "en:Kyoto National Museum",
+   "what": "national museum of art and history, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Frommer's - Kyoto Attractions",
+    "Time Out - The best sights and museums of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Kennin-ji",
+    "Kenninji",
+    "建仁寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Kennin-ji",
+   "what": "Kyoto's oldest Zen temple, Gion, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ],
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss",
+    "Never Ending Voyage - 32 Unforgettable Things to Do in Kyoto (Quieter Temples to Visit in Kyoto section)"
+   ]
+  },
+  {
+   "names": [
+    "Philosopher's Path",
+    "Philosopher's Walk",
+    "Path of Philosophy",
+    "Tetsugaku-no-michi",
+    "哲学の道"
+   ],
+   "kind": "area",
+   "category": "nature",
+   "also_ok_categories": [
+    "neighborhood"
+   ],
+   "wikipedia": "en:Philosopher's Walk",
+   "what": "canal-side path from Nanzen-ji to Ginkaku-ji, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Condé Nast Traveler - The Best Things to Do in Kyoto",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary"
+   ],
+   "area_sources": [
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)"
+   ]
+  },
+  {
+   "names": [
+    "Kodai-ji",
+    "Kōdai-ji",
+    "Kodaiji",
+    "高台寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic",
+    "nature"
+   ],
+   "wikipedia": "en:Kōdai-ji",
+   "what": "temple built for Toyotomi Hideyoshi, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Frommer's - Kyoto Attractions"
+   ],
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss",
+    "Never Ending Voyage - 32 Unforgettable Things to Do in Kyoto (Quieter Temples to Visit in Kyoto section)"
+   ]
+  },
+  {
+   "names": [
+    "Shoren-in",
+    "Shōren-in",
+    "Shorenin",
+    "青蓮院"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Shōren-in",
+   "what": "Tendai temple with camphor trees, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Heian Shrine",
+    "Heian-jingu",
+    "Heian Jingū",
+    "平安神宮"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Heian Shrine",
+   "what": "shrine modelled on the Heian palace, Okazaki, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Frommer's - Kyoto Attractions"
+   ]
+  },
+  {
+   "names": [
+    "Chion-in",
+    "Chionin",
+    "知恩院"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Chion-in",
+   "what": "head temple of Jodo Buddhism with a giant gate, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Eikan-do",
+    "Eikandō",
+    "Eikando",
+    "Zenrin-ji",
+    "永観堂",
+    "禅林寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Eikan-dō Zenrin-ji",
+   "what": "temple famed for autumn leaves, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ],
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan",
+    "Japan Wonder Travel - Hidden Gem Locations in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Gion",
+    "Gion Kobu",
+    "祇園",
+    "祇園甲部"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic",
+    "entertainment"
+   ],
+   "wikipedia": "en:Gion",
+   "what": "geisha district, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+    "Condé Nast Traveler - The Best Things to Do in Kyoto",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)",
+    "Rakuten Travel - A Guide to Kyoto's Key Neighborhoods",
+    "Kyoto In Your Pocket - Kyoto neighbourhood guide",
+    "My Japan Notes (japan365days) - Five Geisha Districts (Gokagai) in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Shogunzuka",
+    "Shogunzuka Mound",
+    "Seiryuden",
+    "将軍塚青龍殿",
+    "将軍塚"
+   ],
+   "kind": "icon_candidate",
+   "category": "view",
+   "also_ok_categories": [
+    "religious"
+   ],
+   "wikipedia": "ja:将軍塚",
+   "what": "hilltop Seiryuden hall with an observation deck, Yamashina/Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "gem_sources": [
+    "Japan Web Magazine - 12 Best Hidden Gems in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Shinnyo-do",
+    "Shinnyodo",
+    "真如堂",
+    "真正極楽寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:真正極楽寺",
+   "what": "temple on Yoshida hill known for autumn colour, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Yasaka Shrine",
+    "Yasaka-jinja",
+    "八坂神社"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Yasaka Shrine",
+   "what": "shrine of the Gion Festival, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)"
+   ]
+  },
+  {
+   "names": [
+    "Maruyama Park",
+    "Maruyama-koen",
+    "Maruyama-kōen",
+    "円山公園"
+   ],
+   "kind": "icon_candidate",
+   "category": "nature",
+   "also_ok_categories": [],
+   "wikipedia": "en:Maruyama Park (Kyoto)",
+   "what": "cherry-blossom park behind Yasaka Shrine, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Fushimi Inari-taisha",
+    "Fushimi Inari Taisha",
+    "Fushimi Inari Shrine",
+    "伏見稲荷大社"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Fushimi Inari-taisha",
+   "what": "shrine with thousands of torii up Mt Inari, Fushimi",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)",
+    "AFAR - The Best Things to Do in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Daigo-ji",
+    "Daigoji",
+    "醍醐寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Daigo-ji",
+   "what": "Shingon temple complex with a 10th-century pagoda, Fushimi",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ],
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ]
+  },
+  {
+   "names": [
+    "Tofuku-ji",
+    "Tōfuku-ji",
+    "Tofukuji",
+    "東福寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic",
+    "nature"
+   ],
+   "wikipedia": "en:Tōfuku-ji",
+   "what": "Zen temple famed for autumn leaves and its hojo gardens, Higashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ],
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan",
+    "Japan Web Magazine - 12 Best Hidden Gems in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "To-ji",
+    "Tō-ji",
+    "Toji",
+    "東寺",
+    "教王護国寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Tō-ji",
+   "what": "temple with Japan's tallest wooden pagoda and the Kobo-san market, Minami",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Condé Nast Traveler - The Best Things to Do in Kyoto",
+    "Time Out - The best sights and museums of Kyoto"
+   ],
+   "area_sources": [
+    "Maikoya - Shopping Streets and Shopping Districts in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Fushimi",
+    "Fushimi Sake District"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Fushimi-ku, Kyoto",
+   "what": "sake-brewing district with canals, Fushimi",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)",
+    "Rakuten Travel - A Guide to Kyoto's Key Neighborhoods",
+    "Kyoto In Your Pocket - Kyoto neighbourhood guide",
+    "Kyoto City Official Travel Guide (kyoto.travel) - Hidden Gems of Kyoto",
+    "City Unscripted - Hidden gems in Kyoto (neighbourhood and walk sections)"
+   ]
+  },
+  {
+   "names": [
+    "Kinkaku-ji",
+    "Kinkakuji",
+    "Golden Pavilion",
+    "Rokuon-ji",
+    "金閣寺",
+    "鹿苑寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Kinkaku-ji",
+   "what": "Golden Pavilion temple, Kita",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)",
+    "Frommer's - Kyoto Attractions",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)",
+    "AFAR - The Best Things to Do in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Shugaku-in Imperial Villa",
+    "Shugakuin Imperial Villa",
+    "Shūgaku-in Rikyū",
+    "修学院離宮"
+   ],
+   "kind": "icon_candidate",
+   "category": "historic",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Shugaku-in Imperial Villa",
+   "what": "imperial villa with terraced gardens, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)"
+   ]
+  },
+  {
+   "names": [
+    "Ninna-ji",
+    "Ninnaji",
+    "仁和寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Ninna-ji",
+   "what": "former imperial temple with a five-storey pagoda, Ukyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Kibune"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:貴船",
+   "what": "mountain village with riverside dining, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "City Unscripted - Hidden gems in Kyoto (neighbourhood and walk sections)"
+   ]
+  },
+  {
+   "names": [
+    "Kifune Shrine",
+    "Kibune Shrine",
+    "Kifune-jinja",
+    "貴船神社"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Kifune Shrine",
+   "what": "water-god shrine with lantern-lined steps, Kibune, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)"
+   ]
+  },
+  {
+   "names": [
+    "Kurama",
+    "Mount Kurama",
+    "鞍馬山"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "",
+   "what": "mountain village and temple area, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "gem_sources": [
+    "Tokyo Weekender - Kyoto: Off the Tourist Path"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "City Unscripted - Hidden gems in Kyoto (neighbourhood and walk sections)"
+   ]
+  },
+  {
+   "names": [
+    "Kurama-dera",
+    "Kuramadera",
+    "鞍馬寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Kurama-dera",
+   "what": "mountain temple at Kurama, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Ohara",
+    "Ōhara",
+    "大原"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "",
+   "what": "rural valley of temples, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "Kyoto City Official Travel Guide (kyoto.travel) - Hidden Gems of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Ryoan-ji",
+    "Ryōan-ji",
+    "Ryoanji",
+    "龍安寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Ryōan-ji",
+   "what": "Zen temple with the famous rock garden, Ukyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "Frommer's - Kyoto Attractions",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Sanzen-in",
+    "Sanzenin",
+    "三千院"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Sanzen-in",
+   "what": "moss-garden temple in Ohara, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ]
+  },
+  {
+   "names": [
+    "Takao",
+    "高雄"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "",
+   "what": "wooded valley of temples, Ukyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "Kyoto City Official Travel Guide (kyoto.travel) - Hidden Gems of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Enryaku-ji",
+    "Enryakuji",
+    "Mount Hiei",
+    "Hieizan",
+    "延暦寺",
+    "比叡山"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature",
+    "view"
+   ],
+   "wikipedia": "en:Enryaku-ji",
+   "what": "Tendai head temple on Mount Hiei",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Daitoku-ji",
+    "Daitokuji",
+    "大徳寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Daitoku-ji",
+   "what": "Zen temple complex with many subtemples, Kita",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)"
+   ],
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Shimogamo Shrine",
+    "Shimogamo-jinja",
+    "Kamomioya Shrine",
+    "下鴨神社",
+    "賀茂御祖神社"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic",
+    "nature"
+   ],
+   "wikipedia": "en:Shimogamo Shrine",
+   "what": "ancient shrine in the Tadasu no Mori forest, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Kamigamo Shrine",
+    "Kamigamo-jinja",
+    "Kamowakeikazuchi Shrine",
+    "上賀茂神社",
+    "賀茂別雷神社"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Kamigamo Shrine",
+   "what": "ancient shrine with sand cones, Kita",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Condé Nast Traveler - The Best Things to Do in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Kitano Tenmangu",
+    "Kitano Tenman-gū",
+    "Kitano Tenmangū",
+    "北野天満宮"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Kitano Tenman-gū",
+   "what": "shrine to Sugawara no Michizane with a monthly market, Kamigyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Time Out - The best sights and museums of Kyoto"
+   ],
+   "area_sources": [
+    "Maikoya - Shopping Streets and Shopping Districts in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Enko-ji",
+    "Enkoji",
+    "Enkō-ji",
+    "圓光寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:円光寺 (京都市左京区)",
+   "what": "temple with a celebrated garden, Ichijoji, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Manshu-in",
+    "Manshuin",
+    "曼殊院"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Manshu-in",
+   "what": "temple with a karesansui garden near Shugakuin, Sakyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots"
+   ]
+  },
+  {
+   "names": [
+    "Arashiyama",
+    "嵐山"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Arashiyama",
+   "what": "riverside district at the western hills",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)"
+   ],
+   "area_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Neighborhood, Shopping, Food and Drink and village entries only)",
+    "Rakuten Travel - A Guide to Kyoto's Key Neighborhoods",
+    "Kyoto In Your Pocket - Kyoto neighbourhood guide",
+    "Inside Kyoto - Kyoto District Map"
+   ]
+  },
+  {
+   "names": [
+    "Saiho-ji",
+    "Saihō-ji",
+    "Koke-dera",
+    "Kokedera",
+    "Moss Temple",
+    "西芳寺",
+    "苔寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Saihō-ji (Kyoto)",
+   "what": "moss temple, reservation only, Nishikyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+    "Condé Nast Traveler - The Best Things to Do in Kyoto",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)",
+    "AFAR - The Best Things to Do in Kyoto"
+   ],
+   "gem_sources": [
+    "Never Ending Voyage - 32 Unforgettable Things to Do in Kyoto (Quieter Temples to Visit in Kyoto section)"
+   ]
+  },
+  {
+   "names": [
+    "Katsura Imperial Villa",
+    "Katsura Rikyu",
+    "Katsura Rikyū",
+    "桂離宮"
+   ],
+   "kind": "icon_candidate",
+   "category": "historic",
+   "also_ok_categories": [
+    "nature",
+    "architecture"
+   ],
+   "wikipedia": "en:Katsura Imperial Villa",
+   "what": "imperial villa and stroll garden, Nishikyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Yoshimine-dera",
+    "Yoshiminedera",
+    "善峯寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "view"
+   ],
+   "wikipedia": "en:Yoshimine-dera",
+   "what": "mountain temple with a long pine and city views, Nishikyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ],
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Daikaku-ji",
+    "Daikakuji",
+    "大覚寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic",
+    "nature"
+   ],
+   "wikipedia": "en:Daikaku-ji",
+   "what": "former imperial villa temple on Osawa Pond, Ukyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)"
+   ],
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Tenryu-ji",
+    "Tenryū-ji",
+    "Tenryuji",
+    "天龍寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic",
+    "nature"
+   ],
+   "wikipedia": "en:Tenryū-ji",
+   "what": "head Zen temple of Arashiyama with Muso Soseki's garden, Ukyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Myoshin-ji",
+    "Myōshin-ji",
+    "Myoshinji",
+    "妙心寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Myōshin-ji",
+   "what": "large Zen temple complex, Ukyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Toei Kyoto Studio Park",
+    "Toei Uzumasa Eigamura",
+    "Uzumasa Kyoto Village",
+    "東映太秦映画村"
+   ],
+   "kind": "icon_candidate",
+   "category": "entertainment",
+   "also_ok_categories": [
+    "museum"
+   ],
+   "wikipedia": "en:Toei Kyoto Studio Park",
+   "what": "film-set theme park, Uzumasa, Ukyo",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Rough Guides - Kyoto travel guide (What to see in Kyoto, plus sight sections)",
+    "Frommer's - Kyoto Attractions",
+    "Time Out - The best sights and museums of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Hozugawa River Boat Ride",
+    "Hozugawa Cruise",
+    "Hozu River Cruise",
+    "Hozugawa Kudari",
+    "Hozu River Boat Ride",
+    "保津川下り"
+   ],
+   "kind": "icon_candidate",
+   "category": "entertainment",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "",
+   "what": "boat ride down the Hozu gorge from Kameoka to Arashiyama",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ]
+  },
+  {
+   "names": [
+    "Sagano Romantic Train",
+    "Sagano Scenic Railway",
+    "Sagano Torokko",
+    "嵯峨野観光鉄道"
+   ],
+   "kind": "icon_candidate",
+   "category": "entertainment",
+   "also_ok_categories": [
+    "view",
+    "nature"
+   ],
+   "wikipedia": "en:Sagano Scenic Railway",
+   "what": "sightseeing train through the Hozu gorge",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)",
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)"
+   ]
+  },
+  {
+   "names": [
+    "Yamazaki Distillery",
+    "Suntory Yamazaki Distillery",
+    "サントリー山崎蒸溜所"
+   ],
+   "kind": "icon_candidate",
+   "category": "entertainment",
+   "also_ok_categories": [
+    "museum"
+   ],
+   "wikipedia": "en:Yamazaki Distillery",
+   "what": "Suntory whisky distillery, Shimamoto",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ]
+  },
+  {
+   "names": [
+    "Muko Bamboo Path",
+    "Takenokomichi",
+    "竹の径"
+   ],
+   "kind": "icon_candidate",
+   "category": "nature",
+   "also_ok_categories": [],
+   "wikipedia": "",
+   "what": "bamboo walking path, Muko",
+   "icon_sources": [
+    "japan-guide.com - Kyoto: Top attractions in Kyoto (Recommended sort, by district)"
+   ]
+  },
+  {
+   "names": [
+    "Arashiyama Bamboo Grove",
+    "Sagano Bamboo Forest",
+    "Bamboo Grove",
+    "Chikurin-no-Komichi",
+    "竹林の小径"
+   ],
+   "kind": "icon_candidate",
+   "category": "nature",
+   "also_ok_categories": [],
+   "wikipedia": "ja:竹林の小径",
+   "what": "bamboo path in Sagano, Arashiyama",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary"
+   ]
+  },
+  {
+   "names": [
+    "Arashiyama Monkey Park Iwatayama",
+    "Iwatayama Monkey Park",
+    "Monkey Park Iwatayama",
+    "嵐山モンキーパークいわたやま"
+   ],
+   "kind": "icon_candidate",
+   "category": "nature",
+   "also_ok_categories": [
+    "entertainment",
+    "view"
+   ],
+   "wikipedia": "en:Iwatayama Monkey Park",
+   "what": "hilltop monkey park with city views, Arashiyama",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Time Out - The best sights and museums of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Byodo-in",
+    "Byōdō-in",
+    "Byodoin",
+    "平等院"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Byōdō-in",
+   "what": "Phoenix Hall temple, Uji",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto Imperial Palace Park",
+    "Kyoto Gyoen",
+    "Kyoto Gyoen National Garden",
+    "京都御苑"
+   ],
+   "kind": "icon_candidate",
+   "category": "nature",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "ja:京都御苑",
+   "what": "park around the Imperial Palace, Kamigyo",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "AFAR - The Best Things to Do in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Sanjusangen-do",
+    "Sanjūsangen-dō",
+    "Sanjusangendo",
+    "三十三間堂",
+    "蓮華王院"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Sanjūsangen-dō",
+   "what": "hall of 1,001 Kannon statues, Higashiyama",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Frommer's - Kyoto Attractions",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Togetsukyo Bridge",
+    "Togetsu-kyō",
+    "Togetsukyo",
+    "渡月橋"
+   ],
+   "kind": "icon_candidate",
+   "category": "architecture",
+   "also_ok_categories": [
+    "view",
+    "historic"
+   ],
+   "wikipedia": "ja:渡月橋",
+   "what": "bridge over the Katsura river, Arashiyama",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Funaoka Onsen",
+    "船岡温泉"
+   ],
+   "kind": "icon_candidate",
+   "category": "entertainment",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "ja:船岡温泉",
+   "what": "historic public bath, Kita",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto Botanical Gardens",
+    "Kyoto Botanical Garden",
+    "京都府立植物園"
+   ],
+   "kind": "icon_candidate",
+   "category": "nature",
+   "also_ok_categories": [],
+   "wikipedia": "en:Kyoto Botanical Garden",
+   "what": "prefectural botanical garden, Sakyo",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ],
+   "gem_sources": [
+    "Japan Web Magazine - 12 Best Hidden Gems in Kyoto",
+    "TripZilla - 10 Hidden Gems in Kyoto, Japan You Can't Afford to Miss"
+   ]
+  },
+  {
+   "names": [
+    "National Museum of Modern Art, Kyoto",
+    "MoMAK",
+    "京都国立近代美術館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "en:National Museum of Modern Art, Kyoto",
+   "what": "modern art museum, Okazaki, Sakyo",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Time Out - The best sights and museums of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Nonomiya Shrine",
+    "Nonomiya-jinja",
+    "野宮神社"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [],
+   "wikipedia": "en:Nonomiya Shrine",
+   "what": "small shrine with a black torii in the bamboo, Sagano",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ],
+   "gem_sources": [
+    "Japan Wonder Travel - Hidden Gem Locations in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Okochi Sanso",
+    "Ōkōchi Sansō",
+    "Okochi Sanso Villa",
+    "大河内山荘"
+   ],
+   "kind": "icon_candidate",
+   "category": "nature",
+   "also_ok_categories": [
+    "historic",
+    "view"
+   ],
+   "wikipedia": "en:Ōkōchi Sansō",
+   "what": "actor's hillside villa garden, Arashiyama",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Lonely Planet - 15 of the best things to do in Kyoto (article)",
+    "PlanetWare - Kyoto's 10 Most Amazing Tourist Attractions To Add To Your Itinerary"
+   ],
+   "gem_sources": [
+    "TripZilla - 10 Hidden Gems in Kyoto, Japan You Can't Afford to Miss"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto City KYOCERA Museum of Art",
+    "Kyoto Municipal Museum of Art",
+    "京都市京セラ美術館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [
+    "architecture"
+   ],
+   "wikipedia": "ja:京都市美術館",
+   "what": "municipal art museum, Okazaki, Sakyo",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Gekkeikan Okura Sake Museum",
+    "Gekkeikan Ōkura Museum",
+    "月桂冠大倉記念館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "ja:月桂冠大倉記念館",
+   "what": "sake brewery museum, Fushimi",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Jingo-ji",
+    "Jingoji",
+    "神護寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Jingo-ji",
+   "what": "mountain temple at Takao, Ukyo",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto State Guest House",
+    "Kyoto Geihinkan",
+    "京都迎賓館"
+   ],
+   "kind": "icon_candidate",
+   "category": "architecture",
+   "also_ok_categories": [],
+   "wikipedia": "en:Kyoto State Guest House",
+   "what": "state guest house in the Imperial Park, Kamigyo",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ]
+  },
+  {
+   "names": [
+    "Adashino Nenbutsu-ji",
+    "Adashino Nembutsu-ji",
+    "化野念仏寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Adashino Nenbutsu-ji",
+   "what": "temple of 8,000 stone figures, Sagano",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ],
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ]
+  },
+  {
+   "names": [
+    "Gio-ji",
+    "Giō-ji",
+    "Giouji",
+    "祇王寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:祇王寺",
+   "what": "moss-garden nunnery, Sagano",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)"
+   ],
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots",
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss",
+    "City Unscripted - Hidden gems in Kyoto (temples section)"
+   ]
+  },
+  {
+   "names": [
+    "Koryu-ji",
+    "Kōryū-ji",
+    "Koryuji",
+    "広隆寺"
+   ],
+   "kind": "icon_candidate",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Kōryū-ji",
+   "what": "temple with the Miroku Bosatsu statue, Uzumasa, Ukyo",
+   "icon_sources": [
+    "Lonely Planet - Kyoto points of interest (directory page 1, top-ranked order)",
+    "Fodor's - 70 Best Sights in Kyoto, Japan (Fodor's Choice picks)"
+   ]
+  },
+  {
+   "names": [
+    "Shakusui-en",
+    "Shakusuien Garden",
+    "積翠園"
+   ],
+   "kind": "icon_candidate",
+   "category": "nature",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "",
+   "what": "800-year-old pond garden at the Four Seasons, Higashiyama",
+   "icon_sources": [
+    "Condé Nast Traveler - The Best Things to Do in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Sannenzaka",
+    "Sannen-zaka",
+    "産寧坂",
+    "三年坂"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "ja:産寧坂",
+   "what": "stepped shopping lane below Kiyomizu-dera, Higashiyama",
+   "icon_sources": [
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)"
+   ],
+   "area_sources": [
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)",
+    "Wakaabuja - A Traditional Street in Kyoto, Japan: 7 Real Streets Worth Walking"
+   ]
+  },
+  {
+   "names": [
+    "Ninenzaka",
+    "Ninen-zaka",
+    "二寧坂",
+    "二年坂"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Ninenzaka",
+   "what": "stepped lane below Kiyomizu-dera, Higashiyama",
+   "icon_sources": [
+    "Trip.com Trip.Best - Top 50 Best Things to Do in Kyoto (2026)"
+   ],
+   "area_sources": [
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)",
+    "Wakaabuja - A Traditional Street in Kyoto, Japan: 7 Real Streets Worth Walking"
+   ]
+  },
+  {
+   "names": [
+    "Hosomi Museum",
+    "細見美術館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "en:Hosomi Museum",
+   "what": "private art museum, Okazaki, Sakyo",
+   "icon_sources": [
+    "Frommer's - Kyoto Attractions"
+   ],
+   "gem_sources": [
+    "Tokyo Weekender - Kyoto: Off the Tourist Path"
+   ]
+  },
+  {
+   "names": [
+    "Kyoto Museum of Crafts and Design",
+    "Kyoto Museum of Traditional Crafts",
+    "Fureaikan",
+    "京都伝統産業ミュージアム"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "ja:京都伝統産業ミュージアム",
+   "what": "traditional crafts museum (ex-Fureaikan), Okazaki, Sakyo",
+   "icon_sources": [
+    "Frommer's - Kyoto Attractions"
+   ]
+  },
+  {
+   "names": [
+    "Museum of Kyoto",
+    "Kyoto Bunka Hakubutsukan",
+    "京都文化博物館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [
+    "architecture"
+   ],
+   "wikipedia": "en:Museum of Kyoto",
+   "what": "city history and culture museum, Nakagyo",
+   "icon_sources": [
+    "Frommer's - Kyoto Attractions"
+   ]
+  },
+  {
+   "names": [
+    "Nishijin Textile Center",
+    "Nishijin-Ori Kaikan",
+    "西陣織会館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "",
+   "what": "Nishijin weaving centre and kimono show, Kamigyo",
+   "icon_sources": [
+    "Frommer's - Kyoto Attractions"
+   ]
+  },
+  {
+   "names": [
+    "Nomura Art Museum",
+    "Nomura Museum",
+    "野村美術館"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "ja:野村美術館",
+   "what": "tea-ceremony art museum, Sakyo",
+   "icon_sources": [
+    "Frommer's - Kyoto Attractions"
+   ]
+  },
+  {
+   "names": [
+    "Kaleidoscope Museum of Kyoto",
+    "Kyoto Kaleidoscope Museum",
+    "京都万華鏡ミュージアム"
+   ],
+   "kind": "icon_candidate",
+   "category": "museum",
+   "also_ok_categories": [],
+   "wikipedia": "",
+   "what": "kaleidoscope museum, Nakagyo",
+   "icon_sources": [
+    "Time Out - The best sights and museums of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Honen-in",
+    "Hōnen-in",
+    "Honenin",
+    "法然院"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Hōnen-in",
+   "what": "quiet temple with a moss-covered gate, Sakyo",
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots",
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Shisen-do",
+    "Shisendo",
+    "Shisen-dō",
+    "詩仙堂"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature",
+    "historic"
+   ],
+   "wikipedia": "en:Shisen-dō",
+   "what": "poet's hermitage and garden, Ichijoji, Sakyo",
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots",
+    "City Unscripted - Hidden gems in Kyoto (temples section)"
+   ]
+  },
+  {
+   "names": [
+    "Nanzen-ji Okunoin",
+    "Nanzen Okunoin",
+    "南禅寺奥の院",
+    "駒ヶ瀧"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "",
+   "what": "waterfall grotto above Nanzen-ji, Sakyo",
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots"
+   ]
+  },
+  {
+   "names": [
+    "Saimyo-ji",
+    "Saimyō-ji",
+    "Saimyoji",
+    "西明寺"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:西明寺 (京都市)",
+   "what": "temple in the Takao valley, Ukyo",
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots"
+   ]
+  },
+  {
+   "names": [
+    "Koto-in",
+    "Kōtō-in",
+    "Kotoin",
+    "高桐院"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:高桐院",
+   "what": "Daitoku-ji subtemple with a maple-lined approach, Kita",
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots"
+   ]
+  },
+  {
+   "names": [
+    "Tenju-an",
+    "Tenjuan",
+    "天授庵"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:天授庵",
+   "what": "Nanzen-ji subtemple with a pond garden, Sakyo",
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots"
+   ]
+  },
+  {
+   "names": [
+    "Murin-an",
+    "Murinan",
+    "無鄰菴"
+   ],
+   "kind": "gem",
+   "category": "nature",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Murin-an",
+   "what": "Meiji-era villa garden, Nanzen-ji area, Sakyo",
+   "gem_sources": [
+    "Inside Kyoto (Chris Rowthorn) - Kyoto's Hidden Gems / Kyoto Secret Spots"
+   ]
+  },
+  {
+   "names": [
+    "Yasaka Koshin-do",
+    "Kongo-ji",
+    "八坂庚申堂"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [],
+   "wikipedia": "ja:八坂庚申堂",
+   "what": "small temple hung with kukurizaru charms, Higashiyama",
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ]
+  },
+  {
+   "names": [
+    "Okazaki Shrine",
+    "Okazaki-jinja",
+    "岡崎神社"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [],
+   "wikipedia": "ja:岡崎神社",
+   "what": "shrine with rabbit figures, Sakyo",
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ]
+  },
+  {
+   "names": [
+    "Fushimi Momoyama Castle",
+    "Fushimi Castle",
+    "伏見桃山城",
+    "伏見城"
+   ],
+   "kind": "gem",
+   "category": "historic",
+   "also_ok_categories": [],
+   "wikipedia": "en:Fushimi Castle",
+   "what": "1964 replica castle keep on Momoyama hill, Fushimi",
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ]
+  },
+  {
+   "names": [
+    "Nagaoka Tenmangu",
+    "Nagaoka Tenman-gū",
+    "長岡天満宮"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:長岡天満宮",
+   "what": "shrine famed for azaleas, Nagaokakyo",
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ]
+  },
+  {
+   "names": [
+    "Daruma-dera",
+    "Horin-ji",
+    "達磨寺",
+    "法輪寺"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [],
+   "wikipedia": "ja:法輪寺 (京都市上京区)",
+   "what": "temple full of Daruma dolls, Kamigyo",
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ]
+  },
+  {
+   "names": [
+    "Mikane Shrine",
+    "Mikane-jinja",
+    "御金神社"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [],
+   "wikipedia": "ja:御金神社",
+   "what": "shrine with a golden torii, Nakagyo",
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ]
+  },
+  {
+   "names": [
+    "Suirokaku",
+    "Nanzen-ji Aqueduct",
+    "Nanzenji Aqueduct",
+    "水路閣"
+   ],
+   "kind": "gem",
+   "category": "architecture",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "ja:水路閣",
+   "what": "Meiji-era brick aqueduct at Nanzen-ji, Sakyo",
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss",
+    "Japan Web Magazine - 12 Best Hidden Gems in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Shirakawa Minami-dori",
+    "Gion Shirakawa",
+    "Shimbashi",
+    "Shirakawa",
+    "白川南通",
+    "祇園白川"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "",
+   "what": "canal-side lane of Gion Shimbashi, Higashiyama",
+   "gem_sources": [
+    "The Invisible Tourist - 16 Stunning Kyoto Hidden Gems You Won't Want To Miss"
+   ],
+   "area_sources": [
+    "Wakaabuja - A Traditional Street in Kyoto, Japan: 7 Real Streets Worth Walking"
+   ]
+  },
+  {
+   "names": [
+    "Yoshida Shrine",
+    "Yoshida-jinja",
+    "吉田神社"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [],
+   "wikipedia": "en:Yoshida Shrine",
+   "what": "shrine on Yoshida hill, Sakyo",
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Komyo-in",
+    "Kōmyō-in",
+    "Komyoin",
+    "光明院"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "",
+   "what": "Tofuku-ji subtemple with a moss and stone garden, Higashiyama",
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Kurodani Temple",
+    "Konkai Komyo-ji",
+    "Konkai Kōmyō-ji",
+    "金戒光明寺",
+    "くろ谷"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "ja:金戒光明寺",
+   "what": "Jodo temple on a hill with a three-storey pagoda, Sakyo",
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan"
+   ]
+  },
+  {
+   "names": [
+    "Jojakko-ji",
+    "Jōjakkō-ji",
+    "Jojakkoji",
+    "常寂光寺"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:常寂光寺",
+   "what": "hillside temple famed for maples, Sagano",
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan",
+    "Never Ending Voyage - 32 Unforgettable Things to Do in Kyoto (Quieter Temples to Visit in Kyoto section)"
+   ]
+  },
+  {
+   "names": [
+    "Otagi Nenbutsu-ji",
+    "Otagi Nembutsu-ji",
+    "愛宕念仏寺"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [],
+   "wikipedia": "en:Otagi Nenbutsu-ji",
+   "what": "temple of 1,200 rakan statues, Sagano",
+   "gem_sources": [
+    "Travel Caffeine - Hidden Gem Temples & Shrines in Kyoto, Japan",
+    "Never Ending Voyage - 32 Unforgettable Things to Do in Kyoto (Quieter Temples to Visit in Kyoto section)",
+    "City Unscripted - Hidden gems in Kyoto (temples section)"
+   ]
+  },
+  {
+   "names": [
+    "Entoku-in",
+    "Entokuin",
+    "圓徳院"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:圓徳院",
+   "what": "Kodai-ji subtemple with a dry garden, Higashiyama",
+   "gem_sources": [
+    "Never Ending Voyage - 32 Unforgettable Things to Do in Kyoto (Quieter Temples to Visit in Kyoto section)"
+   ]
+  },
+  {
+   "names": [
+    "Yoshida Hill",
+    "Yoshidayama",
+    "Mount Yoshida",
+    "吉田山"
+   ],
+   "kind": "gem",
+   "category": "nature",
+   "also_ok_categories": [],
+   "wikipedia": "ja:吉田山",
+   "what": "wooded hill with shrines, Sakyo",
+   "gem_sources": [
+    "Never Ending Voyage - 32 Unforgettable Things to Do in Kyoto (Quieter Temples to Visit in Kyoto section)"
+   ],
+   "area_sources": [
+    "City Unscripted - Hidden gems in Kyoto (neighbourhood and walk sections)"
+   ]
+  },
+  {
+   "names": [
+    "Samurai & Ninja Museum Kyoto",
+    "Samurai and Ninja Museum",
+    "Samurai Ninja Museum",
+    "サムライ忍者ミュージアム京都"
+   ],
+   "kind": "gem",
+   "category": "museum",
+   "also_ok_categories": [
+    "entertainment"
+   ],
+   "wikipedia": "",
+   "what": "samurai and ninja museum, Nakagyo",
+   "gem_sources": [
+    "Japan Web Magazine - 12 Best Hidden Gems in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Ruriko-in",
+    "Rurikoin",
+    "瑠璃光院"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:瑠璃光院",
+   "what": "temple with reflected maple views, Yase, Sakyo",
+   "gem_sources": [
+    "Japan Web Magazine - 12 Best Hidden Gems in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Rokkaku-do",
+    "Rokkakudo",
+    "Rokkaku-dō",
+    "Choho-ji",
+    "六角堂",
+    "頂法寺"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Rokkaku-dō",
+   "what": "hexagonal temple hall, Nakagyo",
+   "gem_sources": [
+    "Japan Wonder Travel - Hidden Gem Locations in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Arashiyama Yusaitei",
+    "Yusaitei",
+    "嵐山祐斎亭"
+   ],
+   "kind": "gem",
+   "category": "museum",
+   "also_ok_categories": [
+    "architecture",
+    "view"
+   ],
+   "wikipedia": "",
+   "what": "dye artist's riverside gallery in a former inn, Arashiyama",
+   "gem_sources": [
+    "SoraNews24 - Escape the Kyoto crowds at these lesser-known spots in Arashiyama"
+   ]
+  },
+  {
+   "names": [
+    "Muko Shrine",
+    "Muko-jinja",
+    "向日神社"
+   ],
+   "kind": "gem",
+   "category": "religious",
+   "also_ok_categories": [],
+   "wikipedia": "ja:向日神社",
+   "what": "hillside shrine with a long approach, Muko",
+   "gem_sources": [
+    "TripZilla - 10 Hidden Gems in Kyoto, Japan You Can't Afford to Miss"
+   ]
+  },
+  {
+   "names": [
+    "Nakagyo",
+    "Nakagyō",
+    "中京区"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [],
+   "wikipedia": "en:Nakagyō-ku",
+   "what": "central ward of shops and restaurants",
+   "area_sources": [
+    "Lonely Planet - The best neighborhoods to visit in Kyoto (sections plus the streets each section names)"
+   ]
+  },
+  {
+   "names": [
+    "Okazaki Park",
+    "Okazaki-kōen",
+    "岡崎公園"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "museum",
+    "nature"
+   ],
+   "wikipedia": "ja:岡崎公園 (京都市)",
+   "what": "museum and park district around Heian Shrine, Sakyo",
+   "area_sources": [
+    "Kyoto In Your Pocket - Kyoto neighbourhood guide"
+   ]
+  },
+  {
+   "names": [
+    "Sagano",
+    "嵯峨野"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "ja:嵯峨野",
+   "what": "temple and bamboo district north of Arashiyama",
+   "area_sources": [
+    "Kyoto In Your Pocket - Kyoto neighbourhood guide"
+   ]
+  },
+  {
+   "names": [
+    "Gion Higashi",
+    "祇園東"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "ja:祇園東",
+   "what": "small geisha district east of Gion, Higashiyama",
+   "area_sources": [
+    "My Japan Notes (japan365days) - Five Geisha Districts (Gokagai) in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Miyagawacho",
+    "Miyagawa-chō",
+    "宮川町"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Miyagawa-chō",
+   "what": "geisha district south of Gion, Higashiyama",
+   "area_sources": [
+    "My Japan Notes (japan365days) - Five Geisha Districts (Gokagai) in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Kamishichiken",
+    "Kami Shichiken",
+    "上七軒"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Kamishichiken",
+   "what": "oldest geisha district, near Kitano Tenmangu, Kamigyo",
+   "area_sources": [
+    "My Japan Notes (japan365days) - Five Geisha Districts (Gokagai) in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Hanamikoji",
+    "Hanami-koji",
+    "Hanamikoji-dori",
+    "花見小路通",
+    "花見小路"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "ja:花見小路通",
+   "what": "teahouse street in Gion, Higashiyama",
+   "area_sources": [
+    "Wakaabuja - A Traditional Street in Kyoto, Japan: 7 Real Streets Worth Walking"
+   ]
+  },
+  {
+   "names": [
+    "Ishibe-koji",
+    "Ishibei-koji",
+    "Ishibe Koji",
+    "石塀小路"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "",
+   "what": "stone-walled lane, Higashiyama",
+   "area_sources": [
+    "Wakaabuja - A Traditional Street in Kyoto, Japan: 7 Real Streets Worth Walking"
+   ]
+  },
+  {
+   "names": [
+    "Teramachi",
+    "Teramachi Shopping Arcade",
+    "Teramachi Kyogoku",
+    "寺町京極商店街",
+    "寺町通"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [],
+   "wikipedia": "en:Teramachi Street",
+   "what": "covered shopping arcade, Nakagyo",
+   "area_sources": [
+    "Maikoya - Shopping Streets and Shopping Districts in Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Shinkyogoku",
+    "Shin-Kyogoku",
+    "Shinkyogoku Shopping Arcade",
+    "新京極"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "entertainment"
+   ],
+   "wikipedia": "ja:新京極通",
+   "what": "covered shopping arcade, Nakagyo",
+   "area_sources": [
+    "Maikoya - Shopping Streets and Shopping Districts in Kyoto",
+    "MagicalTrip - Best Kyoto shopping streets and places to go shopping"
+   ]
+  },
+  {
+   "names": [
+    "Kawaramachi",
+    "Shijo Kawaramachi",
+    "Kawaramachi-dori",
+    "河原町",
+    "四条河原町"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "entertainment"
+   ],
+   "wikipedia": "ja:河原町通",
+   "what": "downtown shopping street around Shijo-Kawaramachi, Nakagyo",
+   "area_sources": [
+    "Maikoya - Shopping Streets and Shopping Districts in Kyoto",
+    "MagicalTrip - Best Kyoto shopping streets and places to go shopping"
+   ]
+  },
+  {
+   "names": [
+    "Shijo-dori",
+    "Shijo Street",
+    "四条通"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [],
+   "wikipedia": "ja:四条通",
+   "what": "main east-west downtown shopping street",
+   "area_sources": [
+    "Maikoya - Shopping Streets and Shopping Districts in Kyoto",
+    "MagicalTrip - Best Kyoto shopping streets and places to go shopping"
+   ]
+  },
+  {
+   "names": [
+    "Keihoku",
+    "京北"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Keihoku, Kyoto",
+   "what": "rural mountain district, Ukyo",
+   "area_sources": [
+    "Kyoto City Official Travel Guide (kyoto.travel) - Hidden Gems of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Yamashina",
+    "山科"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [],
+   "wikipedia": "en:Yamashina-ku",
+   "what": "eastern ward along the Lake Biwa Canal",
+   "area_sources": [
+    "Kyoto City Official Travel Guide (kyoto.travel) - Hidden Gems of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Nishikyo",
+    "Nishikyō",
+    "西京区"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "nature"
+   ],
+   "wikipedia": "en:Nishikyō-ku",
+   "what": "western ward of bamboo and temples",
+   "area_sources": [
+    "Kyoto City Official Travel Guide (kyoto.travel) - Hidden Gems of Kyoto"
+   ]
+  },
+  {
+   "names": [
+    "Nishijin",
+    "西陣"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "en:Nishijin",
+   "what": "weaving district, Kamigyo",
+   "area_sources": [
+    "City Unscripted - Hidden gems in Kyoto (neighbourhood and walk sections)",
+    "Inside Kyoto - Kyoto District Map"
+   ]
+  },
+  {
+   "names": [
+    "Demachiyanagi",
+    "Demachi",
+    "出町柳"
+   ],
+   "kind": "area",
+   "category": "neighborhood",
+   "also_ok_categories": [],
+   "wikipedia": "",
+   "what": "student and riverside neighbourhood at the Kamo delta, Sakyo",
+   "area_sources": [
+    "City Unscripted - Hidden gems in Kyoto (neighbourhood and walk sections)"
+   ]
+  },
+  {
+   "names": [
+    "Lake Biwa Canal",
+    "Biwako Sosui",
+    "琵琶湖疏水"
+   ],
+   "kind": "gem",
+   "category": "nature",
+   "also_ok_categories": [
+    "historic"
+   ],
+   "wikipedia": "",
+   "what": "Meiji canal and its walking path from Yamashina to Keage",
+   "area_sources": [
+    "City Unscripted - Hidden gems in Kyoto (neighbourhood and walk sections)"
+   ]
+  }
+ ]
+}

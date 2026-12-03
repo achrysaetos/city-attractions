@@ -5,10 +5,10 @@ type Case = { q: string; how: string; expect: string; accept: string[]; name: st
 type Place = { id: string; name: string };
 
 // The queries come from every name the publisher benchmark gives a place, including aliases the
-// city data does not carry ("Waitan" for the Bund). On them the search scores Tokyo 824/1119 and
-// Shanghai 669/1057 (`npm run check` runs them all); each floor is that city's score rounded down
-// to a whole percent. The browser types every fourth query, which scores 212/280 and 169/265.
-const FLOOR = { tokyo: 0.73, shanghai: 0.63 } as const;
+// city data does not carry ("Waitan" for the Bund). On them the search scores Tokyo 868/1124,
+// Shanghai 744/1063 and Kyoto 620/781 (`npm run check` runs them all). The browser types every
+// fourth query; each floor is that sample's score rounded down to a whole percent.
+const FLOOR = { tokyo: 0.77, shanghai: 0.65, kyoto: 0.79 } as const;
 const HOW_ORDER = ["folded", "compact", "prefix", "local"];
 const searchOptions = (page: Page) => page.getByRole("listbox").getByRole("option");
 
@@ -36,7 +36,7 @@ async function settledOptions(page: Page, previous: string) {
   }
 }
 
-for (const slug of ["tokyo", "shanghai"] as const) {
+for (const slug of ["tokyo", "shanghai", "kyoto"] as const) {
   test(`search puts a right answer in the top three for ${Math.round(FLOOR[slug] * 100)}% of ${slug} benchmark queries`, async ({ page }) => {
     test.setTimeout(240_000);
     const all = searchCases(slug) as { places: Place[]; cases: Case[] };

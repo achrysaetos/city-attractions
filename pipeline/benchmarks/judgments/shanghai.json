@@ -50,6 +50,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q10864438": {
+"verdict": "meh",
+"reason": "Small classical garden in Xujiahui, pleasant but minor",
+"by": "judge"
+},
 "Q10867624": {
 "verdict": "yes",
 "reason": "Bund heritage building",
@@ -577,6 +582,11 @@
 "Q124211936": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q124459165": {
+"verdict": "meh",
+"reason": "Large rebuilt Buddhist temple in Baoshan, Luojing; far from the centre",
+"by": "judge"
 },
 "Q125378": {
 "verdict": "no",
@@ -1171,6 +1181,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q28416029": {
+"verdict": "yes",
+"reason": "Qushui Garden, one of Shanghai's five classical gardens, in Qingpu old town",
+"by": "judge"
+},
 "Q284943": {
 "verdict": "meh",
 "reason": "small church",
@@ -1229,6 +1244,11 @@
 "Q3100524": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q314645": {
+"verdict": "yes",
+"reason": "Tilanqiao's former Jewish refugee quarter, with the Ohel Moshe synagogue museum and preserved lanes",
+"by": "judge"
 },
 "Q3179183": {
 "verdict": "no",
