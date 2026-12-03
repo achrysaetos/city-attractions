@@ -1,0 +1,18 @@
+{
+  "tokyo": {
+    "name": "Tokyo",
+    "wikidata": "Q1490",
+    "bbox": [35.50, 138.94, 35.90, 139.93],
+    "center": [139.75, 35.68],
+    "local_lang": "ja",
+    "wikivoyage_prefix": "Tokyo"
+  },
+  "shanghai": {
+    "name": "Shanghai",
+    "wikidata": "Q8686",
+    "bbox": [30.68, 120.85, 31.88, 122.00],
+    "center": [121.47, 31.23],
+    "local_lang": "zh",
+    "wikivoyage_prefix": "Shanghai"
+  }
+}

@@ -1,0 +1,434 @@
+[
+ {
+  "names": [
+   "The Bund",
+   "外滩",
+   "Bund"
+  ],
+  "lat": 31.24,
+  "lon": 121.49,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Yu Garden",
+   "豫园",
+   "Yuyuan Garden"
+  ],
+  "lat": 31.2272,
+  "lon": 121.4921,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Oriental Pearl Tower",
+   "东方明珠",
+   "Oriental Pearl Radio & TV Tower",
+   "Oriental Pearl TV Tower"
+  ],
+  "lat": 31.2397,
+  "lon": 121.4998,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Shanghai Tower",
+   "上海中心大厦"
+  ],
+  "lat": 31.2335,
+  "lon": 121.5056,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Shanghai World Financial Center",
+   "上海环球金融中心"
+  ],
+  "lat": 31.2347,
+  "lon": 121.5076,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Jin Mao Tower",
+   "金茂大厦"
+  ],
+  "lat": 31.2353,
+  "lon": 121.5055,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Nanjing Road",
+   "南京路",
+   "Nanjing Road Pedestrian Street"
+  ],
+  "lat": 31.235,
+  "lon": 121.475,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Jing'an Temple",
+   "静安寺"
+  ],
+  "lat": 31.2235,
+  "lon": 121.4454,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Jade Buddha Temple",
+   "玉佛禅寺",
+   "玉佛寺"
+  ],
+  "lat": 31.242,
+  "lon": 121.4454,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Shanghai Museum",
+   "上海博物馆"
+  ],
+  "lat": 31.2286,
+  "lon": 121.4755,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Xintiandi",
+   "新天地"
+  ],
+  "lat": 31.2196,
+  "lon": 121.474,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Tianzifang",
+   "田子坊"
+  ],
+  "lat": 31.2101,
+  "lon": 121.4692,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "People's Square",
+   "人民广场"
+  ],
+  "lat": 31.2323,
+  "lon": 121.4753,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Zhujiajiao",
+   "朱家角",
+   "Zhujiajiao Ancient Town"
+  ],
+  "lat": 31.11,
+  "lon": 121.053,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Longhua Temple",
+   "龙华寺"
+  ],
+  "lat": 31.1757,
+  "lon": 121.4466,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Shanghai Disneyland",
+   "上海迪士尼乐园",
+   "Shanghai Disney Resort"
+  ],
+  "lat": 31.144,
+  "lon": 121.657,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Power Station of Art",
+   "上海当代艺术博物馆"
+  ],
+  "lat": 31.2069,
+  "lon": 121.4973,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "China Art Museum",
+   "中华艺术宫"
+  ],
+  "lat": 31.1863,
+  "lon": 121.4891,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Shanghai Natural History Museum",
+   "上海自然博物馆"
+  ],
+  "lat": 31.2353,
+  "lon": 121.4577,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Site of the First National Congress of the Chinese Communist Party",
+   "中共一大会址",
+   "First National Congress"
+  ],
+  "lat": 31.2196,
+  "lon": 121.4752,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "City God Temple",
+   "上海城隍庙",
+   "Shanghai City God Temple"
+  ],
+  "lat": 31.2263,
+  "lon": 121.492,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Fuxing Park",
+   "复兴公园"
+  ],
+  "lat": 31.2168,
+  "lon": 121.4663,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Century Park",
+   "世纪公园"
+  ],
+  "lat": 31.2165,
+  "lon": 121.55,
+  "kind": "icon"
+ },
+ {
+  "names": [
+   "Qibao",
+   "七宝",
+   "Qibao Ancient Town"
+  ],
+  "lat": 31.1555,
+  "lon": 121.348,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Wukang Mansion",
+   "武康大楼",
+   "Normandie Apartments"
+  ],
+  "lat": 31.205,
+  "lon": 121.4387,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Wukang Road",
+   "武康路"
+  ],
+  "lat": 31.2083,
+  "lon": 121.4385,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Duolun Road",
+   "多伦路",
+   "Duolun Road Cultural Celebrities Street"
+  ],
+  "lat": 31.2607,
+  "lon": 121.484,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "1933 Old Millfun",
+   "1933老场坊",
+   "1933 Shanghai",
+   "1933 Laochangfang"
+  ],
+  "lat": 31.2608,
+  "lon": 121.4984,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Shanghai Propaganda Poster Art Centre",
+   "宣传画年画艺术中心",
+   "Propaganda Poster"
+  ],
+  "lat": 31.2117,
+  "lon": 121.4344,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Shanghai Jewish Refugees Museum",
+   "上海犹太难民纪念馆",
+   "Ohel Moshe Synagogue"
+  ],
+  "lat": 31.255,
+  "lon": 121.51,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Xujiahui Cathedral",
+   "St. Ignatius Cathedral",
+   "徐家汇天主堂"
+  ],
+  "lat": 31.1924,
+  "lon": 121.4331,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Zhongshan Park",
+   "中山公园"
+  ],
+  "lat": 31.2207,
+  "lon": 121.4166,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Lu Xun Park",
+   "鲁迅公园",
+   "Hongkou Park"
+  ],
+  "lat": 31.2707,
+  "lon": 121.4795,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Guyi Garden",
+   "古猗园"
+  ],
+  "lat": 31.311,
+  "lon": 121.318,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Sheshan",
+   "佘山",
+   "Sheshan Basilica",
+   "Our Lady of Sheshan"
+  ],
+  "lat": 31.0968,
+  "lon": 121.1905,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Zuibaichi",
+   "醉白池"
+  ],
+  "lat": 31.005,
+  "lon": 121.23,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Jiading Confucian Temple",
+   "嘉定孔庙"
+  ],
+  "lat": 31.379,
+  "lon": 121.249,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Wenmiao",
+   "Shanghai Confucian Temple",
+   "上海文庙"
+  ],
+  "lat": 31.2186,
+  "lon": 121.4889,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Former Residence of Soong Ching-ling",
+   "宋庆龄故居",
+   "Soong Ching-ling"
+  ],
+  "lat": 31.2052,
+  "lon": 121.4389,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "M50",
+   "莫干山路50号",
+   "M50 Creative Park"
+  ],
+  "lat": 31.2495,
+  "lon": 121.4475,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "West Bund",
+   "徐汇滨江",
+   "Long Museum West Bund",
+   "龙美术馆"
+  ],
+  "lat": 31.17,
+  "lon": 121.46,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Rockbund Art Museum",
+   "上海外滩美术馆"
+  ],
+  "lat": 31.243,
+  "lon": 121.488,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Guilin Park",
+   "桂林公园"
+  ],
+  "lat": 31.17,
+  "lon": 121.433,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Shanghai Botanical Garden",
+   "上海植物园"
+  ],
+  "lat": 31.15,
+  "lon": 121.445,
+  "kind": "gem"
+ },
+ {
+  "names": [
+   "Fengjing",
+   "枫泾",
+   "Fengjing Ancient Town"
+  ],
+  "lat": 30.89,
+  "lon": 121.017,
+  "kind": "gem"
+ }
+]
