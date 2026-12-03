@@ -3,6 +3,7 @@ import "./style.css";
 import "./traveler.css";
 import { basemapStyle } from "./map/basemap.ts";
 import { loadFirstStyle } from "./map/firstStyle.ts";
+import { registerServiceWorker } from "./offline.ts";
 import * as S from "./state.ts";
 import { dark } from "./theme.ts";
 import { App } from "./ui/App.tsx";
@@ -28,6 +29,7 @@ function bootMap(): void {
       installSavedLayer(controller.map);
       installPlanLayer(controller.map);
       window.__wander.map = controller.map;
+      controller.map.once("idle", () => setTimeout(registerServiceWorker, 1000));
     },
     () => {
       S.setMapIssue("style");
