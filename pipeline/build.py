@@ -219,16 +219,24 @@ def district_areas(city, places, in_city):
 
 
 def identify_unplaced(voyage, in_city):
-    """A guide listing with no Wikidata link and no coordinates is otherwise lost ("Bund Sightseeing Tunnel").
-    Take the Wikidata item whose label or alias is exactly the listing's name and which stands in the city."""
-    unplaced = [v for v in voyage if not v["wikidata"] and v["lat"] is None]
-    hits = {id(v): [q for q, text in search_items(v["name"].replace('"', "")) if norm(text) == norm(v["name"])]
-            for v in unplaced}
+    """A guide listing with no Wikidata link is otherwise lost ("Bund Sightseeing Tunnel") or ranked as if nobody
+    read about it ("Qibao ancient town", which is the town of Qibao). Take the one Wikidata item whose label or alias
+    is exactly the listing's name, or that name without "ancient town", standing in the city and, when the listing
+    has a point, within 1.5 km of it."""
+    unplaced = [v for v in voyage if not v["wikidata"]]
+    tries = {id(v): list(dict.fromkeys([v["name"].replace('"', ""), OLD_TOWN_NAME.sub("", v["name"]).strip()]))
+             for v in unplaced}
+    hits = {id(v): [q for t in tries[id(v)] for q, text in search_items(t) if norm(text) == norm(t)] for v in unplaced}
     entities = fetch_entities([q for qs in hits.values() for q in qs], ["en"])
     for v in unplaced:
-        inside = [q for q in hits[id(v)] if q in entities and entities[q]["coord"] and in_city(entities[q]["coord"])]
+        here = (v["lat"], v["lon"]) if v["lat"] is not None else None
+        inside = {q for q in hits[id(v)] if q in entities and entities[q]["coord"] and in_city(entities[q]["coord"])
+                  and (here is None or km(here, entities[q]["coord"]) <= 1.5)}
         if len(inside) == 1:
-            v["wikidata"] = inside[0]
+            v["wikidata"] = inside.pop()
+
+
+OLD_TOWN_NAME = re.compile(r"\s+(ancient|old|water) town$", re.I)
 
 
 def attach_by_name(unplaced, places):
@@ -354,7 +362,7 @@ def osm_only_worth(p):
     a bigger visit: a ride inside Disneyland, a campus history hall, a flower bed or pavilion inside a park. A
     museum or gallery in a park is still its own visit."""
     t = p.osm_tags
-    readable = t.get("name:en") or (t.get("name") or "").isascii()
+    readable = t.get("name:en") or re.search(r"[A-Za-z]{3}", t.get("name") or "")  # "京都万華鏡ミュージアム Kaleidoscope Museum"
     museum = t.get("tourism") in ("museum", "gallery")
     return bool(readable) and not ({"theme_park", "campus"} & p.within) and ("park" not in p.within or museum)
 

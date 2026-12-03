@@ -44,7 +44,9 @@ def similar(a, b, cover=0.5):
 
 def names_match(bench_names, place):
     mine = {norm(place["name"]), norm(place.get("local") or "")} - {""}
-    return any(similar(norm(b), n) for b in bench_names for n in mine)
+    # Publishers write "West Bund Museum (Centre Pompidou x West Bund)"; the part outside brackets is the name.
+    theirs = {norm(b) for b in bench_names} | {norm(re.sub(r"\s*\(.*?\)", "", b)) for b in bench_names}
+    return any(similar(b, n) for b in theirs - {""} for n in mine)
 
 
 def find(bench, places):

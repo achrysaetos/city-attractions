@@ -141,13 +141,14 @@ def policy(labels, curated=False):
 
 
 # Infrastructure that is itself the ride when a guide lists it (the Bund Sightseeing Tunnel, the Maglev).
-RIDE = re.compile(r"tunnel|cable|railway|\bline\b|ship|vessel|ferry")
+RIDE = re.compile(r"tunnel|cable car|aerial|railway line|\bline\b|ship|vessel|ferry|maglev")
 
 
 def rejected(labels, curated=False, listed=False):
     """listed: a guide lists it to see or do. Then an island, road or town class no longer rules it out, nor does a
-    ridden tunnel or railway; a school, station, office or zone still does."""
-    labels = [l.lower() for l in labels if l]
+    ridden tunnel, cable car or ferry; a school, station, office or zone still does."""
+    # A road bridge is a bridge, which the "curated" policy already asks a guide to name (Nanpu Bridge).
+    labels = [re.sub(r"\b(road|railway|rail|highway) bridge", "bridge", l.lower()) for l in labels if l]
     if listed:
         return bool(labels) and all(HARD_REJECT.search(l) and not RIDE.search(l) for l in labels)
     pattern = HARD_REJECT if curated else REJECT

@@ -390,6 +390,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q11063576": {
+"verdict": "meh",
+"reason": "pleasant neighbourhood park in Xuhui",
+"by": "judge"
+},
 "Q11064942": {
 "verdict": "no",
 "reason": "plain road",
@@ -653,6 +658,11 @@
 "reason": "Shikumen Open House Museum in Xintiandi",
 "by": "agent"
 },
+"Q1365598": {
+"verdict": "meh",
+"reason": "landmark cable-stayed road bridge, best seen from the Yangpu riverside",
+"by": "judge"
+},
 "Q13714801": {
 "verdict": "yes",
 "reason": "Shanghai's largest forest park, on Chongming; listed by several guides",
@@ -684,6 +694,11 @@
 "Q15709505": {
 "verdict": "yes",
 "reason": "former power plant turned riverside relics park on the Yangpu waterfront",
+"by": "judge"
+},
+"Q15877669": {
+"verdict": "no",
+"reason": "golf club",
 "by": "judge"
 },
 "Q15893841": {
@@ -913,6 +928,11 @@
 "Q18712414": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q1875153": {
+"verdict": "yes",
+"reason": "Qibao water town: canals, old street, temple; listed by nine publishers",
+"by": "judge"
 },
 "Q1909323": {
 "verdict": "yes",
@@ -1916,6 +1936,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q847819": {
+"verdict": "meh",
+"reason": "cable-stayed road bridge in the south of the city; seen in passing",
+"by": "judge"
+},
 "Q855246": {
 "verdict": "yes",
 "by": "fact-check"
@@ -1969,6 +1994,11 @@
 "verdict": "yes",
 "reason": "Chenshan Botanical Garden",
 "by": "agent"
+},
+"Q910848": {
+"verdict": "meh",
+"reason": "landmark cable-stayed road bridge, seen from the river or its spiral ramp",
+"by": "judge"
 },
 "Q926767": {
 "verdict": "no",
