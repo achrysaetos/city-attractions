@@ -2,6 +2,7 @@ import json, math, re, sys, unicodedata
 from pathlib import Path
 
 import categories
+from area import city_area
 from osm import fetch_osm
 from pageviews import views_for
 from wikidata import class_labels, fetch_entities, items_in_bbox, qids_for_enwiki
@@ -129,6 +130,9 @@ def gather(city):
         for l, v in e["labels"].items():
             p.names.setdefault(f"wd:{l}", v)
 
+    in_city = city_area(city)
+    for p in list(by_qid.values()) + loose:
+        p.coords = {k: c for k, c in p.coords.items() if in_city(c)}
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
     corpus = norm(" ".join(raw for _, raw in page_texts(city["wikivoyage_prefix"])))
     for p in places:
