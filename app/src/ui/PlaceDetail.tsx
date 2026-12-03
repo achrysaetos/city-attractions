@@ -5,10 +5,12 @@ import { formatHash } from "../route.ts";
 import * as S from "../state.ts";
 import { PlaceButton } from "./Explore.tsx";
 import { GemMark, Icon, PlaceDisc } from "./icons.tsx";
-import { Photo } from "./Photo.tsx";
+import { Photo, type PhotoCredit } from "./Photo.tsx";
+
+export type FactRow = { readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
 
 /** Mounted with key={place.id}: focus moves to the heading on open and back to the opener on close. */
-export function PlaceDetail({ place }: { place: Place }) {
+export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts?: readonly FactRow[]; credit?: PhotoCredit | null }) {
   const heading = useRef<HTMLHeadingElement>(null);
   const city = S.city.value;
   const data = S.data.value;
@@ -100,7 +102,7 @@ export function PlaceDetail({ place }: { place: Place }) {
           </div>
         )}
 
-        <Photo key={place.id} place={place} />
+        <Photo key={place.id} place={place} credit={credit} />
 
         {place.why ? (
           <p class="why">{place.why}</p>
@@ -110,6 +112,26 @@ export function PlaceDetail({ place }: { place: Place }) {
               ? `${TIERS[place.tier].label} in ${city.name}, ${anchor.m < 1500 ? `${walkMinutes(anchor.m)} min walk` : formatDistance(anchor.m)} from ${anchor.place.name}.`
               : `${TIERS[place.tier].label} in ${city.name}.`}
           </p>
+        )}
+
+        {facts.length > 0 && (
+          <dl class="facts">
+            {facts.map((f) => (
+              <div class="fact" key={f.label}>
+                <dt>{f.label}</dt>
+                <dd>
+                  {f.href ? (
+                    <a href={f.href} target="_blank" rel="noopener">
+                      {f.value}
+                    </a>
+                  ) : (
+                    f.value
+                  )}
+                  {f.note && <span class="fact-note">{f.note}</span>}
+                </dd>
+              </div>
+            ))}
+          </dl>
         )}
 
         <div class="actions">
