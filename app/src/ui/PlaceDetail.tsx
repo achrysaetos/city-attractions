@@ -116,7 +116,17 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
         </div>
 
         {place.why ? (
-          <p class="why">{place.why}</p>
+          <p class="why">
+            {place.why}
+            {place.whySrc && (
+              <>
+                {" "}
+                <a class="why-src" href={place.whySrc.url} target="_blank" rel="noopener">
+                  {place.whySrc.name}
+                </a>
+              </>
+            )}
+          </p>
         ) : (
           <p class="why why-fallback">
             {anchor && anchor.m < 6000

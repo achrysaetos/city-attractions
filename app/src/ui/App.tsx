@@ -4,6 +4,7 @@ import * as S from "../state.ts";
 import { Chips } from "./Chips.tsx";
 import { Explore } from "./Explore.tsx";
 import { LocateButton } from "./LocateButton.tsx";
+import { photoCredit, placeFacts } from "../details.ts";
 import { PlaceDetail } from "./PlaceDetail.tsx";
 import { Sheet } from "./Sheet.tsx";
 import { MapStatus, Toast } from "./Toast.tsx";
@@ -39,7 +40,7 @@ export function App() {
       <MapStatus />
       <Sheet label={place ? place.name : `Places in ${cityName}`} fab={<LocateButton />}>
         <Explore hidden={!!place} />
-        {place && <PlaceDetail key={place.id} place={place} />}
+        {place && <PlaceDetail key={place.id} place={place} facts={placeFacts(place)} credit={photoCredit(place)} />}
       </Sheet>
       <Toast />
     </>

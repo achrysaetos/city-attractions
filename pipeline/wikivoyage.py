@@ -1,6 +1,7 @@
 import re
 from urllib.parse import quote
 from http_cache import fetch, fetch_json
+from text import plain
 
 API = "https://en.wikivoyage.org/w/api.php"
 LISTING = re.compile(r"\{\{\s*(see|do|listing)\s*\|", re.I)
@@ -51,12 +52,7 @@ def parse_fields(tpl):
     return kind, fields
 
 
-def clean(text):
-    text = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", text)
-    text = re.sub(r"\[https?://\S+ ([^\]]*)\]", r"\1", text)
-    text = re.sub(r"\{\{[^{}]*\}\}", "", text)
-    text = re.sub(r"'{2,}", "", text)
-    return re.sub(r"\s+", " ", text).strip()
+clean = plain
 
 
 def page_texts(prefix):
@@ -86,6 +82,41 @@ def fetch_listings(prefix):
                 "wikidata": f.get("wikidata") or None,
                 "wikipedia": f.get("wikipedia") or None,
                 "content": clean(f.get("content", "")),
+                "hours": clean(f.get("hours", "")) or None,
+                "price": clean(f.get("price", "")) or None,
+                "url": f.get("url") or None,
+                "image": f.get("image") or None,
+                "lastedit": f.get("lastedit") or None,
                 "page": title,
             })
+    return out
+
+
+BOLD = re.compile(r"'''(.+?)'''")
+SKIP_SECTIONS = re.compile(r"^(get in|get around|eat|drink|sleep|buy|connect|stay safe|cope|go next|talk|climate)", re.I)
+
+
+def prose_blurbs(prefix):
+    """Places the guide describes in running prose rather than a listing: [{name, text, page}]."""
+    out = []
+    for title, raw in page_texts(prefix):
+        raw = re.sub(r"<!--.*?-->", "", raw, flags=re.S)
+        for m in list(LISTING.finditer(raw))[::-1]:
+            _, end = split_template(raw, m.start())
+            raw = raw[:m.start()] + raw[end:]
+        section, heading = "", None
+        for line in raw.split("\n"):
+            h = re.match(r"^(=+)\s*(.+?)\s*=+\s*$", line)
+            if h:
+                if len(h.group(1)) == 2:
+                    section = h.group(2)
+                heading = plain(h.group(2)) if len(h.group(1)) >= 3 else None
+                continue
+            if SKIP_SECTIONS.match(section) or not line.strip() or line[0] in "*#{|:;!<[":
+                continue
+            names = [plain(b) for b in BOLD.findall(line)]
+            if heading:
+                names.append(heading); heading = None
+            for name in dict.fromkeys(n for n in names if 2 <= len(n) <= 60):
+                out.append({"name": name, "text": plain(line), "page": title})
     return out

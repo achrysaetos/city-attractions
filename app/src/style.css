@@ -214,6 +214,8 @@ body:has(.results:not([hidden])) .maplibregl-ctrl-bottom-right { display: none; 
 .fact-note { display: block; font-size: 0.8125rem; color: var(--ink-2); }
 .why { margin: 0 0 14px; font-size: 1rem; line-height: 1.5; }
 .why-fallback { color: var(--ink-2); }
+.why-src { font-size: 0.8125rem; color: var(--ink-2); white-space: nowrap; }
+.why-src::before { content: "— "; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 14px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 16px; border: 1px solid var(--line); border-radius: 23px; background: var(--surface); font-size: 0.9375rem; font-weight: 650; text-decoration: none; color: var(--ink); }
 .button:active { transform: scale(0.97); }

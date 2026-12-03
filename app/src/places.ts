@@ -41,10 +41,35 @@ export function parseCityData(slug: CitySlug, json: unknown): CityData {
       why: cleanWhy(str(r.why)),
       wiki: str(r.wiki),
       img: str(r.img),
+      ...details(r),
     });
   }
   places.sort((a, b) => a.rank - b.rank);
   return { slug, places, byId: new Map(places.map((p) => [p.id, p])) };
+}
+
+const asOf = (v: unknown): string | undefined => (typeof v === "string" && /^\d{4}$/.test(v) ? v : undefined);
+const opt = (v: unknown): string | undefined => str(v) ?? undefined;
+
+/** Practical facts from the pipeline. Each is optional, and a malformed one is dropped, not the place. */
+function details(r: Row): Partial<Place> {
+  const out: { -readonly [K in keyof Place]?: Place[K] } = {
+    hours: opt(r.hours), hoursAsOf: asOf(r.hoursAsOf), fee: opt(r.fee), feeAsOf: asOf(r.feeAsOf),
+    heritage: opt(r.heritage), since: opt(r.since), best: opt(r.best), visit: opt(r.visit), tip: opt(r.tip),
+  };
+  const web = str(r.web);
+  if (web && /^https?:\/\//.test(web)) out.web = web;
+  const ws = r.whySrc as Row | undefined;
+  if (ws && str(ws.name) && str(ws.url)) out.whySrc = { name: str(ws.name)!, url: str(ws.url)! };
+  const ph = r.photo as Row | undefined;
+  if (ph && str(ph.license) && str(ph.url)) out.photo = { by: str(ph.by), license: str(ph.license)!, url: str(ph.url)! };
+  const st = r.station as Row | undefined;
+  if (st && str(st.name) && typeof st.walk === "number") {
+    const lines = Array.isArray(st.lines) ? st.lines.filter((l): l is string => typeof l === "string") : [];
+    out.station = { name: str(st.name)!, local: str(st.local), lines, walk: st.walk };
+  }
+  for (const k of Object.keys(out) as (keyof Place)[]) if (out[k] === undefined) delete out[k];
+  return out;
 }
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", mdash: "—", ndash: "–", hellip: "…", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“" };

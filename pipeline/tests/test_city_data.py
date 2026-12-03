@@ -90,7 +90,6 @@ class CityData(unittest.TestCase):
                            for i, a in enumerate(group) for b in group[i + 1:])]
         self.assertNoneIn(dupes)
 
-    @unittest.expectedFailure  # place-content thread owns the fix: Tokyo Tower's card shows a literal "&mdash;"
     def test_card_text_has_no_markup(self):
         self.assertNoneIn(lambda doc: [p["name"] for p in doc["places"]
                                        for t in (p["name"], p.get("local"), p.get("why")) if t and MARKUP.search(t)])

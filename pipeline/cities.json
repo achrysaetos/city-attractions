@@ -18,6 +18,7 @@
     "extra_langs": ["ja"],
     "wikivoyage_prefix": "Shanghai",
     "directions": "amap",
+    "station_lines": true,
     "osm_boundary": "R913067"
   },
   "kyoto": {
