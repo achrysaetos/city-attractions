@@ -181,6 +181,12 @@ def category(p):
 def worth_visiting(p, cat):
     labels = p.entity["class_labels"] if p.entity else []
     curated = bool(p.voyage and p.voyage["kind"] == "see")
+    rule = categories.policy(labels)
+    listed = bool(p.voyage)
+    vouched = listed or bool(p.entity and p.entity["heritage"]) or p.osm_tags.get("tourism") in OSM_TOURISM - {"attraction"}
+    if rule == "never" or (rule == "listed" and not listed) or (rule == "commercial" and not vouched) \
+            or (rule == "curated" and not (vouched or p.mentioned)):
+        return False
     if categories.rejected(labels, curated) and not p.osm_tags.get("tourism"):
         return False
     if p.voyage and p.voyage["kind"] == "see":
