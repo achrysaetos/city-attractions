@@ -107,19 +107,28 @@ def clip(s, limit):
 
 
 SUBJECT = re.compile(
-    r"^(?:the\s+)?(?P<subj>[^,.()]{3,80}?)(?:\s*\([^)]*\))?(?:,[^,]{2,90},)?"
-    r"\s+(?P<verb>is|was|are|were)\s+(?P<rest>.+)$", re.I)
+    r"^(?:the\s+)?(?P<subj>(?:[^,.()]|(?<=\b(?:St|Mt))\.){3,80}?)(?:\s*\([^)]*\))?(?:(?:,[^,]{2,90}?)+,|,\s*(?:or|also known as)\s+[^,]{2,60}?,?|,)?"
+    r"\s+(?P<verb>is|was|are|were|opened)\s+(?P<rest>.+)$", re.I)
+
+
+CLAUSE_START = re.compile(r"(?:although|though|while|when|if|because|since|after|before|as|whereas)\b", re.I)
+PREPOSITION_START = re.compile(r"(?:for|to|from|by|about|where)\b", re.I)
 
 
 def predicate(sentence, names):
     """'Sensō-ji (浅草寺), also known as Asakusa Kannon, is Tokyo's largest temple.' -> 'Tokyo's largest temple.'"""
     m = SUBJECT.match(sentence)
-    if not m or m.group("verb").lower() not in ("is", "are"):
+    if not m or m.group("verb").lower() not in ("is", "are", "opened"):
         return sentence
     subj = re.sub(r"\W+", "", m.group("subj").lower())
     keys = [k for k in (re.sub(r"\W+", "", x.lower()) for x in names) if len(k) >= 4]
     if len(subj) < 4 or not any(subj in k or k in subj for k in keys):
         return sentence
     rest = m.group("rest")
+    # "Although X is rarely visited, it is ..." and "X is for animation" do not stand alone.
+    if CLAUSE_START.match(m.group("subj")) or (m.group("verb").lower() != "opened" and PREPOSITION_START.match(rest)):
+        return sentence
+    if m.group("verb").lower() == "opened":
+        rest = "opened " + rest
     rest = re.sub(r"^(?:one of|also|now|currently)\s+", lambda x: x.group(0) if x.group(0).lower().startswith("one") else "", rest)
     return rest[0].upper() + rest[1:]
