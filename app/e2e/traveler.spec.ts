@@ -47,18 +47,18 @@ test("saving a place keeps it on this device, lists it, and keeps it on the map 
 
 test("Plan a walk orders the saved places, times each stop, and draws the route", async ({ page }) => {
   const pick = ["Sensō-ji Temple", "Tokyo Skytree", "Ameya-Yokochō", "Tokyo National Museum"].map((n) => places.find((p) => p.name === n)!.id);
-  await page.clock.setFixedTime(new Date("2026-12-08T13:12:00+09:00"));
+  await page.clock.setFixedTime(new Date("2026-12-08T10:12:00+09:00"));
   await page.addInitScript((ids) => localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick);
   await page.goto("/#/tokyo");
   await page.getByRole("button", { name: "Saved places, 4" }).click();
   await page.getByRole("button", { name: "Plan a walk" }).click();
 
   await expect(page.getByRole("heading", { name: "Your walk" })).toBeVisible();
-  await expect(page.locator(".plan .explore-sub").first()).toContainText("Today from 13:15 Tokyo time · 4 stops");
+  await expect(page.locator(".plan .explore-sub").first()).toContainText("Today from 10:15 Tokyo time · 4 stops");
   const times = await page.locator(".plan-time").allTextContents();
   expect(times).toHaveLength(4);
   const starts = times.map((t) => t.split("–")[0]!).map((t) => Number(t.split(":")[0]) * 60 + Number(t.split(":")[1]));
-  expect(starts[0]).toBe(13 * 60 + 15);
+  expect(starts[0]).toBe(10 * 60 + 15);
   expect([...starts].sort((a, b) => a - b)).toEqual(starts);
 
   const features = await page.waitForFunction(async () => {
@@ -68,6 +68,10 @@ test("Plan a walk orders the saved places, times each stop, and draws the route"
     return n > 0 && n;
   });
   expect(await features.jsonValue()).toBe(7);
+
+  const route = new URL((await page.getByRole("link", { name: "Open in Google Maps" }).getAttribute("href"))!);
+  expect(route.searchParams.get("waypoints")?.split("|")).toHaveLength(2);
+  expect(route.searchParams.get("origin")).toMatch(/^35\.\d+,139\.\d+$/);
 
   await page.getByRole("button", { name: "Back to saved places" }).click();
   await expect(page.getByRole("heading", { name: "Saved in Tokyo" })).toBeVisible();
@@ -93,7 +97,7 @@ test("a shared list link opens the list, and Save all adds it to this phone's li
   expect(url).toMatch(new RegExp(`#/tokyo/list/(${pick[0]!.id},${pick[1]!.id}|${pick[1]!.id},${pick[0]!.id})$`));
 });
 
-test("late in the day, the plan says which stops will be shut and plans tomorrow instead", async ({ page }) => {
+test("late in the day, what can't fit today moves to tomorrow, and Tomorrow plans it all from 9:00", async ({ page }) => {
   const pick = places.filter((p) => /^(Tue–Sun )?9:00–17:00(, closed Mon)?$/.test(p.hours ?? "")).slice(0, 3);
   expect(pick).toHaveLength(3);
   await page.clock.setFixedTime(new Date("2026-12-08T16:40:00+09:00"));
@@ -102,10 +106,43 @@ test("late in the day, the plan says which stops will be shut and plans tomorrow
   await page.getByRole("button", { name: "Saved places, 3" }).click();
   await page.getByRole("button", { name: "Plan a walk" }).click();
 
-  await expect(page.locator(".plan-nudge")).toContainText("closed by the time you'd get there");
-  await page.getByRole("button", { name: "Plan tomorrow from 9:00" }).click();
-  await expect(page.locator(".plan .explore-sub").first()).toContainText("Tomorrow (Wednesday) from 9:00");
+  await expect(page.getByRole("heading", { name: "3 places over 2 days" })).toBeVisible();
+  await expect(page.locator(".plan-issue.tone-closed")).toHaveCount(0);
+  await page.getByRole("tab", { name: /Day 2/ }).click();
+  await expect(page.locator(".plan .explore-sub").first()).toContainText("Wednesday from 9:00");
+
+  await page.getByRole("tab", { name: /Day 1/ }).click();
+  await page.getByRole("button", { name: "Tomorrow" }).click();
+  await expect(page.getByRole("heading", { name: "Your walk" })).toBeVisible();
+  await expect(page.locator(".plan .explore-sub").first()).toContainText("Tomorrow (Wednesday) from 9:00 Tokyo time · 3 stops");
   await expect(page.getByRole("button", { name: "Tomorrow" })).toHaveAttribute("aria-pressed", "true");
-  await expect(page.locator(".plan-nudge")).toHaveCount(0);
   await expect(page.locator(".plan-issue")).toHaveCount(0);
+});
+
+test("more saved than a day can hold splits into days by area, one walk a day on the map", async ({ page }) => {
+  const pick = places.filter((p) => p.tier !== "area" && /hour|day/i.test((p as Row & { visit?: string }).visit ?? "")).slice(0, 14).map((p) => p.id);
+  await page.clock.setFixedTime(new Date("2026-12-08T08:30:00+09:00"));
+  await page.addInitScript((ids) => localStorage.setItem("wander.saved.tokyo", JSON.stringify(ids)), pick);
+  await page.goto("/#/tokyo");
+  await page.getByRole("button", { name: `Saved places, ${pick.length}` }).click();
+  await page.getByRole("button", { name: "Plan a walk" }).click();
+
+  await expect(page.getByRole("heading", { name: new RegExp(`^${pick.length} places over \\d days$`) })).toBeVisible();
+  const tabs = page.getByRole("tab");
+  expect(await tabs.count()).toBeGreaterThan(1);
+  await expect(tabs.first()).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator(".plan .explore-sub").first()).toContainText("Today from 8:30");
+
+  await tabs.nth(1).click();
+  await expect(tabs.nth(1)).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator(".plan .explore-sub").first()).toContainText("Wednesday from 9:00");
+  await expect(page.getByRole("button", { name: "Tomorrow" })).toHaveCount(0);
+  const stops = await page.locator(".plan-time").count();
+  const points = await page.waitForFunction(async (want) => {
+    const src = window.__wander.map?.getSource("walk") as GeoJSONSource | undefined;
+    const data = await src?.getData();
+    const n = data && "features" in data ? data.features.filter((f) => f.geometry.type === "Point").length : 0;
+    return n === want && n;
+  }, stops);
+  expect(await points.jsonValue()).toBe(stops);
 });

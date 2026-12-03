@@ -46,6 +46,8 @@ export type Stop = {
 };
 
 export type Plan = {
+  /** The day, start time and start point this plan was made for. */
+  readonly start: PlanStart;
   readonly stops: readonly Stop[];
   /** Saved places that don't open at all on the plan's day. */
   readonly closed: readonly Place[];
@@ -186,14 +188,16 @@ export function planWalk(places: readonly Place[], start: PlanStart, scheduleOf:
   let order: Place[] = [];
   if (open.length) {
     // With no start point, any stop can come first: try each and keep the best.
-    const seeds = start.from ? [nearestNeighbour(null, start.from, open)] : open.slice(0, 12).map((f) => nearestNeighbour(f, null, open));
+    // Each seed costs a full local search, so long lists try fewer.
+    const tries = Math.max(2, Math.min(12, Math.floor(96 / open.length)));
+    const seeds = start.from ? [nearestNeighbour(null, start.from, open)] : open.slice(0, tries).map((f) => nearestNeighbour(f, null, open));
     order = seeds.map((s) => improve(s, cost)).reduce((a, b) => (cost(b) < cost(a) ? b : a));
   }
   const { stops } = simulate(order, start, scheduleOf, visit, rivers);
   const walks = stops.flatMap((x) => (x.leg?.mode === "walk" ? [x.leg] : []));
   const walkM = walks.reduce((s, l) => s + l.m, 0);
   const walkMin = walks.reduce((s, l) => s + l.min, 0);
-  return { stops, closed, startsAt: start.at, endsAt: stops.at(-1)?.leave ?? start.at, walkM, walkMin, rides: stops.filter((x) => x.leg?.mode === "ride").length };
+  return { start, stops, closed, startsAt: start.at, endsAt: stops.at(-1)?.leave ?? start.at, walkM, walkMin, rides: stops.filter((x) => x.leg?.mode === "ride").length };
 }
 
 /** Plan from now while there's a useful day left; before 6:00 from 9:00 today, after 18:00 from 9:00 tomorrow. */
@@ -216,4 +220,114 @@ export function missedStops(plan: Plan): number {
 export function formatDuration(min: number): string {
   const h = Math.floor(min / 60), m = Math.round(min % 60);
   return h ? (m ? `${h} h ${m} min` : `${h} h`) : `${m} min`;
+}
+
+const DAY_START = 9 * 60;
+/** A plan that runs past this is more than a day. */
+export const DAY_END = 19 * 60 + 30;
+
+function addDays(t: LocalTime, n: number): LocalTime {
+  const d = new Date(Date.UTC(t.year, t.month - 1, t.day + n));
+  return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate(), dow: d.getUTCDay(), min: DAY_START };
+}
+
+/**
+ * Saved places as one plan per day: grouped by area so each day is a walk, balanced by time, and a
+ * place shut on its day moves to a day it's open. One day when everything fits.
+ */
+export function planTrip(places: readonly Place[], start: PlanStart, scheduleOf: (p: Place) => Schedule | null, visit: (p: Place) => number = visitMinutes, rivers: Barriers = []): Plan[] {
+  // Visits alone already overflow the day: skip planning it as one, which is the slow case.
+  const rough = start.at + places.reduce((s, p) => s + visit(p) + 10, 0);
+  const one = rough > DAY_END + 90 ? null : planWalk(places, start, scheduleOf, visit, rivers);
+  if (one && (one.endsAt <= DAY_END || places.length < 3)) return [one];
+  const need = (one?.endsAt ?? rough) - DAY_START;
+  let best: Plan[] = one ? [one] : [];
+  for (let k = Math.min(7, places.length, Math.max(2, Math.ceil(need / (DAY_END - DAY_START)))); k <= Math.min(places.length, 7); k++) {
+    const starts = Array.from({ length: k }, (_, i): PlanStart => (i === 0 ? start : { day: addDays(start.day, i), at: DAY_START, from: null }));
+    let groups = cluster(places, k, visit, start.at > DAY_START + 60 ? (DAY_END - start.at) / (DAY_END - DAY_START) : 1);
+    groups = orderDays(groups, start);
+    groups = moveClosed(groups, starts, scheduleOf);
+    best = groups.map((g, i) => planWalk(g, starts[i]!, scheduleOf, visit, rivers));
+    if (best.every((p) => p.endsAt <= DAY_END + 30)) return best;
+  }
+  return best;
+}
+
+type Pt = { lon: number; lat: number };
+const centroid = (ps: readonly Pt[]): Pt => ({ lon: ps.reduce((s, p) => s + p.lon, 0) / ps.length, lat: ps.reduce((s, p) => s + p.lat, 0) / ps.length });
+
+/** k-means from spread-out seeds, then members move out of overfull days to the nearest day with room.
+ *  `firstShare` is how much of a full day the first day has, when it starts late. */
+function cluster(places: readonly Place[], k: number, visit: (p: Place) => number, firstShare: number): Place[][] {
+  const mid = centroid(places);
+  const seeds: Pt[] = [places.reduce((a, b) => (distanceM(mid, b) > distanceM(mid, a) ? b : a))];
+  while (seeds.length < k) seeds.push(places.reduce((a, b) => (Math.min(...seeds.map((s) => distanceM(s, b))) > Math.min(...seeds.map((s) => distanceM(s, a))) ? b : a)));
+  let centres = seeds.map((s) => ({ lon: s.lon, lat: s.lat }));
+  let groups: Place[][] = [];
+  for (let round = 0; round < 12; round++) {
+    groups = centres.map(() => []);
+    for (const p of places) groups[nearest(centres, p)]!.push(p);
+    centres = groups.map((g, i) => (g.length ? centroid(g) : centres[i]!));
+  }
+  const load = (g: readonly Place[]) => g.reduce((s, p) => s + visit(p) + 15, 0);
+  const total = load(places);
+  const cap = (i: number) => Math.max((total / (k - 1 + firstShare)) * (i === 0 ? firstShare : 1) * 1.15, ...places.map((p) => visit(p) + 15));
+  // The smallest group takes the shortened first day.
+  groups.sort((a, b) => load(a) - load(b));
+  for (let guard = 0; guard < places.length * k; guard++) {
+    const over = groups.findIndex((g, i) => load(g) > cap(i));
+    if (over < 0) break;
+    let move: { p: Place; to: number; d: number } | null = null;
+    for (const p of groups[over]!) {
+      groups.forEach((g, j) => {
+        if (j === over || load(g) + visit(p) + 15 > cap(j)) return;
+        const d = distanceM(p, g.length ? centroid(g) : p);
+        if (!move || d < move.d) move = { p, to: j, d };
+      });
+    }
+    if (!move) break;
+    const { p, to } = move;
+    groups[over] = groups[over]!.filter((x) => x !== p);
+    groups[to]!.push(p);
+  }
+  return groups.filter((g) => g.length);
+}
+
+function nearest(centres: readonly Pt[], p: Pt): number {
+  let bi = 0, bd = Infinity;
+  centres.forEach((c, i) => {
+    const d = distanceM(c, p);
+    if (d < bd) (bd = d), (bi = i);
+  });
+  return bi;
+}
+
+/** Day one starts where you are when there's a start point; the rest follow by proximity. */
+function orderDays(groups: Place[][], start: PlanStart): Place[][] {
+  if (!start.from || groups.length < 2) return groups;
+  const from = start.from;
+  const [first, ...rest] = groups;
+  // Keep the smallest group first (it may be a short day), unless another group is right where you are.
+  const here = groups.reduce((a, b) => (distanceM(from, centroid(b)) < distanceM(from, centroid(a)) ? b : a));
+  return here === first || distanceM(from, centroid(here)) > 1500 ? groups : [here, ...[first!, ...rest].filter((g) => g !== here)];
+}
+
+/** A place shut all day on its day moves to the open day whose group is nearest. */
+function moveClosed(groups: Place[][], starts: readonly PlanStart[], scheduleOf: (p: Place) => Schedule | null): Place[][] {
+  const out = groups.map((g) => [...g]);
+  const openOn = (p: Place, i: number) => {
+    const s = scheduleOf(p);
+    return !s || spansOn(s, starts[i]!.day).length > 0;
+  };
+  out.forEach((g, i) => {
+    for (const p of [...g]) {
+      if (openOn(p, i)) continue;
+      const options = out.map((h, j) => ({ j, d: h.length ? distanceM(p, centroid(h)) : Infinity })).filter(({ j }) => j !== i && openOn(p, j));
+      if (!options.length) continue;
+      const to = options.reduce((a, b) => (b.d < a.d ? b : a)).j;
+      out[i] = out[i]!.filter((x) => x !== p);
+      out[to]!.push(p);
+    }
+  });
+  return out.filter((g) => g.length);
 }

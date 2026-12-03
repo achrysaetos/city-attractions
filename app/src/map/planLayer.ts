@@ -1,10 +1,10 @@
-/** The walking plan on the map: a dotted line through the stops and a numbered disc on each, framed on open. */
+/** The walking plan on the map (the selected day of a longer trip): a dotted line through the stops and a numbered disc on each, framed on open. */
 import { effect } from "@preact/signals";
 import type { FeatureCollection, Geometry } from "geojson";
 import type { Map as MLMap, GeoJSONSource } from "maplibre-gl";
 import { listView } from "../saved.ts";
 import * as S from "../state.ts";
-import { walk, walkStart } from "../walk.ts";
+import { walk } from "../walk.ts";
 
 const SOURCE = "walk";
 const LINE = "walk-line";
@@ -46,7 +46,7 @@ export function installPlanLayer(map: MLMap): () => void {
     const plan = walk.value;
     if (listView.value !== "plan" || !plan?.stops.length) return;
     const pts = plan.stops.map((s) => [s.place.lon, s.place.lat] as [number, number]);
-    const from = walkStart.peek()?.from;
+    const from = plan.start.from;
     if (from) pts.push([from.lon, from.lat]);
     const lons = pts.map((p) => p[0]), lats = pts.map((p) => p[1]);
     const pad = S.mapPadding.peek();
@@ -67,7 +67,7 @@ function empty(): FeatureCollection {
 
 function toFeatures(): FeatureCollection<Geometry, { n?: number; mode?: string }> {
   const plan = walk.peek()!;
-  const from = walkStart.peek()?.from;
+  const from = plan.start.from;
   let prev: [number, number] | null = from ? [from.lon, from.lat] : null;
   const legs = plan.stops.flatMap((s) => {
     const here: [number, number] = [s.place.lon, s.place.lat];
