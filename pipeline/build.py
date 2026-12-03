@@ -111,7 +111,7 @@ def gather(city):
         p.names.setdefault("voyage", v["name"])
         p.names.setdefault("voyage_alt", v["alt"])
 
-    for q in box_ok:
+    for q in sorted(box_ok):
         place_for(q).qid = q
 
     entities = fetch_entities(list(by_qid), ["en", lang, "zh" if lang != "zh" else "ja"])
@@ -137,7 +137,7 @@ def gather(city):
 
 
 def merge_duplicates(places):
-    places.sort(key=lambda p: (p.qid is None, -len(p.osm_ids)))
+    places.sort(key=lambda p: (p.qid is None, -len(p.osm_ids), p.qid or "", sorted(p.osm_ids), p.names.get("voyage") or ""))
     grid, kept = {}, []
     for p in places:
         c = p.coord()
@@ -255,7 +255,7 @@ def build(slug, city):
             "_quality": bool(p.voyage and p.voyage["kind"] == "see") or p.mentioned or bool(p.entity and p.entity["heritage"]),
         })
 
-    out.sort(key=lambda x: -x["score"])
+    out.sort(key=lambda x: (-x["score"], x["id"]))
     for i, x in enumerate(out):
         x["rank"] = i + 1
         quality = x.pop("_quality")
