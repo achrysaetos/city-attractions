@@ -235,6 +235,14 @@ export function retryLoad(): void {
 
 const loadEpoch = signal(0);
 
+/** Card details download once the map has drawn its first view, so they never compete with the map
+ *  for a phone's bandwidth, or at once when a place is open. */
+const _mapIdle = signal(false);
+let startDetails: (() => void) | null = null;
+export function mapIdle(): void {
+  _mapIdle.value = true;
+}
+
 /** Installs the load, history and title effects. Called once at boot, before the map exists, so the
  *  city fetch runs in parallel with the map code and style. */
 export function start(): void {
@@ -273,18 +281,35 @@ export function start(): void {
     const cur = _load.peek();
     if (cur.status === "ready" && cur.data.slug === slug) return;
     controller?.abort();
+    startDetails = null;
     const mine = (controller = new AbortController());
     _load.value = { status: "loading", slug };
     loadCityData(slug, mine.signal).then(
-      (d) => {
+      ({ data: d, details }) => {
         if (mine.signal.aborted) return;
-        _load.value = { status: "ready", data: d };
         rememberCity(slug);
+        startDetails = () =>
+          details().then(
+            (full) => {
+              if (!mine.signal.aborted) _load.value = { status: "ready", data: full };
+            },
+            () => {},
+          );
+        _load.value = { status: "ready", data: d };
       },
       () => {
         if (!mine.signal.aborted) _load.value = { status: "error", slug };
       },
     );
+  });
+
+  effect(() => {
+    const want = _mapIdle.value || !!_route.value.placeId;
+    void _load.value;
+    if (!want || !startDetails) return;
+    const run = startDetails;
+    startDetails = null;
+    run();
   });
 
   effect(() => {

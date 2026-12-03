@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 import type { Map as MlMap } from "maplibre-gl";
 
@@ -87,5 +88,37 @@ test.describe("the sheet's content drags the sheet", () => {
     await list.evaluate((e) => (e.scrollTop = 0));
     await swipe(page, x, mid.y + 140, mid.y + 420);
     await expect(sheet).not.toHaveClass(/is-full/);
+  });
+});
+
+async function axeViolations(page: Page) {
+  const path = process.env.AXE_PATH ?? "/tmp/claude-0/axe/axe.min.js";
+  const source = existsSync(path) ? readFileSync(path, "utf8") : await (await fetch("https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js")).text();
+  if (!(await page.evaluate(() => "axe" in window))) await page.addScriptTag({ content: source });
+  const violations = await page.evaluate(async () => {
+    const axe = (window as unknown as { axe: { run(ctx: Document, opts: object): Promise<{ violations: { id: string; impact: string; nodes: { target: string[] }[] }[] }> } }).axe;
+    return (await axe.run(document, { resultTypes: ["violations"] })).violations;
+  });
+  return violations.filter((v) => v.impact === "serious" || v.impact === "critical").map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).slice(0, 5).join(", ")}`);
+}
+
+test.describe("in dark mode", () => {
+  test.use({ colorScheme: "dark" });
+
+  test("no serious axe violations on the map, the full list, search and a place", async ({ page }) => {
+    await page.goto("/#tokyo");
+    await mapIdle(page);
+    expect(await axeViolations(page), "map").toEqual([]);
+    await page.locator(".sheet-handle").click();
+    await page.locator(".sheet-handle").click();
+    await expect(page.locator(".sheet")).toHaveClass(/is-full/);
+    expect(await axeViolations(page), "full list").toEqual([]);
+    await page.getByRole("combobox", { name: "Search places" }).fill("senso");
+    await expect(page.getByRole("option").first()).toBeVisible();
+    expect(await axeViolations(page), "search").toEqual([]);
+    await page.keyboard.press("Enter");
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await page.waitForTimeout(800);
+    expect(await axeViolations(page), "place").toEqual([]);
   });
 });

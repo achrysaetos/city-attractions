@@ -76,6 +76,10 @@
   }
 }
 
+/* iOS: rem follows the reader's Dynamic Type setting, from a 17 px body like native apps. */
+@supports (font: -apple-system-body) {
+  :root { font: -apple-system-body; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "PingFang SC", system-ui, sans-serif; }
+}
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; overscroll-behavior: none; }
 body { position: fixed; inset: 0; }
@@ -242,6 +246,8 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .thumb.is-loading { background: linear-gradient(90deg, var(--shimmer-a) 25%, var(--shimmer-b) 50%, var(--shimmer-a) 75%); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
 
 /* Place detail */
+.place-detail, .explore:not([hidden]) { animation: card-in 280ms var(--spring); }
+@keyframes card-in { from { opacity: 0; transform: translateY(10px); } }
 .detail-head { display: flex; align-items: flex-start; gap: 12px; padding-top: 4px; }
 .detail-head > .pin-disc { flex: none; margin-top: 4px; }
 .detail-title { flex: 1; min-width: 0; }
