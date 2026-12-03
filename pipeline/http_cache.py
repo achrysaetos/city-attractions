@@ -3,8 +3,8 @@ from pathlib import Path
 
 CACHE = Path(__file__).parent / ".cache"
 UA = "city-attractions-pipeline/0.1 (https://github.com/achrysaetos/city-attractions)"
-MIN_INTERVAL = {"wikimedia.org": 0.04}
-DEFAULT_INTERVAL = 0.35
+DEFAULT_INTERVAL = 0.32
+MIN_INTERVAL = {"nominatim.openstreetmap.org": 1.1}
 _last = {}
 _lock = threading.Lock()
 
@@ -18,7 +18,7 @@ def _pace(host):
         time.sleep(wait)
 
 
-def fetch(url, data=None, retries=8, validate=None):
+def fetch(url, data=None, retries=30, validate=None):
     key = hashlib.sha1((url + (data or "")).encode()).hexdigest()
     path = CACHE / key[:2] / key
     if path.exists():
@@ -40,8 +40,8 @@ def fetch(url, data=None, retries=8, validate=None):
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
-            if e.headers.get("Retry-After", "").isdigit():
-                delay = max(delay, int(e.headers["Retry-After"]))
+            if e.code == 429:
+                delay = int(e.headers.get("Retry-After", "") or 0) or 30
             if attempt == retries - 1:
                 raise
         except Exception:
