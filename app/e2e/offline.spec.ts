@@ -24,3 +24,10 @@ test("after one visit, the app opens offline with its places, pins and map", asy
   await expect(page.getByRole("status").filter({ hasText: "Offline" }), "says it is offline").toBeVisible();
   await expect(page.getByText(/couldn't load|aren't loading/), "no map error once the first view is kept").toBeHidden();
 });
+
+test("with the worker running, a direct link to a file opens the file, not the app", async ({ page }) => {
+  await page.goto("/#/tokyo");
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller), { timeout: 45_000 }).toBe(true);
+  const res = await page.goto("/manifest.webmanifest");
+  expect(await res!.text()).toContain('"short_name"');
+});
