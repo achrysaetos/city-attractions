@@ -431,7 +431,7 @@ test.describe("located near Shibuya", () => {
 
   test("a place shows the walking time from you", async ({ page }) => {
     await openApp(page, "#/tokyo");
-    await page.getByRole("button", { name: /Show my location/i }).click();
+    await page.getByRole("button", { name: /Show my location|Centre on my location/i }).click();
     await settle(page);
     await pickFromSearch(page, "shibuya crossing", SHIBUYA_CROSSING.name);
     await expect(placeDialog(page, SHIBUYA_CROSSING.name), "walking time shown").toContainText(/\d+\s*min\b/);
