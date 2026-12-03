@@ -24,16 +24,19 @@ def tidy_hours(s):
     """'Thu–Mon 10:00–17:00, Wed closed' -> '10:00–17:00, closed Wed'; 'Dec 29-Jan 01 closed' -> 'closed Dec 29–Jan 1'."""
     if not s:
         return s
-    s = re.sub(rf"\b({MONTH}) 0?(\d{{1,2}})\b", r"\1 \2", s)
+    s = re.sub(rf"\b({MONTH}) ?0?(\d{{1,2}})\b", r"\1 \2", s)
     s = re.sub(rf"(?<=\d)\s*-\s*(?={MONTH}\b|\d)", "–", s)
     s = re.sub(rf"\b({MONTH})\s*-\s*(?={MONTH}\b)", r"\1–", s)
     s = re.sub(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s*-\s*(?=Mon|Tue|Wed|Thu|Fri|Sat|Sun)", r"\1–", s)
     s = re.sub(r"\b0(\d):", r"\1:", s)
     s = re.sub(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*days\b", r"\1", s)
     s = re.sub(r"(\d{1,2}:\d{2}–\d{1,2}:\d{2}) (?=\d{1,2}:\d{2}–)", r"\1, ", s)
-    # Closing dates and days read best after the hours: "closed Dec 29–Jan 1".
-    s = re.sub(rf"\b((?:{MONTH} \d{{1,2}}(?:–{MONTH}? ?\d{{1,2}})?)|Mon|Tue|Wed|Thu|Fri|Sat|Sun|holidays) closed\b",
-               r"closed \1", s)
+    # Closing dates and days read best after the hours: "closed Dec 29–Jan 1". The whole range or list moves
+    # together, and only from the start of a clause, so "Mon–Wed closed" never becomes "Mon–closed Wed".
+    day = r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun|holidays)"
+    item = rf"(?:(?:\d(?:st|nd|rd|th)(?: and \d(?:st|nd|rd|th))* )?{day}(?:–{day})?|{MONTH} ?\d{{1,2}}(?:–(?:{MONTH} ?)?\d{{1,2}})?)"
+    s = re.sub(rf"(^|[,;] ?)({item}(?:, ?{item})*) closed\b",
+               lambda m: f"{m.group(1)}closed {re.sub(r',(?=\S)', ', ', m.group(2))}", s)
     # One open-day range and the hours: name the closed days instead, which is what a traveler checks.
     m = re.fullmatch(r"(Mon|Tue|Wed|Thu|Fri|Sat|Sun)–(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}:\d{2}–\d{1,2}:\d{2}(?:, \d{1,2}:\d{2}–\d{1,2}:\d{2})?)"
                      r"((?:,|;) closed (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)(?: and \w{3})?)?(.*)", s)
