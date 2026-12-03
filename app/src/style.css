@@ -178,6 +178,8 @@ body:has(.results:not([hidden])) .maplibregl-ctrl-bottom-right { display: none; 
 .sheet-handle:focus-visible { outline-offset: -3px; }
 .sheet-scroll { flex: none; height: calc(var(--sheet-visible) - 22px - var(--safe-b)); overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
 .sheet.is-peek .sheet-scroll { overflow: hidden; }
+/* Not quite opaque: Chrome culls the map canvas under an opaque sticky layer inside the transformed sheet,
+   at the wrong offset, which left a blank band above the sheet at half. e2e/regressions.spec.ts catches it. */
 .sheet-head { position: sticky; top: 0; z-index: 2; padding: 2px 16px 12px; background: var(--surface-sticky); touch-action: none; }
 .sheet-fab { position: absolute; right: calc(12px); top: -64px; transition: opacity 200ms ease; }
 .sheet.is-full .sheet-fab { opacity: 0; visibility: hidden; }
@@ -196,8 +198,14 @@ body:has(.results:not([hidden])) .maplibregl-ctrl-bottom-right { display: none; 
 /* Explore */
 .explore-title { margin: 6px 0 2px; font-size: 1.1875rem; font-weight: 700; letter-spacing: -0.01em; }
 .explore-sub { margin: 0; min-height: 1.3em; color: var(--ink-2); font-size: 0.875rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; }
-.sum-gem { display: inline-flex; align-items: center; gap: 4px; color: var(--gem-ink); font-weight: 600; }
+.tier-key { gap: 2px 12px; }
+.tier-key > span { display: inline-flex; align-items: center; gap: 4px; }
+.sum-gem { color: var(--gem-ink); font-weight: 600; }
 .sum-must { font-weight: 600; color: var(--ink); }
+.tier-mark { flex: none; overflow: visible; }
+.tier-mark-ring { fill: #fff; filter: drop-shadow(0 0.5px 1px rgba(0, 0, 0, 0.35)); }
+.tier-mark-gem .tier-mark-ring { fill: #f2b705; }
+.tier-mark-fill { fill: var(--ink-2); }
 .shimmer-line { display: inline-block; width: 60%; height: 0.8em; border-radius: 6px; background: linear-gradient(90deg, var(--shimmer-a) 25%, var(--shimmer-b) 50%, var(--shimmer-a) 75%); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
 @keyframes shimmer { to { background-position: -200% 0; } }
 .segmented { display: inline-flex; margin-top: 10px; padding: 3px; border-radius: 14px; background: var(--fill); }

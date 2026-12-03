@@ -43,8 +43,8 @@ export function App() {
       <MapStatus />
       <Sheet label={place ? place.name : `Places in ${cityName}`} fab={<LocateButton />}>
         <Explore hidden={!!place || listView.value !== "explore"} />
-        <Saved hidden={!!place || listView.value !== "saved"} />
-        <Plan hidden={!!place || listView.value !== "plan"} />
+        {listView.value === "saved" && <Saved hidden={!!place} />}
+        {listView.value === "plan" && <Plan hidden={!!place} />}
         {place && <PlaceDetail key={place.id} place={place} facts={placeFacts(place)} credit={photoCredit(place)} />}
       </Sheet>
       <Toast />
