@@ -71,7 +71,10 @@ export class MapController {
     this.map.on("dragstart", () => S.geoEvent({ type: "userPanned" }));
     this.map.on("error", this.onError);
     this.map.on("data", this.onData);
-    if (basemap.sprite) this.map.once("idle", () => this.restoreSprite(basemap.sprite!));
+    this.map.once("idle", () => {
+      S.mapIdle();
+      if (basemap.sprite) this.restoreSprite(basemap.sprite);
+    });
 
     this.disposers.push(this.themeEffect(), this.cityEffect(), this.filterEffect(), this.cameraEffect(), this.geoEffect(), effect(() => {
       void S.mapPadding.value;

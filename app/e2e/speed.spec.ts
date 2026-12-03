@@ -22,3 +22,22 @@ test("a collapsed sheet downloads only the thumbnails near its visible rows", as
   await page.getByRole("button", { name: "Expand panel" }).click();
   await expect.poll(thumbs, { message: "rows on screen get their photos once the sheet opens" }).toBeGreaterThan(8);
 });
+
+test("pins draw from the pins file alone, and a place card fills in from the details file", async ({ page }) => {
+  let releaseDetails = () => {};
+  const held = new Promise<void>((ok) => (releaseDetails = ok));
+  await page.route("**/data/tokyo.details.json", async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.goto("/#/tokyo");
+  await expect
+    .poll(() => page.evaluate(() => window.__wander.map?.queryRenderedFeatures({ layers: ["place-pins-must"] }).length ?? 0), { message: "must-see pins drawn while details are held", timeout: 30_000 })
+    .toBeGreaterThan(0);
+
+  await page.getByRole("combobox", { name: "Search places" }).fill("Tokyo Tower");
+  await page.getByRole("option").filter({ hasText: "Tokyo Tower" }).first().click();
+  await expect(page.getByRole("heading", { name: "Tokyo Tower" }), "the card opens before its details arrive").toBeVisible();
+  releaseDetails();
+  await expect(page.locator(".sheet"), "hours arrive with the details file").toContainText("9:00");
+});
