@@ -362,6 +362,11 @@
 "reason": "in Taicang, Jiangsu, outside Shanghai",
 "by": "agent"
 },
+"Q109412006": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "Q10942310": {
 "verdict": "meh",
 "reason": "district museum",
@@ -551,6 +556,11 @@
 "reason": "Bund heritage building",
 "by": "agent"
 },
+"Q11177876": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "Q11178507": {
 "verdict": "meh",
 "reason": "Huang Daopo tomb/memorial, minor",
@@ -560,6 +570,11 @@
 "verdict": "yes",
 "reason": "notable sight",
 "by": "judge"
+},
+"Q113504669": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "Q1142220": {
 "verdict": "yes",
@@ -708,6 +723,11 @@
 "reason": "duplicate of The Town God Temple in Zhujiajiao",
 "by": "judge"
 },
+"Q136439846": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "Q1365598": {
 "verdict": "meh",
 "reason": "landmark cable-stayed road bridge, best seen from the Yangpu riverside",
@@ -824,6 +844,11 @@
 "reason": "road with some shops/historic buildings",
 "by": "judge"
 },
+"Q15927346": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "Q15928240": {
 "verdict": "meh",
 "reason": "historic apartment, outside view",
@@ -926,6 +951,11 @@
 "reason": "Madame Tussauds wax museum",
 "by": "agent"
 },
+"Q17003972": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "Q17023426": {
 "verdict": "yes",
 "reason": "Wusong Paotaiwan wetland park with fort history",
@@ -943,6 +973,11 @@
 "Q171358": {
 "verdict": "yes",
 "by": "fact-check"
+},
+"Q17164219": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "Q17370498": {
 "verdict": "yes",
@@ -1850,6 +1885,11 @@
 "reason": "Monument to the People's Heroes on the Bund",
 "by": "agent"
 },
+"Q6964451": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "Q7054807": {
 "verdict": "yes",
 "reason": "Bund heritage building",
@@ -2104,6 +2144,16 @@
 "reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
 "by": "judge"
 },
+"Q97185539": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
+"Q97186694": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "Q97278261": {
 "verdict": "no",
 "reason": "Permanently closed (end of 2023)",
@@ -2121,6 +2171,16 @@
 "verdict": "no",
 "reason": "Business and research park, not a visitor sight",
 "by": "fact-check"
+},
+"food:jialing-market-breakfast-stalls": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
+"food:wuzhong-market": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "n10220959758": {
 "verdict": "meh",
@@ -2167,6 +2227,11 @@
 "reason": "real but marginal local site",
 "by": "judge"
 },
+"n11113090006": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n11118532595": {
 "verdict": "meh",
 "reason": "real but marginal local site",
@@ -2176,6 +2241,11 @@
 "verdict": "meh",
 "reason": "Paotaiwan riverside wetland park at Wusong",
 "by": "judge"
+},
+"n11159225701": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "n11171949696": {
 "verdict": "meh",
@@ -2281,6 +2351,11 @@
 "verdict": "yes",
 "reason": "notable sight",
 "by": "judge"
+},
+"n11776216369": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "n11875486648": {
 "verdict": "meh",
@@ -2417,15 +2492,35 @@
 "reason": "real but marginal local site",
 "by": "judge"
 },
+"n13362389702": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n13376604655": {
 "verdict": "no",
 "reason": "photo spot/ not a place of its own",
 "by": "judge"
 },
+"n13460019101": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n13588860466": {
 "verdict": "meh",
 "reason": "real but marginal local site",
 "by": "judge"
+},
+"n13649867901": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
+"n13850348701": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "n13865467501": {
 "verdict": "no",
@@ -2607,6 +2702,11 @@
 "reason": "real but marginal local site",
 "by": "judge"
 },
+"n4366077883": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n4380214489": {
 "verdict": "no",
 "reason": "university/company/institution facility, not a visitor sight",
@@ -2622,15 +2722,35 @@
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"n4543454589": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n4572502491": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
 "by": "judge"
 },
+"n4674500189": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n4674827097": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
 "by": "judge"
+},
+"n4684987289": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
+"n4694442089": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "n4710090879": {
 "verdict": "meh",
@@ -2667,6 +2787,11 @@
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"n5042024840": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n5042026630": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
@@ -2681,6 +2806,11 @@
 "verdict": "yes",
 "reason": "worthwhile sight or museum",
 "by": "judge"
+},
+"n5056455522": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "n5070865558": {
 "verdict": "no",
@@ -2772,15 +2902,30 @@
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"n5901636685": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n6222630152": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"n6307549585": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "n6508667285": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
 "by": "judge"
+},
+"n6796878152": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "n6877759442": {
 "verdict": "no",
@@ -3082,6 +3227,11 @@
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"w136796732": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "w1368416474": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
@@ -3277,6 +3427,11 @@
 "reason": "worthwhile sight or museum",
 "by": "judge"
 },
+"w389701812": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "w394889609": {
 "verdict": "yes",
 "reason": "Bihai Jinsha (Sunny Beach) artificial beach in Jinshan; publishers list it",
@@ -3352,6 +3507,16 @@
 "reason": "large local park or green space; pleasant, few publishers list it",
 "by": "judge"
 },
+"w424580488": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
+"w428202603": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "w43779987": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
@@ -3377,6 +3542,11 @@
 "reason": "country park on Changxing Island, on the city's official scenic list",
 "by": "judge"
 },
+"w460316441": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "w464679474": {
 "verdict": "meh",
 "reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
@@ -3391,6 +3561,11 @@
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
+},
+"w490266387": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "w490617201": {
 "verdict": "yes",
@@ -3467,6 +3642,16 @@
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
 },
+"w67020913": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
+"w690428910": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "w693448175": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
@@ -3482,10 +3667,20 @@
 "reason": "worthwhile sight or museum",
 "by": "judge"
 },
+"w708724977": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
+},
 "w709176312": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
 "by": "judge"
+},
+"w71293433": {
+"verdict": "yes",
+"reason": "listed food place (pipeline/food)",
+"by": "food-list"
 },
 "w745254448": {
 "verdict": "meh",

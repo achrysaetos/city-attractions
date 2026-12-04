@@ -11,10 +11,9 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 KINDS = {"market", "street", "alley", "food hall", "eatery"}
 LEVELS = {"destination", "stop"}
-# Page views a food listing stands in for, as OFFICIAL_VIEWS does for a register tier. Wikis say little about where
-# people eat: Huanghe Road and Yanping Road have no article at all, and a counter bar's fame is in food press.
-VIEWS = {"destination": 60000, "stop": 15000}
-EDITORIAL = {"destination": 1.0, "stop": 0.85}
+# The rank a listed food place reaches at least (build.lift_food): a destination among the places that get a glyph on
+# the map (domain.ts TOP_RANK is 120), a stop among the next few hundred.
+RANK = {"destination": 90, "stop": 250}
 
 
 def load(slug):

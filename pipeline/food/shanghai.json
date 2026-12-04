@@ -247,29 +247,6 @@
    "https://radii.co/article/chinese-takeout-dragon-boat-bites-by-the-riverside-in-zhujiajiao"
   ]
  },
- "osm:way/1329564960": {
-  "name": "Fengjing Ancient Town",
-  "local": "枫泾古镇",
-  "kind": "street",
-  "qid": null,
-  "osm": "way/1329564960",
-  "lat": 30.889536,
-  "lon": 121.013122,
-  "level": "destination",
-  "eat": "Water-town snacks in Jinshan: zongzi, stinky tofu and begonia cakes along the canals.",
-  "dishes": [
-   "zongzi",
-   "stinky tofu",
-   "chou doufu",
-   "begonia cake",
-   "haitang gao",
-   "water town snacks"
-  ],
-  "visit": "1–2 hours",
-  "sources": [
-   "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20250716/9e5d4fff5c184343a794db5b8495a57a.html"
-  ]
- },
  "Q136439846": {
   "name": "Sijing Night Market",
   "local": "泗泾夜市",

@@ -241,7 +241,7 @@ def attach_food(places, entries, city):
                 p.osm_ids.append(food.osm_id(e["osm"]))
             p.coords["food"] = point
             out.append(p)
-        p.food = e
+        p.food = {**e, "key": key}
         p.names["food"] = e["name"]
         if e.get("local"):
             p.names.setdefault("food_local", e["local"])
@@ -653,13 +653,10 @@ def streetlike(p):
 
 
 def score(p):
-    floor = max(VIEWS_PER_HA * p.green_ha, OFFICIAL_VIEWS[p.official["tier"]] if p.official else 0,
-                food.VIEWS[p.food["level"]] if p.food else 0)
+    floor = max(VIEWS_PER_HA * p.green_ha, OFFICIAL_VIEWS[p.official["tier"]] if p.official else 0)
     pop = min(1, math.log10(1 + max(p.views, floor)) / 5.5)
     notab = min(1, math.log10(1 + (p.entity["sitelinks"] if p.entity else 0)) / 2)
     editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0.85 if p.mentioned and not minor_street(p) else 0
-    if p.food:
-        editorial = max(editorial, food.EDITORIAL[p.food["level"]])
     heritage = 1 if p.entity and p.entity["heritage"] else 0
     tourism = 0.5 if p.osm_tags.get("tourism") in OSM_TOURISM else 0
     return round(0.5 * pop + 0.2 * notab + 0.2 * editorial + 0.07 * heritage + 0.03 * tourism, 4)
@@ -782,6 +779,18 @@ def display_name(p, lang):
             return p.names[k]
 
 
+def lift_food(out, kept):
+    """Wikis say little about where people eat: Huanghe Road and Yanping Road have no article, and a counter bar's
+    fame is in food press. So a listed food place ranks at least as high as the city's Nth best other place: a
+    destination among the places worth a glyph on the map, a stop among the rest. It is never made a must-see by
+    the list alone, and scores are not comparable across cities, so the bar is a rank, not a score."""
+    others = sorted((x["score"] for x in out if x["cat"] != "food"), reverse=True)
+    for x, (p, _) in zip(out, kept):
+        if p.food and others:
+            bar = others[min(len(others), food.RANK[p.food["level"]]) - 1]
+            x["score"] = max(x["score"], round(bar + 0.0001, 4))
+
+
 def closures(slug):
     """IDs a fact-check found closed, demolished or moved away, each with a cited source (curation/<city>.json)."""
     path = ROOT / "curation" / f"{slug}.json"
@@ -834,7 +843,7 @@ def build(slug, city):
         wiki = p.entity["wiki"].get("en") if p.entity else None
         kept.append((p, name))
         out.append({
-            "id": p.qid or (p.osm_ids[0] if p.osm_ids else "wv:" + norm(name)),
+            "id": p.qid or (p.osm_ids[0] if p.osm_ids else (p.food or {}).get("key") or "wv:" + norm(name)),
             "name": name,
             "lat": round(lat, 6), "lon": round(lon, 6),
             "cat": cat,
@@ -857,6 +866,7 @@ def build(slug, city):
                     entry[k] = p.food[k]
     ctx.save_sources()
 
+    lift_food(out, kept)
     out.sort(key=lambda x: (-x["score"], x["id"]))
     read = sorted(x["views"] for x in out if "wikidata" in x["src"] and x["views"])
     quiet_floor = read[len(read) // 4] if read else 0

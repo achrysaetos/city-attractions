@@ -1,0 +1,545 @@
+{
+ "Q11650434": {
+  "name": "Nishiki Market",
+  "local": "錦市場",
+  "kind": "market",
+  "qid": "Q11650434",
+  "osm": "way/772134672",
+  "lat": 35.0050244,
+  "lon": 135.7655699,
+  "level": "destination",
+  "eat": "About 130 shops on a 390 m covered lane called Kyoto's kitchen: kyo-tsukemono pickles, Kyoto vegetables, yuba and tofu, oysters shucked at the counter, and rice balls from a rice dealer's tearoom.",
+  "dishes": [
+   "tsukemono",
+   "pickles",
+   "kyoyasai",
+   "kyoto vegetables",
+   "yuba",
+   "tofu",
+   "oysters",
+   "grilled fish",
+   "hamo",
+   "onigiri",
+   "soy milk doughnuts"
+  ],
+  "best": "Morning to mid-afternoon; most shops open about 9:00–17:00",
+  "visit": "1–2 hours",
+  "tip": "Eating while walking is banned; eat at the stall or in a shop's eat-in space. Many shops close Wed and Sun.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nishiki_Market",
+   "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%82%E5%A0%B4"
+  ]
+ },
+ "Q536881": {
+  "name": "Pontocho",
+  "local": "先斗町",
+  "kind": "alley",
+  "qid": "Q536881",
+  "osm": "node/4233370290",
+  "lat": 35.007969,
+  "lon": 135.771111,
+  "level": "destination",
+  "eat": "A 500 m stone-paved lane of teahouses, ryotei, izakaya and bars between Kiyamachi and the Kamo River; in summer the riverside restaurants serve dinner on raised kawayuka decks over the water.",
+  "dishes": [
+   "kyo-ryori",
+   "kaiseki",
+   "izakaya",
+   "yakitori",
+   "obanzai",
+   "kawayuka",
+   "noryo-yuka",
+   "sake"
+  ],
+  "best": "Evening; kawayuka river decks from May to September",
+  "visit": "1–2 hours",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E5%85%88%E6%96%97%E7%94%BA",
+   "https://en.wikipedia.org/wiki/Pontoch%C5%8D"
+  ]
+ },
+ "Q11516157": {
+  "name": "Gekkeikan Okura Sake Museum",
+  "local": "月桂冠大倉記念館",
+  "kind": "eatery",
+  "qid": "Q11516157",
+  "osm": "way/674180885",
+  "lat": 34.9288793,
+  "lon": 135.7616285,
+  "level": "destination",
+  "eat": "Three sake tastings at the end of a walk through brewing tools in a Gekkeikan brewery building, the starting point for the Fushimi sake district's canals, storehouses and brewery-run restaurants.",
+  "dishes": [
+   "sake",
+   "nihonshu",
+   "sake tasting",
+   "kikizake",
+   "fushimi sake",
+   "jizake"
+  ],
+  "best": "Late morning, then lunch at a brewery restaurant nearby",
+  "visit": "1 hour",
+  "tip": "Admission 600 yen includes the tasting.",
+  "hours": "9:30–16:30 (entry until 16:00); closed New Year and Obon",
+  "since": "1637",
+  "sources": [
+   "https://www.japan-guide.com/e/e3938.html",
+   "https://kyoto.travel/en/travel-inspiration/sake-guide/"
+  ]
+ },
+ "osm:way/456684181": {
+  "name": "Kizakura Kappa Country",
+  "local": "黄桜カッパカントリー",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "way/456684181",
+  "lat": 34.9311315,
+  "lon": 135.7603524,
+  "level": "stop",
+  "eat": "Sake from the Kizakura brewery sold only here and Kyoto Bakushu craft beer brewed by the same company, with seasonal dishes, in a restaurant made from a former sake brewery.",
+  "dishes": [
+   "sake",
+   "nihonshu",
+   "craft beer",
+   "ji beer",
+   "kyoto bakushu",
+   "izakaya"
+  ],
+  "visit": "1 hour",
+  "hours": "11:30–14:30, 17:00–21:30 (from 11:00 on weekends)",
+  "sources": [
+   "https://www.japan-guide.com/e/e3938.html",
+   "https://kyoto.travel/en/travel-inspiration/sake-guide/",
+   "https://www.fushimi.or.jp/sake_guide/sakagura/kizakura"
+  ]
+ },
+ "osm:node/1621849295": {
+  "name": "Fushimi Yume Hyakushu",
+  "local": "伏見夢百衆",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/1621849295",
+  "lat": 34.9300162,
+  "lon": 135.7614012,
+  "level": "stop",
+  "eat": "Sample sets of sake from several Fushimi breweries, plus sweets, coffee and tea, at the district's visitor center cafe beside the Gekkeikan museum.",
+  "dishes": [
+   "sake",
+   "sake flight",
+   "nihonshu",
+   "sake tasting",
+   "kikizake",
+   "fushimi sake"
+  ],
+  "visit": "45 min",
+  "tip": "Closed Mondays (except holidays), New Year and Obon.",
+  "hours": "10:30–17:00 (to 18:00 weekends and holidays)",
+  "sources": [
+   "https://www.japan-guide.com/e/e3938.html"
+  ]
+ },
+ "Q30590108": {
+  "name": "Ichiwa and Kazariya aburi-mochi",
+  "local": "一文字屋和輔・かざりや",
+  "kind": "eatery",
+  "qid": "Q30590108",
+  "osm": null,
+  "lat": 35.0452051,
+  "lon": 135.7427868,
+  "level": "destination",
+  "eat": "Aburi-mochi: small rice cakes dusted in kinako, grilled over charcoal on bamboo skewers and coated in sweet white-miso sauce, from two rival shops facing each other on the approach to Imamiya Shrine.",
+  "dishes": [
+   "aburi mochi",
+   "aburimochi",
+   "mochi",
+   "rice cake",
+   "kinako",
+   "white miso",
+   "wagashi"
+  ],
+  "visit": "45 min",
+  "tip": "Ichiwa traces its trade to the year 1000 and Kazariya to 1656.",
+  "since": "1000",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ichimonjiya_Wasuke",
+   "https://en.jal.japantravel.com/kyoto/aburi-mochi-at-ichiwa/29062"
+  ]
+ },
+ "osm:node/4846809879": {
+  "name": "Okutan Nanzen-ji",
+  "local": "奥丹 南禅寺",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/4846809879",
+  "lat": 35.0124359,
+  "lon": 135.7930656,
+  "level": "destination",
+  "eat": "One set menu built around yudofu, tofu simmered in a clay pot of kelp broth, with sesame tofu, vegetable tempura, miso-grilled tofu and rice at a tofu house in the Nanzen-ji temple area.",
+  "dishes": [
+   "yudofu",
+   "tofu",
+   "goma dofu",
+   "sesame tofu",
+   "dengaku",
+   "tempura",
+   "shojin",
+   "vegetarian"
+  ],
+  "best": "Lunch; open daytime only",
+  "visit": "1 hour",
+  "tip": "Cash only; closed Thursdays.",
+  "hours": "11:00–16:00; closed Thu",
+  "since": "1635",
+  "sources": [
+   "https://www.inyourpocket.com/japan/kyoto/venues/okutan-nanzen-ji"
+  ]
+ },
+ "osm:way/292177739": {
+  "name": "Junsei",
+  "local": "順正",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "way/292177739",
+  "lat": 35.0113832,
+  "lon": 135.7899197,
+  "level": "stop",
+  "eat": "Yudofu and yudofu kaiseki courses at the site of the Junsei Shoin medical school, founded in 1839 in front of Nanzen-ji's gate, with the old school building and garden on the grounds.",
+  "dishes": [
+   "yudofu",
+   "tofu",
+   "kaiseki",
+   "yuba",
+   "dengaku",
+   "shojin"
+  ],
+  "visit": "1–2 hours",
+  "tip": "No regular closing day; booking ahead is advised.",
+  "sources": [
+   "https://kyoto.travel/en/restaurants/37.html"
+  ]
+ },
+ "Q21019663": {
+  "name": "Izuju",
+  "local": "いづ重",
+  "kind": "eatery",
+  "qid": "Q21019663",
+  "osm": "node/3500009705",
+  "lat": 35.0040609,
+  "lon": 135.7770591,
+  "level": "stop",
+  "eat": "Kyoto-style saba-zushi, pressed mackerel sushi, plus inari-zushi and steamed sushi; rice cooked in a traditional kamado stove, at the foot of Yasaka Shrine's steps since 1948.",
+  "dishes": [
+   "saba zushi",
+   "sabazushi",
+   "mackerel sushi",
+   "inari zushi",
+   "mushi zushi",
+   "kyo zushi",
+   "sushi"
+  ],
+  "visit": "45 min",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%A5%E9%87%8D"
+  ]
+ },
+ "osm:node/5010320831": {
+  "name": "Inoda Coffee Honten",
+  "local": "イノダコーヒ本店",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/5010320831",
+  "lat": 35.0080944,
+  "lon": 135.7631906,
+  "level": "stop",
+  "eat": "The Kyoto breakfast plate and Arabia no Shinju blend in the 205-seat original shop, a coffee wholesaler from 1940 and cafe from 1947 that first served coffee with milk and sugar already in.",
+  "dishes": [
+   "coffee",
+   "kissaten",
+   "breakfast",
+   "kyo no choshoku",
+   "sandwich",
+   "arabia no shinju"
+  ],
+  "best": "Breakfast",
+  "visit": "45 min",
+  "tip": "The Sakaimachi-Sanjo main shop is the original of a small Kyoto-based chain; staff ask about milk and sugar.",
+  "since": "1947",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%8E%E3%83%80%E3%82%B3%E3%83%BC%E3%83%92"
+  ]
+ },
+ "osm:node/2274779753": {
+  "name": "Ippodo Tea Kyoto Main Store",
+  "local": "一保堂茶舗 京都本店",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/2274779753",
+  "lat": 35.0144633,
+  "lon": 135.7673552,
+  "level": "stop",
+  "eat": "Matcha, gyokuro, sencha and hojicha with seasonal sweets in the 44-seat Kaboku tearoom of the Teramachi tea merchant; staff prepare the tea or show how to brew it at the table.",
+  "dishes": [
+   "matcha",
+   "gyokuro",
+   "sencha",
+   "hojicha",
+   "green tea",
+   "wagashi",
+   "tea"
+  ],
+  "visit": "1 hour",
+  "tip": "Closed the second Wednesday of each month; tearoom last order 16:30.",
+  "hours": "10:00–17:00",
+  "sources": [
+   "https://global.ippodo-tea.co.jp/pages/store-kyoto"
+  ]
+ },
+ "Q11395740": {
+  "name": "Demachi Masugata Shotengai",
+  "local": "出町桝形商店街",
+  "kind": "street",
+  "qid": "Q11395740",
+  "osm": "way/151694612",
+  "lat": 35.0302822,
+  "lon": 135.7691551,
+  "level": "stop",
+  "eat": "A 164 m neighborhood arcade of 44 mostly food shops at the end of the old Saba Kaido mackerel road, by the Kamo River delta; Demachi Futaba's mame-mochi queue forms near its east end.",
+  "dishes": [
+   "mame mochi",
+   "mochi",
+   "saba",
+   "mackerel",
+   "wagashi",
+   "tofu",
+   "bento"
+  ],
+  "visit": "45 min",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E5%87%BA%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97"
+  ]
+ },
+ "food:takabashi-ramen": {
+  "name": "Takabashi ramen: Shinpuku Saikan and Honke Daiichi-asahi",
+  "local": "新福菜館本店・本家第一旭たかばし本店",
+  "kind": "eatery",
+  "qid": null,
+  "osm": null,
+  "lat": 34.9867,
+  "lon": 135.76249,
+  "level": "destination",
+  "eat": "Two founding shops of Kyoto ramen side by side east of Kyoto Station: Shinpuku Saikan (1938) with near-black soy broth, Daiichi-asahi (1947) with clear pork-and-soy broth and Kujo green onion.",
+  "dishes": [
+   "ramen",
+   "kyoto ramen",
+   "shoyu ramen",
+   "chuka soba",
+   "kujo negi",
+   "tonkotsu shoyu"
+  ],
+  "best": "Early morning or late night; Daiichi-asahi opens at 6:00",
+  "visit": "45 min",
+  "tip": "Queues form at both; Daiichi-asahi is closed Thursdays.",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+   "https://www.leafkyoto.net/en/store/210113_honke_daiichiasahi_takabashihonten"
+  ]
+ },
+ "osm:node/13874736401": {
+  "name": "Kyogoku Stand",
+  "local": "京極スタンド",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/13874736401",
+  "lat": 35.0045331,
+  "lon": 135.7672378,
+  "level": "stop",
+  "eat": "Large bottles of Kirin lager, potato salad with Worcester sauce and Western-style bar food at a Showa-era tavern of nearly 100 years, where strangers face each other across a marble counter.",
+  "dishes": [
+   "izakaya",
+   "beer",
+   "yoshoku",
+   "potato salad",
+   "bar food",
+   "taishu sakaba"
+  ],
+  "best": "Afternoon; open from midday",
+  "visit": "1 hour",
+  "sources": [
+   "https://www.nikkan-gendai.com/articles/view/life/360809"
+  ]
+ },
+ "Q6418956": {
+  "name": "Kiyamachi Street",
+  "local": "木屋町通",
+  "kind": "street",
+  "qid": "Q6418956",
+  "osm": null,
+  "lat": 35.0063649,
+  "lon": 135.770534,
+  "level": "stop",
+  "eat": "Izakaya, bars, coffee shops and restaurants of many cuisines along the Takase canal between Sanjo and Shijo, a street of inns and eateries since the 18th century, one block west of Pontocho.",
+  "dishes": [
+   "izakaya",
+   "bar",
+   "yakitori",
+   "sake",
+   "nightlife",
+   "standing bar",
+   "tachinomi"
+  ],
+  "best": "Evening",
+  "visit": "1–2 hours",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kiyamachi_Street"
+  ]
+ },
+ "food:fushimi-inari-omotesando": {
+  "name": "Fushimi Inari approach and mountain teahouses",
+  "local": "伏見稲荷大社 表参道",
+  "kind": "street",
+  "qid": null,
+  "osm": null,
+  "lat": 34.96735,
+  "lon": 135.7712,
+  "level": "destination",
+  "eat": "Inari-zushi and kitsune udon, both made with fried tofu, said to be the foxes' favorite food, at restaurants and teahouses on the torii-lined trail up Mount Inari.",
+  "dishes": [
+   "inari zushi",
+   "inari sushi",
+   "kitsune udon",
+   "aburaage",
+   "fried tofu",
+   "udon"
+  ],
+  "best": "Early morning or after dark; the shrine never closes",
+  "visit": "Half a day",
+  "tip": "The shrine is free and open 24 hours; trail teahouses keep shorter hours.",
+  "sources": [
+   "https://www.japan-guide.com/e/e3915.html",
+   "https://ja.wikipedia.org/wiki/%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE"
+  ]
+ },
+ "osm:node/4374432589": {
+  "name": "Demachi Futaba",
+  "local": "出町ふたば",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/4374432589",
+  "lat": 35.0301072,
+  "lon": 135.7696274,
+  "level": "stop",
+  "eat": "Nadai mame-mochi, bean-studded rice cake with a light salty edge, and seasonal wagashi from an 1899 sweet shop whose queue is a fixture at the Demachi crossroads.",
+  "dishes": [
+   "mame mochi",
+   "mamemochi",
+   "mochi",
+   "wagashi",
+   "daifuku",
+   "anko"
+  ],
+  "best": "Morning, before the best-sellers run out",
+  "visit": "45 min",
+  "tip": "Takeaway only; expect a queue.",
+  "since": "1899",
+  "sources": [
+   "https://www.hieizan.gr.jp/yase/demachifutaba",
+   "https://www.openstreetmap.org/node/4374432589"
+  ]
+ },
+ "osm:way/525380787": {
+  "name": "Kamo Mitarashi Chaya",
+  "local": "加茂みたらし茶屋",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "way/525380787",
+  "lat": 35.0396462,
+  "lon": 135.7707575,
+  "level": "stop",
+  "eat": "Mitarashi dango, five grilled rice dumplings per skewer in soy and brown-sugar syrup, near Shimogamo Shrine, where the dumplings began as offerings; one account credits this shop with the sauce.",
+  "dishes": [
+   "mitarashi dango",
+   "dango",
+   "mochi",
+   "wagashi",
+   "kuromitsu"
+  ],
+  "visit": "45 min",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%9F%E3%82%89%E3%81%97%E5%9B%A3%E5%AD%90"
+  ]
+ },
+ "Q108836775": {
+  "name": "Takashimaya Kyoto food hall",
+  "local": "髙島屋京都店 食料品フロア",
+  "kind": "food hall",
+  "qid": "Q108836775",
+  "osm": "way/344481002",
+  "lat": 35.0030743,
+  "lon": 135.7684253,
+  "level": "stop",
+  "eat": "Basement food hall at Shijo-Kawaramachi selling boxed Kyoto sweets, pickles, tea and bento, for gifts or a picnic by the Kamo River.",
+  "dishes": [
+   "depachika",
+   "wagashi",
+   "tsukemono",
+   "pickles",
+   "bento",
+   "green tea",
+   "omiyage"
+  ],
+  "visit": "1 hour",
+  "sources": [
+   "https://www.inyourpocket.com/japan/kyoto/venues/takashimaya-kyoto"
+  ]
+ },
+ "osm:way/205748651": {
+  "name": "Daimaru Kyoto food floor",
+  "local": "大丸京都店 食品売場",
+  "kind": "food hall",
+  "qid": null,
+  "osm": "way/205748651",
+  "lat": 35.0043721,
+  "lon": 135.7618993,
+  "level": "stop",
+  "eat": "Basement food floor at Shijo-Karasuma with prepared foods suited to a hotel-room dinner, wagashi and Western pastries, tea, wine, fish and produce, in a store on this site since 1912.",
+  "dishes": [
+   "depachika",
+   "wagashi",
+   "sozai",
+   "bento",
+   "pastries",
+   "tea",
+   "green tea"
+  ],
+  "visit": "1 hour",
+  "hours": "10:00–20:00",
+  "sources": [
+   "https://insidekyoto.com/daimaru-basement-food-floor-kyoto",
+   "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%B8"
+  ]
+ },
+ "osm:node/7115782276": {
+  "name": "Nakamura-ken",
+  "local": "中村軒",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/7115782276",
+  "lat": 34.982999,
+  "lon": 135.7115518,
+  "level": "stop",
+  "eat": "Mugite-mochi (mugishiro mochi), soft rice cake filled with Hokkaido azuki paste and dusted with kinako, in the tearoom of a confectioner by the Katsura Imperial Villa for over 130 years.",
+  "dishes": [
+   "mugite mochi",
+   "mugitemochi",
+   "mochi",
+   "wagashi",
+   "kinako",
+   "anko",
+   "mizuyokan"
+  ],
+  "best": "After a morning visit to Katsura Imperial Villa",
+  "visit": "45 min",
+  "tip": "Closed Wednesdays (open if a holiday).",
+  "sources": [
+   "https://www.leafkyoto.net/en/store/210825-kyoto-nakamuraken"
+  ]
+ }
+}

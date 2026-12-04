@@ -93,12 +93,19 @@ class Attach(unittest.TestCase):
         self.assertEqual(build.category(alley), "food")
         self.assertEqual(build.display_name(alley, "ja"), "Omoide Yokocho")
 
-    def test_a_listed_food_street_ranks_like_a_place_people_read_about(self):
-        p = self.place("黄河路美食街", 31.236, 121.47)
-        p.food = {"level": "destination"}
-        self.assertTrue(build.worth_visiting(p, "food"))
-        self.assertGreater(build.score(p), build.score(self.place("x", 0, 0)) + 0.4)
-
+    def test_a_listed_food_place_ranks_at_least_at_its_level_but_never_above_its_own_score(self):
+        def row(name, score, cat="sight"):
+            p = self.place(name, 0, 0)
+            return {"name": name, "score": score, "cat": cat}, p
+        rows = [row(f"sight {i}", 1 - i / 1000) for i in range(400)]
+        street, famous, stall = row("street", 0.1, "food"), row("famous", 0.99, "food"), row("stall", 0.1, "food")
+        street[1].food, famous[1].food, stall[1].food = {"level": "destination"}, {"level": "destination"}, {"level": "stop"}
+        rows += [street, famous, stall]
+        build.lift_food([x for x, _ in rows], [(p, x["name"]) for x, p in rows])
+        self.assertAlmostEqual(street[0]["score"], 1 - 89 / 1000 + 0.0001)
+        self.assertEqual(famous[0]["score"], 0.99)
+        self.assertAlmostEqual(stall[0]["score"], 1 - 249 / 1000 + 0.0001)
+        self.assertTrue(build.worth_visiting(street[1], "food"))
 
 if __name__ == "__main__":
     unittest.main()
