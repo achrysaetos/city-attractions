@@ -35,7 +35,10 @@ const SEEDS_APART_M = 4000;
 const NEAR_M = 1200;
 
 /** A food place this near a day's stops can be that day's meal. */
-const MEAL_M = 1500;
+export const MEAL_M = 2000;
+/** A place the guide says to go to in the morning or after dark ("Early morning; stalls close as the afternoon goes
+ *  on", "After sunset") is no lunch, even when it lists no hours to say so. */
+const NOT_LUNCH = /^(early morning|morning|after sunset|evening|late night)/i;
 /** A meal fits a day when the place is open for an hour somewhere in these minutes: lunch to early evening. */
 const MEAL_FROM = 11 * 60 + 30;
 const MEAL_TO = 17 * 60 + 30;
@@ -237,6 +240,7 @@ function addMeals(groups: Place[][], starts: readonly PlanStart[], t: TripInput,
       return;
     }
     const lunch = (p: Place) => {
+      if (NOT_LUNCH.test(p.best ?? "")) return false;
       const s = t.scheduleOf(p);
       return !s || spansOn(s, starts[i]!.day).some(([a, b]) => Math.min(b, MEAL_TO) - Math.max(a, MEAL_FROM) >= 60);
     };

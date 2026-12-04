@@ -13,7 +13,7 @@ KINDS = {"market", "street", "alley", "food hall", "eatery"}
 LEVELS = {"destination", "stop"}
 # The rank a listed food place reaches at least (build.lift_food): a destination among the places that get a glyph on
 # the map (domain.ts TOP_RANK is 120), a stop among the next few hundred.
-RANK = {"destination": 90, "stop": 250}
+RANK = {"destination": 100, "stop": 250}
 
 
 def load(slug):

@@ -18,7 +18,7 @@ Favour places where people gather and eat together: markets, yokochō, night-mar
 - `kind`: `market`, `street`, `alley`, `food hall` or `eatery`.
 - `qid`, `osm`: the place's Wikidata item and OSM element, when there are any. Use the item for the place, never for the company that runs it. The build matches on these first, then on a shared name within 250 m, and otherwise adds the place at `lat`/`lon`. A food street inside a town gets its own entry and name ("Zhujiajiao North Street"), or the whole town would become a food place.
 - `lat`, `lon`: WGS84, from OSM or Wikidata. Never from Amap or Baidu, whose coordinates are offset by about 500 m.
-- `level`: `destination` for a place worth part of a day; `stop` for a fine meal or snack when nearby. It sets the rank the place reaches at least (`food.RANK`): a destination ranks with the city's best 90 other places, a stop with its best 250. The list alone never makes a place a must-see.
+- `level`: `destination` for a place worth part of a day; `stop` for a fine meal or snack when nearby. It sets the rank the place reaches at least (`food.RANK`): a destination ranks with the city's best 100 other places, a stop with its best 250. The list alone never makes a place a must-see.
 - `eat`: what to eat here, at most 200 characters: the dishes, and why this place for them. It must not start with the place's name.
 - `dishes`: lowercase words a traveller might search for ("xiaolongbao", "soup dumplings"). Search only.
 - `best`, `visit`, `tip`, `hours`, `since`: as in `editorial/GUIDE.md`. They fill the card only where the editorial overlay has nothing.

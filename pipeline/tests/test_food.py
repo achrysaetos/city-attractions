@@ -102,7 +102,7 @@ class Attach(unittest.TestCase):
         street[1].food, famous[1].food, stall[1].food = {"level": "destination"}, {"level": "destination"}, {"level": "stop"}
         rows += [street, famous, stall]
         build.lift_food([x for x, _ in rows], [(p, x["name"]) for x, p in rows])
-        self.assertAlmostEqual(street[0]["score"], 1 - 89 / 1000 + 0.0001)
+        self.assertAlmostEqual(street[0]["score"], 1 - 99 / 1000 + 0.0001)
         self.assertEqual(famous[0]["score"], 0.99)
         self.assertAlmostEqual(stall[0]["score"], 1 - 249 / 1000 + 0.0001)
         self.assertTrue(build.worth_visiting(street[1], "food"))
