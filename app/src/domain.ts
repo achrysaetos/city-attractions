@@ -91,6 +91,8 @@ export type Place = LngLat & {
   readonly tip?: string;
   /** What to eat here, for a food place: the dishes and why this place for them. */
   readonly eat?: string;
+  /** Concrete things a visitor can do or take part in here, most compelling first (pipeline/experience/GUIDE.md). */
+  readonly do?: readonly string[];
 };
 
 /** [south, west, north, east] */

@@ -1,5 +1,5 @@
 [
- {"slug": "tokyo", "name": "Tokyo", "center": [139.75, 35.68], "bbox": [35.5, 138.94, 35.9, 139.93], "count": 1363, "directions": "https://www.google.com/maps/search/?api=1&query={lat},{lon}"},
- {"slug": "shanghai", "name": "Shanghai", "center": [121.47, 31.23], "bbox": [30.68, 120.85, 31.88, 122.0], "count": 664, "directions": "https://uri.amap.com/marker?position={lon},{lat}&name={local}&coordinate=wgs84&callnative=1"},
+ {"slug": "tokyo", "name": "Tokyo", "center": [139.75, 35.68], "bbox": [35.5, 138.94, 35.9, 139.93], "count": 1683, "directions": "https://www.google.com/maps/search/?api=1&query={lat},{lon}"},
+ {"slug": "shanghai", "name": "Shanghai", "center": [121.47, 31.23], "bbox": [30.68, 120.85, 31.88, 122.0], "count": 612, "directions": "https://uri.amap.com/marker?position={lon},{lat}&name={local}&coordinate=wgs84&callnative=1"},
  {"slug": "kyoto", "name": "Kyoto", "center": [135.768, 35.012], "bbox": [34.87, 135.55, 35.33, 135.88], "count": 647, "directions": "https://www.google.com/maps/search/?api=1&query={lat},{lon}"}
 ]

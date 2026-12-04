@@ -151,6 +151,17 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
           </section>
         )}
 
+        {place.do && place.do.length > 0 && (
+          <section class="things-to-do" aria-labelledby={`${titleId}-do`}>
+            <h3 id={`${titleId}-do`}>Things to do</h3>
+            <ul>
+              {place.do.map((d) => (
+                <li key={d}>{d}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {facts.length > 0 && (
           <dl class="facts">
             {facts.map((f) => (

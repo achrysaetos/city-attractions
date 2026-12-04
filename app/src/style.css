@@ -345,6 +345,11 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 16px; border: 1px solid var(--line); border-radius: 23px; background: var(--surface); font-size: 0.9375rem; font-weight: 650; text-decoration: none; color: var(--ink); }
 .button:active { transform: scale(0.97); }
 .button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.things-to-do { margin: 0 0 18px; }
+.things-to-do h3 { margin: 0 0 8px; font-size: 1.125rem; font-weight: 700; letter-spacing: -0.01em; }
+.things-to-do ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.things-to-do li { position: relative; padding-left: 20px; font-size: 0.9375rem; line-height: 1.4; }
+.things-to-do li::before { content: ""; position: absolute; left: 4px; top: 0.55em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 .nearby h3 { margin: 6px 0 4px; font-size: 1.125rem; font-weight: 700; letter-spacing: -0.01em; }
 .nearby .place-list { padding: 0; margin: 0 -8px; }
 
