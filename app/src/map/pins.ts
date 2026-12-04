@@ -1,6 +1,6 @@
 import type { FeatureCollection, Point } from "geojson";
 import type { ExpressionSpecification, FilterSpecification, SymbolLayerSpecification } from "maplibre-gl";
-import { CATEGORIES, TIERS, type Category, type Place, type Tier } from "../domain.ts";
+import { LEVELS, levelOf, type Category, type Level, type Place, type Tier } from "../domain.ts";
 import { toExpression, type Filters } from "../filters.ts";
 import { GLYPHS, type Glyph } from "../glyphs.ts";
 
@@ -21,8 +21,8 @@ export const LAYERS = { rest: "place-pins", mustLabels: "place-labels-must", mus
 export type LayerId = (typeof LAYERS)[keyof typeof LAYERS];
 export const TAP_LAYERS: readonly LayerId[] = [LAYERS.must, LAYERS.mustLabels, LAYERS.rest];
 
-export type PinImageId = `pin|${Glyph}|${Category}|${Tier}`;
-export type PinProps = { id: string; name: string; label: string; cat: Category; tier: Tier; rank: number; pin: PinImageId; crowd: number };
+export type PinImageId = `pin|${Glyph}|${Level}`;
+export type PinProps = { id: string; name: string; label: string; cat: Category; tier: Tier; lvl: Level; rank: number; pin: PinImageId; crowd: number };
 
 export function toFeatures(places: readonly Place[]): FeatureCollection<Point, PinProps> {
   const crowd = crowdZooms(places);
@@ -32,7 +32,7 @@ export function toFeatures(places: readonly Place[]): FeatureCollection<Point, P
       type: "Feature",
       id: p.rank,
       geometry: { type: "Point", coordinates: [p.lon, p.lat] },
-      properties: { id: p.id, name: p.name, label: shortLabel(p.name), cat: p.cat, tier: p.tier, rank: p.rank, pin: `pin|${p.glyph}|${p.cat}|${p.tier}`, crowd: crowd.get(p.id) ?? 0 },
+      properties: { id: p.id, name: p.name, label: shortLabel(p.name), cat: p.cat, tier: p.tier, lvl: levelOf(p), rank: p.rank, pin: `pin|${p.glyph}|${levelOf(p)}`, crowd: crowd.get(p.id) ?? 0 },
     })),
   };
 }
@@ -72,10 +72,10 @@ export function shortLabel(full: string, max = 30): string {
   return `${(space > max / 2 ? cut.slice(0, space) : cut).replace(/[\s,(:-]+$/, "")}…`;
 }
 
-export function parsePinImageId(id: string): { glyph: Glyph; cat: Category; tier: Tier } | null {
-  const [kind, glyph, cat, tier] = id.split("|");
-  if (kind !== "pin" || !glyph || !(glyph in GLYPHS) || !cat || !(cat in CATEGORIES) || !tier || !(tier in TIERS)) return null;
-  return { glyph: glyph as Glyph, cat: cat as Category, tier: tier as Tier };
+export function parsePinImageId(id: string): { glyph: Glyph; level: Level } | null {
+  const [kind, glyph, level] = id.split("|");
+  if (kind !== "pin" || !glyph || !(glyph in GLYPHS) || !level || !(level in LEVELS)) return null;
+  return { glyph: glyph as Glyph, level: level as Level };
 }
 
 const tierIs = (t: Tier): ExpressionSpecification => ["==", ["get", "tier"], t];
@@ -90,8 +90,9 @@ export function layerFilter(layer: FilteredLayerId, f: Filters): FilterSpecifica
   return ["all", toExpression(f), layer !== LAYERS.rest ? tierIs("icon") : ["!=", ["get", "tier"], "icon"]];
 }
 
+/** Names take their pin's value colour, so a must-see's name reads as one before its pin is found. */
 const labelColor = (dark: boolean): ExpressionSpecification =>
-  ["match", ["get", "cat"], ...Object.entries(CATEGORIES).flatMap(([k, v]) => [k, dark ? lighten(v.color, 0.55) : darken(v.color, 0.35)]), dark ? "#e7e5e4" : "#1f2937"] as unknown as ExpressionSpecification;
+  ["match", ["get", "lvl"], ...Object.entries(LEVELS).flatMap(([k, v]) => [k, dark ? v.darkInk : v.ink]), dark ? "#e7e5e4" : "#1f2937"] as unknown as ExpressionSpecification;
 
 const textCommon = (size: number | ExpressionSpecification, discPx: number | ExpressionSpecification) =>
   ({
@@ -109,10 +110,12 @@ const textCommon = (size: number | ExpressionSpecification, discPx: number | Exp
 const textPaint = (dark: boolean) =>
   ({ "text-color": labelColor(dark), "text-halo-color": dark ? "rgba(18,17,16,0.92)" : "rgba(255,255,255,0.95)", "text-halo-width": 1.6, "text-halo-blur": 0.4 }) satisfies SymbolLayerSpecification["paint"];
 
-const restDisc: ExpressionSpecification = ["case", tierIs("gem"), TIERS.gem.disc, TIERS.spot.disc];
+const restDisc: ExpressionSpecification = ["match", ["get", "lvl"], "gem", LEVELS.gem.disc, "top", LEVELS.top.disc, LEVELS.more.disc];
 
-/** Gem names from z12, spot names from z13; one zoom sooner when a filter has thinned the map. */
+/** Gem names from z12, the rest from z13; one zoom sooner when a filter has thinned the map, and every
+ *  name at once when the map shows only a trip's few dozen places. */
 export function restText(f: Filters): ExpressionSpecification {
+  if (f.only) return ["get", "label"];
   const z = f.gemsOnly || f.cats !== "all" ? 11 : 12;
   return ["step", ["zoom"], "", z, ["case", tierIs("gem"), ["get", "label"], ""], z + 1, ["get", "label"]];
 }
@@ -143,7 +146,7 @@ export function layerSpecs(f: Filters, dark: boolean): SymbolLayerSpecification[
   const mustLabels: SymbolLayerSpecification = {
     ...base(LAYERS.mustLabels),
     // A separate layer collides with its own pin, so the name sits clear of the disc and its shadow padding.
-    layout: { ...textCommon(13, TIERS.icon.disc), "text-radial-offset": ["interpolate", ["linear"], ["zoom"], 10, 1.55, 13, 1.8], "text-variable-anchor": ["top", "bottom", "right", "left", "top-right", "bottom-right", "top-left", "bottom-left"], "text-size": ["interpolate", ["linear"], ["zoom"], 10, 12, 13, 13], "symbol-sort-key": ["get", "rank"] },
+    layout: { ...textCommon(13, LEVELS.must.disc), "text-radial-offset": ["interpolate", ["linear"], ["zoom"], 10, 1.55, 13, 1.8], "text-variable-anchor": ["top", "bottom", "right", "left", "top-right", "bottom-right", "top-left", "bottom-left"], "text-size": ["interpolate", ["linear"], ["zoom"], 10, 12, 13, 13], "symbol-sort-key": ["get", "rank"] },
     paint: { ...textPaint(dark), "text-halo-width": 2, "text-opacity": HIDE_SELECTED },
   };
   const must: SymbolLayerSpecification = {
@@ -178,11 +181,12 @@ export function layerSpecs(f: Filters, dark: boolean): SymbolLayerSpecification[
   return [rest, mustLabels, must, selected];
 }
 
-/** Disc in the category colour with a white ring (gold plus a spark for gems), white Maki glyph,
- *  soft shadow. Drawn at device pixel ratio on first use, so only pairs on screen are rasterised. */
-export function drawPin(glyph: Glyph, cat: Category, tier: Tier, dpr: number): { image: ImageData; pixelRatio: number } {
-  const d = TIERS[tier].disc;
-  const pad = tier === "gem" ? 5 : 3;
+/** Disc in the value colour with a ring (gold plus a spark for gems), white Maki glyph, soft shadow;
+ *  the lowest level is a plain dot. Drawn at device pixel ratio on first use, so only pins on screen are rasterised. */
+export function drawPin(glyph: Glyph, level: Level, dpr: number): { image: ImageData; pixelRatio: number } {
+  const v = LEVELS[level];
+  const d = v.disc;
+  const pad = level === "gem" ? 5 : 3;
   const size = d + pad * 2;
   const canvas = document.createElement("canvas");
   canvas.width = canvas.height = Math.ceil(size * dpr);
@@ -190,25 +194,27 @@ export function drawPin(glyph: Glyph, cat: Category, tier: Tier, dpr: number): {
   g.scale(dpr, dpr);
   const c = size / 2, r = d / 2;
   g.shadowColor = "rgba(15,23,42,0.32)";
-  g.shadowBlur = tier === "icon" ? 4 : 2.5;
+  g.shadowBlur = level === "must" ? 4 : 2.5;
   g.shadowOffsetY = 1;
   g.beginPath();
   g.arc(c, c, r, 0, Math.PI * 2);
-  g.fillStyle = tier === "gem" ? "#f2b705" : "#ffffff";
+  g.fillStyle = v.ring;
   g.fill();
   g.shadowColor = "transparent";
   g.beginPath();
-  g.arc(c, c, r - (tier === "icon" ? 2.5 : 2), 0, Math.PI * 2);
-  g.fillStyle = CATEGORIES[cat].color;
+  g.arc(c, c, r - (level === "must" ? 2.5 : level === "more" ? 1.75 : 2), 0, Math.PI * 2);
+  g.fillStyle = v.fill;
   g.fill();
-  const gs = d * (tier === "icon" ? 0.56 : 0.54);
-  g.save();
-  g.translate(c - gs / 2, c - gs / 2);
-  g.scale(gs / 15, gs / 15);
-  g.fillStyle = "#ffffff";
-  g.fill(new Path2D(GLYPHS[glyph]));
-  g.restore();
-  if (tier === "gem") drawSpark(g, c + r * 0.72, c - r * 0.72, 4.6);
+  if (level !== "more") {
+    const gs = d * (level === "must" ? 0.56 : 0.54);
+    g.save();
+    g.translate(c - gs / 2, c - gs / 2);
+    g.scale(gs / 15, gs / 15);
+    g.fillStyle = "#ffffff";
+    g.fill(new Path2D(GLYPHS[glyph]));
+    g.restore();
+  }
+  if (level === "gem") drawSpark(g, c + r * 0.72, c - r * 0.72, 5);
   return { image: g.getImageData(0, 0, canvas.width, canvas.height), pixelRatio: dpr };
 }
 
@@ -226,21 +232,4 @@ function drawSpark(g: CanvasRenderingContext2D, x: number, y: number, r: number)
   g.stroke();
   g.fillStyle = "#e0a100";
   g.fill();
-}
-
-export function darken(hex: string, amount: number): string {
-  return mix(hex, 0, amount);
-}
-
-export function lighten(hex: string, amount: number): string {
-  return mix(hex, 255, amount);
-}
-
-function mix(hex: string, toward: number, amount: number): string {
-  const n = parseInt(hex.slice(1), 16);
-  const ch = (s: number) => {
-    const c = (n >> s) & 255;
-    return Math.round(c + (toward - c) * amount).toString(16).padStart(2, "0");
-  };
-  return `#${ch(16)}${ch(8)}${ch(0)}`;
 }

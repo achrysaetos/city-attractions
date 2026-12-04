@@ -4,7 +4,7 @@ import { CATEGORIES, CATEGORY_KEYS } from "../domain.ts";
 import { isPressed, NO_FILTERS, toggleCategory, toggleGems } from "../filters.ts";
 import * as S from "../state.ts";
 import { tick } from "./haptics.ts";
-import { GemMark, Icon, PinDisc } from "./icons.tsx";
+import { GemMark, Icon, KIND_COLOR, PinDisc } from "./icons.tsx";
 
 /** Category chips with the map's own glyphs. Counts follow the active filters; a chip's count is
  *  what pressing it would show. */
@@ -41,7 +41,7 @@ export function Chips() {
             <Fragment key={k}>
               <button type="button" class="chip" tabIndex={-1} aria-pressed={isPressed(f, k)} disabled={loading} onClick={() => (tick(), S.setFilters((x) => toggleCategory(x, k)))}>
                 <span class="chip-face">
-                  <PinDisc glyph={cat.glyph} color={cat.color} size={20} /> {cat.short} {!loading && <Count n={n} />}
+                  <PinDisc glyph={cat.glyph} color={KIND_COLOR} size={20} /> {cat.short} {!loading && <Count n={n} />}
                 </span>
               </button>
               {k === lastPressed && <Reset />}
@@ -78,7 +78,7 @@ function rove(e: KeyboardEvent) {
 /** Sits right after the last pressed chip, so clearing never pushes the pressed chips off-screen. */
 function Reset() {
   return (
-    <button type="button" class="chip chip-reset" tabIndex={-1} aria-label="Clear filters" onClick={() => S.setFilters(() => NO_FILTERS)}>
+    <button type="button" class="chip chip-reset" tabIndex={-1} aria-label="Clear filters" onClick={() => S.setFilters((f) => ({ ...NO_FILTERS, only: f.only }))}>
       <span class="chip-face">
         <Icon name="close" size={16} />
       </span>
