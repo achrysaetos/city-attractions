@@ -806,7 +806,7 @@ def build(slug, city):
             continue
         pid = p.qid or (p.osm_ids[0] if p.osm_ids else "wv:" + norm(name))
         exp = judged.get(pid)
-        level = experience_level(exp, cat)
+        level = experience_level(exp, cat) if judged else None  # a city without an overlay keeps its scores
         if level == "none":
             continue
         lat, lon = p.coord()
