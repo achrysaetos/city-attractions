@@ -9,6 +9,7 @@ const SINCE_LABEL: Partial<Record<Place["cat"], string>> = {
   museum: "Opened",
   nature: "Opened",
   entertainment: "Opened",
+  food: "Since",
 };
 
 export function placeFacts(p: Place): Fact[] {

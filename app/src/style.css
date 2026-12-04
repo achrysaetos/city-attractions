@@ -332,6 +332,9 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .why-source { font-size: 0.8125rem; color: var(--ink-2); white-space: nowrap; }
 .why { margin: 0 0 14px; font-size: 1rem; line-height: 1.5; }
 .why-fallback { color: var(--ink-2); }
+.eat { margin: 0 0 16px; padding: 12px 14px 13px; border-radius: 14px; background: var(--fill); }
+.eat h3 { margin: 0 0 3px; font-size: 0.8125rem; font-weight: 600; color: var(--accent); letter-spacing: 0; }
+.eat p { margin: 0; font-size: 0.9375rem; line-height: 1.45; }
 .actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin: 2px 0 14px; }
 .action { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 60px; padding: 8px 4px 7px; border: 0; border-radius: 14px; background: var(--fill); color: var(--accent); font-size: 0.8125rem; font-weight: 600; text-decoration: none; transition: transform 120ms ease, background 120ms ease; }
 .action span { color: var(--ink); }

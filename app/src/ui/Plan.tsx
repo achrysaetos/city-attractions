@@ -347,6 +347,7 @@ function StopRow({ stop, n, directions }: { stop: Stop; n: number; directions: s
           <span class="place-name">{p.name}</span>
           <span class="plan-time">
             {formatClock(stop.start)}–{formatClock(stop.leave)}
+            {p.cat === "food" && ` · ${mealAt(stop.start)}`}
           </span>
           {issue && <span class={`plan-issue tone-${issue.tone}`}>{issue.text}</span>}
         </span>
@@ -359,6 +360,11 @@ function StopRow({ stop, n, directions }: { stop: Stop; n: number; directions: s
       </a>
     </div>
   );
+}
+
+/** What a food stop is for at the time the plan gets there. */
+function mealAt(min: number): string {
+  return min < 10 * 60 + 30 ? "Breakfast" : min < 15 * 60 ? "Lunch" : min < 17 * 60 ? "Snack" : "Dinner";
 }
 
 function done(p: Place): void {

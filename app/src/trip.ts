@@ -9,7 +9,7 @@
  * the best unchosen places near its route.
  */
 import type { LngLat, Place, PlaceId } from "./domain.ts";
-import type { Schedule } from "./hours.ts";
+import { spansOn, type Schedule } from "./hours.ts";
 import { addDays, DAY_START, moveClosed, orderDays, planWalk, type Barriers, type Plan, type PlanStart } from "./plan.ts";
 import { distanceM, walkMinutes } from "./places.ts";
 
@@ -33,6 +33,17 @@ const NEAR_SWAP_M = 2500;
 const SEEDS_APART_M = 4000;
 /** A place nearer than this to a day's route can join that day when there's room. */
 const NEAR_M = 1200;
+
+/** A food place this near a day's stops can be that day's meal. */
+export const MEAL_M = 2000;
+/** A place the guide says to go to in the morning or after dark ("Early morning; stalls close as the afternoon goes
+ *  on", "After sunset") is no lunch, even when it lists no hours to say so. */
+const NOT_LUNCH = /^(early morning|morning|after sunset|evening|late night)/i;
+/** A meal fits a day when the place is open for an hour somewhere in these minutes: lunch to early evening. */
+const MEAL_FROM = 11 * 60 + 30;
+const MEAL_TO = 17 * 60 + 30;
+
+const isFood = (p: Pick<Place, "cat">) => p.cat === "food";
 
 /** How much a place is worth seeing. Tier first, as the curated label; rank within it. */
 export function worth(p: Pick<Place, "tier" | "rank">): number {
@@ -172,6 +183,7 @@ export function planTripDays(input: TripInput): Plan[] {
   groups = moveClosed(groups, starts, t.scheduleOf);
   const must = new Set(t.must.map((p) => p.id));
   const picked = new Set(groups.flat().map((p) => p.id));
+  const meals = addMeals(groups, starts, t, picked);
   const plan = (g: readonly Place[], i: number) => planWalk(g, starts[i]!, t.scheduleOf, t.visit, rivers);
   const fits = (p: Plan) => p.endsAt <= TRIP_END && !p.stops.some((s) => s.issue?.kind === "closed" || s.issue?.kind === "lastEntry");
 
@@ -198,9 +210,13 @@ export function planTripDays(input: TripInput): Plan[] {
         }
         if (group.length > before) day = plan(group, i);
       }
-      // Too much for the day: the least valuable stop that isn't saved goes, until it fits.
+      // Too much for the day: the least valuable stop that isn't saved or the day's meal goes, until it fits.
       while (!fits(day)) {
-        const drop = group.filter((p) => !must.has(p.id)).reduce<Place | null>((a, b) => (!a || worth(b) < worth(a) ? b : a), null);
+        // A meal that arrives to a shut door goes first; otherwise it's the last to go.
+        const shut = day.stops.find((s) => meals.has(s.place.id) && (s.issue?.kind === "closed" || s.issue?.kind === "lastEntry"))?.place;
+        const least = (ps: readonly Place[]) => ps.reduce<Place | null>((a, b) => (!a || worth(b) < worth(a) ? b : a), null);
+        const free = group.filter((p) => !must.has(p.id));
+        const drop = shut ?? least(free.filter((p) => !meals.has(p.id))) ?? least(free);
         if (!drop) break;
         group = group.filter((p) => p !== drop);
         day = plan(group, i);
@@ -208,6 +224,41 @@ export function planTripDays(input: TripInput): Plan[] {
       return day;
     })
     .filter((d) => d.stops.length || d.closed.length);
+}
+
+/**
+ * Every day eats somewhere worth it. A day whose places hold no food stop takes the best one near its route that
+ * is open around lunch on that day: a market, a food street, an alley of counters. Nearer beats better a little,
+ * since a meal is a break in the day, not a trip of its own. Returns the ids of the meals added.
+ */
+function addMeals(groups: Place[][], starts: readonly PlanStart[], t: TripInput, picked: Set<PlaceId>): Set<PlaceId> {
+  const meals = new Set<PlaceId>();
+  const foods = t.places.filter((p) => isFood(p) && qualifies(p) && !t.skip.has(p.id) && t.visit(p) <= 120);
+  groups.forEach((group, i) => {
+    if (!group.length || group.some(isFood)) {
+      for (const p of group) if (isFood(p)) meals.add(p.id);
+      return;
+    }
+    const lunch = (p: Place) => {
+      if (NOT_LUNCH.test(p.best ?? "")) return false;
+      const s = t.scheduleOf(p);
+      return !s || spansOn(s, starts[i]!.day).some(([a, b]) => Math.min(b, MEAL_TO) - Math.max(a, MEAL_FROM) >= 60);
+    };
+    let best: { p: Place; v: number } | null = null;
+    for (const p of foods) {
+      if (picked.has(p.id)) continue;
+      let near = Infinity;
+      for (const q of group) near = Math.min(near, distanceM(p, q));
+      if (near > MEAL_M) continue;
+      const v = worth(p) * 0.5 ** (near / 1000);
+      if ((!best || v > best.v) && lunch(p)) best = { p, v };
+    }
+    if (!best) return;
+    group.push(best.p);
+    picked.add(best.p.id);
+    meals.add(best.p.id);
+  });
+  return meals;
 }
 
 const middle = (ps: readonly LngLat[]): LngLat => ({ lon: ps.reduce((s, p) => s + p.lon, 0) / ps.length, lat: ps.reduce((s, p) => s + p.lat, 0) / ps.length });

@@ -6,7 +6,7 @@ import { parseCityData } from "../src/places.ts";
 import { distanceM } from "../src/places.ts";
 import { visitMinutes } from "../src/plan.ts";
 import { RIVERS } from "../src/rivers.ts";
-import { planTripDays, TRIP_DAYS } from "../src/trip.ts";
+import { MEAL_M, planTripDays, TRIP_DAYS } from "../src/trip.ts";
 
 let failures = 0;
 const check = (ok, msg) => {
@@ -67,6 +67,21 @@ for (const slug of ["tokyo", "shanghai", "kyoto"]) {
   const dayOf = (re) => plans.findIndex((d) => d.stops.some((s) => re.test(s.place.name)));
   const [tower, shibuya] = [dayOf(/^Tokyo Tower$/), dayOf(/^Shibuya Crossing$/)];
   check(tower >= 0 && shibuya >= 0 && tower !== shibuya, `Tokyo 3 days: Tokyo Tower on day ${tower + 1}, Shibuya Crossing on day ${shibuya + 1}`);
+}
+
+// Every day eats: in the cities with a food list, each day of a trip has a food stop, at a time it's open.
+for (const slug of ["tokyo", "shanghai"]) {
+  const { places } = parseCityData(slug, JSON.parse(readFileSync(new URL(`../public/data/${slug}.json`, import.meta.url), "utf8")));
+  if (!places.some((p) => p.cat === "food")) continue;
+  // The planner times meals by their hours, so a food place's hours must be ones the app can read.
+  for (const p of places) if (p.cat === "food" && p.hours) check(scheduleOf(p) !== null, `${slug}: can't read the hours of ${p.name} ("${p.hours}")`);
+  for (const n of [1, 3, 5]) {
+    const plans = planTripDays({ places, days: n, must: [], skip: new Set(), start: { day, at: 540, from: null }, home: null, scheduleOf, visit: visitMinutes, rivers: RIVERS[slug] });
+    // A day can only eat where the list has somewhere near (Pudong's Century Park has nothing listed yet).
+    const reach = plans.filter((d) => places.some((p) => p.cat === "food" && d.stops.some((s) => distanceM(s.place, p) <= MEAL_M)));
+    const fed = reach.filter((d) => d.stops.some((s) => s.place.cat === "food" && !s.issue));
+    check(fed.length === reach.length && reach.length >= plans.length - 1, `${slug} ${n} days: ${plans.length - fed.length} of ${plans.length} days without a food stop (${plans.filter((d) => !fed.includes(d)).map((d) => d.stops.map((s) => s.place.name).join(" / ")).join("; ")})`);
+  }
 }
 
 console.log(`trip: ${lines.join("; ")}`);

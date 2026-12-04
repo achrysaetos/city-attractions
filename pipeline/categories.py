@@ -1,6 +1,6 @@
 import re
 
-CATEGORIES = ["religious", "museum", "nature", "view", "historic", "architecture", "neighborhood", "entertainment"]
+CATEGORIES = ["religious", "museum", "nature", "view", "historic", "architecture", "neighborhood", "entertainment", "food"]
 
 OSM_RULES = [
     ("amenity", "place_of_worship", "religious"),

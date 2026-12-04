@@ -1,7 +1,7 @@
 import json, math, re, sys, unicodedata
 from pathlib import Path
 
-import categories, details, official
+import categories, details, food, official
 import cities
 from area import city_area
 from osm import area_ha, enclosures, fetch_osm, inside, locate_streets
@@ -53,9 +53,10 @@ class Place:
         self.green_ha = 0.0
         self.from_register = False
         self.official = None  # the city register entry that lists it: {"name", "kind", "tier", "source", ...}
+        self.food = None  # the food list's entry: {"name", "kind", "level", "eat", ...} (food.py)
 
     def coord(self):
-        for src in ("osm", "wikidata", "voyage"):
+        for src in ("osm", "wikidata", "voyage", "food"):
             if src in self.coords:
                 return self.coords[src]
 
@@ -210,6 +211,41 @@ def link_untagged(osm, city):
 
 
 CJK_PAIR = re.compile(r"(?=([\u4e00-\u9fff]{2}))")
+
+
+def attach_food(places, entries, city):
+    """Mark the places the food list names, and add the ones nothing else found: a food street with no Wikidata item,
+    a counter bar the map knows only as a shop. A list entry is the place with its Wikidata id or OSM id, or the one
+    within 250 m that shares a name with it (the list's "Ameyoko" is the map's "Ameya-Yokochō"); otherwise it stands on
+    the list's own point. Returns the new places."""
+    by_qid = {p.qid: p for p in places if p.qid}
+    by_osm = {o: p for p in places for o in p.osm_ids}
+    wanted = [e["qid"] for e in entries.values() if e.get("qid") and e["qid"] not in by_qid]
+    entities = fetch_entities(wanted, cities.label_langs(city)) if wanted else {}
+    labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
+    out = []
+    for key, e in sorted(entries.items()):
+        point = (e["lat"], e["lon"])
+        names = {norm(n) for n in (e.get("name"), e.get("local")) if n}
+        p = by_qid.get(e.get("qid")) or by_osm.get(food.osm_id(e.get("osm"))) or next(
+            (q for q in places if km(point, q.coord()) < 0.25 and names & full_names(q)), None)
+        if p is None:
+            p = Place()
+            p.qid = e.get("qid")
+            ent = entities.get(p.qid)
+            if ent:
+                p.entity = {**ent, "class_labels": [labels.get(c, "") for c in ent["instance_of"]]}
+                for l, v in ent["labels"].items():
+                    p.names.setdefault(f"wd:{l}", v)
+            if e.get("osm"):
+                p.osm_ids.append(food.osm_id(e["osm"]))
+            p.coords["food"] = point
+            out.append(p)
+        p.food = {**e, "key": key}
+        p.names["food"] = e["name"]
+        if e.get("local"):
+            p.names.setdefault("food_local", e["local"])
+    return out
 
 
 def registered(register, places, city, in_city):
@@ -515,6 +551,8 @@ TRANSIT_STATION = re.compile(r"(railway|train|metro|subway|central|underground|r
 
 
 def category(p):
+    if p.food:
+        return "food"
     labels = p.entity["class_labels"] if p.entity else []
     specific = {k: v for k, v in p.osm_tags.items() if k != "building"}
     if any(TRANSIT_STATION.search(l) for l in labels) and p.entity and p.entity["heritage"]:
@@ -548,6 +586,8 @@ SCHOOL_NAME = re.compile(r"universit|college|\bschool\b", re.I)
 
 
 def worth_visiting(p, cat):
+    if p.food:
+        return True  # a hand-checked list of where to eat says so, with sources
     labels = p.entity["class_labels"] if p.entity else []
     curated = bool(p.voyage and p.voyage["kind"] == "see")
     rule = categories.policy(labels, curated)
@@ -633,7 +673,7 @@ def fold_parts(places):
     by_qid = {p.qid: p for p in places if p.qid}
     kept = []
     for p in places:
-        if not labels_of(p) or not all(BUILDING_PART.search(l.lower()) for l in labels_of(p)):
+        if p.food or not labels_of(p) or not all(BUILDING_PART.search(l.lower()) for l in labels_of(p)):
             kept.append(p)
             continue
         parents = [by_qid[q] for q in (p.entity["part_of"] if p.entity else []) if q in by_qid and q != p.qid]
@@ -719,6 +759,8 @@ def words(text):
 
 
 def display_name(p, lang):
+    if p.food:
+        return p.food["name"]
     guide, label = p.names.get("voyage"), p.names.get("wd:en")
     guide = guide and re.sub(r'["“”]', "", guide)  # the guide's ironic Bund "Sightseeing" Tunnel
     wiki = wiki_title(p) or label
@@ -735,6 +777,18 @@ def display_name(p, lang):
     for k in ("name:en", "name", f"wd:{lang}"):
         if p.names.get(k):
             return p.names[k]
+
+
+def lift_food(out, kept):
+    """Wikis say little about where people eat: Huanghe Road and Yanping Road have no article, and a counter bar's
+    fame is in food press. So a listed food place ranks at least as high as the city's Nth best other place: a
+    destination among the places worth a glyph on the map, a stop among the rest. It is never made a must-see by
+    the list alone, and scores are not comparable across cities, so the bar is a rank, not a score."""
+    others = sorted((x["score"] for x in out if x["cat"] != "food"), reverse=True)
+    for x, (p, _) in zip(out, kept):
+        if p.food and others:
+            bar = others[min(len(others), food.RANK[p.food["level"]]) - 1]
+            x["score"] = max(x["score"], round(bar + 0.0001, 4))
 
 
 def closures(slug):
@@ -780,6 +834,7 @@ def skipped(slug):
 def build(slug, city):
     lang = city["local_lang"]
     places, _ = gather(city, slug)
+    places += attach_food(places, food.load(slug), city)
     pairs = []
     for p in places:
         if p.entity:
@@ -804,7 +859,7 @@ def build(slug, city):
         name = display_name(p, lang)
         if not name:
             continue
-        pid = p.qid or (p.osm_ids[0] if p.osm_ids else "wv:" + norm(name))
+        pid = p.qid or (p.osm_ids[0] if p.osm_ids else (p.food or {}).get("key") or "wv:" + norm(name))
         exp = judged.get(pid)
         level = experience_level(exp, cat) if judged else None  # a city without an overlay keeps its scores
         if level == "none":
@@ -820,8 +875,8 @@ def build(slug, city):
             "score": experience_adjust(score(p), level),
             "views": p.views,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
-            "aka": aliases(p, name, city_names),
-            "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage)) if ok],
+            "aka": aliases(p, name, city_names) + [d for d in (p.food or {}).get("dishes", [])][:10],
+            "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage), ("food", p.food)) if ok],
             "_listed": bool(p.voyage),
             **({"level": level} if level else {}),
             **({"do": exp["do"]} if exp and exp.get("do") else {}),
@@ -831,8 +886,15 @@ def build(slug, city):
     ctx = details.Context({**city, "slug": slug}, [p for p, _ in kept])
     for entry, (p, name) in zip(out, kept):
         entry.update(details.describe(p, ctx, name))
+        if p.food:
+            entry.update(food.card(p.food))
+            entry["local"] = p.food.get("local") or entry.get("local")
+            for k in ("best", "visit", "tip", "hours", "since"):
+                if p.food.get(k) and not entry.get(k):
+                    entry[k] = p.food[k]
     ctx.save_sources()
 
+    lift_food(out, kept)
     out.sort(key=lambda x: (-x["score"], x["id"]))
     read = sorted(x["views"] for x in out if "wikidata" in x["src"] and x["views"])
     quiet_floor = read[len(read) // 4] if read else 0
