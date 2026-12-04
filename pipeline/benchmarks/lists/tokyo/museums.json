@@ -1,0 +1,1640 @@
+{
+ "sources": [
+  {
+   "publisher": "japan-guide.com",
+   "title": "Tokyo Museum Guide: Art and Photography Museums",
+   "url": "https://www.japan-guide.com/e/e3054_art.html",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Sumida Hokusai Museum",
+     "local_name": "すみだ北斎美術館",
+     "wikipedia": "en:Sumida Hokusai Museum",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Japanese art, Ryogoku"
+    },
+    {
+     "rank": 2,
+     "name": "Nezu Museum",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Japanese/East Asian art + garden, Aoyama"
+    },
+    {
+     "rank": 3,
+     "name": "Idemitsu Museum of Arts",
+     "local_name": "出光美術館",
+     "wikipedia": "en:Idemitsu Museum of Arts",
+     "rating": null,
+     "secondary": false,
+     "note": "closed since Dec 2024 for rebuilding"
+    },
+    {
+     "rank": 4,
+     "name": "Ota Memorial Museum of Art",
+     "local_name": "太田記念美術館",
+     "wikipedia": "en:Ukiyo-e Ōta Memorial Museum of Art",
+     "rating": null,
+     "secondary": false,
+     "note": "ukiyo-e, Harajuku"
+    },
+    {
+     "rank": 5,
+     "name": "National Museum of Modern Art, Tokyo",
+     "local_name": "東京国立近代美術館",
+     "wikipedia": "en:National Museum of Modern Art, Tokyo",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Takebashi"
+    },
+    {
+     "rank": 6,
+     "name": "Yayoi Kusama Museum",
+     "local_name": "草間彌生美術館",
+     "wikipedia": "en:Yayoi Kusama Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Shinjuku (Ushigome)"
+    },
+    {
+     "rank": 7,
+     "name": "National Museum of Western Art",
+     "local_name": "国立西洋美術館",
+     "wikipedia": "en:National Museum of Western Art",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Ueno Park"
+    },
+    {
+     "rank": 8,
+     "name": "Mitsubishi Ichigokan Museum",
+     "local_name": "三菱一号館美術館",
+     "wikipedia": "en:Mitsubishi Ichigokan Museum, Tokyo",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Marunouchi"
+    },
+    {
+     "rank": 9,
+     "name": "Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Meguro"
+    },
+    {
+     "rank": 10,
+     "name": "Tokyo Metropolitan Art Museum",
+     "local_name": "東京都美術館",
+     "wikipedia": "en:Tokyo Metropolitan Art Museum",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Ueno Park"
+    },
+    {
+     "rank": 11,
+     "name": "Artizon Museum",
+     "local_name": "アーティゾン美術館",
+     "wikipedia": "en:Artizon Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Kyobashi"
+    },
+    {
+     "rank": 12,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": "2 dots (best of Japan)",
+     "secondary": false,
+     "note": "Roppongi Hills"
+    },
+    {
+     "rank": 13,
+     "name": "National Art Center, Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "rating": "2 dots (best of Japan)",
+     "secondary": false,
+     "note": "Roppongi/Nogizaka"
+    },
+    {
+     "rank": 14,
+     "name": "Suntory Museum of Art",
+     "local_name": "サントリー美術館",
+     "wikipedia": "en:Suntory Museum of Art",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Tokyo Midtown"
+    },
+    {
+     "rank": 15,
+     "name": "Tokyo Photographic Art Museum",
+     "local_name": "東京都写真美術館",
+     "wikipedia": "en:Tokyo Photographic Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ebisu"
+    }
+   ]
+  },
+  {
+   "publisher": "japan-guide.com",
+   "title": "Tokyo Museum Guide: History and Science Museums",
+   "url": "https://www.japan-guide.com/e/e3054_history.html",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": "2 dots (best of Japan)",
+     "secondary": false,
+     "note": "Ueno Park"
+    },
+    {
+     "rank": 2,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": "2 dots (best of Japan)",
+     "secondary": false,
+     "note": "Ryogoku"
+    },
+    {
+     "rank": 3,
+     "name": "Edo-Tokyo Open Air Architectural Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Koganei"
+    },
+    {
+     "rank": 4,
+     "name": "Yushukan",
+     "local_name": "遊就館",
+     "wikipedia": "en:Yūshūkan",
+     "rating": null,
+     "secondary": false,
+     "note": "Yasukuni Shrine grounds"
+    },
+    {
+     "rank": 5,
+     "name": "Shitamachi Museum",
+     "local_name": "下町風俗資料館",
+     "wikipedia": "en:Shitamachi Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 6,
+     "name": "Japanese Sword Museum",
+     "local_name": "刀剣博物館",
+     "wikipedia": "en:Japanese Sword Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ryogoku"
+    },
+    {
+     "rank": 7,
+     "name": "National Museum of Emerging Science and Innovation (Miraikan)",
+     "local_name": "日本科学未来館",
+     "wikipedia": "en:Miraikan",
+     "rating": "2 dots (best of Japan)",
+     "secondary": false,
+     "note": "Odaiba; closed Oct 2026-Apr 2027"
+    },
+    {
+     "rank": 8,
+     "name": "National Science Museum",
+     "local_name": "国立科学博物館",
+     "wikipedia": "en:National Museum of Nature and Science",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Ueno Park"
+    }
+   ]
+  },
+  {
+   "publisher": "japan-guide.com",
+   "title": "Tokyo Museum Guide: Zoos and Aquariums",
+   "url": "https://www.japan-guide.com/e/e3054_zoo.html",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Ueno Zoo",
+     "local_name": "上野動物園",
+     "wikipedia": "en:Ueno Zoo",
+     "rating": null,
+     "secondary": false,
+     "note": "rank 1; Zoorasia (rank 2, Yokohama, 1 dot) omitted as out of scope"
+    },
+    {
+     "rank": 3,
+     "name": "Sumida Aquarium",
+     "local_name": "すみだ水族館",
+     "wikipedia": "en:Sumida Aquarium",
+     "rating": null,
+     "secondary": false,
+     "note": "Tokyo Skytree Town; page rank 3"
+    },
+    {
+     "rank": 4,
+     "name": "Maxell Aqua Park Shinagawa",
+     "local_name": "マクセル アクアパーク品川",
+     "wikipedia": "en:Aqua Park Shinagawa",
+     "rating": null,
+     "secondary": false,
+     "note": "page rank 4"
+    },
+    {
+     "rank": 5,
+     "name": "Sunshine International Aquarium",
+     "local_name": "サンシャイン水族館",
+     "wikipedia": "en:Sunshine Aquarium",
+     "rating": null,
+     "secondary": false,
+     "note": "Ikebukuro; page rank 5"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Sea Life Park",
+     "local_name": "葛西臨海水族園",
+     "wikipedia": "en:Tokyo Sea Life Park",
+     "rating": null,
+     "secondary": false,
+     "note": "Kasai; page rank 6"
+    }
+   ]
+  },
+  {
+   "publisher": "japan-guide.com",
+   "title": "Tokyo Museum Guide: Transportation and Commerce Museums",
+   "url": "https://www.japan-guide.com/e/e3054_transport.html",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 2,
+     "name": "Subway Museum",
+     "local_name": "地下鉄博物館",
+     "wikipedia": "ja:地下鉄博物館",
+     "rating": null,
+     "secondary": false,
+     "note": "Kasai; page rank 2 (Railway Museum, rank 1, 2 dots, is in Saitama: omitted)"
+    },
+    {
+     "rank": 3,
+     "name": "Currency Museum",
+     "local_name": "貨幣博物館",
+     "wikipedia": "en:Currency Museum of the Bank of Japan",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Nihonbashi"
+    },
+    {
+     "rank": 4,
+     "name": "The Seiko Museum Ginza",
+     "local_name": "セイコーミュージアム 銀座",
+     "wikipedia": null,
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 5,
+     "name": "Ad Museum Tokyo",
+     "local_name": "アドミュージアム東京",
+     "wikipedia": "en:Ad Museum Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Shiodome"
+    },
+    {
+     "rank": 6,
+     "name": "Yebisu Brewery Tokyo",
+     "local_name": "YEBISU BREWERY TOKYO",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "brewery museum at Yebisu Garden Place"
+    },
+    {
+     "rank": 7,
+     "name": "Postal Museum Japan",
+     "local_name": "郵政博物館",
+     "wikipedia": "ja:郵政博物館",
+     "rating": null,
+     "secondary": false,
+     "note": "Tokyo Skytree Town"
+    },
+    {
+     "rank": 8,
+     "name": "Tobacco and Salt Museum",
+     "local_name": "たばこと塩の博物館",
+     "wikipedia": "en:Tobacco and Salt Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Oshiage"
+    }
+   ]
+  },
+  {
+   "publisher": "japan-guide.com",
+   "title": "Tokyo Museum Guide: Anime and Other Museums",
+   "url": "https://www.japan-guide.com/e/e3054_other.html",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "rating": "1 dot (outstanding)",
+     "secondary": false,
+     "note": "Mitaka"
+    },
+    {
+     "rank": 2,
+     "name": "Suginami Animation Museum",
+     "local_name": "杉並アニメーションミュージアム",
+     "wikipedia": "en:Suginami Animation Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ogikubo"
+    },
+    {
+     "rank": 3,
+     "name": "Tokiwaso Manga Museum",
+     "local_name": "豊島区立トキワ荘マンガミュージアム",
+     "wikipedia": "en:Tokiwa-sō",
+     "rating": null,
+     "secondary": false,
+     "note": "Toshima; article is on the original apartment"
+    },
+    {
+     "rank": 4,
+     "name": "Toei Animation Museum",
+     "local_name": "東映アニメーションミュージアム",
+     "wikipedia": "ja:東映アニメーションミュージアム",
+     "rating": null,
+     "secondary": false,
+     "note": "Oizumi Gakuen"
+    },
+    {
+     "rank": 5,
+     "name": "Meguro Parasitological Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Meguro"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Metropolitan Police Museum",
+     "local_name": "警察博物館",
+     "wikipedia": "ja:警察博物館",
+     "rating": null,
+     "secondary": false,
+     "note": "page says near Gotanda station"
+    }
+   ]
+  },
+  {
+   "publisher": "Lonely Planet",
+   "title": "The 7 Best Museums in Tokyo for Art",
+   "url": "https://www.lonelyplanet.com/articles/best-museums-in-tokyo",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Mitaka"
+    },
+    {
+     "rank": 2,
+     "name": "Yayoi Kusama Museum",
+     "local_name": "草間彌生美術館",
+     "wikipedia": "en:Yayoi Kusama Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Shinjuku"
+    },
+    {
+     "rank": 3,
+     "name": "teamLab Planets",
+     "local_name": "チームラボプラネッツ",
+     "wikipedia": "en:TeamLab Planets TOKYO DMM.com",
+     "rating": null,
+     "secondary": false,
+     "note": "Toyosu"
+    },
+    {
+     "rank": 4,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Roppongi Hills; Sky Deck mentioned"
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo Metropolitan Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Meguro"
+    },
+    {
+     "rank": 6,
+     "name": "21_21 Design Sight",
+     "local_name": "21_21 DESIGN SIGHT",
+     "wikipedia": "en:21 21 Design Sight",
+     "rating": null,
+     "secondary": false,
+     "note": "Tokyo Midtown"
+    },
+    {
+     "rank": 6,
+     "name": "National Art Center, Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "rating": null,
+     "secondary": true,
+     "note": "planning tip under 21_21 Design Sight"
+    },
+    {
+     "rank": 7,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno Park"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "35 Must-visit Museums and Galleries in Tokyo",
+   "url": "https://www.tokyoweekender.com/art_and_culture/tokyo-culture-guide-museums-galleries/",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03 (article dated 2023-03-14)",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "section: Museums Worth the Hype"
+    },
+    {
+     "rank": 2,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Roppongi Hills"
+    },
+    {
+     "rank": 3,
+     "name": "Museum of Contemporary Art Tokyo (MOT)",
+     "local_name": "東京都現代美術館",
+     "wikipedia": "en:Museum of Contemporary Art Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Kiba"
+    },
+    {
+     "rank": 4,
+     "name": "National Art Center, Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Roppongi"
+    },
+    {
+     "rank": 5,
+     "name": "National Museum of Modern Art, Tokyo (MOMAT)",
+     "local_name": "東京国立近代美術館",
+     "wikipedia": "en:National Museum of Modern Art, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Takebashi"
+    },
+    {
+     "rank": 6,
+     "name": "Spiral Gallery",
+     "local_name": "スパイラル",
+     "wikipedia": "en:Spiral (building)",
+     "rating": null,
+     "secondary": false,
+     "note": "Omotesando"
+    },
+    {
+     "rank": 7,
+     "name": "Sumida Hokusai Museum",
+     "local_name": "すみだ北斎美術館",
+     "wikipedia": "en:Sumida Hokusai Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ryogoku"
+    },
+    {
+     "rank": 8,
+     "name": "Tokyo Metropolitan Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Meguro"
+    },
+    {
+     "rank": 9,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 10,
+     "name": "Yayoi Kusama Museum",
+     "local_name": "草間彌生美術館",
+     "wikipedia": "en:Yayoi Kusama Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Shinjuku"
+    },
+    {
+     "rank": 11,
+     "name": "Artizon Museum",
+     "local_name": "アーティゾン美術館",
+     "wikipedia": "en:Artizon Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "section: Museums You Might Not Know"
+    },
+    {
+     "rank": 12,
+     "name": "Diesel Art Gallery",
+     "local_name": "DIESEL ART GALLERY",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Shibuya"
+    },
+    {
+     "rank": 13,
+     "name": "Espace Louis Vuitton Tokyo",
+     "local_name": "エスパス ルイ・ヴィトン東京",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Omotesando"
+    },
+    {
+     "rank": 14,
+     "name": "Gyre Gallery",
+     "local_name": "GYRE GALLERY",
+     "wikipedia": "ja:ジャイル",
+     "rating": null,
+     "secondary": false,
+     "note": "Omotesando; article is on the GYRE building"
+    },
+    {
+     "rank": 15,
+     "name": "Ginza Maison Hermès Le Forum",
+     "local_name": "銀座メゾンエルメス フォーラム",
+     "wikipedia": "en:Maison Hermès",
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza; article is on the building"
+    },
+    {
+     "rank": 16,
+     "name": "Kaikai Kiki Gallery",
+     "local_name": "カイカイキキギャラリー",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Takashi Murakami's gallery, Motoazabu"
+    },
+    {
+     "rank": 17,
+     "name": "Mitsubishi Ichigokan Museum",
+     "local_name": "三菱一号館美術館",
+     "wikipedia": "en:Mitsubishi Ichigokan Museum, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Marunouchi"
+    },
+    {
+     "rank": 18,
+     "name": "Nezu Museum",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Aoyama"
+    },
+    {
+     "rank": 19,
+     "name": "Suntory Museum of Art",
+     "local_name": "サントリー美術館",
+     "wikipedia": "en:Suntory Museum of Art",
+     "rating": null,
+     "secondary": false,
+     "note": "Tokyo Midtown"
+    },
+    {
+     "rank": 20,
+     "name": "Yamatane Museum of Art",
+     "local_name": "山種美術館",
+     "wikipedia": "en:Yamatane Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Hiroo; nihonga"
+    },
+    {
+     "rank": 21,
+     "name": "21_21 Design Sight",
+     "local_name": "21_21 DESIGN SIGHT",
+     "wikipedia": "en:21 21 Design Sight",
+     "rating": null,
+     "secondary": false,
+     "note": "section: Specialized Museums"
+    },
+    {
+     "rank": 22,
+     "name": "Bunka Gakuen Costume Museum",
+     "local_name": "文化学園服飾博物館",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Shinjuku"
+    },
+    {
+     "rank": 23,
+     "name": "Ginza Graphic Gallery",
+     "local_name": "ギンザ・グラフィック・ギャラリー",
+     "wikipedia": "ja:ギンザ・グラフィック・ギャラリー",
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 24,
+     "name": "Miraikan",
+     "local_name": "日本科学未来館",
+     "wikipedia": "en:Miraikan",
+     "rating": null,
+     "secondary": false,
+     "note": "Odaiba"
+    },
+    {
+     "rank": 25,
+     "name": "Ota Memorial Museum of Art",
+     "local_name": "太田記念美術館",
+     "wikipedia": "en:Ukiyo-e Ōta Memorial Museum of Art",
+     "rating": null,
+     "secondary": false,
+     "note": "Harajuku"
+    },
+    {
+     "rank": 26,
+     "name": "teamLab Borderless",
+     "local_name": "チームラボボーダレス",
+     "wikipedia": "ja:森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス",
+     "rating": null,
+     "secondary": false,
+     "note": "item 26 shared with teamLab Planets; Azabudai Hills"
+    },
+    {
+     "rank": 26,
+     "name": "teamLab Planets",
+     "local_name": "チームラボプラネッツ",
+     "wikipedia": "en:TeamLab Planets TOKYO DMM.com",
+     "rating": null,
+     "secondary": false,
+     "note": "item 26 shared; Toyosu"
+    },
+    {
+     "rank": 27,
+     "name": "Terrada Art Complex",
+     "local_name": "TERRADA ART COMPLEX",
+     "wikipedia": "ja:寺田倉庫",
+     "rating": null,
+     "secondary": false,
+     "note": "Tennozu, Shinagawa; galleries cluster"
+    },
+    {
+     "rank": 28,
+     "name": "National Museum of Nature and Science",
+     "local_name": "国立科学博物館",
+     "wikipedia": "en:National Museum of Nature and Science",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 29,
+     "name": "Tokyo Photographic Art Museum",
+     "local_name": "東京都写真美術館",
+     "wikipedia": "en:Tokyo Photographic Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ebisu"
+    },
+    {
+     "rank": 30,
+     "name": "Calm & Punk Gallery",
+     "local_name": "CALM & PUNK GALLERY",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "section: Independent Galleries; Nishiazabu"
+    },
+    {
+     "rank": 31,
+     "name": "Huls Gallery Tokyo",
+     "local_name": "HULS GALLERY TOKYO",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "ceramics gallery/shop"
+    },
+    {
+     "rank": 32,
+     "name": "Jinny Street Gallery",
+     "local_name": "",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "art in phone booths, Jingumae"
+    },
+    {
+     "rank": 33,
+     "name": "Perrotin Tokyo",
+     "local_name": "ペロタン東京",
+     "wikipedia": "en:Perrotin",
+     "rating": null,
+     "secondary": false,
+     "note": "Roppongi; article is on the gallery group"
+    },
+    {
+     "rank": 34,
+     "name": "UltraSuperNew Gallery",
+     "local_name": "",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Harajuku"
+    },
+    {
+     "rank": 35,
+     "name": "What Museum",
+     "local_name": "WHAT MUSEUM",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Tennozu (Terrada)"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Best Tokyo Museums Mega Guide",
+   "url": "https://tokyocheapo.com/entertainment/museums-and-exhibitions/tokyo-museums-mega-guide/",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "history"
+    },
+    {
+     "rank": 2,
+     "name": "Edo-Tokyo Open Air Architectural Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "history"
+    },
+    {
+     "rank": 3,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "history (page still says closed)"
+    },
+    {
+     "rank": 4,
+     "name": "Yayoi Kusama Museum",
+     "local_name": "草間彌生美術館",
+     "wikipedia": "en:Yayoi Kusama Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "art"
+    },
+    {
+     "rank": 5,
+     "name": "Sumida Hokusai Museum",
+     "local_name": "すみだ北斎美術館",
+     "wikipedia": "en:Sumida Hokusai Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "art"
+    },
+    {
+     "rank": 6,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "art"
+    },
+    {
+     "rank": 7,
+     "name": "National Museum of Nature and Science",
+     "local_name": "国立科学博物館",
+     "wikipedia": "en:National Museum of Nature and Science",
+     "rating": null,
+     "secondary": false,
+     "note": "science"
+    },
+    {
+     "rank": 8,
+     "name": "Miraikan",
+     "local_name": "日本科学未来館",
+     "wikipedia": "en:Miraikan",
+     "rating": null,
+     "secondary": false,
+     "note": "science"
+    },
+    {
+     "rank": 9,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "anime; Fujiko F. Fujio Museum (next item, Kawasaki) omitted as out of scope"
+    },
+    {
+     "rank": 10,
+     "name": "teamLab Borderless",
+     "local_name": "チームラボボーダレス",
+     "wikipedia": "ja:森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス",
+     "rating": null,
+     "secondary": false,
+     "note": "interactive"
+    },
+    {
+     "rank": 11,
+     "name": "Small Worlds Tokyo",
+     "local_name": "SMALL WORLDS TOKYO",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "miniatures, Ariake"
+    },
+    {
+     "rank": 12,
+     "name": "Meguro Parasitological Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "rating": null,
+     "secondary": true,
+     "note": "free museums paragraph"
+    },
+    {
+     "rank": 13,
+     "name": "Intermediatheque",
+     "local_name": "インターメディアテク",
+     "wikipedia": "ja:東京大学総合研究博物館",
+     "rating": null,
+     "secondary": true,
+     "note": "free museums paragraph; JP Tower, Marunouchi"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "6 Best Art Museums in Tokyo: From Art Deco To Avant-garde",
+   "url": "https://tokyocheapo.com/entertainment/museums-and-exhibitions/best-art-museums-tokyo/",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Roppongi Hills; Tokyo City View mentioned in passing"
+    },
+    {
+     "rank": 2,
+     "name": "Tokyo Metropolitan Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Meguro"
+    },
+    {
+     "rank": 3,
+     "name": "Yayoi Kusama Museum",
+     "local_name": "草間彌生美術館",
+     "wikipedia": "en:Yayoi Kusama Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Waseda"
+    },
+    {
+     "rank": 4,
+     "name": "Sumida Hokusai Museum",
+     "local_name": "すみだ北斎美術館",
+     "wikipedia": "en:Sumida Hokusai Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ryogoku"
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo Metropolitan Art Museum",
+     "local_name": "東京都美術館",
+     "wikipedia": "en:Tokyo Metropolitan Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno Park"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Photographic Art Museum",
+     "local_name": "東京都写真美術館",
+     "wikipedia": "en:Tokyo Photographic Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ebisu"
+    }
+   ]
+  },
+  {
+   "publisher": "Condé Nast Traveler",
+   "title": "The Best Museums in Tokyo Represent an Unparalleled Arts Scene",
+   "url": "https://www.cntraveler.com/gallery/best-museums-in-tokyo",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03 (updated 2026-08-26)",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo Metropolitan Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Meguro"
+    },
+    {
+     "rank": 2,
+     "name": "Tokyo Station Gallery",
+     "local_name": "東京ステーションギャラリー",
+     "wikipedia": "en:Tokyo Station Gallery",
+     "rating": null,
+     "secondary": false,
+     "note": "Marunouchi"
+    },
+    {
+     "rank": 3,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ryogoku, reopened"
+    },
+    {
+     "rank": 4,
+     "name": "teamLab Borderless",
+     "local_name": "チームラボボーダレス",
+     "wikipedia": "ja:森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス",
+     "rating": null,
+     "secondary": false,
+     "note": "Azabudai Hills"
+    },
+    {
+     "rank": 5,
+     "name": "Ōta Memorial Museum of Art",
+     "local_name": "太田記念美術館",
+     "wikipedia": "en:Ukiyo-e Ōta Memorial Museum of Art",
+     "rating": null,
+     "secondary": false,
+     "note": "Harajuku"
+    },
+    {
+     "rank": 6,
+     "name": "Museum of Contemporary Art, Tokyo",
+     "local_name": "東京都現代美術館",
+     "wikipedia": "en:Museum of Contemporary Art Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Kiba Park"
+    },
+    {
+     "rank": 7,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Mitaka"
+    },
+    {
+     "rank": 8,
+     "name": "The National Museum of Modern Art, Tokyo",
+     "local_name": "東京国立近代美術館",
+     "wikipedia": "en:National Museum of Modern Art, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Kitanomaru Park"
+    },
+    {
+     "rank": 9,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno Park"
+    },
+    {
+     "rank": 10,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Roppongi Hills"
+    },
+    {
+     "rank": 11,
+     "name": "National Museum of Nature and Science",
+     "local_name": "国立科学博物館",
+     "wikipedia": "en:National Museum of Nature and Science",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno Park"
+    },
+    {
+     "rank": 12,
+     "name": "Nezu Museum",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Aoyama"
+    }
+   ]
+  },
+  {
+   "publisher": "Culture Trip",
+   "title": "Best Museums To Visit In Tokyo",
+   "url": "https://theculturetrip.com/asia/japan/articles/8-museums-to-visit-in-tokyo",
+   "list_type": "best_of:museums",
+   "fetched": null,
+   "failed": "curl got no response (connection failed, HTTP 000) on www. and bare domain; Condé Nast Traveler used instead",
+   "places": []
+  },
+  {
+   "publisher": "GO TOKYO (gotokyo.org)",
+   "title": "Art & Museums (featured 'Ideas' spots)",
+   "url": "https://www.gotokyo.org/en/see-and-do/arts-and-design/arts-and-museums/index.html",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03; spot list from page's data-url, titles from each /en/spot/ page",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "The National Museum of Western Art, Tokyo",
+     "local_name": "国立西洋美術館",
+     "wikipedia": "en:National Museum of Western Art",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/120"
+    },
+    {
+     "rank": 2,
+     "name": "Tokyo Metropolitan Teien Art Museum",
+     "local_name": "東京都庭園美術館",
+     "wikipedia": "en:Tokyo Metropolitan Teien Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/121"
+    },
+    {
+     "rank": 3,
+     "name": "Itabashi Art Museum",
+     "local_name": "板橋区立美術館",
+     "wikipedia": "ja:板橋区立美術館",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/337"
+    },
+    {
+     "rank": 4,
+     "name": "Hasegawa Machiko Art Museum",
+     "local_name": "長谷川町子美術館",
+     "wikipedia": "en:Hasegawa Machiko Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/994; 4th listed spot (spot/127) returns Page Not Found and is skipped"
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO (gotokyo.org)",
+   "title": "History Museums (featured 'Ideas' spots)",
+   "url": "https://www.gotokyo.org/en/see-and-do/history/history-museums/index.html",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo Metropolitan Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/1745"
+    },
+    {
+     "rank": 2,
+     "name": "Edo-Tokyo Open Air Architectural Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/417"
+    },
+    {
+     "rank": 3,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/123; spot/127 (Page Not Found) skipped"
+    },
+    {
+     "rank": 4,
+     "name": "Eisei Bunko Museum",
+     "local_name": "永青文庫",
+     "wikipedia": "en:Eisei Bunko Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/436, Mejiro"
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO (gotokyo.org)",
+   "title": "Science Museums (featured 'Ideas' spots)",
+   "url": "https://www.gotokyo.org/en/see-and-do/attractions/science-museum/index.html",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Miraikan - The National Museum of Emerging Science and Innovation",
+     "local_name": "日本科学未来館",
+     "wikipedia": "en:Miraikan",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/5"
+    },
+    {
+     "rank": 2,
+     "name": "National Museum of Nature and Science",
+     "local_name": "国立科学博物館",
+     "wikipedia": "en:National Museum of Nature and Science",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/140"
+    },
+    {
+     "rank": 3,
+     "name": "Meguro Parasitological Museum",
+     "local_name": "目黒寄生虫館",
+     "wikipedia": "en:Meguro Parasitological Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "spot/434; spots 558 and 1020 return Page Not Found"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Art Beat",
+   "title": "Roppongi Art Guide - 10 Galleries Showcasing the Latest Art Trends",
+   "url": "https://www.tokyoartbeat.com/en/articles/-/art-guide-roppongi-10-galleries-showcasing-the-latest-art-trends-202311",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03; Tokyo Art Beat has no single best-museums list; these are its area art guides, mostly commercial galleries (low tourist weight)",
+   "failed": null,
+   "places": [
+    {
+     "rank": null,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": null,
+     "secondary": true,
+     "note": "intro mention"
+    },
+    {
+     "rank": null,
+     "name": "National Art Center, Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "rating": null,
+     "secondary": true,
+     "note": "intro mention"
+    },
+    {
+     "rank": null,
+     "name": "Suntory Museum of Art",
+     "local_name": "サントリー美術館",
+     "wikipedia": "en:Suntory Museum of Art",
+     "rating": null,
+     "secondary": true,
+     "note": "intro mention"
+    },
+    {
+     "rank": null,
+     "name": "21_21 Design Sight",
+     "local_name": "21_21 DESIGN SIGHT",
+     "wikipedia": "en:21 21 Design Sight",
+     "rating": null,
+     "secondary": true,
+     "note": "intro mention"
+    },
+    {
+     "rank": 1,
+     "name": "Perrotin Tokyo",
+     "local_name": null,
+     "wikipedia": "en:Perrotin",
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 2,
+     "name": "Yutaka Kikutake Gallery",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 3,
+     "name": "Wako Works of Art",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 4,
+     "name": "Ota Fine Arts",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 5,
+     "name": "Tomio Koyama Gallery",
+     "local_name": "小山登美夫ギャラリー",
+     "wikipedia": "ja:小山登美夫ギャラリー",
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 6,
+     "name": "ShugoArts",
+     "local_name": "シュウゴアーツ",
+     "wikipedia": "ja:シュウゴアーツ",
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 7,
+     "name": "Taka Ishii Gallery",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 8,
+     "name": "Azabudai Hills Gallery",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "exhibition space in Azabudai Hills"
+    },
+    {
+     "rank": 9,
+     "name": "Take Ninagawa",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 10,
+     "name": "Calm & Punk Gallery",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Art Beat",
+   "title": "Ueno & Yanaka Art Guide - Visiting 8 Pioneering Art Spaces",
+   "url": "https://www.tokyoartbeat.com/en/articles/-/art-guide-ueno-and-yanaka-8-pioneering-art-spaces-202312",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03; Tokyo Art Beat has no single best-museums list; these are its area art guides, mostly commercial galleries (low tourist weight)",
+   "failed": null,
+   "places": [
+    {
+     "rank": null,
+     "name": "National Museum of Western Art",
+     "local_name": "国立西洋美術館",
+     "wikipedia": "en:National Museum of Western Art",
+     "rating": null,
+     "secondary": true,
+     "note": "intro mention"
+    },
+    {
+     "rank": null,
+     "name": "Tokyo Metropolitan Art Museum",
+     "local_name": "東京都美術館",
+     "wikipedia": "en:Tokyo Metropolitan Art Museum",
+     "rating": null,
+     "secondary": true,
+     "note": "intro mention"
+    },
+    {
+     "rank": null,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": null,
+     "secondary": true,
+     "note": "intro mention"
+    },
+    {
+     "rank": 1,
+     "name": "The 5th Floor",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery, Nezu"
+    },
+    {
+     "rank": 2,
+     "name": "The University Art Museum, Tokyo University of the Arts",
+     "local_name": "東京藝術大学大学美術館",
+     "wikipedia": "ja:東京芸術大学大学美術館",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 3,
+     "name": "SCAI The Bathhouse",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery in old bathhouse, Yanaka"
+    },
+    {
+     "rank": 4,
+     "name": "Higure 17-15 CAS",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery, Nippori"
+    },
+    {
+     "rank": 5,
+     "name": "Kurenboh Chohouin Buddhist Temple Gallery",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "temple gallery, Yanaka"
+    },
+    {
+     "rank": 6,
+     "name": "Asakusa",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "curatorial project space (not the district)"
+    },
+    {
+     "rank": 7,
+     "name": "KayokoYuki",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery, Komagome"
+    },
+    {
+     "rank": 8,
+     "name": "Komagome Soko",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery, Komagome"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Art Beat",
+   "title": "Ginza and Marunouchi Art Guide - Visiting 11 Spots",
+   "url": "https://www.tokyoartbeat.com/en/articles/-/ginza-and-marunouchi-art-guide-11-art-spaces-202401",
+   "list_type": "best_of:museums",
+   "fetched": "curl 2026-12-03; Tokyo Art Beat has no single best-museums list; these are its area art guides, mostly commercial galleries (low tourist weight)",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shiseido Gallery",
+     "local_name": "資生堂ギャラリー",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 2,
+     "name": "Ginza Graphic Gallery",
+     "local_name": "ギンザ・グラフィック・ギャラリー",
+     "wikipedia": "ja:ギンザ・グラフィック・ギャラリー",
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 3,
+     "name": "Ginza Maison Hermès Forum",
+     "local_name": "銀座メゾンエルメス フォーラム",
+     "wikipedia": "en:Maison Hermès",
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 4,
+     "name": "Akio Nagasawa Gallery Ginza",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "gallery"
+    },
+    {
+     "rank": 5,
+     "name": "Chanel Nexus Hall",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 6,
+     "name": "Pola Museum Annex",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 7,
+     "name": "Gallery Koyanagi",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 8,
+     "name": "CADAN Yurakucho",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Yurakucho"
+    },
+    {
+     "rank": 9,
+     "name": "Mitsubishi Ichigokan Museum, Tokyo",
+     "local_name": "三菱一号館美術館",
+     "wikipedia": "en:Mitsubishi Ichigokan Museum, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Marunouchi"
+    },
+    {
+     "rank": 10,
+     "name": "JP Tower Museum Intermediatheque",
+     "local_name": "インターメディアテク",
+     "wikipedia": "ja:東京大学総合研究博物館",
+     "rating": null,
+     "secondary": false,
+     "note": "Marunouchi"
+    },
+    {
+     "rank": 11,
+     "name": "Tokyo Station Gallery",
+     "local_name": "東京ステーションギャラリー",
+     "wikipedia": "en:Tokyo Station Gallery",
+     "rating": null,
+     "secondary": false,
+     "note": "Marunouchi"
+    }
+   ]
+  }
+ ]
+}

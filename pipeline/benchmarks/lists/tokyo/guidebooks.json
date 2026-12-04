@@ -1,0 +1,756 @@
+{
+ "sources": [
+  {
+   "publisher": "Fodor's Travel",
+   "title": "Best Sights in Tokyo, Japan",
+   "url": "https://www.fodors.com/world/asia/japan/tokyo/things-to-do/sights",
+   "list_type": "icon",
+   "fetched": "WebFetch 2026-12-03",
+   "failed": "partial: only page 1 (20 of 107 recommendations) retrieved; page-2..6 returned client errors via WebFetch, curl got 403, web.archive.org blocked",
+   "page_note": "Ranks 1-13 are sorted alphabetically ahead of a second alphabetical run starting at rank 14, the pattern of Fodor's Choice picks listed first; the 'Fodor's Choice' label itself did not appear in the fetched text, so rating is left null. Ranks 1-13 are very likely the Fodor's Choice set.",
+   "places": [
+    {
+     "rank": 1,
+     "name": "Decks Tokyo Beach",
+     "local_name": "デックス東京ビーチ",
+     "wikipedia": "ja:デックス東京ビーチ",
+     "rating": null,
+     "secondary": false,
+     "note": "shopping/amusement complex, Odaiba"
+    },
+    {
+     "rank": 2,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "museum, Ryogoku"
+    },
+    {
+     "rank": 3,
+     "name": "Idemitsu Museum of Arts",
+     "local_name": "出光美術館",
+     "wikipedia": "en:Idemitsu Museum of Arts",
+     "rating": null,
+     "secondary": false,
+     "note": "museum, Marunouchi"
+    },
+    {
+     "rank": 4,
+     "name": "Imperial Palace East Garden",
+     "local_name": "皇居東御苑",
+     "wikipedia": "ja:皇居東御苑",
+     "rating": null,
+     "secondary": false,
+     "note": "garden, Imperial Palace"
+    },
+    {
+     "rank": 5,
+     "name": "Meiji Shrine",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "shrine, Harajuku"
+    },
+    {
+     "rank": 6,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "museum, Roppongi"
+    },
+    {
+     "rank": 7,
+     "name": "Nezu Museum",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "museum, Aoyama"
+    },
+    {
+     "rank": 8,
+     "name": "Sengaku-ji",
+     "local_name": "泉岳寺",
+     "wikipedia": "en:Sengaku-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "temple, Takanawa"
+    },
+    {
+     "rank": 9,
+     "name": "Senso-ji",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "temple, Asakusa; Fodor's 'Senso-ji Complex'"
+    },
+    {
+     "rank": 10,
+     "name": "teamLab Borderless",
+     "local_name": "チームラボボーダレス",
+     "wikipedia": "en:TeamLab",
+     "rating": null,
+     "secondary": false,
+     "note": "digital art museum, listed under Odaiba (now Azabudai Hills); wikipedia is the teamLab collective article"
+    },
+    {
+     "rank": 11,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "museum, Ueno"
+    },
+    {
+     "rank": 12,
+     "name": "Ueno Tosho-gu",
+     "local_name": "上野東照宮",
+     "wikipedia": "en:Ueno Tōshō-gū",
+     "rating": null,
+     "secondary": false,
+     "note": "shrine, Ueno; Fodor's 'Tosho-gu'"
+    },
+    {
+     "rank": 13,
+     "name": "Tsukiji Outer Market",
+     "local_name": "築地場外市場",
+     "wikipedia": "ja:築地場外市場",
+     "rating": null,
+     "secondary": false,
+     "note": "market, Chuo-ku; ja title redirects to 築地市場"
+    },
+    {
+     "rank": 14,
+     "name": "21_21 Design Sight",
+     "local_name": "21_21 DESIGN SIGHT",
+     "wikipedia": "en:21 21 Design Sight",
+     "rating": null,
+     "secondary": false,
+     "note": "design museum, Roppongi"
+    },
+    {
+     "rank": 15,
+     "name": "Ad Museum Tokyo",
+     "local_name": "アド・ミュージアム東京",
+     "wikipedia": "en:Ad Museum Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "museum, Shiodome; Fodor's 'Advertising Museum Tokyo'"
+    },
+    {
+     "rank": 16,
+     "name": "Ameya-Yokocho",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "rating": null,
+     "secondary": false,
+     "note": "market street, Ueno"
+    },
+    {
+     "rank": 17,
+     "name": "Asakura Museum of Sculpture",
+     "local_name": "朝倉彫塑館",
+     "wikipedia": "en:Asakura Museum of Sculpture",
+     "rating": null,
+     "secondary": false,
+     "note": "museum, Yanaka"
+    },
+    {
+     "rank": 18,
+     "name": "Asakusa Shrine",
+     "local_name": "浅草神社",
+     "wikipedia": "en:Asakusa Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "shrine, Asakusa"
+    },
+    {
+     "rank": 19,
+     "name": "Bank of Japan Currency Museum",
+     "local_name": "貨幣博物館",
+     "wikipedia": "en:Currency Museum of the Bank of Japan",
+     "rating": null,
+     "secondary": false,
+     "note": "museum, Nihombashi"
+    },
+    {
+     "rank": 20,
+     "name": "Belfry (Toki no Kane, Bentenyama)",
+     "local_name": "時の鐘",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "bell tower, Asakusa"
+    }
+   ]
+  },
+  {
+   "publisher": "Frommer's",
+   "title": "Tokyo Attractions",
+   "url": "https://www.frommers.com/destinations/tokyo/attractions/overview",
+   "list_type": "icon",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "page_note": "54 attraction cards, listed A-Z on the page (rank = page order, not a merit order). Rating = Frommer's 0-3 star scale, rendered as 1-3 heart icons (data-rating attribute). Several entries are long closed (Sony Building, Megaweb, VR Zone, Ooedo Onsen, Hara Museum, Amuse Museum, Children's Castle, Children's Hall) - the page is stale. Excluded as out of scope: #11 Japan Open-Air Folk House Museum (Nihon Minkaen): Nihon Minka-en is in Kawasaki (out of scope); #21 National Museum of Japanese History (Kokuritsu Rekishi Minzoku Hakubutsukan): National Museum of Japanese History is in Sakura, Chiba (out of scope); #25 Omiya Bonsai Art Museum: Omiya Bonsai Art Museum is in Saitama (out of scope); #38 The Railway Museum (Tetsudo Hakubutsukan): The Railway Museum is in Saitama (out of scope)",
+   "places": [
+    {
+     "rank": 1,
+     "name": "Amuse Museum",
+     "local_name": "アミューズミュージアム",
+     "wikipedia": "ja:アミューズミュージアム",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "museum, Asakusa; closed 2019; Frommer's title: Amuse Museum"
+    },
+    {
+     "rank": 2,
+     "name": "Asakura Museum of Sculpture",
+     "local_name": "朝倉彫塑館",
+     "wikipedia": "en:Asakura Museum of Sculpture",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Yanaka; Frommer's title: Asakura Museum of Sculpture (Asakura Choso-kan)"
+    },
+    {
+     "rank": 3,
+     "name": "Imperial Palace East Garden (Higashi Gyoen)",
+     "local_name": "皇居東御苑",
+     "wikipedia": "ja:皇居東御苑",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "garden, Imperial Palace; Frommer's title: East Garden (Higashi Gyoen)"
+    },
+    {
+     "rank": 4,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "museum, Ryogoku; Frommer's title: Edo-Tokyo Museum (Edo-Tokyo Hakubutsukan)"
+    },
+    {
+     "rank": 5,
+     "name": "Edo-Tokyo Open Air Architectural Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Koganei; Frommer's title: Edo-Tokyo Open Air Architectural Museum"
+    },
+    {
+     "rank": 6,
+     "name": "Fukagawa Edo Museum",
+     "local_name": "深川江戸資料館",
+     "wikipedia": "en:Fukagawa Edo Museum",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "museum, Kiyosumi; Frommer's title: Fukagawa Edo Museum (Fukagawa Edo Shiryokan)"
+    },
+    {
+     "rank": 7,
+     "name": "Ghibli Museum",
+     "local_name": "三鷹の森ジブリ美術館",
+     "wikipedia": "en:Ghibli Museum",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "museum, Mitaka; Frommer's title: Ghibli Museum"
+    },
+    {
+     "rank": 8,
+     "name": "Hama Rikyu Garden",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "garden, Shiodome; Frommer's title: Hama Rikyu Garden"
+    },
+    {
+     "rank": 9,
+     "name": "Hanayashiki",
+     "local_name": "花やしき",
+     "wikipedia": "en:Hanayashiki",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "amusement park, Asakusa; Frommer's title: Hanayashiki"
+    },
+    {
+     "rank": 10,
+     "name": "Hara Museum of Contemporary Art",
+     "local_name": "原美術館",
+     "wikipedia": "en:Hara Museum of Contemporary Art",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Shinagawa; closed 2021; Frommer's title: Hara Museum of Contemporary Art"
+    },
+    {
+     "rank": 12,
+     "name": "Joypolis Sega",
+     "local_name": "東京ジョイポリス",
+     "wikipedia": "en:Joypolis",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "indoor amusement park, Odaiba; Frommer's title: Joypolis Sega"
+    },
+    {
+     "rank": 13,
+     "name": "Kiyomizu Kannon-do",
+     "local_name": "清水観音堂",
+     "wikipedia": null,
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "temple hall, Ueno Park; Frommer's title: Kiyomizu Kannon-do Temple"
+    },
+    {
+     "rank": 14,
+     "name": "Museum of Contemporary Art Tokyo (MOT)",
+     "local_name": "東京都現代美術館",
+     "wikipedia": "en:Museum of Contemporary Art Tokyo",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Kiyosumi; Frommer's title: MOT or Museum of Contemporary Art, Tokyo (Tokyo-to Gendai Bijutsukan)"
+    },
+    {
+     "rank": 15,
+     "name": "Megaweb",
+     "local_name": "メガウェブ",
+     "wikipedia": "en:Mega Web",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "Toyota showroom, Odaiba; closed 2021; Frommer's title: Megaweb"
+    },
+    {
+     "rank": 16,
+     "name": "Meiji Jingu Shrine",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "shrine, Harajuku; Frommer's title: Meiji Jingu Shrine"
+    },
+    {
+     "rank": 17,
+     "name": "Miraikan",
+     "local_name": "日本科学未来館",
+     "wikipedia": "en:Miraikan",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Odaiba; Frommer's title: Miraikan–National Museum of Emerging Science and Innovation (Nippon Kagaku Miraikan)"
+    },
+    {
+     "rank": 18,
+     "name": "Mori Art Museum",
+     "local_name": "森美術館",
+     "wikipedia": "en:Mori Art Museum",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "museum, Roppongi Hills; Frommer's title: Mori Art Museum (Mori Bijutsukan)"
+    },
+    {
+     "rank": 19,
+     "name": "Museum of Maritime Science",
+     "local_name": "船の科学館",
+     "wikipedia": "en:Museum of Maritime Science",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "museum, Odaiba; main building closed; Frommer's title: Musem of Maritime Science (Fune-no-Kagakukan)"
+    },
+    {
+     "rank": 20,
+     "name": "National Children's Castle",
+     "local_name": "こどもの城",
+     "wikipedia": "ja:こどもの城",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "children's centre, Aoyama; closed 2015; Frommer's title: National Children's Castle (Kodomo-no-Shiro)"
+    },
+    {
+     "rank": 22,
+     "name": "National Museum of Modern Art, Tokyo",
+     "local_name": "東京国立近代美術館",
+     "wikipedia": "en:National Museum of Modern Art, Tokyo",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Takebashi; Frommer's title: National Museum of Modern Art, Tokyo (Tokyo Kokuritsu Kindai Bijutsukan)"
+    },
+    {
+     "rank": 23,
+     "name": "National Museum of Nature and Science",
+     "local_name": "国立科学博物館",
+     "wikipedia": "en:National Museum of Nature and Science",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Ueno; Frommer's title: National Museum of Nature and Science (Kokuritsu Kagaku Hakubutsukan)"
+    },
+    {
+     "rank": 24,
+     "name": "Nezu Museum",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Aoyama; Frommer's title: Nezu Museum (Nezu Bijitsukan)"
+    },
+    {
+     "rank": 26,
+     "name": "Ooedo-Onsen-Monogatari",
+     "local_name": "大江戸温泉物語",
+     "wikipedia": "ja:大江戸温泉物語",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "onsen theme park, Odaiba; closed 2021; Frommer's title: Ooedo-Onsen-Monogatari"
+    },
+    {
+     "rank": 27,
+     "name": "Rikugien Garden",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en Gardens",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "garden, Komagome; Frommer's title: Rikugien Garden"
+    },
+    {
+     "rank": 28,
+     "name": "Samurai Museum",
+     "local_name": "サムライミュージアム",
+     "wikipedia": null,
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "museum, Shinjuku; Frommer's title: Samurai Museum"
+    },
+    {
+     "rank": 29,
+     "name": "Senso-ji",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "temple, Asakusa; Frommer's title: Sensoji Temple"
+    },
+    {
+     "rank": 30,
+     "name": "Shinjuku Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "park, Shinjuku; Frommer's title: Shinjuku Gyoen"
+    },
+    {
+     "rank": 31,
+     "name": "Shitamachi Museum",
+     "local_name": "下町風俗資料館",
+     "wikipedia": "en:Shitamachi Museum",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "museum, Ueno; Frommer's title: Shitamachi Museum (Shitamachi Fuzoku Shiryokan)"
+    },
+    {
+     "rank": 32,
+     "name": "Sony Building",
+     "local_name": "ソニービル",
+     "wikipedia": "en:Sony Building",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "showroom, Ginza; demolished 2017; Frommer's title: Sony Building"
+    },
+    {
+     "rank": 33,
+     "name": "Sunshine International Aquarium",
+     "local_name": "サンシャイン水族館",
+     "wikipedia": "en:Sunshine Aquarium",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "aquarium, Ikebukuro; Frommer's title: Sunshine International Aquarium"
+    },
+    {
+     "rank": 34,
+     "name": "Suntory Museum of Art",
+     "local_name": "サントリー美術館",
+     "wikipedia": "en:Suntory Museum of Art",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Tokyo Midtown; Frommer's title: Suntory Museum of Art (Suntory Bijutsukan)"
+    },
+    {
+     "rank": 35,
+     "name": "Tokyo Imperial Palace",
+     "local_name": "皇居",
+     "wikipedia": "en:Tokyo Imperial Palace",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "landmark, Chiyoda; Frommer's title: The Imperial Palace (Kyokyo)"
+    },
+    {
+     "rank": 36,
+     "name": "The National Art Center, Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Roppongi; Frommer's title: The National Art Center, Tokyo"
+    },
+    {
+     "rank": 37,
+     "name": "National Museum of Western Art",
+     "local_name": "国立西洋美術館",
+     "wikipedia": "en:National Museum of Western Art",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Ueno; Frommer's title: The National Museum of Western Art (Kokuritsu Seiyo Bijutsukan)"
+    },
+    {
+     "rank": 39,
+     "name": "Tokyo Disneyland",
+     "local_name": "東京ディズニーランド",
+     "wikipedia": "en:Tokyo Disneyland",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "theme park, Urayasu; listed jointly as 'Tokyo Disneyland & Tokyo DisneySea'"
+    },
+    {
+     "rank": 39,
+     "name": "Tokyo DisneySea",
+     "local_name": "東京ディズニーシー",
+     "wikipedia": "en:Tokyo DisneySea",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "theme park, Urayasu; listed jointly with Tokyo Disneyland"
+    },
+    {
+     "rank": 40,
+     "name": "Tokyo Dome City",
+     "local_name": "東京ドームシティ",
+     "wikipedia": "en:Tokyo Dome City",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "amusement park, Korakuen; Frommer's title: Tokyo Dome City"
+    },
+    {
+     "rank": 41,
+     "name": "Tokyo Metropolitan Children's Hall",
+     "local_name": "東京都児童会館",
+     "wikipedia": "ja:東京都児童会館",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "children's hall, Shibuya; closed 2012; Frommer's title: Tokyo Metropolitan Children's Hall (Tokyo-To Jido Kaikan)"
+    },
+    {
+     "rank": 42,
+     "name": "Tokyo Metropolitan Government Building",
+     "local_name": "東京都庁舎",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "landmark/observatory, Shinjuku; Frommer's title: Tokyo Metropolitan Government Office (TMG)"
+    },
+    {
+     "rank": 43,
+     "name": "Tokyo Photographic Art Museum",
+     "local_name": "東京都写真美術館",
+     "wikipedia": "en:Tokyo Photographic Art Museum",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "museum, Ebisu; Frommer's title: Tokyo Metropolitan Museum of Photography (Tokyo-to Shashin Bijutsukan)"
+    },
+    {
+     "rank": 44,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "museum, Ueno; Frommer's title: Tokyo National Museum (Tokyo Kokuritsu Hakubutsukan)"
+    },
+    {
+     "rank": 45,
+     "name": "Tokyo Sea Life Park",
+     "local_name": "葛西臨海水族園",
+     "wikipedia": "en:Tokyo Sea Life Park",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "aquarium, Kasai; Frommer's title: Tokyo Sea Life Park (Kasai Rinkai Suizokuen)"
+    },
+    {
+     "rank": 46,
+     "name": "Tokyo SkyTree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "rating": "2 stars",
+     "secondary": false,
+     "note": "observatory, Oshiage; Frommer's title: Tokyo SkyTree"
+    },
+    {
+     "rank": 47,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "landmark, Shiba; Frommer's title: Tokyo Tower"
+    },
+    {
+     "rank": 48,
+     "name": "Ueno Tosho-gu",
+     "local_name": "上野東照宮",
+     "wikipedia": "en:Ueno Tōshō-gū",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "shrine, Ueno; Frommer's title: Toshogu Shrine"
+    },
+    {
+     "rank": 49,
+     "name": "Toyosu Market",
+     "local_name": "豊洲市場",
+     "wikipedia": "en:Toyosu Market",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "fish market, Toyosu; Frommer's title: Toyosu Fish Market"
+    },
+    {
+     "rank": 50,
+     "name": "Ueno Park",
+     "local_name": "上野恩賜公園",
+     "wikipedia": "en:Ueno Park",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "park, Ueno; Frommer's title: Ueno Park"
+    },
+    {
+     "rank": 51,
+     "name": "Ueno Zoo",
+     "local_name": "上野動物園",
+     "wikipedia": "en:Ueno Zoo",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "zoo, Ueno; Frommer's title: Ueno Zoo"
+    },
+    {
+     "rank": 52,
+     "name": "Ota Memorial Museum of Art",
+     "local_name": "太田記念美術館",
+     "wikipedia": "en:Ukiyo-e Ōta Memorial Museum of Art",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "museum, Harajuku; Frommer's title: Ukiyo-e Ota Memorial Museum of Art (Ota Kinen Bijutsukan)"
+    },
+    {
+     "rank": 53,
+     "name": "VR Zone Shinjuku",
+     "local_name": "VR ZONE SHINJUKU",
+     "wikipedia": "ja:VR ZONE SHINJUKU",
+     "rating": "3 stars",
+     "secondary": false,
+     "note": "VR arcade, Shinjuku; closed 2019; Frommer's title: VR Zone Shinjuku"
+    },
+    {
+     "rank": 54,
+     "name": "Yasukuni Shrine",
+     "local_name": "靖國神社",
+     "wikipedia": "en:Yasukuni Shrine",
+     "rating": "1 stars",
+     "secondary": false,
+     "note": "shrine, Kudanshita; Frommer's title: Yasukuni Shrine"
+    }
+   ]
+  },
+  {
+   "publisher": "MICHELIN Guide (travel guide)",
+   "title": "Tokyo by the MICHELIN Guide",
+   "url": "https://guide.michelin.com/en/travel-guide/tokyo",
+   "list_type": "area",
+   "fetched": "WebFetch 2026-12-03",
+   "failed": "partial: no starred sights list exists on the public page; the old Michelin Green Guide sights site (voyages.michelin.fr / travel.michelin.com) is retired and no replacement was found by search. Only places named in the 'Visit Tokyo' intro text are recorded; no star ratings for sights are shown (stars on the page are restaurant stars).",
+   "places": [
+    {
+     "rank": 1,
+     "name": "Chiyoda",
+     "local_name": "千代田区",
+     "wikipedia": "en:Chiyoda, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "ward"
+    },
+    {
+     "rank": 1,
+     "name": "Tokyo Imperial Palace",
+     "local_name": "皇居",
+     "wikipedia": "en:Tokyo Imperial Palace",
+     "rating": null,
+     "secondary": true,
+     "note": "named within Chiyoda item, with its gardens"
+    },
+    {
+     "rank": 2,
+     "name": "Shibuya",
+     "local_name": "渋谷",
+     "wikipedia": "en:Shibuya",
+     "rating": null,
+     "secondary": false,
+     "note": "area"
+    },
+    {
+     "rank": 2,
+     "name": "Shibuya Crossing",
+     "local_name": "渋谷スクランブル交差点",
+     "wikipedia": "en:Shibuya Crossing",
+     "rating": null,
+     "secondary": true,
+     "note": "'its bustling crossing'"
+    },
+    {
+     "rank": 3,
+     "name": "Asakusa",
+     "local_name": "浅草",
+     "wikipedia": "en:Asakusa",
+     "rating": null,
+     "secondary": false,
+     "note": "area"
+    },
+    {
+     "rank": 3,
+     "name": "Sensō-ji",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "rating": null,
+     "secondary": true,
+     "note": "temple, Asakusa"
+    },
+    {
+     "rank": 4,
+     "name": "Ginza",
+     "local_name": "銀座",
+     "wikipedia": "en:Ginza",
+     "rating": null,
+     "secondary": false,
+     "note": "area"
+    },
+    {
+     "rank": 5,
+     "name": "Shinjuku",
+     "local_name": "新宿",
+     "wikipedia": "en:Shinjuku",
+     "rating": null,
+     "secondary": false,
+     "note": "area"
+    },
+    {
+     "rank": 5,
+     "name": "Shinjuku Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": null,
+     "secondary": true,
+     "note": "garden, Shinjuku"
+    }
+   ]
+  }
+ ]
+}

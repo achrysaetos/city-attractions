@@ -40,6 +40,12 @@ const SYN: Record<string, readonly string[]> = {
 const NAME_WORD = new Map<string, string[]>();
 for (const [en, words] of Object.entries(SYN)) for (const w of words) NAME_WORD.set(w, [...(NAME_WORD.get(w) ?? []), en]);
 
+/** Words that say what kind of place it is rather than which one. A query may add one the name lacks
+ * ("Kaminarimon gate", "Ueno-kōen" for Ueno Park); it then counts only if the name has it in some language. */
+const GENERIC = new Set([
+  ...Object.keys(SYN), ...[...NAME_WORD.keys()].filter((w) => w.length >= 4),
+  "gate", "mon", "statue", "building", "area", "island", "town", "district", "hall", "observatory", "station", "shotengai",
+]);
 const SYN_KEYS = Object.keys(SYN);
 /** The word still being typed ("nezu sh") may be the start of an English generic word ("shrine" for jinja). */
 const synPrefixMatch = (t: string, toks: readonly string[]): boolean => SYN_KEYS.some((k) => k.length > t.length && k.startsWith(t) && SYN[k]!.some((s) => toks.includes(s)));
@@ -130,9 +136,11 @@ function scoreField(f: Field, qt: readonly string[], qflat: string, optional: Re
   const qs = qt.filter((t) => !STOP.has(t));
   let hit = 0, fuzzy = 0, need = 0, bonus = 0;
   const last = qs[qs.length - 1];
+  const specific = qs.some((t) => !GENERIC.has(t) && !optional.has(t));
   for (const t of qs) {
-    const exact = f.toks.some((w) => tokenMatch(t, w)) || (SYN[t] ?? []).some((s) => f.toks.includes(s)) || (t === last && t.length >= 2 && synPrefixMatch(t, f.toks));
-    if (optional.has(t)) {
+    const exact = f.toks.some((w) => tokenMatch(t, w)) || (SYN[t] ?? []).some((s) => f.toks.includes(s))
+      || (NAME_WORD.get(t) ?? []).some((en) => f.toks.includes(en)) || (t === last && t.length >= 2 && synPrefixMatch(t, f.toks));
+    if (optional.has(t) || (specific && GENERIC.has(t) && !exact)) {
       if (exact) bonus += 3;
       continue;
     }

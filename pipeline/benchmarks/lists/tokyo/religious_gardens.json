@@ -1,0 +1,1522 @@
+{
+ "sources": [
+  {
+   "publisher": "japan-guide.com",
+   "title": "Parks and Gardens (Tokyo)",
+   "url": "https://www.japan-guide.com/e/e3034.html",
+   "list_type": "best_of:gardens",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shinjuku Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": null,
+     "secondary": false,
+     "note": "City parks section"
+    },
+    {
+     "rank": 2,
+     "name": "Yoyogi Park",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "rating": null,
+     "secondary": false,
+     "note": "City parks"
+    },
+    {
+     "rank": 3,
+     "name": "Ueno Park",
+     "local_name": "上野公園",
+     "wikipedia": "en:Ueno Park",
+     "rating": null,
+     "secondary": false,
+     "note": "City parks"
+    },
+    {
+     "rank": 4,
+     "name": "Imperial Palace East Gardens",
+     "local_name": "皇居東御苑",
+     "wikipedia": "en:East Gardens of the Imperial Palace",
+     "rating": null,
+     "secondary": false,
+     "note": "City parks"
+    },
+    {
+     "rank": 5,
+     "name": "Koishikawa Botanical Garden",
+     "local_name": "小石川植物園",
+     "wikipedia": "en:Koishikawa Botanical Garden",
+     "rating": null,
+     "secondary": false,
+     "note": "City parks"
+    },
+    {
+     "rank": 6,
+     "name": "Showa Memorial Park",
+     "local_name": "国営昭和記念公園",
+     "wikipedia": "en:Shōwa Kinen Park",
+     "rating": null,
+     "secondary": false,
+     "note": "City parks, Tachikawa"
+    },
+    {
+     "rank": 7,
+     "name": "Rikugien",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en",
+     "rating": null,
+     "secondary": false,
+     "note": "Japanese-style gardens section"
+    },
+    {
+     "rank": 8,
+     "name": "Koishikawa Korakuen",
+     "local_name": "小石川後楽園",
+     "wikipedia": "en:Koishikawa Kōrakuen",
+     "rating": null,
+     "secondary": false,
+     "note": "Japanese-style gardens"
+    },
+    {
+     "rank": 9,
+     "name": "Hama Rikyu Garden",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": "Japanese-style gardens"
+    },
+    {
+     "rank": 10,
+     "name": "Kyu Shiba Rikyu Garden",
+     "local_name": "旧芝離宮恩賜庭園",
+     "wikipedia": "en:Kyū-Shiba-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": "Japanese-style gardens"
+    },
+    {
+     "rank": 11,
+     "name": "Kiyosumi Garden",
+     "local_name": "清澄庭園",
+     "wikipedia": "en:Kiyosumi Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": "Japanese-style gardens"
+    },
+    {
+     "rank": 12,
+     "name": "Institute for Nature Study",
+     "local_name": "国立科学博物館附属自然教育園",
+     "wikipedia": "en:Institute for Nature Study",
+     "rating": null,
+     "secondary": false,
+     "note": "Nature parks section"
+    },
+    {
+     "rank": 13,
+     "name": "Todoroki Valley",
+     "local_name": "等々力渓谷",
+     "wikipedia": "en:Todoroki Valley",
+     "rating": null,
+     "secondary": false,
+     "note": "Nature parks"
+    },
+    {
+     "rank": 13,
+     "name": "Todoroki Fudo Temple",
+     "local_name": "等々力不動尊",
+     "wikipedia": "ja:等々力不動尊",
+     "rating": null,
+     "secondary": true,
+     "note": "mentioned at one end of Todoroki Valley"
+    },
+    {
+     "rank": 14,
+     "name": "Mount Takao",
+     "local_name": "高尾山",
+     "wikipedia": "en:Mount Takao",
+     "rating": null,
+     "secondary": false,
+     "note": "Nature parks, Hachioji"
+    },
+    {
+     "rank": 15,
+     "name": "Mount Mitake",
+     "local_name": "御岳山",
+     "wikipedia": "en:Mount Mitake (Tokyo)",
+     "rating": null,
+     "secondary": false,
+     "note": "Nature parks, Ome"
+    },
+    {
+     "rank": 15,
+     "name": "Musashi-Mitake Shrine",
+     "local_name": "武蔵御嶽神社",
+     "wikipedia": "en:Musashi-Mitake Shrine",
+     "rating": null,
+     "secondary": true,
+     "note": "shrine on Mount Mitake, mentioned in passing"
+    }
+   ]
+  },
+  {
+   "publisher": "japan-guide.com",
+   "title": "Tokyo City Guide - Top attractions in Tokyo (filtered to Temple/Shrine category tags; japan-guide has no Tokyo-specific temples page)",
+   "url": "https://www.japan-guide.com/e/e2164.html",
+   "list_type": "best_of:religious",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Sensoji Temple",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "rating": "1 dot (Recommended)",
+     "secondary": false,
+     "note": "Temple, Asakusa (Northern Tokyo #4)"
+    },
+    {
+     "rank": 2,
+     "name": "Meiji Shrine",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "rating": "1 dot (Recommended)",
+     "secondary": false,
+     "note": "Shrine, Harajuku (Western Tokyo #3)"
+    },
+    {
+     "rank": 3,
+     "name": "Mount Mitake",
+     "local_name": "御岳山",
+     "wikipedia": "en:Mount Mitake (Tokyo)",
+     "rating": "1 dot (Recommended)",
+     "secondary": false,
+     "note": "tagged Shrine (Musashi-Mitake Shrine), Outlying #5"
+    },
+    {
+     "rank": 4,
+     "name": "Takaosan",
+     "local_name": "高尾山",
+     "wikipedia": "en:Mount Takao",
+     "rating": "1 dot (Recommended)",
+     "secondary": false,
+     "note": "tagged Temple (Yakuoin), Outlying #6"
+    },
+    {
+     "rank": 5,
+     "name": "Yasukuni Shrine",
+     "local_name": "靖国神社",
+     "wikipedia": "en:Yasukuni Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Shrine, Central Tokyo #9"
+    },
+    {
+     "rank": 6,
+     "name": "Sengakuji Temple",
+     "local_name": "泉岳寺",
+     "wikipedia": "en:Sengaku-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Temple, Southern Tokyo #8"
+    },
+    {
+     "rank": 7,
+     "name": "Zojoji Temple",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Temple, Southern Tokyo #9"
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO",
+   "title": "Parks & Gardens",
+   "url": "https://www.gotokyo.org/en/see-and-do/attractions/parks-and-gardens/index.html",
+   "list_type": "best_of:gardens",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Hibiya Park",
+     "local_name": "日比谷公園",
+     "wikipedia": "en:Hibiya Park",
+     "rating": null,
+     "secondary": false,
+     "note": "public/western-style parks"
+    },
+    {
+     "rank": 2,
+     "name": "Shinjuku Gyoen National Garden",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": null,
+     "secondary": false,
+     "note": "public/western-style parks"
+    },
+    {
+     "rank": 3,
+     "name": "Kasai Rinkai Park",
+     "local_name": "葛西臨海公園",
+     "wikipedia": "en:Kasai Rinkai Park",
+     "rating": null,
+     "secondary": false,
+     "note": "public parks"
+    },
+    {
+     "rank": 4,
+     "name": "Komazawa Olympic Park",
+     "local_name": "駒沢オリンピック公園",
+     "wikipedia": "en:Komazawa Olympic Park",
+     "rating": null,
+     "secondary": false,
+     "note": "public parks"
+    },
+    {
+     "rank": 5,
+     "name": "Ueno Park",
+     "local_name": "上野公園",
+     "wikipedia": "en:Ueno Park",
+     "rating": null,
+     "secondary": false,
+     "note": "public parks"
+    },
+    {
+     "rank": 6,
+     "name": "Inokashira Park",
+     "local_name": "井の頭恩賜公園",
+     "wikipedia": "en:Inokashira Park",
+     "rating": null,
+     "secondary": false,
+     "note": "public parks"
+    },
+    {
+     "rank": 7,
+     "name": "Yoyogi Park",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "rating": null,
+     "secondary": false,
+     "note": "public parks"
+    },
+    {
+     "rank": 8,
+     "name": "Hama-rikyu Gardens",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": "Japanese-style gardens"
+    },
+    {
+     "rank": 9,
+     "name": "Koishikawa Korakuen Gardens",
+     "local_name": "小石川後楽園",
+     "wikipedia": "en:Koishikawa Kōrakuen",
+     "rating": null,
+     "secondary": false,
+     "note": "Japanese-style gardens"
+    },
+    {
+     "rank": 10,
+     "name": "Rikugien Gardens",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en",
+     "rating": null,
+     "secondary": false,
+     "note": "Japanese-style gardens"
+    },
+    {
+     "rank": 11,
+     "name": "Meiji Jingu",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "temple and shrine gardens (forest)"
+    },
+    {
+     "rank": 12,
+     "name": "Kameido Tenjin Shrine",
+     "local_name": "亀戸天神社",
+     "wikipedia": "en:Kameido Tenjin Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "wisteria"
+    },
+    {
+     "rank": 13,
+     "name": "Nezu-jinja Shrine",
+     "local_name": "根津神社",
+     "wikipedia": "en:Nezu Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "azaleas"
+    },
+    {
+     "rank": 14,
+     "name": "Todoroki Valley",
+     "local_name": "等々力渓谷",
+     "wikipedia": "en:Todoroki Valley",
+     "rating": null,
+     "secondary": false,
+     "note": "nature spots"
+    },
+    {
+     "rank": 15,
+     "name": "Rinshinomori Park",
+     "local_name": "林試の森公園",
+     "wikipedia": "ja:都立林試の森公園",
+     "rating": null,
+     "secondary": false,
+     "note": "nature spots, Meguro"
+    },
+    {
+     "rank": 16,
+     "name": "Showa Kinen Park",
+     "local_name": "国営昭和記念公園",
+     "wikipedia": "en:Shōwa Kinen Park",
+     "rating": null,
+     "secondary": false,
+     "note": "family-friendly parks"
+    },
+    {
+     "rank": 17,
+     "name": "Futakotamagawa Park",
+     "local_name": "二子玉川公園",
+     "wikipedia": "ja:二子玉川公園",
+     "rating": null,
+     "secondary": false,
+     "note": "family-friendly parks"
+    },
+    {
+     "rank": 18,
+     "name": "Nakano Central Park",
+     "local_name": "中野四季の森公園",
+     "wikipedia": "ja:中野四季の森公園",
+     "rating": null,
+     "secondary": false,
+     "note": "family-friendly parks, water fountains"
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO",
+   "title": "Japanese Gardens in Tokyo: a Guide to Peaceful Walks",
+   "url": "https://www.gotokyo.org/en/story/guide/find-peace-in-a-japanese-garden/index.html",
+   "list_type": "best_of:gardens",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shinjuku Gyoen National Garden",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Kiyosumi Garden",
+     "local_name": "清澄庭園",
+     "wikipedia": "en:Kiyosumi Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Koishikawa Korakuen Gardens",
+     "local_name": "小石川後楽園",
+     "wikipedia": "en:Koishikawa Kōrakuen",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "Happo-en",
+     "local_name": "八芳園",
+     "wikipedia": "en:Happō-en",
+     "rating": null,
+     "secondary": false,
+     "note": "garden of wedding/dining venue, Shirokanedai"
+    },
+    {
+     "rank": 5,
+     "name": "Imperial Palace East Gardens",
+     "local_name": "皇居東御苑",
+     "wikipedia": "en:East Gardens of the Imperial Palace",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Hama-rikyu Gardens",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO",
+   "title": "(no temples & shrines list)",
+   "url": "https://www.gotokyo.org/en/see-and-do/history/index.html",
+   "list_type": "best_of:religious",
+   "fetched": "curl 2026-12-03",
+   "failed": "no curated temples/shrines list found; GO TOKYO only links to an unranked travel-directory tag search",
+   "places": []
+  },
+  {
+   "publisher": "LIVE JAPAN",
+   "title": "Graves of the 47 Ronin & More: 10 Must-Visit Famous Temples in Tokyo",
+   "url": "https://livejapan.com/en/in-tokyo/in-pref-tokyo/in-asakusa/article-a0000004/",
+   "list_type": "best_of:religious",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Senso-ji Temple",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Asakusa"
+    },
+    {
+     "rank": 2,
+     "name": "Zojoji Temple",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Shiba"
+    },
+    {
+     "rank": 3,
+     "name": "Kan'ei-ji",
+     "local_name": "寛永寺",
+     "wikipedia": "en:Kan'ei-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 4,
+     "name": "Tsukiji Hongan-ji",
+     "local_name": "築地本願寺",
+     "wikipedia": "en:Tsukiji Hongan-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Tsukiji"
+    },
+    {
+     "rank": 5,
+     "name": "Higashi Hongan-ji",
+     "local_name": "東本願寺",
+     "wikipedia": "ja:東本願寺 (台東区)",
+     "rating": null,
+     "secondary": false,
+     "note": "Asakusa (Tokyo Honganji)"
+    },
+    {
+     "rank": 6,
+     "name": "Shibamata Taishakuten",
+     "local_name": "柴又帝釈天",
+     "wikipedia": "en:Shibamata Taishakuten",
+     "rating": null,
+     "secondary": false,
+     "note": "Shibamata"
+    },
+    {
+     "rank": 7,
+     "name": "Sengaku-ji",
+     "local_name": "泉岳寺",
+     "wikipedia": "en:Sengaku-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Takanawa, 47 ronin graves"
+    },
+    {
+     "rank": 8,
+     "name": "Homyoji Temple",
+     "local_name": "法明寺",
+     "wikipedia": "ja:法明寺 (豊島区)",
+     "rating": null,
+     "secondary": false,
+     "note": "Zoshigaya, Kishimojin"
+    },
+    {
+     "rank": 9,
+     "name": "Toyokawa Inari Tokyo Betsuin",
+     "local_name": "豊川稲荷東京別院",
+     "wikipedia": "ja:豊川稲荷東京別院",
+     "rating": null,
+     "secondary": false,
+     "note": "Akasaka"
+    },
+    {
+     "rank": 10,
+     "name": "Tennoji",
+     "local_name": "天王寺",
+     "wikipedia": "ja:天王寺 (台東区)",
+     "rating": null,
+     "secondary": false,
+     "note": "Yanaka"
+    }
+   ]
+  },
+  {
+   "publisher": "LIVE JAPAN",
+   "title": "Strolling through Japanese Culture: 10 Gorgeous Shrines in Tokyo",
+   "url": "https://livejapan.com/en/article-a0000003/",
+   "list_type": "best_of:religious",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Hie Shrine",
+     "local_name": "日枝神社",
+     "wikipedia": "en:Hie Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Akasaka"
+    },
+    {
+     "rank": 2,
+     "name": "Tomioka Hachiman Shrine",
+     "local_name": "富岡八幡宮",
+     "wikipedia": "en:Tomioka Hachiman Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Monzen-nakacho"
+    },
+    {
+     "rank": 3,
+     "name": "Meiji Shrine",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Harajuku"
+    },
+    {
+     "rank": 4,
+     "name": "Kanda Myojin Shrine",
+     "local_name": "神田明神",
+     "wikipedia": "en:Kanda Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Ochanomizu/Akihabara"
+    },
+    {
+     "rank": 5,
+     "name": "Suitengu Shrine",
+     "local_name": "水天宮",
+     "wikipedia": "en:Suitengū",
+     "rating": null,
+     "secondary": false,
+     "note": "Nihonbashi"
+    },
+    {
+     "rank": 6,
+     "name": "Ueno Toshogu Shrine",
+     "local_name": "上野東照宮",
+     "wikipedia": "en:Ueno Tōshō-gū",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno Park"
+    },
+    {
+     "rank": 7,
+     "name": "Nezu Shrine",
+     "local_name": "根津神社",
+     "wikipedia": "en:Nezu Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Bunkyo"
+    },
+    {
+     "rank": 8,
+     "name": "Akasaka Hikawa Shrine",
+     "local_name": "赤坂氷川神社",
+     "wikipedia": "en:Akasaka Hikawa Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Akasaka"
+    },
+    {
+     "rank": 9,
+     "name": "Asakusa Shrine",
+     "local_name": "浅草神社",
+     "wikipedia": "en:Asakusa Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Asakusa"
+    },
+    {
+     "rank": 10,
+     "name": "Hanazono Shrine",
+     "local_name": "花園神社",
+     "wikipedia": "en:Hanazono Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Shinjuku"
+    }
+   ]
+  },
+  {
+   "publisher": "LIVE JAPAN",
+   "title": "Five gardens to get to know the wabi-sabi of Japan",
+   "url": "https://livejapan.com/en/article-a0000024/",
+   "list_type": "best_of:gardens",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Kyu Shiba Rikyu Garden",
+     "local_name": "旧芝離宮恩賜庭園",
+     "wikipedia": "en:Kyū-Shiba-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Kyu-Iwasaki-tei Garden",
+     "local_name": "旧岩崎邸庭園",
+     "wikipedia": "en:Kyū-Iwasaki-tei Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": "Western-style mansion and garden, Yushima"
+    },
+    {
+     "rank": 3,
+     "name": "Kiyosumi Garden",
+     "local_name": "清澄庭園",
+     "wikipedia": "en:Kiyosumi Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "Hamarikyu Gardens",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Koishikawa Korakuen Garden",
+     "local_name": "小石川後楽園",
+     "wikipedia": "en:Koishikawa Kōrakuen",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Lonely Planet",
+   "title": "Tokyo's 10 best parks and green spaces: stroll through beautiful garden scenery",
+   "url": "https://www.lonelyplanet.com/articles/best-parks-tokyo",
+   "list_type": "best_of:gardens",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Yoyogi Park",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Hama-rikyū Gardens",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Koishikawa Kōrakuen",
+     "local_name": "小石川後楽園",
+     "wikipedia": "en:Koishikawa Kōrakuen",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "Inokashira Park",
+     "local_name": "井の頭恩賜公園",
+     "wikipedia": "en:Inokashira Park",
+     "rating": null,
+     "secondary": false,
+     "note": "Kichijoji"
+    },
+    {
+     "rank": 4,
+     "name": "Inokashira Benzaiten",
+     "local_name": "井の頭弁財天",
+     "wikipedia": "ja:大盛寺",
+     "rating": null,
+     "secondary": true,
+     "note": "shrine in Inokashira Park, mentioned as highlight"
+    },
+    {
+     "rank": 5,
+     "name": "Shinjuku-gyoen National Garden",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Ueno Park",
+     "local_name": "上野公園",
+     "wikipedia": "en:Ueno Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo National Museum",
+     "local_name": "東京国立博物館",
+     "wikipedia": "en:Tokyo National Museum",
+     "rating": null,
+     "secondary": true,
+     "note": "mentioned inside Ueno Park"
+    },
+    {
+     "rank": 7,
+     "name": "Rikugi-en",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 8,
+     "name": "Imperial Palace East Garden",
+     "local_name": "皇居東御苑",
+     "wikipedia": "en:East Gardens of the Imperial Palace",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 9,
+     "name": "Institute for Nature Study",
+     "local_name": "国立科学博物館附属自然教育園",
+     "wikipedia": "en:Institute for Nature Study",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 10,
+     "name": "Kiyosumi Garden",
+     "local_name": "清澄庭園",
+     "wikipedia": "en:Kiyosumi Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Gardens: Top 5 to Visit",
+   "url": "https://tokyocheapo.com/entertainment/outdoors/tokyo-gardens/",
+   "list_type": "best_of:gardens",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Koishikawa Botanical Gardens",
+     "local_name": "小石川植物園",
+     "wikipedia": "en:Koishikawa Botanical Garden",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Shinjuku Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Jindai Botanical Gardens",
+     "local_name": "神代植物公園",
+     "wikipedia": "en:Jindai Botanical Garden",
+     "rating": null,
+     "secondary": false,
+     "note": "Chofu"
+    },
+    {
+     "rank": 4,
+     "name": "Meiji Jingu Gyoen",
+     "local_name": "明治神宮御苑",
+     "wikipedia": "ja:明治神宮御苑",
+     "rating": null,
+     "secondary": false,
+     "note": "inner garden of Meiji Shrine"
+    },
+    {
+     "rank": 5,
+     "name": "Hama Rikyu",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Parks Mega Guide: Lounging on Lawns and Japanese Gardens Galore",
+   "url": "https://tokyocheapo.com/entertainment/tokyo-parks/",
+   "list_type": "best_of:gardens",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shinjuku Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Hamarikyu Garden",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 3,
+     "name": "Imperial Palace East Gardens",
+     "local_name": "皇居東御苑",
+     "wikipedia": "en:East Gardens of the Imperial Palace",
+     "rating": null,
+     "secondary": false,
+     "note": "heading: The Imperial Palace Gardens"
+    },
+    {
+     "rank": 3,
+     "name": "Kitanomaru Park",
+     "local_name": "北の丸公園",
+     "wikipedia": "en:Kitanomaru Park",
+     "rating": null,
+     "secondary": true,
+     "note": "nearby mention"
+    },
+    {
+     "rank": 4,
+     "name": "Ueno Park",
+     "local_name": "上野公園",
+     "wikipedia": "en:Ueno Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Yoyogi Park",
+     "local_name": "代々木公園",
+     "wikipedia": "en:Yoyogi Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Inokashira Park",
+     "local_name": "井の頭恩賜公園",
+     "wikipedia": "en:Inokashira Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 7,
+     "name": "Rikugien",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 7,
+     "name": "Kyu-Furukawa Gardens",
+     "local_name": "旧古河庭園",
+     "wikipedia": "en:Kyū-Furukawa Gardens",
+     "rating": null,
+     "secondary": true,
+     "note": "nearby mention"
+    },
+    {
+     "rank": 8,
+     "name": "Gardens at Hotel Chinzanso",
+     "local_name": "ホテル椿山荘東京",
+     "wikipedia": "ja:ホテル椿山荘東京",
+     "rating": null,
+     "secondary": false,
+     "note": "hotel garden, honorary mention"
+    },
+    {
+     "rank": 9,
+     "name": "Institute for Nature Study",
+     "local_name": "国立科学博物館附属自然教育園",
+     "wikipedia": "en:Institute for Nature Study",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 10,
+     "name": "Showa Kinen Park",
+     "local_name": "国営昭和記念公園",
+     "wikipedia": "en:Shōwa Kinen Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 11,
+     "name": "Hibiya Park",
+     "local_name": "日比谷公園",
+     "wikipedia": "en:Hibiya Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 12,
+     "name": "Arisugawa-no-miya Memorial Park",
+     "local_name": "有栖川宮記念公園",
+     "wikipedia": "en:Arisugawa-no-miya Memorial Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 13,
+     "name": "Koishikawa Korakuen Gardens",
+     "local_name": "小石川後楽園",
+     "wikipedia": "en:Koishikawa Kōrakuen",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 14,
+     "name": "Shinjuku Central Park",
+     "local_name": "新宿中央公園",
+     "wikipedia": "en:Shinjuku Central Park",
+     "rating": null,
+     "secondary": false,
+     "note": "described as not worth a special trip"
+    },
+    {
+     "rank": 15,
+     "name": "Nakano Central Park",
+     "local_name": "中野四季の森公園",
+     "wikipedia": "ja:中野四季の森公園",
+     "rating": null,
+     "secondary": false,
+     "note": "described as not worth a special trip"
+    },
+    {
+     "rank": 16,
+     "name": "Kinuta Park",
+     "local_name": "砧公園",
+     "wikipedia": "en:Kinuta Park",
+     "rating": null,
+     "secondary": false,
+     "note": "Other parks list"
+    },
+    {
+     "rank": 17,
+     "name": "Kiba Park",
+     "local_name": "木場公園",
+     "wikipedia": "ja:木場公園",
+     "rating": null,
+     "secondary": false,
+     "note": "Other parks list"
+    },
+    {
+     "rank": 18,
+     "name": "Komazawa Olympic Park",
+     "local_name": "駒沢オリンピック公園",
+     "wikipedia": "en:Komazawa Olympic Park",
+     "rating": null,
+     "secondary": false,
+     "note": "Other parks list"
+    },
+    {
+     "rank": 19,
+     "name": "Sumida Park",
+     "local_name": "隅田公園",
+     "wikipedia": "en:Sumida Park",
+     "rating": null,
+     "secondary": false,
+     "note": "Other parks list"
+    },
+    {
+     "rank": 20,
+     "name": "Hinokicho Park",
+     "local_name": "檜町公園",
+     "wikipedia": "ja:檜町公園",
+     "rating": null,
+     "secondary": false,
+     "note": "Other parks list, Roppongi"
+    },
+    {
+     "rank": 21,
+     "name": "Baji Koen",
+     "local_name": "馬事公苑",
+     "wikipedia": "ja:馬事公苑",
+     "rating": null,
+     "secondary": false,
+     "note": "Other parks list, Setagaya"
+    },
+    {
+     "rank": 22,
+     "name": "Shimizudani Park",
+     "local_name": "清水谷公園",
+     "wikipedia": "ja:清水谷公園",
+     "rating": null,
+     "secondary": false,
+     "note": "Other parks list"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "(no temples & shrines list)",
+   "url": "https://tokyocheapo.com/entertainment/sightseeing/visiting-japan-temples-shrines-guide/",
+   "list_type": "best_of:religious",
+   "fetched": "curl 2026-12-03",
+   "failed": "no ranked temples/shrines list exists; checked post sitemaps, only an etiquette guide and single-site guides",
+   "places": []
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Must-See Temples in Tokyo: A First-Time Visitor's Guide",
+   "url": "https://www.tokyoweekender.com/things-to-do-in-tokyo/best-temples-to-visit-in-tokyo/",
+   "list_type": "best_of:religious",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Sensoji Temple",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Asakusa"
+    },
+    {
+     "rank": 2,
+     "name": "Zojoji Temple",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Minato"
+    },
+    {
+     "rank": 3,
+     "name": "Gotokuji Temple",
+     "local_name": "豪徳寺",
+     "wikipedia": "en:Gōtoku-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Setagaya"
+    },
+    {
+     "rank": 4,
+     "name": "Sengakuji Temple",
+     "local_name": "泉岳寺",
+     "wikipedia": "en:Sengaku-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Minato"
+    },
+    {
+     "rank": 5,
+     "name": "Tsukiji Honganji Temple",
+     "local_name": "築地本願寺",
+     "wikipedia": "en:Tsukiji Hongan-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Tsukiji"
+    },
+    {
+     "rank": 6,
+     "name": "Tennoji Temple",
+     "local_name": "天王寺",
+     "wikipedia": "ja:天王寺 (台東区)",
+     "rating": null,
+     "secondary": false,
+     "note": "Yanaka"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo's Best Secret Gardens",
+   "url": "https://www.tokyoweekender.com/travel/best-gardens-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Nezu Museum Garden",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "garden of the museum"
+    },
+    {
+     "rank": 2,
+     "name": "Tonogayato Garden",
+     "local_name": "殿ヶ谷戸庭園",
+     "wikipedia": "en:Tonogayato Garden",
+     "rating": null,
+     "secondary": false,
+     "note": "Kokubunji"
+    },
+    {
+     "rank": 3,
+     "name": "Mukojima-Hyakkaen Garden",
+     "local_name": "向島百花園",
+     "wikipedia": "en:Mukōjima-Hyakkaen",
+     "rating": null,
+     "secondary": false,
+     "note": "Sumida"
+    },
+    {
+     "rank": 4,
+     "name": "Mejiro Teien",
+     "local_name": "目白庭園",
+     "wikipedia": "ja:目白庭園",
+     "rating": null,
+     "secondary": false,
+     "note": "Toshima"
+    },
+    {
+     "rank": 5,
+     "name": "Yumenoshima Tropical Greenhouse Dome",
+     "local_name": "夢の島熱帯植物館",
+     "wikipedia": "ja:夢の島熱帯植物館",
+     "rating": null,
+     "secondary": false,
+     "note": "Koto"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "8 of the Most Beautiful Parks & Gardens in Tokyo",
+   "url": "https://www.tokyoweekender.com/japan-life/8-of-the-most-beautiful-parks-gardens-in-tokyo/",
+   "list_type": "best_of:gardens",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "The Institute for Nature Study",
+     "local_name": "国立科学博物館附属自然教育園",
+     "wikipedia": "en:Institute for Nature Study",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 2,
+     "name": "Odaiba Seaside Park",
+     "local_name": "お台場海浜公園",
+     "wikipedia": "ja:お台場海浜公園",
+     "rating": null,
+     "secondary": false,
+     "note": "Odaiba"
+    },
+    {
+     "rank": 3,
+     "name": "Hamarikyu Gardens",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 4,
+     "name": "Nezu Museum Garden",
+     "local_name": "根津美術館",
+     "wikipedia": "en:Nezu Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "garden of the museum"
+    },
+    {
+     "rank": 5,
+     "name": "Aoyama Cemetery",
+     "local_name": "青山霊園",
+     "wikipedia": "en:Aoyama Cemetery",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 6,
+     "name": "Mizumoto Park",
+     "local_name": "水元公園",
+     "wikipedia": "en:Mizumoto Park",
+     "rating": null,
+     "secondary": false,
+     "note": "Katsushika"
+    },
+    {
+     "rank": 7,
+     "name": "Showa Memorial Park",
+     "local_name": "国営昭和記念公園",
+     "wikipedia": "en:Shōwa Kinen Park",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 8,
+     "name": "Todoroki Valley",
+     "local_name": "等々力渓谷",
+     "wikipedia": "en:Todoroki Valley",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "8 Unique, Incredibly Specific Temples and Shrines To Visit in Tokyo",
+   "url": "https://www.tokyoweekender.com/things-to-do-in-tokyo/8-unique-shrines-temples-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Takagi Jinja",
+     "local_name": "高木神社",
+     "wikipedia": "ja:高木神社 (墨田区)",
+     "rating": null,
+     "secondary": false,
+     "note": "Onigiri shrine, Oshiage"
+    },
+    {
+     "rank": 2,
+     "name": "Gotokuji",
+     "local_name": "豪徳寺",
+     "wikipedia": "en:Gōtoku-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "cat temple, Setagaya"
+    },
+    {
+     "rank": 3,
+     "name": "Musashi Mitake Jinja",
+     "local_name": "武蔵御嶽神社",
+     "wikipedia": "en:Musashi-Mitake Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "dog shrine, Mt Mitake"
+    },
+    {
+     "rank": 4,
+     "name": "Kisho Jinja",
+     "local_name": "気象神社",
+     "wikipedia": "ja:気象神社",
+     "rating": null,
+     "secondary": false,
+     "note": "weather shrine in Koenji Hikawa Shrine"
+    },
+    {
+     "rank": 5,
+     "name": "Kanda Myojin",
+     "local_name": "神田明神",
+     "wikipedia": "en:Kanda Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "anime and tech shrine"
+    },
+    {
+     "rank": 6,
+     "name": "Sogenji",
+     "local_name": "曹源寺",
+     "wikipedia": "ja:曹源寺 (台東区)",
+     "rating": null,
+     "secondary": false,
+     "note": "kappa temple, Kappabashi"
+    },
+    {
+     "rank": 7,
+     "name": "Kaichu Inari Jinja",
+     "local_name": "皆中稲荷神社",
+     "wikipedia": "ja:皆中稲荷神社",
+     "rating": null,
+     "secondary": false,
+     "note": "concert lottery shrine, Shin-Okubo"
+    },
+    {
+     "rank": 8,
+     "name": "Seki Jinja",
+     "local_name": "関神社",
+     "wikipedia": "ja:王子神社",
+     "rating": null,
+     "secondary": false,
+     "note": "hair shrine inside Oji Shrine grounds"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "10 Serene Temples and Shrines in and Around Tokyo",
+   "url": "https://www.tokyoweekender.com/japan-life/serene-temples-tokyo/",
+   "list_type": "gem",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Jindaiji Temple",
+     "local_name": "深大寺",
+     "wikipedia": "en:Jindai-ji (Tokyo)",
+     "rating": null,
+     "secondary": false,
+     "note": "Chofu"
+    },
+    {
+     "rank": 1,
+     "name": "Jindai Botanical Gardens",
+     "local_name": "神代植物公園",
+     "wikipedia": "en:Jindai Botanical Garden",
+     "rating": null,
+     "secondary": true,
+     "note": "nearby mention"
+    },
+    {
+     "rank": 2,
+     "name": "Akagi Shrine",
+     "local_name": "赤城神社",
+     "wikipedia": "ja:赤城神社 (新宿区)",
+     "rating": null,
+     "secondary": false,
+     "note": "Kagurazaka, Kengo Kuma"
+    },
+    {
+     "rank": 3,
+     "name": "Shinjuku Rurikoin Byakurengedo",
+     "local_name": "新宿瑠璃光院白蓮華堂",
+     "wikipedia": "ja:瑠璃光院白蓮華堂",
+     "rating": null,
+     "secondary": false,
+     "note": "modern temple, Shinjuku"
+    },
+    {
+     "rank": 4,
+     "name": "Nezu Shrine",
+     "local_name": "根津神社",
+     "wikipedia": "en:Nezu Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": null
+    },
+    {
+     "rank": 5,
+     "name": "Kotokuji Temple",
+     "local_name": "広徳寺",
+     "wikipedia": "ja:広徳寺 (あきる野市)",
+     "rating": null,
+     "secondary": false,
+     "note": "Akiruno, Akigawa Valley"
+    },
+    {
+     "rank": 6,
+     "name": "Inokashira Benzaiten Shrine",
+     "local_name": "井の頭弁財天",
+     "wikipedia": "ja:大盛寺",
+     "rating": null,
+     "secondary": false,
+     "note": "Inokashira Park"
+    },
+    {
+     "rank": 7,
+     "name": "Shinmei Hikawa Shrine",
+     "local_name": "神明氷川神社",
+     "wikipedia": "ja:神明氷川神社",
+     "rating": null,
+     "secondary": false,
+     "note": "Nakano"
+    },
+    {
+     "rank": 8,
+     "name": "Todoroki Fudoson Temple",
+     "local_name": "等々力不動尊",
+     "wikipedia": "ja:等々力不動尊",
+     "rating": null,
+     "secondary": false,
+     "note": "Todoroki Valley"
+    }
+   ]
+  }
+ ]
+}

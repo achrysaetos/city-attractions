@@ -1,0 +1,1482 @@
+{
+ "sources": [
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Top Views in Tokyo: Observation Decks and Free Viewpoints",
+   "url": "https://tokyocheapo.com/entertainment/best-views-tokyo-observation-decks/",
+   "list_type": "best_of:views",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shibuya Sky",
+     "local_name": "渋谷スカイ",
+     "wikipedia": "en:Shibuya Scramble Square",
+     "rating": null,
+     "secondary": false,
+     "note": "paid deck atop Shibuya Scramble Square; ranked #1 of paid decks"
+    },
+    {
+     "rank": 2,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "rating": null,
+     "secondary": false,
+     "note": "paid deck, Oshiage"
+    },
+    {
+     "rank": 3,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "paid deck, Shiba"
+    },
+    {
+     "rank": 4,
+     "name": "Sunshine 60 Observatory (Tenbō Park)",
+     "local_name": "サンシャイン60展望台",
+     "wikipedia": "en:Sunshine 60",
+     "rating": null,
+     "secondary": false,
+     "note": "paid deck, Ikebukuro"
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo City View (Roppongi Hills)",
+     "local_name": "東京シティビュー",
+     "wikipedia": "en:Roppongi Hills Mori Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "paid deck in Mori Tower, Roppongi"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Metropolitan Government Building observatories",
+     "local_name": "東京都庁展望室",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Shinjuku; 'best free views'"
+    },
+    {
+     "rank": 7,
+     "name": "Azabudai Hills Sky Lobby",
+     "local_name": "麻布台ヒルズ スカイロビー",
+     "wikipedia": "en:Azabudai Hills",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Mori JP Tower, Azabudai"
+    },
+    {
+     "rank": 8,
+     "name": "Caretta Shiodome Sky View",
+     "local_name": "カレッタ汐留",
+     "wikipedia": "ja:電通本社ビル",
+     "rating": null,
+     "secondary": false,
+     "note": "free, 46-47F of Dentsu building, Shiodome; 'other free viewpoints'"
+    },
+    {
+     "rank": 9,
+     "name": "Bunkyo Civic Center observation lounge",
+     "local_name": "文京シビックセンター展望ラウンジ",
+     "wikipedia": "en:Bunkyo Civic Center",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Kasuga; page says closed for renovation Mar 2025-Dec 2026"
+    },
+    {
+     "rank": 10,
+     "name": "Sky Carrot Observatory (Carrot Tower)",
+     "local_name": "キャロットタワー",
+     "wikipedia": "en:Carrot Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Sangenjaya"
+    },
+    {
+     "rank": 11,
+     "name": "LUFTBAUM (Takanawa Gateway City)",
+     "local_name": "LUFTBAUM",
+     "wikipedia": "ja:TAKANAWA GATEWAY CITY",
+     "rating": null,
+     "secondary": false,
+     "note": "free deck 28-29F, Takanawa/Shinagawa"
+    }
+   ],
+   "note": "Omitted I-Link Town Observation Deck (Ichikawa, Chiba: out of scope), listed between Bunkyo Civic Center and Sky Carrot."
+  },
+  {
+   "publisher": "GO TOKYO",
+   "title": "Tokyo Skyline: The Best Places for Tokyo City Views",
+   "url": "https://www.gotokyo.org/en/story/guide/tokyos-visual-splendor-a-guide-to-the-citys-best-views/index.html",
+   "list_type": "best_of:views",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "paid"
+    },
+    {
+     "rank": 2,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "rating": null,
+     "secondary": false,
+     "note": "paid"
+    },
+    {
+     "rank": 3,
+     "name": "Sunshine 60 Observatory Tenbou-Park",
+     "local_name": "サンシャイン60展望台",
+     "wikipedia": "en:Sunshine 60",
+     "rating": null,
+     "secondary": false,
+     "note": "paid, Ikebukuro"
+    },
+    {
+     "rank": 4,
+     "name": "Shibuya Sky",
+     "local_name": "渋谷スカイ",
+     "wikipedia": "en:Shibuya Scramble Square",
+     "rating": null,
+     "secondary": false,
+     "note": "paid, Shibuya Scramble Square"
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo Metropolitan Government Building",
+     "local_name": "東京都庁",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "rating": null,
+     "secondary": false,
+     "note": "free decks, Shinjuku"
+    },
+    {
+     "rank": 6,
+     "name": "Yebisu Garden Place Tower (38F)",
+     "local_name": "恵比寿ガーデンプレイスタワー",
+     "wikipedia": "en:Yebisu Garden Place",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Ebisu"
+    },
+    {
+     "rank": 7,
+     "name": "Sky View at Caretta Shiodome",
+     "local_name": "カレッタ汐留",
+     "wikipedia": "ja:電通本社ビル",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Shiodome"
+    },
+    {
+     "rank": 8,
+     "name": "Bunkyo Civic Center Observation Deck",
+     "local_name": "文京シビックセンター",
+     "wikipedia": "en:Bunkyo Civic Center",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Kasuga"
+    },
+    {
+     "rank": 9,
+     "name": "Sky Carrot Observation Lobby (Carrot Tower)",
+     "local_name": "キャロットタワー",
+     "wikipedia": "en:Carrot Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Sangenjaya"
+    },
+    {
+     "rank": 10,
+     "name": "Telecom Center Building observatory",
+     "local_name": "テレコムセンター",
+     "wikipedia": "ja:テレコムセンター",
+     "rating": null,
+     "secondary": false,
+     "note": "night views, Odaiba"
+    },
+    {
+     "rank": 11,
+     "name": "Odaiba Marine Park",
+     "local_name": "お台場海浜公園",
+     "wikipedia": "ja:お台場海浜公園",
+     "rating": null,
+     "secondary": false,
+     "note": "Rainbow Bridge night view, Odaiba"
+    }
+   ]
+  },
+  {
+   "publisher": "japan-guide.com",
+   "title": "Tokyo Observation Deck Guide",
+   "url": "https://www.japan-guide.com/e/e3057.html",
+   "list_type": "best_of:views",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "rating": "2 of 3 dots (Highly Recommended)",
+     "secondary": false,
+     "note": "Oshiage"
+    },
+    {
+     "rank": 2,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "rating": "0 of 3 dots",
+     "secondary": false,
+     "note": "Shiba"
+    },
+    {
+     "rank": 3,
+     "name": "Shibuya Sky",
+     "local_name": "渋谷スカイ",
+     "wikipedia": "en:Shibuya Scramble Square",
+     "rating": "1 of 3 dots (Recommended)",
+     "secondary": false,
+     "note": "Shibuya Scramble Square"
+    },
+    {
+     "rank": 4,
+     "name": "Roppongi Hills (Tokyo City View)",
+     "local_name": "六本木ヒルズ東京シティビュー",
+     "wikipedia": "en:Roppongi Hills Mori Tower",
+     "rating": "1 of 3 dots (Recommended)",
+     "secondary": false,
+     "note": "Mori Tower 52F"
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo Metropolitan Government Building",
+     "local_name": "東京都庁",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "rating": "0 of 3 dots",
+     "secondary": false,
+     "note": "free, Shinjuku"
+    },
+    {
+     "rank": 6,
+     "name": "Bunkyo Civic Center",
+     "local_name": "文京シビックセンター",
+     "wikipedia": "en:Bunkyo Civic Center",
+     "rating": "0 of 3 dots",
+     "secondary": false,
+     "note": "free"
+    },
+    {
+     "rank": 7,
+     "name": "Sunshine 60",
+     "local_name": "サンシャイン60",
+     "wikipedia": "en:Sunshine 60",
+     "rating": "0 of 3 dots",
+     "secondary": false,
+     "note": "Ikebukuro"
+    }
+   ]
+  },
+  {
+   "publisher": "LIVE JAPAN",
+   "title": "7 Best Observation Decks in Tokyo: Spectacular Places to Capture the City View",
+   "url": "https://livejapan.com/en/in-tokyo/in-pref-tokyo/in-shibuya/article-a0005266/",
+   "list_type": "best_of:views",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Shibuya Sky",
+     "local_name": "渋谷スカイ",
+     "wikipedia": "en:Shibuya Scramble Square",
+     "rating": null,
+     "secondary": false,
+     "note": "best for open-air views and sunset"
+    },
+    {
+     "rank": 2,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "rating": null,
+     "secondary": false,
+     "note": "best for highest views"
+    },
+    {
+     "rank": 3,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "classic Tokyo experience"
+    },
+    {
+     "rank": 4,
+     "name": "Roppongi Hills Tokyo City View",
+     "local_name": "東京シティビュー",
+     "wikipedia": "en:Roppongi Hills Mori Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "Tokyo Tower photography"
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo Metropolitan Government Building",
+     "local_name": "東京都庁",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "rating": null,
+     "secondary": false,
+     "note": "free"
+    },
+    {
+     "rank": 6,
+     "name": "Yebisu Garden Place Tower",
+     "local_name": "恵比寿ガーデンプレイスタワー",
+     "wikipedia": "en:Yebisu Garden Place",
+     "rating": null,
+     "secondary": false,
+     "note": "free night views"
+    },
+    {
+     "rank": 7,
+     "name": "Asakusa Culture Tourist Information Center (8F terrace)",
+     "local_name": "浅草文化観光センター",
+     "wikipedia": "ja:浅草文化観光センター",
+     "rating": null,
+     "secondary": false,
+     "note": "free, Asakusa and Skytree views"
+    }
+   ]
+  },
+  {
+   "publisher": "ArchDaily",
+   "title": "Tokyo Architecture City Guide: 35 Iconic Buildings to Visit in Japan's Capital City",
+   "url": "https://www.archdaily.com/168654/tokyo-architecture-city-guide-30-iconic-buildings-to-visit-in-japans-capital-city",
+   "list_type": "best_of:architecture",
+   "fetched": "curl+WebFetch 2026-12-03",
+   "failed": "page HTML (curl and WebFetch) carries only intro + gallery; building list is loaded client-side. web.archive.org copy blocked/timed out.",
+   "places": []
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "Tokyo Architecture: The 9 Best Buildings in the Capital",
+   "url": "https://tokyocheapo.com/entertainment/tokyo-architecture-building-guide/",
+   "list_type": "best_of:architecture",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Nakagin Capsule Tower",
+     "local_name": "中銀カプセルタワービル",
+     "wikipedia": "en:Nakagin Capsule Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "Kisho Kurokawa, Ginza; demolished 2022 (article from 2017)"
+    },
+    {
+     "rank": 2,
+     "name": "Reiyukai Shakaden Temple",
+     "local_name": "霊友会釈迦殿",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Minato (Kamiyacho)"
+    },
+    {
+     "rank": 3,
+     "name": "Prada Building (Prada Aoyama)",
+     "local_name": "プラダ ブティック 青山店",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Herzog & de Meuron, Omotesando"
+    },
+    {
+     "rank": 4,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Kiyonori Kikutake, Ryōgoku"
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo Metropolitan Government Building",
+     "local_name": "東京都庁舎",
+     "wikipedia": "en:Tokyo Metropolitan Government Building",
+     "rating": null,
+     "secondary": false,
+     "note": "Kenzo Tange, Shinjuku"
+    },
+    {
+     "rank": 6,
+     "name": "Golden Gai",
+     "local_name": "新宿ゴールデン街",
+     "wikipedia": "en:Shinjuku Golden Gai",
+     "rating": null,
+     "secondary": false,
+     "note": "Showa-era bar alleys, Shinjuku"
+    },
+    {
+     "rank": 7,
+     "name": "National Museum of Western Art",
+     "local_name": "国立西洋美術館",
+     "wikipedia": "en:National Museum of Western Art",
+     "rating": null,
+     "secondary": false,
+     "note": "Le Corbusier, Ueno"
+    },
+    {
+     "rank": 8,
+     "name": "Fuji Television Building",
+     "local_name": "フジテレビ本社ビル",
+     "wikipedia": "ja:FCGビル",
+     "rating": null,
+     "secondary": false,
+     "note": "Kenzo Tange, Odaiba"
+    },
+    {
+     "rank": 9,
+     "name": "Tokyo Tower",
+     "local_name": "東京タワー",
+     "wikipedia": "en:Tokyo Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "Shiba"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo's 10 Most Instagrammable Pieces of Modern Architecture",
+   "url": "https://www.tokyoweekender.com/2020/07/instagrammable-architecture-tokyo/",
+   "list_type": "best_of:architecture",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Tokyo International Forum",
+     "local_name": "東京国際フォーラム",
+     "wikipedia": "en:Tokyo International Forum",
+     "rating": null,
+     "secondary": false,
+     "note": "Rafael Viñoly, Marunouchi"
+    },
+    {
+     "rank": 2,
+     "name": "The Soho",
+     "local_name": "ザ・ソーホー",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Odaiba"
+    },
+    {
+     "rank": 3,
+     "name": "Prada Aoyama",
+     "local_name": "プラダ ブティック 青山店",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Aoyama"
+    },
+    {
+     "rank": 4,
+     "name": "Tokyu Plaza Omotesando Harajuku",
+     "local_name": "東急プラザ表参道原宿",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Harajuku (now 'Omokado')"
+    },
+    {
+     "rank": 5,
+     "name": "SunnyHills Minami Aoyama",
+     "local_name": "サニーヒルズ南青山",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Kengo Kuma, Minami-Aoyama"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "rating": null,
+     "secondary": false,
+     "note": "Oshiage"
+    },
+    {
+     "rank": 7,
+     "name": "The National Art Center, Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Roppongi"
+    },
+    {
+     "rank": 8,
+     "name": "Ginza Place",
+     "local_name": "銀座プレイス",
+     "wikipedia": "ja:銀座プレイス",
+     "rating": null,
+     "secondary": false,
+     "note": "Ginza"
+    },
+    {
+     "rank": 9,
+     "name": "Nakagin Capsule Tower",
+     "local_name": "中銀カプセルタワービル",
+     "wikipedia": "en:Nakagin Capsule Tower",
+     "rating": null,
+     "secondary": false,
+     "note": "Shimbashi; demolished 2022 (article 2020)"
+    },
+    {
+     "rank": 10,
+     "name": "Daikanyama T-Site",
+     "local_name": "代官山T-SITE",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Daikanyama"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "Tokyo Architecture: 5 Famous Japanese Architects' Buildings to Visit",
+   "url": "https://www.tokyoweekender.com/?p=181141",
+   "list_type": "best_of:architecture",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "St. Mary's Cathedral",
+     "local_name": "東京カテドラル聖マリア大聖堂",
+     "wikipedia": "en:St. Mary's Cathedral, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Kenzo Tange, Sekiguchi (Bunkyo)"
+    },
+    {
+     "rank": 2,
+     "name": "The National Art Center, Tokyo",
+     "local_name": "国立新美術館",
+     "wikipedia": "en:The National Art Center, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "Kisho Kurokawa, Roppongi"
+    },
+    {
+     "rank": 3,
+     "name": "21_21 Design Sight",
+     "local_name": "21_21 DESIGN SIGHT",
+     "wikipedia": "en:21 21 Design Sight",
+     "rating": null,
+     "secondary": false,
+     "note": "Tadao Ando, Tokyo Midtown, Roppongi"
+    },
+    {
+     "rank": 4,
+     "name": "M2 Building",
+     "local_name": "M2ビル",
+     "wikipedia": "ja:M2ビル",
+     "rating": null,
+     "secondary": false,
+     "note": "Kengo Kuma, Kinuta (Setagaya)"
+    },
+    {
+     "rank": 5,
+     "name": "120x120 Forest",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": true,
+     "note": "Kengo Kuma small wooden house, Setagaya"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Toilet by Shigeru Ban (transparent toilets, Yoyogi Fukamachi Mini Park / Haru-no-Ogawa Community Park)",
+     "local_name": "THE TOKYO TOILET",
+     "wikipedia": "en:The Tokyo Toilet",
+     "rating": null,
+     "secondary": false,
+     "note": "Shibuya"
+    }
+   ]
+  },
+  {
+   "publisher": "Culture Trip",
+   "title": "The 10 Most Impressive Buildings in Tokyo",
+   "url": "https://theculturetrip.com/asia/japan/articles/the-10-most-impressive-buildings-in-tokyo",
+   "list_type": "best_of:architecture",
+   "fetched": "WebFetch 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Audi Forum Tokyo ('The Iceberg')",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Omotesando/Jingumae"
+    },
+    {
+     "rank": 2,
+     "name": "Shōfuku-ji (Jizō-dō)",
+     "local_name": "正福寺",
+     "wikipedia": "en:Shōfuku-ji (Higashimurayama)",
+     "rating": null,
+     "secondary": false,
+     "note": "Higashimurayama; National Treasure hall"
+    },
+    {
+     "rank": 3,
+     "name": "SunnyHills Minami Aoyama",
+     "local_name": "サニーヒルズ南青山",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Kengo Kuma, Minami-Aoyama"
+    },
+    {
+     "rank": 4,
+     "name": "Tokyo Skytree",
+     "local_name": "東京スカイツリー",
+     "wikipedia": "en:Tokyo Skytree",
+     "rating": null,
+     "secondary": false,
+     "note": "Oshiage"
+    },
+    {
+     "rank": 5,
+     "name": "Tokyo Midtown",
+     "local_name": "東京ミッドタウン",
+     "wikipedia": "en:Tokyo Midtown",
+     "rating": null,
+     "secondary": false,
+     "note": "Roppongi"
+    },
+    {
+     "rank": 6,
+     "name": "Tokyo Station",
+     "local_name": "東京駅",
+     "wikipedia": "en:Tokyo Station",
+     "rating": null,
+     "secondary": false,
+     "note": "Marunouchi building"
+    },
+    {
+     "rank": 7,
+     "name": "Mikimoto Ginza 2",
+     "local_name": "ミキモト銀座2丁目",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Toyo Ito, Ginza"
+    },
+    {
+     "rank": 8,
+     "name": "Tokyu Plaza Omotesando Harajuku",
+     "local_name": "東急プラザ表参道原宿",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Omotesando"
+    },
+    {
+     "rank": 9,
+     "name": "Dear Jingumae",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Shibuya (Jingumae)"
+    },
+    {
+     "rank": 10,
+     "name": "Prada Aoyama",
+     "local_name": "プラダ ブティック 青山店",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Aoyama"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "A Guide to Tokyo Markets",
+   "url": "https://tokyocheapo.com/shopping-2/tokyo-markets/",
+   "list_type": "best_of:markets",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Nakamise Market (Nakamise Shopping Street)",
+     "local_name": "仲見世商店街",
+     "wikipedia": "ja:仲見世通り",
+     "rating": null,
+     "secondary": false,
+     "note": "Sensō-ji approach, Asakusa"
+    },
+    {
+     "rank": 2,
+     "name": "Ameya-Yokocho",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno-Okachimachi"
+    },
+    {
+     "rank": 3,
+     "name": "Takeshita Street",
+     "local_name": "竹下通り",
+     "wikipedia": "ja:竹下通り",
+     "rating": null,
+     "secondary": false,
+     "note": "Harajuku"
+    },
+    {
+     "rank": 4,
+     "name": "Omoide Yokocho (Memory Lane)",
+     "local_name": "思い出横丁",
+     "wikipedia": "en:Memory Lane (West Shinjuku)",
+     "rating": null,
+     "secondary": false,
+     "note": "Shinjuku west exit"
+    },
+    {
+     "rank": 5,
+     "name": "Tsukiji Fish Market (outer market)",
+     "local_name": "築地場外市場",
+     "wikipedia": "en:Tsukiji fish market",
+     "rating": null,
+     "secondary": false,
+     "note": "Tsukiji"
+    },
+    {
+     "rank": 6,
+     "name": "Toyosu Fish Market",
+     "local_name": "豊洲市場",
+     "wikipedia": "en:Toyosu Market",
+     "rating": null,
+     "secondary": false,
+     "note": "Toyosu; tuna auction"
+    },
+    {
+     "rank": 7,
+     "name": "Market of the Sun (Taiyō no Marché)",
+     "local_name": "太陽のマルシェ",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "monthly farmers market, Tsukishima Second Children's Park, Kachidoki"
+    },
+    {
+     "rank": 8,
+     "name": "United Nations University Farmers' Market",
+     "local_name": "ファーマーズマーケット@UNU",
+     "wikipedia": "ja:国際連合大学",
+     "rating": null,
+     "secondary": false,
+     "note": "weekends, Aoyama"
+    }
+   ]
+  },
+  {
+   "publisher": "Culture Trip",
+   "title": "10 Markets in Tokyo You Should Visit",
+   "url": "https://theculturetrip.com/asia/japan/articles/10-markets-in-tokyo-you-should-visit",
+   "list_type": "best_of:markets",
+   "fetched": "WebFetch (curl failed) 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Nakamise Shopping Street",
+     "local_name": "仲見世商店街",
+     "wikipedia": "ja:仲見世通り",
+     "rating": null,
+     "secondary": false,
+     "note": "Asakusa"
+    },
+    {
+     "rank": 2,
+     "name": "Mottainai Flea Market",
+     "local_name": null,
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Akihabara (recurring flea market)"
+    },
+    {
+     "rank": 3,
+     "name": "Takeshita-dori",
+     "local_name": "竹下通り",
+     "wikipedia": "ja:竹下通り",
+     "rating": null,
+     "secondary": false,
+     "note": "Harajuku"
+    },
+    {
+     "rank": 4,
+     "name": "Boro-Ichi Street Market (Setagaya Boroichi)",
+     "local_name": "せたがやボロ市",
+     "wikipedia": "ja:ボロ市",
+     "rating": null,
+     "secondary": false,
+     "note": "Setagaya; held Dec/Jan"
+    },
+    {
+     "rank": 5,
+     "name": "Ameya-Yokochō",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 6,
+     "name": "Toyosu Fish Market",
+     "local_name": "豊洲市場",
+     "wikipedia": "en:Toyosu Market",
+     "rating": null,
+     "secondary": false,
+     "note": "Kōtō"
+    },
+    {
+     "rank": 7,
+     "name": "Tokyu Food Show",
+     "local_name": "東急フードショー",
+     "wikipedia": "ja:東急フードショー",
+     "rating": null,
+     "secondary": false,
+     "note": "Shibuya depachika"
+    },
+    {
+     "rank": 8,
+     "name": "Nogi Shrine Antique Flea Market",
+     "local_name": "乃木神社骨董蚤の市",
+     "wikipedia": "en:Nogi Shrine (Tokyo)",
+     "rating": null,
+     "secondary": false,
+     "note": "Nogizaka"
+    },
+    {
+     "rank": 9,
+     "name": "Omotesando Dori",
+     "local_name": "表参道",
+     "wikipedia": "en:Omotesandō",
+     "rating": null,
+     "secondary": false,
+     "note": "shopping avenue, Harajuku/Aoyama"
+    }
+   ],
+   "note": "Title says 10 but page body has 9 entries."
+  },
+  {
+   "publisher": "GO TOKYO",
+   "title": "Shotengai Tour: Visit Neighborhood Shopping Streets for a Local Experience of Tokyo",
+   "url": "https://www.gotokyo.org/en/story/guide/neighborhood-shopping-streets/index.html",
+   "list_type": "best_of:markets",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Ueno Ameyoko Shotengai",
+     "local_name": "アメ横商店街",
+     "wikipedia": "en:Ameya-Yokochō",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 2,
+     "name": "Togoshi-Ginza Shotengai",
+     "local_name": "戸越銀座商店街",
+     "wikipedia": "ja:戸越銀座",
+     "rating": null,
+     "secondary": false,
+     "note": "Shinagawa; Tokyo's longest shotengai"
+    },
+    {
+     "rank": 3,
+     "name": "Sunamachi-Ginza Shotengai",
+     "local_name": "砂町銀座商店街",
+     "wikipedia": "ja:砂町銀座商店街",
+     "rating": null,
+     "secondary": false,
+     "note": "Kōtō"
+    },
+    {
+     "rank": 4,
+     "name": "Sugamo Jizo-dori Shotengai",
+     "local_name": "巣鴨地蔵通り商店街",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Sugamo"
+    },
+    {
+     "rank": 5,
+     "name": "Azabu-Juban Shotengai",
+     "local_name": "麻布十番商店街",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Azabu-Jūban"
+    },
+    {
+     "rank": 6,
+     "name": "Yanaka-Ginza Shotengai",
+     "local_name": "谷中銀座商店街",
+     "wikipedia": "ja:谷中銀座商店街",
+     "rating": null,
+     "secondary": false,
+     "note": "Yanaka"
+    },
+    {
+     "rank": 7,
+     "name": "Jujo-Ginza Shotengai",
+     "local_name": "十条銀座商店街",
+     "wikipedia": "ja:十条銀座",
+     "rating": null,
+     "secondary": false,
+     "note": "Jūjō, Kita"
+    }
+   ]
+  },
+  {
+   "publisher": "tsunagu Japan",
+   "title": "10 Shopping Streets You Need to Visit in Tokyo (2025 Edition)",
+   "url": "https://www.tsunagujapan.com/10-shopping-streets-in-tokyo-2019/",
+   "list_type": "best_of:markets",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Ameya Yokocho",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 2,
+     "name": "Yanaka Ginza Shotengai",
+     "local_name": "谷中銀座商店街",
+     "wikipedia": "ja:谷中銀座商店街",
+     "rating": null,
+     "secondary": false,
+     "note": "Nippori"
+    },
+    {
+     "rank": 3,
+     "name": "Sunamachi Ginza Shopping Street",
+     "local_name": "砂町銀座商店街",
+     "wikipedia": "ja:砂町銀座商店街",
+     "rating": null,
+     "secondary": false,
+     "note": "Nishi-ojima"
+    },
+    {
+     "rank": 4,
+     "name": "Sugamo Jizo-Dori Shotengai",
+     "local_name": "巣鴨地蔵通り商店街",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Sugamo"
+    },
+    {
+     "rank": 5,
+     "name": "Nakano Sun Mall Shotengai",
+     "local_name": "中野サンモール",
+     "wikipedia": "ja:中野サンモール商店街",
+     "rating": null,
+     "secondary": false,
+     "note": "Nakano"
+    },
+    {
+     "rank": 6,
+     "name": "Togoshi-ginza Shopping Street",
+     "local_name": "戸越銀座商店街",
+     "wikipedia": "ja:戸越銀座",
+     "rating": null,
+     "secondary": false,
+     "note": "Togoshi"
+    },
+    {
+     "rank": 7,
+     "name": "Happy Road Ohyama Shotengai",
+     "local_name": "ハッピーロード大山",
+     "wikipedia": "ja:ハッピーロード大山商店街",
+     "rating": null,
+     "secondary": false,
+     "note": "Ōyama, Itabashi"
+    },
+    {
+     "rank": 8,
+     "name": "Musashi Koyama Shotengai Palm",
+     "local_name": "武蔵小山商店街パルム",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Musashi-Koyama"
+    },
+    {
+     "rank": 9,
+     "name": "Jujo Ginza",
+     "local_name": "十条銀座商店街",
+     "wikipedia": "ja:十条銀座",
+     "rating": null,
+     "secondary": false,
+     "note": "Jūjō"
+    },
+    {
+     "rank": 10,
+     "name": "Asagaya Pearl Center Shopping Street",
+     "local_name": "阿佐谷パールセンター",
+     "wikipedia": "ja:阿佐谷パールセンター",
+     "rating": null,
+     "secondary": false,
+     "note": "Asagaya"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "The Top 5 Shotengai Shopping Streets in Tokyo",
+   "url": "https://www.tokyoweekender.com/japan-life/top-5-shotengai-shopping-streets-tokyo/",
+   "list_type": "best_of:markets",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Yanaka Ginza",
+     "local_name": "谷中銀座商店街",
+     "wikipedia": "ja:谷中銀座商店街",
+     "rating": null,
+     "secondary": false,
+     "note": "Nippori/Yanaka"
+    },
+    {
+     "rank": 1,
+     "name": "Yanaka Cemetery",
+     "local_name": "谷中霊園",
+     "wikipedia": "en:Yanaka Cemetery",
+     "rating": null,
+     "secondary": true,
+     "note": "mentioned as nearby"
+    },
+    {
+     "rank": 2,
+     "name": "Ameya Yokocho",
+     "local_name": "アメ横",
+     "wikipedia": "en:Ameya-Yokochō",
+     "rating": null,
+     "secondary": false,
+     "note": "Ueno"
+    },
+    {
+     "rank": 3,
+     "name": "Sugamo Jizo-dori",
+     "local_name": "巣鴨地蔵通り商店街",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Sugamo"
+    },
+    {
+     "rank": 3,
+     "name": "Kōgan-ji (Togenuki Jizō)",
+     "local_name": "高岩寺",
+     "wikipedia": "ja:高岩寺",
+     "rating": null,
+     "secondary": true,
+     "note": "temple on Jizo-dori"
+    },
+    {
+     "rank": 4,
+     "name": "Asagaya Pearl Center",
+     "local_name": "阿佐谷パールセンター",
+     "wikipedia": "ja:阿佐谷パールセンター",
+     "rating": null,
+     "secondary": false,
+     "note": "Asagaya"
+    },
+    {
+     "rank": 4,
+     "name": "Nakano Sun Mall",
+     "local_name": "中野サンモール",
+     "wikipedia": "ja:中野サンモール商店街",
+     "rating": null,
+     "secondary": false,
+     "note": "Nakano"
+    },
+    {
+     "rank": 4,
+     "name": "Nakano Broadway",
+     "local_name": "中野ブロードウェイ",
+     "wikipedia": "en:Nakano Broadway",
+     "rating": null,
+     "secondary": true,
+     "note": "connected to Sun Mall"
+    },
+    {
+     "rank": 5,
+     "name": "Tateishi Shotengai and Nakamise",
+     "local_name": "立石仲見世",
+     "wikipedia": null,
+     "rating": null,
+     "secondary": false,
+     "note": "Keisei-Tateishi, Katsushika"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Cheapo",
+   "title": "A Day in Edo Tokyo: Top 5 Edo Period Sightseeing Spots in the Capital",
+   "url": "https://tokyocheapo.com/entertainment/sightseeing/edo-period-tokyo-sightseeing-spots/",
+   "list_type": "best_of:historic",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ryōgoku"
+    },
+    {
+     "rank": 2,
+     "name": "Imperial Palace East Gardens",
+     "local_name": "皇居東御苑",
+     "wikipedia": "en:Imperial Palace East Garden",
+     "rating": null,
+     "secondary": false,
+     "note": "site of Edo Castle keep"
+    },
+    {
+     "rank": 3,
+     "name": "Yanaka",
+     "local_name": "谷中",
+     "wikipedia": "en:Yanaka, Tokyo",
+     "rating": null,
+     "secondary": false,
+     "note": "old-town district"
+    },
+    {
+     "rank": 3,
+     "name": "Yanaka Cemetery",
+     "local_name": "谷中霊園",
+     "wikipedia": "en:Yanaka Cemetery",
+     "rating": null,
+     "secondary": true,
+     "note": "grave of Tokugawa Yoshinobu"
+    },
+    {
+     "rank": 4,
+     "name": "Zōjō-ji",
+     "local_name": "増上寺",
+     "wikipedia": "en:Zōjō-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Tokugawa family temple, Shiba"
+    },
+    {
+     "rank": 5,
+     "name": "Hamarikyu Gardens",
+     "local_name": "浜離宮恩賜庭園",
+     "wikipedia": "en:Hama-rikyū Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": "Shiodome"
+    }
+   ]
+  },
+  {
+   "publisher": "GO TOKYO",
+   "title": "Retro Edo Scenery in Modern Tokyo",
+   "url": "https://www.gotokyo.org/en/story/guide/retro-edo-scenery/index.html",
+   "list_type": "best_of:historic",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Nihonbashi (bridge and district)",
+     "local_name": "日本橋",
+     "wikipedia": "ja:日本橋 (東京都中央区)",
+     "rating": null,
+     "secondary": false,
+     "note": "start of the Five Highways"
+    },
+    {
+     "rank": 2,
+     "name": "Rikugien Gardens",
+     "local_name": "六義園",
+     "wikipedia": "en:Rikugi-en Gardens",
+     "rating": null,
+     "secondary": false,
+     "note": "Komagome"
+    },
+    {
+     "rank": 3,
+     "name": "Koto City Fukagawa Edo Museum",
+     "local_name": "深川江戸資料館",
+     "wikipedia": "en:Fukagawa Edo Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Kiyosumi-Shirakawa"
+    },
+    {
+     "rank": 4,
+     "name": "Edo-Tokyo Open-Air Architectural Museum",
+     "local_name": "江戸東京たてもの園",
+     "wikipedia": "en:Edo-Tokyo Open Air Architectural Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Koganei Park"
+    }
+   ]
+  },
+  {
+   "publisher": "Tokyo Weekender",
+   "title": "7 Places Where You Can Explore Old Tokyo",
+   "url": "https://www.tokyoweekender.com/japan-life/7-places-where-you-can-explore-old-tokyo/",
+   "list_type": "best_of:historic",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Edo-Tokyo Museum",
+     "local_name": "江戸東京博物館",
+     "wikipedia": "en:Edo-Tokyo Museum",
+     "rating": null,
+     "secondary": false,
+     "note": "Ryōgoku"
+    },
+    {
+     "rank": 2,
+     "name": "Yanesen (Yanaka, Nezu, Sendagi)",
+     "local_name": "谷根千",
+     "wikipedia": "en:Yanesen",
+     "rating": null,
+     "secondary": false,
+     "note": "old-town area"
+    },
+    {
+     "rank": 2,
+     "name": "Nezu Shrine",
+     "local_name": "根津神社",
+     "wikipedia": "en:Nezu Shrine",
+     "rating": null,
+     "secondary": true,
+     "note": "named within Yanesen"
+    },
+    {
+     "rank": 3,
+     "name": "Imperial Palace and surrounds (Edo Castle remains)",
+     "local_name": "皇居",
+     "wikipedia": "en:Tokyo Imperial Palace",
+     "rating": null,
+     "secondary": false,
+     "note": "moats, gates, stone walls"
+    },
+    {
+     "rank": 3,
+     "name": "Tayasu-mon",
+     "local_name": "田安門",
+     "wikipedia": "ja:田安門",
+     "rating": null,
+     "secondary": true,
+     "note": "oldest surviving Edo Castle gate (1635)"
+    },
+    {
+     "rank": 3,
+     "name": "Kitanomaru Park",
+     "local_name": "北の丸公園",
+     "wikipedia": "en:Kitanomaru Park",
+     "rating": null,
+     "secondary": true,
+     "note": "location of Tayasu-mon"
+    },
+    {
+     "rank": 4,
+     "name": "Ningyocho",
+     "local_name": "人形町",
+     "wikipedia": "en:Ningyocho",
+     "rating": null,
+     "secondary": false,
+     "note": "Nihonbashi; Kogiku-dori"
+    },
+    {
+     "rank": 5,
+     "name": "Mukojima",
+     "local_name": "向島",
+     "wikipedia": "en:Mukojima",
+     "rating": null,
+     "secondary": false,
+     "note": "geisha district, Sumida"
+    },
+    {
+     "rank": 5,
+     "name": "Mukojima-Hyakkaen",
+     "local_name": "向島百花園",
+     "wikipedia": "ja:向島百花園",
+     "rating": null,
+     "secondary": true,
+     "note": "Edo-era flower garden"
+    },
+    {
+     "rank": 6,
+     "name": "Omoide Yokocho",
+     "local_name": "思い出横丁",
+     "wikipedia": "en:Memory Lane (West Shinjuku)",
+     "rating": null,
+     "secondary": false,
+     "note": "example of yokocho alleyways, Shinjuku"
+    }
+   ],
+   "note": "Omitted #7 Kawagoe (Saitama: out of scope)."
+  },
+  {
+   "publisher": "JW Web Magazine",
+   "title": "10 Best Historical Sites in Tokyo",
+   "url": "https://jw-webmagazine.com/tips/best-historical-sites-in-tokyo/",
+   "list_type": "best_of:historic",
+   "fetched": "curl 2026-12-03",
+   "failed": null,
+   "places": [
+    {
+     "rank": 1,
+     "name": "Meiji Shrine",
+     "local_name": "明治神宮",
+     "wikipedia": "en:Meiji Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Harajuku"
+    },
+    {
+     "rank": 2,
+     "name": "Sensō-ji",
+     "local_name": "浅草寺",
+     "wikipedia": "en:Sensō-ji",
+     "rating": null,
+     "secondary": false,
+     "note": "Asakusa"
+    },
+    {
+     "rank": 3,
+     "name": "Tokyo Imperial Palace",
+     "local_name": "皇居",
+     "wikipedia": "en:Tokyo Imperial Palace",
+     "rating": null,
+     "secondary": false,
+     "note": "Chiyoda"
+    },
+    {
+     "rank": 4,
+     "name": "Shinjuku Gyoen",
+     "local_name": "新宿御苑",
+     "wikipedia": "en:Shinjuku Gyo-en",
+     "rating": null,
+     "secondary": false,
+     "note": "Shinjuku"
+    },
+    {
+     "rank": 5,
+     "name": "Yasukuni Shrine",
+     "local_name": "靖国神社",
+     "wikipedia": "en:Yasukuni Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Kudanshita"
+    },
+    {
+     "rank": 6,
+     "name": "Koishikawa Botanical Garden",
+     "local_name": "小石川植物園",
+     "wikipedia": "en:Koishikawa Botanical Garden",
+     "rating": null,
+     "secondary": false,
+     "note": "Bunkyo"
+    },
+    {
+     "rank": 7,
+     "name": "Nihonbashi Bridge",
+     "local_name": "日本橋",
+     "wikipedia": "ja:日本橋 (東京都中央区)",
+     "rating": null,
+     "secondary": false,
+     "note": "Chūō"
+    },
+    {
+     "rank": 8,
+     "name": "Mukojima Hyakkaen Garden",
+     "local_name": "向島百花園",
+     "wikipedia": "ja:向島百花園",
+     "rating": null,
+     "secondary": false,
+     "note": "Sumida"
+    },
+    {
+     "rank": 9,
+     "name": "Nezu Shrine",
+     "local_name": "根津神社",
+     "wikipedia": "en:Nezu Shrine",
+     "rating": null,
+     "secondary": false,
+     "note": "Bunkyo"
+    },
+    {
+     "rank": 10,
+     "name": "Yanesen",
+     "local_name": "谷根千",
+     "wikipedia": "en:Yanesen",
+     "rating": null,
+     "secondary": false,
+     "note": "Yanaka/Nezu/Sendagi"
+    }
+   ]
+  }
+ ]
+}
