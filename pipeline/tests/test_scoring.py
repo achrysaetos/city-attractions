@@ -44,3 +44,26 @@ class Score(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Experience(unittest.TestCase):
+    """What a visitor can do there moves a place (experience/GUIDE.md)."""
+
+    def test_rich_rises_and_look_sinks_against_the_same_evidence(self):
+        from build import experience_adjust
+        base = score(place(views=20_000, sitelinks=10, voyage="see"))
+        self.assertGreater(experience_adjust(base, "rich"), experience_adjust(base, "some"))
+        self.assertEqual(experience_adjust(base, "some"), base)
+        self.assertLess(experience_adjust(base, "look"), base)
+        self.assertEqual(experience_adjust(base, None), base)
+
+    def test_adjusted_score_stays_between_zero_and_one(self):
+        from build import experience_adjust
+        self.assertLessEqual(experience_adjust(0.99, "rich"), 1)
+        self.assertGreaterEqual(experience_adjust(0.01, "look"), 0)
+
+    def test_an_unjudged_food_place_counts_as_rich_and_a_judgment_wins(self):
+        from build import experience_level
+        self.assertEqual(experience_level(None, "food"), "rich")
+        self.assertIsNone(experience_level(None, "museum"))
+        self.assertEqual(experience_level({"level": "look"}, "food"), "look")

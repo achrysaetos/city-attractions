@@ -76,6 +76,8 @@ function details(r: Row): Partial<Place> {
   const ph = obj(r.photo), src = str(ph?.src), license = str(ph?.license), url = str(ph?.url), w = num(ph?.w), h = num(ph?.h);
   if (src && license && url && w && h) out.photo = { src, by: str(ph?.by), license, url, w, h };
   const st = obj(r.station), stName = str(st?.name), walk = num(st?.walk);
+  const todo = Array.isArray(r.do) ? r.do.map(str).filter((d): d is string => !!d).map(cleanText) : [];
+  if (todo.length) out.do = todo;
   if (stName && walk !== null) out.station = { name: stName, local: str(st?.local), lines: Array.isArray(st?.lines) ? st.lines.filter((l): l is string => typeof l === "string") : [], walk };
   return out;
 }
