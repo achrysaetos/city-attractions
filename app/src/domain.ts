@@ -88,6 +88,8 @@ export type Place = LngLat & {
   readonly best?: string;
   readonly visit?: string;
   readonly tip?: string;
+  /** Concrete things a visitor can do or take part in here, most compelling first (pipeline/experience/GUIDE.md). */
+  readonly do?: readonly string[];
 };
 
 /** [south, west, north, east] */

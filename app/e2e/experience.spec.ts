@@ -296,6 +296,16 @@ test("a deep link opens the place; Back closes it and drops the id; Forward reop
   await expect(dialog, "Forward reopens the place").toBeVisible();
 });
 
+test("a place card lists the things you can do there", async ({ page }) => {
+  const yuyuan = (shanghaiData.places as (Place & { do?: string[] })[]).find((p) => p.name === "Yuyuan Garden")!;
+  expect(yuyuan.do?.length, "Yuyuan Garden has things to do in the data").toBeGreaterThan(0);
+  await page.goto(`/#/shanghai/${yuyuan.id}`);
+  const dialog = placeDialog(page, yuyuan.name);
+  await expect(dialog).toBeVisible({ timeout: 30_000 });
+  const todo = dialog.getByRole("region", { name: "Things to do" });
+  await expect(todo.getByRole("listitem")).toHaveText(yuyuan.do!);
+});
+
 test("the legacy #shanghai link loads Shanghai", async ({ page }) => {
   await openApp(page, "#shanghai");
   const ids = (await rendered(page)).map((p) => p.id);
