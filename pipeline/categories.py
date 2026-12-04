@@ -143,7 +143,7 @@ GONE = re.compile(r"demolished|destroyed")
 # Who runs a place or what is on in it, rather than the place: Kabuki-za is also "business" and "kabushiki gaisha",
 # teamLab Planets also "art exhibition". Such a label condemns an item only when it has no other class.
 OCCUPANT = re.compile(r"company|business|enterprise|kabushiki gaisha|kōkai gaisha|organi[sz]ation|exhibition$|"
-                      r"voluntary sector|publishing house|brand$")
+                      r"voluntary sector|publishing house|brand$|chain$")
 
 
 def policy(labels, curated=False):

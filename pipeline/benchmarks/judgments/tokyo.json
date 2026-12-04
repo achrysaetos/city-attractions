@@ -1192,6 +1192,11 @@
 "reason": "Small daimyo collection museum",
 "by": "judge"
 },
+"Q11407114": {
+"verdict": "meh",
+"reason": "Imperial Palace gate seen only from outside",
+"by": "judge"
+},
 "Q11407276": {
 "verdict": "no",
 "reason": "Place name, nothing to see",
@@ -1765,6 +1770,11 @@
 "Q11511526": {
 "verdict": "no",
 "reason": "Cinema",
+"by": "judge"
+},
+"Q11512130": {
+"verdict": "yes",
+"reason": "Okamoto Tarō's giant mural in Shibuya Mark City",
 "by": "judge"
 },
 "Q11512300": {
@@ -3086,6 +3096,11 @@
 "reason": "Diet building with free public tours",
 "by": "fact-check"
 },
+"Q1347299": {
+"verdict": "meh",
+"reason": "Salaryman izakaya district by the station",
+"by": "judge"
+},
 "Q1358767": {
 "verdict": "yes",
 "reason": "Meiji Western-style mansion open to public",
@@ -4357,6 +4372,11 @@
 "reason": "Toyosu, home of the Toyosu fish market and teamLab Planets",
 "by": "judge"
 },
+"Q3541298": {
+"verdict": "no",
+"reason": "Residential area; its enwiki views are bot traffic (1.5M vs 4k on jawiki)",
+"by": "judge"
+},
 "Q3541303": {
 "verdict": "yes",
 "reason": "Biggest park in the 23 wards, iris fields, waterside",
@@ -4977,6 +4997,11 @@
 "reason": "Temple, Heusken grave",
 "by": "judge"
 },
+"Q55533542": {
+"verdict": "yes",
+"reason": "Frank Lloyd Wright's Myōnichikan school building, open to visitors",
+"by": "judge"
+},
 "Q5557026": {
 "verdict": "yes",
 "reason": "Urban nature preserve",
@@ -5428,6 +5453,11 @@
 "reason": "Art Deco mansion museum with garden",
 "by": "fact-check"
 },
+"Q746052": {
+"verdict": "yes",
+"reason": "Ginza, Tokyo's grand shopping district",
+"by": "judge"
+},
 "Q746216": {
 "verdict": "yes",
 "reason": "Ueno Park, museums and cherry blossoms",
@@ -5748,6 +5778,11 @@
 "Q96091676": {
 "verdict": "no",
 "reason": "EX Tower, office tower",
+"by": "judge"
+},
+"Q96091681": {
+"verdict": "meh",
+"reason": "TV studio headquarters in Roppongi Hills",
 "by": "judge"
 },
 "Q96707302": {
