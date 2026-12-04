@@ -15,7 +15,8 @@ export function Chips() {
   const order = useMemo(() => {
     if (!data) return CATEGORY_KEYS;
     const total = Object.fromEntries(CATEGORY_KEYS.map((k) => [k, data.places.filter((p) => p.cat === k).length]));
-    return [...CATEGORY_KEYS].sort((a, b) => total[b]! - total[a]!);
+    // A kind the city has none of (food, where no food list is written yet) gets no chip.
+    return CATEGORY_KEYS.filter((k) => total[k]! > 0).sort((a, b) => total[b]! - total[a]!);
   }, [data]);
   const loading = !data;
   const lastPressed = [...order].reverse().find((k) => isPressed(f, k)) ?? null;

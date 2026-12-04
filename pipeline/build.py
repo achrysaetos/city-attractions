@@ -861,7 +861,8 @@ def build(slug, city):
         entry.update(details.describe(p, ctx, name))
         if p.food:
             entry.update(food.card(p.food))
-            for k in ("local", "best", "visit", "tip", "hours", "since"):
+            entry["local"] = p.food.get("local") or entry.get("local")
+            for k in ("best", "visit", "tip", "hours", "since"):
                 if p.food.get(k) and not entry.get(k):
                     entry[k] = p.food[k]
     ctx.save_sources()
