@@ -332,6 +332,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q109347288": {
+"verdict": "yes",
+"reason": "Qibao Temple, rebuilt Buddhist temple in Qibao; five-star rated venue",
+"by": "judge"
+},
 "Q10934825": {
 "verdict": "yes",
 "reason": "Daning park, popular tulip displays",
@@ -414,6 +419,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q11073329": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
+},
 "Q11073613": {
 "verdict": "yes",
 "reason": "leafy/historic street worth wandering",
@@ -449,6 +459,11 @@
 "Q11081640": {
 "verdict": "yes",
 "reason": "leafy/historic street worth wandering",
+"by": "judge"
+},
+"Q11084700": {
+"verdict": "yes",
+"reason": "Square Pagoda Park in Songjiang, Song-dynasty pagoda; 4-star official park",
 "by": "judge"
 },
 "Q1108603": {
@@ -627,9 +642,29 @@
 "reason": "office tower",
 "by": "agent"
 },
+"Q127598344": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
+},
 "Q129567044": {
 "verdict": "meh",
 "reason": "real but marginal local site",
+"by": "judge"
+},
+"Q129644027": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
+},
+"Q129652330": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
+},
+"Q130218266": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
 "by": "judge"
 },
 "Q130631739": {
@@ -667,6 +702,11 @@
 "verdict": "yes",
 "reason": "Shikumen Open House Museum in Xintiandi",
 "by": "agent"
+},
+"Q134613489": {
+"verdict": "no",
+"reason": "duplicate of The Town God Temple in Zhujiajiao",
+"by": "judge"
 },
 "Q1365598": {
 "verdict": "meh",
@@ -837,6 +877,11 @@
 "reason": "World Expo Museum",
 "by": "agent"
 },
+"Q16868452": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
+},
 "Q16868453": {
 "verdict": "yes",
 "by": "fact-check"
@@ -860,6 +905,11 @@
 "verdict": "yes",
 "reason": "People's Park marriage market, famous weekend scene",
 "by": "agent"
+},
+"Q16928594": {
+"verdict": "meh",
+"reason": "parish church in Xinzhuang; rated religious venue",
+"by": "judge"
 },
 "Q16928615": {
 "verdict": "no",
@@ -1233,6 +1283,11 @@
 "reason": "major Yangpu park, about 60 ha",
 "by": "judge"
 },
+"Q27826653": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
+},
 "Q2785728": {
 "verdict": "yes",
 "by": "fact-check"
@@ -1468,6 +1523,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q41940": {
+"verdict": "no",
+"reason": "duplicate of Guangqi Park and Memorial Hall",
+"by": "judge"
+},
 "Q42013240": {
 "verdict": "meh",
 "reason": "minor green space",
@@ -1611,6 +1671,11 @@
 "verdict": "yes",
 "reason": "4th CPC Congress memorial museum",
 "by": "agent"
+},
+"Q55753050": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
 },
 "Q56051945": {
 "verdict": "yes",
@@ -2034,6 +2099,11 @@
 "verdict": "yes",
 "by": "fact-check"
 },
+"Q97174005": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
+},
 "Q97278261": {
 "verdict": "no",
 "reason": "Permanently closed (end of 2023)",
@@ -2100,6 +2170,11 @@
 "n11118532595": {
 "verdict": "meh",
 "reason": "real but marginal local site",
+"by": "judge"
+},
+"n11135889801": {
+"verdict": "meh",
+"reason": "Paotaiwan riverside wetland park at Wusong",
 "by": "judge"
 },
 "n11171949696": {
@@ -3172,6 +3247,11 @@
 "reason": "large neighbourhood park (20+ ha); pleasant for locals, no publisher lists it",
 "by": "judge"
 },
+"w299012534": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
+"by": "judge"
+},
 "w301743511": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
@@ -3195,6 +3275,11 @@
 "w372180467": {
 "verdict": "yes",
 "reason": "worthwhile sight or museum",
+"by": "judge"
+},
+"w394889609": {
+"verdict": "yes",
+"reason": "Bihai Jinsha (Sunny Beach) artificial beach in Jinshan; publishers list it",
 "by": "judge"
 },
 "w412904907": {
@@ -3225,6 +3310,11 @@
 "w413843900": {
 "verdict": "meh",
 "reason": "real but marginal or niche",
+"by": "judge"
+},
+"w413843901": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
 "by": "judge"
 },
 "w413843902": {
@@ -3340,6 +3430,11 @@
 "w531432744": {
 "verdict": "no",
 "reason": "not a visitor destination (theme-park ride, institution, tiny/minor exhibit or generic)",
+"by": "judge"
+},
+"w560752371": {
+"verdict": "meh",
+"reason": "neighbourhood park or venue on an official register; pleasant, few publishers list it",
 "by": "judge"
 },
 "w571975492": {

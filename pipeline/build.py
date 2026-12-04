@@ -1,7 +1,7 @@
 import json, math, re, sys, unicodedata
 from pathlib import Path
 
-import categories, details
+import categories, details, official
 import cities
 from area import city_area
 from osm import area_ha, enclosures, fetch_osm, inside, locate_streets
@@ -50,6 +50,8 @@ class Place:
         self.parts = []
         self.within = set()
         self.green_ha = 0.0
+        self.from_register = False
+        self.official = None  # the city register entry that lists it: {"name", "kind", "tier", "source", ...}
 
     def coord(self):
         for src in ("osm", "wikidata", "voyage"):
@@ -62,7 +64,7 @@ class Place:
         return {norm(n) for n in names + parts if len(norm(n)) >= 2}
 
 
-def gather(city):
+def gather(city, slug=None):
     lang = city["local_lang"]
     osm = fetch_osm(city)
     voyage = fetch_listings(city["wikivoyage_prefix"])
@@ -159,6 +161,7 @@ def gather(city):
         p.coords = {k: c for k, c in p.coords.items() if in_city(c)}
     places = merge_duplicates([p for p in list(by_qid.values()) + loose if p.coord()])
     attach_by_name([p for p in loose if p.voyage and not p.coord()], places)
+    places += registered(official.load(slug) if slug else [], places, city, in_city)
     grounds = enclosures(city["bbox"])
     for p in places:
         if only_osm(p):
@@ -172,6 +175,51 @@ def gather(city):
         p.district = bool(full_names(p) & districts) and not categories.ADMINISTRATIVE.search(" ".join(labels_of(p)).lower())
     places += district_areas(city, places, in_city)
     return places, entities
+
+
+CJK_PAIR = re.compile(r"(?=([\u4e00-\u9fff]{2}))")
+
+
+def registered(register, places, city, in_city):
+    """Mark places a city register lists (a 5-star park, a 4A scenic area, a rated temple, a listed theatre), and
+    add the listed ones no wiki knows from the map: Xiangyang Park and Xiahai Temple have no Wikidata item. A map
+    feature near a place that shares two Chinese characters with the register name is that place (七寶教寺 and
+    七宝教寺 differ only in script)."""
+    if not register:
+        return []
+    by_key = official.index(register)
+    for p in places:
+        p.official = official.match(p.names.values(), by_key)
+    taken = {e["name"] for p in places if p.official for e in [p.official]}
+    rest = [e for e in register if e["name"] not in taken]
+    located = official.locate(rest, city["bbox"])
+    out = []
+    for e in rest:
+        el = next((located[k] for k in [e["name"], *sorted(official.keys(e["name"]))] if k in located), None)
+        if not el or not in_city((el["lat"], el["lon"])):
+            continue
+        point = (el["lat"], el["lon"])
+        pairs = set(CJK_PAIR.findall(official.PREFIX.sub("", e["name"])))
+        english = norm(el["tags"].get("name:en"))
+        same = next((q for q in places + out if el["osm_id"] in q.osm_ids or (km(point, q.coord()) < 0.3 and (
+            english in full_names(q) or pairs & {x for n in q.names.values() if n
+                                                 for x in CJK_PAIR.findall(n.translate(official.SIMPLIFIED))}))), None)
+        if same:
+            same.official = same.official if same.official and same.official["tier"] <= e["tier"] else e
+            continue
+        p = Place()
+        p.osm_ids.append(el["osm_id"])
+        p.osm_tags = dict(el["tags"])
+        p.coords["osm"] = point
+        for k in ("name", "name:en"):
+            if el["tags"].get(k):
+                p.names[k] = el["tags"][k]
+        p.official, p.from_register = e, True
+        out.append(p)
+    return out
+
+
+OFFICIAL_VIEWS = {1: 30000, 2: 8000, 3: 0}  # page views a register tier stands in for; tier 3 only admits
 
 
 PARK_MIN_HA = 20
@@ -410,6 +458,8 @@ def category(p):
         or categories.from_classes(labels) or categories.from_osm(p.osm_tags)
     if not cat and p.voyage:
         cat = categories.from_classes([p.voyage["name"], p.voyage["content"][:80]]) or "sight"
+    if not cat and p.official:
+        cat = official.CATEGORY.get(p.official["kind"], "sight")
     if not cat and p.osm_tags.get("tourism") == "attraction":
         cat = categories.from_classes([p.names.get("name:en", ""), p.names.get("name", "")]) or "sight"
     return cat
@@ -437,7 +487,7 @@ def worth_visiting(p, cat):
     curated = bool(p.voyage and p.voyage["kind"] == "see")
     rule = categories.policy(labels, curated)
     listed = bool(p.voyage) or p.district
-    vouched = listed or bool(p.entity and p.entity["heritage"]) or p.osm_tags.get("tourism") in OSM_TOURISM - {"attraction"}
+    vouched = listed or bool(p.official) or bool(p.entity and p.entity["heritage"]) or p.osm_tags.get("tourism") in OSM_TOURISM - {"attraction"}
     if rule == "never" or (rule == "listed" and not listed) or (rule == "commercial" and not vouched) \
             or (rule == "curated" and not (vouched or p.mentioned)) \
             or (rule == "area" and not (p.voyage or (p.district and p.views >= AREA_MIN_VIEWS / 2.5)
@@ -457,6 +507,13 @@ def worth_visiting(p, cat):
         return False
     if p.voyage and p.voyage["kind"] == "see":
         return True
+    if p.official and (p.official["tier"] <= 2 or p.mentioned
+                       or (p.official["kind"] == "park" and p.osm_tags.get("name:en"))):
+        return True  # a 4A scenic area or four-star park stands on the rating alone. A three-star park also needs a
+        # guide mention or an English name (Xiangyang Park); a rated temple, listed theatre or heritage site needs the
+        # guide to mention it (Qibao Temple), or every village church, stage and buried site comes in
+    if p.from_register:
+        return False  # brought in only because a register lists it, and the register alone is not enough
     if not cat:
         return False
     if cat == "nature" and p.green_ha >= PARK_MIN_HA:
@@ -487,7 +544,8 @@ def streetlike(p):
 
 
 def score(p):
-    pop = min(1, math.log10(1 + max(p.views, VIEWS_PER_HA * p.green_ha)) / 5.5)
+    floor = max(VIEWS_PER_HA * p.green_ha, OFFICIAL_VIEWS[p.official["tier"]] if p.official else 0)
+    pop = min(1, math.log10(1 + max(p.views, floor)) / 5.5)
     notab = min(1, math.log10(1 + (p.entity["sitelinks"] if p.entity else 0)) / 2)
     editorial = {"see": 1, "do": 0.6}.get(p.voyage["kind"], 0) if p.voyage else 0.85 if p.mentioned and not minor_street(p) else 0
     heritage = 1 if p.entity and p.entity["heritage"] else 0
@@ -633,7 +691,7 @@ def skipped(slug):
 
 def build(slug, city):
     lang = city["local_lang"]
-    places, _ = gather(city)
+    places, _ = gather(city, slug)
     pairs = []
     for p in places:
         if p.entity:
