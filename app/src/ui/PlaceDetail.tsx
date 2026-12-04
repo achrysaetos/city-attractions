@@ -144,6 +144,13 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
           </p>
         )}
 
+        {place.eat && (
+          <section class="eat" aria-labelledby={`${titleId}-eat`}>
+            <h3 id={`${titleId}-eat`}>What to eat</h3>
+            <p>{place.eat}</p>
+          </section>
+        )}
+
         {facts.length > 0 && (
           <dl class="facts">
             {facts.map((f) => (

@@ -1,0 +1,1148 @@
+{
+  "osm:way/606978548": {
+    "name": "Tsukiji Outer Market",
+    "local": "築地場外市場",
+    "kind": "market",
+    "qid": null,
+    "osm": "way/606978548",
+    "lat": 35.665388,
+    "lon": 139.770473,
+    "level": "destination",
+    "eat": "Hand-grilled tamagoyaki on a stick, tuna and fatty-tuna rice bowls, shellfish and sushi breakfasts from about 460 shops beside the site of the old wholesale market.",
+    "dishes": [
+      "sushi",
+      "tamagoyaki",
+      "kaisendon",
+      "maguro",
+      "tuna",
+      "seafood bowl",
+      "shellfish"
+    ],
+    "best": "9:00–13:00, when the market is liveliest",
+    "visit": "2–3 hours",
+    "tip": "Closed Sundays, holidays and some Wednesdays. Most stalls are cash only and close by early afternoon.",
+    "hours": "5:00–14:00 (varies by shop)",
+    "sources": [
+      "https://www.japan-guide.com/e/e3021.html",
+      "https://www.gotokyo.org/en/story/guide/tsukijioutermarket/index.html"
+    ]
+  },
+  "Q11633916": {
+    "name": "Toyosu Market",
+    "local": "豊洲市場",
+    "kind": "market",
+    "qid": "Q11633916",
+    "osm": "node/6002138569",
+    "lat": 35.64351,
+    "lon": 139.784079,
+    "level": "destination",
+    "eat": "Sushi and seafood breakfasts in the restaurant area where many Tsukiji inner-market restaurants moved, the tuna auction, and pickles, tea and knives at Uogashi Yokocho.",
+    "dishes": [
+      "sushi",
+      "tuna",
+      "maguro",
+      "seafood",
+      "kaisendon",
+      "tuna auction"
+    ],
+    "best": "Arrive by 5:30 to see the tuna auction (about 5:30–6:30)",
+    "visit": "2–3 hours",
+    "tip": "The close-up auction deck needs a lottery booking made the month before; the glazed viewing corridor needs none.",
+    "hours": "5:00–17:00; closed Sun, holidays and some Wed",
+    "sources": [
+      "https://www.japan-guide.com/e/e3013_market.html",
+      "https://www.toyosu-market.or.jp/en/"
+    ]
+  },
+  "Q125586281": {
+    "name": "Toyosu Senkyaku Banrai",
+    "local": "豊洲 千客万来",
+    "kind": "food hall",
+    "qid": "Q125586281",
+    "osm": "way/1159017723",
+    "lat": 35.645463,
+    "lon": 139.783662,
+    "level": "stop",
+    "eat": "Edomae sushi, eel and seasonal seafood, plus snacks eaten at counters or on the go, in an Edo-style shopping street built next to Toyosu Market.",
+    "dishes": [
+      "sushi",
+      "unagi",
+      "eel",
+      "seafood",
+      "street food"
+    ],
+    "visit": "1 hour",
+    "tip": "The 8th-floor foot bath garden is free and looks over Toyosu.",
+    "since": "2024",
+    "sources": [
+      "https://www.japan-guide.com/e/e3013_market.html",
+      "http://www.toyosu-senkyakubanrai.jp/languages/en/"
+    ]
+  },
+  "Q11501868": {
+    "name": "Omoide Yokocho",
+    "local": "思い出横丁",
+    "kind": "alley",
+    "qid": "Q11501868",
+    "osm": "way/103063340",
+    "lat": 35.693016,
+    "lon": 139.699697,
+    "level": "destination",
+    "eat": "Yakitori and grilled offal over charcoal, eel skewers at Kabuto and motsu nikomi stew at Yasubee, in about 60 tiny counters that grew from a post-war market.",
+    "dishes": [
+      "yakitori",
+      "motsu",
+      "motsuyaki",
+      "motsu nikomi",
+      "unagi",
+      "eel",
+      "izakaya"
+    ],
+    "best": "Evenings, when the lanterns are lit",
+    "visit": "1–2 hours",
+    "tip": "Many counters seat five or six, so walk the lanes first. No smoking in the lanes; photo shoots need permission.",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+      "https://timeout.com/tokyo/restaurants/where-to-eat-at-omoide-yokocho-in-shinjuku",
+      "https://www.gotokyo.org/en/story/guide/drink-and-dine-like-a-local-a-guide-to-exploring-yokocho-alleyways/index.html"
+    ]
+  },
+  "Q5363705": {
+    "name": "Golden Gai",
+    "local": "新宿ゴールデン街",
+    "kind": "alley",
+    "qid": "Q5363705",
+    "osm": "relation/16562139",
+    "lat": 35.69399,
+    "lon": 139.7047,
+    "level": "destination",
+    "eat": "A drinking quarter more than a dining one: about 280 tiny bars across seven lanes, from cocktail and wine bars to dives, with late-night niboshi ramen at Nagi.",
+    "dishes": [
+      "bar",
+      "cocktails",
+      "sake",
+      "ramen",
+      "niboshi ramen"
+    ],
+    "best": "After 8pm, when most bars open",
+    "visit": "1–2 hours",
+    "tip": "Some bars charge a cover or are members only. Ask before taking photos; don't drink in the street.",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+      "https://www.gotokyo.org/en/story/guide/drink-and-dine-like-a-local-a-guide-to-exploring-yokocho-alleyways/index.html"
+    ]
+  },
+  "osm:way/1115659357": {
+    "name": "Nonbei Yokocho",
+    "local": "のんべい横丁",
+    "kind": "alley",
+    "qid": null,
+    "osm": "way/1115659357",
+    "lat": 35.65999,
+    "lon": 139.701548,
+    "level": "stop",
+    "eat": "Yakitori and drinks in about 40 small bars and eateries dating from the early 1950s, squeezed beside the tracks next to Shibuya Station.",
+    "dishes": [
+      "yakitori",
+      "izakaya",
+      "bar",
+      "sake"
+    ],
+    "best": "Evenings from 6pm",
+    "visit": "1 hour",
+    "tip": "Seats are few, so come in a small group and don't stop just for photos. No street drinking near the station at night.",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+      "https://www.gotokyo.org/en/story/guide/drink-and-dine-like-a-local-a-guide-to-exploring-yokocho-alleyways/index.html"
+    ]
+  },
+  "osm:node/4605179492": {
+    "name": "Ebisu Yokocho",
+    "local": "恵比寿横丁",
+    "kind": "alley",
+    "qid": null,
+    "osm": "node/4605179492",
+    "lat": 35.648153,
+    "lon": 139.710745,
+    "level": "destination",
+    "eat": "Yakitori, oden, seafood, sushi and beef sushi at about 20 cramped stalls under one roof, where people squeeze in at tables by the entrances.",
+    "dishes": [
+      "yakitori",
+      "oden",
+      "sushi",
+      "seafood",
+      "izakaya"
+    ],
+    "best": "Late evening; most places stay open into the early morning",
+    "visit": "1–2 hours",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+      "https://www.gotokyo.org/en/story/guide/drink-and-dine-like-a-local-a-guide-to-exploring-yokocho-alleyways/index.html"
+    ]
+  },
+  "Q11284300": {
+    "name": "Harmonica Yokocho",
+    "local": "ハーモニカ横丁",
+    "kind": "alley",
+    "qid": "Q11284300",
+    "osm": "way/145129803",
+    "lat": 35.703754,
+    "lon": 139.579323,
+    "level": "destination",
+    "eat": "Gyoza at Minmin, Belgian beer at Ahiru Beer Hall, standing bars, and yokan, taiyaki and cutlet shops in a post-war market maze by Kichijoji Station.",
+    "dishes": [
+      "gyoza",
+      "izakaya",
+      "standing bar",
+      "tachinomi",
+      "taiyaki",
+      "yokan",
+      "yakitori"
+    ],
+    "best": "Daytime for the snack shops, evenings for the lantern-lit bars",
+    "visit": "1–2 hours",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+      "https://www.gotokyo.org/en/story/guide/drink-and-dine-like-a-local-a-guide-to-exploring-yokocho-alleyways/index.html",
+      "https://www.timeout.com/tokyo/things-to-do/local-bar-hopping-in-kichijojis-harmonica-yokocho"
+    ]
+  },
+  "food:sankaku-chitai": {
+    "name": "Sankaku Chitai",
+    "local": "三角地帯",
+    "kind": "alley",
+    "qid": null,
+    "osm": null,
+    "lat": 35.643966,
+    "lon": 139.670413,
+    "level": "stop",
+    "eat": "Small pubs, yakitori and curry in a maze of narrow lanes a few minutes from Sangenjaya Station, plus quirky bars such as Yakushu for herbal spirits.",
+    "dishes": [
+      "yakitori",
+      "izakaya",
+      "bar",
+      "curry"
+    ],
+    "best": "Evenings from 6pm",
+    "visit": "1–2 hours",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide"
+    ]
+  },
+  "food:koenji-gado-shita": {
+    "name": "Koenji Gado-shita and Daiichi Ichiba",
+    "local": "高円寺ガード下・第一市場",
+    "kind": "alley",
+    "qid": null,
+    "osm": null,
+    "lat": 35.7055,
+    "lon": 139.6487,
+    "level": "stop",
+    "eat": "Yakitori and cheap bars under the railway, and Asian food including Vietnamese banh mi in the short alleys of Daiichi Ichiba.",
+    "dishes": [
+      "yakitori",
+      "izakaya",
+      "bar",
+      "banh mi",
+      "tempura"
+    ],
+    "visit": "1–2 hours",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+      "https://www.timeout.com/tokyo/restaurants/koenji-gado-shita"
+    ]
+  },
+  "Q864815": {
+    "name": "Ameyoko",
+    "local": "アメ横（アメヤ横丁）",
+    "kind": "market",
+    "qid": "Q864815",
+    "osm": "node/4496960001",
+    "lat": 35.710024,
+    "lon": 139.774541,
+    "level": "destination",
+    "eat": "Cheap seafood rice bowls, takoyaki, kebabs and handmade gyoza by day, izakaya under the tracks at night, and Asian food in the Ameyoko Center basement.",
+    "dishes": [
+      "kaisendon",
+      "seafood bowl",
+      "takoyaki",
+      "gyoza",
+      "izakaya",
+      "street food"
+    ],
+    "visit": "1–2 hours",
+    "tip": "Over 400 shops along about 500 m; haggling is sometimes accepted.",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+      "https://www.gotokyo.org/en/story/guide/neighborhood-shopping-streets/index.html",
+      "https://www.gotokyo.org/en/story/guide/drink-and-dine-like-a-local-a-guide-to-exploring-yokocho-alleyways/index.html"
+    ]
+  },
+  "osm:way/30705368": {
+    "name": "Hoppy Street",
+    "local": "ホッピー通り",
+    "kind": "street",
+    "qid": null,
+    "osm": "way/30705368",
+    "lat": 35.713762,
+    "lon": 139.794221,
+    "level": "stop",
+    "eat": "Hearty stews at open-fronted bars such as Suzuyoshi, and ham cutlets and simmered yellowtail at Izakaya Koji, a short walk from Sensoji.",
+    "dishes": [
+      "nikomi",
+      "stew",
+      "izakaya",
+      "hoppy",
+      "ham katsu"
+    ],
+    "best": "Afternoon into evening",
+    "visit": "1 hour",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide"
+    ]
+  },
+  "food:yurakucho-gado-shita": {
+    "name": "Yurakucho–Shinbashi Gado-shita",
+    "local": "有楽町・新橋ガード下",
+    "kind": "alley",
+    "qid": null,
+    "osm": null,
+    "lat": 35.6738,
+    "lon": 139.7622,
+    "level": "destination",
+    "eat": "Yakitori, standing bars, Korean barbecue and monjayaki in the arches under the trains between Yurakucho and Shinbashi, with more choice at Hibiya Okuroji.",
+    "dishes": [
+      "yakitori",
+      "izakaya",
+      "standing bar",
+      "tachinomi",
+      "monjayaki"
+    ],
+    "best": "Weekday evenings, with the after-work office crowd",
+    "visit": "1–2 hours",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tokyo-alleyway-guide",
+      "https://www.gotokyo.org/en/story/guide/drink-and-dine-like-a-local-a-guide-to-exploring-yokocho-alleyways/index.html"
+    ]
+  },
+  "Q48746215": {
+    "name": "Shinbashi Ekimae Building No. 1",
+    "local": "新橋駅前ビル1号館",
+    "kind": "food hall",
+    "qid": "Q48746215",
+    "osm": "way/151481750",
+    "lat": 35.666237,
+    "lon": 139.759555,
+    "level": "stop",
+    "eat": "Showa-era basement and second-floor eateries: thin Inaniwa udon, napolitan at a retro kissaten, tiny ramen counters and 30 craft beers on tap.",
+    "dishes": [
+      "udon",
+      "ramen",
+      "napolitan",
+      "kissaten",
+      "craft beer",
+      "izakaya"
+    ],
+    "visit": "1 hour",
+    "tip": "Most venues serve the weekday office crowd and are limited at weekends; the udon queue forms before 11am.",
+    "since": "1966",
+    "sources": [
+      "https://timeout.com/tokyo/restaurants/cheap-restaurants-and-bars-in-shinbashi-ekimae-building-1-near-ginza"
+    ]
+  },
+  "Q11637868": {
+    "name": "Tatsumi Shindo",
+    "local": "辰巳新道",
+    "kind": "alley",
+    "qid": "Q11637868",
+    "osm": null,
+    "lat": 35.673056,
+    "lon": 139.795917,
+    "level": "stop",
+    "eat": "Motsu nikomi and yakitori at a meal-ticket standing bar at the entrance, then a 50 m lane of tiny Showa-era bars near Tomioka Hachiman shrine.",
+    "dishes": [
+      "motsu nikomi",
+      "yakitori",
+      "standing bar",
+      "tachinomi",
+      "bar"
+    ],
+    "visit": "1–2 hours",
+    "sources": [
+      "https://www.timeout.com/tokyo/nightlife/tatsumi-shindo"
+    ]
+  },
+  "osm:way/166908441": {
+    "name": "Akabane Ichibangai",
+    "local": "赤羽一番街",
+    "kind": "street",
+    "qid": null,
+    "osm": "way/166908441",
+    "lat": 35.781458,
+    "lon": 139.720071,
+    "level": "destination",
+    "eat": "Day drinking with locals at about 100 bars and izakaya in covered arcades by Akabane Station, many open from the afternoon.",
+    "dishes": [
+      "izakaya",
+      "standing bar",
+      "tachinomi",
+      "sake",
+      "oden",
+      "yakitori"
+    ],
+    "best": "Mid-afternoon, when regulars settle in",
+    "visit": "2 hours",
+    "sources": [
+      "https://www.gotokyo.org/en/spot/90/index.html"
+    ]
+  },
+  "osm:way/245984763": {
+    "name": "Maruken Suisan",
+    "local": "丸健水産",
+    "kind": "eatery",
+    "qid": null,
+    "osm": "way/245984763",
+    "lat": 35.78003,
+    "lon": 139.720808,
+    "level": "stop",
+    "eat": "Standing oden from a fish-cake maker: over 15 kinds of handmade fried fish cakes, and dashi-wari, cup sake topped up with oden broth.",
+    "dishes": [
+      "oden",
+      "fish cake",
+      "dashi-wari",
+      "sake",
+      "standing bar"
+    ],
+    "visit": "30 min",
+    "tip": "Closed Mondays and Wednesdays. There is often a queue.",
+    "hours": "10:30–20:30",
+    "since": "1957",
+    "sources": [
+      "https://san-tatsu.jp/articles/365897/",
+      "https://www.timeout.com/tokyo/restaurants/maruken-suisan"
+    ]
+  },
+  "osm:node/10826682705": {
+    "name": "Tsukishima Monja Street",
+    "local": "月島もんじゃストリート",
+    "kind": "street",
+    "qid": null,
+    "osm": "node/10826682705",
+    "lat": 35.664285,
+    "lon": 139.782458,
+    "level": "destination",
+    "eat": "Monjayaki cooked on the table griddle, a runny batter with cabbage and toppings like octopus, shrimp or cheese, at over 80 shops; many also serve okonomiyaki.",
+    "dishes": [
+      "monjayaki",
+      "monja",
+      "okonomiyaki",
+      "teppanyaki"
+    ],
+    "visit": "1.5 hours",
+    "sources": [
+      "https://www.gotokyo.org/en/spot/85/index.html",
+      "https://www.timeout.com/tokyo/restaurants/tsukishima-monja-street"
+    ]
+  },
+  "Q11496629": {
+    "name": "Togoshi Ginza",
+    "local": "戸越銀座商店街",
+    "kind": "street",
+    "qid": "Q11496629",
+    "osm": "way/642611374",
+    "lat": 35.61514,
+    "lon": 139.717448,
+    "level": "destination",
+    "eat": "A croquette crawl: about 20 shops fry their own, from potato at Oniku no Asano to oden croquettes at Goto Kamaboko, plus yakitori and dango along 1.3 km.",
+    "dishes": [
+      "korokke",
+      "croquette",
+      "yakitori",
+      "dango",
+      "street food"
+    ],
+    "visit": "1.5–2 hours",
+    "tip": "Pick up a street map for the croquette shops; Togoshi Ginza Onsen is nearby for a soak.",
+    "sources": [
+      "https://www.gotokyo.org/en/story/guide/neighborhood-shopping-streets/index.html",
+      "https://www.timeout.com/tokyo/shopping/togoshi-ginza"
+    ]
+  },
+  "Q11587492": {
+    "name": "Sunamachi Ginza",
+    "local": "砂町銀座商店街",
+    "kind": "street",
+    "qid": "Q11587492",
+    "osm": null,
+    "lat": 35.679694,
+    "lon": 139.831306,
+    "level": "destination",
+    "eat": "Oden, tempura, takikomi-gohan mixed rice and nikuman from family-run delis on a busy local shopping street that draws 15,000 people even on weekdays.",
+    "dishes": [
+      "oden",
+      "tempura",
+      "takikomi gohan",
+      "nikuman",
+      "sozai",
+      "street food"
+    ],
+    "best": "The 10th of each month, for the bargain prepared-food market",
+    "visit": "1–1.5 hours",
+    "sources": [
+      "https://www.gotokyo.org/en/story/guide/neighborhood-shopping-streets/index.html",
+      "https://www.gotokyo.org/en/spot/552/index.html"
+    ]
+  },
+  "Q106701725": {
+    "name": "Yanaka Ginza",
+    "local": "谷中銀座商店街",
+    "kind": "street",
+    "qid": "Q106701725",
+    "osm": "way/737745076",
+    "lat": 35.727669,
+    "lon": 139.765317,
+    "level": "destination",
+    "eat": "Menchi katsu from Niku no Suzuki, grilled onigiri, takoyaki, sweet-potato skewers, chestnut soft serve and mizu anmitsu, below the Yuyake Dandan steps.",
+    "dishes": [
+      "menchi katsu",
+      "korokke",
+      "onigiri",
+      "takoyaki",
+      "wagashi",
+      "anmitsu",
+      "street food"
+    ],
+    "best": "Late afternoon; the street is known for its sunset view",
+    "visit": "1–1.5 hours",
+    "sources": [
+      "https://timeout.com/tokyo/restaurants/best-street-food-and-snacks-at-yanaka-ginza",
+      "https://www.gotokyo.org/en/story/guide/neighborhood-shopping-streets/index.html"
+    ]
+  },
+  "osm:way/177942841": {
+    "name": "Jujo Ginza",
+    "local": "十条銀座商店街",
+    "kind": "street",
+    "qid": null,
+    "osm": "way/177942841",
+    "lat": 35.762483,
+    "lon": 139.721302,
+    "level": "stop",
+    "eat": "Cheap deli food: fried chicken balls at Toridai, tsukune and hand-sized chicken cutlets at Aisaika, and over 50 kinds of rice ball at Kamataya.",
+    "dishes": [
+      "karaage",
+      "tsukune",
+      "yakitori",
+      "onigiri",
+      "sozai",
+      "street food"
+    ],
+    "visit": "1 hour",
+    "tip": "Go early: popular stalls sell out.",
+    "sources": [
+      "https://www.timeout.com/tokyo/shopping/jujo-ginza-shotengai",
+      "https://www.gotokyo.org/en/story/guide/neighborhood-shopping-streets/index.html"
+    ]
+  },
+  "osm:node/6127218288": {
+    "name": "Sugamo Jizo-dori",
+    "local": "巣鴨地蔵通り商店街",
+    "kind": "street",
+    "qid": null,
+    "osm": "node/6127218288",
+    "lat": 35.738798,
+    "lon": 139.730617,
+    "level": "stop",
+    "eat": "Shio daifuku, mochi with salted red-bean paste, plus hand-made soba and home-style set meals with house pickles on the street nicknamed Harajuku for grannies.",
+    "dishes": [
+      "shio daifuku",
+      "daifuku",
+      "mochi",
+      "soba",
+      "wagashi"
+    ],
+    "best": "The 4th, 14th or 24th, when market-day stalls line the street",
+    "visit": "1 hour",
+    "tip": "Many shops open around 9:00.",
+    "sources": [
+      "https://www.timeout.com/tokyo/shopping/sugamo-jizo-dori",
+      "https://www.gotokyo.org/en/story/guide/neighborhood-shopping-streets/index.html"
+    ]
+  },
+  "osm:way/60617043": {
+    "name": "Shibamata Taishakuten Sando",
+    "local": "柴又帝釈天参道",
+    "kind": "street",
+    "qid": null,
+    "osm": "way/60617043",
+    "lat": 35.757956,
+    "lon": 139.877072,
+    "level": "destination",
+    "eat": "Kusa dango (mugwort rice dumplings), rice crackers and Funabashiya kuzumochi, eaten along the 200 m approach from Keisei Shibamata Station to the temple.",
+    "dishes": [
+      "kusa dango",
+      "dango",
+      "senbei",
+      "kuzumochi",
+      "wagashi"
+    ],
+    "visit": "1.5–2 hours",
+    "sources": [
+      "https://www.gotokyo.org/en/spot/33/index.html",
+      "https://ja.wikipedia.org/wiki/船橋屋"
+    ]
+  },
+  "Q3275957": {
+    "name": "Kagurazaka",
+    "local": "神楽坂",
+    "kind": "street",
+    "qid": "Q3275957",
+    "osm": "way/27740520",
+    "lat": 35.701023,
+    "lon": 139.741176,
+    "level": "destination",
+    "eat": "Kaiseki, handmade soba, yakitori, wagashi and French galettes, from over 250 restaurants tucked into stone-paved alleys off the main slope.",
+    "dishes": [
+      "kaiseki",
+      "soba",
+      "yakitori",
+      "galette",
+      "french",
+      "wagashi"
+    ],
+    "visit": "2 hours",
+    "tip": "The main road is closed to cars during the day at weekends.",
+    "sources": [
+      "https://timeout.com/tokyo/things-to-do/kagurazaka-area-guide"
+    ]
+  },
+  "Q60987911": {
+    "name": "Ningyocho Amazake Yokocho",
+    "local": "人形町 甘酒横丁",
+    "kind": "street",
+    "qid": "Q60987911",
+    "osm": "way/94094850",
+    "lat": 35.686131,
+    "lon": 139.78514,
+    "level": "destination",
+    "eat": "Taiyaki baked one at a time at Yanagiya, ningyo-yaki cakes, tofu and rice crackers on a 400 m street of old shops, a short walk from Tamahide's oyakodon.",
+    "dishes": [
+      "taiyaki",
+      "ningyo-yaki",
+      "tofu",
+      "senbei",
+      "amazake",
+      "wagashi"
+    ],
+    "visit": "1.5 hours",
+    "tip": "Come hungry; expect a short queue at the taiyaki shop.",
+    "sources": [
+      "https://www.gotokyo.org/en/spot/167/index.html",
+      "https://www.fun-japan.jp/en/articles/4490",
+      "https://www.timeout.com/tokyo/shopping/yanagiya"
+    ]
+  },
+  "Q140194005": {
+    "name": "Isetan Shinjuku Food Hall",
+    "local": "伊勢丹新宿店 デパ地下",
+    "kind": "food hall",
+    "qid": "Q140194005",
+    "osm": "relation/16543147",
+    "lat": 35.69164,
+    "lon": 139.704602,
+    "level": "destination",
+    "eat": "One of Tokyo's more upscale depachika: tasting counters for ham, sausages and oden, guest-chef stalls at the Kitchen Stage, bento, sweets and gift food.",
+    "dishes": [
+      "depachika",
+      "bento",
+      "wagashi",
+      "sweets",
+      "oden",
+      "sozai"
+    ],
+    "visit": "1 hour",
+    "sources": [
+      "https://www.timeout.com/tokyo/shopping/best-depachika-food-halls-in-tokyo"
+    ]
+  },
+  "Q138798559": {
+    "name": "Takashimaya Nihonbashi Food Hall",
+    "local": "日本橋髙島屋 デパ地下",
+    "kind": "food hall",
+    "qid": "Q138798559",
+    "osm": "way/187643809",
+    "lat": 35.680759,
+    "lon": 139.773524,
+    "level": "stop",
+    "eat": "An old-school depachika in a historic store: seasonal fruit, about 20 kinds of tomato, fresh seafood and Shunpanro's eat-in fugu counter.",
+    "dishes": [
+      "depachika",
+      "fugu",
+      "fruit",
+      "seafood",
+      "bento",
+      "sweets"
+    ],
+    "visit": "45 min",
+    "sources": [
+      "https://www.timeout.com/tokyo/shopping/best-depachika-food-halls-in-tokyo"
+    ]
+  },
+  "osm:node/4646514991": {
+    "name": "Daimaru Tokyo Food Hall",
+    "local": "大丸東京店 ほっぺタウン",
+    "kind": "food hall",
+    "qid": null,
+    "osm": "node/4646514991",
+    "lat": 35.68126,
+    "lon": 139.768824,
+    "level": "stop",
+    "eat": "Bento Street sells around 1,000 kinds of bento, many made in on-site kitchens, for a meal on the shinkansen; also NYC Sand cookies sold only here.",
+    "dishes": [
+      "bento",
+      "ekiben",
+      "depachika",
+      "sweets"
+    ],
+    "visit": "30–45 min",
+    "sources": [
+      "https://www.timeout.com/tokyo/shopping/best-depachika-food-halls-in-tokyo"
+    ]
+  },
+  "Q28914700": {
+    "name": "Tokyo Ramen Street",
+    "local": "東京ラーメンストリート",
+    "kind": "food hall",
+    "qid": "Q28914700",
+    "osm": "node/4646514992",
+    "lat": 35.680375,
+    "lon": 139.767877,
+    "level": "stop",
+    "eat": "Eight ramen shops in one basement corridor at Tokyo Station, including tsukemen at Rokurinsha, shio ramen at Hirugao and Nogata miso at Hanamichian.",
+    "dishes": [
+      "ramen",
+      "tsukemen",
+      "shio ramen",
+      "miso ramen",
+      "vegan ramen"
+    ],
+    "visit": "45 min",
+    "tip": "Lunchtime queues get very long; go outside meal peaks.",
+    "sources": [
+      "https://timeout.com/tokyo/restaurants/tokyo-ramen-street"
+    ]
+  },
+  "Q11590540": {
+    "name": "Kanda Matsuya",
+    "local": "神田まつや",
+    "kind": "eatery",
+    "qid": "Q11590540",
+    "osm": "node/1635279739",
+    "lat": 35.696116,
+    "lon": 139.768777,
+    "level": "stop",
+    "eat": "Handmade soba with a strong dashi, goma soba with sesame dip, and duck or herring soba at shared tables in a 1924 wooden house.",
+    "dishes": [
+      "soba",
+      "zaru soba",
+      "goma soba",
+      "tempura soba"
+    ],
+    "visit": "45 min",
+    "tip": "Closed Sundays. Always busy at lunch.",
+    "hours": "Mon–Fri 11:00–20:00; Sat shorter",
+    "since": "1884",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/kanda-matsuya",
+      "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-500/"
+    ]
+  },
+  "Q22019484": {
+    "name": "Botan",
+    "local": "ぼたん",
+    "kind": "eatery",
+    "qid": "Q22019484",
+    "osm": "node/4030817620",
+    "lat": 35.696476,
+    "lon": 139.768936,
+    "level": "stop",
+    "eat": "One dish only: chicken sukiyaki cooked over binchotan charcoal in an iron pot at low tables, finished with rice, porridge or oyakodon.",
+    "dishes": [
+      "tori sukiyaki",
+      "chicken sukiyaki",
+      "sukiyaki",
+      "nabe",
+      "oyakodon"
+    ],
+    "visit": "1.5 hours",
+    "since": "1897",
+    "sources": [
+      "https://visit-chiyoda.tokyo/app/en/spot/detail/363",
+      "https://www.timeout.com/tokyo/restaurants/botan"
+    ]
+  },
+  "Q11259411": {
+    "name": "Isegen",
+    "local": "いせ源",
+    "kind": "eatery",
+    "qid": "Q11259411",
+    "osm": "way/150624609",
+    "lat": 35.696576,
+    "lon": 139.769166,
+    "level": "stop",
+    "eat": "Anko nabe, monkfish hot pot using the whole fish including liver and skin, in a 1932 wooden building; in summer the menu turns to river fish.",
+    "dishes": [
+      "anko nabe",
+      "ankou",
+      "monkfish",
+      "nabe",
+      "hot pot"
+    ],
+    "best": "September to April, monkfish season",
+    "visit": "1.5 hours",
+    "since": "1830",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/isegen",
+      "https://ja.wikipedia.org/wiki/いせ源",
+      "https://www.norenkai.net/en/portfolio-item/isegen/"
+    ]
+  },
+  "Q11264550": {
+    "name": "Kanda Yabu Soba",
+    "local": "かんだやぶそば",
+    "kind": "eatery",
+    "qid": "Q11264550",
+    "osm": null,
+    "lat": 35.697028,
+    "lon": 139.768694,
+    "level": "stop",
+    "eat": "Chilled seiro soba made with ten parts buckwheat to one of wheat, tendane with fried shrimp on the side, tempura soba and seasonal oyster soba.",
+    "dishes": [
+      "soba",
+      "seiro soba",
+      "tempura soba",
+      "kaki soba"
+    ],
+    "visit": "45 min",
+    "tip": "Closed Wednesdays.",
+    "hours": "11:30–20:00 (last order)",
+    "since": "1880",
+    "sources": [
+      "https://www.yabusoba.net/",
+      "https://www.norenkai.net/en/portfolio-item/kanda-yabu-soba/"
+    ]
+  },
+  "Q11598636": {
+    "name": "Takemura",
+    "local": "竹むら",
+    "kind": "eatery",
+    "qid": "Q11598636",
+    "osm": "node/3233781672",
+    "lat": 35.696675,
+    "lon": 139.76907,
+    "level": "stop",
+    "eat": "Fried manju and awa-zenzai, millet mochi under smooth red-bean paste, in a 1930 wooden sweet shop listed as a Tokyo historic building.",
+    "dishes": [
+      "age manju",
+      "zenzai",
+      "awa zenzai",
+      "oshiruko",
+      "wagashi"
+    ],
+    "visit": "30 min",
+    "since": "1930",
+    "sources": [
+      "https://ja.wikipedia.org/wiki/竹むら",
+      "https://plaza.rakuten.co.jp/molmolko/diary/202505230000/"
+    ]
+  },
+  "Q11668351": {
+    "name": "Komagata Dozeu",
+    "local": "駒形どぜう",
+    "kind": "eatery",
+    "qid": "Q11668351",
+    "osm": "node/4420598390",
+    "lat": 35.707517,
+    "lon": 139.795012,
+    "level": "stop",
+    "eat": "Dojo nabe, small loach simmered in a shallow iron pot and heaped with green onion and shichimi, eaten on tatami in an Edo-style wooden hall.",
+    "dishes": [
+      "dojo",
+      "dojo nabe",
+      "loach",
+      "nabe",
+      "edo cuisine"
+    ],
+    "visit": "1 hour",
+    "since": "1801",
+    "sources": [
+      "https://www.norenkai.net/en/?p=4299",
+      "https://www.timeout.com/tokyo/restaurants/komagata-dozeu"
+    ]
+  },
+  "Q11557218": {
+    "name": "Asakusa Imahan",
+    "local": "浅草今半 国際通り本店",
+    "kind": "eatery",
+    "qid": "Q11557218",
+    "osm": null,
+    "lat": 35.713972,
+    "lon": 139.792111,
+    "level": "stop",
+    "eat": "Wagyu sukiyaki and shabu-shabu in a sukiyaki house dating from 1895; the lunchtime Hyakunen gyudon beef bowl is the cheaper way in.",
+    "dishes": [
+      "sukiyaki",
+      "shabu-shabu",
+      "wagyu",
+      "gyudon"
+    ],
+    "visit": "1.5 hours",
+    "tip": "Lunch takes no reservations; book dinner by phone.",
+    "hours": "11:30–21:30, open daily",
+    "since": "1895",
+    "sources": [
+      "https://www.asakusaimahan.co.jp//en/kokusai/",
+      "https://ja.wikipedia.org/wiki/浅草今半"
+    ]
+  },
+  "Q22017198": {
+    "name": "Daikokuya Tempura",
+    "local": "大黒家天麩羅",
+    "kind": "eatery",
+    "qid": "Q22017198",
+    "osm": "way/229400762",
+    "lat": 35.712737,
+    "lon": 139.795592,
+    "level": "stop",
+    "eat": "Tendon with dark, sesame-oil-fried prawns soaked in a salty-sweet sauce, a softer, old Asakusa style of tempura rather than a crisp one.",
+    "dishes": [
+      "tempura",
+      "tendon",
+      "ebi tendon"
+    ],
+    "visit": "1 hour",
+    "tip": "Long queues at lunch and on holidays.",
+    "since": "1887",
+    "sources": [
+      "https://livejapan.com/en/in-asakusa/article-a0002059/",
+      "https://ja.wikipedia.org/wiki/大黒家天麩羅"
+    ]
+  },
+  "Q11590836": {
+    "name": "Kamiya Bar",
+    "local": "神谷バー",
+    "kind": "eatery",
+    "qid": "Q11590836",
+    "osm": "node/1138633140",
+    "lat": 35.710921,
+    "lon": 139.797506,
+    "level": "stop",
+    "eat": "Denki Bran, the house blend of brandy, gin and wine made since 1882, at a bar founded in 1880 in a 1921 building by Asakusa Station.",
+    "dishes": [
+      "denki bran",
+      "bar",
+      "beer"
+    ],
+    "visit": "45 min",
+    "tip": "Closed Tuesdays and two Mondays a month; nearly full by 6pm on weekdays.",
+    "hours": "11:00–20:00",
+    "since": "1880",
+    "sources": [
+      "https://www.premium-j.jp/en/premiumsalon/20260417_71009/",
+      "https://ja.wikipedia.org/wiki/神谷バー",
+      "https://www.timeout.com/tokyo/bars-and-pubs/kamiya-bar"
+    ]
+  },
+  "Q11572349": {
+    "name": "Tamahide",
+    "local": "玉ひで",
+    "kind": "eatery",
+    "qid": "Q11572349",
+    "osm": "node/4566249092",
+    "lat": 35.68497,
+    "lon": 139.782898,
+    "level": "stop",
+    "eat": "Oyakodon, chicken and egg over rice, at the shop credited with inventing it, made with Tokyo shamo chicken; also shamo hot pot.",
+    "dishes": [
+      "oyakodon",
+      "shamo",
+      "chicken",
+      "nabe",
+      "donburi"
+    ],
+    "visit": "1 hour",
+    "tip": "Reopened in a rebuilt building in November 2025; expect a lunch queue.",
+    "hours": "11:30–13:30, 17:00–21:30",
+    "since": "1760",
+    "sources": [
+      "https://soranews24.com/2025/10/21/japans-original-oyakodon-restaurant-reopens-after-three-years-in-a-newly-renovated-building/",
+      "https://ja.wikipedia.org/wiki/玉ひで"
+    ]
+  },
+  "osm:node/4225428993": {
+    "name": "Tonki",
+    "local": "とんかつ とんき 目黒本店",
+    "kind": "eatery",
+    "qid": null,
+    "osm": "node/4225428993",
+    "lat": 35.633606,
+    "lon": 139.714268,
+    "level": "stop",
+    "eat": "Rosu or hire tonkatsu sets with pork miso soup, fried in full view of a long counter that wraps around the open kitchen.",
+    "dishes": [
+      "tonkatsu",
+      "katsu",
+      "tonjiru"
+    ],
+    "visit": "1 hour",
+    "tip": "Closed Tuesdays and the 3rd Monday. Staff note your place in the queue and call you when it's your turn.",
+    "hours": "16:00–21:00",
+    "since": "1939",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tonki"
+    ]
+  },
+  "osm:node/4120877390": {
+    "name": "Tomoegata",
+    "local": "ちゃんこ巴潟",
+    "kind": "eatery",
+    "qid": null,
+    "osm": "node/4120877390",
+    "lat": 35.694758,
+    "lon": 139.792576,
+    "level": "stop",
+    "eat": "Chanko nabe, the sumo wrestlers' hot pot, with a lightly salted chicken broth and fresh minced sardine balls, near the Ryogoku sumo hall.",
+    "dishes": [
+      "chanko nabe",
+      "chanko",
+      "nabe",
+      "hot pot"
+    ],
+    "visit": "1.5 hours",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/tomoegata"
+    ]
+  },
+  "Q127432856": {
+    "name": "Higashi-Ikebukuro Taishoken",
+    "local": "東池袋大勝軒",
+    "kind": "eatery",
+    "qid": "Q127432856",
+    "osm": "node/8829081414",
+    "lat": 35.732518,
+    "lon": 139.716045,
+    "level": "stop",
+    "eat": "Morisoba, the original tsukemen: thick house-made noodles dipped in a rich sweet-savoury soy broth, from the line of tsukemen pioneer Kazuo Yamagishi.",
+    "dishes": [
+      "tsukemen",
+      "morisoba",
+      "ramen",
+      "chuka soba"
+    ],
+    "visit": "45 min",
+    "since": "1961",
+    "sources": [
+      "https://ja.wikipedia.org/wiki/東池袋大勝軒",
+      "https://ascii.jp/elem/000/004/022/4022594/",
+      "https://timeout.com/tokyo/restaurants/taishoken-honten-higashi-ikebukuro"
+    ]
+  },
+  "Q24902132": {
+    "name": "Nodaiwa",
+    "local": "野田岩 麻布飯倉本店",
+    "kind": "eatery",
+    "qid": "Q24902132",
+    "osm": "node/1514994140",
+    "lat": 35.657305,
+    "lon": 139.743045,
+    "level": "stop",
+    "eat": "Eel from an Edo-period unagi house run by its fifth-generation owner, steamed then grilled plain (shirayaki) or glazed with sauce (kabayaki).",
+    "dishes": [
+      "unagi",
+      "eel",
+      "kabayaki",
+      "shirayaki",
+      "unaju"
+    ],
+    "visit": "1 hour",
+    "tip": "Closed Sundays.",
+    "hours": "Mon–Sat 11:00–13:30 (Sat 14:00), 17:00–20:00",
+    "sources": [
+      "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/nodaiwa-azabu-Iikura-honten-1194124",
+      "https://ja.wikipedia.org/wiki/野田岩"
+    ]
+  },
+  "Q97180492": {
+    "name": "Ginza Kyubey",
+    "local": "銀座久兵衛",
+    "kind": "eatery",
+    "qid": "Q97180492",
+    "osm": "node/1519676364",
+    "lat": 35.668497,
+    "lon": 139.761274,
+    "level": "stop",
+    "eat": "Edomae sushi at the counter of the Ginza house where the sea-urchin gunkan-maki was invented in the 1940s.",
+    "dishes": [
+      "sushi",
+      "edomae sushi",
+      "uni",
+      "gunkan maki",
+      "omakase"
+    ],
+    "visit": "1.5 hours",
+    "tip": "Book ahead through the official website.",
+    "since": "1935",
+    "sources": [
+      "https://www.kyubey.jp/en/history/",
+      "https://ja.wikipedia.org/wiki/銀座久兵衛"
+    ]
+  },
+  "Q22126959": {
+    "name": "Naniwaya Sohonten",
+    "local": "浪花家総本店",
+    "kind": "eatery",
+    "qid": "Q22126959",
+    "osm": null,
+    "lat": 35.656167,
+    "lon": 139.735175,
+    "level": "stop",
+    "eat": "Taiyaki from the shop credited with first baking the fish shape, filled with red bean paste cooked for eight hours; upstairs seats serve shaved ice too.",
+    "dishes": [
+      "taiyaki",
+      "anko",
+      "kakigori",
+      "wagashi"
+    ],
+    "visit": "30 min",
+    "tip": "Closed Tuesdays and Wednesdays.",
+    "hours": "10:00–19:00",
+    "since": "1909",
+    "sources": [
+      "https://www.timeout.com/tokyo/restaurants/naniwaya",
+      "https://ja.wikipedia.org/wiki/浪花家総本店"
+    ]
+  },
+  "osm:node/10270699263": {
+    "name": "Funabashiya Kameido",
+    "local": "船橋屋 亀戸天神前本店",
+    "kind": "eatery",
+    "qid": null,
+    "osm": "node/10270699263",
+    "lat": 35.701906,
+    "lon": 139.820675,
+    "level": "stop",
+    "eat": "Kuzumochi, soft arrowroot-starch cakes dusted with roasted soybean flour, and anmitsu at the main shop by Kameido Tenjin shrine.",
+    "dishes": [
+      "kuzumochi",
+      "anmitsu",
+      "wagashi",
+      "kinako"
+    ],
+    "visit": "30 min",
+    "since": "1805",
+    "sources": [
+      "https://www.norenkai.net/en/portfolio-item/funabashiya/",
+      "https://ja.wikipedia.org/wiki/船橋屋"
+    ]
+  }
+}

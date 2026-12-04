@@ -69,6 +69,17 @@ for (const slug of ["tokyo", "shanghai", "kyoto"]) {
   check(tower >= 0 && shibuya >= 0 && tower !== shibuya, `Tokyo 3 days: Tokyo Tower on day ${tower + 1}, Shibuya Crossing on day ${shibuya + 1}`);
 }
 
+// Every day eats: in the cities with a food list, each day of a trip has a food stop, at a time it's open.
+for (const slug of ["tokyo", "shanghai"]) {
+  const { places } = parseCityData(slug, JSON.parse(readFileSync(new URL(`../public/data/${slug}.json`, import.meta.url), "utf8")));
+  if (!places.some((p) => p.cat === "food")) continue;
+  for (const n of [1, 3, 5]) {
+    const plans = planTripDays({ places, days: n, must: [], skip: new Set(), start: { day, at: 540, from: null }, home: null, scheduleOf, visit: visitMinutes, rivers: RIVERS[slug] });
+    const fed = plans.filter((d) => d.stops.some((s) => s.place.cat === "food" && !s.issue));
+    check(fed.length === plans.length, `${slug} ${n} days: ${plans.length - fed.length} of ${plans.length} days without a food stop (${plans.filter((d) => !fed.includes(d)).map((d) => d.stops.map((s) => s.place.name).join(" / ")).join("; ")})`);
+  }
+}
+
 console.log(`trip: ${lines.join("; ")}`);
 console.log(`trip: ${failures} failures`);
 process.exitCode = failures ? 1 : 0;

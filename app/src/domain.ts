@@ -18,7 +18,8 @@ export const CATEGORIES = {
   view: { label: "Views", short: "Views", color: HUE.sights, nouns: ["viewpoint", "viewpoints"], glyph: "observation-tower", words: ["view", "views", "viewpoint", "observatory", "observation deck", "skyline"] },
   historic: { label: "History", short: "History", color: HUE.heritage, nouns: ["historic site", "historic sites"], glyph: "castle", words: ["history", "historic", "historical", "castle", "castles", "ruins", "memorial"] },
   architecture: { label: "Architecture", short: "Architecture", color: HUE.heritage, nouns: ["notable building", "notable buildings"], glyph: "building-alt1", words: ["architecture", "building", "buildings", "skyscraper"] },
-  neighborhood: { label: "Streets & markets", short: "Streets", color: HUE.street, nouns: ["street or market", "streets & markets"], glyph: "shop", words: ["market", "markets", "street", "streets", "shopping", "neighborhood", "neighbourhood"] },
+  food: { label: "Food & markets", short: "Food", color: HUE.faith, nouns: ["place to eat", "places to eat"], glyph: "restaurant", words: ["food", "eat", "eating", "restaurant", "restaurants", "dining", "market", "markets", "food market", "street food", "snacks"] },
+  neighborhood: { label: "Streets & areas", short: "Streets", color: HUE.street, nouns: ["street or area", "streets & areas"], glyph: "shop", words: ["street", "streets", "shopping", "neighborhood", "neighbourhood", "area", "district"] },
   entertainment: { label: "Fun", short: "Fun", color: HUE.street, nouns: ["fun place", "fun places"], glyph: "amusement-park", words: ["fun", "entertainment", "theme park", "zoo", "aquarium", "amusement"] },
   sight: { label: "Sights", short: "Sights", color: HUE.sights, nouns: ["sight", "sights"], glyph: "attraction", words: ["sight", "sights", "attraction", "attractions", "landmark", "landmarks"] },
 } as const satisfies Record<string, { label: string; short: string; color: string; nouns: readonly [one: string, many: string]; glyph: Glyph; words: readonly string[] }>;
@@ -88,6 +89,8 @@ export type Place = LngLat & {
   readonly best?: string;
   readonly visit?: string;
   readonly tip?: string;
+  /** What to eat here, for a food place: the dishes and why this place for them. */
+  readonly eat?: string;
 };
 
 /** [south, west, north, east] */

@@ -64,6 +64,14 @@ def placement_error_km(bench, place):
     return max(0.0, km((bench["lat"], bench["lon"]), (place["lat"], place["lon"])) - bench["radius_m"] / 1000)
 
 
+# Benchmarks predate the food category: a market or food street they file under streets is food now.
+FOOD_OK = {"neighborhood", "entertainment", "sight"}
+
+
+def cat_ok(b, p):
+    return p["cat"] in b["cats_ok"] or (p["cat"] == "food" and bool(FOOD_OK & set(b["cats_ok"])))
+
+
 def duplicates(places, top):
     """Pairs among the top places that look like one site listed twice."""
     head = places[:top]
@@ -127,7 +135,7 @@ def evaluate(slug, places=None):
 
     matched = [(b, p) for g in ("must_see", "notable", "gem", "area") for b, p in detail[g] if p]
     typed = [(b, p) for b, p in matched if b["cats_ok"]]
-    m["category_ok"] = share(sum(1 for b, p in typed if p["cat"] in b["cats_ok"]), len(typed))
+    m["category_ok"] = share(sum(1 for b, p in typed if cat_ok(b, p)), len(typed))
     misplaced = [(b, p, placement_error_km(b, p)) for b, p in matched
                  if b["confirmed"] and placement_error_km(b, p) > SLACK_KM]
     m["misplaced"] = len(misplaced)
@@ -176,7 +184,7 @@ def report(slug, m, x):
         print(f"  {g} missing ({len(miss)}): {', '.join(miss)}")
     for b, p, err in sorted(x["misplaced"], key=lambda t: -t[2]):
         print(f"  misplaced {err:5.2f} km  {p['name']} (rank {p['rank']}, bench {b.get('coord_src')})")
-    wrong = [(b, p) for g in x["detail"].values() for b, p in g if p and b["cats_ok"] and p["cat"] not in b["cats_ok"]]
+    wrong = [(b, p) for g in x["detail"].values() for b, p in g if p and b["cats_ok"] and not cat_ok(b, p)]
     for b, p in wrong:
         print(f"  category {p['cat']:13} want {'/'.join(b['cats_ok'])}: {p['name']}")
     for b, p in x["closed"]:

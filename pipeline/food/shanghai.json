@@ -1,0 +1,1083 @@
+{
+ "Q11177876": {
+  "name": "Huanghe Road Food Street",
+  "local": "黄河路美食街",
+  "kind": "street",
+  "qid": "Q11177876",
+  "osm": "way/460316443",
+  "lat": 31.236917,
+  "lon": 121.46596,
+  "level": "destination",
+  "eat": "Soup dumplings at Jiajia Tangbao, Benbang dishes at Tai Sheng Yuan from the TV drama Blossoms Shanghai, and Park Hotel palmiers at the Nanjing Road end of a street once lined with 100 restaurants.",
+  "dishes": [
+   "xiaolongbao",
+   "soup dumplings",
+   "tangbao",
+   "crab roe",
+   "palmiers",
+   "hudie su",
+   "benbang",
+   "pork chop",
+   "rice cake",
+   "paofan"
+  ],
+  "best": "Lunch or dinner; neon and crowds at night",
+  "visit": "2 hours",
+  "tip": "Revived since the 2023 drama Blossoms Shanghai; expect queues at Jiajia and Tai Sheng Yuan at peak times.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240110/1ba02195e1ef4de49fabee498555c64d.html",
+   "https://www.chinadaily.com.cn/a/202408/09/WS66b5e26ea3104e74fddb9483.html",
+   "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html",
+   "https://m.thepaper.cn/newsDetail_forward_8033948"
+  ]
+ },
+ "food:nanjing-road-heritage-food-lane": {
+  "name": "Nanjing Road Heritage Food Lane",
+  "local": "春启新巷（山西南路老字号美食街）",
+  "kind": "street",
+  "qid": null,
+  "osm": "way/460316441",
+  "lat": 31.238447,
+  "lon": 121.478057,
+  "level": "destination",
+  "eat": "Old Yunnan Road brands regrouped off Nanjing Road: Da Hu Chun shengjian, Xiao Shaoxing chicken porridge, Xian De Lai pork rib rice cake, Hong Chang Xing lamb hotpot, Deda Western coffee and desserts.",
+  "dishes": [
+   "shengjian",
+   "shengjianbao",
+   "pan-fried buns",
+   "paigu niangao",
+   "pork rib rice cake",
+   "chicken porridge",
+   "baiqie ji",
+   "lamb hotpot",
+   "yanshui ya",
+   "salted duck",
+   "zongzi",
+   "borscht",
+   "deda"
+  ],
+  "best": "Evening; Xiao Shaoxing open to 10 pm, Xian De Lai to 1 am",
+  "visit": "1.5 hours",
+  "tip": "Temporary home since Feb 2026 while Yunnan South Road is rebuilt; shops spread over three side streets.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-TrendyStores/20260212/53d47cbafcff4acfadc3d1ce86552283.html",
+   "https://m.thepaper.cn/newsDetail_forward_32574980",
+   "https://news.ifeng.com/c/8pm7jFarYWW"
+  ]
+ },
+ "Q6964451": {
+  "name": "Nanxiang Steamed Bun Restaurant",
+  "local": "南翔馒头店",
+  "kind": "eatery",
+  "qid": "Q6964451",
+  "osm": "node/2485006011",
+  "lat": 31.228534,
+  "lon": 121.487102,
+  "level": "destination",
+  "eat": "Pork and crab roe xiaolongbao from the shop descended from the Nanxiang teahouse where the dumpling began, plus oversized soup buns sipped through a straw. Michelin Bib Gourmand.",
+  "dishes": [
+   "xiaolongbao",
+   "soup dumplings",
+   "nanxiang xiaolong",
+   "crab roe",
+   "xiefen xiaolong",
+   "tangbao"
+  ],
+  "best": "At opening, 7:30 am, before the queue builds",
+  "visit": "1 hour",
+  "tip": "Expect a line at the door; group rooms can be booked by phone (+86 21 6355 4206).",
+  "hours": "7:30 am–8:30 pm",
+  "since": "1900",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html",
+   "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/nanxiang-steamed-bun-city-god-temple",
+   "https://guide.michelin.com/mo/en/article/travel/best-shanghai-xiao-long-bao"
+  ]
+ },
+ "Q97186694": {
+  "name": "Lu Bo Lang",
+  "local": "绿波廊",
+  "kind": "eatery",
+  "qid": "Q97186694",
+  "osm": "node/5346226598",
+  "lat": 31.228419,
+  "lon": 121.487544,
+  "level": "stop",
+  "eat": "Shanghai banquet dishes and dim sum in a Ming-style building by the Yu Garden pond, including eight-treasure duck. Michelin Bib Gourmand.",
+  "dishes": [
+   "eight treasure duck",
+   "babao ya",
+   "dim sum",
+   "benbang",
+   "shanghainese"
+  ],
+  "visit": "1.5 hours",
+  "hours": "11 am–2 pm, 5–8:30 pm",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260522/856556bbb50a4f25bb5c6be935de932e.html",
+   "https://english.shanghai.gov.cn/en-Restaurants/20240614/7b5bcc20630c427f9414e72714bece10.html",
+   "https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/"
+  ]
+ },
+ "osm:way/428202603": {
+  "name": "Shanghai Classical Restaurant",
+  "local": "上海老饭店",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "way/428202603",
+  "lat": 31.229502,
+  "lon": 121.486393,
+  "level": "destination",
+  "eat": "A large Benbang dining hall: eight-treasure duck stuffed with glutinous rice, stir-fried river shrimp and braised dishes cooked in the old Shanghai style. Bilingual menu.",
+  "dishes": [
+   "eight treasure duck",
+   "babao ya",
+   "river shrimp",
+   "qingchao xiaren",
+   "benbang",
+   "hongshao rou",
+   "shanghainese"
+  ],
+  "best": "Lunch, then walk the bazaar",
+  "visit": "1.5 hours",
+  "hours": "11 am–2 pm, 5–8:30 pm",
+  "since": "1875",
+  "tip": "Book a table for groups; it closes between lunch and dinner.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20260511/87fa3e8c551a47aabd5f2cbe370bb606.html",
+   "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260522/856556bbb50a4f25bb5c6be935de932e.html",
+   "https://www.smartshanghai.com/articles/dining/shanghais-century-old-restaurants"
+  ]
+ },
+ "osm:way/389701812": {
+  "name": "Hefenglou",
+  "local": "和丰楼",
+  "kind": "food hall",
+  "qid": null,
+  "osm": "way/389701812",
+  "lat": 31.228049,
+  "lon": 121.487246,
+  "level": "stop",
+  "eat": "Historic Yu Garden building reworked as a food stop for classic Shanghai bites: golden potstickers, scallion pancakes and white-cut chicken.",
+  "dishes": [
+   "guotie",
+   "potstickers",
+   "scallion pancake",
+   "congyoubing",
+   "baiqie ji",
+   "white cut chicken",
+   "shanghai snacks"
+  ],
+  "visit": "45 min",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-SpecialtyFood/20251127/9119cbd6f6934ff3ad80b11850739fa6.html"
+  ]
+ },
+ "osm:way/690428910": {
+  "name": "Qibao Old Street",
+  "local": "七宝老街",
+  "kind": "street",
+  "qid": null,
+  "osm": "way/690428910",
+  "lat": 31.153742,
+  "lon": 121.350348,
+  "level": "destination",
+  "eat": "Snack strip of an old water town on Metro Line 9: hot glutinous rice balls from the Qibao Tangtuan store, plus local dishes at Qibao Old Restaurant in a Ming-Qing wooden house.",
+  "dishes": [
+   "tangtuan",
+   "tangyuan",
+   "glutinous rice balls",
+   "qibao",
+   "shanghai snacks",
+   "benbang"
+  ],
+  "best": "Weekday; weekends are packed",
+  "visit": "2 hours",
+  "tip": "Queues form at the tangtuan shop; North and South streets meet at the canal bridge.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-ScenicSpots/20240530/2a3ea7022ec04e7e8430b97f08984199.html"
+  ]
+ },
+ "osm:way/708724977": {
+  "name": "Nanxiang Old Street",
+  "local": "南翔老街",
+  "kind": "street",
+  "qid": null,
+  "osm": "way/708724977",
+  "lat": 31.293691,
+  "lon": 121.303876,
+  "level": "destination",
+  "eat": "Xiaolongbao in the town where Nanxiang soup dumplings were invented, eaten along the old street and next to Guyi Garden.",
+  "dishes": [
+   "xiaolongbao",
+   "soup dumplings",
+   "nanxiang xiaolong",
+   "tangbao"
+  ],
+  "best": "Pair with Guyi Garden on a weekday",
+  "visit": "1–2 hours",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-ScenicSpots/20240318/d27e0a0fd8a647f38e8da351b13cfeec.html",
+   "https://english.shanghai.gov.cn/en-SpecialtyFood/20260511/594d417a429d426e8442a47336c47574.html",
+   "https://guide.michelin.com/mo/en/article/travel/best-shanghai-xiao-long-bao"
+  ]
+ },
+ "osm:way/67020913": {
+  "name": "Zhujiajiao North Street",
+  "local": "朱家角北大街",
+  "kind": "street",
+  "qid": null,
+  "osm": "way/67020913",
+  "lat": 31.111858,
+  "lon": 121.05051,
+  "level": "destination",
+  "eat": "Canal-side snack street of the Zhujiajiao water town: braised pork trotters, and salted egg yolk zongzi wrapped by hand in the side lanes.",
+  "dishes": [
+   "pork trotter",
+   "zhuti",
+   "zongzi",
+   "salted egg yolk zongzi",
+   "zharou",
+   "water town snacks"
+  ],
+  "best": "Weekday autumn morning",
+  "visit": "1–2 hours",
+  "sources": [
+   "https://cmariec.com/where-shanghai-slows-down-zhujiajiao-in-autumn/",
+   "https://radii.co/article/chinese-takeout-dragon-boat-bites-by-the-riverside-in-zhujiajiao"
+  ]
+ },
+ "osm:way/1329564960": {
+  "name": "Fengjing Ancient Town",
+  "local": "枫泾古镇",
+  "kind": "street",
+  "qid": null,
+  "osm": "way/1329564960",
+  "lat": 30.889536,
+  "lon": 121.013122,
+  "level": "destination",
+  "eat": "Water-town snacks in Jinshan: zongzi, stinky tofu and begonia cakes along the canals.",
+  "dishes": [
+   "zongzi",
+   "stinky tofu",
+   "chou doufu",
+   "begonia cake",
+   "haitang gao",
+   "water town snacks"
+  ],
+  "visit": "1–2 hours",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20250716/9e5d4fff5c184343a794db5b8495a57a.html"
+  ]
+ },
+ "Q136439846": {
+  "name": "Sijing Night Market",
+  "local": "泗泾夜市",
+  "kind": "market",
+  "qid": "Q136439846",
+  "osm": null,
+  "lat": 31.119401,
+  "lon": 121.254666,
+  "level": "destination",
+  "eat": "Over 100 stalls of snacks from across China: rice wine, shaved ice, glutinous rice cakes, duck neck and barbecue skewers.",
+  "dishes": [
+   "night market",
+   "street food",
+   "barbecue",
+   "shaokao",
+   "skewers",
+   "duck neck",
+   "shaved ice",
+   "rice wine"
+  ],
+  "best": "Friday or Saturday night; open to 2 am at weekends",
+  "visit": "1.5 hours",
+  "tip": "Across from Exit 3 of Sijing station (Line 9), about 45 min from downtown; pairs with a Sheshan trip.",
+  "hours": "4:30 pm–midnight; weekends to 2 am",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-PlanANightOut/20260611/02482adef79945c59420be335c9b99d3.html",
+   "https://www.smartshanghai.com/articles/dining/shanghai-night-markets-smartshanghai-s-2026-guide"
+  ]
+ },
+ "osm:way/136796732": {
+  "name": "Daxue Road Night Market",
+  "local": "大学路夜市",
+  "kind": "market",
+  "qid": null,
+  "osm": "way/136796732",
+  "lat": 31.305132,
+  "lon": 121.503565,
+  "level": "stop",
+  "eat": "Evening street-food stalls among the restaurants and bars of the Fudan and Wujiaochang university district.",
+  "dishes": [
+   "night market",
+   "street food",
+   "snacks"
+  ],
+  "best": "After sunset",
+  "visit": "1 hour",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-PlanANightOut/20260611/02482adef79945c59420be335c9b99d3.html",
+   "https://english.shanghai.gov.cn/en-Nightlife/20250625/40801531132e4fefa6bd92e9c414fc0d.html"
+  ]
+ },
+ "Q113504669": {
+  "name": "Jinxian Road",
+  "local": "进贤路",
+  "kind": "street",
+  "qid": "Q113504669",
+  "osm": "way/224146621",
+  "lat": 31.223264,
+  "lon": 121.45429,
+  "level": "destination",
+  "eat": "Short lane of tiny Benbang kitchens: red-braised pork at Lan Xin (No. 130) and braised pork with green pepper at Mao Long (No. 134), both Michelin Bib Gourmand.",
+  "dishes": [
+   "hongshao rou",
+   "red braised pork",
+   "benbang",
+   "shanghainese",
+   "home cooking",
+   "lanxin",
+   "maolong"
+  ],
+  "best": "Early lunch or dinner; tables are few",
+  "visit": "1.5 hours",
+  "tip": "Both restaurants are small; arrive at opening or book by phone.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-Restaurants/20240614/7b5bcc20630c427f9414e72714bece10.html",
+   "https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/"
+  ]
+ },
+ "osm:way/71293433": {
+  "name": "Zhapu Road Food Street",
+  "local": "乍浦路美食街",
+  "kind": "street",
+  "qid": null,
+  "osm": "way/71293433",
+  "lat": 31.253036,
+  "lon": 121.482239,
+  "level": "destination",
+  "eat": "North Bund food street, famous since the 1980s, now revived: shengjian at Jin Biao, broth-simmered noodles at Fuhe, eel noodles and soup buns, with a walking route past the Victory Cinema.",
+  "dishes": [
+   "shengjian",
+   "shengjianbao",
+   "pan-fried buns",
+   "eel noodles",
+   "shanyu mian",
+   "tangbao",
+   "noodles",
+   "seafood"
+  ],
+  "best": "Late afternoon, then dinner by the Suzhou Creek",
+  "visit": "1.5 hours",
+  "tip": "The North Bund subdistrict publishes a bilingual food-guide map for the street.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-SpecialtyFood/20251211/f8e5e20b916e4dd7bd1d45f88073c18a.html",
+   "https://www.chinadaily.com.cn/a/202408/09/WS66b5e26ea3104e74fddb9483.html"
+  ]
+ },
+ "Q109412006": {
+  "name": "Dagu Road Food Street",
+  "local": "大沽路美食街",
+  "kind": "street",
+  "qid": "Q109412006",
+  "osm": "way/511404879",
+  "lat": 31.227625,
+  "lon": 121.463336,
+  "level": "stop",
+  "eat": "500 m of small restaurants and late bars by People's Square: Sichuan at Hua Hua, Hunan home cooking, yakitori, plus a renovated wet market and a lane park.",
+  "dishes": [
+   "sichuan",
+   "hunan",
+   "yakitori",
+   "ramen",
+   "hotpot",
+   "wet market",
+   "late night"
+  ],
+  "best": "Evening; many places open past midnight",
+  "visit": "1.5 hours",
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_33358129"
+  ]
+ },
+ "food:wuzhong-market": {
+  "name": "Wuzhong Market",
+  "local": "乌中市集",
+  "kind": "market",
+  "qid": null,
+  "osm": null,
+  "lat": 31.2131,
+  "lon": 121.4419,
+  "level": "stop",
+  "eat": "Restyled neighbourhood wet market in the former French Concession: produce, seafood and flower stalls under retro tiles, plus a restaurant.",
+  "dishes": [
+   "wet market",
+   "produce",
+   "seafood",
+   "flowers"
+  ],
+  "best": "Morning, when the stalls are busiest",
+  "visit": "30 min",
+  "sources": [
+   "https://paper.people.com.cn/rmrbhwb/pc/content/202510/15/content_30109461.html",
+   "https://www.sixthtone.com/news/1013837"
+  ]
+ },
+ "food:jialing-market-breakfast-stalls": {
+  "name": "Jialing Market Breakfast Stalls",
+  "local": "嘉陵菜场小吃",
+  "kind": "market",
+  "qid": null,
+  "osm": null,
+  "lat": 31.1446,
+  "lon": 121.429,
+  "level": "destination",
+  "eat": "30-plus stalls outside a Xuhui wet market for a Shanghai breakfast crawl: qiang bing flatbread, egg pancakes, youtiao, shengjian, xiekehuang, curry beef buns and zongzi, about 9 yuan a head.",
+  "dishes": [
+   "breakfast",
+   "qiangbing",
+   "jidan bing",
+   "egg pancake",
+   "youtiao",
+   "dabing",
+   "cifantuan",
+   "doujiang",
+   "soy milk",
+   "shengjian",
+   "xiekehuang",
+   "zongzi",
+   "jianbing"
+  ],
+  "best": "Early morning; stalls close as the afternoon goes on",
+  "visit": "1 hour",
+  "tip": "Longest queues at Panji Qiangbing and Li's Egg Pancake; about 10 min walk from ECUST metro station.",
+  "sources": [
+   "https://www.smartshanghai.com/articles/shanghai-life/a-slow-waddle-down-carb-road-jialing-street-food-market",
+   "https://english.shanghai.gov.cn/en-TrendyStores/20260323/ff1d7ff12575416aa040d888cd879c46.html"
+  ]
+ },
+ "Q17003972": {
+  "name": "Lao Zheng Xing",
+  "local": "老正兴菜馆",
+  "kind": "eatery",
+  "qid": "Q17003972",
+  "osm": "node/6768433009",
+  "lat": 31.235131,
+  "lon": 121.475644,
+  "level": "destination",
+  "eat": "Multi-floor Benbang institution, said to be the city's oldest Shanghainese restaurant: yellow croaker in wine-lees sauce, stir-fried river shrimp, eight-treasure duck. One Michelin star.",
+  "dishes": [
+   "benbang",
+   "shanghainese",
+   "yellow croaker",
+   "huangyu",
+   "river shrimp",
+   "youbao xiaren",
+   "eight treasure duck",
+   "caotou quanzi",
+   "hongshao rou"
+  ],
+  "best": "Dinner with a group to share dishes",
+  "visit": "1.5 hours",
+  "since": "1862",
+  "sources": [
+   "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/lao-zheng-xing-huangpu",
+   "https://www.smartshanghai.com/articles/dining/shanghais-century-old-restaurants"
+  ]
+ },
+ "osm:node/4543454589": {
+  "name": "Jiajia Tangbao",
+  "local": "佳家汤包",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/4543454589",
+  "lat": 31.236418,
+  "lon": 121.466313,
+  "level": "stop",
+  "eat": "Pork and crab roe soup dumplings made to order in a plain canteen; the Huanghe Road shop is the best known of its branches.",
+  "dishes": [
+   "xiaolongbao",
+   "tangbao",
+   "soup dumplings",
+   "crab roe",
+   "xiefen tangbao"
+  ],
+  "best": "Breakfast or mid-afternoon to skip the queue",
+  "visit": "30 min",
+  "tip": "Order and pay at the counter first, then wait for the baskets to be steamed.",
+  "hours": "7:30 am–8:30 pm",
+  "since": "1986",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html"
+  ]
+ },
+ "osm:node/4674500189": {
+  "name": "Tai Sheng Yuan",
+  "local": "苔圣园酒家",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/4674500189",
+  "lat": 31.235994,
+  "lon": 121.466559,
+  "level": "stop",
+  "eat": "Huanghe Road Benbang restaurant that inspired Zhi Zhen Yuan in Blossoms Shanghai: black pepper beef ribs, osmanthus lotus root, sweet-sour ribs, seaweed-battered yellow croaker.",
+  "dishes": [
+   "benbang",
+   "shanghainese",
+   "sweet and sour ribs",
+   "tangcu xiaopai",
+   "osmanthus lotus root",
+   "yellow croaker",
+   "taitiao huangyu",
+   "beef ribs",
+   "paofan"
+  ],
+  "visit": "1.5 hours",
+  "tip": "Busy since the drama aired; book for dinner.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240110/1ba02195e1ef4de49fabee498555c64d.html",
+   "https://m.thepaper.cn/newsDetail_forward_8033948"
+  ]
+ },
+ "Q97185539": {
+  "name": "Da Hu Chun",
+  "local": "大壶春",
+  "kind": "eatery",
+  "qid": "Q97185539",
+  "osm": "node/4511577590",
+  "lat": 31.236703,
+  "lon": 121.484773,
+  "level": "stop",
+  "eat": "Shengjian with a crisp base and juicy pork, shrimp or crab roe filling, plus mini wontons, from the street where the shop first opened in 1932. Michelin Bib Gourmand.",
+  "dishes": [
+   "shengjian",
+   "shengjianbao",
+   "pan-fried buns",
+   "shengjian mantou",
+   "wontons",
+   "xiao huntun"
+  ],
+  "best": "Breakfast or mid-afternoon",
+  "visit": "30 min",
+  "tip": "Queues can stretch down the street at peak times.",
+  "hours": "8 am–9 pm",
+  "since": "1932",
+  "sources": [
+   "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/da-hu-chun-middle-sichuan-road",
+   "https://english.shanghai.gov.cn/en-Restaurants/20240614/7b5bcc20630c427f9414e72714bece10.html"
+  ]
+ },
+ "osm:node/13362389702": {
+  "name": "Qiao Ai Lai Lai Xiao Long",
+  "local": "莱莱小笼·乔艾",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/13362389702",
+  "lat": 31.236257,
+  "lon": 121.476989,
+  "level": "stop",
+  "eat": "Crab roe xiaolongbao made from live crabs picked in house, behind the Nanjing Road pedestrian street. Michelin Bib Gourmand.",
+  "dishes": [
+   "xiaolongbao",
+   "crab roe",
+   "xiefen xiaolong",
+   "soup dumplings",
+   "wontons"
+  ],
+  "visit": "45 min",
+  "hours": "8 am–2 pm, 3–8 pm",
+  "tip": "Closes for an hour mid-afternoon.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html",
+   "https://guide.michelin.com/mo/en/article/travel/best-shanghai-xiao-long-bao",
+   "https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/"
+  ]
+ },
+ "osm:node/5901636685": {
+  "name": "Shen Dacheng",
+  "local": "沈大成",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/5901636685",
+  "lat": 31.237636,
+  "lon": 121.473851,
+  "level": "stop",
+  "eat": "Nanjing Road pastry house for glutinous rice sweets such as qingtuan and shuangniang tuan, mung bean cake, plus crab roe xiaolongbao, small wontons and liangmianhuang.",
+  "dishes": [
+   "qingtuan",
+   "tuanzi",
+   "glutinous rice cakes",
+   "mung bean cake",
+   "lüdou gao",
+   "liangmianhuang",
+   "xiaolongbao",
+   "xiao huntun",
+   "wontons"
+  ],
+  "visit": "30 min",
+  "since": "1875",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-TrendyStores/20260130/401f0e3fd0a44f058dd4edaf55276b16.html",
+   "https://www.smartshanghai.com/articles/dining/shanghais-century-old-restaurants"
+  ]
+ },
+ "osm:node/4684987289": {
+  "name": "Zhen Laodafang",
+  "local": "真老大房",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/4684987289",
+  "lat": 31.237865,
+  "lon": 121.475643,
+  "level": "stop",
+  "eat": "Nanjing Road pastry shop for fresh-meat mooncakes and Shanghai smoked fish to take away, with a dim sum room and Shanghai restaurant upstairs.",
+  "dishes": [
+   "fresh meat mooncake",
+   "xianrou yuebing",
+   "smoked fish",
+   "xunyu",
+   "pastries",
+   "dim sum"
+  ],
+  "visit": "30 min",
+  "hours": "9 am–10 pm",
+  "since": "1851",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-TrendyStores/20241024/4649c91c13404df59b823438e4e892e7.html"
+  ]
+ },
+ "osm:way/490266387": {
+  "name": "Shanghai First Food Store",
+  "local": "第一食品商店",
+  "kind": "food hall",
+  "qid": null,
+  "osm": "way/490266387",
+  "lat": 31.237541,
+  "lon": 121.47216,
+  "level": "stop",
+  "eat": "Nanjing Road food department store: butterfly palmiers, White Rabbit candy, Shanghai cooked foods by weight and boxed local specialities.",
+  "dishes": [
+   "palmiers",
+   "hudie su",
+   "white rabbit",
+   "cooked food",
+   "shushi",
+   "souvenirs",
+   "mooncakes"
+  ],
+  "visit": "45 min",
+  "hours": "9:30 am–10 pm",
+  "tip": "Ask for a small weighed portion and check whether prices are per box, bag or jin (500 g).",
+  "sources": [
+   "https://www.travelofchina.com/shanghai-first-food-store/",
+   "https://english.shanghai.gov.cn/en-TrendyStores/20260130/401f0e3fd0a44f058dd4edaf55276b16.html"
+  ]
+ },
+ "osm:node/6796878152": {
+  "name": "Wanshou Zhai",
+  "local": "万寿斋",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/6796878152",
+  "lat": 31.267864,
+  "lon": 121.480262,
+  "level": "stop",
+  "eat": "Neighbourhood canteen near Lu Xun Park serving Nanxiang-style xiaolongbao and three-delicacy wontons at local prices.",
+  "dishes": [
+   "xiaolongbao",
+   "soup dumplings",
+   "wontons",
+   "sanxian huntun"
+  ],
+  "best": "Early breakfast with locals",
+  "visit": "30 min",
+  "hours": "4:30 am–9 pm",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html"
+  ]
+ },
+ "osm:node/5056455522": {
+  "name": "Wei Xiang Zhai",
+  "local": "味香斋",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/5056455522",
+  "lat": 31.222925,
+  "lon": 121.465381,
+  "level": "stop",
+  "eat": "Crowded, worn noodle shop of 80-plus years for sesame paste noodles with spicy chopped pork, eaten with a bowl of curry beef broth.",
+  "dishes": [
+   "sesame noodles",
+   "majiang mian",
+   "noodles",
+   "beef soup",
+   "niurou tang",
+   "pork chop"
+  ],
+  "visit": "30 min",
+  "hours": "6:30 am–9 pm",
+  "tip": "No credit cards; mobile pay or cash.",
+  "sources": [
+   "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/wei-xiang-zhai",
+   "https://english.shanghai.gov.cn/en-Restaurants/20260810/07654214d16346fba1010908917bc22e.html",
+   "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20250414/e62a71db9da54e6fbfecadadcb0dbeff.html"
+  ]
+ },
+ "osm:node/6307549585": {
+  "name": "A Niang Mian Guan",
+  "local": "阿娘面馆",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/6307549585",
+  "lat": 31.219711,
+  "lon": 121.461937,
+  "level": "stop",
+  "eat": "Small Sinan Road noodle shop known for yellow croaker noodles in a rich fish broth. Michelin Bib Gourmand.",
+  "dishes": [
+   "yellow croaker noodles",
+   "huangyu mian",
+   "noodles",
+   "fish noodles"
+  ],
+  "visit": "30 min",
+  "tip": "Tiny room; go before noon.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-Restaurants/20240614/7b5bcc20630c427f9414e72714bece10.html",
+   "https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/"
+  ]
+ },
+ "osm:node/13649867901": {
+  "name": "Lao Di Fang Mian Guan",
+  "local": "老地方面馆",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/13649867901",
+  "lat": 31.211393,
+  "lon": 121.465977,
+  "level": "stop",
+  "eat": "Noodles with preserved greens and fish, in soup or dry, with seasonal toppings such as tofu-skin pork rolls or oil-fried pork belly. Michelin Bib Gourmand.",
+  "dishes": [
+   "noodles",
+   "fish noodles",
+   "scallion oil noodles",
+   "zouyou rou",
+   "pork belly",
+   "banmian"
+  ],
+  "visit": "40 min",
+  "tip": "Cash only; everything is cooked to order, so expect a wait.",
+  "sources": [
+   "https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/lao-di-fang-mian-guan",
+   "https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/"
+  ]
+ },
+ "osm:node/13460019101": {
+  "name": "Jingmei Wuxi Noodle Shop",
+  "local": "井梅无锡私房面馆",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/13460019101",
+  "lat": 31.230931,
+  "lon": 121.436609,
+  "level": "stop",
+  "eat": "Yanping Road shop for Wuxi braised spare-rib noodles in red broth or with scallion oil, Taihu white-fish wontons and made-to-order Wuxi xiaolongbao. Michelin Bib Gourmand.",
+  "dishes": [
+   "spare rib noodles",
+   "paigu mian",
+   "scallion oil noodles",
+   "wontons",
+   "xiaolongbao",
+   "wuxi"
+  ],
+  "visit": "40 min",
+  "tip": "Cash only; queues at mealtimes, so arrive early.",
+  "sources": [
+   "https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/jing-mei-wu-xi-si-fang-mian-guan",
+   "https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/",
+   "https://guide.michelin.com/mo/en/article/travel/best-shanghai-xiao-long-bao"
+  ]
+ },
+ "osm:node/13850348701": {
+  "name": "Yong Feng Mian Guan",
+  "local": "永丰面馆",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/13850348701",
+  "lat": 31.237625,
+  "lon": 121.479559,
+  "level": "stop",
+  "eat": "Halal noodle shop for red-braised lamb noodles made with Ningxia lamb shoulder and curry beef broth; dry noodles with a soft poached egg.",
+  "dishes": [
+   "lamb noodles",
+   "yangrou mian",
+   "halal",
+   "beef soup",
+   "noodles"
+  ],
+  "visit": "30 min",
+  "tip": "Cash only.",
+  "sources": [
+   "https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/yong-feng-mian-guan"
+  ]
+ },
+ "Q15927346": {
+  "name": "Yangzhou Fan Dian",
+  "local": "扬州饭店",
+  "kind": "eatery",
+  "qid": "Q15927346",
+  "osm": "node/11149457701",
+  "lat": 31.23809,
+  "lon": 121.475626,
+  "level": "stop",
+  "eat": "Huaiyang cooking: shredded dried tofu stewed in chicken broth, plus Yangzhou-style dishes. Michelin Bib Gourmand.",
+  "dishes": [
+   "huaiyang",
+   "dried tofu",
+   "dazhu gansi",
+   "yangzhou",
+   "lion's head"
+  ],
+  "visit": "1.5 hours",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-Restaurants/20240614/7b5bcc20630c427f9414e72714bece10.html",
+   "https://rachelgouk.com/michelin-guide-shanghai-2026-starred-restaurants-bib-gourmands/",
+   "https://english.shanghai.gov.cn/en-TrendyStores/20260212/53d47cbafcff4acfadc3d1ce86552283.html"
+  ]
+ },
+ "osm:node/11776216369": {
+  "name": "Cheng Long Hang",
+  "local": "成隆行蟹王府",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/11776216369",
+  "lat": 31.238921,
+  "lon": 121.481495,
+  "level": "stop",
+  "eat": "Hairy crab house: Shaoxing-wine drunken crab, crab roe xiaolongbao and stuffed crab shells, from an owner with a Yangcheng Lake crab farm. One Michelin star.",
+  "dishes": [
+   "hairy crab",
+   "dazhaxie",
+   "crab roe",
+   "xiefen",
+   "drunken crab",
+   "xiaolongbao"
+  ],
+  "best": "October to December, hairy crab season",
+  "visit": "2 hours",
+  "sources": [
+   "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/cheng-long-hang-huangpu",
+   "https://guide.michelin.com/mo/en/article/travel/best-shanghai-xiao-long-bao"
+  ]
+ },
+ "osm:node/4694442089": {
+  "name": "Old Jesse",
+  "local": "老吉士酒家",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/4694442089",
+  "lat": 31.204689,
+  "lon": 121.433318,
+  "level": "stop",
+  "eat": "Packed lane-house original for sweet soy-braised Shanghai home cooking: red-braised pork, scallion-roasted fish head, smoked fish, crab roe with sheet jelly, scallion oil noodles.",
+  "dishes": [
+   "hongshao rou",
+   "red braised pork",
+   "smoked fish",
+   "xunyu",
+   "fish head",
+   "crab roe",
+   "scallion oil noodles",
+   "benbang"
+  ],
+  "visit": "1.5 hours",
+  "hours": "11 am–2:30 pm, 5–10:30 pm",
+  "since": "1998",
+  "tip": "Book 3 days ahead on weekdays, 7 at weekends (+86 21 6282 1690).",
+  "sources": [
+   "https://www.travelofchina.com/old-jesse-restaurant-shanghai/"
+  ]
+ },
+ "osm:node/11159225701": {
+  "name": "Wang Bao He",
+  "local": "王宝和酒家",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/11159225701",
+  "lat": 31.234541,
+  "lon": 121.474898,
+  "level": "stop",
+  "eat": "Crab specialist going back to 1744: chrysanthemum crab, whole hairy crab and crab roe dishes in season, with yellow wine.",
+  "dishes": [
+   "hairy crab",
+   "dazhaxie",
+   "crab roe",
+   "xiefen",
+   "yellow wine",
+   "huangjiu"
+  ],
+  "best": "October to December, hairy crab season",
+  "visit": "1.5 hours",
+  "since": "1744",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20260511/87fa3e8c551a47aabd5f2cbe370bb606.html",
+   "https://www.smartshanghai.com/articles/dining/shanghais-century-old-restaurants"
+  ]
+ },
+ "Q17164219": {
+  "name": "Lao Ban Zhai",
+  "local": "老半斋",
+  "kind": "eatery",
+  "qid": "Q17164219",
+  "osm": "node/11159225702",
+  "lat": 31.234812,
+  "lon": 121.474811,
+  "level": "stop",
+  "eat": "Century-old Yangzhou-style noodle hall: seasonal knife-fish noodles in spring, shrimp and crab noodle soup, and pork aspic (yaorou).",
+  "dishes": [
+   "knife fish noodles",
+   "daoyu mian",
+   "yaorou",
+   "pork aspic",
+   "crab noodles",
+   "huaiyang",
+   "noodles"
+  ],
+  "best": "Spring for knife-fish noodles",
+  "visit": "40 min",
+  "since": "1905",
+  "tip": "Crowded counter at lunch; seasonal noodles sell out.",
+  "sources": [
+   "https://c.m.163.com/news/a/L6CUOGU00514IGIT.html",
+   "https://www.smartshanghai.com/articles/dining/shanghais-century-old-restaurants"
+  ]
+ },
+ "osm:node/11113090006": {
+  "name": "Xing Hua Lou",
+  "local": "杏花楼",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/11113090006",
+  "lat": 31.236037,
+  "lon": 121.479376,
+  "level": "stop",
+  "eat": "Cantonese dim sum breakfast on Fuzhou Road, eight-treasure rice pudding, and the city's best-known mooncakes from the shop counter.",
+  "dishes": [
+   "dim sum",
+   "eight treasure rice",
+   "babao fan",
+   "mooncakes",
+   "cantonese"
+  ],
+  "best": "Dim sum breakfast",
+  "visit": "1 hour",
+  "hours": "8 am–2 pm",
+  "since": "1851",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20240801/62cdccd8f1ed4354aa91d6294bd1ec96.html",
+   "https://english.shanghai.gov.cn/en-TrendyStores/20260130/401f0e3fd0a44f058dd4edaf55276b16.html",
+   "https://www.smartshanghai.com/articles/dining/shanghais-century-old-restaurants"
+  ]
+ },
+ "osm:node/5042024840": {
+  "name": "De Xing Guan",
+  "local": "德兴馆",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/5042024840",
+  "lat": 31.234087,
+  "lon": 121.477776,
+  "level": "stop",
+  "eat": "No-frills Benbang canteen: braised pig trotter noodles with pickled greens, braised eel and seasonal fish noodles.",
+  "dishes": [
+   "pig trotter noodles",
+   "mendi mian",
+   "noodles",
+   "braised eel",
+   "benbang"
+  ],
+  "visit": "40 min",
+  "since": "1878",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20250414/e62a71db9da54e6fbfecadadcb0dbeff.html",
+   "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20260511/87fa3e8c551a47aabd5f2cbe370bb606.html",
+   "https://www.smartshanghai.com/articles/dining/shanghais-century-old-restaurants"
+  ]
+ },
+ "osm:node/4366077883": {
+  "name": "Dong Tai Xiang",
+  "local": "东泰祥",
+  "kind": "eatery",
+  "qid": null,
+  "osm": "node/4366077883",
+  "lat": 31.228133,
+  "lon": 121.465694,
+  "level": "stop",
+  "eat": "Spicy minced-meat noodles from a shop with roots going back about a century.",
+  "dishes": [
+   "spicy pork noodles",
+   "lajiang mian",
+   "noodles"
+  ],
+  "visit": "30 min",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20250414/e62a71db9da54e6fbfecadadcb0dbeff.html"
+  ]
+ },
+ "osm:way/62072391": {
+  "name": "Yu Garden Bazaar",
+  "local": "豫园商城",
+  "kind": "market",
+  "qid": null,
+  "osm": "way/62072391",
+  "lat": 31.228506,
+  "lon": 121.486778,
+  "level": "destination",
+  "eat": "The old-town snack quarter around the zigzag bridge: Nanxiang soup dumplings, eight-treasure duck at Shanghai Classical Restaurant and Lu Bo Lang, and potstickers and scallion pancakes at Hefenglou.",
+  "dishes": [
+   "xiaolongbao",
+   "soup dumplings",
+   "eight treasure duck",
+   "babao ya",
+   "guotie",
+   "potstickers",
+   "scallion pancake",
+   "congyoubing",
+   "shanghai snacks",
+   "benbang"
+  ],
+  "best": "Weekday morning before the tour groups",
+  "visit": "2 hours",
+  "tip": "Very crowded at weekends and holidays; the restaurants keep set lunch and dinner hours.",
+  "sources": [
+   "https://english.shanghai.gov.cn/en-Restaurants/20240614/7b5bcc20630c427f9414e72714bece10.html",
+   "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260522/856556bbb50a4f25bb5c6be935de932e.html",
+   "https://english.shanghai.gov.cn/en-SpecialtyFood/20251127/9119cbd6f6934ff3ad80b11850739fa6.html"
+  ]
+ },
+ "osm:way/424580488": {
+  "name": "Yanping Road",
+  "local": "延平路",
+  "kind": "street",
+  "qid": null,
+  "osm": "way/424580488",
+  "lat": 31.2301446,
+  "lon": 121.4370428,
+  "level": "destination",
+  "eat": "A plane-tree street of small kitchens and cafés: crab roe soup dumplings and yellow croaker noodles at Fumai Baozi (No. 251), Wuxi spare-rib noodles at Jingmei (No. 128), galettes and gelato.",
+  "dishes": [
+   "xiaolongbao",
+   "soup dumplings",
+   "noodles",
+   "crab roe",
+   "galettes",
+   "gelato",
+   "brunch"
+  ],
+  "visit": "1–2 hours",
+  "sources": [
+   "https://www.timeoutshanghai.com/features/Things_to_Do-Shanghai_walks/105524/10-great-gems-on-Yanping-Road.html",
+   "https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/jing-mei-wu-xi-si-fang-mian-guan"
+  ]
+ }
+}
