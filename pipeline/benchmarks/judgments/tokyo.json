@@ -4,6 +4,11 @@
 "reason": "Historic Nihonbashi bridge",
 "by": "fact-check"
 },
+"Q101064626": {
+"verdict": "meh",
+"reason": "Colourful Taiwanese temple, Okubo",
+"by": "judge"
+},
 "Q1014298": {
 "verdict": "meh",
 "reason": "Tamagawa Aqueduct, the Edo-period canal; its tree-lined path is a pleasant local walk",
@@ -39,6 +44,11 @@
 "reason": "Large bayside park with Ferris wheel",
 "by": "fact-check"
 },
+"Q103960303": {
+"verdict": "no",
+"reason": "Buried Jomon site, nothing to see",
+"by": "judge"
+},
 "Q10429485": {
 "verdict": "yes",
 "reason": "Ōkubo, Shin-Ōkubo Koreatown food streets",
@@ -49,14 +59,144 @@
 "reason": "Landmark suspension bridge with walkway",
 "by": "fact-check"
 },
+"Q104696866": {
+"verdict": "meh",
+"reason": "Ward local history museum",
+"by": "judge"
+},
+"Q104696867": {
+"verdict": "meh",
+"reason": "Niche furniture museum",
+"by": "judge"
+},
 "Q1046970": {
 "verdict": "meh",
 "reason": "Yomiuriland, amusement park in outskirts",
 "by": "judge"
 },
+"Q104698116": {
+"verdict": "meh",
+"reason": "Niche bag museum",
+"by": "judge"
+},
+"Q104698117": {
+"verdict": "meh",
+"reason": "Writer memorial museum",
+"by": "judge"
+},
+"Q104698197": {
+"verdict": "meh",
+"reason": "Small kimono museum in Ome",
+"by": "judge"
+},
+"Q104698200": {
+"verdict": "meh",
+"reason": "Small Basho memorial museum",
+"by": "judge"
+},
+"Q104698204": {
+"verdict": "meh",
+"reason": "Niche bicycle museum",
+"by": "judge"
+},
+"Q104698211": {
+"verdict": "meh",
+"reason": "Kagawa Toyohiko memorial archive, narrow interest",
+"by": "judge"
+},
+"Q104698214": {
+"verdict": "meh",
+"reason": "Small local history museum in Akiruno",
+"by": "judge"
+},
+"Q104698218": {
+"verdict": "meh",
+"reason": "Small archaeology museum in Akiruno",
+"by": "judge"
+},
+"Q104698221": {
+"verdict": "no",
+"reason": "School archives",
+"by": "judge"
+},
+"Q104698226": {
+"verdict": "meh",
+"reason": "Reconstructed old station with small exhibit",
+"by": "judge"
+},
+"Q104698227": {
+"verdict": "meh",
+"reason": "Local history museum, suburban",
+"by": "judge"
+},
+"Q104698232": {
+"verdict": "meh",
+"reason": "Local history museum in Chofu",
+"by": "judge"
+},
+"Q104698234": {
+"verdict": "no",
+"reason": "Logistics museum, narrow interest",
+"by": "judge"
+},
+"Q104698242": {
+"verdict": "meh",
+"reason": "Small local history room in Fussa",
+"by": "judge"
+},
+"Q104698247": {
+"verdict": "no",
+"reason": "University archive room inside medical school",
+"by": "judge"
+},
+"Q104698248": {
+"verdict": "meh",
+"reason": "Ward local museum",
+"by": "judge"
+},
+"Q104698254": {
+"verdict": "meh",
+"reason": "Small fishing culture museum, niche",
+"by": "judge"
+},
+"Q104698257": {
+"verdict": "yes",
+"reason": "Hands-on drum museum in Asakusa",
+"by": "judge"
+},
+"Q104698258": {
+"verdict": "meh",
+"reason": "Ward local museum",
+"by": "judge"
+},
+"Q104698259": {
+"verdict": "meh",
+"reason": "Ward local museum",
+"by": "judge"
+},
+"Q104708375": {
+"verdict": "meh",
+"reason": "University museum, narrow interest",
+"by": "judge"
+},
 "Q104708387": {
 "verdict": "meh",
 "reason": "Nakano Historical Museum, small local museum",
+"by": "judge"
+},
+"Q104708388": {
+"verdict": "meh",
+"reason": "Local history museum",
+"by": "judge"
+},
+"Q104708389": {
+"verdict": "meh",
+"reason": "Ward local museum by Daikan Yashiki",
+"by": "judge"
+},
+"Q104708392": {
+"verdict": "meh",
+"reason": "University museum, narrow interest",
 "by": "judge"
 },
 "Q1047097": {
@@ -68,6 +208,11 @@
 "verdict": "no",
 "reason": "Main building closed since 2011",
 "by": "fact-check"
+},
+"Q1048740": {
+"verdict": "meh",
+"reason": "Small museum in Sunshine City",
+"by": "judge"
 },
 "Q1049122": {
 "verdict": "meh",
@@ -89,6 +234,12 @@
 "reason": "Opera house, performances only",
 "by": "fact-check"
 },
+"Q106060693": {
+"verdict": "yes",
+"reason": "Popular Odaiba photo spot with Rainbow Bridge",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
 "Q1061176": {
 "verdict": "no",
 "reason": "Religious organization, not a visitor site",
@@ -109,15 +260,56 @@
 "reason": "Yanaka Ginza, charming old-town shopping street",
 "by": "judge"
 },
+"Q106836814": {
+"verdict": "meh",
+"reason": "Toshima temple with Akutagawa's grave",
+"by": "judge"
+},
+"Q106852453": {
+"verdict": "meh",
+"reason": "Tiny popular money-luck shrine",
+"by": "judge"
+},
+"Q106852580": {
+"verdict": "meh",
+"reason": "Tiny shrine by Tokyo Stock Exchange",
+"by": "judge"
+},
+"Q106852594": {
+"verdict": "meh",
+"reason": "Small sumo-related shrine in Ryogoku",
+"by": "judge"
+},
 "Q1069457": {
 "verdict": "meh",
 "reason": "Tange's iconic gymnasium; architecture from outside",
 "by": "fact-check"
 },
+"Q107045269": {
+"verdict": "no",
+"reason": "Excavated artifacts in Tokyo National Museum, not a place",
+"by": "judge",
+"issue": "typo: Grave goods of Fumi no Nemaro"
+},
 "Q1071084": {
 "verdict": "yes",
 "reason": "Complex with Mori Art Museum and Tokyo City View deck",
 "by": "fact-check"
+},
+"Q107355987": {
+"verdict": "meh",
+"reason": "Writer's house museum in Ome",
+"by": "judge"
+},
+"Q107391037": {
+"verdict": "meh",
+"reason": "Local Hachioji temple",
+"by": "judge"
+},
+"Q107391079": {
+"verdict": "meh",
+"reason": "Small temple",
+"by": "judge"
 },
 "Q107488785": {
 "verdict": "meh",
@@ -133,6 +325,17 @@
 "verdict": "yes",
 "reason": "Park with museums",
 "by": "fact-check"
+},
+"Q10854719": {
+"verdict": "no",
+"reason": "NHK Studio Park closed May 2020 for broadcast centre rebuild",
+"by": "judge",
+"issue": "closed: https://ja.wikipedia.org/wiki/NHKスタジオパーク"
+},
+"Q10855015": {
+"verdict": "no",
+"reason": "Office towers",
+"by": "judge"
 },
 "Q10855424": {
 "verdict": "yes",
@@ -154,10 +357,81 @@
 "reason": "Taitoku-in Mausoleum, Zojoji tomb of shogun Hidetada",
 "by": "judge"
 },
+"Q10856362": {
+"verdict": "meh",
+"reason": "Tiny Yanaka clock museum, niche",
+"by": "judge"
+},
 "Q10858350": {
 "verdict": "no",
 "reason": "Station shopping mall",
 "by": "fact-check"
+},
+"Q10860225": {
+"verdict": "yes",
+"reason": "Zoo in Inokashira Park",
+"by": "judge"
+},
+"Q10860831": {
+"verdict": "meh",
+"reason": "Small rural onsen hamlet in Ome",
+"by": "judge"
+},
+"Q10871727": {
+"verdict": "yes",
+"reason": "Okutama ridge peak hike",
+"by": "judge"
+},
+"Q10871744": {
+"verdict": "yes",
+"reason": "Okutama hike, Hyakuhiro Falls",
+"by": "judge"
+},
+"Q10871753": {
+"verdict": "yes",
+"reason": "Classic Okutama mountain hike",
+"by": "judge"
+},
+"Q10871763": {
+"verdict": "yes",
+"reason": "Hinode-yama hike, summit views, near Mitake",
+"by": "judge"
+},
+"Q10871776": {
+"verdict": "yes",
+"reason": "Okutama peak, popular day hike",
+"by": "judge"
+},
+"Q10871785": {
+"verdict": "yes",
+"reason": "Okutama peak with beech forest hike",
+"by": "judge"
+},
+"Q10871952": {
+"verdict": "meh",
+"reason": "Remote Okutama peak",
+"by": "judge"
+},
+"Q10872144": {
+"verdict": "yes",
+"reason": "Popular Takao ridge hike, views",
+"by": "judge"
+},
+"Q10872808": {
+"verdict": "meh",
+"reason": "Okutama hike, moderate",
+"by": "judge",
+"issue": "typo: Mount Bōnoore"
+},
+"Q10872888": {
+"verdict": "yes",
+"reason": "Okutama-area peak, Takamizu three-peaks hike",
+"by": "judge"
+},
+"Q10875123": {
+"verdict": "meh",
+"reason": "Ginza main street, pedestrian on weekends; Ginza covers it",
+"by": "judge"
 },
 "Q10877644": {
 "verdict": "no",
@@ -174,14 +448,79 @@
 "reason": "Jokan-ji, 'dumping temple' of Yoshiwara courtesans; poignant hidden gem",
 "by": "fact-check"
 },
+"Q109160363": {
+"verdict": "meh",
+"reason": "Small bridge machinery museum",
+"by": "judge"
+},
+"Q109166065": {
+"verdict": "meh",
+"reason": "Small local exhibit in Tsukuda",
+"by": "judge"
+},
+"Q10932386": {
+"verdict": "no",
+"reason": "Generic road",
+"by": "judge"
+},
+"Q109328756": {
+"verdict": "meh",
+"reason": "Old village storehouse",
+"by": "judge"
+},
 "Q10934922": {
 "verdict": "meh",
 "reason": "Large old shrine in Suginami, local interest",
 "by": "fact-check"
 },
+"Q10950260": {
+"verdict": "meh",
+"reason": "Large local park in Shinjuku",
+"by": "judge"
+},
 "Q109595002": {
 "verdict": "meh",
 "reason": "Tokyu Kabukicho Tower, entertainment complex",
+"by": "judge"
+},
+"Q109702546": {
+"verdict": "yes",
+"reason": "3D cat billboard, popular sight",
+"by": "judge"
+},
+"Q109927163": {
+"verdict": "meh",
+"reason": "Small Adachi shrine",
+"by": "judge"
+},
+"Q110345698": {
+"verdict": "meh",
+"reason": "Narrow-interest museum in Mitaka",
+"by": "judge"
+},
+"Q110884990": {
+"verdict": "no",
+"reason": "New office/retail complex, nothing special for visitors",
+"by": "judge"
+},
+"Q11088946": {
+"verdict": "no",
+"reason": "Generic arterial road",
+"by": "judge"
+},
+"Q11090207": {
+"verdict": "no",
+"reason": "Generic road",
+"by": "judge"
+},
+"Q11093468": {
+"verdict": "no",
+"reason": "Generic road",
+"by": "judge"
+},
+"Q110941102": {
+"verdict": "no",
+"reason": "Office building",
 "by": "judge"
 },
 "Q11095134": {
@@ -189,24 +528,91 @@
 "reason": "Suginami Animation Museum, free anime museum",
 "by": "fact-check"
 },
+"Q111121654": {
+"verdict": "no",
+"reason": "Budget hotel",
+"by": "judge"
+},
+"Q111133615": {
+"verdict": "no",
+"reason": "Live music club",
+"by": "judge"
+},
+"Q111948753": {
+"verdict": "no",
+"reason": "Generic road",
+"by": "judge"
+},
+"Q111948762": {
+"verdict": "no",
+"reason": "Generic road",
+"by": "judge",
+"issue": "typo: Yasukuni-dōri"
+},
+"Q111948784": {
+"verdict": "no",
+"reason": "Generic avenue",
+"by": "judge"
+},
 "Q111973": {
 "verdict": "yes",
 "reason": "Tange towers with free observation decks",
 "by": "fact-check"
+},
+"Q11200876": {
+"verdict": "meh",
+"reason": "Gas company museum, narrow interest",
+"by": "judge"
+},
+"Q112192996": {
+"verdict": "meh",
+"reason": "Kawabata Ryushi museum, minor",
+"by": "judge"
 },
 "Q11226072": {
 "verdict": "yes",
 "reason": "KITTE / Intermediatheque free museum and rooftop garden overlooking Tokyo Station",
 "by": "fact-check"
 },
+"Q11226256": {
+"verdict": "no",
+"reason": "Ticketed theatre",
+"by": "judge",
+"issue": "wrongcat: entertainment"
+},
+"Q11226258": {
+"verdict": "no",
+"reason": "Shiki theatre, ticketed only",
+"by": "judge"
+},
 "Q11229127": {
 "verdict": "meh",
 "reason": "Music venue (live house)",
 "by": "fact-check"
 },
+"Q11235312": {
+"verdict": "meh",
+"reason": "Broadcasting museum, niche",
+"by": "judge"
+},
+"Q11238391": {
+"verdict": "no",
+"reason": "Ticketed theatre",
+"by": "judge"
+},
 "Q11244578": {
 "verdict": "yes",
 "reason": "Old Ministry of Justice Building, red-brick landmark",
+"by": "judge"
+},
+"Q11245985": {
+"verdict": "no",
+"reason": "Live music club",
+"by": "judge"
+},
+"Q11245993": {
+"verdict": "no",
+"reason": "Small live music venue",
 "by": "judge"
 },
 "Q11249110": {
@@ -214,35 +620,213 @@
 "reason": "Art museum",
 "by": "fact-check"
 },
+"Q11250698": {
+"verdict": "yes",
+"reason": "Rooftop aquarium in Sunshine City",
+"by": "judge"
+},
 "Q11254393": {
 "verdict": "yes",
 "reason": "Shinagawa Aquarium, popular family aquarium",
 "by": "fact-check"
+},
+"Q11254595": {
+"verdict": "meh",
+"reason": "Shibusawa museum in Asukayama Park",
+"by": "judge"
+},
+"Q11258618": {
+"verdict": "meh",
+"reason": "Small hill in Yanaka",
+"by": "judge"
+},
+"Q11259195": {
+"verdict": "meh",
+"reason": "Local ward park",
+"by": "judge"
 },
 "Q11259433": {
 "verdict": "yes",
 "reason": "Popular complex with Yebisu beer museum, photography museum, European-style plaza",
 "by": "fact-check"
 },
+"Q11263157": {
+"verdict": "meh",
+"reason": "Small free banknote and stamp museum",
+"by": "judge"
+},
+"Q11269143": {
+"verdict": "meh",
+"reason": "Narrow war-wounded museum",
+"by": "judge"
+},
+"Q11269420": {
+"verdict": "no",
+"reason": "TEPCO Denryokukan closed 2011",
+"by": "judge",
+"issue": "closed: https://ja.wikipedia.org/wiki/電力館"
+},
+"Q11270346": {
+"verdict": "no",
+"reason": "Impersonation show venue",
+"by": "judge",
+"issue": "typo: Sokkuri-kan Kisara; wrongcat: entertainment"
+},
 "Q11271253": {
 "verdict": "yes",
 "reason": "Tobacco and Salt Museum, quirky well-regarded museum",
 "by": "fact-check"
+},
+"Q11271573": {
+"verdict": "meh",
+"reason": "Large local park",
+"by": "judge"
+},
+"Q11271822": {
+"verdict": "yes",
+"reason": "Iwasaki Chihiro picture-book art museum, well loved",
+"by": "judge"
+},
+"Q11275095": {
+"verdict": "meh",
+"reason": "Small garden on Empress Michiko's family home site",
+"by": "judge"
+},
+"Q11275386": {
+"verdict": "meh",
+"reason": "Small local art museum by Hake woods",
+"by": "judge"
 },
 "Q11278723": {
 "verdict": "meh",
 "reason": "Odaiba office building with observation deck, marginal",
 "by": "fact-check"
 },
+"Q11281211": {
+"verdict": "no",
+"reason": "Event hall",
+"by": "judge"
+},
 "Q11284141": {
 "verdict": "meh",
 "reason": "Free advertising history museum in Shiodome",
 "by": "fact-check"
 },
+"Q11284663": {
+"verdict": "meh",
+"reason": "Highest hill in Yamanote, inside Toyama Park",
+"by": "judge",
+"issue": "dup: 555 (within Toyama Park)"
+},
+"Q11286180": {
+"verdict": "meh",
+"reason": "Local ward park",
+"by": "judge"
+},
+"Q11288366": {
+"verdict": "no",
+"reason": "Private imperial garden, closed to public",
+"by": "judge"
+},
+"Q11294370": {
+"verdict": "meh",
+"reason": "Handsome Salesian church, local",
+"by": "judge"
+},
+"Q11295937": {
+"verdict": "meh",
+"reason": "Gas company science museum, kid-oriented",
+"by": "judge"
+},
+"Q11305545": {
+"verdict": "no",
+"reason": "Defunct auditorium",
+"by": "judge",
+"issue": "closed: https://en.wikipedia.org/wiki/Sankei_Hall"
+},
+"Q11306880": {
+"verdict": "no",
+"reason": "Ticketed theatre",
+"by": "judge"
+},
+"Q11306883": {
+"verdict": "no",
+"reason": "Ticketed theatre",
+"by": "judge"
+},
+"Q11308249": {
+"verdict": "no",
+"reason": "Theatre inside Disneyland",
+"by": "judge",
+"issue": "dup: Tokyo Disneyland"
+},
+"Q11308639": {
+"verdict": "no",
+"reason": "Attraction inside Tokyo Disneyland, covered by park",
+"by": "judge"
+},
+"Q11308705": {
+"verdict": "meh",
+"reason": "Odaiba promenade park",
+"by": "judge"
+},
 "Q11310533": {
 "verdict": "yes",
 "reason": "Tokyo Joypolis indoor amusement park in Odaiba",
 "by": "fact-check"
+},
+"Q11311252": {
+"verdict": "no",
+"reason": "Broadcasting tower, no public access",
+"by": "judge"
+},
+"Q11313008": {
+"verdict": "no",
+"reason": "Event hall",
+"by": "judge"
+},
+"Q11317957": {
+"verdict": "no",
+"reason": "Attraction inside Tokyo Disneyland, covered by park",
+"by": "judge"
+},
+"Q11320933": {
+"verdict": "no",
+"reason": "House relocated into that museum",
+"by": "judge",
+"issue": "dup: Edo-Tokyo Open Air Architectural Museum"
+},
+"Q11329444": {
+"verdict": "no",
+"reason": "Civic culture hall",
+"by": "judge"
+},
+"Q11329479": {
+"verdict": "meh",
+"reason": "Notable 1966 modernist office building, mostly exterior",
+"by": "judge"
+},
+"Q11330698": {
+"verdict": "no",
+"reason": "BicCamera/Uniqlo store, closed and chain retail anyway",
+"by": "judge",
+"issue": "closed: https://ja.wikipedia.org/wiki/ビックロ"
+},
+"Q11330769": {
+"verdict": "no",
+"reason": "Boat-race leisure complex",
+"by": "judge"
+},
+"Q11332362": {
+"verdict": "meh",
+"reason": "Public art scattered among Tachikawa offices",
+"by": "judge"
+},
+"Q11332978": {
+"verdict": "no",
+"reason": "Attraction inside DisneySea, covered by park entry",
+"by": "judge",
+"issue": "dup: 515 / Tokyo DisneySea"
 },
 "Q11333689": {
 "verdict": "meh",
@@ -253,6 +837,11 @@
 "verdict": "yes",
 "reason": "Hello Kitty indoor theme park",
 "by": "fact-check"
+},
+"Q11339367": {
+"verdict": "no",
+"reason": "Mini cinema",
+"by": "judge"
 },
 "Q1134380": {
 "verdict": "yes",
@@ -274,19 +863,80 @@
 "reason": "Office tower",
 "by": "fact-check"
 },
+"Q11345967": {
+"verdict": "no",
+"reason": "Cinema",
+"by": "judge"
+},
 "Q11346098": {
 "verdict": "meh",
 "reason": "Huge electronics store, Akihabara shopping landmark",
 "by": "fact-check"
+},
+"Q1134652": {
+"verdict": "no",
+"reason": "Ticketed theatre, no architectural interest",
+"by": "judge"
+},
+"Q11348247": {
+"verdict": "no",
+"reason": "Minor area inside Tokyo DisneySea, covered by park",
+"by": "judge"
+},
+"Q11350364": {
+"verdict": "no",
+"reason": "Area inside DisneySea",
+"by": "judge",
+"issue": "dup: Tokyo DisneySea"
+},
+"Q11350472": {
+"verdict": "no",
+"reason": "Strip theatre",
+"by": "judge"
 },
 "Q11350627": {
 "verdict": "meh",
 "reason": "Shinjuku Loft live house, music venue",
 "by": "fact-check"
 },
+"Q11353179": {
+"verdict": "meh",
+"reason": "Higuchi Ichiyo literary museum",
+"by": "judge"
+},
+"Q11354713": {
+"verdict": "meh",
+"reason": "Mitsui shrine by Sumida River, small",
+"by": "judge"
+},
+"Q11355120": {
+"verdict": "meh",
+"reason": "Shakujii temple",
+"by": "judge"
+},
+"Q11357080": {
+"verdict": "meh",
+"reason": "Corporate archives with small exhibit",
+"by": "judge"
+},
+"Q11357327": {
+"verdict": "no",
+"reason": "Department-store theatre, ticketed",
+"by": "judge"
+},
 "Q11357338": {
 "verdict": "meh",
 "reason": "Sangen-jaya, local bar district (Sankaku Chitai)",
+"by": "judge"
+},
+"Q11359993": {
+"verdict": "meh",
+"reason": "Snake shrine, local",
+"by": "judge"
+},
+"Q11360245": {
+"verdict": "meh",
+"reason": "Rental exhibition hall in Ueno Park",
 "by": "judge"
 },
 "Q11362056": {
@@ -299,10 +949,60 @@
 "reason": "Setagaya Park, local park with small steam locomotive",
 "by": "judge"
 },
+"Q11362095": {
+"verdict": "meh",
+"reason": "Earthwork remains of castle near Gotokuji",
+"by": "judge"
+},
+"Q11362100": {
+"verdict": "meh",
+"reason": "Small ward literary museum",
+"by": "judge"
+},
+"Q11363647": {
+"verdict": "no",
+"reason": "Government office building",
+"by": "judge"
+},
+"Q11363650": {
+"verdict": "no",
+"reason": "Government office building",
+"by": "judge"
+},
+"Q11363651": {
+"verdict": "no",
+"reason": "Government office building",
+"by": "judge"
+},
+"Q11363653": {
+"verdict": "no",
+"reason": "Government office building",
+"by": "judge"
+},
 "Q1136386": {
 "verdict": "no",
 "reason": "Animation company",
 "by": "fact-check"
+},
+"Q11364944": {
+"verdict": "meh",
+"reason": "Small local museum on Edo river checkpoint",
+"by": "judge"
+},
+"Q11366213": {
+"verdict": "no",
+"reason": "Residential district name",
+"by": "judge"
+},
+"Q11366789": {
+"verdict": "no",
+"reason": "Place name, nothing to see",
+"by": "judge"
+},
+"Q11367409": {
+"verdict": "no",
+"reason": "Shell mound site, almost nothing visible",
+"by": "judge"
 },
 "Q11367445": {
 "verdict": "meh",
@@ -314,10 +1014,52 @@
 "reason": "Marunouchi Toei, cinema",
 "by": "judge"
 },
+"Q11367942": {
+"verdict": "no",
+"reason": "Cinema",
+"by": "judge",
+"issue": "typo: Marunouchi Piccadilly"
+},
 "Q11368830": {
 "verdict": "no",
 "reason": "Duplicate of Q3342690 (Nogi Shrine and residence, same site)",
 "by": "fact-check"
+},
+"Q11369635": {
+"verdict": "meh",
+"reason": "Small private art museum",
+"by": "judge"
+},
+"Q11369831": {
+"verdict": "yes",
+"reason": "Home of the Tokyo Daibutsu",
+"by": "judge",
+"issue": "typo: Jōren-ji (Tokyo Daibutsu)"
+},
+"Q11370077": {
+"verdict": "yes",
+"reason": "Beautiful temple with nine Buddhas, autumn leaves",
+"by": "judge"
+},
+"Q11370953": {
+"verdict": "yes",
+"reason": "Famous for wisteria, Skytree views over pond",
+"by": "judge"
+},
+"Q11370961": {
+"verdict": "meh",
+"reason": "Local park with Kochikame statue",
+"by": "judge"
+},
+"Q11371013": {
+"verdict": "meh",
+"reason": "Kofun mound in Tamagawadai park",
+"by": "judge"
+},
+"Q11371049": {
+"verdict": "meh",
+"reason": "Hachioji temple, anime decor",
+"by": "judge"
 },
 "Q11371454": {
 "verdict": "meh",
@@ -329,19 +1071,170 @@
 "reason": "Shopping mall",
 "by": "fact-check"
 },
+"Q11371508": {
+"verdict": "meh",
+"reason": "Rural shrine",
+"by": "judge"
+},
 "Q11372569": {
 "verdict": "yes",
 "reason": "Gohyaku Rakan-ji, temple with hundreds of arhat statues",
 "by": "fact-check"
+},
+"Q11373756": {
+"verdict": "meh",
+"reason": "Large neighbourhood shrine",
+"by": "judge"
+},
+"Q11374577": {
+"verdict": "meh",
+"reason": "Small Keio railway museum for kids",
+"by": "judge",
+"issue": "wrongcat: museum"
+},
+"Q11376985": {
+"verdict": "yes",
+"reason": "Maneki-neko matchmaking shrine, popular",
+"by": "judge"
+},
+"Q11378221": {
+"verdict": "meh",
+"reason": "Neighbourhood shrine",
+"by": "judge"
+},
+"Q11378949": {
+"verdict": "meh",
+"reason": "Small museum on traditional rouge, niche",
+"by": "judge"
 },
 "Q11381448": {
 "verdict": "meh",
 "reason": "Historic Tokugawa-family temple, modest sight",
 "by": "fact-check"
 },
+"Q11381869": {
+"verdict": "meh",
+"reason": "Tsukudajima shrine, old-quarter charm",
+"by": "judge"
+},
+"Q11382880": {
+"verdict": "meh",
+"reason": "Painter's former atelier, small memorial",
+"by": "judge"
+},
+"Q11384365": {
+"verdict": "meh",
+"reason": "Small private art gallery, rotating shows",
+"by": "judge"
+},
+"Q1138457": {
+"verdict": "yes",
+"reason": "Venue to see Noh with English subtitles",
+"by": "judge"
+},
+"Q11386136": {
+"verdict": "meh",
+"reason": "Local Hachioji temple",
+"by": "judge"
+},
 "Q11391023": {
 "verdict": "meh",
 "reason": "Hachiman Bridge, old iron bridge in Koto, minor",
+"by": "judge"
+},
+"Q11391573": {
+"verdict": "meh",
+"reason": "Small municipal art museum in Hachioji",
+"by": "judge"
+},
+"Q11394514": {
+"verdict": "no",
+"reason": "Historic post town name, nothing left beyond Shinjuku Gyoen",
+"by": "judge"
+},
+"Q11394854": {
+"verdict": "meh",
+"reason": "Temple with oldest wooden building in 23 wards",
+"by": "judge"
+},
+"Q11394886": {
+"verdict": "meh",
+"reason": "Arakawa temple with Kan'ei-ji Black Gate",
+"by": "judge"
+},
+"Q11396206": {
+"verdict": "meh",
+"reason": "Stamp museum, niche",
+"by": "judge"
+},
+"Q11400774": {
+"verdict": "meh",
+"reason": "Free observation deck in ward hall",
+"by": "judge"
+},
+"Q11401205": {
+"verdict": "meh",
+"reason": "Local history museum in Asukayama Park",
+"by": "judge"
+},
+"Q11402307": {
+"verdict": "meh",
+"reason": "Neighbourhood shrine",
+"by": "judge"
+},
+"Q11405470": {
+"verdict": "meh",
+"reason": "Old aqueduct path, local walk",
+"by": "judge"
+},
+"Q11405795": {
+"verdict": "meh",
+"reason": "Small daimyo collection museum",
+"by": "judge"
+},
+"Q11407114": {
+"verdict": "meh",
+"reason": "Imperial Palace gate seen only from outside",
+"by": "judge"
+},
+"Q11407276": {
+"verdict": "no",
+"reason": "Place name, nothing to see",
+"by": "judge"
+},
+"Q11408792": {
+"verdict": "meh",
+"reason": "Old iron bridge, civil engineering heritage",
+"by": "judge"
+},
+"Q11408884": {
+"verdict": "no",
+"reason": "Ticketed theatre in toy store",
+"by": "judge"
+},
+"Q11410113": {
+"verdict": "meh",
+"reason": "Steel arch bridge over Sumida, minor",
+"by": "judge"
+},
+"Q11410144": {
+"verdict": "meh",
+"reason": "Shogun mausoleum at Kan'ei-ji, mostly closed",
+"by": "judge"
+},
+"Q11410210": {
+"verdict": "no",
+"reason": "Official residence, not open to visit",
+"by": "judge"
+},
+"Q11411934": {
+"verdict": "meh",
+"reason": "Showa-retro arcade floor in Decks Odaiba",
+"by": "judge"
+},
+"Q11411955": {
+"verdict": "yes",
+"reason": "Nakamura Fusetsu calligraphy museum in Negishi",
 "by": "judge"
 },
 "Q11417957": {
@@ -354,6 +1247,21 @@
 "reason": "Shinagawa Historical Museum, small local museum",
 "by": "judge"
 },
+"Q11418401": {
+"verdict": "meh",
+"reason": "Shinagawa temple with big Jizo, local",
+"by": "judge"
+},
+"Q11418419": {
+"verdict": "meh",
+"reason": "Shrine with Fuji-zuka and dragon torii, local",
+"by": "judge"
+},
+"Q11418909": {
+"verdict": "yes",
+"reason": "Kagurazaka Bishamonten, the street's landmark temple",
+"by": "judge"
+},
 "Q1141952": {
 "verdict": "yes",
 "reason": "Nihonbashi, the old merchant quarter around the Nihonbashi bridge and Mitsukoshi",
@@ -363,6 +1271,12 @@
 "verdict": "no",
 "reason": "Shiki Theatre Natsu, performance venue in Shiodome",
 "by": "judge"
+},
+"Q11421281": {
+"verdict": "no",
+"reason": "Closed for rebuilding 2023",
+"by": "judge",
+"issue": "closed: https://ja.wikipedia.org/wiki/国立演芸場"
 },
 "Q11422449": {
 "verdict": "meh",
@@ -384,15 +1298,93 @@
 "reason": "Saitama prefectural modern art museum, outside Tokyo, marginal",
 "by": "fact-check"
 },
+"Q11427321": {
+"verdict": "yes",
+"reason": "Famous iris garden",
+"by": "judge"
+},
+"Q11428997": {
+"verdict": "no",
+"reason": "Residential district name",
+"by": "judge"
+},
+"Q11430721": {
+"verdict": "meh",
+"reason": "Suburban science museum and planetarium",
+"by": "judge"
+},
+"Q11430753": {
+"verdict": "meh",
+"reason": "Small shrine with Tama River view",
+"by": "judge"
+},
 "Q11431231": {
 "verdict": "no",
 "reason": "Yako, district in Urayasu with nothing specific",
+"by": "judge"
+},
+"Q11431448": {
+"verdict": "meh",
+"reason": "Pedestrian bridge in Odaiba",
 "by": "judge"
 },
 "Q11431452": {
 "verdict": "meh",
 "reason": "Bayside park with Lucky Dragon No.5 exhibition hall and tropical greenhouse",
 "by": "fact-check"
+},
+"Q11432120": {
+"verdict": "meh",
+"reason": "Seaside park, local",
+"by": "judge"
+},
+"Q11433632": {
+"verdict": "meh",
+"reason": "Local Hachioji temple",
+"by": "judge"
+},
+"Q11433961": {
+"verdict": "meh",
+"reason": "Graves of Edo Confucian scholars, small historic site",
+"by": "judge"
+},
+"Q11434239": {
+"verdict": "meh",
+"reason": "Yoshizaka-designed seminar complex, niche architecture",
+"by": "judge"
+},
+"Q11434308": {
+"verdict": "no",
+"reason": "Magazine research library, not a visitor sight",
+"by": "judge",
+"issue": "wrongcat: museum"
+},
+"Q11435566": {
+"verdict": "no",
+"reason": "Office towers",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"Q11436418": {
+"verdict": "meh",
+"reason": "Shell mound site, now small park with monument",
+"by": "judge"
+},
+"Q11437923": {
+"verdict": "meh",
+"reason": "Wholesale produce market; Toyosu is the visitor market",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
+"Q11437973": {
+"verdict": "yes",
+"reason": "Small garden famous for autumn leaves",
+"by": "judge"
+},
+"Q11438265": {
+"verdict": "meh",
+"reason": "Minor plaque on 47 ronin seppuku site",
+"by": "judge"
 },
 "Q11441990": {
 "verdict": "meh",
@@ -404,9 +1396,39 @@
 "reason": "Otori Shrine in Adachi (35.809), small local shrine",
 "by": "judge"
 },
+"Q11443889": {
+"verdict": "meh",
+"reason": "Temple with Edo Rokujizo",
+"by": "judge"
+},
+"Q11445650": {
+"verdict": "meh",
+"reason": "Dam visitor centre at Lake Okutama",
+"by": "judge"
+},
+"Q11445954": {
+"verdict": "meh",
+"reason": "Faint castle earthworks inside Kuhonbutsu temple",
+"by": "judge"
+},
+"Q11446206": {
+"verdict": "meh",
+"reason": "Small narrow-interest museum",
+"by": "judge"
+},
+"Q11446930": {
+"verdict": "meh",
+"reason": "Local neighbourhood park",
+"by": "judge"
+},
 "Q11446931": {
 "verdict": "meh",
 "reason": "Myōshōji River, a small river walk through residential Nakano and Suginami",
+"by": "judge"
+},
+"Q11446948": {
+"verdict": "meh",
+"reason": "Large Horinouchi temple, Important Cultural Property gate",
 "by": "judge"
 },
 "Q11447015": {
@@ -414,9 +1436,39 @@
 "reason": "Myoko-ji, small local temple",
 "by": "judge"
 },
+"Q11452336": {
+"verdict": "meh",
+"reason": "Nakano temple, modest",
+"by": "judge"
+},
+"Q11452676": {
+"verdict": "meh",
+"reason": "Small kofun mound in Tamagawadai Park",
+"by": "judge"
+},
+"Q11456189": {
+"verdict": "no",
+"reason": "Ordinary Protestant church in Chiyoda",
+"by": "judge"
+},
+"Q11458826": {
+"verdict": "meh",
+"reason": "Mountain pass on Takao-Jinba hike",
+"by": "judge"
+},
+"Q11460717": {
+"verdict": "meh",
+"reason": "Small sculptor house-museum in Kodaira",
+"by": "judge"
+},
 "Q11463332": {
 "verdict": "yes",
 "reason": "Ogasawara Count's Mansion, historic Spanish-style mansion with restaurant",
+"by": "judge"
+},
+"Q11464175": {
+"verdict": "meh",
+"reason": "Shrine with Fuji-zuka mound",
 "by": "judge"
 },
 "Q11464224": {
@@ -424,14 +1476,111 @@
 "reason": "Historic local shrine in Tama, far west",
 "by": "fact-check"
 },
+"Q11468823": {
+"verdict": "yes",
+"reason": "Taisho house and garden in Shibamata",
+"by": "judge"
+},
 "Q11473108": {
 "verdict": "yes",
 "reason": "Taro Okamoto's former studio and house",
 "by": "fact-check"
 },
+"Q11475353": {
+"verdict": "meh",
+"reason": "Red 1924 sluice gate, photogenic but minor",
+"by": "judge"
+},
+"Q11476802": {
+"verdict": "no",
+"reason": "Archive documents, an object not a place",
+"by": "judge",
+"issue": "wrongcat: historic"
+},
+"Q11480479": {
+"verdict": "meh",
+"reason": "1929 Hibiya hall building, exterior only",
+"by": "judge"
+},
+"Q11480702": {
+"verdict": "meh",
+"reason": "Neighbourhood shrine at Ichigaya",
+"by": "judge"
+},
+"Q11480773": {
+"verdict": "meh",
+"reason": "Local Chofu shrine",
+"by": "judge"
+},
+"Q11481344": {
+"verdict": "meh",
+"reason": "Local Toshima temple",
+"by": "judge"
+},
+"Q11481391": {
+"verdict": "meh",
+"reason": "Shogun mausoleum at Kan'ei-ji, mostly closed",
+"by": "judge"
+},
+"Q11481437": {
+"verdict": "meh",
+"reason": "Local Sumida temple",
+"by": "judge"
+},
+"Q11481526": {
+"verdict": "meh",
+"reason": "Stone bridge over Nihonbashi River, minor",
+"by": "judge"
+},
+"Q11482172": {
+"verdict": "meh",
+"reason": "Local park",
+"by": "judge"
+},
 "Q11482436": {
 "verdict": "yes",
 "reason": "Masakado mound, famous Otemachi relic",
+"by": "judge"
+},
+"Q11482501": {
+"verdict": "meh",
+"reason": "Local castle-site park",
+"by": "judge"
+},
+"Q11485416": {
+"verdict": "meh",
+"reason": "Nerima temple, local",
+"by": "judge"
+},
+"Q11486011": {
+"verdict": "no",
+"reason": "Ticketed theatre",
+"by": "judge"
+},
+"Q11486027": {
+"verdict": "no",
+"reason": "Post-town name, nothing to see",
+"by": "judge",
+"issue": "typo: Fuchū-juku"
+},
+"Q11486046": {
+"verdict": "meh",
+"reason": "City art museum in park",
+"by": "judge"
+},
+"Q11486501": {
+"verdict": "meh",
+"reason": "Local Nippori temple",
+"by": "judge"
+},
+"Q11487463": {
+"verdict": "no",
+"reason": "Police memorial hall, not a sight",
+"by": "judge"
+},
+"Q11488086": {
+"verdict": "meh",
+"reason": "Large ancient pine at Zenyo-ji",
 "by": "judge"
 },
 "Q11489051": {
@@ -439,9 +1588,59 @@
 "reason": "Imperial residence inside palace grounds, not open to visitors",
 "by": "fact-check"
 },
+"Q11489567": {
+"verdict": "meh",
+"reason": "Small Marishiten temple in Ameyoko",
+"by": "judge"
+},
+"Q11492406": {
+"verdict": "meh",
+"reason": "Tiny Ebisu shrine",
+"by": "judge"
+},
+"Q11493833": {
+"verdict": "yes",
+"reason": "Atago Shrine with steep stone steps",
+"by": "judge"
+},
+"Q11493944": {
+"verdict": "meh",
+"reason": "Local Nerima temple",
+"by": "judge"
+},
+"Q11495238": {
+"verdict": "meh",
+"reason": "Parliament history museum, being rebuilt; minor",
+"by": "judge"
+},
+"Q11495425": {
+"verdict": "meh",
+"reason": "Shrine with mini Fuji amid Nishi-Shinjuku towers",
+"by": "judge"
+},
+"Q11495650": {
+"verdict": "yes",
+"reason": "Fukagawa Fudodo, striking temple with fire ritual",
+"by": "judge"
+},
+"Q11495806": {
+"verdict": "meh",
+"reason": "Neighbourhood temple",
+"by": "judge"
+},
 "Q11496314": {
 "verdict": "meh",
 "reason": "Tojo-tei, Matsudo in Chiba; villa, outside area",
+"by": "judge"
+},
+"Q11496415": {
+"verdict": "meh",
+"reason": "Specialist ceramics museum",
+"by": "judge"
+},
+"Q11499743": {
+"verdict": "meh",
+"reason": "Small ward history museum",
 "by": "judge"
 },
 "Q11501787": {
@@ -459,9 +1658,19 @@
 "reason": "Loft Plus One, event venue",
 "by": "judge"
 },
+"Q11501846": {
+"verdict": "no",
+"reason": "Municipal concert hall",
+"by": "judge"
+},
 "Q11501857": {
 "verdict": "meh",
 "reason": "Shinjuku Historical Museum, small local museum",
+"by": "judge"
+},
+"Q11501861": {
+"verdict": "meh",
+"reason": "Tiny contemporary art gallery",
 "by": "judge"
 },
 "Q11501868": {
@@ -474,14 +1683,78 @@
 "reason": "Local area with long shopping arcade, marginal",
 "by": "fact-check"
 },
+"Q115035571": {
+"verdict": "meh",
+"reason": "Shinsengumi museum in Hino, fan interest",
+"by": "judge"
+},
 "Q1150357": {
 "verdict": "yes",
 "reason": "Mixed-use complex with Suntory Museum of Art, 21_21 Design Sight and gardens (re-judged: the duplicate it was judged against is merged away)",
 "by": "review"
 },
+"Q11504652": {
+"verdict": "meh",
+"reason": "Nakasone villa, Ron-Yasu meeting site",
+"by": "judge"
+},
+"Q11506477": {
+"verdict": "no",
+"reason": "Museum closed 2020",
+"by": "judge",
+"issue": "closed: https://ja.wikipedia.org/wiki/日本サッカーミュージアム"
+},
+"Q11507543": {
+"verdict": "no",
+"reason": "Academic society, not a place",
+"by": "judge"
+},
+"Q11507563": {
+"verdict": "no",
+"reason": "Professional association office",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
 "Q11508443": {
 "verdict": "meh",
 "reason": "Japan Vertical Datum, origin marker near Diet, curiosity",
+"by": "judge"
+},
+"Q11509583": {
+"verdict": "meh",
+"reason": "Library with small museum",
+"by": "judge"
+},
+"Q11509587": {
+"verdict": "meh",
+"reason": "Small Shimbashi shrine",
+"by": "judge"
+},
+"Q11510539": {
+"verdict": "meh",
+"reason": "Truck/car museum, niche",
+"by": "judge"
+},
+"Q11510578": {
+"verdict": "meh",
+"reason": "Surviving post-town inn, Shinsengumi",
+"by": "judge",
+"issue": "typo: Hino-juku Honjin"
+},
+"Q11511019": {
+"verdict": "meh",
+"reason": "Small domed hall on Tama hill",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"Q11511023": {
+"verdict": "no",
+"reason": "Folk house in Urayasu, Chiba; outside Tokyo",
+"by": "judge"
+},
+"Q11511029": {
+"verdict": "no",
+"reason": "Folk house in Urayasu, Chiba; outside Tokyo",
 "by": "judge"
 },
 "Q11511031": {
@@ -494,9 +1767,54 @@
 "reason": "Cat Street, fashionable backstreet between Harajuku and Shibuya",
 "by": "fact-check"
 },
+"Q11511526": {
+"verdict": "no",
+"reason": "Cinema",
+"by": "judge"
+},
+"Q11512130": {
+"verdict": "yes",
+"reason": "Okamoto Tarō's giant mural in Shibuya Mark City",
+"by": "judge"
+},
 "Q11512300": {
 "verdict": "yes",
 "reason": "Meiji Maru, historic Meiji-era ship at Tokyo University of Marine Science",
+"by": "judge"
+},
+"Q11512308": {
+"verdict": "meh",
+"reason": "Redeveloped park",
+"by": "judge"
+},
+"Q11514016": {
+"verdict": "meh",
+"reason": "Small retro museum in Ome",
+"by": "judge"
+},
+"Q11514059": {
+"verdict": "meh",
+"reason": "Small memorial museum in Showa Kinen Park",
+"by": "judge"
+},
+"Q11515049": {
+"verdict": "no",
+"reason": "Ordinary road bridge",
+"by": "judge"
+},
+"Q11515494": {
+"verdict": "meh",
+"reason": "Neighbourhood temple",
+"by": "judge"
+},
+"Q11515709": {
+"verdict": "no",
+"reason": "Official residence, closed",
+"by": "judge"
+},
+"Q11516419": {
+"verdict": "no",
+"reason": "Tennis venue park",
 "by": "judge"
 },
 "Q11517304": {
@@ -504,10 +1822,36 @@
 "reason": "Sculptor's house and garden museum",
 "by": "fact-check"
 },
+"Q11518627": {
+"verdict": "meh",
+"reason": "Niche industry museum",
+"by": "judge"
+},
+"Q11519985": {
+"verdict": "no",
+"reason": "Shimokitazawa theatre, ticketed only",
+"by": "judge"
+},
 "Q11520109": {
 "verdict": "meh",
 "reason": "Temple associated with Meireki fire, now in Sugamo; minor",
 "by": "fact-check"
+},
+"Q11520364": {
+"verdict": "meh",
+"reason": "Kira residence site, 47 ronin plaque",
+"by": "judge"
+},
+"Q11521073": {
+"verdict": "meh",
+"reason": "Daikon temple near Asakusa, minor",
+"by": "judge",
+"issue": "typo: Matsuchiyama Shōden"
+},
+"Q115212362": {
+"verdict": "yes",
+"reason": "Local museum in striking Uchida Gothic building",
+"by": "judge"
 },
 "Q11521694": {
 "verdict": "meh",
@@ -519,14 +1863,75 @@
 "reason": "Tokyo Toy Museum, popular with families",
 "by": "judge"
 },
+"Q11524090": {
+"verdict": "yes",
+"reason": "Respected contemporary art gallery in Opera City",
+"by": "judge"
+},
 "Q11524181": {
 "verdict": "yes",
 "reason": "Tokyo Skytree Town complex at the Skytree",
 "by": "fact-check"
 },
+"Q11524461": {
+"verdict": "yes",
+"reason": "Popular ramen shop row at Tokyo Station",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
 "Q11524534": {
 "verdict": "no",
 "reason": "Immigration Bureau, government office",
+"by": "judge"
+},
+"Q11524667": {
+"verdict": "no",
+"reason": "University research institute",
+"by": "judge"
+},
+"Q11524717": {
+"verdict": "yes",
+"reason": "Popular central shrine for matchmaking",
+"by": "judge"
+},
+"Q11525002": {
+"verdict": "yes",
+"reason": "Bird reserve, good birding",
+"by": "judge"
+},
+"Q11525110": {
+"verdict": "meh",
+"reason": "Disaster-prevention park, learning centre",
+"by": "judge"
+},
+"Q11525123": {
+"verdict": "yes",
+"reason": "Geidai museum in Ueno",
+"by": "judge"
+},
+"Q11525229": {
+"verdict": "no",
+"reason": "Tram object, not a place",
+"by": "judge"
+},
+"Q11525278": {
+"verdict": "meh",
+"reason": "Archaeology centre with reconstructed dwellings, Tama",
+"by": "judge"
+},
+"Q11525324": {
+"verdict": "meh",
+"reason": "Earthquake/war memorial hall inside Yokoamicho Park",
+"by": "judge"
+},
+"Q11525336": {
+"verdict": "meh",
+"reason": "Free water science museum, kids",
+"by": "judge"
+},
+"Q11525339": {
+"verdict": "meh",
+"reason": "Free waterworks museum",
 "by": "judge"
 },
 "Q11525586": {
@@ -534,9 +1939,74 @@
 "reason": "Daigo Fukuryu Maru Exhibition Hall, museum housing the Lucky Dragon 5",
 "by": "judge"
 },
+"Q11525975": {
+"verdict": "meh",
+"reason": "Inari shrine with torii row, suburban",
+"by": "judge"
+},
+"Q115265693": {
+"verdict": "yes",
+"reason": "Art museum inside Tokyo Station brick building",
+"by": "judge"
+},
+"Q11527273": {
+"verdict": "meh",
+"reason": "Branch temple in Asakusa, little to see",
+"by": "judge"
+},
+"Q11527573": {
+"verdict": "meh",
+"reason": "Park by Sunshine City, former prison site",
+"by": "judge"
+},
+"Q11527629": {
+"verdict": "meh",
+"reason": "University founder memorial museum, niche",
+"by": "judge"
+},
+"Q11527865": {
+"verdict": "meh",
+"reason": "Takuan's temple in Shinagawa, little to see",
+"by": "judge"
+},
+"Q11528832": {
+"verdict": "meh",
+"reason": "Local Musashino shrine",
+"by": "judge"
+},
+"Q11530056": {
+"verdict": "meh",
+"reason": "Small private art museum",
+"by": "judge"
+},
 "Q11532638": {
 "verdict": "no",
 "reason": "Itabashi, an administrative ward",
+"by": "judge"
+},
+"Q11532661": {
+"verdict": "no",
+"reason": "Ward science education hall",
+"by": "judge"
+},
+"Q11532663": {
+"verdict": "meh",
+"reason": "Ward art museum, good shows, remote",
+"by": "judge"
+},
+"Q11533289": {
+"verdict": "meh",
+"reason": "Writer's house and garden",
+"by": "judge"
+},
+"Q11533314": {
+"verdict": "meh",
+"reason": "Local park on former forestry site",
+"by": "judge"
+},
+"Q11533893": {
+"verdict": "meh",
+"reason": "Cemetery with notable graves, cherry trees",
 "by": "judge"
 },
 "Q11534647": {
@@ -554,15 +2024,52 @@
 "reason": "Small temple, notable only during annual festival",
 "by": "fact-check"
 },
+"Q11540893": {
+"verdict": "meh",
+"reason": "Small shrine",
+"by": "judge"
+},
+"Q11546271": {
+"verdict": "meh",
+"reason": "Shirasu former home museum in Machida, niche",
+"by": "judge"
+},
+"Q11546336": {
+"verdict": "yes",
+"reason": "Ancient provincial temple area with ruins and spring path",
+"by": "judge"
+},
+"Q11546338": {
+"verdict": "meh",
+"reason": "Excavated temple foundations in a park",
+"by": "judge",
+"issue": "wrongcat: historic"
+},
 "Q11546354": {
 "verdict": "no",
 "reason": "Residential tower district in Kawasaki, no sights",
 "by": "fact-check"
 },
+"Q11546361": {
+"verdict": "meh",
+"reason": "Rare square-on-circle kofun, small site",
+"by": "judge",
+"issue": "wrongcat: historic"
+},
+"Q11546385": {
+"verdict": "meh",
+"reason": "Large suburban park near Ajinomoto Stadium",
+"by": "judge"
+},
 "Q11547673": {
 "verdict": "meh",
 "reason": "Small Roppongi Hills garden, minor",
 "by": "fact-check"
+},
+"Q11549875": {
+"verdict": "meh",
+"reason": "Small temple",
+"by": "judge"
 },
 "Q11549876": {
 "verdict": "meh",
@@ -572,6 +2079,32 @@
 "Q11550512": {
 "verdict": "meh",
 "reason": "Panasonic Shiodome Museum of Art, small museum, may be closed/relocated",
+"by": "judge"
+},
+"Q11551006": {
+"verdict": "no",
+"reason": "Umbrella concept for many gates, not one place",
+"by": "judge"
+},
+"Q11551063": {
+"verdict": "meh",
+"reason": "Small free ward zoo",
+"by": "judge"
+},
+"Q115515604": {
+"verdict": "no",
+"reason": "Electoral district",
+"by": "judge"
+},
+"Q11552234": {
+"verdict": "no",
+"reason": "Adult theatre, not a visitor sight",
+"by": "judge",
+"issue": "typo: Ikebukuro Mikado Theatre"
+},
+"Q11552247": {
+"verdict": "meh",
+"reason": "Station plaza park with Global Ring stage",
 "by": "judge"
 },
 "Q11555197": {
@@ -584,9 +2117,54 @@
 "reason": "Residential area",
 "by": "fact-check"
 },
+"Q11557233": {
+"verdict": "yes",
+"reason": "Famous Asakusa rakugo/comedy yose, institution",
+"by": "judge"
+},
+"Q11558212": {
+"verdict": "no",
+"reason": "In Urayasu, Chiba, outside Tokyo",
+"by": "judge"
+},
+"Q11558567": {
+"verdict": "meh",
+"reason": "Local park",
+"by": "judge"
+},
+"Q11558624": {
+"verdict": "meh",
+"reason": "New landfill bay park, sparse and remote",
+"by": "judge"
+},
+"Q11558954": {
+"verdict": "meh",
+"reason": "Shinagawa temple, rarely open",
+"by": "judge"
+},
+"Q11559100": {
+"verdict": "meh",
+"reason": "Local Asakusa temple",
+"by": "judge"
+},
 "Q11559505": {
 "verdict": "yes",
 "reason": "Fire Museum in Yotsuya, free and engaging",
+"by": "judge"
+},
+"Q11559939": {
+"verdict": "meh",
+"reason": "Castle earthworks near Jindaiji, few remains",
+"by": "judge"
+},
+"Q11560688": {
+"verdict": "meh",
+"reason": "Small Shirokane temple, Kiyomasa cult, little to see",
+"by": "judge"
+},
+"Q11561179": {
+"verdict": "meh",
+"reason": "Pocket park, Okubo monument",
 "by": "judge"
 },
 "Q11561268": {
@@ -594,14 +2172,34 @@
 "reason": "Kiyosu Bridge, historic Sumida bridge",
 "by": "judge"
 },
+"Q11561648": {
+"verdict": "no",
+"reason": "Cinema",
+"by": "judge"
+},
 "Q11561670": {
 "verdict": "meh",
 "reason": "Shopping complex, some views",
 "by": "fact-check"
 },
+"Q11561683": {
+"verdict": "yes",
+"reason": "Koen-dori, Shibuya's main shopping slope to Parco",
+"by": "judge"
+},
 "Q11561690": {
 "verdict": "no",
 "reason": "Shibuya City Hall, administrative building",
+"by": "judge"
+},
+"Q11561694": {
+"verdict": "yes",
+"reason": "Shirai Seiichi building, art museum",
+"by": "judge"
+},
+"Q11563685": {
+"verdict": "meh",
+"reason": "Folk craft museum on ICU campus, niche",
 "by": "judge"
 },
 "Q11565113": {
@@ -634,10 +2232,50 @@
 "reason": "Daikanyama area with Hillside Terrace and Sarugaku kofun",
 "by": "fact-check"
 },
+"Q11573004": {
+"verdict": "meh",
+"reason": "Local shrine near Asukayama",
+"by": "judge"
+},
+"Q11573006": {
+"verdict": "yes",
+"reason": "Fox legend shrine, Hiroshige subject",
+"by": "judge"
+},
+"Q11573963": {
+"verdict": "meh",
+"reason": "Obaku temple, Important Cultural Property hall",
+"by": "judge"
+},
 "Q11574811": {
 "verdict": "yes",
 "reason": "Ikuta Ryokuchi park, home to Minka-en, Fujiko F Fujio Museum, planetarium",
 "by": "fact-check"
+},
+"Q11577225": {
+"verdict": "meh",
+"reason": "Small literary museum",
+"by": "judge"
+},
+"Q11577234": {
+"verdict": "meh",
+"reason": "Jomon stone circle site in Machida",
+"by": "judge"
+},
+"Q11578268": {
+"verdict": "meh",
+"reason": "Squirrel park for kids",
+"by": "judge"
+},
+"Q11578292": {
+"verdict": "meh",
+"reason": "Small municipal literature museum",
+"by": "judge"
+},
+"Q11578302": {
+"verdict": "yes",
+"reason": "Major prints museum, good collection",
+"by": "judge"
 },
 "Q11579596": {
 "verdict": "meh",
@@ -647,6 +2285,16 @@
 "Q11579601": {
 "verdict": "meh",
 "reason": "Hakusan Shrine in Itabashi, small local shrine",
+"by": "judge"
+},
+"Q11579612": {
+"verdict": "no",
+"reason": "Ordinary arterial road",
+"by": "judge"
+},
+"Q11581649": {
+"verdict": "yes",
+"reason": "Rooftop garden spiralling over Ohashi Junction",
 "by": "judge"
 },
 "Q11581651": {
@@ -664,24 +2312,141 @@
 "reason": "Aioi Bridge, T-shaped historic bridge",
 "by": "judge"
 },
+"Q11582309": {
+"verdict": "meh",
+"reason": "Small calligraphy-poet museum",
+"by": "judge"
+},
+"Q11583299": {
+"verdict": "meh",
+"reason": "Temple of morning-glory fair",
+"by": "judge",
+"issue": "typo: Iriya Kishimojin"
+},
+"Q11584141": {
+"verdict": "meh",
+"reason": "Registered noh stage, performances only",
+"by": "judge"
+},
+"Q11590603": {
+"verdict": "meh",
+"reason": "Catholic church, local",
+"by": "judge"
+},
+"Q11591189": {
+"verdict": "meh",
+"reason": "Temple with Dazai's grave",
+"by": "judge"
+},
+"Q11595842": {
+"verdict": "meh",
+"reason": "Small shrine in Akihabara area",
+"by": "judge"
+},
+"Q11596855": {
+"verdict": "meh",
+"reason": "Restored kofun with stone chamber, Tama",
+"by": "judge"
+},
+"Q11596881": {
+"verdict": "meh",
+"reason": "Small shrine",
+"by": "judge"
+},
+"Q11597221": {
+"verdict": "meh",
+"reason": "Shrine with torii tunnel near Haneda",
+"by": "judge"
+},
+"Q115977950": {
+"verdict": "no",
+"reason": "Rental event venue for touring exhibitions, no own collection",
+"by": "judge"
+},
+"Q11598754": {
+"verdict": "yes",
+"reason": "Yumeji museum paired with Yayoi Museum",
+"by": "judge"
+},
+"Q11602795": {
+"verdict": "meh",
+"reason": "Local Kagurazaka shrine",
+"by": "judge"
+},
+"Q11603463": {
+"verdict": "meh",
+"reason": "Small neighbourhood shrine in Nihonbashi",
+"by": "judge"
+},
 "Q11603476": {
 "verdict": "meh",
 "reason": "Historic Tsukiji Catholic church building, minor",
 "by": "fact-check"
+},
+"Q11604957": {
+"verdict": "no",
+"reason": "Theatre hall above bookstore, ticketed events only",
+"by": "judge"
 },
 "Q11605492": {
 "verdict": "meh",
 "reason": "Paper Museum in Kita, niche",
 "by": "judge"
 },
+"Q11606978": {
+"verdict": "meh",
+"reason": "Small Silk Road museum in Hachioji",
+"by": "judge"
+},
+"Q11607153": {
+"verdict": "no",
+"reason": "Private members club, not open to public",
+"by": "judge"
+},
+"Q11607669": {
+"verdict": "meh",
+"reason": "Local temple",
+"by": "judge"
+},
+"Q11607671": {
+"verdict": "no",
+"reason": "PM residence, not open",
+"by": "judge"
+},
+"Q11608069": {
+"verdict": "meh",
+"reason": "Ward art museum, decent shows, local",
+"by": "judge"
+},
+"Q11608080": {
+"verdict": "no",
+"reason": "Castle site, now park/redevelopment, nothing to see",
+"by": "judge"
+},
+"Q11608086": {
+"verdict": "meh",
+"reason": "Natural monument tree",
+"by": "judge",
+"issue": "typo: Great Zelkova of Nerima Hakusan Shrine"
+},
 "Q11608171": {
 "verdict": "yes",
 "reason": "Nishiarai Daishi, major temple with famous peonies and festivals",
 "by": "fact-check"
 },
+"Q11610196": {
+"verdict": "meh",
+"reason": "Small municipal zoo",
+"by": "judge"
+},
 "Q11610224": {
 "verdict": "meh",
 "reason": "Hanegi Park, local park known for plum blossoms",
+"by": "judge"
+},
+"Q11610869": {
+"verdict": "meh",
+"reason": "Modern Catholic church in Yotsuya",
 "by": "judge"
 },
 "Q11611065": {
@@ -689,9 +2454,85 @@
 "reason": "Bridge with views over Kanda River",
 "by": "fact-check"
 },
+"Q11614601": {
+"verdict": "meh",
+"reason": "Kofun mound inside Shiba Park",
+"by": "judge"
+},
+"Q11614619": {
+"verdict": "meh",
+"reason": "Small shrine near Zojoji",
+"by": "judge"
+},
+"Q11614668": {
+"verdict": "meh",
+"reason": "Small Toshogu near Shiba Park",
+"by": "judge"
+},
+"Q11614676": {
+"verdict": "no",
+"reason": "Residential tower complex",
+"by": "judge"
+},
+"Q11616598": {
+"verdict": "meh",
+"reason": "Seaside park",
+"by": "judge"
+},
+"Q11618312": {
+"verdict": "meh",
+"reason": "Local Shinagawa shrine",
+"by": "judge"
+},
+"Q11618994": {
+"verdict": "meh",
+"reason": "Scholar's grave, minor",
+"by": "judge"
+},
+"Q11619212": {
+"verdict": "meh",
+"reason": "Local Machida shrine",
+"by": "judge"
+},
+"Q11620479": {
+"verdict": "meh",
+"reason": "Temple with Kira Yoshinaka grave, minor",
+"by": "judge"
+},
+"Q11621071": {
+"verdict": "meh",
+"reason": "Local museum with planetarium",
+"by": "judge"
+},
+"Q11621888": {
+"verdict": "meh",
+"reason": "Sumida River bridge, minor",
+"by": "judge"
+},
 "Q11623792": {
 "verdict": "yes",
 "reason": "Fujiko F. Fujio Museum, Doraemon museum in Kawasaki",
+"by": "judge"
+},
+"Q11625161": {
+"verdict": "meh",
+"reason": "Tokutomi Roka home and park",
+"by": "judge"
+},
+"Q11625489": {
+"verdict": "meh",
+"reason": "Local park",
+"by": "judge"
+},
+"Q116281743": {
+"verdict": "yes",
+"reason": "Top open-air observation deck",
+"by": "judge",
+"issue": "typo: Shibuya Sky"
+},
+"Q11628256": {
+"verdict": "meh",
+"reason": "Hattori Hanzo grave temple",
 "by": "judge"
 },
 "Q11628910": {
@@ -704,14 +2545,49 @@
 "reason": "Tokyo Fire Department, an organization",
 "by": "judge"
 },
+"Q11629662": {
+"verdict": "meh",
+"reason": "Hilltop park with Fuji view, local",
+"by": "judge"
+},
 "Q11629701": {
 "verdict": "yes",
 "reason": "Famous Saigo Takamori statue in Ueno Park",
 "by": "fact-check"
 },
+"Q11630556": {
+"verdict": "meh",
+"reason": "Neighbourhood temple",
+"by": "judge"
+},
 "Q11630974": {
 "verdict": "meh",
 "reason": "Kototoi Bridge, scenic Sumida bridge",
+"by": "judge"
+},
+"Q11631626": {
+"verdict": "no",
+"reason": "Office tower",
+"by": "judge"
+},
+"Q11631946": {
+"verdict": "no",
+"reason": "Ordinary road in Shinjuku",
+"by": "judge"
+},
+"Q11632258": {
+"verdict": "meh",
+"reason": "Small temple",
+"by": "judge"
+},
+"Q11633527": {
+"verdict": "no",
+"reason": "Imperial family cemetery, closed to public",
+"by": "judge"
+},
+"Q11633647": {
+"verdict": "yes",
+"reason": "Toyokawa Inari Tokyo, hundreds of fox statues in Akasaka",
 "by": "judge"
 },
 "Q11633916": {
@@ -724,9 +2600,19 @@
 "reason": "Maneki-neko temple",
 "by": "fact-check"
 },
+"Q11635080": {
+"verdict": "meh",
+"reason": "Temple, 2.26 graves",
+"by": "judge"
+},
 "Q11635414": {
 "verdict": "no",
 "reason": "Akasaka Estate, closed imperial grounds",
+"by": "judge"
+},
+"Q11635471": {
+"verdict": "yes",
+"reason": "Kengo Kuma-renewed shrine in Kagurazaka",
 "by": "judge"
 },
 "Q11635923": {
@@ -734,14 +2620,95 @@
 "reason": "Akabane, local izakaya district",
 "by": "judge"
 },
+"Q11636941": {
+"verdict": "meh",
+"reason": "Small ward insect/animal centre in Adachi, kids",
+"by": "judge"
+},
+"Q11636983": {
+"verdict": "meh",
+"reason": "Ward local museum",
+"by": "judge"
+},
+"Q11641611": {
+"verdict": "meh",
+"reason": "Ruined hilltop hall on Hachioji Silk Road trail",
+"by": "judge",
+"issue": "typo: Dōryōdō Ruins"
+},
+"Q11641863": {
+"verdict": "no",
+"reason": "Strip theatre in Shibuya",
+"by": "judge"
+},
+"Q11645747": {
+"verdict": "meh",
+"reason": "Kofun mound in park",
+"by": "judge"
+},
+"Q11646320": {
+"verdict": "meh",
+"reason": "Neighbourhood temple",
+"by": "judge"
+},
+"Q11646485": {
+"verdict": "meh",
+"reason": "Small Toranomon shrine among towers",
+"by": "judge"
+},
+"Q11647638": {
+"verdict": "meh",
+"reason": "Old Shibuya shrine, small",
+"by": "judge"
+},
 "Q11648348": {
 "verdict": "meh",
 "reason": "Suzugamori execution grounds, grim historic site",
 "by": "judge"
 },
+"Q11649416": {
+"verdict": "yes",
+"reason": "Historic Ueno rakugo yose hall, cultural institution",
+"by": "judge"
+},
+"Q11650653": {
+"verdict": "meh",
+"reason": "Pocket park in Shoto with pond",
+"by": "judge"
+},
+"Q11651343": {
+"verdict": "meh",
+"reason": "Small shrine with Fuji-zuka",
+"by": "judge"
+},
+"Q11653679": {
+"verdict": "meh",
+"reason": "Large Azabu Zen temple with Kannon, local",
+"by": "judge"
+},
 "Q11654956": {
 "verdict": "yes",
 "reason": "Monzennakachō, Tomioka Hachimangū and Fukagawa Fudōdō temple town",
+"by": "judge"
+},
+"Q11655265": {
+"verdict": "no",
+"reason": "Mitsubishi private guesthouse, not open",
+"by": "judge"
+},
+"Q11657213": {
+"verdict": "meh",
+"reason": "Rural shrine",
+"by": "judge"
+},
+"Q11657218": {
+"verdict": "meh",
+"reason": "Local shrine in Asagaya",
+"by": "judge"
+},
+"Q11657681": {
+"verdict": "meh",
+"reason": "Local Tachikawa shrine",
 "by": "judge"
 },
 "Q116601": {
@@ -754,9 +2721,39 @@
 "reason": "Dentsu Shiki Theatre Umi, performance venue only",
 "by": "judge"
 },
+"Q11660727": {
+"verdict": "meh",
+"reason": "Temple with Edo Rokujizo statue",
+"by": "judge"
+},
+"Q11660761": {
+"verdict": "meh",
+"reason": "Small Yushima temple",
+"by": "judge"
+},
+"Q11661217": {
+"verdict": "meh",
+"reason": "Local park",
+"by": "judge"
+},
+"Q11661344": {
+"verdict": "no",
+"reason": "Generic avenue",
+"by": "judge"
+},
 "Q11661908": {
 "verdict": "meh",
 "reason": "Seisho-ji, Zen temple near Atago, modest",
+"by": "judge"
+},
+"Q11662005": {
+"verdict": "meh",
+"reason": "Local history museum in Ome",
+"by": "judge"
+},
+"Q11662605": {
+"verdict": "meh",
+"reason": "Local Chofu shrine",
 "by": "judge"
 },
 "Q11664822": {
@@ -779,9 +2776,40 @@
 "reason": "Komaba Park with former Maeda family Western mansion",
 "by": "fact-check"
 },
+"Q11668368": {
+"verdict": "meh",
+"reason": "Sumida River bridge, minor",
+"by": "judge"
+},
+"Q11668442": {
+"verdict": "meh",
+"reason": "Small shrine with mini Fuji mound",
+"by": "judge"
+},
+"Q11668853": {
+"verdict": "meh",
+"reason": "Small temple; the 'why' describes the Koenji neighbourhood, not temple",
+"by": "judge"
+},
+"Q11669138": {
+"verdict": "meh",
+"reason": "Fuchu temple, some old buildings",
+"by": "judge"
+},
 "Q11672880": {
 "verdict": "meh",
 "reason": "Takanawa Great Wooden Gate site, small relic",
+"by": "judge"
+},
+"Q11672881": {
+"verdict": "meh",
+"reason": "1933 fire station with tower, exterior only",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"Q11675149": {
+"verdict": "meh",
+"reason": "Small shrine known for its festival",
 "by": "judge"
 },
 "Q11676284": {
@@ -789,10 +2817,52 @@
 "reason": "Otori Shrine, home of the famous Tori-no-Ichi fair in Asakusa",
 "by": "judge"
 },
+"Q11677380": {
+"verdict": "meh",
+"reason": "Small temple, Kasuga no Tsubone grave",
+"by": "judge"
+},
+"Q116842873": {
+"verdict": "meh",
+"reason": "Small pretty Japanese garden",
+"by": "judge",
+"issue": "typo: Mejiro Garden"
+},
+"Q116917907": {
+"verdict": "meh",
+"reason": "Commercial samurai experience museum",
+"by": "judge"
+},
+"Q116921556": {
+"verdict": "yes",
+"reason": "Art Aquarium goldfish installation museum in Ginza",
+"by": "judge"
+},
+"Q117100545": {
+"verdict": "no",
+"reason": "Former valley, built over by Azabudai Hills",
+"by": "judge"
+},
 "Q117148543": {
 "verdict": "yes",
 "reason": "Major Harry Potter studio tour (re-judged: the duplicate it was judged against is merged away)",
 "by": "review"
+},
+"Q117424691": {
+"verdict": "meh",
+"reason": "Small ward local exhibit room",
+"by": "judge"
+},
+"Q118114706": {
+"verdict": "meh",
+"reason": "Small rebuilt shrine among Coredo Muromachi towers",
+"by": "judge"
+},
+"Q118233280": {
+"verdict": "meh",
+"reason": "Park on former Toshimaen site, next to Harry Potter studio",
+"by": "judge",
+"issue": "typo: Nerima Castle Ruins Park"
 },
 "Q1185910": {
 "verdict": "meh",
@@ -849,6 +2919,11 @@
 "reason": "Popular park with lake",
 "by": "fact-check"
 },
+"Q120174882": {
+"verdict": "meh",
+"reason": "Small Fuji mound at shrine",
+"by": "judge"
+},
 "Q1201889": {
 "verdict": "meh",
 "reason": "Complex with concert hall and art gallery",
@@ -869,6 +2944,11 @@
 "reason": "Major park next to Meiji Shrine",
 "by": "fact-check"
 },
+"Q120451522": {
+"verdict": "no",
+"reason": "Marker of former ferry, nothing to see",
+"by": "judge"
+},
 "Q1205090": {
 "verdict": "yes",
 "reason": "Architecture boulevard",
@@ -884,9 +2964,29 @@
 "reason": "Harry Potter studio tour, major attraction",
 "by": "fact-check"
 },
+"Q122929555": {
+"verdict": "meh",
+"reason": "Small narrow-interest museum",
+"by": "judge"
+},
+"Q122999527": {
+"verdict": "no",
+"reason": "Entertainment hall complex, ticketed",
+"by": "judge"
+},
+"Q123090537": {
+"verdict": "meh",
+"reason": "Small botanical garden by temple remains",
+"by": "judge"
+},
 "Q123195608": {
 "verdict": "yes",
 "reason": "Kuroda Memorial Hall, Ueno art building by Kuroda Seiki",
+"by": "judge"
+},
+"Q123309852": {
+"verdict": "yes",
+"reason": "Kuma-designed Kiki's Delivery Service author museum",
 "by": "judge"
 },
 "Q1233913": {
@@ -904,9 +3004,29 @@
 "reason": "Soto Zen head temple in Tsurumi, near Tokyo/Kawasaki, open to visitors",
 "by": "fact-check"
 },
+"Q125101172": {
+"verdict": "meh",
+"reason": "Small kofun in Komae",
+"by": "judge"
+},
+"Q125145599": {
+"verdict": "meh",
+"reason": "Small kofun in Komae",
+"by": "judge"
+},
+"Q126417093": {
+"verdict": "yes",
+"reason": "Roppongi Hills observation deck",
+"by": "judge"
+},
 "Q1268102": {
 "verdict": "no",
 "reason": "Kasumigaseki, government ministry district",
+"by": "judge"
+},
+"Q127692420": {
+"verdict": "yes",
+"reason": "Kuma-designed Meiji Jingu treasures museum",
 "by": "judge"
 },
 "Q1307058": {
@@ -939,15 +3059,47 @@
 "reason": "Popular hiking mountain day trip with temple",
 "by": "fact-check"
 },
+"Q133225949": {
+"verdict": "meh",
+"reason": "University marine museum",
+"by": "judge"
+},
 "Q1332496": {
 "verdict": "no",
 "reason": "Ōtemachi, office district",
+"by": "judge"
+},
+"Q133257623": {
+"verdict": "meh",
+"reason": "Small local museum",
+"by": "judge"
+},
+"Q133261415": {
+"verdict": "meh",
+"reason": "Small archaeology display room",
+"by": "judge",
+"issue": "typo: Machida City Archaeology Room"
+},
+"Q133272975": {
+"verdict": "no",
+"reason": "Exhibition room within Tamagawadai Park",
+"by": "judge",
+"issue": "dup: Tamagawadai tumulus (1053)"
+},
+"Q133288913": {
+"verdict": "meh",
+"reason": "Old treasure house, rarely open",
 "by": "judge"
 },
 "Q1338856": {
 "verdict": "yes",
 "reason": "Diet building with free public tours",
 "by": "fact-check"
+},
+"Q1347299": {
+"verdict": "meh",
+"reason": "Salaryman izakaya district by the station",
+"by": "judge"
 },
 "Q1358767": {
 "verdict": "yes",
@@ -989,10 +3141,20 @@
 "reason": "Concert hall only for ticketed performances; Opera City is the complex",
 "by": "judge"
 },
+"Q136707259": {
+"verdict": "meh",
+"reason": "Niche jade museum",
+"by": "judge"
+},
 "Q1369225": {
 "verdict": "no",
 "reason": "Closed Oct 2023 for rebuilding",
 "by": "fact-check"
+},
+"Q137455763": {
+"verdict": "meh",
+"reason": "Kappabashi landmark statue",
+"by": "judge"
 },
 "Q1376701": {
 "verdict": "yes",
@@ -1004,6 +3166,16 @@
 "reason": "Historic Western-style park",
 "by": "fact-check"
 },
+"Q138306823": {
+"verdict": "no",
+"reason": "Ice rink sports venue",
+"by": "judge"
+},
+"Q138448067": {
+"verdict": "no",
+"reason": "Comedy troupe, not a place",
+"by": "judge"
+},
 "Q1384780": {
 "verdict": "meh",
 "reason": "Shrine with garden near Harajuku",
@@ -1014,9 +3186,54 @@
 "reason": "Preserved icebreaker ship, free",
 "by": "fact-check"
 },
+"Q139250219": {
+"verdict": "meh",
+"reason": "Trick art museum in Odaiba, kitsch",
+"by": "judge"
+},
+"Q139495827": {
+"verdict": "no",
+"reason": "Commercial cooking class",
+"by": "judge"
+},
+"Q139728288": {
+"verdict": "meh",
+"reason": "Registered prewar building, exterior only",
+"by": "judge"
+},
+"Q139731135": {
+"verdict": "meh",
+"reason": "Early Showa building, exterior only",
+"by": "judge"
+},
+"Q139814437": {
+"verdict": "meh",
+"reason": "Author memorial room inside Taito library",
+"by": "judge"
+},
+"Q139973974": {
+"verdict": "yes",
+"reason": "Popular JAL hangar tour and museum at Haneda",
+"by": "judge"
+},
+"Q140025038": {
+"verdict": "meh",
+"reason": "Letterpress printing museum, niche",
+"by": "judge"
+},
+"Q140042196": {
+"verdict": "yes",
+"reason": "Olympic museum by the National Stadium",
+"by": "judge"
+},
 "Q140447904": {
 "verdict": "no",
 "reason": "Fushimi-yagura, inside Imperial Palace, hard to access (duplicate of Palace)",
+"by": "judge"
+},
+"Q140692564": {
+"verdict": "meh",
+"reason": "Exhibition space in Azabudai Hills",
 "by": "judge"
 },
 "Q1413736": {
@@ -1024,9 +3241,19 @@
 "reason": "Tama Zoological Park, big zoo",
 "by": "judge"
 },
+"Q141837872": {
+"verdict": "no",
+"reason": "Cinema",
+"by": "judge"
+},
 "Q1432565": {
 "verdict": "yes",
 "reason": "Mount Mitake, shrine mountain, popular hiking",
+"by": "judge"
+},
+"Q1442645": {
+"verdict": "meh",
+"reason": "Small Shiba shrine",
 "by": "judge"
 },
 "Q1457455": {
@@ -1044,6 +3271,16 @@
 "reason": "Major Kawasaki temple",
 "by": "fact-check"
 },
+"Q15121515": {
+"verdict": "meh",
+"reason": "Small mosque",
+"by": "judge"
+},
+"Q1528356": {
+"verdict": "meh",
+"reason": "Small art museum inside furniture store",
+"by": "judge"
+},
 "Q1534481": {
 "verdict": "yes",
 "reason": "Large Edo temple with original halls",
@@ -1059,15 +3296,36 @@
 "reason": "Small free University of Tokyo museum, niche",
 "by": "fact-check"
 },
+"Q1567084": {
+"verdict": "meh",
+"reason": "Local ridge park, Totoro association",
+"by": "judge"
+},
 "Q15711857": {
 "verdict": "no",
 "reason": "Restaurant",
 "by": "fact-check"
 },
+"Q1577196": {
+"verdict": "no",
+"reason": "Scientific instrument, not visitable",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
+"Q15961648": {
+"verdict": "yes",
+"reason": "Moving museum on the 1945 Tokyo firebombing",
+"by": "judge"
+},
 "Q1599020": {
 "verdict": "meh",
 "reason": "Preserved Meiji training ship on university campus",
 "by": "fact-check"
+},
+"Q16141818": {
+"verdict": "no",
+"reason": "Theatre, ticketed only",
+"by": "judge"
 },
 "Q1614504": {
 "verdict": "yes",
@@ -1089,6 +3347,11 @@
 "reason": "Bridge with walkway",
 "by": "fact-check"
 },
+"Q164895": {
+"verdict": "no",
+"reason": "List of shrines, not a place",
+"by": "judge"
+},
 "Q1649688": {
 "verdict": "yes",
 "reason": "MOT, Museum of Contemporary Art Tokyo",
@@ -1102,6 +3365,11 @@
 "Q16724433": {
 "verdict": "meh",
 "reason": "Toranomon Hills Mori Tower, observation deck-ish; mild interest",
+"by": "judge"
+},
+"Q16872707": {
+"verdict": "meh",
+"reason": "Small JMA weather museum",
 "by": "judge"
 },
 "Q1689258": {
@@ -1129,10 +3397,87 @@
 "reason": "EX Theater Roppongi, event venue (closed)",
 "by": "judge"
 },
+"Q17209701": {
+"verdict": "meh",
+"reason": "Small manga artist museum in Morishita",
+"by": "judge"
+},
+"Q17210727": {
+"verdict": "meh",
+"reason": "Racing museum at Fuchu racecourse",
+"by": "judge"
+},
+"Q17211727": {
+"verdict": "meh",
+"reason": "Private art museum in Machida",
+"by": "judge"
+},
 "Q17211768": {
 "verdict": "yes",
 "reason": "Nijubashi, iconic Imperial Palace bridge view",
 "by": "fact-check"
+},
+"Q17215255": {
+"verdict": "meh",
+"reason": "Neighbourhood temple",
+"by": "judge"
+},
+"Q17216772": {
+"verdict": "meh",
+"reason": "Preserved farmhouse in Komae",
+"by": "judge"
+},
+"Q17218754": {
+"verdict": "meh",
+"reason": "Yanaka temple with large bronze Buddha",
+"by": "judge"
+},
+"Q17220332": {
+"verdict": "yes",
+"reason": "Sejima-designed Hokusai museum",
+"by": "judge"
+},
+"Q17220560": {
+"verdict": "meh",
+"reason": "Small kofun mound in Ueno Park",
+"by": "judge"
+},
+"Q17221056": {
+"verdict": "meh",
+"reason": "Local suburban park",
+"by": "judge"
+},
+"Q17224188": {
+"verdict": "meh",
+"reason": "Free corporate pharmaceutical museum",
+"by": "judge"
+},
+"Q17225229": {
+"verdict": "meh",
+"reason": "Postal museum in Solamachi",
+"by": "judge"
+},
+"Q17228804": {
+"verdict": "meh",
+"reason": "Small preserved Showa house museum",
+"by": "judge"
+},
+"Q17229781": {
+"verdict": "meh",
+"reason": "Local children's science museum",
+"by": "judge"
+},
+"Q17230481": {
+"verdict": "no",
+"reason": "Closed 2019",
+"by": "judge",
+"issue": "closed: https://en.wikipedia.org/wiki/Amuse_Museum"
+},
+"Q17239410": {
+"verdict": "no",
+"reason": "Closed 2020",
+"by": "judge",
+"issue": "closed: https://ja.wikipedia.org/wiki/青梅赤塚不二夫会館"
 },
 "Q1760591": {
 "verdict": "yes",
@@ -1179,6 +3524,11 @@
 "reason": "Kyōbashi, office area with the Artizon Museum nearby",
 "by": "judge"
 },
+"Q18337440": {
+"verdict": "meh",
+"reason": "Small anime studio museum",
+"by": "judge"
+},
 "Q183536": {
 "verdict": "yes",
 "reason": "Iconic 1958 lattice tower with observation decks",
@@ -1194,10 +3544,25 @@
 "reason": "Famous loyal-dog statue at Shibuya",
 "by": "fact-check"
 },
+"Q18700589": {
+"verdict": "meh",
+"reason": "Small Roppongi branch shrine",
+"by": "judge"
+},
 "Q1889010": {
 "verdict": "yes",
 "reason": "Classic Edo stroll garden",
 "by": "fact-check"
+},
+"Q19340630": {
+"verdict": "meh",
+"reason": "Small ceramics museum, narrow interest",
+"by": "judge"
+},
+"Q1954709": {
+"verdict": "meh",
+"reason": "Small literature museum in Komaba, narrow interest",
+"by": "judge"
 },
 "Q1956181": {
 "verdict": "meh",
@@ -1224,6 +3589,22 @@
 "reason": "Tekigaiso Park, Konoe residence, minor",
 "by": "judge"
 },
+"Q20043132": {
+"verdict": "meh",
+"reason": "Edo-period headman farmhouse",
+"by": "judge"
+},
+"Q20043894": {
+"verdict": "no",
+"reason": "Corporate telecom archive, narrow interest",
+"by": "judge"
+},
+"Q20043945": {
+"verdict": "no",
+"reason": "Private Meiji residence, not open to public",
+"by": "judge",
+"issue": "typo: Akagane Goten (Old Isono Residence)"
+},
 "Q20045092": {
 "verdict": "meh",
 "reason": "Suginami Historical Museum, small local museum",
@@ -1233,6 +3614,16 @@
 "verdict": "meh",
 "reason": "Large Olympic park",
 "by": "fact-check"
+},
+"Q2036364": {
+"verdict": "no",
+"reason": "LDS temple, not open to visitors",
+"by": "judge"
+},
+"Q20748918": {
+"verdict": "meh",
+"reason": "Small nori history museum",
+"by": "judge"
 },
 "Q2090752": {
 "verdict": "meh",
@@ -1244,10 +3635,57 @@
 "reason": "Ryogoku Fireworks Museum, small",
 "by": "judge"
 },
+"Q21018838": {
+"verdict": "meh",
+"reason": "Meiji missionary house on Meiji Gakuin campus",
+"by": "judge"
+},
+"Q21018910": {
+"verdict": "meh",
+"reason": "Small historic hall, niche",
+"by": "judge"
+},
+"Q21018928": {
+"verdict": "yes",
+"reason": "Tora-san museum, Shibamata",
+"by": "judge"
+},
+"Q21019048": {
+"verdict": "no",
+"reason": "Cinema closed 2016",
+"by": "judge",
+"issue": "closed: https://ja.wikipedia.org/wiki/シネマライズ"
+},
+"Q21019073": {
+"verdict": "meh",
+"reason": "Small Yotsuya temple",
+"by": "judge"
+},
+"Q21019078": {
+"verdict": "meh",
+"reason": "Ward local museum",
+"by": "judge"
+},
+"Q21019215": {
+"verdict": "no",
+"reason": "Office building",
+"by": "judge"
+},
+"Q21019310": {
+"verdict": "meh",
+"reason": "Small camera museum near Hanzomon, niche interest",
+"by": "judge"
+},
 "Q21019351": {
 "verdict": "meh",
 "reason": "Retro Showa-era building full of izakaya and massage parlours, cult interest",
 "by": "fact-check"
+},
+"Q21019634": {
+"verdict": "meh",
+"reason": "Small writer's house museum in Mitaka",
+"by": "judge",
+"issue": "wrongcat: museum"
 },
 "Q21083961": {
 "verdict": "yes",
@@ -1259,30 +3697,108 @@
 "reason": "Department store",
 "by": "fact-check"
 },
+"Q2115862": {
+"verdict": "meh",
+"reason": "Small Ueno Park shrine",
+"by": "judge"
+},
 "Q211861": {
 "verdict": "yes",
 "reason": "Waterfront entertainment island",
 "by": "fact-check"
+},
+"Q2145662": {
+"verdict": "no",
+"reason": "Official residence, not open",
+"by": "judge"
+},
+"Q21653539": {
+"verdict": "no",
+"reason": "Shibuya live music club, ticketed venue only",
+"by": "judge",
+"issue": "wrongcat: entertainment"
 },
 "Q217475": {
 "verdict": "meh",
 "reason": "Institution, but Arrows visitor gallery is free to see",
 "by": "fact-check"
 },
+"Q22118632": {
+"verdict": "no",
+"reason": "Registered building, exterior only, minor",
+"by": "judge"
+},
+"Q22118823": {
+"verdict": "no",
+"reason": "Minor registered building",
+"by": "judge"
+},
+"Q22118947": {
+"verdict": "no",
+"reason": "Cinema, in Yokohama",
+"by": "judge"
+},
+"Q22119178": {
+"verdict": "meh",
+"reason": "Kappabashi kappa temple, quirky but small",
+"by": "judge"
+},
+"Q22119349": {
+"verdict": "meh",
+"reason": "Local shrine with carvings",
+"by": "judge"
+},
+"Q22119401": {
+"verdict": "meh",
+"reason": "Small temple",
+"by": "judge"
+},
 "Q22119884": {
 "verdict": "meh",
 "reason": "Nitta Shrine, local Ota shrine with Yoichi legend",
 "by": "judge"
+},
+"Q22120358": {
+"verdict": "meh",
+"reason": "Local museum on Freedom and People's Rights movement",
+"by": "judge"
+},
+"Q22120359": {
+"verdict": "no",
+"reason": "City museum closed 2019",
+"by": "judge",
+"issue": "closed: https://www.city.machida.tokyo.jp/bunka/bunka_geijutsu/cul/museum/index.html"
+},
+"Q22120454": {
+"verdict": "meh",
+"reason": "Small town local museum",
+"by": "judge"
+},
+"Q22124501": {
+"verdict": "meh",
+"reason": "Anime statues outside Oizumi station",
+"by": "judge",
+"issue": "wrongcat: sight"
 },
 "Q22704279": {
 "verdict": "no",
 "reason": "Sky Mile Tower, Yokohama office tower, outside area",
 "by": "judge"
 },
+"Q23044791": {
+"verdict": "no",
+"reason": "Ambassador's residence, not open",
+"by": "judge"
+},
 "Q236680": {
 "verdict": "no",
 "reason": "Administrative ward",
 "by": "fact-check"
+},
+"Q2374140": {
+"verdict": "yes",
+"reason": "Fine art museum and garden, Tale of Genji scrolls",
+"by": "judge"
 },
 "Q2378708": {
 "verdict": "yes",
@@ -1309,9 +3825,24 @@
 "reason": "Urawa cathedral, outside Tokyo in Saitama, modern church",
 "by": "judge"
 },
+"Q24859574": {
+"verdict": "meh",
+"reason": "Edo magistrate residence, local history",
+"by": "judge"
+},
+"Q24862403": {
+"verdict": "yes",
+"reason": "Natsume Soseki memorial museum on his house site",
+"by": "judge"
+},
 "Q24862867": {
 "verdict": "no",
 "reason": "Gunkan Building, minor modern building, not a destination",
+"by": "judge"
+},
+"Q24869244": {
+"verdict": "meh",
+"reason": "Small private Shinsengumi archive, limited opening",
 "by": "judge"
 },
 "Q24874167": {
@@ -1319,10 +3850,31 @@
 "reason": "Science Tokyo Museum, small university museum",
 "by": "judge"
 },
+"Q24876140": {
+"verdict": "no",
+"reason": "Ordinary Ginza shopping mall",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
+"Q24895832": {
+"verdict": "meh",
+"reason": "Small earthquake museum in Yokoamicho Park",
+"by": "judge"
+},
 "Q249139": {
 "verdict": "yes",
 "reason": "Grand Jodo temple with Tokugawa graves beside Tokyo Tower",
 "by": "fact-check"
+},
+"Q2538644": {
+"verdict": "meh",
+"reason": "Pass below Mount Jinba, trailhead",
+"by": "judge"
+},
+"Q25470397": {
+"verdict": "no",
+"reason": "Working mosque, not a sight",
+"by": "judge"
 },
 "Q2613265": {
 "verdict": "meh",
@@ -1349,6 +3901,11 @@
 "reason": "Inside Tokyo Disneyland theme park (park itself is the destination)",
 "by": "fact-check"
 },
+"Q2744001": {
+"verdict": "no",
+"reason": "Tokyo Disneyland ride, in Chiba not Tokyo",
+"by": "judge"
+},
 "Q2750171": {
 "verdict": "meh",
 "reason": "Tozen-ji, historic temple, first British legation site",
@@ -1374,6 +3931,11 @@
 "reason": "Sports park, local",
 "by": "judge"
 },
+"Q28312009": {
+"verdict": "meh",
+"reason": "Small archive gallery beside Iwasaki house, rotating shows",
+"by": "judge"
+},
 "Q283196": {
 "verdict": "yes",
 "reason": "1914 red-brick Marunouchi building, Important Cultural Property, top sight in every guide",
@@ -1384,9 +3946,24 @@
 "reason": "War museum at Yasukuni",
 "by": "fact-check"
 },
+"Q2856049": {
+"verdict": "yes",
+"reason": "Large park, top cherry blossom spot, Edo-Tokyo museum",
+"by": "judge"
+},
 "Q28683525": {
 "verdict": "meh",
 "reason": "Isetan, flagship department store; historic Shinjuku building",
+"by": "judge"
+},
+"Q28684231": {
+"verdict": "no",
+"reason": "Tiny cinema",
+"by": "judge"
+},
+"Q28685861": {
+"verdict": "meh",
+"reason": "Edo Castle gate in Kitanomaru Park",
 "by": "judge"
 },
 "Q28685888": {
@@ -1397,6 +3974,11 @@
 "Q2868748": {
 "verdict": "yes",
 "reason": "Atago Shrine, steep Shussei stairs and city views",
+"by": "judge"
+},
+"Q28690678": {
+"verdict": "meh",
+"reason": "Famous retro arcade, cult interest",
 "by": "judge"
 },
 "Q2870807": {
@@ -1424,6 +4006,17 @@
 "reason": "Manseibashi bridge and mAAch ecute in old railway arches",
 "by": "fact-check"
 },
+"Q2913602": {
+"verdict": "no",
+"reason": "Office tower at Tokyo Station, no observation deck",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"Q2913606": {
+"verdict": "no",
+"reason": "Waste incineration plant",
+"by": "judge"
+},
 "Q2913644": {
 "verdict": "yes",
 "reason": "Nittele Tower hosts the Miyazaki-designed Ghibli giant clock",
@@ -1433,6 +4026,11 @@
 "verdict": "meh",
 "reason": "Ward office with free 25F observation lounge (view of Mt Fuji/Skytree)",
 "by": "fact-check"
+},
+"Q29408066": {
+"verdict": "meh",
+"reason": "Local Nichiren temple",
+"by": "judge"
 },
 "Q29570077": {
 "verdict": "meh",
@@ -1473,6 +4071,11 @@
 "verdict": "yes",
 "reason": "Aquarium in Shinagawa",
 "by": "fact-check"
+},
+"Q30644211": {
+"verdict": "meh",
+"reason": "Local folk museum",
+"by": "judge"
 },
 "Q3076188": {
 "verdict": "yes",
@@ -1524,10 +4127,27 @@
 "reason": "Business/nightlife district with no specific sights",
 "by": "fact-check"
 },
+"Q30921752": {
+"verdict": "no",
+"reason": "Attraction inside the park",
+"by": "judge",
+"issue": "dup: Tokyo DisneySea"
+},
+"Q30921756": {
+"verdict": "no",
+"reason": "Show inside DisneySea, covered by the park pin",
+"by": "judge"
+},
 "Q30922481": {
 "verdict": "meh",
 "reason": "Shibuya Stream complex with Shibuya River walkway, mild interest",
 "by": "fact-check"
+},
+"Q30922759": {
+"verdict": "meh",
+"reason": "Ancient zelkova on Mitake route",
+"by": "judge",
+"issue": "typo: Mitake Jindai Keyaki"
 },
 "Q30925115": {
 "verdict": "yes",
@@ -1539,6 +4159,16 @@
 "reason": "Small Worlds Tokyo miniature museum",
 "by": "fact-check"
 },
+"Q30934236": {
+"verdict": "yes",
+"reason": "Legoland Discovery Centre in Odaiba, family attraction",
+"by": "judge"
+},
+"Q30938116": {
+"verdict": "meh",
+"reason": "Small Waseda university museum",
+"by": "judge"
+},
 "Q3120746": {
 "verdict": "meh",
 "reason": "Station area with bookshop/instrument streets, Hijiribashi views; marginal on its own",
@@ -1548,6 +4178,11 @@
 "verdict": "yes",
 "reason": "Kan'ei-ji, historic Tokugawa temple in Ueno",
 "by": "fact-check"
+},
+"Q3122707": {
+"verdict": "meh",
+"reason": "Small Mita temple",
+"by": "judge"
 },
 "Q3126680": {
 "verdict": "yes",
@@ -1559,6 +4194,11 @@
 "reason": "Hachiman Shrine in Itabashi/Kita area, minor",
 "by": "judge"
 },
+"Q3135503": {
+"verdict": "yes",
+"reason": "Beautiful old shrine in Akasaka",
+"by": "judge"
+},
 "Q3137192": {
 "verdict": "yes",
 "reason": "Shibamata Taishakuten, temple and Tora-san old town",
@@ -1568,6 +4208,12 @@
 "verdict": "meh",
 "reason": "Takadanobaba, student and ramen district",
 "by": "judge"
+},
+"Q3162465": {
+"verdict": "yes",
+"reason": "Fine daimyo stroll garden in Mejiro",
+"by": "judge",
+"issue": "typo: Higo Hosokawa Garden"
 },
 "Q3176144": {
 "verdict": "yes",
@@ -1584,6 +4230,11 @@
 "reason": "Koenji, vintage clothing and live-music neighbourhood",
 "by": "fact-check"
 },
+"Q3193657": {
+"verdict": "meh",
+"reason": "Local shrine",
+"by": "judge"
+},
 "Q3197507": {
 "verdict": "meh",
 "reason": "Kissho-ji, large historic temple in Komagome, quiet",
@@ -1597,6 +4248,17 @@
 "Q3275957": {
 "verdict": "yes",
 "reason": "Kagurazaka, sloping street of former geisha lanes, French bistros and small shrines",
+"by": "judge"
+},
+"Q3276449": {
+"verdict": "yes",
+"reason": "Mount Takao natural park, top day hike",
+"by": "judge",
+"issue": "dup: Mount Takao (Takao area entries)"
+},
+"Q3296031": {
+"verdict": "meh",
+"reason": "Small Takanawa shrine",
 "by": "judge"
 },
 "Q3329572": {
@@ -1618,6 +4280,16 @@
 "verdict": "yes",
 "reason": "Japanese Sword Museum in Ryogoku (Kyu-Yasuda garden)",
 "by": "fact-check"
+},
+"Q3330210": {
+"verdict": "yes",
+"reason": "Reopened tea-ceremony art museum with garden",
+"by": "judge"
+},
+"Q3335477": {
+"verdict": "yes",
+"reason": "Tsukiji shrine with giant lion heads",
+"by": "judge"
 },
 "Q3342690": {
 "verdict": "yes",
@@ -1644,6 +4316,16 @@
 "reason": "Area with some interest",
 "by": "fact-check"
 },
+"Q3425473": {
+"verdict": "meh",
+"reason": "Small neighbourhood temple",
+"by": "judge"
+},
+"Q3461609": {
+"verdict": "meh",
+"reason": "Temple, first French legation",
+"by": "judge"
+},
 "Q3482309": {
 "verdict": "no",
 "reason": "Office tower",
@@ -1658,6 +4340,22 @@
 "verdict": "no",
 "reason": "Person, not a place",
 "by": "fact-check"
+},
+"Q3503320": {
+"verdict": "yes",
+"reason": "Popular shrine for safe childbirth, busy on dog days",
+"by": "judge"
+},
+"Q3506650": {
+"verdict": "no",
+"reason": "Tokyo Disneyland attraction, in Chiba not Tokyo",
+"by": "judge",
+"issue": "wrongcat: entertainment"
+},
+"Q3514174": {
+"verdict": "meh",
+"reason": "Local shrine",
+"by": "judge"
 },
 "Q3522204": {
 "verdict": "no",
@@ -1674,6 +4372,16 @@
 "reason": "Toyosu, home of the Toyosu fish market and teamLab Planets",
 "by": "judge"
 },
+"Q3541298": {
+"verdict": "no",
+"reason": "Residential area; its enwiki views are bot traffic (1.5M vs 4k on jawiki)",
+"by": "judge"
+},
+"Q3541303": {
+"verdict": "yes",
+"reason": "Biggest park in the 23 wards, iris fields, waterside",
+"by": "judge"
+},
 "Q3541528": {
 "verdict": "no",
 "reason": "Ohashi, a generic bridge/junction name",
@@ -1684,14 +4392,29 @@
 "reason": "Upscale residential area near Nakameguro, marginal",
 "by": "fact-check"
 },
+"Q3571318": {
+"verdict": "yes",
+"reason": "Oldest Tenmangu in Kanto, one of three great Kanto Tenmangu",
+"by": "judge"
+},
 "Q3575225": {
 "verdict": "meh",
 "reason": "Zenpuku-ji, Minato temple with a giant ginkgo and Fukuzawa grave",
 "by": "judge"
 },
+"Q3575233": {
+"verdict": "meh",
+"reason": "Setagaya temple, local",
+"by": "judge"
+},
 "Q3578021": {
 "verdict": "no",
 "reason": "Imperial College of Engineering, historic institution, site only",
+"by": "judge"
+},
+"Q3594031": {
+"verdict": "meh",
+"reason": "Waseda campus garden, limited access",
 "by": "judge"
 },
 "Q3736155": {
@@ -1704,14 +4427,61 @@
 "reason": "Sazae-san creator museum, notable niche museum",
 "by": "fact-check"
 },
+"Q3788661": {
+"verdict": "meh",
+"reason": "Small private ukiyo-e museum, irregular opening",
+"by": "judge"
+},
+"Q3788846": {
+"verdict": "no",
+"reason": "Closed since 2019 for rebuilding",
+"by": "judge",
+"issue": "closed: https://ja.wikipedia.org/wiki/講談社野間記念館"
+},
+"Q3788869": {
+"verdict": "meh",
+"reason": "Media art gallery in Opera City",
+"by": "judge"
+},
+"Q3788883": {
+"verdict": "yes",
+"reason": "National museum of wartime and postwar daily life",
+"by": "judge"
+},
+"Q3788904": {
+"verdict": "meh",
+"reason": "Fuchu open-air local museum, plum garden",
+"by": "judge"
+},
 "Q3789149": {
 "verdict": "yes",
 "reason": "Mingei folk crafts museum",
 "by": "fact-check"
 },
+"Q3815442": {
+"verdict": "yes",
+"reason": "Leading ukiyo-e museum in Harajuku",
+"by": "judge"
+},
 "Q3815450": {
 "verdict": "meh",
 "reason": "Meguro Museum of Art, small local museum",
+"by": "judge"
+},
+"Q3815458": {
+"verdict": "yes",
+"reason": "Art museum in reconstructed Conder 1894 brick building",
+"by": "judge"
+},
+"Q3815479": {
+"verdict": "no",
+"reason": "Museum closed",
+"by": "judge",
+"issue": "closed: https://en.wikipedia.org/wiki/New_Otani_Art_Museum"
+},
+"Q3815510": {
+"verdict": "meh",
+"reason": "Small music box museum",
 "by": "judge"
 },
 "Q3815581": {
@@ -1724,6 +4494,21 @@
 "reason": "Takanawa Imperial Residence, historic mansion not widely open",
 "by": "judge"
 },
+"Q38266999": {
+"verdict": "meh",
+"reason": "Architectural model warehouse, niche",
+"by": "judge"
+},
+"Q38276497": {
+"verdict": "meh",
+"reason": "Neighbourhood temple",
+"by": "judge"
+},
+"Q38277897": {
+"verdict": "meh",
+"reason": "Small literary memorial museum, niche",
+"by": "judge"
+},
 "Q386246": {
 "verdict": "meh",
 "reason": "Notable arena and architecture; interior for events only",
@@ -1734,10 +4519,25 @@
 "reason": "Sogakudo, historic hall in Ueno, concert venue",
 "by": "judge"
 },
+"Q3891462": {
+"verdict": "meh",
+"reason": "JAL safety museum, reservation only, niche",
+"by": "judge"
+},
 "Q3892314": {
 "verdict": "yes",
 "reason": "Setagaya Art Museum in Kinuta Park",
 "by": "fact-check"
+},
+"Q3892342": {
+"verdict": "meh",
+"reason": "Maekawa-designed hall, mainly ticketed concerts",
+"by": "judge"
+},
+"Q3915272": {
+"verdict": "yes",
+"reason": "1907 American missionary house, rare Western wooden building, free",
+"by": "judge"
 },
 "Q3915461": {
 "verdict": "yes",
@@ -1749,9 +4549,19 @@
 "reason": "Taito Shitamachi Museum, recreated Taisho-era homes (check status: closed for renovation from 2023)",
 "by": "fact-check"
 },
+"Q3915469": {
+"verdict": "yes",
+"reason": "Mario Botta-designed contemporary art museum",
+"by": "judge"
+},
 "Q3915473": {
 "verdict": "yes",
 "reason": "Showa Memorial Park, huge park with flower displays",
+"by": "judge"
+},
+"Q3951945": {
+"verdict": "yes",
+"reason": "Elizabethan-style theatre museum on Waseda campus",
 "by": "judge"
 },
 "Q412824": {
@@ -1774,14 +4584,34 @@
 "reason": "Chidorigafuchi moat, top cherry-blossom spot with boats",
 "by": "fact-check"
 },
+"Q42311550": {
+"verdict": "meh",
+"reason": "Pocket park",
+"by": "judge"
+},
 "Q42311591": {
 "verdict": "meh",
 "reason": "Park beside Tokyo Tower; views of tower",
 "by": "fact-check"
 },
+"Q42312615": {
+"verdict": "meh",
+"reason": "Pleasant waterside park in Oji",
+"by": "judge"
+},
+"Q42313037": {
+"verdict": "meh",
+"reason": "Riverside local park",
+"by": "judge"
+},
 "Q430349": {
 "verdict": "meh",
 "reason": "Nishi-Shinjuku, skyscraper district; the Metropolitan Government observatories are listed separately",
+"by": "judge"
+},
+"Q43100006": {
+"verdict": "no",
+"reason": "Small ticketed theatre",
 "by": "judge"
 },
 "Q4329112": {
@@ -1794,10 +4624,21 @@
 "reason": "International Library of Children's Literature, Ueno historic building",
 "by": "judge"
 },
+"Q4346458": {
+"verdict": "no",
+"reason": "Research institute, not a visitor site",
+"by": "judge",
+"issue": "wrongcat: museum"
+},
 "Q4385619": {
 "verdict": "no",
 "reason": "Sony Building demolished 2017 (now Ginza Sony Park)",
 "by": "fact-check"
+},
+"Q4388023": {
+"verdict": "meh",
+"reason": "Tropical greenhouse dome in Yumenoshima, pleasant but minor",
+"by": "judge"
 },
 "Q4388146": {
 "verdict": "yes",
@@ -1809,25 +4650,86 @@
 "reason": "Park with Setagaya Art Museum",
 "by": "fact-check"
 },
+"Q4388784": {
+"verdict": "yes",
+"reason": "Large park with ponds, boating, Edo-era atmosphere",
+"by": "judge"
+},
+"Q4404489": {
+"verdict": "meh",
+"reason": "Small Shinjuku garden",
+"by": "judge"
+},
 "Q4404495": {
 "verdict": "yes",
 "reason": "Chinzanso garden, famed hotel garden open to public",
 "by": "fact-check"
+},
+"Q4409942": {
+"verdict": "no",
+"reason": "Theatre/cinema",
+"by": "judge"
+},
+"Q4410410": {
+"verdict": "no",
+"reason": "Ticketed theatre, no architectural interest",
+"by": "judge"
 },
 "Q4410434": {
 "verdict": "yes",
 "reason": "Major contemporary art museum",
 "by": "fact-check"
 },
+"Q4473948": {
+"verdict": "meh",
+"reason": "Murano Togo interior, ticketed theatre",
+"by": "judge"
+},
+"Q4474025": {
+"verdict": "no",
+"reason": "Ticketed theatre, renamed, no visitor interest",
+"by": "judge",
+"issue": "typo: Tokyo Globe Theatre"
+},
+"Q4503914": {
+"verdict": "no",
+"reason": "Small municipal theatre",
+"by": "judge"
+},
+"Q458122": {
+"verdict": "meh",
+"reason": "Small local park with mound",
+"by": "judge"
+},
 "Q468122": {
 "verdict": "no",
 "reason": "Person (General Nogi), not a place",
 "by": "fact-check"
 },
+"Q4700365": {
+"verdict": "meh",
+"reason": "Small botanical garden in Itabashi",
+"by": "judge"
+},
+"Q4700961": {
+"verdict": "yes",
+"reason": "Akikawa Hills natural park, hikes",
+"by": "judge"
+},
 "Q477675": {
 "verdict": "meh",
 "reason": "National Diet Library, a research library; marginal for visitors",
 "by": "fact-check"
+},
+"Q4778641": {
+"verdict": "no",
+"reason": "Defunct historic cinema",
+"by": "judge"
+},
+"Q4791114": {
+"verdict": "yes",
+"reason": "Hilly landscaped park in Azabu",
+"by": "judge"
 },
 "Q4832008": {
 "verdict": "yes",
@@ -1838,6 +4740,22 @@
 "verdict": "meh",
 "reason": "Kachidoki Bridge, historic bascule bridge",
 "by": "judge"
+},
+"Q48519399": {
+"verdict": "meh",
+"reason": "Small Omotesando temple",
+"by": "judge"
+},
+"Q48521463": {
+"verdict": "meh",
+"reason": "Aoyama temple with Kuma Kengo facade",
+"by": "judge"
+},
+"Q48750542": {
+"verdict": "no",
+"reason": "Theatre, closed",
+"by": "judge",
+"issue": "closed: https://en.wikipedia.org/wiki/IHI_Stage_Around_Tokyo"
 },
 "Q48752023": {
 "verdict": "meh",
@@ -1859,6 +4777,11 @@
 "reason": "Historic red gate",
 "by": "fact-check"
 },
+"Q49173570": {
+"verdict": "meh",
+"reason": "Inaccessible Edo battery island, seen from Odaiba",
+"by": "judge"
+},
 "Q4925165": {
 "verdict": "yes",
 "reason": "Major aquarium",
@@ -1867,6 +4790,11 @@
 "Q49333121": {
 "verdict": "yes",
 "reason": "Edo-era Odaiba battery island, historic fort ruins in Odaiba Marine Park",
+"by": "judge"
+},
+"Q49509425": {
+"verdict": "yes",
+"reason": "Tidal flats and beach, Ramsar wetland",
 "by": "judge"
 },
 "Q496733": {
@@ -1904,6 +4832,11 @@
 "reason": "Preserved Lucky Dragon 5 fishing boat, Bikini Atoll H-bomb victim; see Exhibition Hall",
 "by": "judge"
 },
+"Q5127953": {
+"verdict": "no",
+"reason": "Preserved train object at research institute, rarely viewable",
+"by": "judge"
+},
 "Q51371009": {
 "verdict": "yes",
 "reason": "National Film Archive of Japan, museum in Kyobashi",
@@ -1914,9 +4847,39 @@
 "reason": "Meiji Memorial Picture Gallery, historic gallery in Outer Garden",
 "by": "judge"
 },
+"Q5158903": {
+"verdict": "meh",
+"reason": "Garden and museum of botanist Makino, pleasant but minor",
+"by": "judge"
+},
+"Q5206990": {
+"verdict": "no",
+"reason": "Cinema",
+"by": "judge"
+},
+"Q5229878": {
+"verdict": "no",
+"reason": "Theatre at Maihama, in Chiba not Tokyo",
+"by": "judge"
+},
 "Q52728642": {
 "verdict": "meh",
 "reason": "Nakamura Hachiman Shrine, small Nerima shrine",
+"by": "judge"
+},
+"Q52729136": {
+"verdict": "meh",
+"reason": "Small Hachiman shrine in Hachioji",
+"by": "judge"
+},
+"Q5307955": {
+"verdict": "meh",
+"reason": "Serious museum of narrow interest, far suburbs",
+"by": "judge"
+},
+"Q5318379": {
+"verdict": "no",
+"reason": "Ice arena",
 "by": "judge"
 },
 "Q532302": {
@@ -1979,6 +4942,11 @@
 "reason": "Odaiba Marine Park, bay views, Statue of Liberty and Rainbow Bridge",
 "by": "judge"
 },
+"Q5368597": {
+"verdict": "yes",
+"reason": "Large water/amusement park in Akiruno",
+"by": "judge"
+},
 "Q5368622": {
 "verdict": "meh",
 "reason": "Spa/shopping complex at Tokyo Dome City",
@@ -1994,6 +4962,11 @@
 "reason": "Major district with Sunshine City etc.",
 "by": "fact-check"
 },
+"Q545397": {
+"verdict": "meh",
+"reason": "Neighbourhood shrine",
+"by": "judge"
+},
 "Q548911": {
 "verdict": "no",
 "reason": "Legislative institution (Diet Building itself is the sight)",
@@ -2004,15 +4977,50 @@
 "reason": "Akasaka Blitz music venue closed 2020",
 "by": "fact-check"
 },
+"Q55522587": {
+"verdict": "meh",
+"reason": "Modern giant Buddha at Hachioji temple, out of the way",
+"by": "judge"
+},
 "Q555255": {
 "verdict": "yes",
 "reason": "Akasaka Palace state guest house, open to public tours",
 "by": "fact-check"
 },
+"Q55526821": {
+"verdict": "meh",
+"reason": "Architecture gallery, niche interest",
+"by": "judge"
+},
+"Q55533460": {
+"verdict": "meh",
+"reason": "Temple, Heusken grave",
+"by": "judge"
+},
+"Q55533542": {
+"verdict": "yes",
+"reason": "Frank Lloyd Wright's Myōnichikan school building, open to visitors",
+"by": "judge"
+},
 "Q5557026": {
 "verdict": "yes",
 "reason": "Urban nature preserve",
 "by": "fact-check"
+},
+"Q56025796": {
+"verdict": "meh",
+"reason": "Small war memorial museum",
+"by": "judge"
+},
+"Q56348411": {
+"verdict": "meh",
+"reason": "Jomon site park, little to see",
+"by": "judge"
+},
+"Q564461": {
+"verdict": "no",
+"reason": "Cinema/theatre building",
+"by": "judge"
 },
 "Q564554": {
 "verdict": "yes",
@@ -2023,6 +5031,11 @@
 "verdict": "yes",
 "reason": "Amusement park",
 "by": "fact-check"
+},
+"Q57304509": {
+"verdict": "no",
+"reason": "Cinema; Godzilla head covered by Kabukicho entry",
+"by": "judge"
 },
 "Q576781": {
 "verdict": "yes",
@@ -2039,14 +5052,39 @@
 "reason": "Museum and most venues closed for long-term redevelopment since 2023",
 "by": "fact-check"
 },
+"Q59268117": {
+"verdict": "meh",
+"reason": "Preserved Yanaka sake shop, tiny annex",
+"by": "judge"
+},
+"Q5926916": {
+"verdict": "meh",
+"reason": "University medicinal garden, limited opening",
+"by": "judge"
+},
 "Q5926934": {
 "verdict": "meh",
 "reason": "Teikyo medicinal garden, small, limited access",
 "by": "judge"
 },
+"Q5926941": {
+"verdict": "meh",
+"reason": "University medicinal plant garden",
+"by": "judge"
+},
 "Q595153": {
 "verdict": "yes",
 "reason": "Shibuya, the shopping and nightlife district around the Scramble Crossing",
+"by": "judge"
+},
+"Q5977267": {
+"verdict": "meh",
+"reason": "Broad natural park area",
+"by": "judge"
+},
+"Q59960711": {
+"verdict": "yes",
+"reason": "Kawai Gyokudo museum and garden by Mitake gorge",
 "by": "judge"
 },
 "Q602942": {
@@ -2094,6 +5132,26 @@
 "reason": "Tokyo's oldest and most famous temple",
 "by": "fact-check"
 },
+"Q6188203": {
+"verdict": "no",
+"reason": "Modern congregation",
+"by": "judge"
+},
+"Q629966": {
+"verdict": "meh",
+"reason": "Local Minato temple",
+"by": "judge"
+},
+"Q63138385": {
+"verdict": "meh",
+"reason": "Small Meguro temple",
+"by": "judge"
+},
+"Q63148045": {
+"verdict": "meh",
+"reason": "Small Nihonbashi shrine, Bettara-ichi",
+"by": "judge"
+},
 "Q63788026": {
 "verdict": "meh",
 "reason": "Suwa Shrine in Tachikawa, small local shrine",
@@ -2104,14 +5162,60 @@
 "reason": "Hotel",
 "by": "fact-check"
 },
+"Q64015472": {
+"verdict": "meh",
+"reason": "Small temple known for bush clover in autumn",
+"by": "judge"
+},
+"Q6403923": {
+"verdict": "meh",
+"reason": "Ordinary metropolitan park beside MOT",
+"by": "judge"
+},
+"Q6435146": {
+"verdict": "meh",
+"reason": "Koyasan branch temple in Takanawa, little to see",
+"by": "judge"
+},
+"Q64989690": {
+"verdict": "meh",
+"reason": "Romanesque campus hall at Hitotsubashi, exterior mostly",
+"by": "judge",
+"issue": "typo: Kanematsu Auditorium"
+},
 "Q65038183": {
 "verdict": "no",
 "reason": "Tokyo Aquatics Centre, event venue",
 "by": "judge"
 },
+"Q65044325": {
+"verdict": "no",
+"reason": "Tokyo DisneySea area, located in Chiba not Tokyo",
+"by": "judge"
+},
 "Q65046459": {
 "verdict": "meh",
 "reason": "Fantasy Springs, themed port in DisneySea; not a standalone place",
+"by": "judge"
+},
+"Q65249364": {
+"verdict": "no",
+"reason": "Soka Gakkai facility",
+"by": "judge"
+},
+"Q65266322": {
+"verdict": "no",
+"reason": "Imperial family residence, not visitable",
+"by": "judge"
+},
+"Q65272034": {
+"verdict": "meh",
+"reason": "Instrument museum, narrow interest",
+"by": "judge"
+},
+"Q65277546": {
+"verdict": "meh",
+"reason": "Bamboo grove park, local",
 "by": "judge"
 },
 "Q653433": {
@@ -2129,6 +5233,26 @@
 "reason": "National science museum (temporarily closed Oct 2026-spring 2027 for refurbishment)",
 "by": "fact-check"
 },
+"Q657896": {
+"verdict": "no",
+"reason": "Hotel and convention hall",
+"by": "judge"
+},
+"Q6587237": {
+"verdict": "yes",
+"reason": "Meguro Fudo temple, atmospheric grounds",
+"by": "judge"
+},
+"Q6587259": {
+"verdict": "yes",
+"reason": "Azalea hillside amphitheatre temple",
+"by": "judge"
+},
+"Q6587276": {
+"verdict": "yes",
+"reason": "Mountaintop shrine on Mount Mitake",
+"by": "judge"
+},
 "Q6587312": {
 "verdict": "meh",
 "reason": "Takahata Fudo (Kongo-ji), Hino temple famed for hydrangeas; coordinates in Minato suspect",
@@ -2144,14 +5268,44 @@
 "reason": "Prime Minister's Residence, not open to visit",
 "by": "judge"
 },
+"Q65941212": {
+"verdict": "yes",
+"reason": "Dedicated Kusama museum, timed tickets, popular",
+"by": "judge"
+},
+"Q6629664": {
+"verdict": "meh",
+"reason": "Large suburban park",
+"by": "judge"
+},
+"Q6629688": {
+"verdict": "meh",
+"reason": "Local park",
+"by": "judge"
+},
 "Q6630072": {
 "verdict": "meh",
 "reason": "Pleasant local park with ponds, source of Zenpukuji River",
 "by": "fact-check"
 },
+"Q6630094": {
+"verdict": "meh",
+"reason": "Local park in Koto",
+"by": "judge"
+},
+"Q6630114": {
+"verdict": "yes",
+"reason": "Riverside cherry blossom park with Skytree views",
+"by": "judge"
+},
 "Q6630204": {
 "verdict": "meh",
 "reason": "Shiokaze Park, Odaiba waterfront park",
+"by": "judge"
+},
+"Q6631424": {
+"verdict": "yes",
+"reason": "Edo-era plum garden in Hino",
 "by": "judge"
 },
 "Q6631448": {
@@ -2168,6 +5322,11 @@
 "verdict": "yes",
 "reason": "Imperial Palace East Gardens, Edo Castle remains, free",
 "by": "fact-check"
+},
+"Q6632026": {
+"verdict": "meh",
+"reason": "Machida park, lotus pond",
+"by": "judge"
 },
 "Q665216": {
 "verdict": "yes",
@@ -2194,9 +5353,34 @@
 "reason": "Iconic fashion mall",
 "by": "fact-check"
 },
+"Q6884419": {
+"verdict": "yes",
+"reason": "Rooftop park and mall with Shibuya Yokocho",
+"by": "judge"
+},
+"Q6921518": {
+"verdict": "yes",
+"reason": "Popular day hike with white horse statue summit",
+"by": "judge"
+},
 "Q6940153": {
 "verdict": "meh",
 "reason": "Musashi Imperial Graveyard, imperial tombs in Hachioji, minor",
+"by": "judge"
+},
+"Q6941729": {
+"verdict": "yes",
+"reason": "Park with Earthquake memorial hall and museum",
+"by": "judge"
+},
+"Q698078": {
+"verdict": "meh",
+"reason": "Waseda shrine with nice gate, local interest",
+"by": "judge"
+},
+"Q6983548": {
+"verdict": "meh",
+"reason": "Suburban park, nature for locals",
 "by": "judge"
 },
 "Q699579": {
@@ -2239,6 +5423,11 @@
 "reason": "Historic old-town district",
 "by": "fact-check"
 },
+"Q728781": {
+"verdict": "yes",
+"reason": "Hosokawa clan art museum beside Higo Hosokawa garden",
+"by": "judge"
+},
 "Q730179": {
 "verdict": "no",
 "reason": "Animation company (office), not a visitor site",
@@ -2264,6 +5453,11 @@
 "reason": "Art Deco mansion museum with garden",
 "by": "fact-check"
 },
+"Q746052": {
+"verdict": "yes",
+"reason": "Ginza, Tokyo's grand shopping district",
+"by": "judge"
+},
 "Q746216": {
 "verdict": "yes",
 "reason": "Ueno Park, museums and cherry blossoms",
@@ -2284,6 +5478,12 @@
 "reason": "Reconstructed station with small free museum",
 "by": "fact-check"
 },
+"Q76843738": {
+"verdict": "yes",
+"reason": "Miyazaki-designed giant clock at Nittele",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
 "Q776863": {
 "verdict": "yes",
 "reason": "Major national garden, cherry blossoms",
@@ -2292,6 +5492,16 @@
 "Q7797685": {
 "verdict": "no",
 "reason": "Three Palace Sanctuaries, inside Imperial Palace, closed",
+"by": "judge"
+},
+"Q7813834": {
+"verdict": "no",
+"reason": "Modern congregation, not a sight",
+"by": "judge"
+},
+"Q78491509": {
+"verdict": "meh",
+"reason": "Artificial waterfall in Shinjuku Central Park",
 "by": "judge"
 },
 "Q793432": {
@@ -2304,20 +5514,45 @@
 "reason": "Meiji-dori is a long road with nothing specific",
 "by": "judge"
 },
+"Q803939": {
+"verdict": "meh",
+"reason": "Small neighbourhood temple",
+"by": "judge"
+},
 "Q8048346": {
 "verdict": "yes",
 "reason": "Yanaka-Nezu-Sendagi, old-Tokyo neighbourhood to wander",
 "by": "fact-check"
+},
+"Q8056177": {
+"verdict": "no",
+"reason": "Comedy theatre",
+"by": "judge"
+},
+"Q8134074": {
+"verdict": "yes",
+"reason": "Aquarium at Tokyo Skytree",
+"by": "judge"
 },
 "Q8191484": {
 "verdict": "meh",
 "reason": "Historic campus building, exterior only",
 "by": "fact-check"
 },
+"Q81916990": {
+"verdict": "meh",
+"reason": "Free university archaeology/Shinto museum",
+"by": "judge"
+},
 "Q8193312": {
 "verdict": "meh",
 "reason": "Distinctive Rokkaku-designed budo hall; architecture interest only",
 "by": "fact-check"
+},
+"Q8194732": {
+"verdict": "yes",
+"reason": "Mount Takao's main temple",
+"by": "judge"
 },
 "Q836198": {
 "verdict": "yes",
@@ -2334,10 +5569,51 @@
 "reason": "Suda Hachiman Mirror, an artifact not a place",
 "by": "judge"
 },
+"Q84836242": {
+"verdict": "yes",
+"reason": "Mori Ogai memorial museum on his house site",
+"by": "judge"
+},
 "Q854654": {
 "verdict": "no",
 "reason": "Company",
 "by": "fact-check"
+},
+"Q85763829": {
+"verdict": "yes",
+"reason": "Famous Godzilla head atop Hotel Gracery, Kabukicho",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
+"Q85773424": {
+"verdict": "no",
+"reason": "Working mosque, not a sight",
+"by": "judge"
+},
+"Q85877420": {
+"verdict": "no",
+"reason": "Community facility",
+"by": "judge"
+},
+"Q85880820": {
+"verdict": "yes",
+"reason": "Kengo Kuma Murakami Library at Waseda",
+"by": "judge"
+},
+"Q85880847": {
+"verdict": "yes",
+"reason": "Free museum incl. crime/torture exhibits, Meiji Univ",
+"by": "judge"
+},
+"Q85881166": {
+"verdict": "no",
+"reason": "Concert venue",
+"by": "judge"
+},
+"Q85881181": {
+"verdict": "no",
+"reason": "Ikebukuro theatre, ticketed only",
+"by": "judge"
 },
 "Q859471": {
 "verdict": "yes",
@@ -2399,10 +5675,35 @@
 "reason": "Tokyo Metropolitan Art Museum, Ueno",
 "by": "judge"
 },
+"Q865607": {
+"verdict": "meh",
+"reason": "Free currency museum, narrow interest",
+"by": "judge"
+},
 "Q865913": {
 "verdict": "yes",
 "reason": "Former shogun's castle; walls, moats and East Gardens open",
 "by": "fact-check"
+},
+"Q871522": {
+"verdict": "yes",
+"reason": "Hatoyama family Western mansion and rose garden",
+"by": "judge"
+},
+"Q8730462": {
+"verdict": "no",
+"reason": "Ticketed theatre",
+"by": "judge"
+},
+"Q9010993": {
+"verdict": "meh",
+"reason": "University medicinal plant garden, niche",
+"by": "judge"
+},
+"Q9011001": {
+"verdict": "meh",
+"reason": "Small indoor tropical garden",
+"by": "judge"
 },
 "Q901172": {
 "verdict": "yes",
@@ -2419,6 +5720,11 @@
 "reason": "Fumihiko Maki building with gallery space, architecture interest",
 "by": "fact-check"
 },
+"Q9085733": {
+"verdict": "meh",
+"reason": "Yanaka Zen temple, ghost scrolls shown in August",
+"by": "judge"
+},
 "Q9087421": {
 "verdict": "yes",
 "reason": "Tetsugakudo Park, quirky philosophy park",
@@ -2432,6 +5738,16 @@
 "Q913808": {
 "verdict": "yes",
 "reason": "Artizon Museum, major Tokyo museum",
+"by": "judge"
+},
+"Q93493374": {
+"verdict": "no",
+"reason": "Archaeological site with little to see",
+"by": "judge"
+},
+"Q935409": {
+"verdict": "no",
+"reason": "Tokyo DisneySea area, in Chiba not Tokyo",
 "by": "judge"
 },
 "Q9393080": {
@@ -2454,9 +5770,34 @@
 "reason": "Studio Ghibli museum",
 "by": "fact-check"
 },
+"Q95677262": {
+"verdict": "no",
+"reason": "Office building",
+"by": "judge"
+},
 "Q96091676": {
 "verdict": "no",
 "reason": "EX Tower, office tower",
+"by": "judge"
+},
+"Q96091681": {
+"verdict": "meh",
+"reason": "TV studio headquarters in Roppongi Hills",
+"by": "judge"
+},
+"Q96707302": {
+"verdict": "yes",
+"reason": "Reconstructed Tokiwaso, manga history museum",
+"by": "judge"
+},
+"Q97176919": {
+"verdict": "meh",
+"reason": "Local Kameido shrine",
+"by": "judge"
+},
+"Q97189034": {
+"verdict": "meh",
+"reason": "Local Nerima shrine",
 "by": "judge"
 },
 "Q97189958": {
@@ -2464,10 +5805,56 @@
 "reason": "New complex with teamLab Borderless, gardens",
 "by": "fact-check"
 },
+"Q97200416": {
+"verdict": "no",
+"reason": "Cemetery",
+"by": "judge"
+},
+"Q97202254": {
+"verdict": "meh",
+"reason": "Shinsengumi fan museum, limited opening",
+"by": "judge"
+},
+"Q97203464": {
+"verdict": "meh",
+"reason": "Tiny shrine",
+"by": "judge"
+},
+"Q97206336": {
+"verdict": "meh",
+"reason": "Bound-Jizo temple in Katsushika, quirky",
+"by": "judge",
+"issue": "typo: Nanzō-in (Shibarare Jizō)"
+},
 "Q97211826": {
 "verdict": "no",
 "reason": "Supermarket chain",
 "by": "fact-check"
+},
+"Q97217762": {
+"verdict": "meh",
+"reason": "Old farmhouse in Hinohara, hard to reach",
+"by": "judge"
+},
+"Q97280705": {
+"verdict": "meh",
+"reason": "Shrine in Sumida Park",
+"by": "judge"
+},
+"Q97311764": {
+"verdict": "no",
+"reason": "Office/retail complex",
+"by": "judge"
+},
+"Q97371284": {
+"verdict": "meh",
+"reason": "Small memorial museum",
+"by": "judge"
+},
+"Q97376117": {
+"verdict": "meh",
+"reason": "Local temple in Toranomon",
+"by": "judge"
 },
 "Q97376118": {
 "verdict": "meh",
@@ -2484,14 +5871,3370 @@
 "reason": "Immersive teamLab digital art museum, top attraction",
 "by": "fact-check"
 },
+"Q97706262": {
+"verdict": "meh",
+"reason": "Small archaeological park exhibit",
+"by": "judge"
+},
 "Q982473": {
 "verdict": "meh",
 "reason": "Tama Cemetery, large cemetery with famous graves; niche",
+"by": "judge"
+},
+"Q994083": {
+"verdict": "yes",
+"reason": "Toppan printing museum, engaging",
 "by": "judge"
 },
 "Q994171": {
 "verdict": "no",
 "reason": "Closed Feb 2025 for rebuilding",
 "by": "fact-check"
+},
+"Q99556555": {
+"verdict": "yes",
+"reason": "Hand-rowed ferry from Shibamata across the Edogawa",
+"by": "judge"
+},
+"n10099374041": {
+"verdict": "meh",
+"reason": "Rampo's storehouse at Rikkyo, fans only",
+"by": "judge"
+},
+"n10163996662": {
+"verdict": "meh",
+"reason": "Small local history exhibition hall",
+"by": "judge"
+},
+"n10230157669": {
+"verdict": "meh",
+"reason": "Minor hill viewpoint on Takao-area trail",
+"by": "judge",
+"issue": "typo: English name needed"
+},
+"n10230157670": {
+"verdict": "meh",
+"reason": "Minor hill viewpoint on Takao-area trail",
+"by": "judge",
+"issue": "typo: English name needed"
+},
+"n10289191196": {
+"verdict": "no",
+"reason": "Corporate HQ display, not a public attraction",
+"by": "judge"
+},
+"n10542814033": {
+"verdict": "meh",
+"reason": "Small stone marker at Sensoji area",
+"by": "judge"
+},
+"n10555447759": {
+"verdict": "no",
+"reason": "An animal exhibit at Tama Zoo, not a place",
+"by": "judge"
+},
+"n1056757093": {
+"verdict": "meh",
+"reason": "Small painter atelier museum in Setagaya",
+"by": "judge"
+},
+"n10685091805": {
+"verdict": "yes",
+"reason": "Kichijoji's lively main covered shopping arcade",
+"by": "judge",
+"issue": "wrongcat: neighborhood"
+},
+"n10692944607": {
+"verdict": "no",
+"reason": "Arcade chain branch",
+"by": "judge"
+},
+"n1069536940": {
+"verdict": "meh",
+"reason": "Small temple treasure hall",
+"by": "judge",
+"issue": "typo: English name needed"
+},
+"n10707950980": {
+"verdict": "meh",
+"reason": "Small tomb-cave site, local",
+"by": "judge"
+},
+"n10731765319": {
+"verdict": "meh",
+"reason": "University instrument museum, niche",
+"by": "judge",
+"issue": "typo: Musashino Academia Musicae Musical Instrument Museum"
+},
+"n10794948205": {
+"verdict": "meh",
+"reason": "Retro game arcade in Takadanobaba",
+"by": "judge",
+"issue": "wrongcat: entertainment"
+},
+"n10806528645": {
+"verdict": "meh",
+"reason": "Small ukiyo-e gallery in Asakusa",
+"by": "judge",
+"issue": "typo: Japan Ukiyo-e Museum Tokyo"
+},
+"n10875818018": {
+"verdict": "meh",
+"reason": "Tiny food culture museum",
+"by": "judge"
+},
+"n10933634354": {
+"verdict": "meh",
+"reason": "University sports museum, niche",
+"by": "judge"
+},
+"n10983106219": {
+"verdict": "no",
+"reason": "Cafe with gallery",
+"by": "judge"
+},
+"n11034861916": {
+"verdict": "meh",
+"reason": "Rock road cutting in Hinohara, minor",
+"by": "judge",
+"issue": "typo: Kazuma Cutting"
+},
+"n11191874078": {
+"verdict": "meh",
+"reason": "Wooden toy museum in Hinohara, family niche",
+"by": "judge"
+},
+"n11234854575": {
+"verdict": "no",
+"reason": "Commercial art gallery",
+"by": "judge"
+},
+"n11234854582": {
+"verdict": "no",
+"reason": "Commercial art gallery",
+"by": "judge"
+},
+"n11288138836": {
+"verdict": "meh",
+"reason": "Free 26th-floor deck in Sangenjaya",
+"by": "judge",
+"issue": "typo: Carrot Tower Observation Deck"
+},
+"n11334772769": {
+"verdict": "yes",
+"reason": "Major collection incl. national treasure tea bowls, Meiji Seimei Kan",
+"by": "judge"
+},
+"n11374673023": {
+"verdict": "meh",
+"reason": "Small waterfront viewing spot",
+"by": "judge",
+"issue": "typo: English name needed"
+},
+"n11503128602": {
+"verdict": "meh",
+"reason": "Touristy samurai/ninja experience in Asakusa",
+"by": "judge"
+},
+"n11513601556": {
+"verdict": "no",
+"reason": "Shop/stand, not a museum",
+"by": "judge"
+},
+"n11556939795": {
+"verdict": "meh",
+"reason": "Small children's local museum in Tama",
+"by": "judge"
+},
+"n11607500692": {
+"verdict": "meh",
+"reason": "Corporate condominium museum, narrow",
+"by": "judge"
+},
+"n11669259008": {
+"verdict": "yes",
+"reason": "Fuji TV sphere observatory, Odaiba icon",
+"by": "judge",
+"issue": "typo: Fuji TV Hachitama Spherical Observation Room"
+},
+"n11736273728": {
+"verdict": "meh",
+"reason": "Ward science museum",
+"by": "judge"
+},
+"n12020430878": {
+"verdict": "no",
+"reason": "Tokyo DisneySea ride, in Chiba; park listed separately",
+"by": "judge"
+},
+"n12022612270": {
+"verdict": "no",
+"reason": "Tokyo Disneyland attraction, in Chiba",
+"by": "judge"
+},
+"n12052335568": {
+"verdict": "no",
+"reason": "Tokyo DisneySea area, in Chiba",
+"by": "judge"
+},
+"n12052377070": {
+"verdict": "no",
+"reason": "Tokyo DisneySea area, in Chiba",
+"by": "judge"
+},
+"n12066062140": {
+"verdict": "no",
+"reason": "Disney-related item in Chiba, outside Tokyo",
+"by": "judge"
+},
+"n12066406997": {
+"verdict": "no",
+"reason": "Generic courtyard, unnamed",
+"by": "judge"
+},
+"n12066406998": {
+"verdict": "no",
+"reason": "Tokyo DisneySea area, in Chiba",
+"by": "judge"
+},
+"n12067181245": {
+"verdict": "yes",
+"reason": "Sunshine 60 observation deck, Ikebukuro",
+"by": "judge",
+"issue": "typo: Sunshine 60 Observatory"
+},
+"n12071983656": {
+"verdict": "no",
+"reason": "Tokyo DisneySea area, in Chiba",
+"by": "judge"
+},
+"n12075259728": {
+"verdict": "no",
+"reason": "Tokyo Disneyland attraction, in Chiba",
+"by": "judge"
+},
+"n12085123069": {
+"verdict": "meh",
+"reason": "Faux-Italian street block in Shiodome",
+"by": "judge",
+"issue": "typo: Italian Town (Shiodome)"
+},
+"n12095462898": {
+"verdict": "no",
+"reason": "Prop at Harry Potter studio tour, an object",
+"by": "judge",
+"issue": "typo: Knight Bus"
+},
+"n12115297112": {
+"verdict": "no",
+"reason": "Minor plaque, nothing to see",
+"by": "judge"
+},
+"n12143426345": {
+"verdict": "no",
+"reason": "Tokyo DisneySea attraction, in Chiba",
+"by": "judge"
+},
+"n12151295691": {
+"verdict": "meh",
+"reason": "Free terrace with Tokyo Station views",
+"by": "judge"
+},
+"n12192494042": {
+"verdict": "no",
+"reason": "Rental gallery space",
+"by": "judge"
+},
+"n12199965389": {
+"verdict": "no",
+"reason": "Commercial art gallery",
+"by": "judge"
+},
+"n12218918502": {
+"verdict": "meh",
+"reason": "Niche computer/radio museum",
+"by": "judge",
+"issue": "typo: Microcomputer Museum (Ome)"
+},
+"n12262938779": {
+"verdict": "no",
+"reason": "Unidentified main gate",
+"by": "judge"
+},
+"n12308555809": {
+"verdict": "meh",
+"reason": "Fan shop with small ukiyo-e display",
+"by": "judge"
+},
+"n12318738602": {
+"verdict": "meh",
+"reason": "Planetarium, a ticketed show venue",
+"by": "judge",
+"issue": "wrongcat: entertainment"
+},
+"n12417634001": {
+"verdict": "yes",
+"reason": "Viewpoint over Shibuya Crossing",
+"by": "judge"
+},
+"n12434584778": {
+"verdict": "meh",
+"reason": "Small woodworking joinery museum",
+"by": "judge"
+},
+"n1248297444": {
+"verdict": "meh",
+"reason": "Niche guitar museum",
+"by": "judge"
+},
+"n12598554603": {
+"verdict": "no",
+"reason": "Commercial go-kart rental business",
+"by": "judge"
+},
+"n12630065206": {
+"verdict": "meh",
+"reason": "Monument marking Kondo Isami's execution",
+"by": "judge"
+},
+"n12690667989": {
+"verdict": "meh",
+"reason": "Forest road viewpoint, minor",
+"by": "judge",
+"issue": "typo: English name needed"
+},
+"n12747570390": {
+"verdict": "no",
+"reason": "Generic activity, not a place",
+"by": "judge"
+},
+"n12749537701": {
+"verdict": "meh",
+"reason": "Weather station near Mt Otake summit",
+"by": "judge"
+},
+"n12767832234": {
+"verdict": "yes",
+"reason": "Large exhibition venue for major shows, Kyobashi",
+"by": "judge"
+},
+"n12827892973": {
+"verdict": "meh",
+"reason": "Cedar-lined section of Mt Takao trail",
+"by": "judge"
+},
+"n12880383001": {
+"verdict": "no",
+"reason": "Karaoke chain",
+"by": "judge"
+},
+"n12882801890": {
+"verdict": "meh",
+"reason": "Small explorer museum in Itabashi",
+"by": "judge"
+},
+"n12918716601": {
+"verdict": "meh",
+"reason": "Ward local history museum",
+"by": "judge"
+},
+"n12936242731": {
+"verdict": "meh",
+"reason": "University earth science display room",
+"by": "judge"
+},
+"n13092474571": {
+"verdict": "meh",
+"reason": "Small monument to Japanese rocketry",
+"by": "judge"
+},
+"n13092474574": {
+"verdict": "meh",
+"reason": "Railway heritage monument in Kokubunji",
+"by": "judge"
+},
+"n13108584901": {
+"verdict": "no",
+"reason": "Site marker, nothing left",
+"by": "judge"
+},
+"n13110259609": {
+"verdict": "meh",
+"reason": "Minor bell monument",
+"by": "judge"
+},
+"n13165487701": {
+"verdict": "meh",
+"reason": "Riverside observation deck, minor",
+"by": "judge"
+},
+"n13253798201": {
+"verdict": "meh",
+"reason": "Retro candy-shop arcade games",
+"by": "judge",
+"issue": "wrongcat: entertainment"
+},
+"n1327305154": {
+"verdict": "no",
+"reason": "Commercial art gallery",
+"by": "judge"
+},
+"n13282997155": {
+"verdict": "no",
+"reason": "Kawasaki facility, outside Tokyo",
+"by": "judge"
+},
+"n13284174057": {
+"verdict": "meh",
+"reason": "Quirky obsolete-media collection",
+"by": "judge"
+},
+"n13294628725": {
+"verdict": "meh",
+"reason": "Small local history room",
+"by": "judge"
+},
+"n13320217114": {
+"verdict": "meh",
+"reason": "Small origami museum",
+"by": "judge"
+},
+"n13321786436": {
+"verdict": "meh",
+"reason": "Character attraction in Sunshine City",
+"by": "judge"
+},
+"n13408889058": {
+"verdict": "meh",
+"reason": "Historic farmhouse cultural centre in Mizuho",
+"by": "judge",
+"issue": "typo: Koshinkan"
+},
+"n13408914764": {
+"verdict": "no",
+"reason": "Shop, not a museum",
+"by": "judge"
+},
+"n13449380634": {
+"verdict": "meh",
+"reason": "Small tea culture museum",
+"by": "judge"
+},
+"n13524208445": {
+"verdict": "meh",
+"reason": "Exhibition space inside Shibuya Parco",
+"by": "judge"
+},
+"n13524208446": {
+"verdict": "no",
+"reason": "Commercial gallery in Parco",
+"by": "judge"
+},
+"n13588730450": {
+"verdict": "no",
+"reason": "Unidentifiable, likely shop",
+"by": "judge"
+},
+"n13591485493": {
+"verdict": "meh",
+"reason": "Bullet-scarred Ueno Kuromon at Entsuji, niche",
+"by": "judge"
+},
+"n13606792473": {
+"verdict": "meh",
+"reason": "Small corporate trust banking museum",
+"by": "judge"
+},
+"n13611655703": {
+"verdict": "meh",
+"reason": "Ancient mound by Hillside Terrace, minor",
+"by": "judge"
+},
+"n13620097701": {
+"verdict": "meh",
+"reason": "Local waterside greenway",
+"by": "judge",
+"issue": "wrongcat: nature"
+},
+"n13652598411": {
+"verdict": "no",
+"reason": "Unclear small venue",
+"by": "judge"
+},
+"n13660757701": {
+"verdict": "no",
+"reason": "Site marker, nothing to see",
+"by": "judge",
+"issue": "typo: Aldrovanda (Mujinamo) Discovery Site"
+},
+"n13685941201": {
+"verdict": "no",
+"reason": "Ordinary local greenway path",
+"by": "judge",
+"issue": "wrongcat: nature"
+},
+"n13690713201": {
+"verdict": "no",
+"reason": "Small sacred stone object at Yasukuni",
+"by": "judge"
+},
+"n13690713202": {
+"verdict": "no",
+"reason": "Private association, not a visitor place",
+"by": "judge"
+},
+"n13713865561": {
+"verdict": "no",
+"reason": "Tokyo Disneyland attraction, in Chiba",
+"by": "judge"
+},
+"n13717730501": {
+"verdict": "meh",
+"reason": "Historic Kanda shophouse, now gallery",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"n13751694487": {
+"verdict": "meh",
+"reason": "Minor hiking-hill viewpoint, Ome",
+"by": "judge",
+"issue": "typo: English name needed"
+},
+"n13751694488": {
+"verdict": "meh",
+"reason": "Minor hiking-hill viewpoint, Ome",
+"by": "judge",
+"issue": "typo: Matsubokkuri-yama Observation Deck"
+},
+"n13763336521": {
+"verdict": "meh",
+"reason": "Masaoka Shiki's rebuilt house and garden",
+"by": "judge",
+"issue": "typo: Shiki-an (local 子規庵)"
+},
+"n13875672004": {
+"verdict": "no",
+"reason": "Small community gallery",
+"by": "judge"
+},
+"n13881422535": {
+"verdict": "meh",
+"reason": "Small cherry-blossom Nihonga museum",
+"by": "judge"
+},
+"n13881574780": {
+"verdict": "meh",
+"reason": "Municipal art gallery",
+"by": "judge"
+},
+"n13915543276": {
+"verdict": "meh",
+"reason": "Camera museum in Shinjuku, niche",
+"by": "judge"
+},
+"n13915592157": {
+"verdict": "meh",
+"reason": "Small puppet gallery in Shibuya",
+"by": "judge"
+},
+"n13945900004": {
+"verdict": "meh",
+"reason": "Quirky roadside art museum in Mukojima",
+"by": "judge"
+},
+"n13946404787": {
+"verdict": "meh",
+"reason": "Municipal art museum in Ome",
+"by": "judge"
+},
+"n13964169049": {
+"verdict": "no",
+"reason": "Commercial gallery/shop",
+"by": "judge"
+},
+"n13971355059": {
+"verdict": "meh",
+"reason": "Song monument in Sumida Park",
+"by": "judge"
+},
+"n13971355060": {
+"verdict": "no",
+"reason": "Small monument/object, nothing to visit",
+"by": "judge"
+},
+"n14096912968": {
+"verdict": "meh",
+"reason": "Minor hill viewpoint in Machida",
+"by": "judge",
+"issue": "typo: Toride-yama"
+},
+"n14098027199": {
+"verdict": "meh",
+"reason": "Minor park viewpoint",
+"by": "judge",
+"issue": "typo: Miharashi Hiroba"
+},
+"n14111499772": {
+"verdict": "meh",
+"reason": "University history exhibition",
+"by": "judge",
+"issue": "typo: Keio University History Gallery"
+},
+"n14115533709": {
+"verdict": "meh",
+"reason": "Railway history gallery, Takanawa",
+"by": "judge"
+},
+"n14128976638": {
+"verdict": "meh",
+"reason": "Novelty poop-themed attraction, Odaiba",
+"by": "judge"
+},
+"n14134198635": {
+"verdict": "no",
+"reason": "Station stamp, an object",
+"by": "judge"
+},
+"n14135355552": {
+"verdict": "no",
+"reason": "Station stamp, an object",
+"by": "judge"
+},
+"n14135592554": {
+"verdict": "no",
+"reason": "Station stamp, an object",
+"by": "judge"
+},
+"n14138701361": {
+"verdict": "meh",
+"reason": "Minor park viewpoint",
+"by": "judge",
+"issue": "typo: Miharashi-dai"
+},
+"n14141249898": {
+"verdict": "no",
+"reason": "Displayed locomotive, an object",
+"by": "judge"
+},
+"n1420764126": {
+"verdict": "meh",
+"reason": "Small bank-run history museum",
+"by": "judge"
+},
+"n1420764431": {
+"verdict": "meh",
+"reason": "Sewerage museum, narrow interest",
+"by": "judge"
+},
+"n1420765213": {
+"verdict": "meh",
+"reason": "Small Buddhist art collection",
+"by": "judge"
+},
+"n1420765316": {
+"verdict": "meh",
+"reason": "Narrow-interest brake museum",
+"by": "judge"
+},
+"n1420766180": {
+"verdict": "meh",
+"reason": "Old Chuo ward local museum; possibly same as 1188",
+"by": "judge",
+"issue": "dup: 1188?"
+},
+"n1420767194": {
+"verdict": "meh",
+"reason": "Small private art museum",
+"by": "judge"
+},
+"n1420767886": {
+"verdict": "meh",
+"reason": "Small kite museum, Nihonbashi",
+"by": "judge"
+},
+"n1420767888": {
+"verdict": "no",
+"reason": "Moved to Ryogoku in 2018; old Yoyogi site",
+"by": "judge",
+"issue": "closed: https://www.touken.or.jp/museum/"
+},
+"n1420771079": {
+"verdict": "meh",
+"reason": "Composer memorial museum",
+"by": "judge"
+},
+"n1420771165": {
+"verdict": "meh",
+"reason": "Calligraphy memorial hall",
+"by": "judge"
+},
+"n1420771385": {
+"verdict": "meh",
+"reason": "Small education history museum",
+"by": "judge"
+},
+"n1420771578": {
+"verdict": "meh",
+"reason": "Small cultural properties room",
+"by": "judge",
+"issue": "typo: Kokubunji Cultural Properties Exhibition Room"
+},
+"n1420771579": {
+"verdict": "meh",
+"reason": "Small folk materials room",
+"by": "judge",
+"issue": "typo: Kokubunji Folk Materials Room"
+},
+"n1420774587": {
+"verdict": "meh",
+"reason": "Operates Kyu-Furukawa Western house",
+"by": "judge",
+"issue": "dup: Kyu-Furukawa Gardens"
+},
+"n1420774624": {
+"verdict": "meh",
+"reason": "Small gallery in Kanda",
+"by": "judge"
+},
+"n1420774970": {
+"verdict": "meh",
+"reason": "School memorial museum",
+"by": "judge",
+"issue": "typo: Jissen Joshi Gakuen Kosetsu Memorial Museum"
+},
+"n1420775065": {
+"verdict": "meh",
+"reason": "Koto composer memorial museum",
+"by": "judge"
+},
+"n1420780206": {
+"verdict": "meh",
+"reason": "Medieval stone stupa collection, niche",
+"by": "judge",
+"issue": "typo: Tokuzoji Itabi Hall"
+},
+"n1420780290": {
+"verdict": "yes",
+"reason": "Yebisu brewery with tours and tasting",
+"by": "judge"
+},
+"n1420780738": {
+"verdict": "meh",
+"reason": "Costume museum, fashion niche",
+"by": "judge"
+},
+"n1420780833": {
+"verdict": "meh",
+"reason": "Small private art museum",
+"by": "judge",
+"issue": "typo: Shinjuku Art Museum"
+},
+"n1420781050": {
+"verdict": "meh",
+"reason": "University founder memorial hall",
+"by": "judge"
+},
+"n1420781066": {
+"verdict": "meh",
+"reason": "Calligraphy museum, niche",
+"by": "judge"
+},
+"n1420781262": {
+"verdict": "meh",
+"reason": "Local history museum",
+"by": "judge"
+},
+"n1420782231": {
+"verdict": "meh",
+"reason": "Costume museum, niche",
+"by": "judge"
+},
+"n1420783928": {
+"verdict": "meh",
+"reason": "School life-culture museum",
+"by": "judge"
+},
+"n1420785072": {
+"verdict": "meh",
+"reason": "University textile science museum",
+"by": "judge"
+},
+"n1420785102": {
+"verdict": "meh",
+"reason": "University food and agriculture museum",
+"by": "judge"
+},
+"n1420785523": {
+"verdict": "no",
+"reason": "High school art museum",
+"by": "judge"
+},
+"n1420785725": {
+"verdict": "meh",
+"reason": "Local history museum",
+"by": "judge"
+},
+"n1420786798": {
+"verdict": "meh",
+"reason": "Folk houses in park, local",
+"by": "judge"
+},
+"n1420786848": {
+"verdict": "meh",
+"reason": "Local history museum",
+"by": "judge"
+},
+"n1420786887": {
+"verdict": "meh",
+"reason": "Municipal art museum",
+"by": "judge"
+},
+"n1420787748": {
+"verdict": "meh",
+"reason": "Ikegami Honmonji treasure hall",
+"by": "judge"
+},
+"n1420787831": {
+"verdict": "yes",
+"reason": "Fine bronze and art collection museum in Roppongi",
+"by": "judge",
+"issue": "typo: Sen-oku Hakuko Kan (Sumitomo Collection)"
+},
+"n1420789248": {
+"verdict": "meh",
+"reason": "Local history museum; check location moved",
+"by": "judge"
+},
+"n1420789331": {
+"verdict": "meh",
+"reason": "Hair ornament museum at Sawanoi",
+"by": "judge"
+},
+"n1420789338": {
+"verdict": "meh",
+"reason": "Painter's house-museum, Ikebukuro",
+"by": "judge"
+},
+"n1420790403": {
+"verdict": "meh",
+"reason": "Leather industry museum, niche",
+"by": "judge"
+},
+"n1420795502": {
+"verdict": "meh",
+"reason": "Local history museum",
+"by": "judge"
+},
+"n1420796057": {
+"verdict": "meh",
+"reason": "Small Nerima ward local history archive room",
+"by": "judge"
+},
+"n1420796331": {
+"verdict": "meh",
+"reason": "Small municipal local history museum in Hamura",
+"by": "judge"
+},
+"n1420797402": {
+"verdict": "meh",
+"reason": "Small wagashi-maker gallery in Akasaka, narrow interest",
+"by": "judge"
+},
+"n1420799298": {
+"verdict": "meh",
+"reason": "Small exhibition room on Hideyo Noguchi",
+"by": "judge"
+},
+"n1420799943": {
+"verdict": "meh",
+"reason": "Small municipal painter museum in Ome",
+"by": "judge",
+"issue": "typo: Kojima Zentaro Museum of Art"
+},
+"n1420800113": {
+"verdict": "meh",
+"reason": "University Zen history museum, narrow interest",
+"by": "judge"
+},
+"n1420800487": {
+"verdict": "meh",
+"reason": "Small museum of Japan-Korea history, Shinjuku",
+"by": "judge"
+},
+"n1420800621": {
+"verdict": "meh",
+"reason": "Small private memorial hall of a merchant family",
+"by": "judge"
+},
+"n14221298371": {
+"verdict": "meh",
+"reason": "Relocated villa gate, minor",
+"by": "judge"
+},
+"n14229626601": {
+"verdict": "no",
+"reason": "Commercial gallery space, not an attraction",
+"by": "judge",
+"issue": "typo: Atelier R"
+},
+"n14242408101": {
+"verdict": "no",
+"reason": "Commercial rental gallery",
+"by": "judge"
+},
+"n14245163949": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n14257718301": {
+"verdict": "no",
+"reason": "Commercial Ginza gallery",
+"by": "judge",
+"issue": "typo: Mireya Gallery"
+},
+"n14334397248": {
+"verdict": "no",
+"reason": "Unnamed local hilltop spot, nothing notable",
+"by": "judge",
+"issue": "typo: Fujimigaoka"
+},
+"n14337025346": {
+"verdict": "meh",
+"reason": "Tiny private history room near Yokota base",
+"by": "judge",
+"issue": "typo: Yokota Base History Museum"
+},
+"n14338272236": {
+"verdict": "no",
+"reason": "Obscure tiny private gallery",
+"by": "judge",
+"issue": "typo: Mori no Bijutsukan"
+},
+"n14344343747": {
+"verdict": "no",
+"reason": "Industry PR exhibit room, not an attraction",
+"by": "judge",
+"issue": "typo: Meat Information Center"
+},
+"n14405783660": {
+"verdict": "no",
+"reason": "Unnamed terrace",
+"by": "judge"
+},
+"n14405783848": {
+"verdict": "meh",
+"reason": "Small visitor centre for Sea Forest park",
+"by": "judge",
+"issue": "typo: Umi no Mori Visitor Center"
+},
+"n1623971579": {
+"verdict": "meh",
+"reason": "Todai main gate, part of Hongo campus",
+"by": "judge",
+"issue": "dup: University of Tokyo"
+},
+"n1632894605": {
+"verdict": "meh",
+"reason": "Lookout tower in Sayama hills park, minor",
+"by": "judge",
+"issue": "typo: Rokudoyama Observatory"
+},
+"n1657971581": {
+"verdict": "no",
+"reason": "Trail rest area, not a destination",
+"by": "judge"
+},
+"n1692587803": {
+"verdict": "no",
+"reason": "Private atelier, not visitable attraction",
+"by": "judge"
+},
+"n1715695986": {
+"verdict": "no",
+"reason": "Corporate photo exhibition space",
+"by": "judge"
+},
+"n1806505966": {
+"verdict": "meh",
+"reason": "Local history museum in Musashino",
+"by": "judge"
+},
+"n1873552277": {
+"verdict": "meh",
+"reason": "Minor hiking viewpoint on Ome hills",
+"by": "judge"
+},
+"n1873552289": {
+"verdict": "meh",
+"reason": "Minor rock on Ome hills trail",
+"by": "judge"
+},
+"n1883764885": {
+"verdict": "meh",
+"reason": "Small toy museum in Shibamata",
+"by": "judge"
+},
+"n1975522153": {
+"verdict": "meh",
+"reason": "Tiny ward river archive room",
+"by": "judge",
+"issue": "typo: Meguro River Museum"
+},
+"n1975902790": {
+"verdict": "meh",
+"reason": "Small private jewellery history museum, Meguro",
+"by": "judge"
+},
+"n2018990111": {
+"verdict": "meh",
+"reason": "Historic commercial Ginza gallery",
+"by": "judge"
+},
+"n2019045933": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n2034368653": {
+"verdict": "no",
+"reason": "Small commercial gallery",
+"by": "judge"
+},
+"n2062686720": {
+"verdict": "meh",
+"reason": "Small calligrapher memorial museum, Ota",
+"by": "judge"
+},
+"n2068114589": {
+"verdict": "no",
+"reason": "Feature inside Koishikawa Korakuen garden",
+"by": "judge",
+"issue": "dup: Koishikawa Korakuen"
+},
+"n2110179364": {
+"verdict": "no",
+"reason": "Research archive; museum is Mitsui Memorial Museum elsewhere",
+"by": "judge"
+},
+"n2110245600": {
+"verdict": "no",
+"reason": "Model railway shop",
+"by": "judge",
+"issue": "wrongcat: sight"
+},
+"n2125953396": {
+"verdict": "no",
+"reason": "Minor statue",
+"by": "judge"
+},
+"n2130473336": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473345": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473350": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473359": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473360": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473363": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473365": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge"
+},
+"n2130473369": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo; name mistranslated",
+"by": "judge",
+"issue": "typo: Heron"
+},
+"n2130473370": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473372": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473373": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473374": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473376": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473377": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473378": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473379": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473380": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473381": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473382": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge"
+},
+"n2130473383": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo; name mistranslated",
+"by": "judge",
+"issue": "typo: Japanese Serow"
+},
+"n2130473434": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473435": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473436": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473437": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473438": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473441": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473442": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473443": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473444": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoological Park"
+},
+"n2130473446": {
+"verdict": "no",
+"reason": "Animal exhibit inside Tama Zoo",
+"by": "judge",
+"issue": "typo: Laughing Kookaburra"
+},
+"n2190539042": {
+"verdict": "meh",
+"reason": "Small hillside lookout above Itsukaichi",
+"by": "judge",
+"issue": "typo: Konpira Park Observatory"
+},
+"n2245660356": {
+"verdict": "no",
+"reason": "River boat pier/facility, not a museum",
+"by": "judge"
+},
+"n2283943982": {
+"verdict": "meh",
+"reason": "Small corporate button museum, Nihonbashi",
+"by": "judge"
+},
+"n2329499317": {
+"verdict": "no",
+"reason": "Obscure storehouse, no visitor interest",
+"by": "judge"
+},
+"n2329499494": {
+"verdict": "no",
+"reason": "Shrine history stele",
+"by": "judge"
+},
+"n2332635667": {
+"verdict": "no",
+"reason": "Minor war monument",
+"by": "judge"
+},
+"n2355653169": {
+"verdict": "meh",
+"reason": "Small Tokyu railway history room",
+"by": "judge",
+"issue": "typo: Tamaden and Local History Museum"
+},
+"n2355662302": {
+"verdict": "no",
+"reason": "Water pipe, infrastructure",
+"by": "judge",
+"issue": "typo: Water conduit pipe"
+},
+"n2375692281": {
+"verdict": "no",
+"reason": "Feature inside Shinjuku Gyoen",
+"by": "judge",
+"issue": "dup: Shinjuku Gyoen"
+},
+"n2376715147": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n2383934564": {
+"verdict": "yes",
+"reason": "Arakawa/Gins colourful experimental apartments, tours offered",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"n2388566136": {
+"verdict": "yes",
+"reason": "Free observation deck with city views",
+"by": "judge",
+"issue": "dup: Tokyo Metropolitan Government Building (if listed)"
+},
+"n2410872058": {
+"verdict": "no",
+"reason": "Interpretive signboard, not a place",
+"by": "judge"
+},
+"n2435296345": {
+"verdict": "no",
+"reason": "Hydro power station, infrastructure",
+"by": "judge",
+"issue": "typo: Shiromaru Power Station"
+},
+"n2455022781": {
+"verdict": "no",
+"reason": "Lifeboat of moored ship Soya, object not place",
+"by": "judge",
+"issue": "dup: Soya (ship)"
+},
+"n2455026456": {
+"verdict": "no",
+"reason": "Hatch on ship Soya, object not place",
+"by": "judge",
+"issue": "dup: Soya (ship)"
+},
+"n2467725074": {
+"verdict": "meh",
+"reason": "Small folk performing arts hall, Itabashi",
+"by": "judge"
+},
+"n251055430": {
+"verdict": "meh",
+"reason": "Crafts gallery and shop",
+"by": "judge"
+},
+"n252675438": {
+"verdict": "meh",
+"reason": "Noh theatre in Ginza Six, ticketed performances",
+"by": "judge"
+},
+"n2528816507": {
+"verdict": "meh",
+"reason": "Tiny private glass-books museum",
+"by": "judge"
+},
+"n2530497164": {
+"verdict": "yes",
+"reason": "Dramatic rock gorge in Hinohara, rare nature spot",
+"by": "judge",
+"issue": "wrongcat: nature"
+},
+"n2558169613": {
+"verdict": "meh",
+"reason": "Small river-management museum by Arakawa",
+"by": "judge"
+},
+"n2560907823": {
+"verdict": "no",
+"reason": "Scenic point inside Rikugien garden",
+"by": "judge",
+"issue": "dup: Rikugien"
+},
+"n2562424497": {
+"verdict": "no",
+"reason": "Site marker, nothing left",
+"by": "judge"
+},
+"n2565864323": {
+"verdict": "no",
+"reason": "Scenic point inside Rikugien garden",
+"by": "judge",
+"issue": "dup: Rikugien"
+},
+"n2630000383": {
+"verdict": "no",
+"reason": "Unnamed lookout in Okutama, unclear",
+"by": "judge",
+"issue": "typo: Observation Deck"
+},
+"n2684714230": {
+"verdict": "meh",
+"reason": "Historic villa and garden, Setagaya",
+"by": "judge",
+"issue": "typo: Former Kosaka Residence"
+},
+"n2760027293": {
+"verdict": "meh",
+"reason": "Large stele in Shimizudani Park",
+"by": "judge"
+},
+"n2760027696": {
+"verdict": "no",
+"reason": "Small object display in Shimizudani Park",
+"by": "judge"
+},
+"n2770537440": {
+"verdict": "no",
+"reason": "Tokyo DisneySea ride, in Chiba not Tokyo",
+"by": "judge"
+},
+"n2770551169": {
+"verdict": "no",
+"reason": "Tokyo DisneySea ride, in Chiba not Tokyo",
+"by": "judge"
+},
+"n2770576798": {
+"verdict": "no",
+"reason": "Tokyo DisneySea attraction, in Chiba not Tokyo",
+"by": "judge"
+},
+"n2838920901": {
+"verdict": "meh",
+"reason": "Dam viewing tower at Lake Okutama",
+"by": "judge",
+"issue": "typo: Ogochi Dam Observation Tower"
+},
+"n2866251362": {
+"verdict": "no",
+"reason": "Mound inside Hamarikyu garden",
+"by": "judge",
+"issue": "dup: Hamarikyu Gardens"
+},
+"n2893822425": {
+"verdict": "yes",
+"reason": "Wooded ravine walk inside the city",
+"by": "judge",
+"issue": "typo: Todoroki Valley"
+},
+"n2916039585": {
+"verdict": "no",
+"reason": "Obscure university archive room",
+"by": "judge"
+},
+"n2965564826": {
+"verdict": "meh",
+"reason": "Small private Asian ceramics museum, Adachi",
+"by": "judge"
+},
+"n2979173030": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge",
+"issue": "typo: Gallery Rubi"
+},
+"n2979173031": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n2999882990": {
+"verdict": "meh",
+"reason": "Small photographer museum, Setagaya",
+"by": "judge"
+},
+"n3004012451": {
+"verdict": "meh",
+"reason": "Lock gate on Arakawa, minor",
+"by": "judge"
+},
+"n304417962": {
+"verdict": "meh",
+"reason": "Katsu Kaishu grave by Senzoku Pond",
+"by": "judge"
+},
+"n3089420993": {
+"verdict": "no",
+"reason": "Tiny private gallery",
+"by": "judge"
+},
+"n3094244335": {
+"verdict": "no",
+"reason": "Minor trail point near Takao",
+"by": "judge"
+},
+"n3094244461": {
+"verdict": "no",
+"reason": "Obscure castle site point on trail",
+"by": "judge",
+"issue": "typo: Mukaiyama Fort site"
+},
+"n3143284307": {
+"verdict": "no",
+"reason": "Corporate memorial hall, not a museum",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"n3191033061": {
+"verdict": "meh",
+"reason": "Viewpoint on Takao-Jinba trail, cherry blossoms",
+"by": "judge",
+"issue": "typo: Itchodaira"
+},
+"n3243965676": {
+"verdict": "no",
+"reason": "Rental art gallery",
+"by": "judge"
+},
+"n3257739474": {
+"verdict": "no",
+"reason": "Generic Fuji-view spot",
+"by": "judge",
+"issue": "typo: Mt Fuji viewing spot"
+},
+"n3258775394": {
+"verdict": "meh",
+"reason": "Free corporate gallery in Ginza",
+"by": "judge"
+},
+"n3258793182": {
+"verdict": "meh",
+"reason": "Graphic design gallery; aka field wrong",
+"by": "judge",
+"issue": "typo: Ginza Graphic Gallery"
+},
+"n3291293643": {
+"verdict": "yes",
+"reason": "Free deck with Skytree and Fuji views",
+"by": "judge",
+"issue": "typo: Bunkyo Civic Center Observation Deck"
+},
+"n3323524569": {
+"verdict": "no",
+"reason": "Unnamed generic lookout",
+"by": "judge",
+"issue": "typo: Observation Deck"
+},
+"n3385879693": {
+"verdict": "meh",
+"reason": "Small writer memorial museum, Magome",
+"by": "judge"
+},
+"n3692911380": {
+"verdict": "no",
+"reason": "Tokyo Disneyland shop, in Chiba not Tokyo",
+"by": "judge"
+},
+"n3719445901": {
+"verdict": "no",
+"reason": "Wildflower patch marker",
+"by": "judge",
+"issue": "typo: Katakuri colony"
+},
+"n3719445903": {
+"verdict": "no",
+"reason": "Single tree marker",
+"by": "judge",
+"issue": "typo: Mountain cherry"
+},
+"n3719445909": {
+"verdict": "no",
+"reason": "Single tree marker",
+"by": "judge",
+"issue": "typo: Cherry tree"
+},
+"n3719605141": {
+"verdict": "no",
+"reason": "Generic trail viewpoint marker",
+"by": "judge",
+"issue": "typo: Okutama/Ome viewpoint"
+},
+"n3719605143": {
+"verdict": "no",
+"reason": "Flower patch marker",
+"by": "judge",
+"issue": "typo: Tree dahlia"
+},
+"n3719605153": {
+"verdict": "no",
+"reason": "Generic trail viewpoint marker",
+"by": "judge",
+"issue": "typo: Okutama mountains viewpoint"
+},
+"n3719605155": {
+"verdict": "no",
+"reason": "Flower patch marker",
+"by": "judge",
+"issue": "typo: Red spider lily colony"
+},
+"n3733896451": {
+"verdict": "no",
+"reason": "Single tree marker",
+"by": "judge",
+"issue": "typo: Cherry tree"
+},
+"n3733904979": {
+"verdict": "no",
+"reason": "Single plant marker",
+"by": "judge",
+"issue": "typo: Wintersweet"
+},
+"n3733904980": {
+"verdict": "no",
+"reason": "Flower patch marker",
+"by": "judge",
+"issue": "typo: Azaleas"
+},
+"n3733935659": {
+"verdict": "no",
+"reason": "Generic trail viewpoint marker",
+"by": "judge",
+"issue": "typo: Umenosato viewpoint"
+},
+"n3733935661": {
+"verdict": "no",
+"reason": "Generic trail viewpoint marker",
+"by": "judge",
+"issue": "typo: Ome viewpoint"
+},
+"n3733938109": {
+"verdict": "no",
+"reason": "Minor flower patch in hill park",
+"by": "judge",
+"issue": "typo: Wildflower garden"
+},
+"n3733943165": {
+"verdict": "no",
+"reason": "Plant marker",
+"by": "judge",
+"issue": "typo: Ome grass"
+},
+"n3733945858": {
+"verdict": "no",
+"reason": "Generic trail viewpoint marker",
+"by": "judge",
+"issue": "typo: Okutama/Ome viewpoint"
+},
+"n3781552162": {
+"verdict": "no",
+"reason": "Campus memorial, Keio",
+"by": "judge"
+},
+"n3781552259": {
+"verdict": "no",
+"reason": "Campus statue, Keio",
+"by": "judge"
+},
+"n3781555958": {
+"verdict": "no",
+"reason": "Campus statue, Keio, obscure",
+"by": "judge"
+},
+"n3782895619": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n3791091405": {
+"verdict": "no",
+"reason": "Remnant railway footbridge, minor",
+"by": "judge",
+"issue": "typo: Former footbridge, Setagaya-Daita"
+},
+"n3835272257": {
+"verdict": "meh",
+"reason": "Small free crafts showroom in Asakusa",
+"by": "judge"
+},
+"n3888596381": {
+"verdict": "no",
+"reason": "Site marker, nothing left",
+"by": "judge"
+},
+"n3921822957": {
+"verdict": "meh",
+"reason": "Small free port museum in Aomi",
+"by": "judge"
+},
+"n3949941429": {
+"verdict": "meh",
+"reason": "Monument bell in Hibiya Park",
+"by": "judge"
+},
+"n3967288389": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n3977671311": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n3997447090": {
+"verdict": "meh",
+"reason": "Small rural art museum",
+"by": "judge",
+"issue": "typo: Seseragi no Sato Art Museum"
+},
+"n3997447091": {
+"verdict": "meh",
+"reason": "Small art museum in Mitake",
+"by": "judge"
+},
+"n4008154135": {
+"verdict": "meh",
+"reason": "Small retro diorama museum in Ome",
+"by": "judge"
+},
+"n4041178521": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n4059140708": {
+"verdict": "meh",
+"reason": "Small gallery in friendship centre",
+"by": "judge"
+},
+"n4071196400": {
+"verdict": "meh",
+"reason": "Small war memorial museum, narrow interest",
+"by": "judge"
+},
+"n4172355295": {
+"verdict": "no",
+"reason": "Unclear tiny venue, name mismatch",
+"by": "judge"
+},
+"n4249836020": {
+"verdict": "no",
+"reason": "Generic footbridge",
+"by": "judge",
+"issue": "typo: Suspension bridge"
+},
+"n4269017189": {
+"verdict": "meh",
+"reason": "Local riverside park",
+"by": "judge",
+"issue": "typo: Kiyose Kanayama Ryokuchi Park"
+},
+"n4272532291": {
+"verdict": "yes",
+"reason": "Free university museum of curiosities in KITTE",
+"by": "judge"
+},
+"n4347286191": {
+"verdict": "meh",
+"reason": "Legend site marker in Ome",
+"by": "judge",
+"issue": "typo: Yuki-onna site"
+},
+"n4376204494": {
+"verdict": "meh",
+"reason": "Sake information centre with tastings",
+"by": "judge"
+},
+"n4379340492": {
+"verdict": "no",
+"reason": "Unclear Ikebukuro entertainment facility",
+"by": "judge"
+},
+"n4401087702": {
+"verdict": "meh",
+"reason": "Small poet memorial museum, Machida",
+"by": "judge"
+},
+"n4402394298": {
+"verdict": "meh",
+"reason": "Huge ancient pine at Zenyoji temple",
+"by": "judge",
+"issue": "typo: Yogo no Matsu (Zenyoji)"
+},
+"n4434538192": {
+"verdict": "no",
+"reason": "Unclear Ikebukuro facility, not an attraction",
+"by": "judge"
+},
+"n4437654809": {
+"verdict": "no",
+"reason": "Unclear small train facility, not notable",
+"by": "judge"
+},
+"n4514786638": {
+"verdict": "meh",
+"reason": "Small municipal art museum, Ando-designed",
+"by": "judge"
+},
+"n4554762389": {
+"verdict": "meh",
+"reason": "Monkey park on Mt Takao, minor",
+"by": "judge"
+},
+"n4579436893": {
+"verdict": "meh",
+"reason": "Small design gallery in Shibuya Hikarie",
+"by": "judge"
+},
+"n4605641289": {
+"verdict": "no",
+"reason": "Teahouse mound inside Hamarikyu",
+"by": "judge",
+"issue": "dup: Hamarikyu Gardens"
+},
+"n4621646454": {
+"verdict": "no",
+"reason": "Minor tomb at Nezu Shrine",
+"by": "judge"
+},
+"n4624069592": {
+"verdict": "yes",
+"reason": "Historic sake brewery with tours and old storehouses",
+"by": "judge"
+},
+"n4628815692": {
+"verdict": "meh",
+"reason": "Small medical history museum, narrow interest",
+"by": "judge"
+},
+"n4634590083": {
+"verdict": "no",
+"reason": "Tiny private art space in Machida",
+"by": "judge"
+},
+"n4666511790": {
+"verdict": "meh",
+"reason": "Madame Tussauds Odaiba, chain wax museum",
+"by": "judge"
+},
+"n4681181066": {
+"verdict": "meh",
+"reason": "Sona Area disaster-prevention center, free but minor",
+"by": "judge"
+},
+"n4731579022": {
+"verdict": "meh",
+"reason": "Small corporate photo-camera museum at Midtown",
+"by": "judge"
+},
+"n4773491042": {
+"verdict": "yes",
+"reason": "Famous cherry blossom river",
+"by": "judge"
+},
+"n4842752724": {
+"verdict": "yes",
+"reason": "Frank Lloyd Wright-designed school building, open to visit",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"n4848845022": {
+"verdict": "meh",
+"reason": "Hachiko statue on Todai Yayoi campus, fan interest",
+"by": "judge"
+},
+"n4848865521": {
+"verdict": "meh",
+"reason": "UTokyo agriculture museum, original Hachiko statue nearby",
+"by": "judge"
+},
+"n4857120193": {
+"verdict": "no",
+"reason": "Tiny local poetry house",
+"by": "judge"
+},
+"n4861418134": {
+"verdict": "meh",
+"reason": "Branch of Suginami local museum",
+"by": "judge"
+},
+"n4863012157": {
+"verdict": "no",
+"reason": "School local-history room",
+"by": "judge",
+"issue": "typo: Nishida Elementary School Local History Room"
+},
+"n4932084625": {
+"verdict": "no",
+"reason": "Martial arts dojo, not an attraction",
+"by": "judge"
+},
+"n4950200911": {
+"verdict": "no",
+"reason": "Unnamed park hill",
+"by": "judge"
+},
+"n4954031934": {
+"verdict": "no",
+"reason": "Small commercial gallery",
+"by": "judge"
+},
+"n4987573179": {
+"verdict": "meh",
+"reason": "Small Ueno space showing Nagahama Kannon statues",
+"by": "judge",
+"issue": "typo: Biwako Nagahama Kannon House"
+},
+"n4987634563": {
+"verdict": "no",
+"reason": "Lotus plants in Shinobazu Pond, part of Ueno",
+"by": "judge"
+},
+"n4987676505": {
+"verdict": "no",
+"reason": "Enclosure inside Ueno Zoo",
+"by": "judge"
+},
+"n4994755121": {
+"verdict": "meh",
+"reason": "Boshin War tomb in Ueno Park",
+"by": "judge"
+},
+"n4999493525": {
+"verdict": "no",
+"reason": "Building rooftop garden, unidentified",
+"by": "judge"
+},
+"n5000913288": {
+"verdict": "meh",
+"reason": "Giant lantern at Ueno Toshogu",
+"by": "judge"
+},
+"n5004042607": {
+"verdict": "no",
+"reason": "Minor park hill",
+"by": "judge"
+},
+"n5016411427": {
+"verdict": "no",
+"reason": "Locomotive wheel, an object",
+"by": "judge"
+},
+"n5064279873": {
+"verdict": "meh",
+"reason": "Small forest center near Nippara cave",
+"by": "judge"
+},
+"n5102970721": {
+"verdict": "no",
+"reason": "Rooftop spot, not a distinct place",
+"by": "judge",
+"issue": "dup: Tokyo Skytree"
+},
+"n5102971621": {
+"verdict": "no",
+"reason": "School-style flower learning plot",
+"by": "judge"
+},
+"n5116299691": {
+"verdict": "meh",
+"reason": "Small private lucky-charm collection",
+"by": "judge",
+"issue": "typo: World Lucky Charms Museum"
+},
+"n5155782825": {
+"verdict": "meh",
+"reason": "Yanaka studio of nihonga painter Allan West",
+"by": "judge"
+},
+"n5158143489": {
+"verdict": "no",
+"reason": "Tiny children's mineral room",
+"by": "judge"
+},
+"n5161860624": {
+"verdict": "no",
+"reason": "Commercial art dealer gallery",
+"by": "judge"
+},
+"n5161860625": {
+"verdict": "no",
+"reason": "Commercial art gallery",
+"by": "judge"
+},
+"n5199753933": {
+"verdict": "no",
+"reason": "Minor private art museum",
+"by": "judge"
+},
+"n5232392027": {
+"verdict": "no",
+"reason": "Unclear minor spot",
+"by": "judge"
+},
+"n5269143410": {
+"verdict": "no",
+"reason": "Tiny private gallery in Hachioji",
+"by": "judge"
+},
+"n5312091498": {
+"verdict": "no",
+"reason": "Site marker, nothing left",
+"by": "judge"
+},
+"n5412443691": {
+"verdict": "meh",
+"reason": "Free 46F view over Hamarikyu and bay",
+"by": "judge"
+},
+"n5439427932": {
+"verdict": "meh",
+"reason": "Statue by Ryogoku, minor monument",
+"by": "judge"
+},
+"n5449713526": {
+"verdict": "no",
+"reason": "Office building, not a viewpoint",
+"by": "judge"
+},
+"n5455867265": {
+"verdict": "no",
+"reason": "Temporary art event, not a place",
+"by": "judge"
+},
+"n5539721529": {
+"verdict": "no",
+"reason": "Single cherry tree",
+"by": "judge"
+},
+"n5569258747": {
+"verdict": "no",
+"reason": "Community old-house space, not an attraction",
+"by": "judge",
+"issue": "typo: Yaboroji"
+},
+"n5580334182": {
+"verdict": "no",
+"reason": "Unnamed local lookout",
+"by": "judge"
+},
+"n5608342777": {
+"verdict": "no",
+"reason": "Unidentifiable entry",
+"by": "judge"
+},
+"n5635301486": {
+"verdict": "no",
+"reason": "Generic lookout plaza",
+"by": "judge"
+},
+"n5647273613": {
+"verdict": "meh",
+"reason": "Small local nature center",
+"by": "judge",
+"issue": "typo: Tadao Ganiyara Nature Center"
+},
+"n5655638721": {
+"verdict": "no",
+"reason": "Urban farm plot",
+"by": "judge"
+},
+"n5705323474": {
+"verdict": "no",
+"reason": "University art museum, narrow interest",
+"by": "judge"
+},
+"n5833877562": {
+"verdict": "no",
+"reason": "Ordinary railway crossing",
+"by": "judge"
+},
+"n5872601797": {
+"verdict": "no",
+"reason": "Commercial art gallery",
+"by": "judge"
+},
+"n5911510186": {
+"verdict": "no",
+"reason": "Driving simulator/event venue",
+"by": "judge"
+},
+"n5920275585": {
+"verdict": "no",
+"reason": "Fenced area inside Yoyogi Park",
+"by": "judge"
+},
+"n5966262803": {
+"verdict": "meh",
+"reason": "Small insect museum in Sendagi",
+"by": "judge"
+},
+"n5971603396": {
+"verdict": "no",
+"reason": "Artificial hill inside a garden, part of garden",
+"by": "judge"
+},
+"n6018196685": {
+"verdict": "meh",
+"reason": "Free earthquake simulator center, popular minor stop",
+"by": "judge"
+},
+"n6048351385": {
+"verdict": "no",
+"reason": "Sports facility court",
+"by": "judge"
+},
+"n6056394285": {
+"verdict": "no",
+"reason": "Corporate exhibit room",
+"by": "judge"
+},
+"n6091770887": {
+"verdict": "no",
+"reason": "Metro station",
+"by": "judge"
+},
+"n6127218288": {
+"verdict": "yes",
+"reason": "Sugamo Jizo-dori, characterful old-people's Harajuku shopping street",
+"by": "judge"
+},
+"n6176042633": {
+"verdict": "no",
+"reason": "Small municipal photo gallery",
+"by": "judge",
+"issue": "typo: Machida City Photo Salon (Akiyama Shotaro Museum)"
+},
+"n6187350572": {
+"verdict": "no",
+"reason": "Small puppet shop/gallery",
+"by": "judge"
+},
+"n6256032285": {
+"verdict": "meh",
+"reason": "Space Travelium TeNQ, space museum at Tokyo Dome City",
+"by": "judge"
+},
+"n6261728292": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n6266973577": {
+"verdict": "no",
+"reason": "Tiny display corner",
+"by": "judge"
+},
+"n6334952048": {
+"verdict": "no",
+"reason": "Unnamed local lookout",
+"by": "judge"
+},
+"n6342605089": {
+"verdict": "no",
+"reason": "End of a park, not a place",
+"by": "judge"
+},
+"n6346639685": {
+"verdict": "yes",
+"reason": "Ginza 4-chome crossing, Wako clock landmark",
+"by": "judge"
+},
+"n6348359889": {
+"verdict": "no",
+"reason": "Single pine tree in nature park",
+"by": "judge"
+},
+"n6358083142": {
+"verdict": "no",
+"reason": "Minor local hall",
+"by": "judge"
+},
+"n6380694945": {
+"verdict": "meh",
+"reason": "Preserved tram in Asukayama Park",
+"by": "judge"
+},
+"n6380696689": {
+"verdict": "meh",
+"reason": "Preserved steam locomotive in Asukayama Park",
+"by": "judge"
+},
+"n6389006185": {
+"verdict": "no",
+"reason": "Site marker, nothing left",
+"by": "judge"
+},
+"n6392975966": {
+"verdict": "no",
+"reason": "Animal enclosure inside Tama Zoo",
+"by": "judge"
+},
+"n6392975976": {
+"verdict": "no",
+"reason": "Animal enclosure inside Tama Zoo",
+"by": "judge"
+},
+"n6392975983": {
+"verdict": "no",
+"reason": "Animal enclosure inside Tama Zoo",
+"by": "judge"
+},
+"n6409353840": {
+"verdict": "no",
+"reason": "Minor farm tools display",
+"by": "judge"
+},
+"n6453133385": {
+"verdict": "no",
+"reason": "Vegetation research plot",
+"by": "judge"
+},
+"n6490388463": {
+"verdict": "meh",
+"reason": "Small craft museum of hair ornaments",
+"by": "judge"
+},
+"n651573302": {
+"verdict": "meh",
+"reason": "Minor annex gallery of Setagaya Art Museum",
+"by": "judge"
+},
+"n6518553104": {
+"verdict": "no",
+"reason": "Branch local folklore room",
+"by": "judge"
+},
+"n6534087850": {
+"verdict": "meh",
+"reason": "Tokiwa-so manga rest house, fan interest",
+"by": "judge"
+},
+"n6552547685": {
+"verdict": "no",
+"reason": "Generic overpass",
+"by": "judge"
+},
+"n6627388142": {
+"verdict": "no",
+"reason": "Minor local gallery",
+"by": "judge"
+},
+"n6650881085": {
+"verdict": "meh",
+"reason": "Small niche stationery museum",
+"by": "judge",
+"issue": "typo: Japan Stationery Museum"
+},
+"n6738168285": {
+"verdict": "no",
+"reason": "Ordinary slope",
+"by": "judge"
+},
+"n6764072485": {
+"verdict": "meh",
+"reason": "Earthquake memorial on Arakawa bank",
+"by": "judge"
+},
+"n6788946286": {
+"verdict": "no",
+"reason": "Small local azalea patch",
+"by": "judge",
+"issue": "typo: Nishizawa Azalea Garden"
+},
+"n6854490659": {
+"verdict": "no",
+"reason": "Playground slide in park",
+"by": "judge"
+},
+"n6854557405": {
+"verdict": "no",
+"reason": "Park play structure",
+"by": "judge"
+},
+"n7005259585": {
+"verdict": "no",
+"reason": "Pigeon coop at Yasukuni, not a place",
+"by": "judge"
+},
+"n702326976": {
+"verdict": "meh",
+"reason": "Hilltop viewpoint above Itsukaichi",
+"by": "judge"
+},
+"n7041750622": {
+"verdict": "no",
+"reason": "Ride inside Tokyo Summerland",
+"by": "judge"
+},
+"n7041750623": {
+"verdict": "no",
+"reason": "Ride inside Tokyo Summerland",
+"by": "judge"
+},
+"n7041750624": {
+"verdict": "no",
+"reason": "Ride inside Tokyo Summerland",
+"by": "judge"
+},
+"n7041750635": {
+"verdict": "no",
+"reason": "Ride inside Tokyo Summerland",
+"by": "judge"
+},
+"n7041750636": {
+"verdict": "no",
+"reason": "Ride inside Tokyo Summerland",
+"by": "judge"
+},
+"n7166440685": {
+"verdict": "meh",
+"reason": "Small Okinawan shopping arcade",
+"by": "judge",
+"issue": "typo: Okinawa Town; wrongcat: neighborhood"
+},
+"n7249343082": {
+"verdict": "meh",
+"reason": "Haneda terminal deck",
+"by": "judge"
+},
+"n7251287087": {
+"verdict": "meh",
+"reason": "Haneda Airport observation deck",
+"by": "judge"
+},
+"n7261650253": {
+"verdict": "no",
+"reason": "Imperial bunker, not open",
+"by": "judge"
+},
+"n7487724591": {
+"verdict": "no",
+"reason": "Generic lookout plaza",
+"by": "judge"
+},
+"n7524965685": {
+"verdict": "meh",
+"reason": "Ome Hills hiking ridge",
+"by": "judge",
+"issue": "typo: Ome Hills"
+},
+"n7524965785": {
+"verdict": "no",
+"reason": "Second point on the same Ome Hills",
+"by": "judge",
+"issue": "dup: 1499"
+},
+"n7528593985": {
+"verdict": "meh",
+"reason": "Mountain castle ruins on Ome hiking trail",
+"by": "judge"
+},
+"n7557001914": {
+"verdict": "no",
+"reason": "Animal in Hamura zoo",
+"by": "judge"
+},
+"n7557001916": {
+"verdict": "no",
+"reason": "Animal in Hamura zoo",
+"by": "judge"
+},
+"n7557012604": {
+"verdict": "no",
+"reason": "Animal in Hamura zoo",
+"by": "judge"
+},
+"n7557012609": {
+"verdict": "no",
+"reason": "Animal in Hamura zoo",
+"by": "judge"
+},
+"n7557012611": {
+"verdict": "no",
+"reason": "Animal in Hamura zoo",
+"by": "judge"
+},
+"n7557012613": {
+"verdict": "no",
+"reason": "Animal in Hamura zoo",
+"by": "judge"
+},
+"n7557012640": {
+"verdict": "no",
+"reason": "Animal in Hamura zoo",
+"by": "judge"
+},
+"n7638821147": {
+"verdict": "no",
+"reason": "Commercial gallery",
+"by": "judge"
+},
+"n7656892588": {
+"verdict": "meh",
+"reason": "Small private folding-screen museum",
+"by": "judge"
+},
+"n7657655687": {
+"verdict": "no",
+"reason": "Feature inside Institute for Nature Study",
+"by": "judge"
+},
+"n7972571994": {
+"verdict": "no",
+"reason": "Feature inside Institute for Nature Study",
+"by": "judge"
+},
+"n7972637473": {
+"verdict": "no",
+"reason": "Feature inside Institute for Nature Study",
+"by": "judge"
+},
+"n811208933": {
+"verdict": "no",
+"reason": "Community farm garden",
+"by": "judge"
+},
+"n8421948478": {
+"verdict": "meh",
+"reason": "Mitake cable car summit viewpoint area",
+"by": "judge"
+},
+"n8513058923": {
+"verdict": "no",
+"reason": "Unclear minor sign/object",
+"by": "judge"
+},
+"n8540191217": {
+"verdict": "no",
+"reason": "Industry association building exhibit",
+"by": "judge"
+},
+"n859682628": {
+"verdict": "no",
+"reason": "Tokyo DisneySea feature, in Chiba",
+"by": "judge"
+},
+"n8692142449": {
+"verdict": "no",
+"reason": "Rest stop on a trail",
+"by": "judge"
+},
+"n8692142480": {
+"verdict": "no",
+"reason": "Minor trail lookout",
+"by": "judge"
+},
+"n8828795450": {
+"verdict": "no",
+"reason": "Otome-game shop, commercial",
+"by": "judge"
+},
+"n9194884405": {
+"verdict": "meh",
+"reason": "Small IHI shipyard history museum",
+"by": "judge"
+},
+"n9210529918": {
+"verdict": "meh",
+"reason": "Seiko watch museum in Ginza",
+"by": "judge"
+},
+"n9223580418": {
+"verdict": "no",
+"reason": "Corporate courier museum",
+"by": "judge"
+},
+"n9234146642": {
+"verdict": "no",
+"reason": "Commercial poster gallery",
+"by": "judge"
+},
+"n9239228231": {
+"verdict": "no",
+"reason": "Playground hill in park",
+"by": "judge"
+},
+"n9311649428": {
+"verdict": "no",
+"reason": "Cafe",
+"by": "judge"
+},
+"n9383404890": {
+"verdict": "no",
+"reason": "Generic lookout hill",
+"by": "judge"
+},
+"n943287591": {
+"verdict": "meh",
+"reason": "Kitsch trick art museum at Takao",
+"by": "judge"
+},
+"n9518425716": {
+"verdict": "no",
+"reason": "Decorated manhole cover, an object",
+"by": "judge"
+},
+"n9555494767": {
+"verdict": "no",
+"reason": "Small bank-run art gallery",
+"by": "judge"
+},
+"n9722271958": {
+"verdict": "no",
+"reason": "Generic lookout",
+"by": "judge"
+},
+"n9794379053": {
+"verdict": "no",
+"reason": "Unidentifiable entry",
+"by": "judge"
+},
+"n9981187104": {
+"verdict": "meh",
+"reason": "Small burial mound",
+"by": "judge"
+},
+"r1964562": {
+"verdict": "no",
+"reason": "Imperial residence, not open",
+"by": "judge"
+},
+"r2737745": {
+"verdict": "no",
+"reason": "Gallery building of Tokyo National Museum",
+"by": "judge",
+"issue": "dup: Tokyo National Museum"
+},
+"r4856156": {
+"verdict": "yes",
+"reason": "Landmark red-brick station building",
+"by": "judge",
+"issue": "typo: Tokyo Station Marunouchi Building"
+},
+"r5415359": {
+"verdict": "meh",
+"reason": "Imperial Palace gate, palace tour entry",
+"by": "judge"
+},
+"r9424539": {
+"verdict": "meh",
+"reason": "Restored farmhouse in Kunitachi",
+"by": "judge"
+},
+"w1121230282": {
+"verdict": "no",
+"reason": "Minor park lookout",
+"by": "judge",
+"issue": "typo: Wakasu Observation Deck"
+},
+"w1149013608": {
+"verdict": "meh",
+"reason": "Small fairy-tale cafe-village in Kichijoji",
+"by": "judge"
+},
+"w1226766294": {
+"verdict": "yes",
+"reason": "Sazae-san creator's museum, well-loved",
+"by": "judge"
+},
+"w1256845807": {
+"verdict": "no",
+"reason": "Corporate history exhibit",
+"by": "judge"
+},
+"w1305978691": {
+"verdict": "no",
+"reason": "Set within Warner Bros Studio Tour Tokyo",
+"by": "judge"
+},
+"w1305978693": {
+"verdict": "no",
+"reason": "Set within Warner Bros Studio Tour Tokyo",
+"by": "judge"
+},
+"w132480478": {
+"verdict": "meh",
+"reason": "Bridge over Lake Okutama",
+"by": "judge"
+},
+"w1338998837": {
+"verdict": "meh",
+"reason": "Old gate at Niwa residence, Komagome",
+"by": "judge"
+},
+"w136587732": {
+"verdict": "no",
+"reason": "Ordinary building",
+"by": "judge"
+},
+"w137626375": {
+"verdict": "no",
+"reason": "Pet aquarium shop",
+"by": "judge"
+},
+"w1376695886": {
+"verdict": "no",
+"reason": "Section of Shinjuku Gyoen",
+"by": "judge"
+},
+"w1377095836": {
+"verdict": "meh",
+"reason": "Preserved farmhouse in Setagaya",
+"by": "judge",
+"issue": "typo: Okamoto Folk House Garden"
+},
+"w1379883321": {
+"verdict": "no",
+"reason": "Ordinary tower building",
+"by": "judge"
+},
+"w1427083500": {
+"verdict": "meh",
+"reason": "Surviving Tokugawa mausoleum gate near Zojo-ji",
+"by": "judge"
+},
+"w1428873017": {
+"verdict": "no",
+"reason": "Private retro collection, obscure",
+"by": "judge"
+},
+"w145108372": {
+"verdict": "no",
+"reason": "Imperial residence, not open",
+"by": "judge"
+},
+"w145115287": {
+"verdict": "no",
+"reason": "Imperial residence, not open",
+"by": "judge"
+},
+"w145344185": {
+"verdict": "meh",
+"reason": "Historic museum building within Tokyo National Museum",
+"by": "judge",
+"issue": "dup: Tokyo National Museum"
+},
+"w145402321": {
+"verdict": "no",
+"reason": "Imperial Palace main gate, part of palace",
+"by": "judge",
+"issue": "dup: Nijūbashi / Imperial Palace"
+},
+"w145501857": {
+"verdict": "meh",
+"reason": "Palace gate, opens seasonally",
+"by": "judge"
+},
+"w145501935": {
+"verdict": "meh",
+"reason": "Imperial Palace gate, exterior only",
+"by": "judge"
+},
+"w1465670217": {
+"verdict": "meh",
+"reason": "Maneki-neko display at Gotokuji",
+"by": "judge",
+"issue": "dup: Gōtoku-ji"
+},
+"w147403821": {
+"verdict": "no",
+"reason": "Obscure stable remains",
+"by": "judge"
+},
+"w1482686755": {
+"verdict": "meh",
+"reason": "Famous garden restaurant in Hachioji",
+"by": "judge",
+"issue": "wrongcat: entertainment"
+},
+"w1482892042": {
+"verdict": "meh",
+"reason": "Old temple gate, minor",
+"by": "judge"
+},
+"w151331461": {
+"verdict": "meh",
+"reason": "Steam locomotive in Shinbashi plaza, meeting spot",
+"by": "judge"
+},
+"w152936885": {
+"verdict": "no",
+"reason": "Exhibit inside Ueno Zoo",
+"by": "judge"
+},
+"w1551577357": {
+"verdict": "no",
+"reason": "Preserved train car, object",
+"by": "judge"
+},
+"w155235354": {
+"verdict": "meh",
+"reason": "Main street of Kabukicho",
+"by": "judge",
+"issue": "dup: Kabukichō"
+},
+"w1553659414": {
+"verdict": "meh",
+"reason": "Sake barrels at Meiji Jingu, photo spot",
+"by": "judge",
+"issue": "dup: Meiji Jingu"
+},
+"w1553659415": {
+"verdict": "meh",
+"reason": "Wine barrels at Meiji Jingu, photo spot",
+"by": "judge",
+"issue": "dup: Meiji Jingu"
+},
+"w157050771": {
+"verdict": "meh",
+"reason": "War memorial in Yokoamicho Park",
+"by": "judge"
+},
+"w160074497": {
+"verdict": "yes",
+"reason": "Oldest beer hall in Japan, 1934 interior",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"w161731857": {
+"verdict": "meh",
+"reason": "Glass viewing hall in Kasai Rinkai Park",
+"by": "judge",
+"issue": "typo: Crystal View"
+},
+"w174402705": {
+"verdict": "no",
+"reason": "Hydrogen energy PR exhibit",
+"by": "judge"
+},
+"w177976247": {
+"verdict": "meh",
+"reason": "Small Tora-san film director museum in Shibamata",
+"by": "judge"
+},
+"w184216421": {
+"verdict": "meh",
+"reason": "Edo Castle gate by East Gardens",
+"by": "judge"
+},
+"w186908761": {
+"verdict": "no",
+"reason": "Obscure tiny private collection, no visitor profile found",
+"by": "judge"
+},
+"w203078573": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo, not a separate place",
+"by": "judge",
+"issue": "dup: Tama Zoo"
+},
+"w203078574": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoo"
+},
+"w203078575": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoo"
+},
+"w203078576": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge"
+},
+"w209147930": {
+"verdict": "no",
+"reason": "Bridgestone (Artizon) storage annex, not open to public",
+"by": "judge"
+},
+"w209190454": {
+"verdict": "meh",
+"reason": "Shitamachi Museum annex, old sake shop",
+"by": "judge"
+},
+"w214046652": {
+"verdict": "meh",
+"reason": "Old storehouse at Niwa residence",
+"by": "judge"
+},
+"w215976914": {
+"verdict": "meh",
+"reason": "Small private porcelain museum, narrow interest",
+"by": "judge",
+"issue": "typo: Hakone Meissen Antique Museum Tokyo"
+},
+"w228423434": {
+"verdict": "meh",
+"reason": "Kofun group, minor",
+"by": "judge"
+},
+"w229426242": {
+"verdict": "meh",
+"reason": "Small mezzotint print museum, narrow interest",
+"by": "judge"
+},
+"w236559642": {
+"verdict": "yes",
+"reason": "Red-brick Meiji pump station, Important Cultural Property, free tours",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"w242000475": {
+"verdict": "meh",
+"reason": "Small local farm-experience facility",
+"by": "judge"
+},
+"w264856191": {
+"verdict": "meh",
+"reason": "Small literary memorial house",
+"by": "judge"
+},
+"w265740446": {
+"verdict": "no",
+"reason": "Area inside Tokyo Disneyland",
+"by": "judge",
+"issue": "dup: Tokyo Disneyland"
+},
+"w28144706": {
+"verdict": "yes",
+"reason": "Free grand 1929 Western mansion in Komaba Park",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"w28208632": {
+"verdict": "no",
+"reason": "Gatehouse within Komaba Park",
+"by": "judge",
+"issue": "dup: Former Marquis Maeda Mansion"
+},
+"w304832439": {
+"verdict": "meh",
+"reason": "Graves at Hachioji Castle ruins",
+"by": "judge"
+},
+"w30516556": {
+"verdict": "yes",
+"reason": "Zojoji's great Edo-period gate",
+"by": "judge",
+"issue": "dup: Zojoji"
+},
+"w307251132": {
+"verdict": "meh",
+"reason": "Small university farm museum",
+"by": "judge"
+},
+"w328326184": {
+"verdict": "meh",
+"reason": "Writer's memorial in Roka Koshun-en park",
+"by": "judge"
+},
+"w331361982": {
+"verdict": "meh",
+"reason": "Small Tokutomi Soho memorial house",
+"by": "judge"
+},
+"w340383952": {
+"verdict": "no",
+"reason": "Building within museum",
+"by": "judge",
+"issue": "dup: Edo-Tokyo Open Air Architectural Museum"
+},
+"w340383954": {
+"verdict": "no",
+"reason": "Building within museum",
+"by": "judge",
+"issue": "dup: Edo-Tokyo Open Air Architectural Museum"
+},
+"w340384000": {
+"verdict": "no",
+"reason": "Building within museum",
+"by": "judge",
+"issue": "dup: Edo-Tokyo Open Air Architectural Museum"
+},
+"w340384008": {
+"verdict": "no",
+"reason": "Building within museum",
+"by": "judge",
+"issue": "dup: Edo-Tokyo Open Air Architectural Museum"
+},
+"w340565422": {
+"verdict": "meh",
+"reason": "Local history museum",
+"by": "judge",
+"issue": "typo: Fuchu Furusato History Museum"
+},
+"w342758957": {
+"verdict": "meh",
+"reason": "Wartime aircraft bunker, niche interest",
+"by": "judge"
+},
+"w342759221": {
+"verdict": "meh",
+"reason": "Wartime aircraft bunker, niche interest",
+"by": "judge"
+},
+"w362351417": {
+"verdict": "meh",
+"reason": "Skytree Solamachi planetarium, decent rainy-day option",
+"by": "judge",
+"issue": "wrongcat: entertainment"
+},
+"w364032622": {
+"verdict": "no",
+"reason": "Zone within Ueno Park pond",
+"by": "judge",
+"issue": "dup: Shinobazu Pond"
+},
+"w364038070": {
+"verdict": "no",
+"reason": "Enclosure inside Ueno Zoo",
+"by": "judge",
+"issue": "dup: Ueno Zoo"
+},
+"w364116461": {
+"verdict": "no",
+"reason": "Enclosure inside Ueno Zoo",
+"by": "judge",
+"issue": "dup: Ueno Zoo"
+},
+"w375676164": {
+"verdict": "meh",
+"reason": "Small reconstructed painter's atelier",
+"by": "judge"
+},
+"w381425668": {
+"verdict": "meh",
+"reason": "Steam locomotive displayed in a park",
+"by": "judge",
+"issue": "typo: D51 451 Steam Locomotive"
+},
+"w383396056": {
+"verdict": "meh",
+"reason": "Old cedar tree natural monument",
+"by": "judge",
+"issue": "typo: Tengu-no-Koshikake Cedar (local name mismatch)"
+},
+"w396681679": {
+"verdict": "meh",
+"reason": "Old merchant house in Ome",
+"by": "judge"
+},
+"w411271985": {
+"verdict": "meh",
+"reason": "Zojoji black gate, minor",
+"by": "judge"
+},
+"w420626280": {
+"verdict": "meh",
+"reason": "Relocated farmhouse in Tama Central Park",
+"by": "judge"
+},
+"w421209546": {
+"verdict": "meh",
+"reason": "Free ward-office observation tower, local",
+"by": "judge",
+"issue": "typo: Funabori Tower"
+},
+"w459173235": {
+"verdict": "meh",
+"reason": "Small campus memorial hall",
+"by": "judge"
+},
+"w473839197": {
+"verdict": "no",
+"reason": "Private residence, not open",
+"by": "judge"
+},
+"w47688580": {
+"verdict": "meh",
+"reason": "Red-brick Meiji building, former Crafts Gallery, exterior only",
+"by": "judge",
+"issue": "wrongcat: architecture"
+},
+"w486935724": {
+"verdict": "no",
+"reason": "Ruins marker, nothing to see",
+"by": "judge"
+},
+"w502703798": {
+"verdict": "no",
+"reason": "Building within Iwasaki mansion",
+"by": "judge",
+"issue": "dup: Kyu-Iwasaki-tei Gardens"
+},
+"w509186654": {
+"verdict": "meh",
+"reason": "Daimyo gate at Tokyo National Museum",
+"by": "judge",
+"issue": "typo: Former Ikeda Clan Gate (Kuromon)"
+},
+"w509544637": {
+"verdict": "no",
+"reason": "Section inside Ueno Zoo",
+"by": "judge",
+"issue": "dup: Ueno Zoo"
+},
+"w509544641": {
+"verdict": "no",
+"reason": "Section inside Ueno Zoo",
+"by": "judge",
+"issue": "dup: Ueno Zoo"
+},
+"w518461706": {
+"verdict": "meh",
+"reason": "Grave in Yanaka Cemetery",
+"by": "judge"
+},
+"w548936864": {
+"verdict": "no",
+"reason": "BBQ/glamping venue in Toyosu",
+"by": "judge"
+},
+"w54961730": {
+"verdict": "meh",
+"reason": "Edo Castle gate remnant stones",
+"by": "judge",
+"issue": "typo: Yotsuya Mitsuke"
+},
+"w573270739": {
+"verdict": "meh",
+"reason": "Palace gate, exterior only",
+"by": "judge"
+},
+"w57477608": {
+"verdict": "meh",
+"reason": "Recreated village of old farmhouses, local",
+"by": "judge"
+},
+"w585644242": {
+"verdict": "no",
+"reason": "Imperial residence, not open",
+"by": "judge"
+},
+"w617118937": {
+"verdict": "meh",
+"reason": "Entrance gate to East Gardens",
+"by": "judge",
+"issue": "dup: Imperial Palace East Gardens"
+},
+"w617752825": {
+"verdict": "yes",
+"reason": "Railway park with preserved steam locomotives in Ome",
+"by": "judge"
+},
+"w637680773": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoo"
+},
+"w637680774": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoo"
+},
+"w682601392": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoo"
+},
+"w682601394": {
+"verdict": "no",
+"reason": "Indoor kids' playground by Tama Zoo station",
+"by": "judge"
+},
+"w683582215": {
+"verdict": "meh",
+"reason": "Preserved old farmhouse, local",
+"by": "judge"
+},
+"w683847444": {
+"verdict": "meh",
+"reason": "Casio founder's memorial, narrow interest, reservation only",
+"by": "judge",
+"issue": "typo: Toshio Kashio Memorial Museum of Invention"
+},
+"w692432465": {
+"verdict": "meh",
+"reason": "Free outdoor sculpture garden at Chosenin temple",
+"by": "judge"
+},
+"w693871286": {
+"verdict": "meh",
+"reason": "New private samurai/Nobunaga-related collection museum",
+"by": "judge"
+},
+"w722819966": {
+"verdict": "meh",
+"reason": "Steam locomotive in Koganei Park",
+"by": "judge",
+"issue": "typo: SL display (Koganei Park)"
+},
+"w724002077": {
+"verdict": "meh",
+"reason": "Kochikame manga memorial in Kameari, fan interest",
+"by": "judge"
+},
+"w731858183": {
+"verdict": "no",
+"reason": "Playground feature inside Showa Kinen Park",
+"by": "judge",
+"issue": "dup: Showa Kinen Park"
+},
+"w731858184": {
+"verdict": "no",
+"reason": "Playground feature inside Showa Kinen Park",
+"by": "judge",
+"issue": "dup: Showa Kinen Park"
+},
+"w731858185": {
+"verdict": "no",
+"reason": "Playground feature inside Showa Kinen Park",
+"by": "judge",
+"issue": "dup: Showa Kinen Park"
+},
+"w731858186": {
+"verdict": "no",
+"reason": "Playground feature inside Showa Kinen Park",
+"by": "judge",
+"issue": "dup: Showa Kinen Park"
+},
+"w731858187": {
+"verdict": "no",
+"reason": "Playground feature inside Showa Kinen Park",
+"by": "judge",
+"issue": "dup: Showa Kinen Park"
+},
+"w732008178": {
+"verdict": "meh",
+"reason": "Satoyama farmhouse area inside Showa Kinen Park",
+"by": "judge"
+},
+"w739700798": {
+"verdict": "no",
+"reason": "Prison gate in school grounds, not accessible",
+"by": "judge"
+},
+"w778054045": {
+"verdict": "meh",
+"reason": "Edo Castle gate, exterior only",
+"by": "judge"
+},
+"w778183077": {
+"verdict": "meh",
+"reason": "Last shogun's grave in Yanaka Cemetery",
+"by": "judge"
+},
+"w819161140": {
+"verdict": "meh",
+"reason": "Tiny local history display space",
+"by": "judge"
+},
+"w819446112": {
+"verdict": "meh",
+"reason": "Kids' traffic park with transport displays",
+"by": "judge"
+},
+"w819966511": {
+"verdict": "meh",
+"reason": "Stone lanterns at Omotesando entrance, minor",
+"by": "judge"
+},
+"w821539905": {
+"verdict": "yes",
+"reason": "Known contemporary gallery in old Yanaka bathhouse",
+"by": "judge"
+},
+"w82592236": {
+"verdict": "meh",
+"reason": "Haneda terminal deck",
+"by": "judge"
+},
+"w83240773": {
+"verdict": "no",
+"reason": "Enclosure inside Ueno Zoo",
+"by": "judge"
+},
+"w837718098": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoo"
+},
+"w837718100": {
+"verdict": "no",
+"reason": "Enclosure inside Tama Zoo",
+"by": "judge",
+"issue": "dup: Tama Zoo"
+},
+"w859751371": {
+"verdict": "yes",
+"reason": "Asakusa Nakamise approach to Sensoji",
+"by": "judge",
+"issue": "wrongcat: neighborhood"
+},
+"w875993718": {
+"verdict": "meh",
+"reason": "Medieval mound group, minor",
+"by": "judge"
+},
+"w89041321": {
+"verdict": "no",
+"reason": "Gallery building of Tokyo National Museum",
+"by": "judge",
+"issue": "dup: Tokyo National Museum"
+},
+"w967293565": {
+"verdict": "meh",
+"reason": "Dog-themed leisure park, narrow interest",
+"by": "judge"
+},
+"w97767438": {
+"verdict": "no",
+"reason": "Attraction inside Tokyo Disneyland",
+"by": "judge",
+"issue": "dup: Tokyo Disneyland"
+},
+"w997808919": {
+"verdict": "no",
+"reason": "Section inside Ueno Zoo",
+"by": "judge",
+"issue": "dup: Ueno Zoo"
+},
+"wv:akasuimon": {
+"verdict": "meh",
+"reason": "Old floodgate in riverside park",
+"by": "judge"
+},
+"wv:anabluehangartour": {
+"verdict": "yes",
+"reason": "ANA maintenance hangar tour, well regarded",
+"by": "judge"
+},
+"wv:asannoniwa": {
+"verdict": "meh",
+"reason": "Small public garden in Nakano area",
+"by": "judge"
+},
+"wv:chingodoshrine": {
+"verdict": "meh",
+"reason": "Small shrine within Senso-ji grounds",
+"by": "judge"
+},
+"wv:dembointemple": {
+"verdict": "meh",
+"reason": "Senso-ji subtemple, garden rarely open",
+"by": "judge"
+},
+"wv:fujifilmsquare": {
+"verdict": "meh",
+"reason": "Small free photo gallery in Midtown",
+"by": "judge"
+},
+"wv:fujitvbuilding": {
+"verdict": "yes",
+"reason": "Odaiba landmark building with sphere deck",
+"by": "judge"
+},
+"wv:ginzablossom": {
+"verdict": "no",
+"reason": "Theatre for ticketed events",
+"by": "judge"
+},
+"wv:gojunoto": {
+"verdict": "no",
+"reason": "Senso-ji five-storey pagoda, part of Senso-ji",
+"by": "judge",
+"issue": "dup: Sensō-ji"
+},
+"wv:ikefukuro": {
+"verdict": "meh",
+"reason": "Owl statue meeting spot in Ikebukuro Station",
+"by": "judge"
+},
+"wv:iwasakisgansoshokuhinsampleya": {
+"verdict": "meh",
+"reason": "Food sample shop in Kappabashi",
+"by": "judge"
+},
+"wv:kamataonsen": {
+"verdict": "meh",
+"reason": "Local sento with black onsen water",
+"by": "judge"
+},
+"wv:kannondo": {
+"verdict": "no",
+"reason": "Senso-ji main hall, part of Senso-ji",
+"by": "judge",
+"issue": "dup: Sensō-ji"
+},
+"wv:karaokekan": {
+"verdict": "no",
+"reason": "Karaoke chain",
+"by": "judge"
+},
+"wv:kuhonbutsurivergreenstreet": {
+"verdict": "meh",
+"reason": "Pleasant greenway, local",
+"by": "judge"
+},
+"wv:maachecutekandamanseibashi": {
+"verdict": "yes",
+"reason": "Old Manseibashi station turned shops and cafes",
+"by": "judge"
+},
+"wv:manten": {
+"verdict": "meh",
+"reason": "Planetarium in Sunshine City",
+"by": "judge"
+},
+"wv:megurogajoen": {
+"verdict": "yes",
+"reason": "Hotel with famous ornate Hyakudan Kaidan",
+"by": "judge"
+},
+"wv:moyaistatues": {
+"verdict": "meh",
+"reason": "Statue meeting spot by Shibuya Station",
+"by": "judge"
+},
+"wv:mythoftomorrow": {
+"verdict": "yes",
+"reason": "Huge Okamoto mural in Shibuya station passage",
+"by": "judge"
+},
+"wv:nagomispaandfitness": {
+"verdict": "no",
+"reason": "Gym and spa business",
+"by": "judge"
+},
+"wv:oihorseracecourse": {
+"verdict": "yes",
+"reason": "Twinkle night horse racing",
+"by": "judge"
+},
+"wv:saitamasapartment": {
+"verdict": "no",
+"reason": "Manga reference building, not a visitor place",
+"by": "judge"
+},
+"wv:sanaibuilding": {
+"verdict": "no",
+"reason": "Demolished for rebuilding",
+"by": "judge",
+"issue": "closed: https://en.wikipedia.org/wiki/San-ai_Building"
+},
+"wv:shinjukusanchomeandrelatedredlightdistrictstotheeastofthestation": {
+"verdict": "no",
+"reason": "Vague red-light area overlapping Kabukicho",
+"by": "judge",
+"issue": "dup: Kabukichō"
+},
+"wv:showaneontakamurakanbanmuseum": {
+"verdict": "meh",
+"reason": "Tiny sign museum, niche",
+"by": "judge"
+},
+"wv:stageup": {
+"verdict": "no",
+"reason": "Karaoke business",
+"by": "judge"
+},
+"wv:tamagawadaishi": {
+"verdict": "yes",
+"reason": "Temple with underground pilgrimage circuit in darkness",
+"by": "judge"
+},
+"wv:tamagawadaitumulus": {
+"verdict": "meh",
+"reason": "Kofun mounds in Tamagawadai Park",
+"by": "judge"
+},
+"wv:tamagawariver": {
+"verdict": "meh",
+"reason": "Long river, generic pin",
+"by": "judge"
+},
+"wv:wald9": {
+"verdict": "no",
+"reason": "Cinema",
+"by": "judge"
 }
 }
