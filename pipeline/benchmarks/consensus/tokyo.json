@@ -145,6 +145,7 @@
 "Hanashi-zuka (Grave of Censored Stories)",
 "Haneda Airport Terminal 3 Observation Deck",
 "Hankyu Men's Tokyo",
+"Hara Museum of Contemporary Art",
 "Harajuku Station",
 "Harajuku and Takeshita Street",
 "Hatsudai Bridge",
@@ -843,6 +844,143 @@
 "votes": 22
 },
 {
+"qid": "Q11633916",
+"wikipedia": "en:Tsukiji fish market",
+"names": [
+"Tsukiji Outer Market",
+"築地場外市場",
+"Toyosu Market",
+"豊洲市場",
+"Tsukiji Fish Market",
+"築地市場",
+"Toyosu Fish Market",
+"Tsukiji Market",
+"Tsukiji outer market (jōgai-shijō)",
+"Tsukiji fish market",
+"Tsukiji",
+"Tsukiji (former Outer Market)",
+"Tsukiji Fish Market (outer market)"
+],
+"coord": [
+35.64416666666666,
+139.7836111111111
+],
+"publishers": [
+"cnntravel",
+"condenasttraveler",
+"culturetrip",
+"fodorstravel",
+"frommers",
+"getyourguide",
+"insidejapantours",
+"japanguide",
+"japanwondertravel",
+"jnto",
+"jrailpasscomblog",
+"klook",
+"livejapan",
+"lonelyplanet",
+"nomadicmatt",
+"planetware",
+"roughguides",
+"thepointsguy",
+"timeout",
+"tokyocheapo",
+"tripadvisor",
+"tsunagujapan"
+],
+"icon": [
+"cnntravel",
+"condenasttraveler",
+"culturetrip",
+"fodorstravel",
+"frommers",
+"getyourguide",
+"insidejapantours",
+"japanguide",
+"japanwondertravel",
+"jnto",
+"jrailpasscomblog",
+"klook",
+"livejapan",
+"lonelyplanet",
+"nomadicmatt",
+"planetware",
+"roughguides",
+"thepointsguy",
+"timeout",
+"tokyocheapo",
+"tripadvisor",
+"tsunagujapan"
+],
+"topic": [
+"culturetrip",
+"tokyocheapo",
+"tripadvisor"
+],
+"gem": [],
+"area": [
+"japanguide",
+"lonelyplanet",
+"roughguides"
+],
+"lists": [
+"tokyocheapo:icon#27",
+"tokyocheapo:icon#27~",
+"insidejapantours:icon#8",
+"klook:icon#61",
+"klook:icon#62",
+"getyourguide:icon#16",
+"getyourguide:icon#4",
+"fodorstravel:icon#13",
+"frommers:icon#49",
+"japanguide:area#1",
+"jnto:icon#4",
+"livejapan:icon#12",
+"livejapan:icon#12",
+"tsunagujapan:icon#35",
+"tsunagujapan:icon#35",
+"jrailpasscomblog:icon#6",
+"japanwondertravel:icon#12",
+"japanwondertravel:icon#12~",
+"lonelyplanet:icon#3",
+"lonelyplanet:icon#2",
+"roughguides:area#1",
+"roughguides:area#10",
+"nationalgeographic:icon#17~",
+"theguardian:gem#7~",
+"cnntravel:icon#15",
+"japanguide:icon#1",
+"japanguide:icon#47",
+"lonelyplanet:icon#12",
+"lonelyplanet:icon#33",
+"lonelyplanet:icon#3",
+"lonelyplanet:icon#4",
+"condenasttraveler:icon#17",
+"roughguides:icon#17",
+"planetware:icon#13",
+"japanguide:area#1",
+"japanguide:area#23",
+"lonelyplanet:area#5",
+"lonelyplanet:area#39",
+"timeout:icon#25",
+"timeout:icon#78",
+"timeout:icon#47",
+"culturetrip:icon#1",
+"nomadicmatt:icon#1",
+"nomadicmatt:icon#1~",
+"thepointsguy:icon#2",
+"thepointsguy:icon#2~",
+"tripadvisor:icon#27",
+"tripadvisor:best_of:sights#20",
+"tripadvisor:best_of:sights#99",
+"tokyocheapo:best_of:markets#5",
+"tokyocheapo:best_of:markets#6",
+"culturetrip:best_of:markets#6"
+],
+"votes": 22
+},
+{
 "qid": "Q183536",
 "wikipedia": "en:Tokyo Tower",
 "names": [
@@ -1358,112 +1496,6 @@
 "tripadvisor:best_of:sights#17",
 "tokyoweekender:best_of:historic#3",
 "jwwebmagazine:best_of:historic#3"
-],
-"votes": 19
-},
-{
-"qid": "Q859471",
-"wikipedia": "en:Tsukiji fish market",
-"names": [
-"Tsukiji Outer Market",
-"築地場外市場",
-"Tsukiji Fish Market",
-"築地市場",
-"Tsukiji Market",
-"Tsukiji outer market (jōgai-shijō)",
-"Tsukiji fish market",
-"Tsukiji",
-"Tsukiji (former Outer Market)",
-"Tsukiji Fish Market (outer market)"
-],
-"coord": [
-35.661388888889,
-139.76972222222
-],
-"publishers": [
-"cnntravel",
-"condenasttraveler",
-"fodorstravel",
-"getyourguide",
-"insidejapantours",
-"japanguide",
-"japanwondertravel",
-"jnto",
-"jrailpasscomblog",
-"klook",
-"livejapan",
-"lonelyplanet",
-"planetware",
-"roughguides",
-"thepointsguy",
-"timeout",
-"tokyocheapo",
-"tripadvisor",
-"tsunagujapan"
-],
-"icon": [
-"cnntravel",
-"condenasttraveler",
-"fodorstravel",
-"getyourguide",
-"insidejapantours",
-"japanguide",
-"japanwondertravel",
-"jnto",
-"jrailpasscomblog",
-"klook",
-"livejapan",
-"lonelyplanet",
-"planetware",
-"roughguides",
-"thepointsguy",
-"timeout",
-"tokyocheapo",
-"tripadvisor",
-"tsunagujapan"
-],
-"topic": [
-"tokyocheapo",
-"tripadvisor"
-],
-"gem": [],
-"area": [
-"japanguide",
-"lonelyplanet",
-"roughguides"
-],
-"lists": [
-"tokyocheapo:icon#27",
-"insidejapantours:icon#8",
-"klook:icon#61",
-"getyourguide:icon#4",
-"fodorstravel:icon#13",
-"jnto:icon#4",
-"livejapan:icon#12",
-"tsunagujapan:icon#35",
-"jrailpasscomblog:icon#6",
-"japanwondertravel:icon#12",
-"lonelyplanet:icon#3",
-"roughguides:area#1",
-"roughguides:area#10",
-"nationalgeographic:icon#17~",
-"theguardian:gem#7~",
-"cnntravel:icon#15",
-"japanguide:icon#1",
-"lonelyplanet:icon#12",
-"lonelyplanet:icon#3",
-"condenasttraveler:icon#17",
-"roughguides:icon#17",
-"planetware:icon#13",
-"japanguide:area#1",
-"lonelyplanet:area#5",
-"timeout:icon#25",
-"timeout:icon#47",
-"nomadicmatt:icon#1~",
-"thepointsguy:icon#2",
-"tripadvisor:icon#27",
-"tripadvisor:best_of:sights#20",
-"tokyocheapo:best_of:markets#5"
 ],
 "votes": 19
 },
@@ -2128,7 +2160,7 @@
 "votes": 15
 },
 {
-"qid": "Q746573",
+"qid": "Q11589465",
 "wikipedia": "en:Harajuku",
 "names": [
 "Harajuku",
@@ -2138,8 +2170,8 @@
 "Harajuku / Takeshita Street"
 ],
 "coord": [
-35.670169,
-139.702689
+35.667811111111114,
+139.707925
 ],
 "publishers": [
 "cnntravel",
@@ -2901,7 +2933,7 @@
 "votes": 13
 },
 {
-"qid": "Q104235671",
+"qid": "Q131314431",
 "wikipedia": "ja:森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス",
 "names": [
 "teamLab Borderless",
@@ -2909,8 +2941,8 @@
 "TeamLab Borderless"
 ],
 "coord": [
-35.626306,
-139.783
+35.6608823,
+139.7406572
 ],
 "publishers": [
 "condenasttraveler",
@@ -3205,79 +3237,6 @@
 "tripadvisor:best_of:museums#7",
 "tokyoweekender:best_of:architecture#7",
 "tokyoweekender:best_of:architecture#2"
-],
-"votes": 12
-},
-{
-"qid": "Q11633916",
-"wikipedia": "en:Toyosu Market",
-"names": [
-"Toyosu Market",
-"豊洲市場",
-"Toyosu Fish Market"
-],
-"coord": [
-35.64416666666666,
-139.7836111111111
-],
-"publishers": [
-"culturetrip",
-"frommers",
-"getyourguide",
-"japanguide",
-"klook",
-"livejapan",
-"lonelyplanet",
-"nomadicmatt",
-"timeout",
-"tokyocheapo",
-"tripadvisor",
-"tsunagujapan"
-],
-"icon": [
-"culturetrip",
-"frommers",
-"getyourguide",
-"japanguide",
-"klook",
-"livejapan",
-"lonelyplanet",
-"nomadicmatt",
-"timeout",
-"tsunagujapan"
-],
-"topic": [
-"culturetrip",
-"tokyocheapo",
-"tripadvisor"
-],
-"gem": [],
-"area": [
-"japanguide",
-"lonelyplanet"
-],
-"lists": [
-"tokyocheapo:icon#27~",
-"klook:icon#62",
-"getyourguide:icon#16",
-"frommers:icon#49",
-"japanguide:area#1",
-"livejapan:icon#12",
-"tsunagujapan:icon#35",
-"japanwondertravel:icon#12~",
-"lonelyplanet:icon#2",
-"japanguide:icon#47",
-"lonelyplanet:icon#33",
-"lonelyplanet:icon#4",
-"japanguide:area#23",
-"lonelyplanet:area#39",
-"timeout:icon#78",
-"culturetrip:icon#1",
-"nomadicmatt:icon#1",
-"thepointsguy:icon#2~",
-"tripadvisor:best_of:sights#99",
-"tokyocheapo:best_of:markets#6",
-"culturetrip:best_of:markets#6"
 ],
 "votes": 12
 },
@@ -6344,7 +6303,7 @@
 "votes": 6
 },
 {
-"qid": "Q287771",
+"qid": "Q11414199",
 "wikipedia": "en:Kichijōji",
 "names": [
 "Kichijoji",
@@ -6352,8 +6311,8 @@
 "Kichijōji"
 ],
 "coord": [
-35.703055555556,
-139.57972222222
+35.70704722,
+139.5876694
 ],
 "publishers": [
 "erikastravelventures",
@@ -11474,34 +11433,6 @@
 "votes": 2
 },
 {
-"qid": "Q3736155",
-"wikipedia": "en:Hara Museum of Contemporary Art",
-"names": [
-"Hara Museum of Contemporary Art",
-"原美術館"
-],
-"coord": [
-35.62102778,
-139.73605556
-],
-"publishers": [
-"frommers",
-"lonelyplanet"
-],
-"icon": [
-"frommers",
-"lonelyplanet"
-],
-"topic": [],
-"gem": [],
-"area": [],
-"lists": [
-"frommers:icon#10",
-"lonelyplanet:icon#140"
-],
-"votes": 2
-},
-{
 "qid": "Q11527273",
 "wikipedia": "ja:東本願寺 (台東区)",
 "names": [
@@ -11594,7 +11525,7 @@
 "votes": 2
 },
 {
-"qid": "Q11581684",
+"qid": "Q141405397",
 "wikipedia": "en:Meguro Gajoen",
 "names": [
 "Hyakudan Kaidan (Hotel Gajoen Tokyo)",
@@ -11602,8 +11533,8 @@
 "Meguro Gajoen"
 ],
 "coord": [
-35.63065,
-139.71423
+35.632026,
+139.713684
 ],
 "publishers": [
 "lonelyplanet",

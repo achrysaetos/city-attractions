@@ -77,6 +77,7 @@ def fetch_entities(qids, langs):
                 # that closes the institution, and Shanghai's Orthodox cathedral stopped holding services in 1966.
                 "dissolved": bool(claim_ids(e, "P576") or set(claim_ids(e, "P5817")) & GONE_STATES),
                 "website": (claim_ids(e, "P856") or [None])[0],
+                "replaced_by": (claim_ids(e, "P1366") or [None])[0],  # teamLab Borderless moved to Azabudai Hills
                 "since": claim_time(e, "P1619") or claim_time(e, "P571"),
                 "height": claim_amount(e, "P2048"),
                 "commons_cat": (claim_ids(e, "P373") or [None])[0],
@@ -149,7 +150,7 @@ def qids_for_enwiki(titles):
     return out
 
 
-STREET_CLASSES = "Q79007 Q83620 Q207934 Q2338524 Q7543083 Q1054201 Q3240715 Q12731"
+STREET_CLASSES = "Q79007 Q83620 Q207934 Q2338524 Q7543083 Q1054201 Q3240715 Q12731 Q96288394 Q96288605"  # + shōtengai, arcade
 
 
 def streets_in(city_qid, lang):

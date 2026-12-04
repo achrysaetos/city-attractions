@@ -155,7 +155,8 @@
    "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
   ],
   "visit": "1–2 hours",
-  "why": "Floors of small shops selling manga, anime goods, figures and collectibles, in a 1966 mall that became an otaku hub."
+  "why": "Floors of small shops selling manga, anime goods, figures and collectibles, in a 1966 mall that became an otaku hub.",
+  "web": ""
  },
  "Q10895707": {
   "sources": [
@@ -1989,5 +1990,11 @@
  },
  "Q994171": {
   "skip": "Closed in February 2025 for demolition and rebuilding"
+ },
+ "Q22119884": {
+  "web": ""
+ },
+ "Q11568951": {
+  "web": ""
  }
 }

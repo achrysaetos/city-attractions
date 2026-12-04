@@ -6,6 +6,7 @@ OVERPASS = [
     "https://overpass-api.de/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
 ]
+SUFFIX = "商店街|通り"
 STREET_HIGHWAYS = "primary|secondary|tertiary|unclassified|residential|living_street|pedestrian|footway"
 
 SELECTORS = [
@@ -52,21 +53,32 @@ def fetch_osm(city):
 
 
 def locate_streets(names, bbox):
-    """name -> centre of the named street: the way centre nearest the mean of all its ways."""
+    """name -> (centre of the named street, its main highway class): the way centre nearest the mean of all its
+    ways, and the class most of its ways carry ("primary" for an avenue, "pedestrian" for an arcade)."""
     s, w, n, e = bbox
     rx = "|".join(sorted({re.escape(x) for x in names}))
-    q = (f'[out:json][timeout:300];way["highway"~"^({STREET_HIGHWAYS})$"]["name"~"^({rx})$"]'
-         f'({s},{w},{n},{e});out center tags;')
+    # A shopping street is mapped as its street ("十条銀座商店街" for the item 十条銀座) or as a retail block
+    # (ハーモニカ横丁), and its Wikidata item carries no coordinate.
+    box = f"({s},{w},{n},{e})"
+    q = (f'[out:json][timeout:300];(way["highway"~"^({STREET_HIGHWAYS})$"]["name"~"^({rx})({SUFFIX})?$"]{box};'
+         f'way["landuse"="retail"]["name"~"^({rx})$"]{box};);out center tags;')
     data = overpass(q)
-    by_name = {}
+    by_name, exact = {}, set()
     for el in data["elements"]:
         c = el.get("center")
-        if c:
-            by_name.setdefault(el["tags"]["name"], []).append((c["lat"], c["lon"]))
+        name = re.sub(f"({SUFFIX})$", "", el["tags"]["name"]) if el["tags"]["name"] not in names else el["tags"]["name"]
+        if c and name in names:
+            if el["tags"]["name"] == name and name not in exact:
+                exact.add(name)
+                by_name[name] = []  # the street under the item's own name outranks a suffixed one
+            if el["tags"]["name"] == name or name not in exact:
+                by_name.setdefault(name, []).append((c["lat"], c["lon"], el["tags"].get("highway") or ""))
     out = {}
     for name, pts in by_name.items():
         mid = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
-        out[name] = min(pts, key=lambda p: (p[0] - mid[0]) ** 2 + (p[1] - mid[1]) ** 2)
+        best = min(pts, key=lambda p: (p[0] - mid[0]) ** 2 + (p[1] - mid[1]) ** 2)
+        kinds = [p[2] for p in pts]
+        out[name] = ((best[0], best[1]), max(set(kinds), key=kinds.count))
     return out
 
 

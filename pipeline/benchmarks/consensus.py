@@ -84,6 +84,10 @@ def qids_for_titles(refs):
                 if item.get(alias[t]):
                     qids[f"{lang}:{t}"] = item[alias[t]]
     entities = fetch_entities(sorted(set(qids.values())), ["en"])
+    # A publisher's title can name the item of a place that moved: follow "replaced by" to the one standing today.
+    moved = {q: e["replaced_by"] for q, e in entities.items() if e.get("replaced_by")}
+    entities.update(fetch_entities(sorted(set(moved.values())), ["en"]))
+    qids = {ref: moved.get(q, q) for ref, q in qids.items()}
     for ref, qid in qids.items():
         e = entities.get(qid)
         if e and DISAMBIGUATION not in e["instance_of"]:

@@ -16,6 +16,7 @@ ICONS = 25
 GEM_MAX_VIEWS = 10000
 GEM_MIN_RANK = 60
 AREA_MIN_VIEWS = 25000
+MAIN_ROAD = {"motorway", "trunk", "primary", "secondary"}
 OSM_TOURISM = {"attraction", "museum", "gallery", "viewpoint", "zoo", "aquarium", "theme_park"}
 OSM_HISTORIC = {"castle", "ruins", "archaeological_site", "monument", "building", "manor", "tomb", "city_gate",
                 "temple", "shrine", "fort", "house", "monastery", "church", "pagoda", "palace"}
@@ -129,8 +130,10 @@ def gather(city, slug=None):
         if name in located:
             p = place_for(q)
             p.qid = q
-            p.coords["osm"] = located[name]
+            p.coords["osm"], highway = located[name]
             p.names.setdefault("name", name)
+            if highway:
+                p.osm_tags.setdefault("highway", highway)
 
     entities = fetch_entities(list(by_qid), cities.label_langs(city))
     cls_labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
@@ -173,8 +176,8 @@ def gather(city, slug=None):
     places += registered(official.load(slug) if slug else [], places, city, in_city)
     grounds = enclosures(city["bbox"])
     for p in places:
-        if only_osm(p):
-            p.within = {kind for kind, oid, rings, _ in grounds if oid not in p.osm_ids and inside(p.coord(), rings)}
+        p.within = {kind for kind, oid, rings, t in grounds
+                    if oid not in p.osm_ids and not (p.qid and t.get("wikidata") == p.qid) and inside(p.coord(), rings)}
     places += large_parks(grounds, places, in_city, green_sizes(grounds, places))
     prose = (STATION.sub("", PRACTICAL.sub("", raw)) for _, raw in page_texts(city["wikivoyage_prefix"]))
     corpus = norm(" ".join(prose))
@@ -578,6 +581,10 @@ def worth_visiting(p, cat):
         return True  # a 4A scenic area or four-star park stands on the rating alone. A three-star park also needs a
         # guide mention or an English name (Xiangyang Park); a rated temple, listed theatre or heritage site needs the
         # guide to mention it (Qibao Temple), or every village church, stage and buried site comes in
+    if streetlike(p) and p.osm_tags.get("highway") in MAIN_ROAD and not p.voyage and not p.osm_tags.get("tourism"):
+        return False  # Meiji-dōri and Aoyama-dōri are how you cross the city; Takeshita Street and Cat Street are lanes
+    if "theme_park" in p.within and not p.voyage:
+        return False  # a ride or land inside Tokyo Disneyland is part of that visit, however much it is read about
     if p.from_register:
         return False  # brought in only because a register lists it, and the register alone is not enough
     if not cat:
@@ -758,6 +765,17 @@ def skipped(slug):
     return {i for i, e in overlay.items() if isinstance(e, dict) and GONE.search(e.get("skip") or "")}
 
 
+def page_views(p, views, lang):
+    """Reads of the English and local articles. A neighbourhood is read about mostly in its own language; when its
+    English article draws twenty times more, the reads are a bot's ("Jūjō, Tokyo": 1.5 million in two months
+    against 4,000 for 十条), so they count at three times the local article. A sight's English article can rightly
+    dwarf the local one (the Shanghai maglev), so the check is for areas only."""
+    got = {l: views.get((l, t), 0) for l, t in p.entity["wiki"].items() if l in ("en", lang)}
+    if lang != "en" and is_area(p) and got.get(lang) and got.get("en", 0) > 20 * got[lang]:
+        got["en"] = 3 * got[lang]
+    return sum(got.values())
+
+
 def build(slug, city):
     lang = city["local_lang"]
     places, _ = gather(city, slug)
@@ -768,7 +786,7 @@ def build(slug, city):
     views = views_for(pairs)
     for p in places:
         if p.entity:
-            p.views = sum(views.get((l, t), 0) for l, t in p.entity["wiki"].items() if l in ("en", lang))
+            p.views = page_views(p, views, lang)
 
     places = fold_parts(places)
     gone = closures(slug)
