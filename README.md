@@ -4,6 +4,16 @@ A map of every attraction worth visiting in a city, from famous landmarks to hid
 
 Tokyo, Shanghai and Kyoto are built. Adding a city is one command and a pipeline run.
 
+<p align="center">
+  <img src="docs/screenshots/map.jpg" width="19%" alt="Shanghai map with must-see pins in red and hidden gems in gold">
+  <img src="docs/screenshots/place.jpg" width="19%" alt="Place card for The Bund with directions, save and a Commons photo">
+  <img src="docs/screenshots/trip.jpg" width="19%" alt="Three days in Shanghai, one colored walking route per day">
+  <img src="docs/screenshots/food.jpg" width="19%" alt="Food filter listing places to eat in view">
+  <img src="docs/screenshots/dark.jpg" width="19%" alt="The Shanghai map in dark mode">
+</p>
+
+The map codes pins by value (must-see, hidden gem, everything else), a place card shows a photo, what the place is and how to get there, a trip length turns the best places into one walking route per day, food has its own list, and the app follows the phone's dark mode. Regenerate these with `node app/scripts/make-readme-screenshots.mjs` against a running preview build.
+
 ## How it works
 
 The project has two parts.
