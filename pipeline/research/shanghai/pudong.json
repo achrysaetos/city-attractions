@@ -268,11 +268,11 @@
   },
   {
    "id": "Q124211936",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "Shanghai Museum East",
    "local": "上海博物馆东馆",
    "cat": "museum",
-   "why": "Ancient Chinese art across bronzes, jade, ceramics and calligraphy, in the Shanghai Museum's east branch opened in 2024.",
+   "why": "The Shanghai Museum's permanent galleries of ancient Chinese bronzes, ceramics, jade, painting and calligraphy, moved here to Pudong in 2024.",
    "do": [
     "See the bronze and jade galleries",
     "Browse ceramics and calligraphy displays",
@@ -280,10 +280,12 @@
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html",
+    "https://www.shanghaitourism.org/shanghai-museum-guide/",
+    "https://chinafortravelers.com/guides/shanghai-museum/"
    ],
    "visit": "2-3 hours",
-   "tip": "Entry is free but daily numbers are capped, so book ahead.",
+   "tip": "The People's Square building now holds only a ticketed temporary show until November 2027; come here for the collection.",
    "hours": "10:00-18:00, no entry after 17:00; closed Tue",
    "fee": "Free",
    "level": "some"
@@ -984,7 +986,10 @@
    ],
    "best": "19:30–21:30 for peak crowds and stall selection",
    "visit": "1–2 hours",
-   "gcj": [31.116737, 121.576767],
+   "gcj": [
+    31.116737,
+    121.576767
+   ],
    "coords": "https://www.smartshanghai.com/venue/34646/zhoupu_night_market",
    "level": "rich"
   },

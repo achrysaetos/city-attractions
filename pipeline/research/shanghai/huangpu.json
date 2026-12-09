@@ -117,26 +117,8 @@
   },
   {
    "id": "Q1051293",
-   "verdict": "essential",
-   "name": "Shanghai Museum",
-   "local": "上海博物馆",
-   "cat": "museum",
-   "why": "Bronzes, ceramics, jade, calligraphy and painting fill a landmark building shaped like an ancient bronze vessel on People's Square.",
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
-   ],
-   "do": [
-    "Explore the ancient bronze galleries",
-    "Browse ceramics, jade and calligraphy",
-    "Catch a special exhibition if one is running"
-   ],
-   "best": "Weekday mornings",
-   "visit": "2–3 hours",
-   "tip": "Closed Mondays; special exhibitions sometimes run into the evening.",
-   "img": "The shanghai museum.jpg",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "permanent collection moved to Shanghai Museum East in 2024; a ticketed temporary show runs here until Nov 2027"
   },
   {
    "id": "Q1326515",
@@ -2031,7 +2013,10 @@
     "Try the crab-and-pork tangtuan"
    ],
    "visit": "30 min",
-   "gcj": [31.2268992, 121.4914074],
+   "gcj": [
+    31.2268992,
+    121.4914074
+   ],
    "coords": "https://touch.go.qunar.com/poi/3173561",
    "level": "some"
   },
