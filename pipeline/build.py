@@ -606,12 +606,14 @@ def category(p):
         return "architecture"  # Tokyo Station's red-brick Marunouchi building
     cat = categories.from_osm(specific) or categories.from_name(p.names.values()) \
         or categories.from_classes(labels) or categories.from_osm(p.osm_tags)
+    # Unclassified by every rule above: architecture, the generic built-place category, rather than a
+    # fallback that is not in categories.CATEGORIES.
     if not cat and p.voyage:
-        cat = categories.from_classes([p.voyage["name"], p.voyage["content"][:80]]) or "sight"
+        cat = categories.from_classes([p.voyage["name"], p.voyage["content"][:80]]) or "architecture"
     if not cat and p.official:
-        cat = official.CATEGORY.get(p.official["kind"], "sight")
+        cat = official.CATEGORY.get(p.official["kind"], "architecture")
     if not cat and p.osm_tags.get("tourism") == "attraction":
-        cat = categories.from_classes([p.names.get("name:en", ""), p.names.get("name", "")]) or "sight"
+        cat = categories.from_classes([p.names.get("name:en", ""), p.names.get("name", "")]) or "architecture"
     return cat
 
 
