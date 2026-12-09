@@ -1,0 +1,244 @@
+{
+  "tokyo": [
+    {
+      "slug": "chiyoda",
+      "name": "Chiyoda (Marunouchi, Imperial Palace, Kanda, Akihabara)",
+      "parts": [
+        "Chiyoda"
+      ]
+    },
+    {
+      "slug": "chuo",
+      "name": "Chūō (Ginza, Nihonbashi, Tsukiji, Tsukishima)",
+      "parts": [
+        "Chuo"
+      ]
+    },
+    {
+      "slug": "minato",
+      "name": "Minato (Roppongi, Azabu, Shiba, Odaiba, Shinagawa Station)",
+      "parts": [
+        "Minato"
+      ]
+    },
+    {
+      "slug": "shinjuku",
+      "name": "Shinjuku (Kabukichō, Shinjuku Gyoen, Kagurazaka, Shin-Ōkubo)",
+      "parts": [
+        "Shinjuku"
+      ]
+    },
+    {
+      "slug": "shibuya",
+      "name": "Shibuya (Harajuku, Omotesandō, Ebisu, Daikanyama, Yoyogi)",
+      "parts": [
+        "Shibuya"
+      ]
+    },
+    {
+      "slug": "taito",
+      "name": "Taitō (Asakusa, Ueno, Yanaka, Kappabashi)",
+      "parts": [
+        "Taito"
+      ]
+    },
+    {
+      "slug": "bunkyo",
+      "name": "Bunkyō (Nezu, Sendagi, Kōrakuen, Hongō)",
+      "parts": [
+        "Bunkyo"
+      ]
+    },
+    {
+      "slug": "sumida-koto",
+      "name": "Sumida and Kōtō (Ryōgoku, Skytree, Kiyosumi-Shirakawa, Monzen-Nakachō, Toyosu)",
+      "parts": [
+        "Sumida",
+        "Koto"
+      ]
+    },
+    {
+      "slug": "shinagawa-meguro-ota",
+      "name": "Shinagawa, Meguro and Ōta (Nakameguro, Togoshi Ginza, Haneda)",
+      "parts": [
+        "Shinagawa",
+        "Meguro",
+        "Ota"
+      ]
+    },
+    {
+      "slug": "setagaya",
+      "name": "Setagaya (Shimokitazawa, Gōtokuji, Sangenjaya, Todoroki)",
+      "parts": [
+        "Setagaya"
+      ]
+    },
+    {
+      "slug": "nakano-suginami",
+      "name": "Nakano and Suginami (Nakano Broadway, Kōenji, Asagaya, Ogikubo)",
+      "parts": [
+        "Nakano",
+        "Suginami"
+      ]
+    },
+    {
+      "slug": "toshima-kita-itabashi-nerima",
+      "name": "Toshima, Kita, Itabashi and Nerima (Ikebukuro, Sugamo, Ōji, Akabane)",
+      "parts": [
+        "Toshima",
+        "Kita",
+        "Itabashi",
+        "Nerima"
+      ]
+    },
+    {
+      "slug": "arakawa-adachi-katsushika-edogawa",
+      "name": "Arakawa, Adachi, Katsushika and Edogawa (Shibamata, Nippori, Kasai)",
+      "parts": [
+        "Arakawa",
+        "Adachi",
+        "Katsushika",
+        "Edogawa"
+      ]
+    },
+    {
+      "slug": "tama-east",
+      "name": "Musashino, Mitaka, Chōfu, Fuchū and nearby (Kichijōji, Ghibli Museum, Jindai-ji)",
+      "parts": [
+        "Musashino",
+        "Mitaka",
+        "Chofu",
+        "Fuchu",
+        "Koganei",
+        "Nishitokyo",
+        "Kodaira",
+        "Kokubunji",
+        "Kunitachi",
+        "Komae",
+        "Higashikurume",
+        "Kiyose",
+        "Higashimurayama",
+        "Higashiyamato",
+        "Musashimurayama"
+      ]
+    },
+    {
+      "slug": "tama-south-west",
+      "name": "Hachiōji, Tachikawa, Machida and Tama (Mount Takao, Showa Kinen Park)",
+      "parts": [
+        "Hachioji",
+        "Tachikawa",
+        "Machida",
+        "Tama",
+        "Inagi",
+        "Hino",
+        "Akishima"
+      ]
+    },
+    {
+      "slug": "tama-west",
+      "name": "Okutama, Ōme, Akiruno and the western mountains (Mitake, Okutama lake)",
+      "parts": [
+        "Ome",
+        "Okutama",
+        "Hinohara",
+        "Akiruno",
+        "Hinode",
+        "Mizuho",
+        "Fussa",
+        "Hamura"
+      ]
+    },
+    {
+      "slug": "urayasu",
+      "name": "Urayasu (Tokyo Disney Resort)",
+      "parts": [
+        "Urayasu, Chiba"
+      ]
+    }
+  ],
+  "shanghai": [
+    {
+      "slug": "huangpu",
+      "name": "Huangpu (the Bund, People's Square, Old City, Xintiandi, Nanjing Road)",
+      "parts": [
+        "黄浦区, 上海市"
+      ]
+    },
+    {
+      "slug": "xuhui",
+      "name": "Xuhui (Former French Concession south, Wukang Road, Xujiahui, West Bund, Longhua)",
+      "parts": [
+        "徐汇区, 上海市"
+      ]
+    },
+    {
+      "slug": "jingan",
+      "name": "Jing'an (Jing'an Temple, Former French Concession north, Suzhou Creek, M50, Zhabei)",
+      "parts": [
+        "静安区, 上海市"
+      ]
+    },
+    {
+      "slug": "changning-putuo",
+      "name": "Changning and Putuo (Columbia Circle, Yuyuan Road, Suzhou Creek west, Zhongshan Park)",
+      "parts": [
+        "长宁区, 上海市",
+        "普陀区, 上海市"
+      ]
+    },
+    {
+      "slug": "hongkou-yangpu",
+      "name": "Hongkou and Yangpu (North Bund, Duolun Road, Tilanqiao, Yangpu riverside, Fudan)",
+      "parts": [
+        "虹口区, 上海市",
+        "杨浦区, 上海市"
+      ]
+    },
+    {
+      "slug": "pudong",
+      "name": "Pudong (Lujiazui, Century Park, Expo site, Disney, Chuansha, Lingang)",
+      "parts": [
+        "浦东新区, 上海市"
+      ]
+    },
+    {
+      "slug": "minhang",
+      "name": "Minhang (Qibao, Hongqiao, Pujiang)",
+      "parts": [
+        "闵行区, 上海市"
+      ]
+    },
+    {
+      "slug": "baoshan-jiading",
+      "name": "Baoshan and Jiading (Wusong, Luodian, Jiading old town, Nanxiang)",
+      "parts": [
+        "宝山区, 上海市",
+        "嘉定区, 上海市"
+      ]
+    },
+    {
+      "slug": "songjiang-jinshan-fengxian",
+      "name": "Songjiang, Jinshan and Fengxian (Sheshan, Guangfulin, Fengjing, Zhujing)",
+      "parts": [
+        "松江区, 上海市",
+        "金山区, 上海市",
+        "奉贤区, 上海市"
+      ]
+    },
+    {
+      "slug": "qingpu",
+      "name": "Qingpu (Zhujiajiao, Jinze, Liantang, Dianshan Lake)",
+      "parts": [
+        "青浦区, 上海市"
+      ]
+    },
+    {
+      "slug": "chongming",
+      "name": "Chongming (Chongming, Changxing and Hengsha islands)",
+      "parts": [
+        "崇明区, 上海市"
+      ]
+    }
+  ]
+}
