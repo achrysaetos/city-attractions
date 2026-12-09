@@ -14,7 +14,7 @@ BANNED = re.compile(r"\b(stunning|must-see|must see|breathtaking|hidden gem|icon
 YOU = re.compile(r"\b(you|your)\b", re.I)
 LIMITS = {"why": 200, "best": 80, "tip": 120, "hours": 80, "fee": 80, "visit": 40}
 FIELDS = {"id", "qid", "verdict", "skip", "dup", "name", "local", "cat", "why", "do", "best", "visit", "tip", "hours",
-          "fee", "sources", "lat", "lon", "coords", "img", "note"}
+          "fee", "sources", "lat", "lon", "coords", "geocode", "img", "note"}
 
 
 def norm(s):
@@ -82,8 +82,8 @@ def check(city, area):
             problems.append(f"{tag}: do allows up to 3 items of at most 60 characters")
         if p.get("id") is None or "lat" in p or "lon" in p:
             has_coords = isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float))
-            if p.get("id") is None and not (has_coords or p.get("qid")):
-                problems.append(f"{tag}: an added place needs a qid or lat/lon")
+            if p.get("id") is None and not (has_coords or p.get("qid") or p.get("geocode")):
+                problems.append(f"{tag}: an added place needs a qid, lat/lon or a geocode address")
             if has_coords:
                 s, w, n, e = CITIES[city]["bbox"]
                 if not (s <= p["lat"] <= n and w <= p["lon"] <= e):

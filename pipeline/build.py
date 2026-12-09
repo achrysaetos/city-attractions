@@ -4,6 +4,7 @@ from pathlib import Path
 import categories, details, food, official, research
 import cities
 from area import city_area
+from http_cache import fetch_json
 from osm import area_ha, enclosures, fetch_osm, inside, locate_streets
 from pageviews import views_for
 from wikidata import class_labels, fetch_entities, items_in_bbox, labelled_items_in_bbox, qids_for_enwiki, search_items, streets_in, \
@@ -249,6 +250,16 @@ def attach_food(places, entries, city):
     return out
 
 
+def geocode(address, city):
+    """An address the research gave for a place no open dataset locates, looked up in OSM within the city."""
+    if not address:
+        return None
+    s, w, n, e = city["bbox"]
+    hits = fetch_json("https://nominatim.openstreetmap.org/search", {
+        "q": address, "format": "json", "limit": 1, "viewbox": f"{w},{n},{e},{s}", "bounded": 1})
+    return (float(hits[0]["lat"]), float(hits[0]["lon"])) if hits else None
+
+
 def attach_research(places, added, city):
     """Add the places the research found that the candidates lack. An added entry is an existing place when it
     shares its Wikidata id, or a name within 250 m (two areas may add the same place on their border)."""
@@ -258,7 +269,7 @@ def attach_research(places, added, city):
     pool, out = list(places), []
     for e in added:
         ent = entities.get(e.get("qid"))
-        point = (e["lat"], e["lon"]) if "lat" in e else ent and ent["coord"]
+        point = (e["lat"], e["lon"]) if "lat" in e else (ent and ent["coord"]) or geocode(e.get("geocode"), city)
         if not point:
             print(f"  research: no coordinates for {e['name']}", file=sys.stderr)
             continue
