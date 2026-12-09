@@ -54,23 +54,8 @@
   },
   {
    "id": "Q10934922",
-   "verdict": "worth",
-   "name": "Omiya Hachimangu",
-   "local": "大宮八幡宮",
-   "cat": "religious",
-   "why": "A shrine founded in 1063, called the navel of Tokyo, where prayers are made for safe childbirth and children, beside a cherry-lined river park.",
-   "do": [
-    "Pray for safe childbirth and healthy children",
-    "Walk the cherry trees by the Zenpukuji River"
-   ],
-   "best": "Late March to early April for cherry blossom festival nights",
-   "visit": "1 hour",
-   "sources": [
-    "https://experience-suginami.tokyo/2016/06/omiya-hachimangu-shrine/",
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami",
-    "https://www.gltjp.com/ja/article/item/10752"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A leafy local shrine in Suginami that is pleasant nearby but not a traveller destination."
   },
   {
    "id": "Q10856006",
@@ -84,25 +69,8 @@
   },
   {
    "id": "Q11095134",
-   "verdict": "worth",
-   "name": "Suginami Animation Museum",
-   "local": "杉並アニメーションミュージアム",
-   "cat": "museum",
-   "why": "Hands-on exhibits on how Japanese animation is made, in the ward that lays claim to more animation studios than any other in Japan.",
-   "do": [
-    "Make a short animation hands-on",
-    "Try cel painting in a workshop",
-    "Watch anime screenings"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Most exhibit text is in Japanese only, so pair a visit with a Japanese-speaking companion.",
-   "hours": "10:00-18:00, closed Mon",
-   "sources": [
-    "https://sam.or.jp/",
-    "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide",
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small animation museum in Ogikubo with drawing workshops that will delight anime fans but is niche for others"
   },
   {
    "id": "Q6630072",
@@ -111,45 +79,13 @@
   },
   {
    "id": "Q11538589",
-   "verdict": "worth",
-   "name": "Baishoin Temple",
-   "local": "梅照院",
-   "cat": "religious",
-   "why": "A temple known for healing illness, with colorful carvings of the Twelve Divine Generals around rare Yakushi and Kannon statues.",
-   "do": [
-    "View the Twelve Divine Generals statues",
-    "Walk the cherry-lined approach to the temple",
-    "Eat at food stalls during April hanami week"
-   ],
-   "best": "Early April, when the approach cherries and food stalls arrive",
-   "visit": "30 min",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/western-tokyo/nakano/index.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Arai Yakushi's local temple draws Nakano neighbours on fair days, but there is little reason to cross Tokyo for it."
   },
   {
    "id": "Q20045092",
-   "verdict": "worth",
-   "name": "Suginami Historical Museum",
-   "local": "杉並区立郷土博物館",
-   "cat": "museum",
-   "why": "A late-Edo gate and a 1789-1800 farmhouse sit beside exhibits tracing Suginami from prehistory to early modern times.",
-   "do": [
-    "See the relocated late-Edo Nagayamon gate",
-    "Warm up by the irori hearth in the farmhouse",
-    "See the model of the Takaido post town"
-   ],
-   "visit": "1 hour",
-   "tip": "English brochure available; most staff speak Japanese only.",
-   "hours": "9:00-17:00, closed Mon and 3rd Thu",
-   "fee": "¥100",
-   "sources": [
-    "https://experience-suginami.tokyo/2021/01/suginami-historical-museum/",
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small ward folk-history museum in Wadabori Park with mostly Japanese panels, only for those already exploring Suginami."
   },
   {
    "id": "Q11367445",
@@ -179,20 +115,8 @@
   },
   {
    "id": "Q11446930",
-   "verdict": "worth",
-   "name": "Myōshōji Park",
-   "local": "妙正寺公園",
-   "cat": "nature",
-   "why": "A spacious park centred on a fountain pond, the source of the cherry-lined Myōshōji River.",
-   "do": [
-    "Walk around Myōshōji Pond and its fountain",
-    "Follow the Myōshōji River downstream"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Local pond park in Suginami where neighbours stroll, pleasant if nearby but not a destination."
   },
   {
    "id": "Q11668853",
@@ -201,62 +125,18 @@
   },
   {
    "id": "Q9087421",
-   "verdict": "gem",
-   "name": "Tetsugaku-do Park",
-   "local": "哲学堂公園",
-   "cat": "nature",
-   "why": "A park built from 1904 by philosopher Inoue Enryo, with 77 small structures named for ideas and thinkers from Buddha and Confucius to Socrates.",
-   "do": [
-    "Find the Shrine of the Four Sages",
-    "Walk the garden features in order",
-    "See the plum garden and Japanese garden"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/western-tokyo/nakano/index.html",
-    "https://en.wikipedia.org/wiki/Tetsugaku-dō_Park"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Designated scenic-beauty garden park in Nakano built around philosophy pavilions, a calm stroll if already nearby."
   },
   {
    "id": "Q11417957",
-   "verdict": "worth",
-   "name": "Wadabori Park",
-   "local": "和田堀公園",
-   "cat": "nature",
-   "why": "A riverside park along the Zenpukuji River with about 280 cherry trees, free barbecue grills and birdsong in a quiet residential ward.",
-   "do": [
-    "Walk the riverside cherries in spring",
-    "Reserve a free barbecue grill",
-    "Bird-watch along the Zenpukuji River"
-   ],
-   "best": "Late March to early April for cherry blossom",
-   "visit": "1-2 hours",
-   "sources": [
-    "https://experience-suginami.tokyo/2015/12/wadabori-park/",
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Local riverside park along the Zenpukuji River in Suginami, pleasant if nearby but not a destination."
   },
   {
    "id": "Q20041530",
-   "verdict": "worth",
-   "name": "Tekigaiso Park",
-   "local": "荻外荘公園",
-   "cat": "historic",
-   "why": "The restored 1927 villa of pre-war prime minister Fumimaro Konoe, designed by Chuta Ito, a National Historic Site opened to the public in 2024.",
-   "do": [
-    "Tour the restored rooms and furnishings",
-    "Stop at the estate cafe for local sweets"
-   ],
-   "visit": "1 hour",
-   "tip": "Combine with Otaguro Park and Kadokawa Garden, a short walk west.",
-   "hours": "9:00-17:00, closed Wed",
-   "fee": "¥300",
-   "sources": [
-    "https://experience-suginami.tokyo/2025/06/tekigaiso/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quiet park on the former Konoe villa site in Ogikubo, a historic pop-in rather than a destination."
   },
   {
    "id": "Q104708387",
@@ -280,26 +160,8 @@
   },
   {
    "id": "Q11437973",
-   "verdict": "worth",
-   "name": "Otaguro Park",
-   "local": "大田黒公園",
-   "cat": "nature",
-   "why": "The former home garden of music critic Motoo Otaguro, with a koi pond, brook and stone paths, lit up for autumn leaves in late November.",
-   "do": [
-    "Walk the pond and brook paths",
-    "See Otaguro's piano in the memorial hall",
-    "Visit during the autumn foliage illumination"
-   ],
-   "best": "Late November to early December for illuminated maples",
-   "visit": "1 hour",
-   "tip": "Usually free, with a ¥300 charge only during the foliage illumination.",
-   "hours": "9:00-17:00, closed Wed",
-   "fee": "Free; ¥300 during illumination",
-   "sources": [
-    "https://experience-suginami.tokyo/2015/09/otaguro-park/",
-    "https://experience-suginami.tokyo/ogikubo/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Lovely small former-residence garden in Ogikubo that is especially pretty in autumn, but a residential detour few travellers will be near."
   },
   {
    "id": "Q11657218",
@@ -358,23 +220,8 @@
   },
   {
    "id": "wv:asannoniwa",
-   "verdict": "worth",
-   "name": "A-san no niwa",
-   "local": "Aさんの庭",
-   "cat": "nature",
-   "img": "A house of A-san's garden.JPG",
-   "why": "A small garden designed by Hayao Miyazaki on the site of a burned-down house said to resemble Totoro's home, made for picnics.",
-   "do": [
-    "Picnic in the garden",
-    "Find the small house in the grounds"
-   ],
-   "visit": "30 min",
-   "tip": "The little house in the garden is a public restroom.",
-   "sources": [
-    "https://experience-suginami.tokyo/2016/01/a-san-no-niwa/",
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A tiny Miyazaki-designed neighbourhood garden in Asagaya is a sweet Ghibli-flavoured pause if already in Suginami."
   },
   {
    "id": "wv:saitamasapartment",
@@ -388,24 +235,8 @@
   },
   {
    "id": "n4857120193",
-   "verdict": "worth",
-   "name": "Kadokawa Garden",
-   "local": "角川庭園",
-   "cat": "nature",
-   "img": "Kadokawa Teien (Suginami Tokyo ).JPG",
-   "why": "The former home of Kadokawa founder and haiku poet Genyoshi Kadokawa, with a tea-ceremony style house and a seasonal Japanese garden.",
-   "do": [
-    "Tour the poetry house rooms",
-    "Listen for the suikinkutsu water sound",
-    "Walk the garden path in autumn"
-   ],
-   "best": "Autumn for pampas grass, spring for cherry blossom",
-   "visit": "30 min",
-   "tip": "The second floor is not open to visitors.",
-   "sources": [
-    "https://experience-suginami.tokyo/2020/10/gengi-sambo-kadokawa-garden/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The smallest of Ogikubo's three gardens, a quiet poet's-house garden to enjoy on a local garden walk rather than a trip by itself."
   },
   {
    "id": "n4861418134",
@@ -429,32 +260,6 @@
    "sources": [
     "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/bunka/kyunakanokeimusyo/seimon_ichiku_shuufuku.html"
    ]
-  },
-  {
-   "id": null,
-   "qid": "Q720383",
-   "verdict": "worth",
-   "name": "Asagaya",
-   "local": "阿佐ヶ谷",
-   "cat": "neighborhood",
-   "lat": 35.7047,
-   "lon": 139.635,
-   "coords": "https://www.wikidata.org/wiki/Q720383",
-   "img": "Asagaya nakasugidori.JPG",
-   "why": "A station town of covered shopping arcades, wagashi sweet shops and jazz bars, with Tanabata decorations filling the Pearl Center each August.",
-   "do": [
-    "Browse the Pearl Center arcade",
-    "Eat sweets and taiyaki in the arcade",
-    "Drink on Star Road north of the station"
-   ],
-   "best": "Early August for the Tanabata festival",
-   "visit": "2-3 hours",
-   "sources": [
-    "https://experience-suginami.tokyo/asagaya/",
-    "https://experience-suginami.tokyo/2015/09/asagaya-pearl-center/",
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ],
-   "level": "rich"
   },
   {
    "id": null,
@@ -506,55 +311,6 @@
     "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "qid": "Q11549610",
-   "verdict": "gem",
-   "name": "Koenji Hikawa Shrine",
-   "local": "高円寺氷川神社",
-   "cat": "religious",
-   "lat": 35.704694,
-   "lon": 139.65111,
-   "coords": "https://ja.wikipedia.org/wiki/氷川神社_(杉並区)",
-   "img": "Hikawa jinja koenjiminami suginami tokyo.JPG",
-   "why": "A shrine by Koenji Station holding Japan's only weather shrine, where visitors pray for fine days with geta-shaped prayer tablets.",
-   "do": [
-    "Pray for good weather with geta prayer tablets",
-    "Stroll the shrine grounds under the cherries"
-   ],
-   "best": "Late March for cherry blossoms, late August for Awa-Odori",
-   "visit": "30 min",
-   "sources": [
-    "https://experience-suginami.tokyo/2016/11/hikawa-shrine/",
-    "https://ja.wikipedia.org/wiki/氷川神社_(杉並区)"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q11418974",
-   "verdict": "worth",
-   "name": "Zenpukuji River Green Park",
-   "local": "善福寺川緑地",
-   "cat": "nature",
-   "lat": 35.6928,
-   "lon": 139.62951,
-   "coords": "https://www.wikidata.org/wiki/Q11418974",
-   "img": "Zenpukujigawa Green Park -5月 a.jpg",
-   "why": "Suginami's largest park area, a riverside greenway with about 400 cherry trees and kingfishers, joining Wadabori Park at its south end.",
-   "do": [
-    "Walk the cherry-lined river path",
-    "Continue south into Wadabori Park",
-    "Watch birds along the Zenpukuji River"
-   ],
-   "best": "Late March to early April for cherry blossoms",
-   "visit": "1-2 hours",
-   "sources": [
-    "https://experience-suginami.tokyo/2015/12/zenpukuji-river-park/",
-    "https://ja.wikipedia.org/wiki/善福寺川緑地"
-   ],
-   "level": "some"
   },
   {
    "id": null,
@@ -646,28 +402,6 @@
    "lat": 35.7034425,
    "lon": 139.6012256,
    "coords": "https://www.suginamigaku.org/2025/05/soleil.html"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "level": "some",
-   "name": "Yakitori Taisho",
-   "local": "焼鳥大将",
-   "cat": "food",
-   "geocode": "大将 高円寺",
-   "why": "A Koenji yakitori shop loved locally for 40 years grills skewers over binchotan charcoal, using a secret tare sauce replenished for 40 years.",
-   "do": [
-    "Eat binchotan-grilled yakitori skewers",
-    "Order the house tare-glazed skewers"
-   ],
-   "best": "Evenings from 15:00 on weekdays",
-   "visit": "1 hour",
-   "tip": "The main shop closes Wednesdays and opens at 15:00 on weekdays",
-   "hours": "Main shop 15:00-24:00 weekdays, 14:00-24:00 weekends, closed Wed",
-   "sources": [
-    "https://koenji-yakitori.com/",
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
   }
  ]
 }

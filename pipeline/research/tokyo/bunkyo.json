@@ -75,42 +75,13 @@
   },
   {
    "id": "Q1534481",
-   "verdict": "worth",
-   "name": "Gokoku-ji",
-   "local": "護国寺",
-   "cat": "religious",
-   "why": "A Shingon temple founded by the fifth shogun for his mother, notable for surviving the wartime air raids that destroyed most historic Tokyo sites.",
-   "do": [
-    "Stroll the temple grounds and cemetery",
-    "See the main hall and Gekkōden pavilion",
-    "Find the graves of Ōkuma and Yamagata"
-   ],
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Gokoku-ji",
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A serene Bunkyo temple with an azalea garden, lovely if you are in the Ikebukuro and Otsuka area but not a cross-city trip."
   },
   {
    "id": "Q1760591",
-   "verdict": "worth",
-   "name": "Yushima Seido",
-   "local": "湯島聖堂",
-   "cat": "religious",
-   "why": "A Confucius shrine covered in black lacquer, built around the shogunate's academy and still holding a bronze statue of Confucius.",
-   "do": [
-    "View the black-lacquered halls and statue",
-    "Enter the main hall on weekends"
-   ],
-   "visit": "30 min",
-   "hours": "9:30–17:00, to 16:00 in winter",
-   "fee": "Free; ¥200 for main hall on weekends",
-   "sources": [
-    "https://www.japan-guide.com/e/e3074.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Serene Confucian temple and shogunate school site built in 1690 in woods near Ochanomizu, a minor historic stop with Kanda Shrine."
   },
   {
    "id": "Q733748",
@@ -183,22 +154,8 @@
   },
   {
    "id": "Q1036261",
-   "verdict": "worth",
-   "name": "Tōyō Bunko",
-   "local": "東洋文庫",
-   "cat": "museum",
-   "why": "Japan's largest Asian studies library holds about 950,000 volumes, including the Morrison collection of China-related books bought in 1917.",
-   "do": [
-    "Browse the museum displays on Asian history",
-    "Read library materials on site"
-   ],
-   "visit": "1 hour",
-   "tip": "Library materials are read on site and cannot be borrowed.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/T%C5%8Dy%C5%8D_Bunko",
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Serious Oriental-studies library museum whose rotating exhibitions suit Asia-history buffs more than general visitors"
   },
   {
    "id": "Q48807898",
@@ -228,59 +185,18 @@
   },
   {
    "id": "Q496733",
-   "verdict": "worth",
-   "name": "Baseball Hall of Fame and Museum",
-   "local": "野球殿堂",
-   "cat": "museum",
-   "why": "Inside Tokyo Dome, a museum traces Japanese baseball history, with a hall of fame honouring players who shaped the professional game.",
-   "do": [
-    "See exhibits on Japanese baseball history",
-    "Find Hall of Fame honorees inside the dome"
-   ],
-   "visit": "1 hour",
-   "hours": "10:00–17:00, to 18:00 on game days",
-   "fee": "¥800",
-   "sources": [
-    "https://www.japan-guide.com/e/e3039.html",
-    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A looking-heavy museum beside Tokyo Dome that will delight baseball fans but is skippable for anyone else."
   },
   {
    "id": "Q2928236",
-   "verdict": "worth",
-   "name": "Bunkyo Civic Center",
-   "local": "文京区役所",
-   "cat": "view",
-   "why": "A free observation deck on the 25th floor of the ward office looks across much of central Tokyo.",
-   "do": [
-    "Ride to the free 25th-floor observation deck",
-    "Look across central Tokyo from the deck"
-   ],
-   "visit": "30 min",
-   "tip": "The deck is free to enter.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A city hall with a free 25th-floor observation deck, a decent view if you are at Tokyo Dome but not a place to send a traveller."
   },
   {
    "id": "Q11381448",
-   "verdict": "worth",
-   "name": "Denzū-in",
-   "local": "伝通院",
-   "cat": "religious",
-   "why": "A Tokugawa family temple holding the grave of Ieyasu's mother, also the setting of Nagai Kafū's story 'Denzūin'.",
-   "do": [
-    "Visit the grave of Ieyasu's mother",
-    "See the temple halls"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
-    "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quiet Tokugawa temple with a small garden; nice if passing Koishikawa, not a trip in itself."
   },
   {
    "id": "Q564554",
@@ -331,42 +247,13 @@
   },
   {
    "id": "Q15524927",
-   "verdict": "worth",
-   "name": "The University Museum, The University of Tokyo",
-   "local": "東京大学総合研究博物館",
-   "cat": "museum",
-   "why": "The University of Tokyo's own museum mounts special exhibitions drawn from its vast collections, just inside the Hongo campus near the Red Gate.",
-   "do": [
-    "See a special exhibition from university collections",
-    "Combine with a walk around Hongo campus"
-   ],
-   "visit": "1 hour",
-   "tip": "The Hongo Main Museum runs special exhibitions on weekdays, so check current dates.",
-   "sources": [
-    "https://www.um.u-tokyo.ac.jp/exhibition/index_present_en.html",
-    "https://en.wikipedia.org/wiki/University_Museum_(University_of_Tokyo)",
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The university's collections building in Hongo is worth it only when a special exhibition catches your interest."
   },
   {
    "id": "Q11579596",
-   "verdict": "worth",
-   "name": "Hakusan Shrine",
-   "local": "白山神社",
-   "cat": "religious",
-   "why": "About 3,000 hydrangea plants fill the shrine grounds and neighbouring park each June, when the Fuji mound is opened to visitors.",
-   "do": [
-    "See hydrangeas around shrine and park in June",
-    "Climb the Fuji mound during the festival",
-    "Join Sunday dental-health prayer events"
-   ],
-   "best": "June, during the hydrangea festival",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://www.city.bunkyo.lg.jp/b014/p003948.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A local Bunkyo shrine at its best during the June hydrangea festival, otherwise a pleasant neighbourhood stop."
   },
   {
    "id": "Q3815581",
@@ -399,23 +286,8 @@
   },
   {
    "id": "Q728781",
-   "verdict": "worth",
-   "name": "Eisei Bunko Museum",
-   "local": "永青文庫",
-   "cat": "museum",
-   "why": "The Hosokawa clan museum on its former estate holds about 6,000 artworks and 88,000 documents, including eight national treasures, beside Higo Hosokawa Garden.",
-   "do": [
-    "See themed exhibitions from the Hosokawa collection",
-    "Pair with Higo Hosokawa Garden next door"
-   ],
-   "visit": "1 hour",
-   "tip": "Check exhibition dates first, as the museum closes between themed exhibitions.",
-   "hours": "10:00–16:30, entry to 16:00; closed Mon",
-   "fee": "¥1,000, varies by exhibition",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/436/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quiet Bunkyo museum of Hosokawa clan art and documents beside Shin-Edogawa Garden, worthwhile only for history and art fans nearby."
   },
   {
    "id": "Q11524667",
@@ -432,45 +304,13 @@
   },
   {
    "id": "Q871522",
-   "verdict": "worth",
-   "name": "Hatoyama Hall",
-   "local": "鳩山会館",
-   "cat": "architecture",
-   "why": "A 1924 Western-style residence built for Ichirō Hatoyama, with tall stained-glass windows, preserved rooms and a rose garden.",
-   "do": [
-    "Tour the preserved rooms of the mansion",
-    "See the tall stained-glass windows",
-    "Walk the rose garden in spring and autumn"
-   ],
-   "best": "Spring or autumn for the rose garden",
-   "visit": "30 min–1 hour",
-   "hours": "10:00–16:00; closed Jan, Feb and Aug",
-   "fee": "¥800",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/338/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A former prime minister's mansion and garden in Otowa, a niche political-history stop on a Bunkyo garden walk."
   },
   {
    "id": "Q994083",
-   "verdict": "worth",
-   "name": "Printing Museum, Tokyo",
-   "local": "印刷博物館",
-   "cat": "museum",
-   "why": "A hands-on museum in the Toppan head-office building shows printing tools and machines from many eras, with letterpress workshops in a working Printing House.",
-   "do": [
-    "Join a letterpress workshop in the Printing House",
-    "See historic printing tools and machines"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Some workshops and tours need advance online reservations.",
-   "hours": "10:00–18:00, entry to 17:30; closed Mon",
-   "fee": "¥500 for adults",
-   "sources": [
-    "https://www.printing-museum.org/en/",
-    "https://www.printing-museum.org/en/access/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Niche printing museum in Koishikawa with letterpress workshops; interesting mainly to print nerds."
   },
   {
    "id": "Q11433961",
@@ -484,22 +324,8 @@
   },
   {
    "id": "Q3162465",
-   "verdict": "worth",
-   "name": "Higo Hosokawa Garden",
-   "local": "肥後細川庭園",
-   "cat": "nature",
-   "why": "A hill-and-pond stroll garden on the former Kumamoto Hosokawa mansion site, with natural springs, stone lanterns and a carp pond.",
-   "do": [
-    "Walk the hill-and-pond garden paths",
-    "See springs, stone lanterns and carp pond"
-   ],
-   "visit": "30 min",
-   "hours": "9:00–17:00",
-   "fee": "Free",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Higo_Hosokawa_Garden"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small free hill-and-pond garden by the Kanda River in Waseda, a pleasant 20-minute stop near Shin-Edogawa rather than a destination."
   },
   {
    "id": "Q3788846",
@@ -534,24 +360,8 @@
   },
   {
    "id": "Q11525339",
-   "verdict": "worth",
-   "name": "Tokyo Waterworks Historical Museum",
-   "local": "東京都水道歴史館",
-   "cat": "museum",
-   "why": "Interactive exhibits and Edo-period house displays trace how Tokyo households collected water, from wooden pipes to today's supply.",
-   "do": [
-    "Try the interactive water exhibits",
-    "Wander the Edo-period house displays",
-    "Join a water science presentation"
-   ],
-   "visit": "1 hour",
-   "tip": "Entry is free, an 8-minute walk from Ochanomizu Station.",
-   "hours": "9:30–17:00; closed 4th Monday monthly",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/356/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A free but niche museum on Tokyo's water supply in Hongo, a 30-minute detour if passing rather than a recommendation."
   },
   {
    "id": "Q11093468",
@@ -580,23 +390,8 @@
   },
   {
    "id": "Q84836242",
-   "verdict": "worth",
-   "name": "Mori Ōgai Memorial Museum",
-   "local": "文京区立森鷗外記念館",
-   "cat": "museum",
-   "why": "Built on the site of the Sendagi house where novelist Mori Ōgai lived for 30 years, with relics and signed manuscripts from his writing and army-medical careers.",
-   "do": [
-    "See Ōgai relics and signed manuscripts",
-    "Walk the Sendagi house site"
-   ],
-   "visit": "1 hour",
-   "tip": "Opening days vary by exhibition changeover, so check dates before going.",
-   "hours": "10:00–18:00, entry to 17:30",
-   "fee": "Varies by exhibition",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/1061/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Museum on the writer Mori Ogai's former home site in Sendagi with manuscripts, a cafe and garden, a niche add-on to a Yanaka stroll."
   },
   {
    "id": "Q3788661",
@@ -613,24 +408,8 @@
   },
   {
    "id": "Q11527629",
-   "verdict": "worth",
-   "name": "Toyo University Inoue Enryo Memorial Museum",
-   "local": "東洋大学井上円了記念博物館",
-   "cat": "museum",
-   "why": "A permanent exhibition presents Inoue Enryo, founder of Toyo University and of yokai studies, through his manuscripts, belongings and collected goods.",
-   "do": [
-    "Trace Inoue Enryo's life in the exhibition",
-    "See handwritten notes and belongings"
-   ],
-   "visit": "30 min",
-   "tip": "Open weekdays and Saturday mornings only, so plan the timing.",
-   "hours": "Weekdays 9:30–16:45; Sat 9:30–12:45",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/book/wp-content/uploads/2025/04/2504_bunkyo-map_low_EN.pdf",
-    "https://sites.google.com/toyo.jp/iecp-museum/home"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: University philosophy and yokai museum on the Hakusan campus; niche with limited hours."
   },
   {
    "id": "Q11357080",
@@ -674,41 +453,13 @@
   },
   {
    "id": "n5966262803",
-   "verdict": "worth",
-   "name": "Fabre Insect Museum",
-   "local": "ファーブル昆虫館 「虫の詩人の館」",
-   "cat": "museum",
-   "why": "Live and preserved insects fill a small Sendagi museum devoted to Jean-Henri Fabre, author of Fabre's Book of Insects.",
-   "do": [
-    "See live insects in terrariums",
-    "View specimen cases of butterflies and moths"
-   ],
-   "visit": "30 min",
-   "tip": "Open weekend afternoons only, 13:00–17:00, with free admission.",
-   "sources": [
-    "https://whereintokyo.com/venues/25851.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A tiny free insect museum in Sendagi open only weekend afternoons, delightful for insect-mad kids but hard to plan around."
   },
   {
    "id": "n6256032285",
-   "verdict": "worth",
-   "name": "Space Travelium TeNQ",
-   "local": "スペーストラベリウムテンキュー",
-   "cat": "entertainment",
-   "why": "A space-travel attraction in Tokyo Dome City with ten areas of hands-on exhibits, a VR ride toward the Moon and a star-filled cafe lounge.",
-   "do": [
-    "Take the VR ride toward the Moon",
-    "Explore hands-on space exhibits",
-    "Relax in the star-filled cafe lounge"
-   ],
-   "visit": "2 hours",
-   "tip": "VR has age, height and dress conditions, so check the official rules before going.",
-   "sources": [
-    "https://metropolisjapan.com/immersive-space-museum-space-travelium-tenq/",
-    "https://www.tokyo-dome.co.jp/en/tenq/about/"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A VR moon-walk and interactive space exhibits at Tokyo Dome City, fun for kids and space fans but pricey for a special trip."
   },
   {
    "id": "w264856191",
@@ -755,85 +506,6 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Kodokan_Judo_Institute",
     "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q7842",
-   "verdict": "worth",
-   "name": "University of Tokyo Hongo Campus",
-   "local": "東京大学本郷地区キャンパス",
-   "cat": "historic",
-   "lat": 35.71333333,
-   "lon": 139.76222222,
-   "coords": "https://en.wikipedia.org/wiki/University_of_Tokyo",
-   "img": "Hongo Campus, University of Tokyo seen from Engineering Building 11.jpg",
-   "why": "Japan's most prestigious university opens its historic Hongō campus to strollers, from the Red Gate and Yasuda Auditorium to the heart-shaped Sanshiro Pond.",
-   "do": [
-    "Enter the campus through the Red Gate",
-    "Walk to Yasuda Auditorium and Sanshiro Pond",
-    "Eat in a student canteen on campus"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Hongō-Sanchome Station is slightly closer to the campus than Tōdaimae.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
-    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q11655663",
-   "verdict": "worth",
-   "name": "Sekiguchi Basho-an",
-   "local": "関口芭蕉庵",
-   "cat": "historic",
-   "lat": 35.712306,
-   "lon": 139.7235,
-   "coords": "https://ja.wikipedia.org/wiki/%E9%96%A2%E5%8F%A3%E8%8A%AD%E8%95%89%E5%BA%B5",
-   "img": "Sekiguchi basyoan bunkyo tokyo 2009.JPG",
-   "why": "The garden site where Matsuo Bashō lived for three years from 1677 while working on the Kanda waterworks, later rebuilt with a pond, springs and verse stones.",
-   "do": [
-    "Walk the paths around the pond",
-    "See the pond and natural springs",
-    "Read the verse stones and memorials"
-   ],
-   "visit": "30 min",
-   "tip": "Paths by the pond are slippery and uneven, so watch footing.",
-   "hours": "10:00–16:00; closed Mon and Tue",
-   "fee": "Free",
-   "sources": [
-    "https://www.oto-no-ha.jp/pages/268",
-    "https://ja.wikipedia.org/wiki/%E9%96%A2%E5%8F%A3%E8%8A%AD%E8%95%89%E5%BA%B5"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q11487473",
-   "verdict": "worth",
-   "name": "Yayoi Museum",
-   "local": "弥生美術館",
-   "cat": "museum",
-   "lat": 35.715,
-   "lon": 139.76333,
-   "coords": "https://ja.wikipedia.org/wiki/%E5%BC%A5%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8",
-   "img": "Appearance-of-Yayoi-Yumeji-Museum.jpg",
-   "why": "A museum of Meiji to Shōwa illustration and magazine art, with rotating special exhibitions and a floor devoted to illustrator Kashō Takabatake.",
-   "do": [
-    "See exhibitions of magazine illustration",
-    "See Kashō Takabatake works on the third floor",
-    "Visit the adjoining Yumeji Museum"
-   ],
-   "visit": "1 hour",
-   "tip": "One ticket covers both the Yayoi and Takehisa Yumeji museums.",
-   "hours": "10:00–17:00, entry to 16:30; closed Mon",
-   "fee": "¥1,200 for both museums",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/462/index.html",
-    "https://www.yayoi-yumeji-museum.jp/guide/visit.html"
    ],
    "level": "some"
   },

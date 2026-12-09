@@ -118,21 +118,8 @@
   },
   {
    "id": "Q100930819",
-   "verdict": "worth",
-   "name": "Nihonbashi Bridge",
-   "local": "日本橋",
-   "cat": "historic",
-   "why": "1911 stone bridge marking kilometre zero for roads from Tokyo, one of the few historic bridges remaining in the city.",
-   "do": [
-    "Cross bridge on foot in fifteen minutes",
-    "Find kilometre-zero marker set in bridge"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
-    "https://www.japan-guide.com/e/e3033.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic kilometre-zero bridge now covered by an expressway, a meaningful marker but mostly looking while in Nihonbashi."
   },
   {
    "id": "Q1249041",
@@ -141,26 +128,8 @@
   },
   {
    "id": "Q864700",
-   "verdict": "gem",
-   "name": "Mitsui Memorial Museum",
-   "local": "三井記念美術館",
-   "cat": "museum",
-   "why": "Tea ceremony utensils, Noh costumes, swords and paintings from the Mitsui family fill galleries inside the historic Mitsui Main Building.",
-   "do": [
-    "See tea utensils, Noh costumes and swords",
-    "Ride lift to seventh-floor galleries",
-    "Look for reconstructed teahouse in shows"
-   ],
-   "visit": "1–2 hours",
-   "tip": "There is no permanent exhibition, so check the current show first.",
-   "hours": "10:00–17:00, entry to 16:30; closed Mon",
-   "fee": "¥1,200–¥1,500 by exhibition",
-   "sources": [
-    "https://www.japan-guide.com/e/e3033.html",
-    "https://www.mitsui-museum.jp/english/english.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Private Mitsui art museum in Nihonbashi; go only for a specific exhibition."
   },
   {
    "id": "Q3082575",
@@ -242,66 +211,18 @@
   },
   {
    "id": "Q28685888",
-   "verdict": "worth",
-   "name": "Ginza Six",
-   "local": "銀座シックス",
-   "cat": "view",
-   "why": "Rooftop garden, a large art bookshop, a basement Noh theatre and food floors sit in Ginza's largest shopping complex.",
-   "do": [
-    "Rest in rooftop garden above Ginza floors",
-    "Browse Tsutaya art bookshop shelves",
-    "Graze food and dining floors inside"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.japan-guide.com/e/e3005.html",
-    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
-    "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A luxury mall whose free rooftop garden is a pleasant pause in Ginza, but not a reason to cross town."
   },
   {
    "id": "Q51371009",
-   "verdict": "worth",
-   "name": "National Film Archive of Japan",
-   "local": "国立映画アーカイブ",
-   "cat": "museum",
-   "why": "Daily classic film screenings in two small cinemas come with a gallery on Japanese cinema history and a specialist library.",
-   "do": [
-    "Watch a classic film in OZU theatre",
-    "See film-history exhibition on seventh floor",
-    "Browse specialist film library shelves"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Screenings and gallery shows change often; the archive closes between programmes.",
-   "hours": "Gallery 11:00–18:30; closed Mon",
-   "fee": "Films ¥520; gallery ¥250",
-   "sources": [
-    "https://www.nfaj.go.jp/english/visit/goriyou/"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small Kyobashi museum and screening theatre for Japanese film heritage, worth it mainly for cinephiles or a fitting screening."
   },
   {
    "id": "Q3503320",
-   "verdict": "worth",
-   "name": "Suitengū",
-   "local": "水天宮",
-   "cat": "religious",
-   "why": "Dog-day queues of expectant families give this safe-childbirth shrine a local life unlike ordinary sightseeing shrines.",
-   "do": [
-    "Rub zodiac sign on Kodakara Inu statue",
-    "Buy cotton belly-band amulet at counter",
-    "See kappa holding baby kappa statue"
-   ],
-   "best": "A weekday that is not a dog day",
-   "visit": "30 min",
-   "tip": "Give praying families space and avoid photography during prayers.",
-   "hours": "Gates 7:00–18:00; amulet counter 8:00–18:00",
-   "sources": [
-    "https://everythingtokyo.jp/suitengu-shrine/",
-    "https://www.suitengu.or.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Shrine known for safe-childbirth prayers that is worth a stop in Ningyocho but not a traveller destination"
   },
   {
    "id": "Q11481526",
@@ -310,24 +231,8 @@
   },
   {
    "id": "Q865607",
-   "verdict": "worth",
-   "name": "Currency Museum of the Bank of Japan",
-   "local": "貨幣博物館",
-   "cat": "museum",
-   "why": "Coins and notes from Japan's first currency to modern yen fill a free Bank of Japan museum across from the bank's historic head office.",
-   "do": [
-    "Trace coins and notes from ancient to modern",
-    "Listen with English audio guide on phone"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "Entry stops at 16:00; the museum closes on Mondays except holidays.",
-   "hours": "9:30–16:30, entry to 16:00; closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3033.html",
-    "https://www.imes.boj.or.jp/cm/english/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free Bank of Japan money museum in Nihonbashi; niche but fine if nearby."
   },
   {
    "id": "Q106852453",
@@ -363,23 +268,8 @@
   },
   {
    "id": "Q24876140",
-   "verdict": "worth",
-   "name": "GinzaNovo",
-   "local": "東急プラザ銀座",
-   "cat": "view",
-   "why": "Open rooftop terrace with landscaped seating and city views above Ginza shopping floors, especially popular at sunset.",
-   "do": [
-    "Watch sunset from rooftop terrace",
-    "Buy one drink for rooftop access",
-    "Browse shopping floors below terrace"
-   ],
-   "visit": "30 min",
-   "tip": "Rooftop access requires one drink per person.",
-   "sources": [
-    "https://www.japan-guide.com/e/e3005.html",
-    "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Rebranded former Tokyu Plaza Ginza mall at Sukiyabashi in Ginza with shops, restaurants and a roof terrace, a handy stop but not a destination."
   },
   {
    "id": "Q11088946",
@@ -388,24 +278,8 @@
   },
   {
    "id": "Q3335477",
-   "verdict": "worth",
-   "name": "Namiyoke Inari Shrine",
-   "local": "波除稲荷神社",
-   "cat": "religious",
-   "why": "The shrine guarding Tsukiji's reclaimed shore since 1659 keeps a giant lion head where visitors place wish sticks.",
-   "do": [
-    "Place wish stick in giant lion mouth box",
-    "Visit in June for Tsukiji Lion Festival",
-    "Combine with outer market lanes nearby"
-   ],
-   "visit": "30 min",
-   "tip": "The main lion festival is held each June.",
-   "sources": [
-    "https://www.timeout.com/tokyo/attractions/namiyoke-inari-shrine",
-    "https://www.namiyoke.or.jp/",
-    "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small Tsukiji shrine for market workers, a nice pause combined with eating in the outer market rather than a destination."
   },
   {
    "id": "Q63148045",
@@ -434,21 +308,8 @@
   },
   {
    "id": "Q118114706",
-   "verdict": "worth",
-   "name": "Fukutoku Shrine",
-   "local": "福徳神社",
-   "cat": "religious",
-   "why": "Tiny shrine founded in the 9th century and moved four times during redevelopment, now settled beside Coredo Muromachi among Nihonbashi towers.",
-   "do": [
-    "Pray at shrine among Nihonbashi towers",
-    "See small Yakuso Shrine beside it"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi",
-    "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%BE%B3%E7%A5%9E%E7%A4%BE"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small business-district shrine in Nihonbashi; a pleasant pause, not a destination."
   },
   {
    "id": "Q106852580",
@@ -457,22 +318,8 @@
   },
   {
    "id": "Q11381869",
-   "verdict": "worth",
-   "name": "Sumiyoshi Shrine",
-   "local": "住吉神社",
-   "cat": "religious",
-   "why": "Old lanes around this maritime guardian shrine preserve shitamachi atmosphere in otherwise rebuilt Tsukishima and Tsukuda.",
-   "do": [
-    "Pray at maritime guardian shrine",
-    "Walk old Tsukudajima lanes and canals",
-    "Head to Monja Street food counters after"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://www.japan-guide.com/e/e3015.html",
-    "https://www.sumiyoshijinja.or.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Neighbourhood shrine in Tsukishima worth a pause when eating monjayaki there, not a trip by itself."
   },
   {
    "id": "Q42311550",
@@ -598,26 +445,8 @@
   },
   {
    "id": "n12308555809",
-   "verdict": "worth",
-   "name": "Ibasen Ukiyo-e Museum",
-   "local": "伊場仙浮世絵ミュージアム",
-   "cat": "museum",
-   "img": "Ibasen-1.jpg",
-   "why": "Seasonal ukiyo-e shows and surviving Edo woodblocks fill a free gallery in the fan shop that published Kuniyoshi and Hiroshige prints.",
-   "do": [
-    "See ukiyo-e prints changed four times yearly",
-    "Look at Edo woodblocks surviving war",
-    "Buy fan or uchiwa in shop below"
-   ],
-   "visit": "30 min",
-   "tip": "Gallery hours follow the shop: Monday to Saturday, closed Sundays.",
-   "hours": "Mon–Sat 10:00–18:00; closed Sun",
-   "fee": "Free",
-   "sources": [
-    "https://umamibites.com/sightseeing/ibasen-ukiyoe-japanese-art-museum-tokyo",
-    "https://www.ibasen.co.jp/pages/gallery"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small free ukiyo-e gallery inside the historic Ibasen fan shop in Nihonbashi; a quick look if passing."
   },
   {
    "id": "n12767832234",
@@ -636,23 +465,8 @@
   },
   {
    "id": "n1420767886",
-   "verdict": "worth",
-   "name": "Kite Museum",
-   "local": "凧の博物館",
-   "cat": "museum",
-   "img": "Taimeiken 200306e.jpg",
-   "why": "Over 100 collected kites crowd a small museum room, from giant samurai woodblock designs to dried-leaf kites from overseas.",
-   "do": [
-    "Spot giant samurai-print kite overhead",
-    "See kites from Japan and across Asia"
-   ],
-   "visit": "30 min",
-   "tip": "Exhibit explanations are sparse; the display is a private collection on show.",
-   "sources": [
-    "https://www.timeout.com/tokyo/museums/kite-museum",
-    "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny low-cost kite collection in Nihonbashi that takes fifteen to thirty minutes if nearby, not a destination."
   },
   {
    "id": "n14245163949",
@@ -674,46 +488,13 @@
   },
   {
    "id": "n3258775394",
-   "verdict": "worth",
-   "name": "Shiseido Gallery",
-   "local": "資生堂ギャラリー",
-   "cat": "museum",
-   "img": "Tokyo Ginza Shiseido Building.jpg",
-   "why": "Japan's oldest operating art gallery, opened in 1919, runs free contemporary exhibitions in a red Ricardo Bofill building in Ginza.",
-   "do": [
-    "See free contemporary art exhibitions",
-    "Notice red Ricardo Bofill building exterior"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "Opening hours change between exhibitions, so check the schedule first.",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/125/index.html",
-    "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A free, high-quality contemporary gallery in Ginza, worth popping into if nearby rather than travelling across Tokyo."
   },
   {
    "id": "n3258793182",
-   "verdict": "worth",
-   "name": "Ginza Graphic Gallery",
-   "local": "ギンザ・グラフィック・ギャラリー",
-   "cat": "museum",
-   "img": "Ginza Graphic Gallery, Tokyo - Apr 19, 2006.jpg",
-   "why": "Free rotating graphic-design exhibitions and a browsable design library fill the DNP gallery near Ginza Station.",
-   "do": [
-    "See rotating poster design exhibitions",
-    "Browse design annuals in gallery library"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "Exhibitions change regularly and the gallery closes between shows.",
-   "hours": "Mon–Sat 11:00–19:00; closed Sun",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/186/index.html",
-    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny free graphic-design gallery in Ginza's DNP building, worth popping into if passing in Ginza but not a destination."
   },
   {
    "id": "n4041178521",
@@ -765,46 +546,13 @@
   },
   {
    "id": "n9210529918",
-   "verdict": "worth",
-   "name": "Seiko Museum Ginza",
-   "local": "セイコーミュージアム銀座",
-   "cat": "museum",
-   "why": "Six floors trace timekeeping from sundials to Seiko watches inside the clock-tower building at Ginza 4-chome.",
-   "do": [
-    "Walk six floors from sundials to watches",
-    "Book free timed entry slot in advance"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Admission is free but advance reservation is required.",
-   "hours": "10:30–18:00; closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3005.html",
-    "https://museum.seiko.co.jp/en/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free watch-history museum in Ginza that is a charming half hour for horology fans but not a must-see"
   },
   {
    "id": "w229426242",
-   "verdict": "worth",
-   "name": "Musée Hamaguchi Yōzō: Yamasa Collection",
-   "local": "ミュゼ浜口陽三・ヤマサコレクション",
-   "cat": "museum",
-   "why": "Colour mezzotints by the Yamasa heir who pioneered the technique in Paris hang in a converted soy-sauce warehouse.",
-   "do": [
-    "See rotating colour mezzotint exhibitions",
-    "Join a copperplate engraving class or event",
-    "Rest in museum cafe"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "Works are not permanently on display and the museum closes between exhibitions.",
-   "hours": "Tue–Fri 11:00–17:00; weekends 10:00–17:00",
-   "fee": "¥600",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/998/index.html",
-    "https://www.yamasa.com/musee/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Very small museum of Hamaguchi Yozo woodblock prints in Nihonbashi-Hamacho with limited opening days, for print lovers passing by."
   },
   {
    "id": "w819161140",
@@ -813,24 +561,8 @@
   },
   {
    "id": "w160074497",
-   "verdict": "worth",
-   "name": "Ginza Lion Nanachome Building",
-   "local": "銀座ライオン七丁目ビル",
-   "cat": "historic",
-   "img": "Ginza lion building 2014.jpg",
-   "why": "Japan's oldest beer hall, opened in 1934, keeps its German-style interior of brick, barley pillars and foam-shaped lights intact.",
-   "do": [
-    "Drink draught beer under foam lights",
-    "Eat German dishes at long shared tables",
-    "Look at glass mosaic mural behind bar"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "The first-floor beer hall is the draw; other floors hold restaurants.",
-   "sources": [
-    "https://www.timeout.com/tokyo/news/ginza-lion-building-is-the-oldest-beer-hall-in-japan-and-its-now-heritage-listed-120221",
-    "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic Ginza building housing the Ginza Lion beer hall, fun for a beer in Ginza but the building alone is not a sight to seek out."
   },
   {
    "id": null,
@@ -879,34 +611,6 @@
    "sources": [
     "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo",
     "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q217475",
-   "verdict": "worth",
-   "name": "Tokyo Stock Exchange",
-   "local": "東京証券取引所",
-   "cat": "museum",
-   "lat": 35.682583,
-   "lon": 139.778889,
-   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q217475.json",
-   "img": "Tokyo Stock Exchange.JPG",
-   "why": "A free visitors gallery looks over the TSE Arrows trading floor, with exhibits on the history of Japan's securities market.",
-   "do": [
-    "Watch trading floor from visitors gallery",
-    "Play simulated trading game on guided tour",
-    "Use English audio guide for market history"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "Self-guided visits need no booking, but large luggage is refused at entry.",
-   "hours": "Mon–Fri 9:00–16:30, entry to 16:00",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3033.html",
-    "https://www.jpx.co.jp/english/corporate/learning/tour/arrows/index.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
    ],
    "level": "some"
   },

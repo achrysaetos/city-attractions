@@ -27,23 +27,8 @@
   },
   {
    "id": "Q510109",
-   "verdict": "gem",
-   "name": "Ship Lucky Dragon 5",
-   "local": "第五福竜丸",
-   "cat": "historic",
-   "why": "Crew of a wooden tuna boat exposed to fallout from the 1954 Bikini Atoll hydrogen bomb test, now kept in Yumenoshima Park.",
-   "do": [
-    "Board the restored fishing boat",
-    "Learn the story of the 23 exposed crew"
-   ],
-   "tip": "Free entry, in the same park as the tropical greenhouse dome.",
-   "hours": "Tuesday–Sunday",
-   "fee": "Free",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/East",
-    "https://www.yumenoshima.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Evocative museum ship in Yumenoshima Park, but a niche detour few travellers need."
   },
   {
    "id": "Q1191042",
@@ -113,41 +98,13 @@
   },
   {
    "id": "Q138537",
-   "verdict": "worth",
-   "name": "Sōya",
-   "local": "宗谷",
-   "cat": "museum",
-   "why": "Japan's first Antarctic research ship, kept in its expedition condition with free boarding at the Museum of Maritime Science.",
-   "do": [
-    "Board the icebreaker Soya before 16:30",
-    "Walk the decks and narrow passages"
-   ],
-   "tip": "Steep stairs and narrow passages on board; wheelchairs cannot embark with the ship.",
-   "hours": "10:00–17:00, boarding to 16:30; closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://funenokagakukan.or.jp/soya"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Preserved Antarctic icebreaker museum ship in Harumi that ship fans can climb aboard if already in the bay area"
   },
   {
    "id": "Q654417",
-   "verdict": "gem",
-   "name": "Tomioka Hachiman Shrine",
-   "local": "富岡八幡宮",
-   "cat": "religious",
-   "why": "A major Hachiman shrine in Fukagawa, home to gold-decorated mikoshi carried through the streets at its festival.",
-   "do": [
-    "See gold-decorated mikoshi floats",
-    "Stroll the Fukagawa shrine grounds",
-    "Visit at Fukagawa Hachiman festival time"
-   ],
-   "best": "Festival days, when mikoshi fill the surrounding streets",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/fukagawa/index.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tokyo's largest Hachiman shrine in Fukagawa, a meaningful stop on a Monzen-Nakacho and Kiyosumi walk but not essential on a first trip."
   },
   {
    "id": "Q176821",
@@ -203,20 +160,8 @@
   },
   {
    "id": "Q11271253",
-   "verdict": "worth",
-   "name": "Tobacco and Salt Museum",
-   "local": "たばこと塩の博物館",
-   "cat": "museum",
-   "why": "History and culture of two former state monopolies, told with an English audio guide near Tokyo Skytree.",
-   "do": [
-    "Take the audio-guided tour of the exhibits",
-    "Browse displays on tobacco and salt history"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A niche corporate museum on tobacco and salt history in Sumida, interesting only to a specialist or nearby Skytree visitor."
   },
   {
    "id": "Q97613610",
@@ -241,40 +186,13 @@
   },
   {
    "id": "Q3329874",
-   "verdict": "gem",
-   "name": "Japanese Sword Museum",
-   "local": "刀剣博物館",
-   "cat": "museum",
-   "why": "Centuries-old art swords and fittings, including National Treasures, shown beside Kyū Yasuda Garden.",
-   "do": [
-    "See historic blades and sword fittings",
-    "Look over Kyū Yasuda Garden from the balcony"
-   ],
-   "hours": "9:30–17:00, entry to 16:30; closed Mon",
-   "fee": "¥1,000",
-   "sources": [
-    "https://www.japan-guide.com/e/e3022.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Beautiful sword displays in Ryogoku that fascinate specialists, but a look-only niche museum for most travellers."
   },
   {
    "id": "Q3915461",
-   "verdict": "worth",
-   "name": "Tobu Museum",
-   "local": "東武博物館",
-   "cat": "museum",
-   "why": "Railway and bus exhibits with simulators, and windows from the museum onto trains passing through the station directly above.",
-   "do": [
-    "Try the train or bus simulator",
-    "Watch trains pass through the station above"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A Tobu-line railway museum under the tracks in Sumida with an SL show for fans and children, niche for general travellers."
   },
   {
    "id": "Q3090685",
@@ -321,20 +239,8 @@
   },
   {
    "id": "Q11582043",
-   "verdict": "worth",
-   "name": "Sumo Museum",
-   "local": "相撲博物館",
-   "cat": "museum",
-   "why": "A small free museum inside the Kokugikan arena showing sumo artefacts and ceremonial clothing in rotating displays.",
-   "do": [
-    "See ceremonial clothing and sumo artefacts",
-    "Visit on a non-tournament weekday"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-    "https://www.japan-guide.com/e/e3022.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A free tiny rotating sumo exhibit inside the Kokugikan that is closed weekends outside tournaments, worth 20 minutes only if already in Ryogoku."
   },
   {
    "id": "Q5363436",
@@ -343,22 +249,8 @@
   },
   {
    "id": "Q11511031",
-   "verdict": "worth",
-   "name": "Kyū Yasuda Garden",
-   "local": "旧安田庭園",
-   "cat": "nature",
-   "why": "A free pond garden beside the Sword Museum, its pond shaped like the kanji for heart.",
-   "do": [
-    "Stroll the pond garden beside the Kokugikan",
-    "View the garden from the Sword Museum balcony"
-   ],
-   "hours": "9:00–19:30, to 18:00 Oct–Mar",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3022.html",
-    "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small free tidal garden by the Kokugikan is a peaceful Ryogoku pause, but minor next to Tokyo's great gardens."
   },
   {
    "id": "Q11525586",
@@ -397,21 +289,8 @@
   },
   {
    "id": "Q7076776",
-   "verdict": "worth",
-   "name": "Mukōjima-Hyakkaen Garden",
-   "local": "向島百花園",
-   "cat": "nature",
-   "why": "A tranquil Edo-period strolling garden with manicured planting, preserved as a contrast to the modern streets around it.",
-   "do": [
-    "Walk through the clover tunnel",
-    "Stroll the Edo-period planting beds"
-   ],
-   "hours": "9:00–17:00",
-   "fee": "¥150",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/429/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Charming seasonal Edo garden in Mukojima, but a lesser garden unless you are nearby in season."
   },
   {
    "id": "Q1649688",
@@ -507,22 +386,8 @@
   },
   {
    "id": "Q11370953",
-   "verdict": "worth",
-   "name": "Kameido Tenjin Shrine",
-   "local": "亀戸天神社",
-   "cat": "religious",
-   "why": "A Tenjin shrine of ponds and drum bridges, famed for wisteria seen from the bridges in the April to May festival.",
-   "do": [
-    "Cross the male and female drum bridges",
-    "See wisteria bloom over the ponds",
-    "Spot plum trees in the grounds"
-   ],
-   "best": "Late April to early May, during the wisteria festival",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Kameido_Tenjin_Shrine",
-    "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%9D%B1%E5%8C%BA"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tenjin shrine in Koto with a turtle pond and seasonal plum and wisteria, pretty if already in Kameido but a detour from central Tokyo."
   },
   {
    "id": "Q11516419",
@@ -561,23 +426,8 @@
   },
   {
    "id": "Q4388023",
-   "verdict": "worth",
-   "name": "Yumenoshima Tropical Greenhouse Dome",
-   "local": "夢の島熱帯植物館",
-   "cat": "nature",
-   "why": "A glass-domed tropical rainforest growing more than a thousand tropical plants in Yumenoshima Park.",
-   "do": [
-    "Walk the tropical rainforest inside the dome",
-    "See plants from the Ogasawara Islands",
-    "Rest in the botanical cafe"
-   ],
-   "tip": "Pair the dome with the Lucky Dragon 5 ship elsewhere in the park.",
-   "hours": "9:30–17:00, entry to 16:00",
-   "sources": [
-    "https://www.yumenoshima.jp/botanicalhall",
-    "https://www.yumenoshima.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tropical plant domes on Tokyo Bay that are a fun rainy-day diversion only if you are already on that side"
   },
   {
    "id": "Q15961648",
@@ -658,19 +508,8 @@
   },
   {
    "id": "Q17225229",
-   "verdict": "worth",
-   "name": "Postal Museum Japan",
-   "local": "郵政博物館",
-   "cat": "museum",
-   "why": "Stamps from around the world and interactive displays on Japanese postal history, on the ninth floor of Solamachi East.",
-   "do": [
-    "Browse stamps from around the world",
-    "Try the interactive postal history exhibits"
-   ],
-   "sources": [
-    "https://www.japan-guide.com/e/e3064_solamachi.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A stamp and postal-history museum inside Skytree Town that suits a rainy-hour pass-through, not a special trip."
   },
   {
    "id": "Q106852594",
@@ -744,23 +583,8 @@
   },
   {
    "id": "n13320217114",
-   "verdict": "worth",
-   "name": "Tokyo Origami Museum",
-   "local": "東京おりがみミュージアム",
-   "cat": "museum",
-   "why": "Free origami displays and classes run by the Nippon Origami Association in Honjo, Sumida.",
-   "do": [
-    "Join an origami class",
-    "Browse origami models and books"
-   ],
-   "tip": "Closed on weekday national holidays and over the year-end break.",
-   "hours": "9:30–17:30",
-   "fee": "Free",
-   "sources": [
-    "https://www.origami-noa.jp/",
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A tiny Honjo origami museum and shop to browse near Asakusa or Tokyo Skytree, too small to cross town for."
   },
   {
    "id": "n13945900004",
@@ -839,20 +663,8 @@
   },
   {
    "id": "w362351417",
-   "verdict": "worth",
-   "name": "Konica Minolta Planetarium Tenku",
-   "local": "プラネタリウム天空",
-   "cat": "entertainment",
-   "why": "A planetarium in Tokyo Solamachi with shows about the night sky and space, reached through the Skytree Town shops.",
-   "do": [
-    "Watch a planetarium show in Solamachi"
-   ],
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html",
-    "https://www.japan-guide.com/e/e3064_solamachi.html",
-    "https://planetarium.konicaminolta.jp/tenku/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Adult-oriented planetarium shows at Skytree Town with reclining and crescent seats, a nice rainy-day extra if a programme appeals."
   },
   {
    "id": "w548936864",
@@ -868,32 +680,6 @@
    "id": "n6764072485",
    "verdict": "skip",
    "skip": "isolated memorial marker"
-  },
-  {
-   "id": null,
-   "qid": "Q3083463",
-   "verdict": "worth",
-   "name": "Ryōgoku",
-   "local": "両国",
-   "cat": "neighborhood",
-   "lat": 35.694833,
-   "lon": 139.794052,
-   "coords": "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku",
-   "img": "Ryoogoku.jpg",
-   "why": "Streets of sumo stables and chanko-nabe restaurants around the Kokugikan arena, home of three grand tournaments a year.",
-   "do": [
-    "Spot wrestlers going about their daily rounds",
-    "Eat chanko-nabe in a wrestler-run restaurant",
-    "Take a Sumida River cruise from Ryogoku Pier"
-   ],
-   "best": "Tournament weeks in January, May or September",
-   "tip": "Morning practice at some stables needs advance booking by phone.",
-   "sources": [
-    "https://www.japan-guide.com/e/e3022.html",
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html",
-    "https://www.timeout.com/tokyo/things-to-do/tokyo-mizube-cruising-line-ryogoku-pier"
-   ],
-   "level": "rich"
   },
   {
    "id": null,
@@ -1002,27 +788,6 @@
     "https://www.japanrailclub.com/sumo-town-big-fun-7-things-to-do-in-ryogoku"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Toyosu Senkyaku Banrai",
-   "local": "豊洲 千客万来",
-   "cat": "food",
-   "level": "rich",
-   "geocode": "豊洲 千客万来",
-   "why": "Edo-style food market beside Toyosu Market selling sushi, eel and street food, with a free rooftop footbath garden and a Manyo Club hot-spring spa in the same complex.",
-   "do": [
-    "Eat sushi and seafood street food",
-    "Soak feet in the free rooftop footbath garden",
-    "Bathe at the Toyosu Manyo Club spa"
-   ],
-   "visit": "2-3 hours",
-   "tip": "The rooftop footbath garden is free; the main spa baths are paid.",
-   "sources": [
-    "https://www.toyosu-senkyakubanrai.jp/languages/en/",
-    "https://tokyocheapo.com/place/toyosu-senkyaku-banrai/"
-   ]
   },
   {
    "id": null,

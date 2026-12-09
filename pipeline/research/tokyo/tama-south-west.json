@@ -53,23 +53,8 @@
   },
   {
    "id": "Q2969389",
-   "verdict": "worth",
-   "name": "Hachiōji Castle",
-   "local": "八王子城",
-   "cat": "historic",
-   "why": "Restored stone walls and gates of a Hojo mountain castle that fell in 1590, set in forest above the city.",
-   "do": [
-    "Walk the stone-paved approach to the Goshuden ruins",
-    "Climb the trail to the honmaru summit ruins"
-   ],
-   "visit": "2-3 hours",
-   "tip": "There is no toilet above the guidance facility, so use the facilities there first",
-   "fee": "Free",
-   "sources": [
-    "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/hachioji/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Mountain ruins of a Sengoku castle in Hachioji where the walk is the payoff and little remains to see."
   },
   {
    "id": "Q6940153",
@@ -78,24 +63,8 @@
   },
   {
    "id": "Q63788026",
-   "verdict": "worth",
-   "name": "Suwa Shrine, Tachikawa",
-   "local": "諏訪神社",
-   "cat": "religious",
-   "why": "Tachikawa's main shrine, founded in 811, draws crowds for lion dances, a sumo offering and a monthly antique market.",
-   "do": [
-    "Pray at the main hall and walk the shrine grounds",
-    "Browse the fourth-Sunday antique market",
-    "Watch a lion dance on a festival day"
-   ],
-   "best": "Festival days and the fourth Sunday of the month",
-   "visit": "30-60 min",
-   "tip": "The shrine is a ten-minute walk from Tachikawa Station",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tachikawa",
-    "https://newt.net/jpn/tokyo/mag-053015953730"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Local Tachikawa shrine known for lion dance and sumo; fine if passing, not a destination."
   },
   {
    "id": "Q3915473",
@@ -140,25 +109,8 @@
   },
   {
    "id": "Q48753510",
-   "verdict": "worth",
-   "name": "Takao 599 Museum",
-   "local": "高尾599ミュージアム",
-   "cat": "museum",
-   "why": "A free nature museum by Takaosanguchi Station introducing Takao's plants, insects and trails with large-scale visuals and a cafe.",
-   "do": [
-    "Watch the wall-sized nature film of the mountain",
-    "Check trail conditions before climbing",
-    "Rest in the cafe and garden"
-   ],
-   "visit": "30-60 min",
-   "tip": "Call in before or after the climb to spot species on the mountain",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/outlying-area/mt-takao-and-around/index.html",
-    "https://www.takao599museum.jp/",
-    "https://www.timeout.jp/tokyo/ja/things-to-do/things-to-do-in-takao"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small nature museum at the foot of Mt Takao that works as a 30-minute prelude to the climb, not a destination alone."
   },
   {
    "id": "Q28683525",
@@ -167,21 +119,8 @@
   },
   {
    "id": "Q11565113",
-   "verdict": "worth",
-   "name": "Takiyama Castle",
-   "local": "滝山城",
-   "cat": "historic",
-   "why": "Earthworks, dry moats and a well survive at a major medieval castle held by Hojo Ujiteru in western Hachioji.",
-   "do": [
-    "Walk the surviving moats and earthen ramparts",
-    "Find the castle well in Takiyama Park"
-   ],
-   "visit": "1-2 hours",
-   "tip": "The remains are earthworks in a park rather than a standing castle",
-   "sources": [
-    "https://www.city.hachioji.tokyo.jp/kankobunka/003/monogatari/p026912.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Moody forest earthworks of a Sengoku castle in Hachioji that reward castle fans, while general travellers mostly see trees and ditches."
   },
   {
    "id": "Q1413736",
@@ -217,47 +156,13 @@
   },
   {
    "id": "Q6587312",
-   "verdict": "worth",
-   "name": "Takahata Fudo Temple",
-   "local": "高幡不動尊金剛寺",
-   "cat": "religious",
-   "why": "One of the Kanto Three Fudos, this Hino temple holds important cultural properties and displays linked to Shinsengumi leader Hijikata Toshizo.",
-   "do": [
-    "Watch a goma fire ritual in the Fudo hall",
-    "Stroll the grounds for June hydrangeas",
-    "See Hijikata Toshizo displays and statue"
-   ],
-   "best": "June for the hydrangea festival",
-   "visit": "1-2 hours",
-   "tip": "The monthly festival day is the 28th, when the temple is busiest",
-   "sources": [
-    "https://www.takahatafudoson.or.jp/",
-    "https://www.city.hino.lg.jp/5makoto/miru/index.html",
-    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/tama/tourism.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Important Fudo temple with a hillside hydrangea and autumn pilgrimage walk that suits a Takao-area outing more than central Tokyo"
   },
   {
    "id": "Q1213729",
-   "verdict": "worth",
-   "name": "Polar Science Museum",
-   "local": "南極・北極科学館",
-   "cat": "museum",
-   "why": "A free museum from Japan's polar research institute, with Antarctic exhibits and an aurora film shown in a four-metre dome theatre.",
-   "do": [
-    "Watch aurora images in the dome theatre",
-    "Browse exhibits on Antarctic and Arctic observation",
-    "See research displays from the polar programme"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Admission is free, but the museum closes on Sundays, Mondays and holidays",
-   "hours": "10:00-17:00, closed Sun and Mon",
-   "fee": "Free",
-   "sources": [
-    "https://www.nipr.ac.jp/science-museum/",
-    "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free Antarctic and Arctic science museum in Tachikawa, closed Sundays and Mondays, a niche far-west museum for the already interested."
   },
   {
    "id": "Q11546271",
@@ -303,25 +208,8 @@
   },
   {
    "id": "Q11374577",
-   "verdict": "worth",
-   "name": "Keio Rail-Land",
-   "local": "京王れーるランド",
-   "cat": "museum",
-   "why": "A hands-on Keio railway museum by Tama Zoo with driving simulators, a large diorama and retired vehicles to explore.",
-   "do": [
-    "Try a train driving simulator",
-    "Watch the model railway diorama",
-    "Explore retired Keio vehicles outside"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Pair the visit with Tama Zoological Park across the road",
-   "hours": "9:30-17:30",
-   "fee": "400 yen from age 1",
-   "sources": [
-    "https://www.keio-rail-land.jp/",
-    "https://en.wikivoyage.org/wiki/Tama"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Hands-on train museum with driving simulators and a mini train in Hino, great for children and train fans but not a general traveller destination."
   },
   {
    "id": "Q4346458",
@@ -345,21 +233,8 @@
   },
   {
    "id": "Q11332362",
-   "verdict": "gem",
-   "name": "FARET Tachikawa",
-   "local": "ファーレ立川",
-   "cat": "neighborhood",
-   "why": "109 public artworks by 92 artists from 36 countries are scattered through the streets around Tachikawa Station's north side.",
-   "do": [
-    "Hunt for favourite works on the art map walk",
-    "Join a guided art tour around the district",
-    "Spot sculptures and installations between buildings"
-   ],
-   "visit": "2-3 hours",
-   "sources": [
-    "https://www.faretart.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tachikawa station-north redevelopment dotted with 92 outdoor public artworks, a fun art hunt when already in Tachikawa for Showa Park."
   },
   {
    "id": "Q21654130",
@@ -393,24 +268,8 @@
   },
   {
    "id": "Q11578302",
-   "verdict": "worth",
-   "name": "Machida City Museum of Graphic Arts",
-   "local": "町田市立国際版画美術館",
-   "cat": "museum",
-   "why": "A museum devoted to printmaking beside Serigaya Park, with some 30,000 prints tracing the art from the 8th century.",
-   "do": [
-    "Trace printmaking from early woodblocks to modern posters",
-    "Join a hands-on print workshop",
-    "Take tea in the cafe overlooking Serigaya Park"
-   ],
-   "visit": "1-2 hours",
-   "hours": "Weekdays 10:00-17:00, weekends to 17:30",
-   "sources": [
-    "https://hanga-museum.jp/",
-    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
-    "https://en.wikivoyage.org/wiki/Machida"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A serious print museum in Machida that only justifies the trip for print fans or travellers already there."
   },
   {
    "id": "Q2538644",
@@ -419,26 +278,8 @@
   },
   {
    "id": "Q6631424",
-   "verdict": "worth",
-   "name": "Mogusaen Garden",
-   "local": "京王百草園",
-   "cat": "nature",
-   "why": "A historic Japanese garden in Hino, once in an Edo guidebook, with Basho and Bokusu verse stones and about 500 plum trees in March.",
-   "do": [
-    "Visit the plum grove in late February and March",
-    "Find the Basho and Bokusu verse monuments",
-    "Stroll the garden past the teahouse rooms"
-   ],
-   "best": "Late February to March for the plum grove",
-   "visit": "1-2 hours",
-   "tip": "The garden closes on Wednesdays outside event periods",
-   "hours": "9:00-17:00, Wed closed (earlier Nov-Dec)",
-   "sources": [
-    "https://www.keio-mogusaen.jp/",
-    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/tama/tourism.html",
-    "https://www.city.hino.lg.jp/5makoto/miru/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A historic hillside garden in Hino known for plum and maple, a west-Tokyo garden stop rather than a central-Tokyo trip."
   },
   {
    "id": "Q11329444",
@@ -452,41 +293,13 @@
   },
   {
    "id": "Q6632026",
-   "verdict": "worth",
-   "name": "Yakushi-ike Park",
-   "local": "薬師池公園",
-   "cat": "nature",
-   "why": "Machida's representative pond garden combines seasonal flowers, relocated Edo farmhouses and a designated scenic pond.",
-   "do": [
-    "Walk the pond path under cherry and maple trees",
-    "See the relocated Edo-period farmhouses",
-    "Visit for irises in June or lotus in July"
-   ],
-   "best": "Spring for cherry and wisteria, autumn for maple colour",
-   "visit": "2-3 hours",
-   "tip": "Combine the pond with the neighbouring Squirrel Garden and peony and dahlia gardens",
-   "sources": [
-    "https://www.city.machida.tokyo.jp/bunka/park/shisetu/shikisai_no_mori/park01.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
-    "https://en.wikivoyage.org/wiki/Machida"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A picturesque designated scenic pond park in Machida, pleasant if you are there but too local and far for a Tokyo trip alone."
   },
   {
    "id": "Q6631493",
-   "verdict": "worth",
-   "name": "Nagaike Park",
-   "local": "長池公園",
-   "cat": "nature",
-   "why": "A large satoyama park in Tama New Town with woodland walks, rice fields, a water mill and the Nagaike pond of local legend.",
-   "do": [
-    "Walk the woodland paths beside Nagaike Pond",
-    "See the rice fields and water mill"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Hachioji"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Satoyama woods and relocated folk buildings in Hachioji that make a pleasant local nature walk far from central Tokyo"
   },
   {
    "id": "Q11510578",
@@ -606,19 +419,8 @@
   },
   {
    "id": "w370708420",
-   "verdict": "worth",
-   "name": "Sakuragaoka Park",
-   "local": "桜ヶ丘公園",
-   "cat": "nature",
-   "why": "A wooded park in Tama with spring cherry blossom, picnic lawns and the Former Tama Seiseki Memorial Hall standing in its grounds.",
-   "do": [
-    "Stroll the wooded paths and picnic on the lawns",
-    "Visit for cherry blossom in spring"
-   ],
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A large wooded hilltop park in Tama with a sunset view, pleasant if you are in Tama but not worth a trip from central Tokyo."
   },
   {
    "id": "Q11511019",
@@ -745,21 +547,8 @@
   },
   {
    "id": "n4554762389",
-   "verdict": "worth",
-   "name": "Takao Monkey Park and Wildflower Garden",
-   "local": "高尾山さる園・野草園",
-   "cat": "entertainment",
-   "why": "A glass-walled monkey park beside Trail 1 where about 40 Japanese macaques put on shows, with a wild flower garden of 500 plant types on the same ticket.",
-   "do": [
-    "Watch a Japanese macaque show",
-    "Walk the wild flower garden on the same ticket"
-   ],
-   "fee": "500 yen",
-   "sources": [
-    "https://www.japan-guide.com/e/e3029.html",
-    "https://en.wikivoyage.org/wiki/Hachioji"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small monkey enclosure with keeper talks plus a wildflower garden, a fun add-on on a Mt Takao day rather than a trip by itself."
   },
   {
    "id": "n4634590083",
@@ -833,56 +622,6 @@
   },
   {
    "id": null,
-   "qid": "Q24834461",
-   "verdict": "worth",
-   "name": "Snoopy Museum Tokyo",
-   "local": "スヌーピーミュージアム",
-   "cat": "museum",
-   "img": "Snoopy Museum Tokyo.jpeg",
-   "lat": 35.51025,
-   "lon": 139.469528,
-   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q24834461.json",
-   "why": "The only official satellite of the Charles Schulz Museum, with original Peanuts strips, a giant Snoopy room and a Peanuts cafe in Machida.",
-   "do": [
-    "See original Peanuts strips and Schulz exhibits",
-    "Enter the Snoopy Wonder Room of memorabilia",
-    "Take coffee in the Peanuts Cafe beside the shop"
-   ],
-   "visit": "2-3 hours",
-   "tip": "Book a timed entry ticket in advance; re-entry is not permitted",
-   "hours": "Weekdays 10:00-18:00, weekends to 19:00",
-   "sources": [
-    "https://snoopymuseum.tokyo/s/smt/page/english",
-    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
-    "https://en.wikipedia.org/wiki/Snoopy_Museum_Tokyo"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
-   "name": "Machida Nakamise Shopping Street",
-   "local": "町田仲見世商店街",
-   "cat": "neighborhood",
-   "img": "町田仲見世商店会 - panoramio.jpg",
-   "lat": 35.541353,
-   "lon": 139.448348,
-   "coords": "https://en.wikivoyage.org/wiki/Machida",
-   "why": "A retro postwar arcade in Machida, evolved from a black market, where small food shops and stalls still crowd a covered street.",
-   "do": [
-    "Graze the arcade's fried soup dumplings and snacks",
-    "Browse small independent shops and stalls"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Arrive hungry and graze from stall to stall",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
-    "https://en.wikivoyage.org/wiki/Machida"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
    "qid": "Q21018985",
    "verdict": "worth",
    "name": "Keio Takaosan Onsen Gokurakuyu",
@@ -932,28 +671,6 @@
     "https://www.timeout.com/tokyo/things-to-do/best-nature-parks-escapes-attractions-in-tokyo"
    ],
    "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Machida Onsen Roten Garden",
-   "local": "天然温泉ロテン・ガーデン",
-   "cat": "entertainment",
-   "geocode": "ロテン・ガーデン",
-   "why": "A natural hot-spring bathhouse in Machida with source-fed outdoor baths, rock saunas and two places to eat, built for a slow afternoon after sightseeing.",
-   "do": [
-    "Soak in the source-fed outdoor hot spring",
-    "Sweat in the rock sauna rooms",
-    "Eat at the cafe or Japanese restaurant"
-   ],
-   "visit": "2-3 hours",
-   "tip": "The two bath areas swap between men and women daily, so check which is assigned on arrival.",
-   "hours": "Mon-Thu 9:00-24:00, Fri-Sun 6:30-24:00",
-   "sources": [
-    "https://roten-garden.com/",
-    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"
-   ],
-   "level": "rich"
   },
   {
    "id": null,

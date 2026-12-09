@@ -104,25 +104,8 @@
   },
   {
    "id": "Q611678",
-   "verdict": "worth",
-   "name": "Ōkunitama Shrine",
-   "local": "大國魂神社",
-   "cat": "religious",
-   "why": "The old central shrine of Musashi Province consolidates six shrines, with subsidiary shrines and a sumo ring in the grounds.",
-   "do": [
-    "Walk the shrine grounds and subsidiary shrines",
-    "See the sumo ring and provincial office remains",
-    "Visit for the Kurayami festival in early May"
-   ],
-   "best": "30 April to 6 May for the Kurayami Matsuri",
-   "visit": "30 min–1 hour",
-   "tip": "Six taiko drums lead eight portable shrines in the festival.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/%C5%8Ckunitama_Shrine",
-    "https://en.wikivoyage.org/wiki/Fuchu_(Tokyo)",
-    "https://www.gotokyo.org/en/destinations/outlying-area/chofu-fuchu-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Major Fuchu shrine whose Kurayami festival is spectacular in May but otherwise a shrine visit only if in Fuchu"
   },
   {
    "id": "Q500736",
@@ -243,21 +226,8 @@
   },
   {
    "id": "Q11546338",
-   "verdict": "worth",
-   "name": "Musashi Kokubun-ji Remains",
-   "local": "武蔵国分寺跡",
-   "cat": "historic",
-   "why": "Foundations of the 8th-century provincial temple and pagoda lie in an archaeological park, once rivalling Tōdai-ji in size.",
-   "do": [
-    "Find the foundations of the kondō and pagoda",
-    "Visit the temple ruins museum for excavated finds",
-    "Walk the Man'yō garden by the site"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Musashi_Kokubun-ji"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Grassy foundation stones and a small hall in Kokubunji make a pleasant local walk, but the ruins themselves are subtle."
   },
   {
    "id": "Q64989690",
@@ -266,21 +236,8 @@
   },
   {
    "id": "Q123090537",
-   "verdict": "worth",
-   "name": "Musashi Kokubunji Man'yō Garden",
-   "local": "国分寺万葉植物園",
-   "cat": "nature",
-   "why": "Around 160 plants named in the Man'yōshū grow in an 8,000-square-metre garden within the temple precinct, each with a poem label.",
-   "do": [
-    "Read poem labels beside named plants",
-    "Walk the garden paths in the precinct"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://www.musashikokubunji.jp/manyou",
-    "https://www.gltjp.com/en/directory/item/14119"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small garden of plants named in the Man'yoshu poems at the Kokubunji temple site, a minor stop on a west-Tokyo temple walk."
   },
   {
    "id": "Q11405470",
@@ -289,43 +246,13 @@
   },
   {
    "id": "Q10860225",
-   "verdict": "worth",
-   "name": "Inokashira Park Zoo",
-   "local": "井の頭自然文化園",
-   "cat": "entertainment",
-   "why": "A small zoo in two parts holds squirrels and marmots in the main park, with birds and pond fish in the annex.",
-   "do": [
-    "Visit the petting zoo with marmots and squirrels",
-    "See birds and fish by the pond in the annex"
-   ],
-   "visit": "1–2 hours",
-   "tip": "The annex is a five-minute walk outside the main zoo gate.",
-   "hours": "9:30–17:00, entry to 16:00; closed Mon",
-   "fee": "¥400",
-   "sources": [
-    "https://www.japan-guide.com/e/e3080.html",
-    "https://www.tokyo-zoo.net/inokashira/visitor-info/tickets/index.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small zoo inside Inokashira Park in Kichijoji, a family add-on to a park day rather than a destination by itself."
   },
   {
    "id": "Q11480773",
-   "verdict": "worth",
-   "name": "Fudaten Shrine",
-   "local": "布多天神社",
-   "cat": "religious",
-   "why": "Guardian shrine of Chōfu where traditional satokagura dance and music are performed on the 25th of each month.",
-   "do": [
-    "Watch satokagura dance on the 25th",
-    "Walk the shrine grounds in Chōfugaoka"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Chofu",
-    "http://fudatenjin.or.jp/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A local Chofu shrine on the bus route to Jindai-ji, worth a glance if passing through but not a reason to go to Chofu."
   },
   {
    "id": "Q6983548",
@@ -339,22 +266,8 @@
   },
   {
    "id": "Q3571318",
-   "verdict": "worth",
-   "name": "Yabo Tenmangū",
-   "local": "谷保天満宮",
-   "cat": "religious",
-   "why": "Claimed as the oldest Tenjin shrine in eastern Japan, built in 903 beside the Kōshū Kaidō, with a plum festival.",
-   "do": [
-    "Pray at the 903 shrine hall",
-    "Visit during the plum festival",
-    "Buy traffic-safety charms at the shrine office"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Yabo_Tenmang%C5%AB",
-    "https://www.yabotenmangu.or.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Shrine in Kunitachi whose plum blossom and food stalls in January and February are the payoff; otherwise a far-west detour."
   },
   {
    "id": "Q11460717",
@@ -363,43 +276,13 @@
   },
   {
    "id": "Q11430721",
-   "verdict": "worth",
-   "name": "Tamarokuto Science Center",
-   "local": "多摩六都科学館",
-   "cat": "museum",
-   "why": "A 27.5-metre planetarium dome projects 140 million stars, with hands-on science exhibits and English programs in five exhibition rooms.",
-   "do": [
-    "Watch the planetarium star projection",
-    "Try hands-on exhibits in five rooms",
-    "Join an observing or craft program"
-   ],
-   "visit": "1–2 hours",
-   "hours": "9:30–17:00",
-   "fee": "¥520",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/621/index.html",
-    "https://www.tamarokuto.or.jp/"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A family science centre in Kodaira with a giant planetarium that suits kids nearby, but it is far and Japanese-language for a general traveller."
   },
   {
    "id": "Q5307955",
-   "verdict": "worth",
-   "name": "National Hansen's Disease Museum",
-   "local": "国立ハンセン病資料館",
-   "cat": "museum",
-   "why": "Displays and filmed testimony trace leprosy policy, sanatorium life and the fight against discrimination in Japan.",
-   "do": [
-    "Watch filmed testimony from former patients",
-    "See sanatorium life displays and photographs",
-    "Learn how the isolation law was abolished"
-   ],
-   "visit": "1–2 hours",
-   "tip": "The museum stands beside a remaining national sanatorium.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/National_Hansen%27s_Disease_Museum_(Japan)"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Important and moving museum about leprosy and discrimination in Higashimurayama, but remote and heavy for a general traveller."
   },
   {
    "id": "Q11546336",
@@ -408,22 +291,8 @@
   },
   {
    "id": "Q5977267",
-   "verdict": "worth",
-   "name": "Sayama Prefectural Natural Park",
-   "local": "東京都立狭山自然公園",
-   "cat": "nature",
-   "why": "Sayama Park in the Sayama Hills combines a spring-fed pond, broad lawns and maple woods with views over Lake Tama.",
-   "do": [
-    "Walk to Tacchan Pond from Seibu-Yuenchi Station",
-    "See maple colour in late November"
-   ],
-   "best": "Mid-November to early December for maple colour",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/outlying-area/nishi-tokyo/index.html",
-    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/toritu/sayama/tourism.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large lakeside nature park, but far west and skippable unless you are already around Higashimurayama."
   },
   {
    "id": "Q9010993",
@@ -447,44 +316,13 @@
   },
   {
    "id": "Q1567084",
-   "verdict": "gem",
-   "name": "Hachikokuyama",
-   "local": "八国山緑地",
-   "cat": "nature",
-   "why": "A wooded ridge trail in the Sayama Hills inspired the Totoro landscape, with views to eight old provinces.",
-   "do": [
-    "Walk the two-kilometre ridge trail",
-    "Find the Shogunzuka mound at the trail end",
-    "Spot Totoro scenery in the wooded hills"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Miyazaki called the park the place where Totoro was born.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Hachikokuyama",
-    "https://www.gotokyo.org/en/destinations/outlying-area/nishi-tokyo/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Woody green park in Higashimurayama associated with Totoro's forest, a pleasant residential walk but a detour for most travellers."
   },
   {
    "id": "Q3788904",
-   "verdict": "worth",
-   "name": "Kyōdo-no-Mori",
-   "local": "府中市郷土の森博物館",
-   "cat": "museum",
-   "why": "Restored historic buildings, a folk experience hall and a planetarium sit in a park famous for its plum festival.",
-   "do": [
-    "Tour restored houses and a warehouse shop",
-    "Try old-fashioned games and handmade crafts",
-    "Watch a planetarium show in the museum"
-   ],
-   "visit": "1–2 hours",
-   "hours": "9:00–17:00, entry to 16:00",
-   "fee": "¥300",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Ky%C5%8Ddo-no-Mori",
-    "https://www.fuchu-cpf.or.jp/museum/"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Fuchu's local-history museum, restored buildings and planetarium are a pleasant half-day if you are already in western Tokyo."
   },
   {
    "id": "Q11591189",
@@ -578,25 +416,8 @@
   },
   {
    "id": "Q11486046",
-   "verdict": "worth",
-   "name": "Fuchū Art Museum",
-   "local": "府中市美術館",
-   "cat": "museum",
-   "why": "Special exhibitions, a Japanese painting collection and artists working in public fill a museum in Fuchunomori Park.",
-   "do": [
-    "See a special exhibition of Japanese art",
-    "Watch an artist at work in open studio",
-    "Browse the collection galleries"
-   ],
-   "visit": "1 hour",
-   "hours": "10:00–17:00; closed Mon",
-   "fee": "¥200 for collection shows",
-   "sources": [
-    "https://www.city.fuchu.tokyo.jp/art/",
-    "https://www.city.fuchu.tokyo.jp/art/goriyou/riyo.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/chofu-fuchu-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A municipal art museum in Fuchu no Mori Park worth it only when a rotating exhibition specifically draws you."
   },
   {
    "id": "Q11366789",
@@ -630,20 +451,8 @@
   },
   {
    "id": "w57477608",
-   "verdict": "worth",
-   "name": "Kodaira Furusato Mura",
-   "local": "小平ふるさと村",
-   "cat": "museum",
-   "why": "A recreated pre-modern farming village shows cultivation methods and daily life from feudal Japan.",
-   "do": [
-    "Stroll the recreated farm village",
-    "Learn traditional cultivation methods"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small free open-air village of restored Edo-to-Meiji farm buildings in Kodaira, pleasant if nearby but looking-heavy for a traveller."
   },
   {
    "id": "Q104698221",
@@ -672,23 +481,8 @@
   },
   {
    "id": "n10685091805",
-   "verdict": "worth",
-   "name": "Kichijōji Sunroad",
-   "local": "吉祥寺サンロード",
-   "cat": "neighborhood",
-   "why": "A 300-metre covered shopping arcade runs north from Kichijoji Station, lined with independent shops, food stalls and small restaurants.",
-   "do": [
-    "Browse independent shops along the arcade",
-    "Eat snacks from food stalls between shops",
-    "Walk the arcade to its north end"
-   ],
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://www.japan-guide.com/e/e3080.html",
-    "https://www.gotokyo.org/en/spot/99/index.html",
-    "https://en.wikivoyage.org/wiki/Kichijoji"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Covered shopping arcade by Kichijoji Station, a fine stroll while in Kichijoji but generic as a destination."
   },
   {
    "id": "n13092474571",
@@ -712,40 +506,13 @@
   },
   {
    "id": "n1420764126",
-   "verdict": "worth",
-   "name": "Tamashin Museum of History and Art",
-   "local": "たましん歴史・美術館",
-   "cat": "museum",
-   "why": "Modern Japanese paintings and sculpture sit alongside Chinese and Japanese antique ceramics and works by artists tied to the Tama region.",
-   "do": [
-    "Browse modern Japanese painting and sculpture",
-    "Compare Chinese and Japanese antique ceramics"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small bank-run local history and art museum in Tachikawa, a pop-in if nearby rather than a destination."
   },
   {
    "id": "n1420764431",
-   "verdict": "worth",
-   "name": "Fureai Sewerage Museum",
-   "local": "ふれあい下水道館",
-   "cat": "museum",
-   "why": "Visitors can enter real sewer pipes and watch waste-cleaning microbes under a microscope in this one-of-a-kind free museum.",
-   "do": [
-    "Walk inside decommissioned sewer pipes",
-    "View waste microbes through a microscope"
-   ],
-   "visit": "1 hour",
-   "hours": "10:00–16:00; closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/978/index.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Walking inside a real sewer pipe 25 m underground is quirky, but this kids-oriented museum in Kodaira is only worth a detour for infrastructure fans already in the area."
   },
   {
    "id": "n1420785725",
@@ -759,23 +526,8 @@
   },
   {
    "id": "n1420786887",
-   "verdict": "worth",
-   "name": "Kichijoji Museum of Art",
-   "local": "武蔵野市立吉祥寺美術館",
-   "cat": "museum",
-   "why": "Memorial rooms for artists Hagiwara Hideo and Hamaguchi Yōzō share a seventh-floor gallery with changing planned exhibitions in Kichijoji.",
-   "do": [
-    "See the Hagiwara and Hamaguchi memorial rooms",
-    "Browse a planned exhibition in the main gallery",
-    "Visit the citizens gallery"
-   ],
-   "visit": "1 hour",
-   "hours": "10:00–19:30",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Kichijoji",
-    "https://www.musashino.or.jp/museum/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small municipal gallery inside the Coppice building, a fine pop-in while in Kichijoji but not a destination."
   },
   {
    "id": "n1715695986",
@@ -819,25 +571,8 @@
   },
   {
    "id": "w1149013608",
-   "verdict": "worth",
-   "name": "Petit Mura",
-   "local": "吉祥寺プティット村",
-   "cat": "entertainment",
-   "why": "A whimsical complex said to be built by a cat holds cafes, shops and a cat cafe in backstreets north of the station.",
-   "do": [
-    "Wander the storybook courtyard and shops",
-    "Have tea at the tea house",
-    "Meet cats at the castle cat cafe"
-   ],
-   "visit": "30 min–1 hour",
-   "hours": "Courtyard weekdays 11:00–20:00; weekends from 10:00",
-   "fee": "Free entry",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Kichijoji",
-    "https://petitmura.com/",
-    "https://www.timeout.com/tokyo/things-to-do/one-day-in-kichijoji"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Storybook alley of tiny shops and cafes in Kichijoji that is cute for a wander if already there"
   },
   {
    "id": "w342759221",
@@ -880,59 +615,6 @@
   },
   {
    "id": null,
-   "qid": "Q1327713",
-   "verdict": "gem",
-   "name": "National Astronomical Observatory of Japan, Mitaka Campus",
-   "local": "国立天文台三鷹キャンパス",
-   "cat": "museum",
-   "lat": 35.675217,
-   "lon": 139.538083,
-   "coords": "https://en.wikipedia.org/wiki/National_Astronomical_Observatory_of_Japan",
-   "img": "NAOJ mitaka.jpg",
-   "why": "Historic telescope domes and solar telescopes stand in a wooded campus, with part of the site open for self-paced visits.",
-   "do": [
-    "Walk among the historic telescope domes",
-    "Look for solar observation sessions",
-    "Draw or sketch the old observatory buildings"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Only part of the campus is open, so check visitor information first.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Mitaka",
-    "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html",
-    "https://en.wikipedia.org/wiki/National_Astronomical_Observatory_of_Japan"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q1014298",
-   "verdict": "worth",
-   "name": "Tamagawa Aqueduct",
-   "local": "玉川上水",
-   "cat": "historic",
-   "lat": 35.712628,
-   "lon": 139.518156,
-   "coords": "https://en.wikipedia.org/wiki/Tamagawa_Aqueduct",
-   "img": "TamagawaJosui fromMitakaStn.JPG",
-   "why": "Built in 1653–54, the 43-kilometre aqueduct carried Tama River water to Edo and now gives a shaded walking route through Mitaka.",
-   "do": [
-    "Walk the aqueduct path from Mitaka Station",
-    "Continue through Inokashira Park to the Ghibli Museum",
-    "Look for cherry trees along the canal banks"
-   ],
-   "best": "Spring for cherry blossom along the canal",
-   "visit": "1–2 hours",
-   "tip": "The walk links Mitaka Station, Inokashira Park and the Ghibli Museum.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Tamagawa_Aqueduct",
-    "https://en.wikivoyage.org/wiki/Mitaka",
-    "https://www.tokyo-park.or.jp/park/koganei/"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
    "qid": "Q1055592",
    "verdict": "worth",
    "name": "Tokyo Racecourse",
@@ -955,32 +637,6 @@
     "https://en.wikipedia.org/wiki/Tokyo_Racecourse",
     "https://en.wikivoyage.org/wiki/Fuchu_(Tokyo)",
     "https://www.gotokyo.org/en/destinations/outlying-area/chofu-fuchu-and-around/index.html"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Musashino Art University Museum & Library",
-   "local": "武蔵野美術大学 美術館·図書館",
-   "cat": "museum",
-   "lat": 35.72611,
-   "lon": 139.4475,
-   "coords": "https://en.wikipedia.org/wiki/Musashino_Art_University",
-   "why": "Eight exhibitions a year, a folk art gallery and a renowned library building fill Musashino Art University's museum.",
-   "do": [
-    "See a museum exhibition at the university",
-    "Browse the folk art gallery",
-    "View the library building from outside"
-   ],
-   "visit": "1 hour",
-   "tip": "Visitors are currently not permitted in the library or image library.",
-   "hours": "Mon, Tue, Thu, Fri 11:00–19:00; weekends 10:00–17:00",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/1040/index.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html",
-    "https://en.wikipedia.org/wiki/Musashino_Art_University"
    ],
    "level": "some"
   },
@@ -1058,29 +714,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Tsuru no Yu",
-   "local": "調布鶴の湯",
-   "cat": "entertainment",
-   "geocode": "調布鶴の湯",
-   "why": "A sentō founded in 1952 and reopened in April 2026 near Nishi-Chōfu Station, with a mist sauna, a well-water cold bath and craft beer in the lobby.",
-   "do": [
-    "Soak in the high-ceilinged public bath",
-    "Try the herbal mist sauna",
-    "Taste a flight of three craft beers"
-   ],
-   "visit": "1-2 hours",
-   "tip": "The aroma barrel sauna is for men only; the mist sauna is open to all.",
-   "hours": "6:00-25:30, cleaning 10:00-12:00; closed Tue",
-   "fee": "¥600; sauna extra",
-   "sources": [
-    "https://tsurunoyu1010.com/",
-    "https://www.city.chofu.lg.jp/040040/p023073.html"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Hiro Workshop",
    "local": "ヒロ ワークショップ",
    "cat": "entertainment",
@@ -1100,30 +733,6 @@
    "lat": 35.7044245,
    "lon": 139.5757868,
    "coords": "https://www.timeout.com/tokyo/things-to-do/hiro-workshop"
-  },
-  {
-   "id": null,
-   "qid": "Q17211433",
-   "verdict": "worth",
-   "name": "Kichijoji Theatre",
-   "local": "吉祥寺シアター",
-   "cat": "entertainment",
-   "lat": 35.70375,
-   "lon": 139.583556,
-   "coords": "https://www.wikidata.org/wiki/Q17211433",
-   "why": "A 239-seat municipal theatre in Kichijōji specialised in contemporary theatre and dance, with a cafe that also serves lunch to non-ticket visitors.",
-   "do": [
-    "Watch a theatre or dance performance",
-    "Eat lunch at the theatre cafe",
-    "Join a dance or theatre workshop event"
-   ],
-   "tip": "Shows are in Japanese; check the programme before booking a ticket.",
-   "sources": [
-    "https://www.musashino.or.jp/k_theatre/",
-    "https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E5%AF%BA%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC",
-    "https://en.wikivoyage.org/wiki/Kichijoji"
-   ],
-   "level": "some"
   },
   {
    "id": null,

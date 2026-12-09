@@ -70,24 +70,8 @@
   },
   {
    "id": "Q532302",
-   "verdict": "worth",
-   "name": "Kamata",
-   "local": "蒲田",
-   "cat": "neighborhood",
-   "why": "Station arcades and izakaya rows centre on winged gyoza shops and black-water bathhouses in Ota's old commercial hub.",
-   "do": [
-    "Eat winged gyoza near Keikyu Kamata",
-    "Walk the station shopping arcades",
-    "Drink in bars around JR Kamata"
-   ],
-   "best": "Evening, when the gyoza shops and bars fill",
-   "visit": "2–3 hours",
-   "tip": "Start at Ikegami Honmon-ji and ride the Ikegami Line east to Kamata.",
-   "sources": [
-    "https://timeout.com/tokyo/things-to-do/kamata-area-guide",
-    "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Gritty local station neighbourhood of gyoza shops, izakaya and sento, fun to wander if nearby but not a sight to send a traveller to."
   },
   {
    "id": "Q3091005",
@@ -121,22 +105,8 @@
   },
   {
    "id": "Q11254393",
-   "verdict": "worth",
-   "name": "Shinagawa Aquarium",
-   "local": "しながわ水族館",
-   "cat": "entertainment",
-   "why": "A long tank tunnel and sea-creature exhibits fill a compact aquarium by the bay in Shinagawa Ward.",
-   "do": [
-    "Walk through the long tank tunnel",
-    "Explore the sea-creature exhibits"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A pleasant neighbourhood aquarium with dolphin shows that suits families nearby, not a Tokyo highlight worth crossing town for."
   },
   {
    "id": "Q6147936",
@@ -155,42 +125,13 @@
   },
   {
    "id": "Q11372569",
-   "verdict": "gem",
-   "name": "Gohyakurakanji",
-   "local": "五百羅漢寺",
-   "cat": "religious",
-   "why": "More than 300 carved arhat statues, each with a different face, line the hall of a temple near Meguro Station.",
-   "do": [
-    "Compare the faces of the arhat statues",
-    "Look along the hall of carved arhats"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Meguro temple housing more than five hundred Rakan statues that is atmospheric if nearby but not a destination"
   },
   {
    "id": "Q11426038",
-   "verdict": "worth",
-   "name": "Jonanjima Seaside Park",
-   "local": "城南島海浜公園",
-   "cat": "nature",
-   "why": "A Tokyo Bay beach park with a campground, barbecue areas and a skateboard plaza, close enough to Haneda to watch aircraft take off and land.",
-   "do": [
-    "Camp or barbecue by Tokyo Bay",
-    "Skate at the skateboard plaza",
-    "Walk the sandy beach"
-   ],
-   "best": "Daytime in clear weather",
-   "visit": "Half a day",
-   "tip": "Swimming is not allowed; beach walks, camping and plane watching fill the visit.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Ota",
-    "https://www.gotokyo.org/en/spot/494/index.html"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Bayfront park under Haneda flight paths with BBQ and camping areas, fun for a planned cookout but awkward to reach without a car."
   },
   {
    "id": "Q3541528",
@@ -204,40 +145,13 @@
   },
   {
    "id": "Q3815450",
-   "verdict": "worth",
-   "name": "Meguro Museum of Art",
-   "local": "目黒区美術館",
-   "cat": "museum",
-   "why": "Rotating exhibitions of modern and contemporary art from Japan and abroad fill a ward gallery near Meguro Station.",
-   "do": [
-    "Check the current exhibition programme",
-    "Browse the current special exhibition"
-   ],
-   "best": "Weekday afternoons during a special exhibition",
-   "visit": "1 hour",
-   "tip": "There are no permanent exhibitions, so check the programme first.",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/322/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Municipal art museum in Meguro Park; exhibition-dependent and rarely a destination."
   },
   {
    "id": "Q6630204",
-   "verdict": "worth",
-   "name": "Shiokaze Park",
-   "local": "潮風公園",
-   "cat": "nature",
-   "why": "The largest park on Odaiba's waterfront, with nearly 13,000 trees and a deck for open views over Tokyo Bay and Rainbow Bridge.",
-   "do": [
-    "Walk to the North Coast Deck for bay views",
-    "Stroll among the park trees and planting"
-   ],
-   "best": "Clear days for views of the bay and Rainbow Bridge",
-   "visit": "1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/856/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large Odaiba waterfront park with lawns, promenades and Rainbow Bridge views, a pleasant break when already in Odaiba."
   },
   {
    "id": "Q11441990",
@@ -286,40 +200,13 @@
   },
   {
    "id": "Q6587237",
-   "verdict": "worth",
-   "name": "Ryūsen-ji",
-   "local": "瀧泉寺",
-   "cat": "religious",
-   "why": "A large Buddhist temple founded in 808 that gave Meguro its name, with a nio-guarded main gate and serene grounds.",
-   "do": [
-    "Pass the nio guardians at the main gate",
-    "Climb the steps to the main hall",
-    "Walk the quiet temple grounds"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://tokyocheapo.com/place/meguro-fudoson-ryusenji-temple/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Meguro Fudo is a lively local temple with a small waterfall, worth a stop in Meguro but not a detour across Tokyo."
   },
   {
    "id": "Q11597221",
-   "verdict": "worth",
-   "name": "Anamori Inari Shrine",
-   "local": "穴守稲荷神社",
-   "cat": "religious",
-   "why": "A major Tokyo Inari shrine near Haneda, long associated with flight safety since the early airport years.",
-   "do": [
-    "Walk the shrine grounds near Haneda Airport",
-    "Visit for the September aviation safety festival"
-   ],
-   "best": "Early morning",
-   "visit": "30 min",
-   "sources": [
-    "https://ja.wikipedia.org/wiki/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A photogenic torii-tunnel shrine by Haneda that is a quick stop near the airport, not a trip in itself."
   },
   {
    "id": "Q11371013",
@@ -338,40 +225,13 @@
   },
   {
    "id": "Q11533314",
-   "verdict": "worth",
-   "name": "Rinshi-no-mori Park",
-   "local": "林試の森公園",
-   "cat": "nature",
-   "why": "A former forestry research forest with over 200 Japanese and foreign tree species and a giant camphor tree about 29 metres tall.",
-   "do": [
-    "Walk the perimeter path through the forest",
-    "Look for the giant camphor tree"
-   ],
-   "best": "Mid-February to early March for Kawazu cherry",
-   "visit": "1 hour",
-   "sources": [
-    "https://en.japantravel.com/tokyo/four-picturesque-parks-in-shinagawa/69967",
-    "https://shinagawa-kanko.or.jp/spot/rinshinomoripark"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Shady former forestry-research forest for a quiet Meguro walk but one of many pleasant local parks"
   },
   {
    "id": "Q11525002",
-   "verdict": "worth",
-   "name": "Tokyo Port Wild Bird Park",
-   "local": "東京港野鳥公園",
-   "cat": "nature",
-   "why": "Ponds and tidal flats on reclaimed bayfront land draw about 120 bird species a year, with hides and telescopes at the water.",
-   "do": [
-    "Watch birds from the observation hides",
-    "Borrow binoculars at the management office"
-   ],
-   "best": "Spring and autumn migration seasons",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Tokyo_Port_Wild_Bird_Park"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Peaceful birdwatching hides on reclaimed land in Ota, rewarding for birders but an obscure detour for everyone else."
   },
   {
    "id": "Q1954709",
@@ -385,23 +245,8 @@
   },
   {
    "id": "Q11418419",
-   "verdict": "worth",
-   "name": "Shinagawa Shrine",
-   "local": "品川神社",
-   "cat": "religious",
-   "why": "A hilltop shrine on the old Tokaido holds a Fuji mound to climb and a spring where washed coins are said to multiply.",
-   "do": [
-    "Climb the Fuji mound in the grounds",
-    "Wash a coin at the Ana Inari spring"
-   ],
-   "best": "Late morning on a weekday",
-   "visit": "30 min",
-   "tip": "The shrine sits just off the old Tokaido route through Shinagawa-juku.",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
-    "https://kamakuraguide.com/en/tokyo/shinagawa-shuku/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Hilltop shrine with a climbable mini Mount Fuji mound that is a pleasant Shinagawa stop but not a destination"
   },
   {
    "id": "Q11527865",
@@ -435,22 +280,8 @@
   },
   {
    "id": "Q17228804",
-   "verdict": "worth",
-   "name": "Museum of Life in the Shōwa Era",
-   "local": "昭和のくらし博物館",
-   "cat": "museum",
-   "why": "A former family home set out as 1950s daily life shows a laid dinner table and period rooms in a quiet wooden house.",
-   "do": [
-    "See the laid dinner table in the family home",
-    "Walk through the period rooms"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min–1 hour",
-   "tip": "Displays are in Japanese, so the leaflet helps the visit make sense.",
-   "sources": [
-    "https://en.japantravel.com/tokyo/guide-to-tokyu-ikegami-line-locations/58022"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Meticulously preserved Showa-era home in Ota open weekends that fascinates nostalgia buffs but is a niche detour"
   },
   {
    "id": "Q11558954",
@@ -484,39 +315,13 @@
   },
   {
    "id": "Q11629662",
-   "verdict": "worth",
-   "name": "Saigōyama Park",
-   "local": "西郷山公園",
-   "cat": "nature",
-   "why": "A hilltop park above Daikanyama with picnic lawns and city views, especially lively in cherry-blossom season.",
-   "do": [
-    "Picnic on the hilltop lawns",
-    "Take in city views from the top"
-   ],
-   "best": "Spring for cherry blossom",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/western-tokyo/daikanyama/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A hilltop neighbourhood park in Aobadai with cherry trees and a view, a pleasant add-on to a Daikanyama stroll."
   },
   {
    "id": "Q11359993",
-   "verdict": "worth",
-   "name": "Hebikubo Shrine",
-   "local": "蛇窪神社",
-   "cat": "religious",
-   "why": "A fourteenth-century shrine with a white-snake legend, a Benzaiten shrine behind the main hall and a money-washing basin.",
-   "do": [
-    "Wash a coin at the money-washing basin",
-    "See the Hakuja Benzaiten Shrine"
-   ],
-   "best": "On an auspicious fair day",
-   "visit": "30 min",
-   "sources": [
-    "https://www.nippon.com/en/articles/-/17081"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small neighborhood shrine in Shinagawa; only worth a stop if passing."
   },
   {
    "id": "Q11286180",
@@ -550,22 +355,8 @@
   },
   {
    "id": "Q20748918",
-   "verdict": "worth",
-   "name": "Omori Nori Museum",
-   "local": "大森海苔のふるさと館",
-   "cat": "museum",
-   "why": "Tools and photographs trace Omori nori farming, once leading in Japan, with hands-on nori-making sessions at the museum.",
-   "do": [
-    "See the historic nori production tools",
-    "Join a nori-making experience session"
-   ],
-   "best": "Weekends when experience sessions run",
-   "visit": "30 min–1 hour",
-   "tip": "Nori-making sessions take advance applications, so check the event page first.",
-   "sources": [
-    "https://www.norimuseum.com/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A free little museum of seaweed farming in Ota, interesting if you are already near Haneda or Heiwajima but not a trip in itself."
   },
   {
    "id": "Q85773424",
@@ -609,21 +400,8 @@
   },
   {
    "id": "Q38266999",
-   "verdict": "worth",
-   "name": "Archi-Depot Museum",
-   "local": "建築倉庫ミュージアム",
-   "cat": "museum",
-   "why": "A warehouse in Tennozu stores architectural models, shown in rotating exhibitions for visitors interested in buildings.",
-   "do": [
-    "Browse stored architectural models in the warehouse",
-    "Join a guided tour when offered"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://archi-depot.com/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The reopened Tennozu warehouse of architectural models fascinates design fans, but it is a look-mostly niche for general travellers."
   },
   {
    "id": "Q139973974",
@@ -647,25 +425,8 @@
   },
   {
    "id": "Q142351770",
-   "verdict": "worth",
-   "name": "Showa Neon Takamura Kanban Museum",
-   "local": "昭和ネオン高村看板ミュージアム",
-   "cat": "museum",
-   "why": "Around 150 old shop signs from the Edo period to early Showa fill a free sign company museum in Minami-Shinagawa.",
-   "do": [
-    "Browse the old shop signs on display",
-    "Read the signboard designs from past eras"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "tip": "Open weekdays only, 10:00–16:00, with weekend and holiday closures.",
-   "hours": "Mon–Fri 10:00–16:00",
-   "fee": "Free",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa",
-    "https://www.showaneon.co.jp/museumu.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free weekday-only company museum of old signs in Shinagawa; a niche detour."
   },
   {
    "id": "wv:anabluehangartour",
@@ -688,23 +449,8 @@
   },
   {
    "id": "wv:tamagawadaitumulus",
-   "verdict": "worth",
-   "name": "Tamagawadai Tumulus",
-   "local": "多摩川台古墳群",
-   "cat": "historic",
-   "why": "Fourth- and fifth-century burial mounds in Tamagawadai Park, with a small free museum of sword and grave-good replicas.",
-   "do": [
-    "Collect the free English pamphlet",
-    "Walk the tumulus mounds in the park",
-    "See replica grave goods in the museum"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min–1 hour",
-   "tip": "The mounds look like small hills, so the pamphlet helps to pick them out.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Pleasant Den-en-chofu park with ancient burial mounds, sakura, hydrangeas and a Tama River view, but a local park rather than a destination."
   },
   {
    "id": "n4773491042",
@@ -761,22 +507,8 @@
   },
   {
    "id": "wv:kuhonbutsurivergreenstreet",
-   "verdict": "worth",
-   "name": "Kuhonbutsu River Green Street",
-   "local": "グリーンストリート・九品仏川緑道",
-   "cat": "neighborhood",
-   "img": "Kuhonbutugawa ryokudo trainchi.JPG",
-   "why": "A cherry-lined greenway links Jiyugaoka station toward Kuhonbutsu with benches, sidewalk cafes and small shops.",
-   "do": [
-    "Stroll the cherry-tree greenway",
-    "Sit at a sidewalk cafe along the way"
-   ],
-   "best": "Spring for cherry blossom",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Pleasant residential greenway in Jiyugaoka, but no real destination at the end."
   },
   {
    "id": "wv:oihorseracecourse",
@@ -800,41 +532,13 @@
   },
   {
    "id": "wv:tamagawariver",
-   "verdict": "worth",
-   "name": "Tamagawa River",
-   "local": "多摩川",
-   "cat": "nature",
-   "img": "Tama river at Futako Tamagawa in Tokyo Setagaya.jpg",
-   "why": "A wide riverbank from Haneda toward Kawasaki draws joggers and cyclists past cherry trees in spring.",
-   "do": [
-    "Jog or cycle along the riverbank",
-    "See the cherry trees in spring"
-   ],
-   "best": "Spring, when the bank trees are in bloom",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A point on the river near Futako-Tamagawa where locals walk and barbecue, pleasant if nearby but too vague to be a destination itself."
   },
   {
    "id": "Q97371284",
-   "verdict": "worth",
-   "name": "Katsu Kaishū Memorial Museum",
-   "local": "勝海舟記念館",
-   "cat": "museum",
-   "why": "Exhibits on Katsu Kaishu, negotiator of the bloodless surrender of Edo, centre on a villa site by Senzoku Pond and a CG Room of Time.",
-   "do": [
-    "Watch the CG presentation in the Room of Time",
-    "Learn about Katsu Kaishu and the surrender of Edo",
-    "Walk to the Senzoku Pond villa area"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1 hour",
-   "sources": [
-    "https://www.o-2.jp/en/contents/katsu-kinenkan"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: House museum of the Bakumatsu statesman in Magome; a niche history stop."
   },
   {
    "id": "Q104698204",
@@ -843,21 +547,8 @@
   },
   {
    "id": "n13881422535",
-   "verdict": "worth",
-   "name": "Sato Sakura Museum",
-   "local": "郷さくら美術館",
-   "cat": "museum",
-   "img": "Sato Sakura Museum Tokyo.JPG",
-   "why": "Contemporary Japanese paintings with a cherry-blossom theme by Showa-born artists hang a few minutes from the Meguro River.",
-   "do": [
-    "See the sakura-themed Japanese paintings"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://timeout.com/tokyo/things-to-do/one-day-in-nakameguro"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Contemporary Nihonga museum in Meguro; fine for art fans, not a general trip."
   },
   {
    "id": "n1420782231",
@@ -896,24 +587,8 @@
   },
   {
    "id": "w28144706",
-   "verdict": "worth",
-   "name": "Former Marquis Maeda Mansion",
-   "local": "旧前田家本邸洋館",
-   "cat": "architecture",
-   "img": "旧前田家本邸 洋館.jpg",
-   "why": "A Western-style mansion from the Maeda family, now an Important Cultural Property, opens its first and second floors free.",
-   "do": [
-    "Tour the western mansion rooms",
-    "Walk the lawns of Komaba Park"
-   ],
-   "best": "Weekday mornings, before the afternoon crowds",
-   "visit": "30 min–1 hour",
-   "hours": "9:00–16:00; closed Mon and Tue",
-   "fee": "Free",
-   "sources": [
-    "https://www.syougai.metro.tokyo.jp/sesaku/maedatei.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Well-preserved Western mansion and garden in Komaba Park, an interesting look-around if nearby but with limited opening."
   },
   {
    "id": "w331361982",
@@ -1024,108 +699,6 @@
    "sources": [
     "https://megurogajoen.co.jp/hyakudan-kaidan/detail_en",
     "https://megurogajoen.co.jp/hyakudan-kaidan/info_en"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q20043077",
-   "verdict": "worth",
-   "name": "Ikegami Baien",
-   "local": "池上梅園",
-   "cat": "nature",
-   "lat": 35.581278,
-   "lon": 139.702806,
-   "coords": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%A2%85%E5%9C%92",
-   "img": "Ikegami baien entrance ota 2015.jpg",
-   "why": "Some 370 plum trees in around 30 varieties flower on the slope below Ikegami Honmon-ji from February to March.",
-   "do": [
-    "See the plum blossom in February and March",
-    "Walk to the hillside observatory deck"
-   ],
-   "best": "February to March for plum blossom",
-   "visit": "30 min–1 hour",
-   "tip": "The garden stays open on Mondays in February and March.",
-   "hours": "9:00–16:30; closed Mon",
-   "fee": "¥100",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/539/index.html",
-    "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%A2%85%E5%9C%92"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Senzokuike Park",
-   "local": "洗足池公園",
-   "cat": "nature",
-   "lat": 35.602212,
-   "lon": 139.691768,
-   "coords": "https://en.japantravel.com/tokyo/guide-to-tokyu-ikegami-line-locations/58022",
-   "img": "Senzokuike -01.jpg",
-   "why": "A large pond with swan boats and a wooden arched bridge sits beside paths where Nichiren rested en route to Ikegami.",
-   "do": [
-    "Hire a swan boat on the pond",
-    "Walk the shaded paths around the water"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://en.japantravel.com/tokyo/guide-to-tokyu-ikegami-line-locations/58022",
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q65665536",
-   "verdict": "worth",
-   "name": "Starbucks Reserve Roastery Tokyo",
-   "local": "スターバックス リザーブ ロースタリー 東京",
-   "cat": "food",
-   "lat": 35.64917,
-   "lon": 139.69267,
-   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q65665536.json",
-   "img": "Starbucks-Reserve-Roastery-Tokyo-2019-07-18.jpg",
-   "why": "A four-storey Kengo Kuma roastery by the Meguro River stacks a bakery, tea room, cocktail bar and roasting floor.",
-   "do": [
-    "Drink on the riverside terrace in blossom season",
-    "See the roasting factory on the top floor"
-   ],
-   "best": "Spring mornings for terrace seats by the blossom",
-   "visit": "30 min–1 hour",
-   "tip": "Terrace seats are the draw in cherry-blossom season.",
-   "sources": [
-    "https://timeout.com/tokyo/things-to-do/one-day-in-nakameguro",
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/nakameguro/index.html"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q3133266",
-   "verdict": "worth",
-   "name": "Shinagawa-juku",
-   "local": "品川宿",
-   "cat": "historic",
-   "lat": 35.619974,
-   "lon": 139.742148,
-   "coords": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF",
-   "img": "Shinagawa juku 191018c.jpg",
-   "why": "The first post town on the Tokaido keeps its Edo-period road line, with signboards, old shops and temples along the walk.",
-   "do": [
-    "Walk the old road from Kita-Shinagawa to Aomono-yokocho",
-    "Stop at the Shinagawa-juku Koryukan displays",
-    "Climb the Fuji mound at Shinagawa Shrine"
-   ],
-   "best": "Daytime when the shops are open",
-   "visit": "2 hours",
-   "tip": "Some stretches have no footpath, so watch for cars and bicycles.",
-   "sources": [
-    "https://kamakuraguide.com/en/tokyo/shinagawa-shuku/",
-    "https://www.japan-guide.com/e/e3040.html",
-    "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF"
    ],
    "level": "some"
   },

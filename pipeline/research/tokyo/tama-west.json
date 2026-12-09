@@ -26,24 +26,8 @@
   },
   {
    "id": "Q11662011",
-   "verdict": "worth",
-   "name": "Ome Railway Park",
-   "local": "青梅鉄道公園",
-   "cat": "entertainment",
-   "why": "Seven steam locomotives and a Shinkansen car stand in the open air a short walk from Ome Station.",
-   "do": [
-    "Walk among seven steam locomotives outdoors",
-    "Look inside a 0 Series Shinkansen car",
-    "Compare locomotive sizes and builders"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1–2 hours",
-   "tip": "The park is a 15-minute walk from Ome Station.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Ome_Railway_Park",
-    "https://ja.wikipedia.org/wiki/青梅市"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Preserved steam trains and a paid driving simulator that rail fans and families enjoy, but mostly looking for a general traveller."
   },
   {
    "id": "Q6921518",
@@ -94,25 +78,8 @@
   },
   {
    "id": "Q11514016",
-   "verdict": "gem",
-   "name": "Showa Retro Packaging Museum",
-   "local": "昭和レトロ商品博物館",
-   "cat": "museum",
-   "why": "Packaging, toys and hand-painted movie posters from the 1950s onward fill a former furniture store by Ome Station.",
-   "do": [
-    "Browse Showa-era snack wrappers and cans",
-    "See hand-painted movie posters",
-    "Climb to the Yuki Onna horror display"
-   ],
-   "best": "Weekday afternoons",
-   "visit": "1 hour",
-   "tip": "Combine with Cinema Neko and the cat posters on nearby streets.",
-   "sources": [
-    "https://global.tama.metro.tokyo.lg.jp/articles/stepping-back-in-time-in-tokyo-exploring-omes-culture-and-traditions/",
-    "https://www.gotokyo.org/en/destinations/outlying-area/okutama-and-around/index.html",
-    "https://ja.wikipedia.org/wiki/青梅市"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quirky weekend-only collection of 1950s and 1960s packaging and toys in Ome that is fun only if you are already there"
   },
   {
    "id": "Q10871753",
@@ -178,44 +145,13 @@
   },
   {
    "id": "Q11610196",
-   "verdict": "worth",
-   "name": "Hinotonton Zoo (Hamura Zoo)",
-   "local": "羽村市動物公園",
-   "cat": "entertainment",
-   "why": "Compact zoo with a guinea-pig petting area, playground steam engine and picnic lawns under cherry trees.",
-   "do": [
-    "Touch guinea pigs in the petting area",
-    "See giraffes and red pandas up close",
-    "Picnic under cherry trees in blossom season"
-   ],
-   "best": "Spring blossom season",
-   "visit": "1–2 hours",
-   "tip": "Last entry is 30 minutes before closing.",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/595/index.html",
-    "https://hamurazoo.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small municipal zoo in Hamura in far western Tokyo, a local family outing rather than a traveller destination."
   },
   {
    "id": "Q97217762",
-   "verdict": "gem",
-   "name": "Kobayashi Family Residence",
-   "local": "小林家住宅",
-   "cat": "historic",
-   "why": "An Important Cultural Property farmhouse on a Hinohara ridge, reached by a steep private monorail built for visitors.",
-   "do": [
-    "Ride the private monorail up the ridge",
-    "Tour the farmhouse rooms with a guide"
-   ],
-   "best": "Spring to autumn, outside the winter closure",
-   "visit": "2–3 hours",
-   "tip": "The house closes in winter, so check the official notices before travelling.",
-   "sources": [
-    "https://kobayashike.tokyo/",
-    "https://ja.wikipedia.org/wiki/檜原村"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Important old folk house in Hinohara, lovely if you are in the Takao hills (closed winters), not a trip by itself."
   },
   {
    "id": "Q10872808",
@@ -305,24 +241,8 @@
   },
   {
    "id": "Q6587259",
-   "verdict": "worth",
-   "name": "Shiofune Kannon Temple",
-   "local": "塩船観音寺",
-   "cat": "religious",
-   "why": "Muromachi-era halls and a famed thousand-armed Kannon, set among azaleas that draw crowds each May.",
-   "do": [
-    "See the Muromachi halls and thousand-armed Kannon",
-    "Stroll the azalea grounds in May",
-    "Look for the giant twin cedars"
-   ],
-   "best": "May for azaleas, or a quiet weekday",
-   "visit": "1–2 hours",
-   "tip": "An admission fee applies during the azalea festival season.",
-   "sources": [
-    "http://www.shiofunekannonji.or.jp/",
-    "https://ja.wikipedia.org/wiki/塩船観音寺"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A temple folded in azaleas that is worth the Ome trip only during the late-April to early-May festival, otherwise a quiet far temple."
   },
   {
    "id": "Q10871763",
@@ -347,45 +267,13 @@
   },
   {
    "id": "Q55522587",
-   "verdict": "gem",
-   "name": "Rokuya Great Buddha",
-   "local": "鹿野大仏",
-   "cat": "religious",
-   "why": "An 18-metre bronze Buddha completed in 2020 above Hokoji Temple, taller than Kamakura's Great Buddha and far quieter.",
-   "do": [
-    "Walk up to the bronze Buddha",
-    "Stand beneath the 18-metre statue"
-   ],
-   "best": "Summer mornings, when wind chimes line the path",
-   "visit": "1 hour",
-   "tip": "Reception hours are 9:00 to 16:00 and the temple office closes on Tuesdays.",
-   "hours": "9:00–16:00 reception; closed Tue",
-   "sources": [
-    "https://entakuzan-houkouji.or.jp/",
-    "https://global.tama.metro.tokyo.lg.jp/articles/hidden-power-spots-akiruno-hinode/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: An impressive 18-metre bronze Buddha up a hill behind Hoko-ji in Hinohara, a look-only payoff for a Hinode day trip."
   },
   {
    "id": "Q59960711",
-   "verdict": "worth",
-   "name": "Gyokudō Art Museum",
-   "local": "玉堂美術館",
-   "cat": "museum",
-   "why": "Museum of Japanese painter Kawai Gyokudo on the Mitake Valley path, in the gorge scenery the artist loved.",
-   "do": [
-    "Browse Gyokudo paintings and sketches",
-    "Walk the Mitake Gorge path to the museum"
-   ],
-   "best": "With a morning gorge walk",
-   "visit": "1 hour",
-   "tip": "Allow time for the riverside path between the valley museums.",
-   "sources": [
-    "http://www.gyokudo.jp/",
-    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/mitake/tourism.html",
-    "https://ja.wikipedia.org/wiki/小澤酒造"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Single-artist Nihonga museum in Mitake, Ome; worth a look only if already in the Mitake area."
   },
   {
    "id": "Q10871776",
@@ -455,23 +343,8 @@
   },
   {
    "id": "Q11445650",
-   "verdict": "worth",
-   "name": "Okutama Mizu-to-Midori-no-Fureaikan",
-   "local": "奥多摩水と緑のふれあい館",
-   "cat": "museum",
-   "why": "Interactive museum on the Ogouchi Dam and Lake Okutama wildlife, midway between the lake bridges and Okutama Station.",
-   "do": [
-    "Learn about Ogouchi Dam history",
-    "See exhibits on local wildlife",
-    "Try the dam-inspired curry at the restaurant"
-   ],
-   "best": "With a Lake Okutama visit",
-   "visit": "1 hour",
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama",
-    "https://www.waterworks.metro.tokyo.lg.jp/kouhou/pr/okutama/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A dam and water visitor centre in Okutama that fills a rainy hour on an Okutama day trip but rewards no special journey."
   },
   {
    "id": "Q11662005",
@@ -480,23 +353,8 @@
   },
   {
    "id": "Q141901858",
-   "verdict": "worth",
-   "name": "Hinohara Toy Museum Tokyo",
-   "local": "檜原森のおもちゃ美術館",
-   "cat": "museum",
-   "why": "Wooden-toy play museum in a former Hinohara school, with forest-themed floors, a baby room and a treehouse.",
-   "do": [
-    "Play with wooden toys from around the world",
-    "Try the kendama challenge",
-    "Explore the outdoor treehouse"
-   ],
-   "best": "Rainy days, or with children",
-   "visit": "Half day",
-   "sources": [
-    "https://www.hinohara-toymuseum.com",
-    "https://global.tama.metro.tokyo.lg.jp/articles/family-adventures-in-hinohara/"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A delightful wooden-toy play museum, but it sits two hours away in Hinohara village and really suits families already heading west."
   },
   {
    "id": "Q48747974",
@@ -540,22 +398,8 @@
   },
   {
    "id": "n1420789331",
-   "verdict": "worth",
-   "name": "Kushi-Kanzashi Museum",
-   "local": "櫛かんざし美術館",
-   "cat": "museum",
-   "why": "Comb and hairpin museum in Sawanoi on the Mitake Valley path, run by the Ozawa brewery.",
-   "do": [
-    "Browse combs and hair ornaments",
-    "Stop at the Sawanoi garden cafe"
-   ],
-   "best": "With a Mitake Valley walk",
-   "visit": "30 min",
-   "sources": [
-    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/mitake/tourism.html",
-    "https://ja.wikipedia.org/wiki/小澤酒造"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A charming comb and hair-ornament museum by Sawai brewery in Ome, a nice add-on to a Mitake day rather than a reason for one."
   },
   {
    "id": "n1420796331",
@@ -853,32 +697,6 @@
   },
   {
    "id": null,
-   "verdict": "worth",
-   "name": "Ōme Plum Park",
-   "local": "青梅市梅の公園",
-   "cat": "nature",
-   "img": "Ōme Plum Park-2025March.jpg",
-   "lat": 35.786222,
-   "lon": 139.218833,
-   "coords": "Wikipedia article 青梅市梅の公園",
-   "why": "The centre of the Yoshino Baigo plum grove, replanted after plum trees were felled in 2014 to stop a virus.",
-   "do": [
-    "Walk the plum grove paths in blossom season",
-    "Join spring plum festival events",
-    "Continue along the Yoshino Baigo lanes"
-   ],
-   "best": "Late February to March blossom",
-   "visit": "1–2 hours",
-   "tip": "The grove is a 10-minute walk from Hinatawada Station.",
-   "sources": [
-    "https://ja.wikipedia.org/wiki/青梅市梅の公園",
-    "https://ja.wikipedia.org/wiki/吉野梅郷",
-    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/mitake/tourism.html"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
    "qid": "Q1781878",
    "verdict": "worth",
    "name": "Mount Kumotori",
@@ -928,76 +746,6 @@
     "https://en.wikivoyage.org/wiki/Okutama"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
-   "name": "Fussa Base Side Street",
-   "local": "福生ベースサイドストリート",
-   "cat": "neighborhood",
-   "lat": 35.735319,
-   "lon": 139.33817,
-   "coords": "https://www.openstreetmap.org/node/13923652657",
-   "why": "Diners, thrift shops and neon Americana along the Yokota Air Base fence, in the middle of suburban Tokyo.",
-   "do": [
-    "Browse thrift shops for Americana goods",
-    "Eat burgers and sweets at diners",
-    "Visit the restored Fussa American House"
-   ],
-   "best": "Weekday afternoons when shops are open",
-   "visit": "2–3 hours",
-   "tip": "Many shops accept US dollars as well as yen.",
-   "sources": [
-    "https://global.tama.metro.tokyo.lg.jp/articles/6-things-to-do-in-west-tokyo-a-day-trip-to-fussa-mizuho-and-hamura/",
-    "https://www.gotokyo.org/en/destinations/outlying-area/okutama-and-around/index.html"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Cinema Neko",
-   "local": "シネマネコ",
-   "cat": "entertainment",
-   "img": "RZ Cinema Neko (1).jpg",
-   "lat": 35.779931,
-   "lon": 139.270719,
-   "coords": "https://www.openstreetmap.org/node/8684161686",
-   "why": "Tokyo's only wooden cinema, a restored early-Showa theatre in Ome with a cat-themed cafe.",
-   "do": [
-    "Watch a film in the wooden theatre",
-    "Try cat-shaped toast at the cafe",
-    "Spot cat posters on Ome streets"
-   ],
-   "best": "With a Showa Retro museum visit",
-   "visit": "2–3 hours",
-   "tip": "Most films are in Japanese, so check listings for international screenings.",
-   "sources": [
-    "https://cinema-neko.com/",
-    "https://global.tama.metro.tokyo.lg.jp/articles/stepping-back-in-time-in-tokyo-exploring-omes-culture-and-traditions/"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
-   "name": "Minamisawa Ajisai Mountain",
-   "local": "南沢あじさい山",
-   "cat": "nature",
-   "lat": 35.73589,
-   "lon": 139.207909,
-   "coords": "https://www.openstreetmap.org/node/12020203507",
-   "why": "A hillside planted with over 10,000 hydrangeas by one man over 50 years, blooming each early summer in Akiruno.",
-   "do": [
-    "Walk the hydrangea path in June",
-    "See blue, purple, pink and white blooms"
-   ],
-   "best": "Early summer rainy season",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://global.tama.metro.tokyo.lg.jp/articles/hidden-power-spots-akiruno-hinode/"
-   ],
-   "level": "some"
   },
   {
    "id": null,
@@ -1155,31 +903,6 @@
    "lat": 35.7458317,
    "lon": 139.1228813,
    "coords": "https://tabelog.com/en/tokyo/A1330/A133001/13124520/"
-  },
-  {
-   "id": null,
-   "qid": "Q11525456",
-   "verdict": "worth",
-   "name": "Yama no Furusato-mura",
-   "local": "東京都立奥多摩湖畔公園 山のふるさと村",
-   "cat": "nature",
-   "lat": 35.766611,
-   "lon": 139.023056,
-   "coords": "Wikidata Q11525456",
-   "why": "Lakeshore park village on Lake Okutama with same-day woodwork, pottery and stone craft classes, trails and a restaurant cafe.",
-   "do": [
-    "Make woodwork, pottery or stone crafts same day",
-    "Walk lakeside nature trails from the village",
-    "Eat at Gohan Cafe Yamase mi"
-   ],
-   "visit": "Half day",
-   "tip": "Woodwork, pottery and stonework classes take same-day guests, but check the day's schedule first.",
-   "sources": [
-    "https://www.yamafuru.com/facility/",
-    "https://www.yamafuru.com/",
-    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama"
-   ],
-   "level": "rich"
   },
   {
    "id": null,

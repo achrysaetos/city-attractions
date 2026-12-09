@@ -74,22 +74,8 @@
   },
   {
    "id": "Q14862239",
-   "verdict": "worth",
-   "name": "Japan National Stadium",
-   "local": "国立競技場",
-   "cat": "entertainment",
-   "why": "Stadium tours walk the track and locker rooms of the Tokyo 2020 main stadium, designed by Kengo Kuma.",
-   "do": [
-    "Walk the track and locker rooms on a tour",
-    "See Olympic torch and podium displays"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Check the latest tour schedule on the website before going.",
-   "sources": [
-    "https://www.timeout.com/tokyo/news/you-can-now-visit-the-japan-national-stadium-041322",
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Without a match or a booked stadium tour this is mainly an exterior and garden, so only sports fans need seek it out."
   },
   {
    "id": "Q1201889",
@@ -131,24 +117,8 @@
   },
   {
    "id": "Q3126680",
-   "verdict": "worth",
-   "cat": "religious",
-   "why": "A shrine for entertainers at the edge of Kabukichō holds flea markets and the November Tori-no-Ichi fair.",
-   "do": [
-    "Browse weekend flea-market stalls",
-    "See Tori-no-Ichi stalls in November",
-    "Rest in the precincts off Kabukichō"
-   ],
-   "best": "November for Tori-no-Ichi",
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
-    "https://en.wikipedia.org/wiki/Hanazono_Shrine",
-    "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html"
-   ],
-   "name": "Hanazono Shrine",
-   "local": "花園神社",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Shinjuku Inari shrine with torii gates and the November Tori-no-Ichi market, a quiet stop near Golden Gai but not a must-see sight."
   },
   {
    "id": "Q3275957",
@@ -179,23 +149,8 @@
   },
   {
    "id": "Q3142926",
-   "verdict": "worth",
-   "name": "Takadanobaba",
-   "local": "高田馬場",
-   "cat": "neighborhood",
-   "why": "Student district by Waseda University with cheap izakaya, karaoke and Burmese restaurants around the station.",
-   "do": [
-    "Eat cheap izakaya food with students",
-    "Try Burmese dishes near the station",
-    "Sing karaoke in a student-priced room"
-   ],
-   "best": "Evenings",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://tokyocheapo.com/locations/central-tokyo/takadanobaba",
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Busy student station neighbourhood near Waseda with curry and ramen shops, fine for a meal en route but no specific sight payoff."
   },
   {
    "id": "Q10429485",
@@ -261,23 +216,8 @@
   },
   {
    "id": "Q5364883",
-   "verdict": "worth",
-   "cat": "nature",
-   "why": "Lawns behind the government twin towers give a free, open green beside Kumano Shrine.",
-   "do": [
-    "Rest or picnic on the central lawns",
-    "Browse flea-market stalls on market days",
-    "Walk to Kumano Shrine in the park"
-   ],
-   "visit": "30 min",
-   "hours": "Always open",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3011.html"
-   ],
-   "name": "Shinjuku Central Park",
-   "local": "新宿中央公園",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Handy lawn park under the Tokyo government buildings for a rest in Nishi-Shinjuku rather than a sight"
   },
   {
    "id": "Q24862867",
@@ -318,23 +258,8 @@
   },
   {
    "id": "Q11559505",
-   "verdict": "worth",
-   "cat": "museum",
-   "why": "Three helicopters and ten fire trucks fill three floors where visitors can wear firefighting gear and climb aboard.",
-   "do": [
-    "Wear firefighting clothes",
-    "Climb into trucks and a helicopter",
-    "Explore three floors of fire exhibits"
-   ],
-   "visit": "1 hour",
-   "hours": "9:30–17:00; closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
-   ],
-   "name": "Fire Museum",
-   "local": "消防博物館",
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free small Tokyo Fire Department museum in Yotsuya with firefighting history and exhibits, niche but fine if nearby."
   },
   {
    "id": "Q11568951",
@@ -343,23 +268,8 @@
   },
   {
    "id": "Q11524018",
-   "verdict": "worth",
-   "cat": "museum",
-   "why": "An old schoolhouse holds wooden toys, play houses and hands-on exhibits that adults can enjoy with children.",
-   "do": [
-    "Play with wooden toys in schoolrooms",
-    "Explore small play houses",
-    "Join hands-on toy exhibits"
-   ],
-   "visit": "1–2 hours",
-   "hours": "10:00–16:00; closed Thu",
-   "fee": "¥500 per child, ¥700 per adult",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
-   ],
-   "name": "Tokyo Toy Museum",
-   "local": "東京おもちゃ美術館",
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Hands-on wooden-toy museum in a converted school in Yotsuya, lovely with children or toy fans but not essential for adult travellers."
   },
   {
    "id": "Q132130903",
@@ -383,24 +293,8 @@
   },
   {
    "id": "Q6631448",
-   "verdict": "worth",
-   "cat": "nature",
-   "why": "The ginkgo avenue toward the Meiji Memorial Picture Gallery turns gold in late November, around sports grounds and lawns.",
-   "do": [
-    "Walk the ginkgo avenue to the gallery",
-    "See the avenue turn gold in late November",
-    "Watch sport around the Jingū grounds"
-   ],
-   "best": "Late November to early December for the ginkgos",
-   "visit": "1 hour",
-   "tip": "Start at Aoyama-dori and walk north toward the gallery.",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/92/index.html",
-    "https://tokyocheapo.com/place/jingu-gaien-icho-namiki-avenue/"
-   ],
-   "name": "Meiji Shrine Outer Garden",
-   "local": "明治神宮外苑",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: 1926 sports and parkland complex at Gaienmae with the ginkgo avenue, lovely in autumn or on stadium days but otherwise a walk-through area."
   },
   {
    "id": "Q85763829",
@@ -423,22 +317,8 @@
   },
   {
    "id": "Q11463332",
-   "verdict": "worth",
-   "cat": "historic",
-   "why": "A Spanish-style mansion built in 1927 for Count Ogasawara now serves lunch and coffee inside its restored rooms.",
-   "do": [
-    "Drink coffee in restored Spanish-style rooms",
-    "Eat lunch or dinner in the mansion"
-   ],
-   "visit": "1 hour",
-   "tip": "The rooms can only be seen by café or restaurant customers.",
-   "hours": "Lunch 11:30–15:00, dinner 18:00–22:00",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/543/index.html"
-   ],
-   "name": "Ogasawara-Hakushaku-Tei",
-   "local": "小笠原伯爵邸",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Preserved Western-style count's mansion and garden in Waseda, an architecture stop for nearby Kagurazaka and Waseda explorers."
   },
   {
    "id": "Q65941212",
@@ -515,24 +395,8 @@
   },
   {
    "id": "Q3951945",
-   "verdict": "worth",
-   "cat": "museum",
-   "why": "Costumes, posters and playbills from Japanese and international theatre fill free display rooms on the Waseda campus.",
-   "do": [
-    "See costumes, posters and playbills",
-    "Browse the permanent collection rooms",
-    "Visit the special exhibitions"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Closing days are irregular, so check the museum calendar before visiting.",
-   "hours": "10:00–17:00, Tue and Fri to 19:00",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/593/index.html"
-   ],
-   "name": "Waseda University Tsubouchi Memorial Theatre Museum",
-   "local": "早稲田大学坪内博士記念演劇博物館",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Theatre-history exhibits in an Elizabethan-style building on the Waseda campus, for theatre fans or a campus visit."
   },
   {
    "id": "Q11284663",
@@ -541,45 +405,13 @@
   },
   {
    "id": "Q4404489",
-   "verdict": "worth",
-   "cat": "nature",
-   "why": "The ward's only stroll garden wraps a pond in woods from a former daimyo residence, with azalea and maple colour.",
-   "do": [
-    "Walk the pond circuit through the woods",
-    "See azaleas and hydrangeas in flower",
-    "Catch maples turning colour in autumn"
-   ],
-   "best": "Spring flowers and autumn maples",
-   "visit": "30 min–1 hour",
-   "hours": "7:00–19:00 Mar–Oct, to 17:00 Nov–Feb",
-   "sources": [
-    "https://www.city.shinjuku.lg.jp/seikatsu/file15_03_00011.html"
-   ],
-   "name": "Kansen-en Park",
-   "local": "甘泉園公園",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small, peaceful stroll garden in Waseda that is lovely if you are nearby but not a destination in itself."
   },
   {
    "id": "Q85880820",
-   "verdict": "worth",
-   "name": "Haruki Murakami Library",
-   "local": "早稲田大学国際文学館",
-   "cat": "museum",
-   "why": "Kengo Kuma library holding Murakami's books in 50 languages, first editions, a listening lounge and a café.",
-   "do": [
-    "Read Murakami in translation",
-    "Listen to records from his collection",
-    "See first editions and the replica study"
-   ],
-   "visit": "1 hour",
-   "tip": "Groups of under 21 can visit without a reservation; check closing days first.",
-   "hours": "10:00–17:00; closed Wed",
-   "fee": "Free",
-   "sources": [
-    "https://www.timeout.com/tokyo/news/the-new-haruki-murakami-library-at-tokyos-waseda-university-will-open-in-2021-112420",
-    "https://www.waseda.jp/culture/wihl/en"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Waseda's free Murakami library, cafe and listening room delight fans, while other travellers will find mainly a pleasant browse."
   },
   {
    "id": "Q11584141",
@@ -642,25 +474,8 @@
   },
   {
    "id": "Q3788869",
-   "verdict": "worth",
-   "cat": "museum",
-   "why": "Media-art exhibitions, a video archive and interactive works fill two floors of Tokyo Opera City Tower.",
-   "do": [
-    "Try the interactive media artworks",
-    "Watch films in the HIVE video archive",
-    "See free lobby chronology displays"
-   ],
-   "visit": "1 hour",
-   "tip": "The fifth-floor lobby displays and HIVE corner are free without a paid ticket.",
-   "hours": "11:00–18:00; closed Mon",
-   "fee": "Varies by exhibition; lobby areas free",
-   "sources": [
-    "https://www.ntticc.or.jp/en/about/visit/",
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
-   ],
-   "name": "NTT InterCommunication Center",
-   "local": "NTTインターコミュニケーション・センター",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Media-art centre in Tokyo Opera City with a free archive space, interesting if an exhibition appeals but niche for most travellers."
   },
   {
    "id": "Q10932386",
@@ -719,42 +534,13 @@
   },
   {
    "id": "Q11418909",
-   "verdict": "worth",
-   "cat": "religious",
-   "why": "A red Bishamonten temple on the Kagurazaka slope has been a town symbol since the 18th century.",
-   "do": [
-    "Start a Kagurazaka walk at the red temple",
-    "Make a wish for shopping luck",
-    "Look up the slope toward Akagi Shrine"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/central-tokyo/kagurazaka/index.html"
-   ],
-   "name": "Zenkoku-ji Temple",
-   "local": "善國寺",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Kagurazaka's Bishamonten temple, a worthwhile pause on a walk and food wander through the sloping Kagurazaka streets."
   },
   {
    "id": "Q24862403",
-   "verdict": "worth",
-   "name": "Natsume Soseki Memorial Museum",
-   "local": "新宿区立漱石山房記念館",
-   "cat": "museum",
-   "why": "Museum on the site where Soseki spent his last nine years, with a recreation of his study and a café.",
-   "do": [
-    "Tour the recreated study where Soseki wrote",
-    "Read about his life upstairs",
-    "Rest in the first-floor café"
-   ],
-   "visit": "30–60 min",
-   "tip": "Free English audio guides are available at the museum.",
-   "hours": "10:00–18:00; closed Mon",
-   "fee": "¥500 adults, ¥100 children",
-   "sources": [
-    "https://museums-in-japan.com/natsume-soseki-memorial-museum-memories-of-a-japans-great-writer"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A modern museum on Soseki's birthplace site in Waseda, rewarding for literature fans but text-heavy for everyone else."
   },
   {
    "id": "Q21019073",
@@ -815,21 +601,8 @@
   },
   {
    "id": "Q11524090",
-   "verdict": "worth",
-   "name": "Tokyo Opera City Art Gallery",
-   "local": "東京オペラシティアートギャラリー",
-   "cat": "museum",
-   "why": "Contemporary art gallery in Tokyo Opera City Tower showing fashion, design and architecture exhibitions.",
-   "do": [
-    "See a rotating contemporary exhibition",
-    "Browse fashion, design and architecture shows"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.timeout.com/tokyo/art/tokyo-opera-city-art-gallery",
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A rotating modern-art gallery in Hatsudai worth a look when a show appeals, not a traveller recommendation by itself."
   },
   {
    "id": "Q11382880",
@@ -1095,29 +868,6 @@
     "https://www.japan-guide.com/e/e3011.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
     "https://tokyocheapo.com/locations/central-tokyo/shinjuku"
-   ]
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Tajimaya Coffee House",
-   "local": "但馬屋珈琲店",
-   "cat": "food",
-   "level": "some",
-   "lat": 35.692677,
-   "lon": 139.699733,
-   "coords": "https://www.openstreetmap.org/node/4773478164",
-   "why": "A kissaten founded in Shinjuku in 1945 serves house-roasted nel-drip coffee in a polished-wood room at the corner of Omoide Yokochō.",
-   "do": [
-    "Drink nel-drip coffee in the wood-panel room",
-    "Try coffee zenzai or cake with the coffee",
-    "Look over the international cup collection"
-   ],
-   "visit": "30–60 min",
-   "sources": [
-    "https://tajimaya-coffeeten.com/",
-    "https://tajimaya-coffeeten.com/specialty",
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
    ]
   },
   {

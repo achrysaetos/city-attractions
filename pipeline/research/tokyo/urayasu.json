@@ -156,31 +156,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Seiryu Shrine",
-   "local": "清瀧神社",
-   "cat": "religious",
-   "img": "Seiryu jinja urayasu haiden.JPG",
-   "lat": 35.6621431,
-   "lon": 139.8912165,
-   "coords": "https://www.openstreetmap.org/node/2282795178",
-   "why": "Sea-god shrine founded around 1196, with carved dragons, waves and Urashima Taro scenes on the main hall.",
-   "do": [
-    "Climb the small Fuji mound in the grounds",
-    "Look for dragons carved on the main hall",
-    "Collect a seasonal goshuin stamp"
-   ],
-   "visit": "30 min",
-   "tip": "Pair the visit with the other shrines of the Urayasu Sanja.",
-   "hours": "9:00–16:30",
-   "sources": [
-    "https://www.urayasu-kankou.jp/sightseeing/2035/",
-    "https://seiryuujinja.com/history/keidaini_tuite/"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Spa & Hotel Maihama Eurasia",
    "local": "スパ＆ホテル舞浜ユーラシア",
    "cat": "entertainment",
@@ -201,31 +176,6 @@
     "https://my-spa.jp/spa?wovn=en",
     "https://my-spa.jp/spa/price/?wovn=en",
     "https://en.wikivoyage.org/wiki/Urayasu"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Urayasu Motomachi",
-   "local": "浦安元町",
-   "cat": "neighborhood",
-   "img": "Horie flower shopping street urayasu.JPG",
-   "lat": 35.661752,
-   "lon": 139.892171,
-   "coords": "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005590.html",
-   "why": "Original fishing-town streets along the Sakasegawa, with preserved houses, shrines, old shops and boat inns.",
-   "do": [
-    "Walk Flower Street and the Sakasegawa banks",
-    "Stop at preserved houses, shrine and clinic",
-    "Board a yakatabune from a boat inn"
-   ],
-   "visit": "Half a day",
-   "tip": "The preserved houses and former clinic sit a few minutes apart on foot.",
-   "sources": [
-    "https://www.urayasu-kankou.jp/history",
-    "https://www.urayasu-kankou.jp/sightseeing/2035/",
-    "https://www.city.urayasu.lg.jp/kanko/joho/1002044.html"
    ],
    "level": "rich"
   },

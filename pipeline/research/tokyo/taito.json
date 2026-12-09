@@ -297,24 +297,8 @@
   },
   {
    "id": "Q3915464",
-   "verdict": "worth",
-   "name": "Shitamachi Museum",
-   "local": "したまちミュージアム",
-   "cat": "museum",
-   "why": "Rebuilt early-20th-century houses and shops recreate daily life in Tokyo's old shitamachi neighbourhoods.",
-   "do": [
-    "Walk through recreated houses and shops",
-    "See early-20th-century daily-life displays"
-   ],
-   "visit": "30 min–1 hour",
-   "hours": "9:30–16:30, entry to 16:00; closed Mon",
-   "fee": "¥300",
-   "sources": [
-    "https://www.japan-guide.com/e/e3019.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
-    "https://www.taitogeibun.net/shitamachi/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small folk-life museum on Shinobazu Pond in Ueno Park, reopened in March 2025 after renovation; a nice Ueno add-on, not a destination."
   },
   {
    "id": "Q863180",
@@ -447,22 +431,8 @@
   },
   {
    "id": "Q864957",
-   "verdict": "worth",
-   "name": "Tokyo Metropolitan Art Museum",
-   "local": "東京都美術館",
-   "cat": "museum",
-   "why": "A major public art museum in Ueno Park shows rotating exhibitions across six galleries, with no permanent collection.",
-   "do": [
-    "See a temporary exhibition",
-    "Check which shows are free during the visit"
-   ],
-   "visit": "1–2 hours",
-   "hours": "9:30–17:30, Fri to 20:00",
-   "sources": [
-    "https://www.japan-guide.com/e/e3019.html",
-    "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Ueno art museum whose appeal depends on rotating exhibitions, so looking only and not an essential destination."
   },
   {
    "id": "Q864815",
@@ -491,24 +461,8 @@
   },
   {
    "id": "Q864387",
-   "verdict": "worth",
-   "name": "Yanaka Cemetery",
-   "local": "谷中霊園",
-   "cat": "historic",
-   "why": "Wide, tree-lined paths pass over 7,000 graves, including that of Tokugawa Yoshinobu, the last shogun.",
-   "do": [
-    "Walk the central cherry-tree avenue",
-    "Find the grave of Tokugawa Yoshinobu",
-    "Watch for cats sunning on the paths"
-   ],
-   "best": "April for cherry blossoms",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://www.japan-guide.com/e/e3068.html",
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
-    "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A peaceful, historic cemetery walk on the Yanaka stroll, worthwhile as part of Yanaka rather than alone."
   },
   {
    "id": "Q30925115",
@@ -532,20 +486,8 @@
   },
   {
    "id": "Q11360245",
-   "verdict": "worth",
-   "name": "Ueno Royal Museum",
-   "local": "上野の森美術館",
-   "cat": "museum",
-   "why": "A museum in Ueno Park that mounts exhibitions from contemporary art by young artists to popular manga shows.",
-   "do": [
-    "See a temporary exhibition",
-    "Stroll the Ueno Park grounds around the museum"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A major Ueno Park exhibition venue, reopened in 2025 after renovation, worthwhile only when a show you want is on."
   },
   {
    "id": "Q11668368",
@@ -554,20 +496,8 @@
   },
   {
    "id": "Q17218754",
-   "verdict": "worth",
-   "name": "Tennō-ji",
-   "local": "天王寺",
-   "cat": "religious",
-   "why": "A temple once linked to Yanaka Cemetery, with peaceful grounds and a large seated bronze Buddha.",
-   "do": [
-    "See the large bronze Buddha statue",
-    "Walk the peaceful temple grounds"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://www.japan-guide.com/e/e3068.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A quiet Yanaka temple by the cemetery that fits a neighbourhood stroll, with little to draw you there alone."
   },
   {
    "id": "Q15121515",
@@ -682,19 +612,8 @@
   },
   {
    "id": "Q10856362",
-   "verdict": "worth",
-   "name": "Daimyo Clock Museum",
-   "local": "大名時計博物館",
-   "cat": "museum",
-   "why": "A small Yanaka museum displays a dazzling array of pre-modern Japanese clocks.",
-   "do": [
-    "Browse the small gallery of Edo-period clocks"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny community museum of Edo-period Japanese clocks in Yanaka, fascinating for enthusiasts nearby but niche."
   },
   {
    "id": "Q11521073",
@@ -776,22 +695,8 @@
   },
   {
    "id": "w821539905",
-   "verdict": "gem",
-   "name": "SCAI The Bathhouse",
-   "local": "スカイ ザ バスハウス",
-   "cat": "museum",
-   "img": "Scai The Bathhouse Famous Art Gallery in Yanaka (11919083165).jpg",
-   "why": "A former public bathhouse with a high ceiling now shows contemporary Japanese and international artists.",
-   "do": [
-    "View contemporary art in the bathhouse hall",
-    "Explore the converted bathhouse building"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
-    "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small contemporary gallery inside a former Yanaka bathhouse, interesting for art wanderers but only a 20-minute look."
   },
   {
    "id": "wv:chingodoshrine",
@@ -974,33 +879,6 @@
   },
   {
    "id": null,
-   "qid": "Q99541117",
-   "verdict": "worth",
-   "name": "Kiyomizu Kannondō",
-   "local": "清水観音堂",
-   "cat": "religious",
-   "lat": 35.7127287,
-   "lon": 139.7735302,
-   "coords": "https://www.openstreetmap.org/way/138585452",
-   "img": "Kiyomizu Kannondo - Ueno Park, Tokyo - DSC08008.JPG",
-   "why": "Built in 1631 on the model of Kyoto's Kiyomizudera, the hall's wooden balcony overlooks Shinobazu Pond.",
-   "do": [
-    "Stand on the wooden balcony over the pond",
-    "See the Kosodate Kannon image"
-   ],
-   "best": "Cherry-blossom season in the park",
-   "visit": "15 min",
-   "tip": "Admission is free.",
-   "hours": "9:00–17:00",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3019.html",
-    "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
    "verdict": "worth",
    "name": "Kayaba Coffee",
    "local": "カヤバ珈琲",
@@ -1016,30 +894,6 @@
    ],
    "visit": "30 min–1 hour",
    "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
-    "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Ueno Sakuragi Atari",
-   "local": "上野桜木あたり",
-   "cat": "historic",
-   "lat": 35.722367,
-   "lon": 139.7710286,
-   "coords": "https://www.openstreetmap.org/way/821552434",
-   "img": "Ueno Sakuragi Atari.jpg",
-   "why": "Three early-20th-century houses now hold a craft-beer hall, a bakery and a salt and olive-oil shop.",
-   "do": [
-    "Drink craft beer in Yanaka Beer Hall",
-    "Buy bread at the bakery",
-    "Browse salts and olive oils"
-   ],
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/230/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
    ],

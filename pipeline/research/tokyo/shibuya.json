@@ -181,23 +181,8 @@
   },
   {
    "id": "Q3329572",
-   "verdict": "worth",
-   "name": "Yamatane Museum of Art",
-   "local": "山種美術館",
-   "cat": "museum",
-   "why": "Japan's first museum devoted to nihonga painting, holding works by Hayami Gyoshu and later Japanese-style painters.",
-   "do": [
-    "See Hayami Gyoshu paintings in the collection",
-    "Visit a rotating nihonga exhibition"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1 hour",
-   "hours": "10:00–17:00, entry to 16:30",
-   "sources": [
-    "https://www.yamatane-museum.jp/english/",
-    "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A Japanese-painting museum in Hiroo to visit when an exhibition appeals, otherwise a look-only gallery."
   },
   {
    "id": "Q11561670",
@@ -220,24 +205,8 @@
   },
   {
    "id": "Q1384780",
-   "verdict": "worth",
-   "name": "Tōgō Jinja",
-   "local": "東郷神社",
-   "cat": "religious",
-   "why": "A quiet shrine to Admiral Togo Heihachiro, victor at Tsushima in 1905, set behind the busy streets of Harajuku.",
-   "do": [
-    "Stroll the quiet grounds behind Harajuku",
-    "Pray at the shrine hall"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3006.html",
-    "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-harajuku",
-    "https://en.wikivoyage.org/wiki/Tokyo/Harajuku"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A calm shrine to Admiral Togo tucked by Harajuku and Yoyogi Park, a peaceful pause on that walk rather than a destination."
   },
   {
    "id": "Q1056064",
@@ -318,21 +287,8 @@
   },
   {
    "id": "Q1770607",
-   "verdict": "worth",
-   "name": "Laforet Harajuku",
-   "local": "ラフォーレ原宿",
-   "cat": "architecture",
-   "why": "A trend-setting seven-floor fashion complex in Harajuku aimed mainly at young women, with events and exhibitions on the top floor.",
-   "do": [
-    "Browse seven floors of fashion boutiques",
-    "Catch an event on the top floor"
-   ],
-   "hours": "11:00–20:00",
-   "sources": [
-    "https://www.japan-guide.com/e/e3006.html",
-    "https://www.gotokyo.org/en/spot/35/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Fashion mall on Omotesando; fine to browse if in Harajuku, not worth a trip."
   },
   {
    "id": "Q8011176",
@@ -360,21 +316,8 @@
   },
   {
    "id": "Q6128676",
-   "verdict": "worth",
-   "name": "Tokyo Anime Center",
-   "local": "東京アニメセンター",
-   "cat": "museum",
-   "why": "Rotating exhibitions on anime, manga and games, with pop-up shops and character goods, on the second floor of Shibuya MODI.",
-   "do": [
-    "See the current anime or game exhibition",
-    "Browse pop-up shops and character goods"
-   ],
-   "hours": "11:00–19:00, varies by exhibition",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shibuya",
-    "https://tokyoanimecenter.jp/en/about/shibuya"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small rotating anime exhibition and pop-up shop in Shibuya MODI worth 20 minutes for fans, not a destination for others."
   },
   {
    "id": "Q5364749",
@@ -383,41 +326,13 @@
   },
   {
    "id": "Q1710283",
-   "verdict": "worth",
-   "name": "Tokyo Mosque",
-   "local": "東京ジャーミイ",
-   "cat": "religious",
-   "why": "An Ottoman-style mosque and Turkish culture centre in Ōyama-chō, with a prayer hall, café and bookstore.",
-   "do": [
-    "Join the free weekend guided tour",
-    "Drink coffee at the culture centre café"
-   ],
-   "best": "Weekends for the guided tour",
-   "visit": "1 hour",
-   "tip": "Free guided tours run Saturday, Sunday and holidays from 14:30.",
-   "sources": [
-    "https://www.tokyocamii.org/",
-    "https://www.gotokyo.org/en/destinations/western-tokyo/yoyogi/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Japan's largest mosque in Ottoman style with a Turkish culture centre in Yoyogi-Uehara, a short visit if nearby rather than a traveller destination."
   },
   {
    "id": "Q685328",
-   "verdict": "worth",
-   "name": "Shibuya 109",
-   "local": "渋谷109",
-   "cat": "architecture",
-   "why": "A trend-setting fashion complex for young women with more than a hundred boutiques on ten floors, long treated as an emblem of Shibuya.",
-   "do": [
-    "Browse the boutiques across ten floors",
-    "Shop for the latest youth fashion"
-   ],
-   "hours": "10:00–21:00, restaurants 11:00–21:00",
-   "sources": [
-    "https://www.japan-guide.com/e/e3007.html",
-    "https://www.gotokyo.org/en/spot/66/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Cylindrical youth-fashion mall in Shibuya worth a browse for shoppers but a generic mall for most travellers"
   },
   {
    "id": "Q11561690",
@@ -473,20 +388,8 @@
   },
   {
    "id": "Q3915469",
-   "verdict": "gem",
-   "name": "Watari Museum of Contemporary Art",
-   "local": "ワタリウム美術館",
-   "cat": "museum",
-   "why": "A Mario Botta building near Gaienmae Station shows international conceptual art from a museum opened in 1990 in Shibuya.",
-   "do": [
-    "See international contemporary exhibitions",
-    "Browse the ground-floor museum shop"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Watari_Museum_of_Contemporary_Art"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small Aoyama contemporary-art museum for conceptual and international shows, of interest mainly to contemporary-art fans passing by."
   },
   {
    "id": "Q116281743",
@@ -563,21 +466,8 @@
   },
   {
    "id": "Q11496415",
-   "verdict": "worth",
-   "name": "Toguri Museum of Art",
-   "local": "戸栗美術館",
-   "cat": "museum",
-   "why": "A Shoto museum of Asian porcelain built around a collection of some 7,000 pieces, mainly Imari and Nabeshima ware.",
-   "do": [
-    "See Imari and Nabeshima porcelain pieces",
-    "Visit one of the themed exhibitions"
-   ],
-   "hours": "10:00–17:00, Fri and Sat to 20:00",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/907/index.html",
-    "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-823"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small Matsutao museum of Oriental ceramics from the Toguri collection, for ceramics fans near Yoyogi Park."
   },
   {
    "id": "Q7813834",
@@ -604,21 +494,8 @@
   },
   {
    "id": "Q11378221",
-   "verdict": "worth",
-   "name": "Yoyogi Hachimangu",
-   "local": "代々木八幡宮",
-   "cat": "religious",
-   "why": "A shrine founded in 1212 in a wooded precinct that also holds the remains of a Jomon-period dwelling.",
-   "do": [
-    "Walk the wooded grounds from the station",
-    "See the reconstructed Jomon dwelling"
-   ],
-   "hours": "9:00–17:00",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/702/index.html",
-    "https://www.yoyogihachimangu.or.jp/grounds.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A peaceful shrine beside Yoyogi Park that makes a pleasant pause if you are already there, with little beyond the look itself."
   },
   {
    "id": "Q17215255",
@@ -627,21 +504,8 @@
   },
   {
    "id": "Q11561694",
-   "verdict": "worth",
-   "name": "Shoto Museum of Art",
-   "local": "渋谷区立松濤美術館",
-   "cat": "museum",
-   "why": "A Seiichi Shirai-designed museum in a quiet residential street, holding five special exhibitions a year around a fountain atrium.",
-   "do": [
-    "See a special exhibition of painting or sculpture",
-    "Look at the Shirai building and fountain atrium"
-   ],
-   "hours": "10:00–18:00, Fri to 20:00",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/610/index.html",
-    "https://shoto-museum.jp/en"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small Shibuya municipal museum whose changing exhibitions are niche, fine if a show appeals and you are nearby."
   },
   {
    "id": "Q85877886",
@@ -670,22 +534,8 @@
   },
   {
    "id": "Q11561683",
-   "verdict": "worth",
-   "name": "Shibuya Kōen-dōri",
-   "local": "渋谷公園通り",
-   "cat": "neighborhood",
-   "img": "Shibuya Koen-dori entrance 2021-09-07 (1).jpg",
-   "why": "A popular shopping street running from Shibuya Station toward Yoyogi Park, named for the park at its end.",
-   "do": [
-    "Walk the street from the station to the park",
-    "Browse shops and cafés along the way"
-   ],
-   "best": "Weekend afternoons",
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://www.japan-guide.com/e/e3007.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The sloping shopping street from Shibuya toward Yoyogi Park is worth walking through when in Shibuya, not visiting for its own sake."
   },
   {
    "id": "Q81916990",
@@ -747,21 +597,8 @@
   },
   {
    "id": "Q127692420",
-   "verdict": "worth",
-   "name": "Meiji Jingu Museum",
-   "local": "明治神宮ミュージアム",
-   "cat": "museum",
-   "why": "A Kengo Kuma-designed museum on the shrine approach displaying personal belongings of Emperor Meiji and Empress Shoken, including their carriage.",
-   "do": [
-    "See the imperial carriage and belongings",
-    "Walk the shrine approach to the museum"
-   ],
-   "hours": "10:00–16:30, entry to 16:00; closed Thu",
-   "fee": "¥1,000",
-   "sources": [
-    "https://www.japan-guide.com/e/e3002.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small Kengo Kuma-designed museum of Meiji imperial treasures inside the shrine grounds, a fine add-on at Meiji Jingu but not a destination."
   },
   {
    "id": "Q133288913",
@@ -775,18 +612,8 @@
   },
   {
    "id": "n13524208445",
-   "verdict": "worth",
-   "name": "Parco Museum Tokyo",
-   "local": "パルコ ミュージアム トーキョー",
-   "cat": "museum",
-   "why": "A fourth-floor gallery in Shibuya Parco running changing pop-culture exhibitions by trendy photographers and designers.",
-   "do": [
-    "See the current pop-culture exhibition"
-   ],
-   "sources": [
-    "https://www.timeout.com/tokyo/museums/parco-museum"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Rotating pop-culture exhibitions in Shibuya Parco that are only worth it if the current show appeals."
   },
   {
    "id": "n13524208446",
@@ -815,19 +642,8 @@
   },
   {
    "id": "n2376715147",
-   "verdict": "worth",
-   "name": "Art Front Gallery",
-   "local": "アート・フロント・ギャラリー",
-   "cat": "museum",
-   "why": "A Daikanyama contemporary gallery in Hillside Terrace, running frequent exhibitions by Japanese and international artists since 1984.",
-   "do": [
-    "See the current exhibition in Hillside Terrace"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-daikanyama"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small commercial contemporary gallery in Daikanyama's Hillside Terrace, worth a look only if a show appeals."
   },
   {
    "id": "n252675438",
@@ -839,18 +655,8 @@
   },
   {
    "id": "n4579436893",
-   "verdict": "worth",
-   "name": "D47 Museum",
-   "cat": "museum",
-   "why": "A Hikarie museum where each exhibition takes a Japanese prefecture, or a theme such as fermentation or packaging, as its subject.",
-   "do": [
-    "See the current prefecture-themed exhibition",
-    "Browse the shop for craft goods"
-   ],
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/88-things-to-do-in-tokyo-2026"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Rotating design and craft exhibitions from Japan prefectures inside Shibuya Hikarie that are worth a pop-in only for the current theme"
   },
   {
    "id": "n5158143489",
@@ -910,32 +716,6 @@
   },
   {
    "id": null,
-   "qid": "Q862884",
-   "verdict": "worth",
-   "name": "Tokyo Photographic Art Museum",
-   "local": "東京都写真美術館",
-   "cat": "museum",
-   "img": "Tokyo Metropolitan Museum of Photography entrance 2011 January.jpg",
-   "lat": 35.6417,
-   "lon": 139.7132,
-   "coords": "https://en.wikipedia.org/wiki/Tokyo_Photographic_Art_Museum",
-   "why": "Tokyo's main photography museum in Yebisu Garden Place, showing rotating exhibitions from a large permanent collection.",
-   "do": [
-    "See a photography exhibition",
-    "Browse the museum shop for art books"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Ebisu",
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html",
-    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-ebisu-restaurants-cafes-bars-and-shops",
-    "https://en.wikipedia.org/wiki/Tokyo_Photographic_Art_Museum"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
    "qid": "Q11259433",
    "verdict": "worth",
    "name": "Yebisu Garden Place",
@@ -957,34 +737,6 @@
     "https://www.japan-guide.com/e/e3028.html",
     "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q16944532",
-   "verdict": "worth",
-   "name": "Former Asakura House",
-   "local": "旧朝倉家住宅",
-   "cat": "historic",
-   "img": "Kyu Asakura House 20241020.jpg",
-   "lat": 35.647489,
-   "lon": 139.700925,
-   "coords": "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%9C%9D%E5%80%89%E5%AE%B6%E4%BD%8F%E5%AE%85",
-   "why": "A 1919 wooden mansion and strolling garden, an Important Cultural Property preserved beside Hillside Terrace in Daikanyama.",
-   "do": [
-    "Tour the Japanese and Western-style rooms",
-    "Walk the garden with seasonal flowers"
-   ],
-   "best": "Spring azaleas or autumn leaves",
-   "visit": "30–45 min",
-   "hours": "10:00–18:00, to 16:30 Nov–Feb; closed Mon",
-   "fee": "¥100",
-   "sources": [
-    "https://www.japan-guide.com/e/e3007_daikanyama.html",
-    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-daikanyama",
-    "https://www.gotokyo.org/en/destinations/western-tokyo/daikanyama/index.html",
-    "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%9C%9D%E5%80%89%E5%AE%B6%E4%BD%8F%E5%AE%85"
    ],
    "level": "some"
   },
