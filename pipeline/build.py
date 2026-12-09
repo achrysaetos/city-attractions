@@ -250,14 +250,15 @@ def attach_food(places, entries, city):
     return out
 
 
-def geocode(address, city):
-    """An address the research gave for a place no open dataset locates, looked up in OSM within the city."""
-    if not address:
-        return None
+def geocode(queries, city):
+    """A place no open dataset locates, looked up in OSM within the city by the names the research gave.
+    OSM in Japan and China knows places by name far better than by street address."""
     s, w, n, e = city["bbox"]
-    hits = fetch_json("https://nominatim.openstreetmap.org/search", {
-        "q": address, "format": "json", "limit": 1, "viewbox": f"{w},{n},{e},{s}", "bounded": 1})
-    return (float(hits[0]["lat"]), float(hits[0]["lon"])) if hits else None
+    for q in filter(None, queries):
+        hits = fetch_json("https://nominatim.openstreetmap.org/search", {
+            "q": q, "format": "json", "limit": 1, "viewbox": f"{w},{n},{e},{s}", "bounded": 1})
+        if hits:
+            return float(hits[0]["lat"]), float(hits[0]["lon"])
 
 
 def attach_research(places, added, city):
@@ -269,7 +270,7 @@ def attach_research(places, added, city):
     pool, out = list(places), []
     for e in added:
         ent = entities.get(e.get("qid"))
-        point = (e["lat"], e["lon"]) if "lat" in e else (ent and ent["coord"]) or geocode(e.get("geocode"), city)
+        point = (e["lat"], e["lon"]) if "lat" in e else (ent and ent["coord"]) or geocode((e.get("geocode"), e.get("local"), e.get("name")), city)
         if not point:
             print(f"  research: no coordinates for {e['name']}", file=sys.stderr)
             continue
