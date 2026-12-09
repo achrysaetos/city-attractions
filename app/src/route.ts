@@ -6,9 +6,19 @@ export type Via = "pin" | "list" | "search" | "url" | "nearby" | "history";
 
 export type Route = { readonly city: CitySlug; readonly placeId: PlaceId | null; readonly via: Via };
 
+/** A malformed escape ("%E0%A4%A") decodes to null rather than throwing: a bad link must not crash boot. */
+const decode = (s: string): string | null => {
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return null;
+  }
+};
+const hashParts = (hash: string): (string | null)[] => hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decode);
+
 /** Accepts "#/tokyo", "#/tokyo/Q183536" and the legacy "#tokyo". Null when no known city is named. */
 export function parseRoute(hash: string, cities: readonly CityEntry[]): Route | null {
-  const parts = hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
+  const parts = hashParts(hash);
   const city = parseCity(parts[0], cities);
   if (!city) return null;
   const id = parts[1];
@@ -20,7 +30,7 @@ const ID = /^[\w-]{1,64}$/;
 
 /** "#/tokyo/list/Q1,Q2" is a list someone shared: the city and its place ids, in order. */
 export function parseSharedList(hash: string, cities: readonly CityEntry[]): { city: CitySlug; ids: PlaceId[] } | null {
-  const parts = hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
+  const parts = hashParts(hash);
   const city = parseCity(parts[0], cities);
   if (!city || parts[1] !== LIST || !parts[2]) return null;
   const ids = [...new Set(parts[2].split(",").filter((x) => ID.test(x)))].slice(0, 100) as PlaceId[];

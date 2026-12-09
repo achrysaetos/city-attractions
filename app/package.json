@@ -6,7 +6,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "check": "node --experimental-strip-types --no-warnings scripts/search-score.mjs && node --experimental-strip-types --no-warnings scripts/consensus-search.mjs && node --experimental-strip-types --no-warnings scripts/check-filters.mjs && node --experimental-strip-types --no-warnings scripts/check-hours.mjs && node --experimental-strip-types --no-warnings scripts/check-plan.mjs && node --experimental-strip-types --no-warnings scripts/check-trip.mjs && node scripts/check-colors.mjs && node scripts/check-budget.mjs",
+    "check": "node --experimental-strip-types --no-warnings scripts/search-score.mjs && node --experimental-strip-types --no-warnings scripts/consensus-search.mjs && node --experimental-strip-types --no-warnings scripts/check-filters.mjs && node --experimental-strip-types --no-warnings scripts/check-parse.mjs && node --experimental-strip-types --no-warnings scripts/check-hours.mjs && node --experimental-strip-types --no-warnings scripts/check-plan.mjs && node --experimental-strip-types --no-warnings scripts/check-trip.mjs && node scripts/check-colors.mjs && node scripts/check-budget.mjs",
     "test:e2e": "npm run build && playwright test"
   },
   "dependencies": {

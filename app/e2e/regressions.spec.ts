@@ -45,6 +45,14 @@ for (const colorScheme of ["light", "dark"] as const) {
   });
 }
 
+test("a malformed hash does not crash boot", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/#/tokyo/%E0%A4%A");
+  await expect(page.getByRole("heading", { name: /places? in view|finding places/i })).toBeVisible({ timeout: 20_000 });
+  expect(errors).toEqual([]);
+});
+
 test.describe("map credits on an iPhone-sized screen in dark mode", () => {
   test.use({ ...iPhone, colorScheme: "dark" });
 
