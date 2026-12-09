@@ -157,7 +157,7 @@ export function formatDistance(m: number): string {
 }
 
 /** "8 min walk" up to an hour, then the distance alone. */
-export function formatTrip(m: number): string {
+export function formatWalk(m: number): string {
   const min = walkMinutes(m);
   return min <= 60 ? `${min} min walk` : formatDistance(m);
 }

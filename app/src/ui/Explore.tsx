@@ -2,7 +2,7 @@ import { useSignalEffect } from "@preact/signals";
 import { useEffect, useRef, useState } from "preact/hooks";
 import { CATEGORIES, TIERS, type Place } from "../domain.ts";
 import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
-import { formatTrip } from "../places.ts";
+import { formatWalk } from "../places.ts";
 import * as S from "../state.ts";
 import { GemMark, Icon, TierMark } from "./icons.tsx";
 import { Thumb } from "./Photo.tsx";
@@ -166,12 +166,12 @@ function noun(f: Filters, n: number): string {
 
 export function PlaceButton({ place, m, via }: { place: Place; m: number | null; via: "list" | "nearby" }) {
   const cat = CATEGORIES[place.cat];
-  const trip = m !== null ? formatTrip(m) : null;
+  const walk = m !== null ? formatWalk(m) : null;
   return (
     <button
       type="button"
       class="place-row"
-      aria-label={`${place.name}, ${cat.label}, ${TIERS[place.tier].label}${trip ? `, ${trip}` : ""}`}
+      aria-label={`${place.name}, ${cat.label}, ${TIERS[place.tier].label}${walk ? `, ${walk}` : ""}`}
       onClick={() => S.openPlace(place.id, via)}
     >
       <Thumb place={place} />
@@ -188,7 +188,7 @@ export function PlaceButton({ place, m, via }: { place: Place; m: number | null;
             {TIERS[place.tier].label}
           </span>
           <span>{cat.label}</span>
-          {trip && <span>{trip}</span>}
+          {walk && <span>{walk}</span>}
         </span>
       </span>
     </button>

@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo, useRef } from "preact/hooks";
 import { CATEGORIES, TIERS, type Place } from "../domain.ts";
-import { formatDistance, formatTrip, distanceM, nearby, walkMinutes } from "../places.ts";
+import { formatDistance, formatWalk, distanceM, nearby, walkMinutes } from "../places.ts";
 import { formatHash } from "../route.ts";
 import * as S from "../state.ts";
 import { recommendedBy } from "../details.ts";
@@ -94,7 +94,7 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
               {TIERS[place.tier].label}
             </span>
             <span>{cat.label}</span>
-            {m !== null && <span class="walk-time">{formatTrip(m)}</span>}
+            {m !== null && <span class="walk-time">{formatWalk(m)}</span>}
           </p>
         </div>
         <button type="button" class="icon-button close" aria-label="Close place" onClick={S.closePlace}>
