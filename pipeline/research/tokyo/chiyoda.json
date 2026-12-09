@@ -583,20 +583,8 @@
   },
   {
    "id": "Q10878907",
-   "verdict": "worth",
-   "name": "Kudan Kaikan",
-   "local": "九段会館",
-   "cat": "architecture",
-   "why": "1934 Imperial Crown-style soldiers' hall partly preserved in a 2022 office rebuilding, with public restaurants inside.",
-   "sources": [
-    "https://visit-chiyoda.tokyo/app/en/spot/detail/844"
-   ],
-   "do": [
-    "View preserved Imperial Crown-style facade",
-    "Eat lunch in preserved hall restaurants"
-   ],
-   "visit": "30 min–1 hour",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: The original hall closed in 2011 after a ceiling collapse and was demolished and replaced, so it is no longer a visitor attraction."
   },
   {
    "id": "Q140447904",
@@ -1421,7 +1409,6 @@
    "name": "Yon",
    "local": "肆",
    "cat": "food",
-   "geocode": "肆 神保町",
    "why": "Four-floor Jimbocho venue combining a curry bar, art gallery and basement listening lab with regular DJ events.",
    "do": [
     "Eat mackerel curry at the first-floor bar",
@@ -1432,7 +1419,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/best-restaurants-cafes-shops-and-things-to-do-in-jimbocho"
    ],
-   "level": "rich"
+   "level": "rich",
+   "geocode": "肆"
   },
   {
    "id": null,

@@ -207,25 +207,8 @@
   },
   {
    "id": "Q1233913",
-   "verdict": "worth",
-   "name": "Tokyo Fuji Art Museum",
-   "local": "東京富士美術館",
-   "cat": "museum",
-   "why": "A large art museum in Hachioji holding some 30,000 works, from five centuries of Western painting to Japanese armour and photography.",
-   "do": [
-    "See Renaissance to contemporary Western paintings",
-    "Browse Japanese painting, sculpture and armour",
-    "Visit the photography collection galleries"
-   ],
-   "visit": "2-3 hours",
-   "tip": "The museum sits by Soka University's main gate, a bus ride from Hachioji Station",
-   "hours": "10:00-17:00, closed Mon",
-   "fee": "1,500 yen, varies by exhibition",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/488/index.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/hachioji/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Large but generic art museum far out in Hachioji; only a specific exhibition would justify the trip for this traveller."
   },
   {
    "id": "Q3363841",
@@ -618,24 +601,8 @@
   },
   {
    "id": "Q11525278",
-   "verdict": "worth",
-   "name": "Tokyo Metropolitan Archaeological Center",
-   "local": "東京都埋蔵文化財センター",
-   "cat": "museum",
-   "why": "A free museum of Jomon finds from the Tama New Town digs, with hands-on tools and reconstructed pit houses with fires lit next door.",
-   "do": [
-    "Handle Jomon tools in the interactive exhibits",
-    "Walk the reconstructed pit-house village",
-    "See excavated pottery and stone tools from Tama"
-   ],
-   "visit": "1-2 hours",
-   "tip": "The Jomon Village is beside the centre, five minutes on foot from Tama Center Station",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/354/index.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Research and storage centre for buried cultural property in Tama with a small exhibit, not a visitor destination."
   },
   {
    "id": "w370708420",
@@ -655,24 +622,8 @@
   },
   {
    "id": "Q11511019",
-   "verdict": "worth",
-   "name": "Former Tama Seiseki Memorial Hall",
-   "local": "旧多摩聖蹟記念館",
-   "cat": "architecture",
-   "why": "A Western-style hall built in 1930 for an imperial visit to Tama, with a bronze equestrian statue of Emperor Meiji and a tea salon.",
-   "do": [
-    "See the equestrian statue of Emperor Meiji",
-    "View calligraphy by Meiji Restoration figures",
-    "Take coffee in the hall's tea salon"
-   ],
-   "best": "Spring cherry or autumn colour in Sakuragaoka Park",
-   "visit": "30-60 min",
-   "fee": "Free",
-   "sources": [
-    "https://www.city.tama.lg.jp/map/bunka/bunka/1004090.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Tiny 1930 memorial and exhibition hall in Sakuragaoka Park in far Tama City, an obscure looking-only stop not worth a traveller detour."
   },
   {
    "id": "Q1528356",
@@ -691,21 +642,8 @@
   },
   {
    "id": "Q115035571",
-   "verdict": "worth",
-   "name": "Shinsengumi Furusato Historical Museum",
-   "local": "日野市立新選組のふるさと歴史館",
-   "cat": "museum",
-   "why": "Hino's city museum on the Shinsengumi tells the story in the town where several founders grew up and trained.",
-   "do": [
-    "See documents and relics of the Shinsengumi founders",
-    "Walk to Hinojuku Honjin in the old post town"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Combine with Hinojuku Honjin and Takahata Fudo for a Shinsengumi day in Hino",
-   "sources": [
-    "https://www.city.hino.lg.jp/5makoto/miru/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: A documents-and-photos museum about the Shinsengumi in far-western Hino will only engage specialist history fans."
   },
   {
    "id": "w225523653",
@@ -840,21 +778,8 @@
   },
   {
    "id": "n9555494767",
-   "verdict": "worth",
-   "name": "Tamashin Museum",
-   "local": "たましん美術館",
-   "cat": "museum",
-   "img": "Tamashin Art Museum Gallery.jpg",
-   "why": "A station-side art museum in Tachikawa showing Tama-region artists alongside modern Japanese painting, sculpture and antique ceramics.",
-   "do": [
-    "See modern Japanese painting and sculpture",
-    "Browse antique ceramics from China and Japan"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: A tiny bank museum in Hachioji with no payoff for a visiting traveller."
   },
   {
    "id": "w132480478",
@@ -1057,7 +982,6 @@
    "name": "Soba Kaiseki Muan",
    "local": "蕎麦懐石 無庵",
    "cat": "food",
-   "geocode": "蕎麦懐石 無庵",
    "why": "Hand-cut soba and a seasonal kaiseki course are served in an old folk house in Tachikawa, with vegetables from the owner's own field and sake at dinner.",
    "do": [
     "Eat hand-cut soba made from house-milled flour",
@@ -1071,7 +995,10 @@
     "https://www.muan-tokyo.com/",
     "https://en.wikivoyage.org/wiki/Tachikawa"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.6995848,
+   "lon": 139.4108109,
+   "coords": "https://www.hotpepper.jp/strJ000158267/"
   },
   {
    "id": null,

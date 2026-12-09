@@ -106,23 +106,8 @@
   },
   {
    "id": "Q6630072",
-   "verdict": "worth",
-   "name": "Zenpukuji Park",
-   "local": "善福寺公園",
-   "cat": "nature",
-   "why": "Two spring-fed ponds with rowboats and pedal boats, a small Benzaiten island, and some of Suginami's best cherry blossoms around the water.",
-   "do": [
-    "Rent a rowboat or pedal boat on Kamino-ike",
-    "Walk both ponds under the cherry trees"
-   ],
-   "best": "Late March to early April for cherry blossoms",
-   "visit": "1-2 hours",
-   "sources": [
-    "https://experience-suginami.tokyo/2016/03/zenpukuji-park/",
-    "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide",
-    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Pleasant local pond park in Suginami suburbia, but with no distinctive sight to justify a traveller's trip."
   },
   {
    "id": "Q11538589",
@@ -343,22 +328,8 @@
   },
   {
    "id": "Q11625489",
-   "verdict": "worth",
-   "name": "Sanshi-no-Mori Park",
-   "local": "蚕糸の森公園",
-   "cat": "nature",
-   "why": "Brick gate and office survive from the government silk research institute that once stood here, around a pond and waterfall.",
-   "do": [
-    "Walk the pond and waterfall",
-    "See the brick gate and old silk institute office"
-   ],
-   "best": "Spring for blossom, autumn for foliage",
-   "visit": "30 min",
-   "tip": "One minute from Higashi-Kōenji Station; 17 minutes from JR Kōenji.",
-   "sources": [
-    "https://experience-suginami.tokyo/2016/06/sanshinomori-park/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: A small Suginami playground park on a former sericulture site offers a traveller nothing beyond a local green space."
   },
   {
    "id": "Q11373756",
@@ -658,7 +629,6 @@
    "name": "Soleil Kissaten",
    "local": "それいゆ",
    "cat": "food",
-   "geocode": "それいゆ",
    "why": "Founded in 1965, this Nishi-Ogikubo kissaten still brews coffee in a roughly 50-year-old siphon apparatus, serving napolitan, morning sets and cakes from founding recipes.",
    "do": [
     "Drink slow water-dripped coffee at the counter",
@@ -672,7 +642,8 @@
    "sources": [
     "https://rurubu.jp/andmore/article/24461",
     "https://www.suginamigaku.org/2025/05/soleil.html"
-   ]
+   ],
+   "geocode": "それいゆ"
   },
   {
    "id": null,

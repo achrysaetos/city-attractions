@@ -413,22 +413,8 @@
   },
   {
    "id": "Q104708389",
-   "verdict": "worth",
-   "name": "Setagaya Local History Museum",
-   "local": "世田谷区立郷土資料館",
-   "cat": "museum",
-   "why": "Tokyo's first public regional museum, opened in 1964, stands in the Daikanyashiki grounds and tells the story of Setagaya since its free-market days.",
-   "do": [
-    "See displays on the history and folk life of Setagaya",
-    "Walk next door to the Daikanyashiki house"
-   ],
-   "visit": "1 hour",
-   "fee": "Free",
-   "sources": [
-    "https://sg50th.tokyo/en/kamimati/",
-    "https://www.city.setagaya.lg.jp/02423/9013.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Small ward history museum of mostly Japanese labels with no standout payoff for a short-trip visitor"
   },
   {
    "id": "n1420786798",
@@ -686,7 +672,6 @@
    "local": "カフェ トロワ シャンブル",
    "cat": "food",
    "level": "some",
-   "geocode": "カフェ トロワ シャンブル",
    "why": "A kissaten opened in 1980, with antique cups on the shelves, counter regulars and corner tables taken by readers.",
    "do": [
     "Drink coffee at the counter",
@@ -698,7 +683,10 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/cafe-trois-chambres",
     "https://www.timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
-   ]
+   ],
+   "lat": 35.6592465,
+   "lon": 139.6673471,
+   "coords": "https://www.timeout.com/tokyo/restaurants/cafe-trois-chambres"
   },
   {
    "id": null,
@@ -747,7 +735,6 @@
    "name": "Ogawa Coffee Laboratory Shimokitazawa",
    "cat": "food",
    "level": "some",
-   "geocode": "Ogawa Coffee Laboratory Shimokitazawa",
    "why": "A coffee bean salon in reload where staff teach brewing with 40 tools and a small roaster lets visitors roast beans in under 20 minutes.",
    "do": [
     "Roast a small batch of beans yourself",
@@ -758,7 +745,10 @@
    "hours": "9:00-20:00 daily",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/ogawa-coffee-laboratory-shimokitazawa"
-   ]
+   ],
+   "lat": 35.6632503,
+   "lon": 139.6697585,
+   "coords": "https://www.openstreetmap.org/node/13455153501"
   },
   {
    "id": null,
@@ -778,28 +768,6 @@
    "sources": [
     "https://www.setagaya-pt.jp/",
     "https://everythingtokyo.jp/setagaya-guide/"
-   ]
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Tokyo Ramen Festa",
-   "local": "東京ラーメンフェスタ",
-   "cat": "food",
-   "level": "rich",
-   "geocode": "駒沢オリンピック公園",
-   "why": "Ramen shops from across Japan serve smaller bowls in Komazawa Olympic Park for five days each autumn, so styles can be compared in one visit.",
-   "do": [
-    "Eat ramen from shops across Japan",
-    "Compare regional bowl styles side by side",
-    "Buy a ticketed bowl for ¥1,100"
-   ],
-   "best": "Late October to early November, for five days",
-   "visit": "1–2 hours",
-   "fee": "¥1,100 per bowl in 2026",
-   "sources": [
-    "https://everythingtokyo.jp/events/tokyo-ramen-festa/",
-    "https://ra-fes.com/"
    ]
   }
  ]

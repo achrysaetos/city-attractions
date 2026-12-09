@@ -2082,7 +2082,11 @@
    "verdict": "gem",
    "name": "Cook in Shanghai",
    "cat": "entertainment",
-   "geocode": "Cook in Shanghai",
+   "gcj": [
+    31.202879,
+    121.46285
+   ],
+   "coords": "https://www.cookinshanghai.com/contact/",
    "why": "Home-style classes start with a wet-market tour to buy ingredients, then cook three dishes and eat them with a gongfu tea ceremony.",
    "do": [
     "Tour a wet market and buy ingredients",
@@ -2169,7 +2173,11 @@
    "verdict": "gem",
    "name": "COA Shanghai",
    "cat": "entertainment",
-   "geocode": "COA",
+   "gcj": [
+    31.214899,
+    121.465034
+   ],
+   "coords": "https://www.smartshanghai.com/venue/32392/coa",
    "why": "Hong Kong bar transplant in a four-storey lane house near Fuxing Park, singled out for mezcal and tequila cocktails with knowledgeable staff.",
    "do": [
     "Taste mezcal and tequila cocktails upstairs",

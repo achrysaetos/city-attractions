@@ -846,7 +846,11 @@
    "name": "Qinhuangdao Road Cruise Terminal",
    "local": "秦皇岛路游船码头",
    "cat": "entertainment",
-   "geocode": "秦皇岛路游船码头",
+   "gcj": [
+    31.249819,
+    121.518451
+   ],
+   "coords": "https://www.amap.com/place/B00156O685",
    "why": "River sightseeing boats and themed tours leave this Yangpu-side terminal, whose building also houses waterfront heritage exhibits.",
    "do": [
     "Take a river sightseeing boat from the terminal",

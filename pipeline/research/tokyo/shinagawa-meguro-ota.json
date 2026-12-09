@@ -1135,7 +1135,6 @@
    "name": "Tonki",
    "local": "とんかつ とんき 目黒本店",
    "cat": "food",
-   "geocode": "とんかつとんき",
    "why": "A tonkatsu counter opened in 1939 still fries loin and fillet cutlets in view of diners around the central kitchen.",
    "do": [
     "Choose loin or fillet tonkatsu set",
@@ -1147,7 +1146,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/tonki"
    ],
-   "level": "rich"
+   "level": "rich",
+   "geocode": "とんかつ とんき 目黒本店"
   },
   {
    "id": null,
@@ -1286,7 +1286,6 @@
    "name": "Edo Koji",
    "local": "江戸小路",
    "cat": "food",
-   "geocode": "江戸小路",
    "why": "A replica Edo-period street inside Haneda Airport Terminal 3 lines up souvenir shops and restaurants beyond the Haneda Nihonbashi Bridge.",
    "do": [
     "Browse souvenir shops on the Edo-period street",
@@ -1298,7 +1297,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html"
    ],
-   "level": "rich"
+   "level": "rich",
+   "geocode": "江戸小路"
   }
  ]
 }

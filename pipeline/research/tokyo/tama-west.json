@@ -243,23 +243,8 @@
   },
   {
    "id": "Q11504652",
-   "verdict": "worth",
-   "name": "Hinode Sanso US-Japan Summit Memorial Hall",
-   "local": "日の出山荘",
-   "cat": "historic",
-   "why": "Former summer villa where Nakasone hosted Reagan for the 1983 US-Japan summit, with rooms and summit gifts on display.",
-   "do": [
-    "Wander the rooms of the two-storey villa",
-    "See artifacts from the Reagan summit",
-    "Walk the villa garden"
-   ],
-   "visit": "1 hour",
-   "tip": "Taxis take 15 minutes from Musashi-Itsukaichi Station.",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/345/index.html",
-    "https://www.town.hinode.tokyo.jp/0000000582.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: A remote former prime minister's villa reached by taxi up a mountain road, where the visit is looking at summit photos in limited hours."
   },
   {
    "id": "Q11371508",
@@ -455,25 +440,8 @@
   },
   {
    "id": "Q107355987",
-   "verdict": "worth",
-   "name": "Yoshikawa Eiji Memorial Museum",
-   "local": "吉川英治記念館",
-   "cat": "museum",
-   "why": "Writer Yoshikawa Eiji's former home, with his study buildings, garden walk and manuscript exhibits.",
-   "do": [
-    "Tour the main house and western-style building",
-    "Walk the garden path",
-    "See handwritten manuscripts and calligraphy"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1 hour",
-   "tip": "Admission ends at 16:30.",
-   "hours": "10:00–17:00; closed Mon",
-   "sources": [
-    "https://ome-yoshikawaeiji.net/",
-    "https://ja.wikipedia.org/wiki/青梅市"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: A Japanese-language writer's house museum in Ome, remote and manuscript-heavy, not worth a general traveller's time."
   },
   {
    "id": "Q10871727",
@@ -611,24 +579,8 @@
   },
   {
    "id": "n2530497164",
-   "verdict": "worth",
-   "name": "Kanoto-iwa",
-   "local": "神戸岩",
-   "cat": "nature",
-   "img": "Kanotoiwa landscape.jpg",
-   "why": "A 100-metre-high rock gorge in Hinohara where a trail with ladders and chains runs between the cliffs.",
-   "do": [
-    "Walk the gorge trail between the cliffs",
-    "Climb the ladders and chains section"
-   ],
-   "best": "Spring to autumn, in dry weather",
-   "visit": "1–2 hours",
-   "tip": "Bus riders walk about 40 minutes from the stop; drivers can park near the gorge.",
-   "sources": [
-    "https://ja.wikipedia.org/wiki/神戸岩",
-    "https://ja.wikipedia.org/wiki/檜原村"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: A huge rock wall in a remote Hinohara gorge that you can only look at from the roadside, with no facilities or activity."
   },
   {
    "id": "n3089420993",
@@ -1053,9 +1005,6 @@
    "name": "Tamagawaya",
    "local": "玉川屋",
    "cat": "food",
-   "lat": 35.806654,
-   "lon": 139.177314,
-   "coords": "https://www.openstreetmap.org/node/1656057722",
    "why": "A soba restaurant founded in 1914 in a thatched-roof house near Mitake Station, serving handmade noodles in river-water broth.",
    "do": [
     "Eat handmade soba in tatami rooms",
@@ -1067,7 +1016,8 @@
    "sources": [
     "https://metropolisjapan.com/adventures-in-okutama-town/"
    ],
-   "level": "some"
+   "level": "some",
+   "geocode": "玉川屋"
   },
   {
    "id": null,
@@ -1076,9 +1026,6 @@
    "local": "つるつる温泉",
    "cat": "entertainment",
    "img": "生涯青春の湯つるつる温泉.jpg",
-   "lat": 35.74436,
-   "lon": 139.232871,
-   "coords": "https://www.openstreetmap.org/node/1794539050",
    "why": "A smooth, alkaline hot spring at the foot of Mt Hinode, used by hikers after the Mitake-to-Hinode traverse.",
    "do": [
     "Soak after a Mt Hinode hike",
@@ -1092,7 +1039,8 @@
     "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/mitake/tourism.html",
     "https://global.tama.metro.tokyo.lg.jp/itineraries/tokyo-mountains-mt-mitake-mt-takao/"
    ],
-   "level": "rich"
+   "level": "rich",
+   "geocode": "つるつる温泉"
   },
   {
    "id": null,
@@ -1121,7 +1069,6 @@
    "name": "Big Smile Rafting Okutama",
    "local": "ビックスマイル東京奥多摩",
    "cat": "entertainment",
-   "geocode": "ビックスマイル東京奥多摩",
    "why": "Guided rafting down 4.5 kilometres of Tama River rapids, with a meeting point six minutes on foot from Mitake Station.",
    "do": [
     "Paddle Tama River rapids as a team",
@@ -1136,7 +1083,10 @@
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama",
     "https://www.omekanko.gr.jp/spot/25701/"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.799186,
+   "lon": 139.1787588,
+   "coords": "https://www.gekiryu.com/okutama/"
   },
   {
    "id": null,
@@ -1186,7 +1136,6 @@
    "name": "Kanoto International Trout Fishing Ground",
    "local": "檜原村神戸国際マス釣場",
    "cat": "entertainment",
-   "geocode": "檜原村神戸国際マス釣場",
    "why": "Hand-catching and rod fishing for trout in a forested Hinohara stream, with fish grilled on site after the catch.",
    "do": [
     "Catch trout by hand in the clear stream",
@@ -1198,7 +1147,10 @@
     "https://kanototuriba.com/",
     "https://global.tama.metro.tokyo.lg.jp/articles/family-adventures-in-hinohara/"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.7458317,
+   "lon": 139.1228813,
+   "coords": "https://tabelog.com/en/tokyo/A1330/A133001/13124520/"
   },
   {
    "id": null,
@@ -1231,7 +1183,6 @@
    "name": "Shizenjin Mura",
    "local": "自然人村",
    "cat": "entertainment",
-   "geocode": "自然人村",
    "why": "Riverside camp village in the Akigawa Valley with a private barrel sauna cooled in the stream, barbecue sites and a festival stage.",
    "do": [
     "Warm up in the barrel sauna, then plunge into the stream",
@@ -1245,7 +1196,10 @@
     "https://shizenjin-mura.com/",
     "https://global.tama.metro.tokyo.lg.jp/articles/hidden-power-spots-akiruno-hinode/"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.740638,
+   "lon": 139.2186902,
+   "coords": "https://shizenjin-mura.com/"
   },
   {
    "id": null,
@@ -1277,7 +1231,6 @@
    "name": "VERTERE Okutama Taproom",
    "local": "ビアカフェバーテレ",
    "cat": "food",
-   "geocode": "ビアカフェバーテレ",
    "why": "Weekend craft beer taproom in an old house by the Tama River near Okutama Station, pouring beers brewed in Okutama.",
    "do": [
     "Drink house-brewed craft beer by the river",
@@ -1291,7 +1244,10 @@
     "http://verterebrew.com/",
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama"
    ],
-   "level": "some"
+   "level": "some",
+   "lat": 35.8087926,
+   "lon": 139.0963217,
+   "coords": "https://www.timeout.com/tokyo/bars-and-pubs/beer-cafe-vertere"
   },
   {
    "id": null,
@@ -1299,7 +1255,6 @@
    "name": "Osteria Alberi",
    "local": "オステリア アルベリ",
    "cat": "food",
-   "geocode": "オステリア アルベリ あきる野",
    "why": "Small Italian restaurant near Musashi-Itsukaichi Station cooking handmade pasta and Akigawa beef with ingredients from the valley.",
    "do": [
     "Eat handmade pasta made with valley ingredients",
@@ -1311,7 +1266,10 @@
     "https://global.tama.metro.tokyo.lg.jp/articles/hidden-power-spots-akiruno-hinode/",
     "https://www.hotpepper.jp/strJ003559069/"
    ],
-   "level": "some"
+   "level": "some",
+   "lat": 35.7266374,
+   "lon": 139.2119255,
+   "coords": "https://www.hotpepper.jp/strJ003559069/"
   },
   {
    "id": null,
@@ -1319,7 +1277,6 @@
    "name": "Cafe Seseragi",
    "local": "カフェせせらぎ",
    "cat": "food",
-   "geocode": "カフェせせらぎ 檜原村",
    "why": "Riverside cafe inside Hinohara Village Hall, pouring hand-dripped coffee by a master who ran Ginza cafes for 35 years.",
    "do": [
     "Drink hand-dripped coffee by the stream window",
@@ -1331,7 +1288,10 @@
     "https://hinohara-kankou.jp/spot/cafeseseragi/",
     "https://global.tama.metro.tokyo.lg.jp/articles/family-adventures-in-hinohara/"
    ],
-   "level": "some"
+   "level": "some",
+   "lat": 35.726773,
+   "lon": 139.149147,
+   "coords": "https://hinohara-kankou.jp/spot/cafeseseragi/"
   }
  ]
 }

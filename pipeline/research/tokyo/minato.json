@@ -273,24 +273,8 @@
   },
   {
    "id": "Q1036028",
-   "verdict": "worth",
-   "name": "Aoyama Cemetery",
-   "local": "青山霊園",
-   "cat": "historic",
-   "why": "An 1874 cemetery whose north-south road is lined with cherry trees, with many notable graves.",
-   "do": [
-    "Walk the cherry-tree road",
-    "Look for graves of notable figures",
-    "Stroll the paths in blossom season"
-   ],
-   "best": "Cherry blossom season",
-   "visit": "45-60 min",
-   "tip": "Keep voices low; the burial ground is still in use.",
-   "sources": [
-    "https://www.tokyo-park.or.jp/reien/park/index072.html",
-    "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Large metropolitan cemetery in Aoyama noted for cherry blossom, but not a visitor attraction worth a traveller's time."
   },
   {
    "id": "Q1185910",
@@ -1679,7 +1663,6 @@
    "name": "Daigo",
    "local": "精進料理醍醐",
    "cat": "food",
-   "geocode": "精進料理醍醐",
    "why": "A shōjin ryōri restaurant founded in 1950, serving seasonal vegetarian kaiseki in a sukiya-style building with garden rooms.",
    "do": [
     "Eat a seasonal shōjin kaiseki course",
@@ -1690,7 +1673,8 @@
     "https://www.atago-daigo.jp/",
     "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
    ],
-   "level": "rich"
+   "level": "rich",
+   "geocode": "精進料理醍醐"
   },
   {
    "id": null,

@@ -575,21 +575,8 @@
   },
   {
    "id": "Q11499743",
-   "verdict": "worth",
-   "name": "Bunkyo Museum",
-   "local": "文京ふるさと歴史館",
-   "cat": "museum",
-   "why": "Exhibits from prehistoric artifacts to postwar gadgets trace the history of Bunkyo ward in one small museum.",
-   "do": [
-    "See artifacts from prehistoric to postwar Bunkyo"
-   ],
-   "visit": "45 min",
-   "tip": "Closed for restoration from late Dec 2026 to Mar 1, 2027, so check before going.",
-   "hours": "10:00–17:00; closed Mon and 4th Tuesday",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/872/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Small ward history museum in Bunkyo with local exhibits mainly for residents, not worth a traveller's time."
   },
   {
    "id": "Q84836242",

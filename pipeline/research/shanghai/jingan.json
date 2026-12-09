@@ -781,7 +781,11 @@
    "verdict": "worth",
    "name": "Wan Ling Tea House",
    "cat": "food",
-   "geocode": "Wan Ling Tea House",
+   "gcj": [
+    31.220409,
+    121.452827
+   ],
+   "coords": "https://www.smartshanghai.com/venue/14981/wan_ling_tea_house_yuqing_lu",
    "why": "Family-run tea house near Jing'an Temple running hands-on Chinese tea ceremony workshops and tastings in English and Chinese.",
    "do": [
     "Join a hands-on tea ceremony workshop",
@@ -802,7 +806,11 @@
    "verdict": "gem",
    "name": "J. Boroski",
    "cat": "entertainment",
-   "geocode": "J. Boroski",
+   "gcj": [
+    31.21884,
+    121.451462
+   ],
+   "coords": "https://www.smartshanghai.com/venue/19853/j.boroski_fumin_lu",
    "why": "Candle-lit, invitation-only cocktail bar behind a plain metal door on Fumin Road, where bartenders design drinks from a base-spirits list.",
    "do": [
     "Call or email ahead to reserve a seat",

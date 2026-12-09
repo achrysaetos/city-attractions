@@ -1209,7 +1209,6 @@
    "name": "Umezono",
    "local": "甘味処梅園",
    "cat": "food",
-   "geocode": "甘味処梅園",
    "why": "A traditional sweets shop founded in 1854 serving anmitsu, oshiruko and kakigōri, with a window store for yokan and dorayaki.",
    "do": [
     "Eat anmitsu or oshiruko in the shop",
@@ -1221,7 +1220,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3004.html"
    ],
-   "level": "some"
+   "level": "some",
+   "geocode": "甘味処梅園"
   },
   {
    "id": null,

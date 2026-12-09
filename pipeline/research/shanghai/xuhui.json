@@ -966,7 +966,11 @@
    "best": "Evenings, when the house band plays late sets",
    "visit": "2 hours",
    "tip": "Check the lineup before going; sets run past midnight on Friday and Saturday.",
-   "geocode": "爵士上海俱乐部",
+   "gcj": [
+    31.20682,
+    121.447655
+   ],
+   "coords": "https://www.smartshanghai.com/venue/31267/jz_club",
    "sources": [
     "https://www.smartshanghai.com/venue/31267/jz_club"
    ]
@@ -1053,7 +1057,11 @@
    "visit": "30 min",
    "tip": "A full breakfast costs around ¥20, so order several small items.",
    "hours": "Daily 05:00-02:00",
-   "geocode": "小桃园豆浆油条",
+   "gcj": [
+    31.212542,
+    121.457413
+   ],
+   "coords": "https://www.smartshanghai.com/venue/34703/xiao_taoyuan_fuxing_lu",
    "sources": [
     "https://www.smartshanghai.com/venue/34703/xiao_taoyuan_fuxing_lu"
    ]
@@ -1095,7 +1103,11 @@
    "best": "Weekends, when outdoor stalls line the lane",
    "visit": "1–2 hours",
    "tip": "Start outdoors on the lane, then work through the indoor floors.",
-   "geocode": "云洲古玩城",
+   "gcj": [
+    31.201046,
+    121.460991
+   ],
+   "coords": "https://www.smartshanghai.com/venue/4880/Yunzhou_Curio_Town",
    "sources": [
     "https://www.smartshanghai.com/venue/4880/Yunzhou_Curio_Town"
    ]

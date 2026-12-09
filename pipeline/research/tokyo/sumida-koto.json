@@ -338,24 +338,8 @@
   },
   {
    "id": "Q5363436",
-   "verdict": "worth",
-   "name": "KidZania Tokyo",
-   "local": "キッザニア東京",
-   "cat": "entertainment",
-   "why": "Children play-act about a hundred jobs, from pilot to fashion model, in a city built to child scale in Toyosu.",
-   "do": [
-    "Let children try real job roles around the city",
-    "Enter through the airport-style boarding gate"
-   ],
-   "tip": "Adults may enter only when accompanying a child.",
-   "hours": "9:00–15:00 and 16:00–21:00 shifts",
-   "fee": "About ¥3,000–7,000 by age and date",
-   "sources": [
-    "https://www.japan-guide.com/e/e3013.html",
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/toyosu/index.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth it: Children-only role-play park for ages roughly 3 to 15 where adults cannot enter alone, so not for this traveller."
   },
   {
    "id": "Q11511031",
@@ -961,48 +945,6 @@
   },
   {
    "id": null,
-   "verdict": "worth",
-   "name": "Chanko Tomoegata",
-   "local": "巴潟",
-   "cat": "food",
-   "lat": 35.69478,
-   "lon": 139.79227,
-   "coords": "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-   "why": "One of Tokyo's oldest chanko restaurants, serving wrestler hotpot on the premises of a sumo stable in Ryōgoku.",
-   "do": [
-    "Order chanko-nabe in miso or dashi broth",
-    "Try a weekday lunch set"
-   ],
-   "tip": "Book well in advance during tournament weeks in Ryōgoku.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-    "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q1359125",
-   "verdict": "worth",
-   "name": "Tokyo Big Sight",
-   "local": "東京国際展示場",
-   "cat": "architecture",
-   "lat": 35.630158,
-   "lon": 139.793742,
-   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q1359125.json",
-   "img": "20030727 27 July 2003 Tokyo International Exhibition Center Big Sight Odaiba Tokyo Japan.jpg",
-   "why": "Four inverted-pyramid towers that make Japan's largest exhibition centre read as a piece of bayfront sculpture in Ariake.",
-   "do": [
-    "Photograph the four inverted pyramid towers"
-   ],
-   "tip": "Most visits are exterior views; interiors open only for events.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
    "verdict": "gem",
    "name": "Hosokawa",
    "local": "江戸蕎麦ほそ川",
@@ -1089,7 +1031,6 @@
    "local": "下町人情きらきら橘商店街",
    "cat": "neighborhood",
    "level": "some",
-   "geocode": "下町人情きらきら橘商店街",
    "why": "Retro shopping street east of Tokyo Skytree with about 90 mostly food shops, busiest on the fourth Sunday for its morning market.",
    "do": [
     "Browse about 90 local food shops",
@@ -1100,7 +1041,10 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/915/index.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
-   ]
+   ],
+   "lat": 35.7143072,
+   "lon": 139.8237033,
+   "coords": "https://www.gotokyo.org/en/spot/915/index.html"
   },
   {
    "id": null,
@@ -1109,7 +1053,6 @@
    "local": "両国 江戸NOREN",
    "cat": "food",
    "level": "rich",
-   "geocode": "両国 江戸NOREN",
    "why": "Restaurant complex in the old Ryogoku Station building serving sushi, chanko-nabe, soba and monjayaki around a full-size sumo ring.",
    "do": [
     "Eat Edo-style sushi, soba or chanko-nabe",
@@ -1122,7 +1065,10 @@
    "sources": [
     "https://www.japan-guide.com/e/e3022.html",
     "https://www.jrtk.jp/edonoren/"
-   ]
+   ],
+   "lat": 35.6961854,
+   "lon": 139.7924286,
+   "coords": "https://www.openstreetmap.org/node/4879948321"
   },
   {
    "id": null,
@@ -1217,7 +1163,6 @@
    "local": "両国門天ホール",
    "cat": "entertainment",
    "level": "some",
-   "geocode": "両国門天ホール",
    "why": "50-seat community hall in Ryogoku hosting concerts, storytelling, goze song and theatre in a flexible small room.",
    "do": [
     "Watch a concert in the 50-seat hall",
@@ -1229,7 +1174,10 @@
     "http://www.monten.jp/index.html",
     "http://www.monten.jp/schedule/",
     "https://www.timeout.com/tokyo/art/ryogoku-monten-hall"
-   ]
+   ],
+   "lat": 35.6931336,
+   "lon": 139.7902256,
+   "coords": "https://www.timeout.com/tokyo/art/ryogoku-monten-hall"
   },
   {
    "id": null,

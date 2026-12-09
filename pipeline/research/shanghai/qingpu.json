@@ -571,7 +571,11 @@
    "name": "Shanghai Meifan Yacht Club",
    "local": "上海美帆游艇俱乐部",
    "cat": "entertainment",
-   "geocode": "上海美帆游艇俱乐部",
+   "gcj": [
+    31.068365,
+    120.913794
+   ],
+   "coords": "https://www.trip.com/travel-guide/attraction/shanghai/shanghai-meifan-yacht-club-112366264",
    "why": "A sailing club on the shore of Dianshan Lake that rents sailboats and kayaks to visitors and runs training courses and sailing events.",
    "do": [
     "Sail a boat on Dianshan Lake from the club dock",

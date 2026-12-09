@@ -694,7 +694,11 @@
    "name": "Shanghai Wood Culture Museum",
    "local": "上海木文化博物馆",
    "cat": "museum",
-   "geocode": "上海市宝山区沪太路2751号",
+   "gcj": [
+    31.309967,
+    121.412218
+   ],
+   "coords": "https://www.trip.com/travel-guide/attraction/shanghai/shanghai-wood-culture-museum-13806250",
    "why": "Home to a carved Dream of the Red Chamber furniture set with 16,000 relief figures and 2,000 scenes.",
    "do": [
     "See the Guinness-record carved furniture set",
@@ -766,7 +770,11 @@
    "name": "Lu Yanshao Art Museum",
    "local": "陆俨少艺术院",
    "cat": "museum",
-   "geocode": "上海市嘉定区东大街358号",
+   "gcj": [
+    31.385815,
+    121.253349
+   ],
+   "coords": "https://www.google.com/maps/place?q=place_id:ChIJ86g1XdBBsjURIVv5DI23Ti8",
    "why": "A garden-style museum beside Qiuxia Garden holding Lu Yanshao paintings, his restored studio and a 47-metre stele corridor.",
    "do": [
     "See Lu Yanshao landscape paintings",
@@ -788,7 +796,11 @@
    "name": "Han Tianheng Art Museum",
    "local": "韩天衡美术馆",
    "cat": "museum",
-   "geocode": "上海市嘉定区博乐路70号",
+   "gcj": [
+    31.379697,
+    121.256418
+   ],
+   "coords": "https://www.google.com/maps/place?q=place_id:ChIJ28Vx59tBsjURuk1g6j0T-zM",
    "img": "韩天衡美术馆.jpg",
    "why": "A black-and-white gallery holding 1,136 artworks donated by seal carver Han Tianheng in Jiading old town.",
    "do": [
@@ -809,7 +821,11 @@
    "name": "Shanghai Ceramic Science and Art Museum",
    "local": "上海陶瓷科技艺术馆",
    "cat": "museum",
-   "geocode": "上海陶瓷科技艺术馆",
+   "gcj": [
+    31.341126,
+    121.484341
+   ],
+   "coords": "https://www.trip.com/travel-guide/attraction/shanghai/shanghai-ceramic-sandt-art-museum-10520020",
    "why": "Shanghai's first museum combining ceramic art display, ceramic science and hands-on making, with chances to throw a cup on a wheel or paint a piece.",
    "do": [
     "Throw a cup on a pottery wheel and paint it",
@@ -833,7 +849,11 @@
    "name": "Malu Grape Theme Park",
    "local": "马陆葡萄主题公园",
    "cat": "entertainment",
-   "geocode": "马陆葡萄主题公园",
+   "gcj": [
+    31.381193,
+    121.315498
+   ],
+   "coords": "https://www.smartshanghai.com/venue/12377/malu_grape_themepark",
    "why": "The core vineyards behind the Malu grape name, with picking gardens, more than a hundred grape varieties and a science hall in Jiading's grape town.",
    "do": [
     "Pick ripe grapes yourself in the picking garden",
@@ -854,7 +874,11 @@
    "name": "Nanxiang Xiaolongbao Experience Center",
    "local": "南翔小笼馒头文化体验馆",
    "cat": "food",
-   "geocode": "南翔小笼馒头文化体验馆",
+   "gcj": [
+    31.291221,
+    121.309866
+   ],
+   "coords": "https://www.google.com/maps/place?q=place_id:ChIJBbeMx_hosjURG2Hcl_15l-s",
    "why": "A workshop in the xiaolongbao birthplace town where artisans teach visitors to knead dough, roll wrappers and pleat the signature eighteen folds.",
    "do": [
     "Knead dough and roll wrappers with artisan guidance",
@@ -914,7 +938,11 @@
    "name": "Gao Laozhuang Green Legend",
    "local": "高老庄·绿色传奇",
    "cat": "food",
-   "geocode": "上海市宝山区菊联路118号",
+   "gcj": [
+    31.348788,
+    121.366295
+   ],
+   "coords": "https://maps.apple.com/place?place-id=H2710I3F9268268CE28",
    "why": "Home kitchen of the master behind Baoshan braised huifish, cooked by his two-sears-three-braises method until the fish belly thickens the sauce itself.",
    "do": [
     "Eat signature braised huifish, seared twice then braised",

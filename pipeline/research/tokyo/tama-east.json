@@ -284,20 +284,8 @@
   },
   {
    "id": "Q11405470",
-   "verdict": "worth",
-   "name": "Senkawa Aqueduct",
-   "local": "千川上水",
-   "cat": "historic",
-   "why": "Opened in 1696 to divert Tamagawa Aqueduct water toward Edo palaces and temples, the channel had its flow restored in an open Musashino section in 1989.",
-   "do": [
-    "Walk beside the open aqueduct channel"
-   ],
-   "visit": "30 min–1 hour",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Senkawa_Aqueduct",
-    "https://musashino-kanko.com/pdf/areamap_musashisakai_en.pdf"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Historic canal now running quietly through residential west Tokyo, with no clear visitor payoff for a traveller."
   },
   {
    "id": "Q10860225",
@@ -1051,7 +1039,6 @@
    "name": "Kitaro Chaya",
    "local": "鬼太郎茶屋",
    "cat": "museum",
-   "geocode": "鬼太郎茶屋",
    "why": "A GeGeGe no Kitarō goods shop and cafe with a yokai gallery moved in 2024 from the Jindai-ji gate to Tenjin-dōri in Chōfu.",
    "do": [
     "Browse GeGeGe no Kitarō goods",
@@ -1063,7 +1050,8 @@
    "sources": [
     "https://ja.wikipedia.org/wiki/%E8%AA%BF%E5%B8%83%E5%B8%82"
    ],
-   "level": "some"
+   "level": "some",
+   "geocode": "鬼太郎茶屋"
   },
   {
    "id": null,
@@ -1094,7 +1082,6 @@
    "name": "Hiro Workshop",
    "local": "ヒロ ワークショップ",
    "cat": "entertainment",
-   "geocode": "ヒロワークショップ",
    "why": "A small Kichijōji workshop giving classes in small leather goods and brass or silver jewellery, with the owner helping visitors make a piece from scratch.",
    "do": [
     "Make a small leather good in a class",
@@ -1107,7 +1094,10 @@
     "https://www.timeout.com/tokyo/things-to-do/hiro-workshop",
     "https://www.timeout.com/tokyo/things-to-do/one-day-in-kichijoji"
    ],
-   "level": "some"
+   "level": "some",
+   "lat": 35.7044245,
+   "lon": 139.5757868,
+   "coords": "https://www.timeout.com/tokyo/things-to-do/hiro-workshop"
   },
   {
    "id": null,
@@ -1139,7 +1129,6 @@
    "name": "Ishii",
    "local": "もつやき処い志井本店",
    "cat": "food",
-   "geocode": "もつやき処い志井本店",
    "why": "A pork-skewer izakaya three minutes from Chōfu Station on Tenjin-dōri, grilling offal cuts at a 26-seat counter and serving pork stew.",
    "do": [
     "Eat grilled pork skewers at the counter",
@@ -1152,7 +1141,8 @@
     "https://shops.alwayssaisei.co.jp/detail/1490001/",
     "https://en.wikivoyage.org/wiki/Chofu"
    ],
-   "level": "some"
+   "level": "some",
+   "geocode": "もつやき処い志井本店"
   }
  ]
 }

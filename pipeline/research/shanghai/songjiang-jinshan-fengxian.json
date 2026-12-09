@@ -918,7 +918,11 @@
    "verdict": "worth",
    "name": "Sugar Blue Music Club",
    "cat": "entertainment",
-   "geocode": "Sugar Blue Music Club",
+   "gcj": [
+    31.092007,
+    121.34864
+   ],
+   "coords": "https://www.smartshanghai.com/venue/26203/sugar_blue_music_club",
    "why": "Blues live house in Xinqiao, Songjiang, co-founded by harmonica player Sugar Blue, with indie bands playing daily in a wood-panelled room.",
    "do": [
     "Hear daily blues sets by indie bands",

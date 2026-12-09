@@ -220,25 +220,8 @@
   },
   {
    "id": "Q20043132",
-   "verdict": "worth",
-   "name": "Ichinoe Nanushi Yashiki",
-   "local": "一之江名主屋敷",
-   "cat": "historic",
-   "why": "The moated, thatched house of a village head family that developed Ichinoe, kept with its woods, garden and storehouse as it stood in the Edo period.",
-   "do": [
-    "Walk through the thatched main house",
-    "Tour the moat, garden and storehouse",
-    "Ask the caretaker about the house"
-   ],
-   "visit": "30–60 min",
-   "tip": "Admission is ¥100 and the house closes on Mondays.",
-   "hours": "10:00–16:00, closed Mon",
-   "fee": "¥100",
-   "sources": [
-    "https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/nanushi-yashiki/info.html",
-    "https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/nanushi-yashiki/visit.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Preserved 1774 farmhouse in residential Edogawa that is look-only and too obscure to use traveller time on"
   },
   {
    "id": "Q49509425",
@@ -412,24 +395,8 @@
   },
   {
    "id": "Q11636941",
-   "verdict": "worth",
-   "name": "Adachi Park of Living Things",
-   "local": "足立区生物園",
-   "cat": "entertainment",
-   "why": "A part-park, part-petting-zoo with a butterfly greenhouse, guinea pig petting area and a large tank of tropical fish, begun as a firefly-raising facility.",
-   "do": [
-    "Walk the butterfly greenhouse",
-    "Pet guinea pigs in the petting area",
-    "See fireflies at the early-summer festival"
-   ],
-   "visit": "1–2 hours",
-   "hours": "9:30–17:00 (16:30 in some seasons), closed Mon",
-   "fee": "¥300",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/380/index.html",
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/kita-senju/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Small zoo and aquarium in Motofuchie Park in far-off Adachi, a local facility with nothing special for a Tokyo visitor."
   },
   {
    "id": "Q11486501",
@@ -483,21 +450,8 @@
   },
   {
    "id": "Q97206336",
-   "verdict": "worth",
-   "name": "Nanzōin Temple",
-   "local": "南蔵院",
-   "cat": "religious",
-   "why": "A temple known for its Shibare Jizō, where visitors tie a rope to pray for a wish and return to untie it when the wish comes true.",
-   "do": [
-    "Tie a rope at the Shibare Jizō",
-    "Untie your rope when a wish comes true",
-    "Walk the quiet temple grounds"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://ja.wikipedia.org/wiki/南蔵院_(葛飾区東水元)"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Ordinary neighbourhood temple in Higashi-Mizumoto with no exhibition or visitor draw for a traveller"
   },
   {
    "id": "Q11621071",
@@ -627,26 +581,8 @@
   },
   {
    "id": "w236559642",
-   "verdict": "worth",
-   "name": "Former Mikawashima Sewage Pumping Station",
-   "local": "旧三河島汚水処分場喞筒場施設",
-   "cat": "architecture",
-   "img": "Kyu Mikawajima Osui Shobunjo Pump-jo Shisetsu.jpg",
-   "why": "Japan's first modern sewage pumping station, a red-brick 1922 plant whose grit chambers, vaulted sewer channels and pump hall survive as a national Important Cultural Property.",
-   "do": [
-    "Tour the red-brick pump hall",
-    "Descend into the vaulted sewer channels",
-    "See the grit chambers and screens"
-   ],
-   "visit": "90 min",
-   "tip": "Tours require a reservation in advance.",
-   "hours": "9:00–16:00, closed Tue and Fri",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/1072/index.html",
-    "https://www.mlit.go.jp/sogoseisaku/region/infratourism/en/infralist/tokyo/index02.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: The historic pumping hall sits inside a working sewage treatment plant and is not open for casual visits, so there is only a street-side look."
   },
   {
    "id": "n13591485493",
@@ -854,7 +790,6 @@
    "name": "Nomiya Yokochō",
    "local": "飲み屋横丁",
    "cat": "food",
-   "geocode": "北千住飲み屋横丁",
    "why": "A less touristy yokocho in Kita-Senju packs traditional bars into a claustrophobic alley of small drinking shops.",
    "do": [
     "Bar-hop the tiny traditional bars",
@@ -865,7 +800,10 @@
    "sources": [
     "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.7488517,
+   "lon": 139.8040989,
+   "coords": "https://tokyocheapo.com/food-and-drink/nomiya-yokocho-kitasenju/"
   },
   {
    "id": null,

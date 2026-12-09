@@ -247,20 +247,8 @@
   },
   {
    "id": "Q11520109",
-   "verdict": "worth",
-   "name": "Honmyōji Temple",
-   "local": "本妙寺",
-   "cat": "religious",
-   "why": "A temple tied to the Meireki fire, an inferno said to have broken out here and killed over 100,000 people, with graves of famous swordsmen and officials.",
-   "do": [
-    "Find the graves of Chiba Shūsaku and others",
-    "Stroll the precinct by the Sugamo shopping street"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Ordinary neighbourhood Nichiren temple in Sugamo with nothing distinctive for a visitor."
   },
   {
    "id": "Q11605492",
@@ -343,22 +331,8 @@
   },
   {
    "id": "Q11579601",
-   "verdict": "worth",
-   "name": "Hakusan Shrine, Nerima",
-   "local": "白山神社",
-   "cat": "religious",
-   "why": "A Nerima shrine famous for two zelkova trees about 800 years old, a designated natural monument, and a lively autumn festival carrying its portable shrine.",
-   "do": [
-    "Look up at the two 800-year-old zelkova trees",
-    "Walk the shrine grounds under the old trees",
-    "Watch the autumn portable-shrine festival"
-   ],
-   "best": "Autumn festival season",
-   "visit": "20-30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/North"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Ordinary local shrine in a Nerima residential neighbourhood with no distinctive visitor payoff."
   },
   {
    "id": "Q28154514",
@@ -393,20 +367,8 @@
   },
   {
    "id": "Q11475353",
-   "verdict": "worth",
-   "name": "Old Iwabuchi Sluice Gates",
-   "local": "岩淵水門",
-   "cat": "historic",
-   "why": "A historic red floodgate on the Arakawa, replaced by larger blue gates, reached by a pleasant walk through the riverside park.",
-   "do": [
-    "Walk the riverside park to the red floodgate",
-    "Stroll the Arakawa riverbank after the gate"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/North"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: An important but purely look-from-afar floodgate on the Arakawa with no visitor experience for a general traveller."
   },
   {
    "id": "Q5158903",
@@ -644,25 +606,8 @@
   },
   {
    "id": "Q11396206",
-   "verdict": "worth",
-   "name": "Philatelic Museum",
-   "local": "切手の博物館",
-   "cat": "museum",
-   "why": "A rare stamp museum holding about 350,000 kinds of stamps, shown in themed exhibitions that change every few months.",
-   "do": [
-    "Make a collage from old stamps at a workshop",
-    "Browse a themed stamp exhibition",
-    "Visit the specialist stamp library"
-   ],
-   "visit": "45 min – 1 hour",
-   "tip": "Workshops run on the third Sunday of the month.",
-   "hours": "10:30-17:00; closed Mon",
-   "fee": "¥200",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/347/index.html",
-    "https://kitte-museum.jp/english/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: A tiny specialist stamp museum and library on a residential street in Mejiro, worth time only to a committed stamp collector."
   },
   {
    "id": "Q116842873",
@@ -1436,7 +1381,6 @@
    "name": "Biblio Classic",
    "local": "ビブリオ.クラシック",
    "cat": "food",
-   "geocode": "ビブリオ.クラシック",
    "why": "A Zoshigaya café built around 12,000 classical LP records played through a large speaker handcrafted by the owner.",
    "do": [
     "Request a classical piece from the record shelves",
@@ -1451,7 +1395,10 @@
     "https://www.timeout.com/tokyo/restaurants/biblio-classic",
     "https://www.biblioclassic.com/"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.7209177,
+   "lon": 139.7129878,
+   "coords": "https://www.timeout.com/tokyo/restaurants/biblio-classic"
   },
   {
    "id": null,
@@ -1459,7 +1406,6 @@
    "name": "Chanoma",
    "local": "チャノマ",
    "cat": "food",
-   "geocode": "チャノマ",
    "why": "A tatami café in a wooden house built in 1947, with matcha terrines on the veranda and garden planted by the original owner.",
    "do": [
     "Eat matcha terrine on tatami or the veranda",
@@ -1471,7 +1417,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/chanoma"
    ],
-   "level": "rich"
+   "level": "rich",
+   "geocode": "チャノマ"
   },
   {
    "id": null,
@@ -1479,7 +1426,6 @@
    "name": "Ontayaki Sonomono",
    "local": "小鹿田焼ソノモノ",
    "cat": "food",
-   "geocode": "小鹿田焼ソノモノ",
    "why": "Tokyo's only shop for Onta pottery from nine kilns in Hita, which becomes a sake and snack bar serving food on the pottery in the evening.",
    "do": [
     "Browse Onta pottery made with Edo-period techniques",
@@ -1492,7 +1438,10 @@
    "sources": [
     "https://www.timeout.com/tokyo/shopping/ontayaki-sonomono"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.7307088,
+   "lon": 139.6839852,
+   "coords": "https://www.timeout.com/tokyo/shopping/ontayaki-sonomono"
   },
   {
    "id": null,
@@ -1500,7 +1449,6 @@
    "name": "Tokyo Ōtsuka Norengai",
    "local": "東京大塚のれん街",
    "cat": "food",
-   "geocode": "東京大塚のれん街",
    "why": "Nine small bars along lantern-lit alleys a minute from Ōtsuka Station, for standing drinks and snacks with locals.",
    "do": [
     "Bar-hop the nine lantern-lit shops",
@@ -1513,7 +1461,10 @@
     "https://www.otsuka-norengai.com/",
     "https://www.timeout.com/tokyo/bars-and-pubs/karaoke-bar-tao-pai-pai"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.7330079,
+   "lon": 139.7296018,
+   "coords": "https://www.otsuka-norengai.com/"
   },
   {
    "id": null,

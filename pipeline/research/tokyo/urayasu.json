@@ -120,26 +120,8 @@
   },
   {
    "id": "Q11558212",
-   "verdict": "gem",
-   "name": "Urayasu City Folk Museum",
-   "local": "浦安市郷土博物館",
-   "cat": "museum",
-   "why": "Real fishing-town buildings moved here recreate 1952 Urayasu around seashell lanes, with boats, tools and workshops to try.",
-   "do": [
-    "Walk the recreated 1952 fishing-town streets",
-    "Enter relocated houses and shops",
-    "Make a wood craft in the workshop space"
-   ],
-   "visit": "1–2 hours",
-   "tip": "Admission is free, and English exhibit text is available through the Pocket Curator app.",
-   "hours": "9:30–17:00; closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://www.visitchiba.jp/things/urayasu-city-folk-museum/",
-    "https://www.city.urayasu.lg.jp/kanko/kyodo/index.html",
-    "https://www.urayasu-kankou.jp/sightseeing/2035/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Local folk museum about Urayasu in Chiba, outside Tokyo and not worth a Tokyo traveller's time."
   },
   {
    "id": "Q11308639",
@@ -225,30 +207,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Satsumaya",
-   "local": "さつまや焼蛤本舗 本店",
-   "cat": "food",
-   "lat": 35.6627294,
-   "lon": 139.8929173,
-   "coords": "https://rurubu.jp/andmore/spot/80009954",
-   "why": "Grilled hama clam and asari skewers brushed with a secret sauce, hand-made at a shop founded in early Showa.",
-   "do": [
-    "Buy a grilled hamaguri clam skewer",
-    "Try the ginger asari shigure"
-   ],
-   "visit": "15 min",
-   "tip": "Closed Mondays and the third Tuesday.",
-   "hours": "8:30–18:00; closed Mon, third Tue",
-   "sources": [
-    "https://www.urayasu-kankou.jp/gourmet-shopping/273/",
-    "https://urayasu-shoutenkai.jp/nekozane1/satsumaya/",
-    "https://rurubu.jp/andmore/spot/80009954"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Urayasu Motomachi",
    "local": "浦安元町",
    "cat": "neighborhood",
@@ -310,13 +268,15 @@
    ],
    "best": "Year-round, with the target fish changing by season",
    "tip": "Beginners are welcome and rental rods are available, so no gear is needed.",
-   "geocode": "船宿岩田屋",
    "sources": [
     "https://www.urayasu-kankou.jp/index/1986/",
     "https://iwataya-funayado.jp/fishing/",
     "https://www.urayasu-kankou.jp/yakatabune-fishing"
    ],
-   "level": "rich"
+   "level": "rich",
+   "lat": 35.6648129,
+   "lon": 139.8876489,
+   "coords": "https://www.urayasu-kankou.jp/index/1986/"
   }
  ]
 }

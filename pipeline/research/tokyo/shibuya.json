@@ -1044,30 +1044,6 @@
   },
   {
    "id": null,
-   "qid": "Q5365183",
-   "verdict": "worth",
-   "name": "Spain Slope",
-   "local": "スペイン坂",
-   "cat": "neighborhood",
-   "img": "Spain-zaka, Shibuya 2016-05-01.jpg",
-   "lat": 35.6615,
-   "lon": 139.698861,
-   "coords": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E5%9D%82",
-   "why": "A short stepped lane climbing from Inokashira-dori to Shibuya Parco, lined with boutiques, cafés and restaurants.",
-   "do": [
-    "Climb the stepped lane to Parco",
-    "Browse shops and cafés along the slope"
-   ],
-   "best": "Evening",
-   "visit": "15 min",
-   "sources": [
-    "https://www.japan-guide.com/e/e3007.html",
-    "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E5%8C%BA"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
    "verdict": "gem",
    "name": "Nonbei Yokochō",
    "local": "のんべい横丁",
@@ -1162,7 +1138,6 @@
    "name": "Tamawarai",
    "local": "玉笑",
    "cat": "food",
-   "geocode": "玉笑",
    "why": "A 14-seat soba counter in a Harajuku backstreet mills buckwheat grown by the chef for chewy, fragrant noodles.",
    "do": [
     "Eat cold soba with tofu topping",
@@ -1174,7 +1149,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/tamawarai"
    ],
-   "level": "some"
+   "level": "some",
+   "geocode": "玉笑"
   },
   {
    "id": null,
@@ -1206,7 +1182,6 @@
    "name": "Murugi",
    "local": "ムルギー",
    "cat": "food",
-   "geocode": "ムルギー",
    "why": "A Dogenzaka curry counter since 1951, serving a Burma-inspired chicken curry over a tall mound of rice with milk poured over to mimic snow.",
    "do": [
     "Eat the signature curry over the mountain rice mound",
@@ -1221,7 +1196,8 @@
     "https://en.z-mile.com/series/shibuya-deep-dive2-murugi-curry",
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
    ],
-   "level": "some"
+   "level": "some",
+   "geocode": "ムルギー"
   },
   {
    "id": null,
@@ -1229,7 +1205,6 @@
    "name": "Tokyu Foodshow Shibuya",
    "local": "東急フードショー",
    "cat": "food",
-   "geocode": "東急フードショー",
    "why": "The basement depachika under Shibuya Mark City, a station food hall of ready-made dishes, sweets and counters in one of Tokyo's busiest stations.",
    "do": [
     "Browse the basement food counters under the station",
@@ -1241,7 +1216,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
    ],
-   "level": "some"
+   "level": "some",
+   "geocode": "東急フードショー"
   },
   {
    "id": null,
@@ -1249,7 +1225,6 @@
    "name": "Buri",
    "local": "立喰酒場ぶり",
    "cat": "food",
-   "geocode": "立喰酒場ぶり",
    "why": "A tiny standing-only bar in Ebisu where the wall behind the counter is one-cup sake from breweries across Japan, sold by the cup or frozen into slush.",
    "do": [
     "Taste one-cup sake from breweries across Japan",
@@ -1264,7 +1239,8 @@
     "https://tokyounseen.com/spots/buri-stand-bar-restaurant-shibuya/",
     "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"
    ],
-   "level": "some"
+   "level": "some",
+   "geocode": "立喰酒場ぶり"
   },
   {
    "id": null,

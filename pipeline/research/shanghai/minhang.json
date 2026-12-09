@@ -460,7 +460,11 @@
    "verdict": "worth",
    "name": "New Star Bathhouse (Gubei)",
    "cat": "entertainment",
-   "geocode": "New Star",
+   "gcj": [
+    31.170584,
+    121.378098
+   ],
+   "coords": "https://www.smartshanghai.com/venue/4944/New_Star",
    "why": "Long-running Korean-style bathhouse near Koreatown, with bath floors, co-ed sauna and chill rooms, a movie room and a Korean restaurant.",
    "do": [
     "Work through the baths, saunas and cold rooms",

@@ -505,22 +505,8 @@
   },
   {
    "id": "Q10950260",
-   "verdict": "worth",
-   "name": "Toyama Park",
-   "local": "戸山公園",
-   "cat": "nature",
-   "why": "Large park with a sports centre section and a quieter Mount Hakone side that draws crowds for cherry blossom.",
-   "do": [
-    "Walk the Mount Hakone side in blossom season",
-    "Watch yabusame archery in October",
-    "Use the sports facilities in Ōkubo section"
-   ],
-   "best": "Cherry blossom season on the Hakone side",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://tokyocheapo.com/locations/central-tokyo/takadanobaba"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Large metropolitan sports and general park in Shinjuku with fields and playgrounds but no visitor sights."
   },
   {
    "id": "Q698078",
@@ -872,23 +858,8 @@
   },
   {
    "id": "Q116917907",
-   "verdict": "worth",
-   "cat": "museum",
-   "why": "Armor, swords and matchlock guns come with English tours and sword demonstrations in Kabukichō.",
-   "do": [
-    "See armor, swords and matchlock guns",
-    "Join an English guided tour",
-    "Watch sword and calligraphy demonstrations"
-   ],
-   "visit": "1–2 hours",
-   "tip": "English-speaking staff run guided tours; check demonstration times on arrival.",
-   "fee": "¥1,900 adults, ¥800 children",
-   "sources": [
-    "https://tokyocheapo.com/place/samurai-museum"
-   ],
-   "name": "Samurai Museum",
-   "local": "サムライミュージアム",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Its official site says it closed indefinitely for Covid and never reopened; do not go."
   },
   {
    "id": "Q104698247",
@@ -902,23 +873,8 @@
   },
   {
    "id": "n10794948205",
-   "verdict": "worth",
-   "name": "Natsuge Mikado",
-   "local": "ナツゲーミュージアム",
-   "cat": "entertainment",
-   "why": "Revived retro game museum in Takadanobaba with classic cabinets and vintage pinball in a relaxed room.",
-   "do": [
-    "Play vintage pinball machines",
-    "Try classic cabinets in a relaxed room",
-    "Bring family for a nostalgia stop"
-   ],
-   "visit": "1 hour",
-   "tip": "It opens later than the main Mikado arcade, so check hours first.",
-   "hours": "13:00–22:00",
-   "sources": [
-    "https://japantravel.navitime.com/en/area/jp/guide/NTJarticle0025-en"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth it: The Takadanobaba retro arcade closed on 31 July 2025, with some cabinets moved to other Mikado branches."
   },
   {
    "id": "n12434584778",
@@ -1171,7 +1127,6 @@
    "local": "天ぷら新宿つな八 総本店 別館",
    "cat": "food",
    "level": "some",
-   "geocode": "天ぷら新宿つな八 総本店 別館",
    "why": "A tempura house founded in 1923 fries Toyosu seafood to order at a Shinjuku counter, now in an annex while the flagship rebuilds.",
    "do": [
     "Sit at the counter and watch chefs fry tempura",
@@ -1185,7 +1140,8 @@
     "https://www.timeout.com/tokyo/restaurants/tsunahachi",
     "https://www.tunahachi.co.jp/store/53.html",
     "https://www.tunahachi.co.jp/store/1.html"
-   ]
+   ],
+   "geocode": "天ぷら新宿つな八 総本店 別館"
   },
   {
    "id": null,
@@ -1194,7 +1150,6 @@
    "local": "新宿割烹中嶋",
    "cat": "food",
    "level": "some",
-   "geocode": "割烹中島",
    "why": "A basement kappō specializes in sardine dishes, with a lunch course from ¥6,050 and a kaiseki dinner from ¥12,100.",
    "do": [
     "Eat the sardine lunch course",
@@ -1206,7 +1161,8 @@
     "http://www.shinjyuku-nakajima.com/eigyou.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
     "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
-   ]
+   ],
+   "geocode": "新宿割烹中嶋"
   },
   {
    "id": null,
@@ -1239,7 +1195,6 @@
    "local": "新宿忍者からくり屋敷",
    "cat": "entertainment",
    "level": "rich",
-   "geocode": "新宿忍者からくり屋敷",
    "why": "A guided 40-minute Kabukichō session lets visitors throw real shuriken, practice sword drawing and explore ninja weapons and traps.",
    "do": [
     "Throw real iron shuriken at targets",
@@ -1253,7 +1208,10 @@
    "sources": [
     "https://ninja-trick-house.com/en/",
     "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
-   ]
+   ],
+   "lat": 35.6964882,
+   "lon": 139.7035901,
+   "coords": "https://ninja-trick-house.com/en/access/"
   }
  ]
 }

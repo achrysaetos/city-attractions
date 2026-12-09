@@ -880,7 +880,11 @@
    "name": "Time Passage",
    "local": "昨天今天明天",
    "cat": "entertainment",
-   "geocode": "昨天今天明天华山路1038弄",
+   "gcj": [
+    31.211926,
+    121.436226
+   ],
+   "coords": "https://www.smartshanghai.com/venue/2854/Time_Passage_shanghai",
    "why": "A lane-hidden Huashan Road bar running since 1994, with live blues and jazz at weekends and a low-key local crowd.",
    "do": [
     "Catch live blues or jazz at the weekend",
@@ -901,7 +905,11 @@
    "verdict": "worth",
    "name": "Dentree",
    "cat": "entertainment",
-   "geocode": "Dentree 镇宁路465弄",
+   "gcj": [
+    31.222912,
+    121.435158
+   ],
+   "coords": "https://www.smartshanghai.com/venue/28211/dentree",
    "why": "A Zhenning Road lane cocktail bar from Hope & Sesame, mixing molecular drinks and sustainable house infusions with offal side plates.",
    "do": [
     "Try a house-infusion cocktail from the menu",

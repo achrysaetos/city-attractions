@@ -928,6 +928,11 @@
    "name": "Shanghai Romance Park",
    "local": "上海千古情",
    "cat": "entertainment",
+   "gcj": [
+    31.186363,
+    121.484428
+   ],
+   "coords": "https://www.smartshanghai.com/venue/33042/shanghai_romance_park",
    "why": "A Songcheng performance park in the Expo area stages a large dance and acrobatics show on Shanghai history, with immersive themed streets.",
    "do": [
     "Watch the Shanghai Eternal Love main show",
@@ -1049,7 +1054,11 @@
     "https://www.smartshanghai.com/venue/33364/cream_club",
     "https://www.smartshanghai.com/listings/nightlife/live-music-venues/"
    ],
-   "geocode": "奶油俱乐部",
+   "gcj": [
+    31.222063,
+    121.510521
+   ],
+   "coords": "https://www.smartshanghai.com/venue/33364/cream_club",
    "level": "rich"
   },
   {

@@ -336,7 +336,11 @@
    "name": "Qian Xiaoju Creative Farm",
    "local": "前小桔创意农场",
    "cat": "entertainment",
-   "geocode": "前小桔创意农场",
+   "gcj": [
+    31.407125,
+    121.698192
+   ],
+   "coords": "https://www.trip.com/travel-guide/attraction/shanghai/qianxiaoju-chuangyi-farm-32950106",
    "why": "A citrus farm on Changxing Island runs hands-on Chongming craft sessions, from homespun appliqué and tie-dye to stove-flower painting, alongside orange picking and farm animals.",
    "do": [
     "Make homespun appliqué and tie-dye a T-shirt",
