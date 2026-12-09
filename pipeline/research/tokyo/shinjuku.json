@@ -73,11 +73,6 @@
    "level": "some"
   },
   {
-   "id": "Q14862239",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Without a match or a booked stadium tour this is mainly an exterior and garden, so only sports fans need seek it out."
-  },
-  {
    "id": "Q1201889",
    "verdict": "skip",
    "dup": "Q11524090"
@@ -114,11 +109,6 @@
    "id": "Q11664822",
    "verdict": "skip",
    "skip": "look-only sight that 2 of the major guides feature"
-  },
-  {
-   "id": "Q3126680",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Shinjuku Inari shrine with torii gates and the November Tori-no-Ichi market, a quiet stop near Golden Gai but not a must-see sight."
   },
   {
    "id": "Q3275957",
@@ -267,11 +257,6 @@
    "dup": "Q5364883"
   },
   {
-   "id": "Q11524018",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Hands-on wooden-toy museum in a converted school in Yotsuya, lovely with children or toy fans but not essential for adult travellers."
-  },
-  {
    "id": "Q132130903",
    "verdict": "skip",
    "skip": "ordinary office building"
@@ -290,11 +275,6 @@
    "id": "Q11501802",
    "verdict": "skip",
    "skip": "cinema, not a visitor sight"
-  },
-  {
-   "id": "Q6631448",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: 1926 sports and parkland complex at Gaienmae with the ginkgo avenue, lovely in autumn or on stadium days but otherwise a walk-through area."
   },
   {
    "id": "Q85763829",
@@ -531,11 +511,6 @@
    "id": "Q11480702",
    "verdict": "skip",
    "skip": "minor local shrine"
-  },
-  {
-   "id": "Q11418909",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Kagurazaka's Bishamonten temple, a worthwhile pause on a walk and food wander through the sloping Kagurazaka streets."
   },
   {
    "id": "Q24862403",
@@ -966,6 +941,105 @@
    "lat": 35.6964882,
    "lon": 139.7035901,
    "coords": "https://ninja-trick-house.com/en/access/"
+  },
+  {
+   "id": "Q11524018",
+   "verdict": "worth",
+   "cat": "museum",
+   "why": "An old schoolhouse holds wooden toys, play houses and hands-on exhibits that adults can enjoy with children.",
+   "do": [
+    "Play with wooden toys in schoolrooms",
+    "Explore small play houses",
+    "Join hands-on toy exhibits"
+   ],
+   "visit": "1–2 hours",
+   "hours": "10:00–16:00; closed Thu",
+   "fee": "¥500 per child, ¥700 per adult",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ],
+   "name": "Tokyo Toy Museum",
+   "local": "東京おもちゃ美術館",
+   "level": "rich"
+  },
+  {
+   "id": "Q3126680",
+   "verdict": "worth",
+   "cat": "religious",
+   "why": "A shrine for entertainers at the edge of Kabukichō holds flea markets and the November Tori-no-Ichi fair.",
+   "do": [
+    "Browse weekend flea-market stalls",
+    "See Tori-no-Ichi stalls in November",
+    "Rest in the precincts off Kabukichō"
+   ],
+   "best": "November for Tori-no-Ichi",
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+    "https://en.wikipedia.org/wiki/Hanazono_Shrine",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html"
+   ],
+   "name": "Hanazono Shrine",
+   "local": "花園神社",
+   "level": "some"
+  },
+  {
+   "id": "Q14862239",
+   "verdict": "worth",
+   "name": "Japan National Stadium",
+   "local": "国立競技場",
+   "cat": "entertainment",
+   "why": "Stadium tours walk the track and locker rooms of the Tokyo 2020 main stadium, designed by Kengo Kuma.",
+   "do": [
+    "Walk the track and locker rooms on a tour",
+    "See Olympic torch and podium displays"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Check the latest tour schedule on the website before going.",
+   "sources": [
+    "https://www.timeout.com/tokyo/news/you-can-now-visit-the-japan-national-stadium-041322",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q6631448",
+   "verdict": "worth",
+   "cat": "nature",
+   "why": "The ginkgo avenue toward the Meiji Memorial Picture Gallery turns gold in late November, around sports grounds and lawns.",
+   "do": [
+    "Walk the ginkgo avenue to the gallery",
+    "See the avenue turn gold in late November",
+    "Watch sport around the Jingū grounds"
+   ],
+   "best": "Late November to early December for the ginkgos",
+   "visit": "1 hour",
+   "tip": "Start at Aoyama-dori and walk north toward the gallery.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/92/index.html",
+    "https://tokyocheapo.com/place/jingu-gaien-icho-namiki-avenue/"
+   ],
+   "name": "Meiji Shrine Outer Garden",
+   "local": "明治神宮外苑",
+   "level": "some"
+  },
+  {
+   "id": "Q11418909",
+   "verdict": "worth",
+   "cat": "religious",
+   "why": "A red Bishamonten temple on the Kagurazaka slope has been a town symbol since the 18th century.",
+   "do": [
+    "Start a Kagurazaka walk at the red temple",
+    "Make a wish for shopping luck",
+    "Look up the slope toward Akagi Shrine"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/central-tokyo/kagurazaka/index.html"
+   ],
+   "name": "Zenkoku-ji Temple",
+   "local": "善國寺",
+   "level": "look"
   }
  ]
 }

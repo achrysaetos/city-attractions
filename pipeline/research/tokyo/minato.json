@@ -234,11 +234,6 @@
    "level": "some"
   },
   {
-   "id": "Q1150357",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Upscale Roppongi mall and office complex with Hinokicho Park greenery, convenient if nearby but generic as a destination."
-  },
-  {
    "id": "Q4410434",
    "verdict": "worth",
    "name": "Mori Art Museum",
@@ -324,11 +319,6 @@
    "level": "rich"
   },
   {
-   "id": "Q3342690",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A quiet Akasaka shrine and former house garden for a history-minded pause, with little beyond looking."
-  },
-  {
    "id": "Q1193420",
    "verdict": "worth",
    "name": "Aoyama",
@@ -347,19 +337,9 @@
    "level": "some"
   },
   {
-   "id": "Q11249110",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: High-quality Japanese decorative arts in Tokyo Midtown, but exhibition-dependent and looking only."
-  },
-  {
    "id": "Q793432",
    "verdict": "skip",
    "skip": "Broad residential area"
-  },
-  {
-   "id": "Q863044",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Ando-designed design museum in Tokyo Midtown whose rotating exhibitions and cafe suit a nearby pop-in only."
   },
   {
    "id": "Q42311591",
@@ -432,11 +412,6 @@
    "level": "rich"
   },
   {
-   "id": "Q11310533",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: An indoor Sega amusement park in Odaiba that suits a rainy day or game fans already there, dated next to DisneySea."
-  },
-  {
    "id": "Q96091681",
    "verdict": "skip",
    "skip": "look-only sight that 2 of the major guides feature"
@@ -452,19 +427,9 @@
    "skip": "Minor neighbourhood temple"
   },
   {
-   "id": "Q904037",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Aoyama cultural complex with a shop, cafe and gallery in an iconic spiral building, a pop-in when in Aoyama."
-  },
-  {
    "id": "Q6147955",
    "verdict": "skip",
    "skip": "judged not worth a detour: Small park preserving a Shinagawa battery site in Odaiba with Rainbow Bridge views, a 15-minute stop rather than a destination."
-  },
-  {
-   "id": "Q11473108",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small studio-home museum that art fans will enjoy in Aoyama but is too niche and look-only for a general trip"
   },
   {
    "id": "Q131314431",
@@ -506,11 +471,6 @@
    "level": "rich"
   },
   {
-   "id": "Q11547673",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small pond garden at the foot of Mori Tower, a pleasant ten-minute pause in Roppongi Hills rather than a destination."
-  },
-  {
    "id": "Q11661908",
    "verdict": "skip",
    "skip": "Minor neighbourhood temple"
@@ -519,11 +479,6 @@
    "id": "Q136463408",
    "verdict": "skip",
    "skip": "judged not worth a detour: New 2026 museum of narratives and live programmes at Takanawa Gateway whose appeal depends entirely on what is on"
-  },
-  {
-   "id": "Q5368576",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Artificial beach and promenade with bridge views, fine during an Odaiba outing but not a destination."
   },
   {
    "id": "Q96091676",
@@ -605,11 +560,6 @@
    "id": "Q11524534",
    "verdict": "skip",
    "skip": "Government immigration office"
-  },
-  {
-   "id": "Q2868748",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Climb the steep success steps to a small hilltop shrine near Toranomon, a neat stop if nearby rather than a destination."
   },
   {
    "id": "Q10856360",
@@ -926,11 +876,6 @@
    "dup": "Q4410434"
   },
   {
-   "id": "Q106060693",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Photo-op replica statue with a Rainbow Bridge view, fine while in Odaiba but looking is the whole visit."
-  },
-  {
    "id": "Q104698226",
    "verdict": "skip",
    "dup": "Q7497865"
@@ -968,16 +913,6 @@
    "id": "w151331461",
    "verdict": "skip",
    "skip": "look-only sight that 2 of the major guides feature"
-  },
-  {
-   "id": "wv:fujifilmsquare",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Free photography gallery and salon inside Tokyo Midtown in Roppongi, a pleasant exhibition-dependent drop-in rather than a destination."
-  },
-  {
-   "id": "wv:fujitvbuilding",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Iconic sphere-topped FCG building in Odaiba; deck and shops only if you are already in Odaiba."
   },
   {
    "id": "Q140692564",
@@ -1368,6 +1303,252 @@
    "lat": 35.663506,
    "lon": 139.74896,
    "coords": "https://www.timeout.com/tokyo/restaurants/daigo"
+  },
+  {
+   "id": "Q1150357",
+   "verdict": "worth",
+   "name": "Tokyo Midtown",
+   "local": "ミッドタウン・タワー",
+   "cat": "neighborhood",
+   "why": "A 2007 city-within-a-city complex of shops, restaurants and a museum beside Hinokicho Park.",
+   "do": [
+    "Browse shops and restaurants",
+    "See an exhibition at Suntory Museum of Art",
+    "Stroll Hinokicho Park"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3342690",
+   "verdict": "worth",
+   "name": "Nogi's house and shrine",
+   "local": "乃木神社",
+   "cat": "religious",
+   "why": "Shrine and former house of General Nogi Maresuke, who died in 1912 after Emperor Meiji.",
+   "do": [
+    "Tour the former house",
+    "Descend to the shrine below",
+    "Visit the fourth-Sunday antiques market"
+   ],
+   "visit": "30-60 min",
+   "tip": "House and shrine sit at different levels.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka",
+    "https://timeout.com/tokyo/things-to-do/101-things-to-do-in-roppongi"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11473108",
+   "verdict": "gem",
+   "name": "Taro Okamoto Memorial Museum",
+   "local": "岡本太郎記念館",
+   "cat": "museum",
+   "why": "Former house and studio of artist Taro Okamoto, showing unfinished works and paintings.",
+   "do": [
+    "Tour the studio and house",
+    "See unfinished paintings"
+   ],
+   "visit": "30-60 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11310533",
+   "verdict": "worth",
+   "name": "Joypolis",
+   "local": "ジョイポリス",
+   "cat": "entertainment",
+   "why": "Indoor amusement park in Decks Tokyo Beach with rides and arcade games.",
+   "do": [
+    "Ride the attractions",
+    "Play arcade games",
+    "Combine with Decks shops"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba",
+    "https://www.japan-guide.com/e/e3008.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q5368576",
+   "verdict": "worth",
+   "name": "Odaiba Marine Park",
+   "local": "お台場海浜公園",
+   "cat": "nature",
+   "why": "Beach park on the Odaiba waterfront with a boardwalk facing Rainbow Bridge and Tokyo Tower.",
+   "do": [
+    "Stroll the beach boardwalk",
+    "Watch Rainbow Bridge lights",
+    "See the Statue of Liberty replica"
+   ],
+   "best": "Sunset and after dark",
+   "visit": "1 hour",
+   "tip": "Swimming is forbidden here.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q106060693",
+   "verdict": "worth",
+   "name": "Odaiba Statue of Liberty",
+   "local": "自由の女神像",
+   "cat": "view",
+   "why": "Small replica of the Statue of Liberty on the Odaiba waterfront, a gift from France framed by Tokyo Tower, the bay and Rainbow Bridge.",
+   "do": [
+    "Photograph the statue against the bay and bridge"
+   ],
+   "visit": "15-30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q863044",
+   "verdict": "gem",
+   "name": "21_21 Design Sight",
+   "local": "草月美術館",
+   "cat": "museum",
+   "why": "Changing design exhibitions in Tokyo Midtown, founded by Issey Miyake with Taku Satoh and Naoto Fukasawa.",
+   "do": [
+    "See a design exhibition",
+    "Visit the Midtown Hinokicho grounds",
+    "Combine with Suntory Museum of Art"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka",
+    "https://timeout.com/tokyo/things-to-do/101-things-to-do-in-roppongi"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q904037",
+   "verdict": "worth",
+   "name": "Spiral",
+   "local": "スパイラル",
+   "cat": "architecture",
+   "why": "Cultural complex in Minami-Aoyama with exhibitions, a craft shop and a cafe.",
+   "do": [
+    "See an exhibition or event",
+    "Browse Spiral Market crafts",
+    "Eat at Spiral Cafe"
+   ],
+   "visit": "45-60 min",
+   "sources": [
+    "https://www.spiral.co.jp/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11249110",
+   "verdict": "worth",
+   "name": "Suntory Museum of Art",
+   "local": "サントリー美術館",
+   "cat": "museum",
+   "why": "Changing exhibitions of Japanese art and crafts inside Tokyo Midtown Garden.",
+   "do": [
+    "See a changing exhibition",
+    "Combine with 21_21 Design Sight",
+    "Walk in Midtown Garden"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:fujifilmsquare",
+   "verdict": "worth",
+   "name": "Fujifilm Square",
+   "cat": "museum",
+   "why": "Free photography exhibition space in Tokyo Midtown showing Fujifilm photography shows.",
+   "do": [
+    "See a free photography exhibition",
+    "Combine with Suntory Museum of Art",
+    "Visit Tokyo Midtown shops"
+   ],
+   "visit": "30-60 min",
+   "fee": "Free",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q2868748",
+   "verdict": "worth",
+   "name": "Atago Shrine",
+   "local": "愛宕神社",
+   "cat": "religious",
+   "why": "Shrine on a hill in Atago with steep approach stairs and a teahouse in the grounds.",
+   "do": [
+    "Climb the steep stairs to the shrine",
+    "Visit the hilltop teahouse",
+    "Attend the September stairs festival"
+   ],
+   "visit": "30-45 min",
+   "sources": [
+    "https://www.atago-jinja.com/",
+    "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:fujitvbuilding",
+   "verdict": "worth",
+   "name": "Fuji TV Building",
+   "cat": "architecture",
+   "why": "Futuristic Fuji Television headquarters in Odaiba with exhibits and a sphere-shaped observatory.",
+   "do": [
+    "Visit the observatory deck",
+    "See programme exhibits and the shop"
+   ],
+   "visit": "45-60 min",
+   "hours": "10:00-18:00, closed Mon",
+   "fee": "Free; observatory 700 yen",
+   "sources": [
+    "https://www.japan-guide.com/e/e3008.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ],
+   "img": "FujiTV Building.JPG",
+   "level": "some"
+  },
+  {
+   "id": "Q11547673",
+   "verdict": "worth",
+   "name": "Mohri Garden",
+   "local": "毛利庭園",
+   "cat": "nature",
+   "why": "Traditional Japanese garden behind Mori Tower, its pond home to medaka fish descended from fish flown on the Space Shuttle.",
+   "do": [
+    "Walk around the pond and garden paths",
+    "Look for the space fish in the pond",
+    "Visit in cherry blossom season"
+   ],
+   "best": "Late March to early April for cherry blossom",
+   "visit": "30-45 min",
+   "hours": "7:00-23:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031_hills.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
+    "https://www.timeout.com/tokyo/museums/mohri-garden"
+   ],
+   "level": "some"
   }
  ]
 }

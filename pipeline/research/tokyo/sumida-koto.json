@@ -102,11 +102,6 @@
    "skip": "judged not worth a detour: Preserved Antarctic icebreaker museum ship in Harumi that ship fans can climb aboard if already in the bay area"
   },
   {
-   "id": "Q654417",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Tokyo's largest Hachiman shrine in Fukagawa, a meaningful stop on a Monzen-Nakacho and Kiyosumi walk but not essential on a first trip."
-  },
-  {
    "id": "Q176821",
    "verdict": "worth",
    "name": "Ryōgoku Kokugikan",
@@ -159,11 +154,6 @@
    "dup": "Q11633916"
   },
   {
-   "id": "Q11271253",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A niche corporate museum on tobacco and salt history in Sumida, interesting only to a specialist or nearby Skytree visitor."
-  },
-  {
    "id": "Q97613610",
    "verdict": "essential",
    "name": "teamLab Planets TOKYO",
@@ -183,11 +173,6 @@
     "https://www.japan-guide.com/e/e3013.html"
    ],
    "level": "rich"
-  },
-  {
-   "id": "Q3329874",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Beautiful sword displays in Ryogoku that fascinate specialists, but a look-only niche museum for most travellers."
   },
   {
    "id": "Q3915461",
@@ -238,19 +223,9 @@
    "dup": "Q3090689"
   },
   {
-   "id": "Q11582043",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A free tiny rotating sumo exhibit inside the Kokugikan that is closed weekends outside tournaments, worth 20 minutes only if already in Ryogoku."
-  },
-  {
    "id": "Q5363436",
    "verdict": "skip",
    "skip": "judged not worth it: Children-only role-play park for ages roughly 3 to 15 where adults cannot enter alone, so not for this traveller."
-  },
-  {
-   "id": "Q11511031",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A small free tidal garden by the Kokugikan is a peaceful Ryogoku pause, but minor next to Tokyo's great gardens."
   },
   {
    "id": "Q11525586",
@@ -965,6 +940,124 @@
     "https://www.timeout.com/tokyo/restaurants/koffee-mameya-kakeru",
     "https://www.timeout.com/tokyo/restaurants/best-coffee-shops-in-kiyosumi-shirakawa"
    ]
+  },
+  {
+   "id": "Q11271253",
+   "verdict": "worth",
+   "name": "Tobacco and Salt Museum",
+   "local": "たばこと塩の博物館",
+   "cat": "museum",
+   "why": "History and culture of two former state monopolies, told with an English audio guide near Tokyo Skytree.",
+   "do": [
+    "Take the audio-guided tour of the exhibits",
+    "Browse displays on tobacco and salt history"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q3329874",
+   "verdict": "gem",
+   "name": "Japanese Sword Museum",
+   "local": "刀剣博物館",
+   "cat": "museum",
+   "why": "Centuries-old art swords and fittings, including National Treasures, shown beside Kyū Yasuda Garden.",
+   "do": [
+    "See historic blades and sword fittings",
+    "Look over Kyū Yasuda Garden from the balcony"
+   ],
+   "hours": "9:30–17:00, entry to 16:30; closed Mon",
+   "fee": "¥1,000",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11582043",
+   "verdict": "worth",
+   "name": "Sumo Museum",
+   "local": "相撲博物館",
+   "cat": "museum",
+   "why": "A small free museum inside the Kokugikan arena showing sumo artefacts and ceremonial clothing in rotating displays.",
+   "do": [
+    "See ceremonial clothing and sumo artefacts",
+    "Visit on a non-tournament weekday"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
+    "https://www.japan-guide.com/e/e3022.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": null,
+   "qid": "Q3083463",
+   "verdict": "worth",
+   "name": "Ryōgoku",
+   "local": "両国",
+   "cat": "neighborhood",
+   "lat": 35.694833,
+   "lon": 139.794052,
+   "coords": "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku",
+   "img": "Ryoogoku.jpg",
+   "why": "Streets of sumo stables and chanko-nabe restaurants around the Kokugikan arena, home of three grand tournaments a year.",
+   "do": [
+    "Spot wrestlers going about their daily rounds",
+    "Eat chanko-nabe in a wrestler-run restaurant",
+    "Take a Sumida River cruise from Ryogoku Pier"
+   ],
+   "best": "Tournament weeks in January, May or September",
+   "tip": "Morning practice at some stables needs advance booking by phone.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/tokyo-mizube-cruising-line-ryogoku-pier"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11511031",
+   "verdict": "worth",
+   "name": "Kyū Yasuda Garden",
+   "local": "旧安田庭園",
+   "cat": "nature",
+   "why": "A free pond garden beside the Sword Museum, its pond shaped like the kanji for heart.",
+   "do": [
+    "Stroll the pond garden beside the Kokugikan",
+    "View the garden from the Sword Museum balcony"
+   ],
+   "hours": "9:00–19:30, to 18:00 Oct–Mar",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q654417",
+   "verdict": "gem",
+   "name": "Tomioka Hachiman Shrine",
+   "local": "富岡八幡宮",
+   "cat": "religious",
+   "why": "A major Hachiman shrine in Fukagawa, home to gold-decorated mikoshi carried through the streets at its festival.",
+   "do": [
+    "See gold-decorated mikoshi floats",
+    "Stroll the Fukagawa shrine grounds",
+    "Visit at Fukagawa Hachiman festival time"
+   ],
+   "best": "Festival days, when mikoshi fill the surrounding streets",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/fukagawa/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ],
+   "level": "some"
   }
  ]
 }

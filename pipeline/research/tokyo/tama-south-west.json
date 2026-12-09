@@ -735,6 +735,55 @@
     "https://en.wikivoyage.org/wiki/Machida"
    ],
    "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Machida Onsen Roten Garden",
+   "local": "天然温泉ロテン・ガーデン",
+   "cat": "entertainment",
+   "geocode": "ロテン・ガーデン",
+   "why": "A natural hot-spring bathhouse in Machida with source-fed outdoor baths, rock saunas and two places to eat, built for a slow afternoon after sightseeing.",
+   "do": [
+    "Soak in the source-fed outdoor hot spring",
+    "Sweat in the rock sauna rooms",
+    "Eat at the cafe or Japanese restaurant"
+   ],
+   "visit": "2-3 hours",
+   "tip": "The two bath areas swap between men and women daily, so check which is assigned on arrival.",
+   "hours": "Mon-Thu 9:00-24:00, Fri-Sun 6:30-24:00",
+   "sources": [
+    "https://roten-garden.com/",
+    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q24834461",
+   "verdict": "worth",
+   "name": "Snoopy Museum Tokyo",
+   "local": "スヌーピーミュージアム",
+   "cat": "museum",
+   "img": "Snoopy Museum Tokyo.jpeg",
+   "lat": 35.51025,
+   "lon": 139.469528,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q24834461.json",
+   "why": "The only official satellite of the Charles Schulz Museum, with original Peanuts strips, a giant Snoopy room and a Peanuts cafe in Machida.",
+   "do": [
+    "See original Peanuts strips and Schulz exhibits",
+    "Enter the Snoopy Wonder Room of memorabilia",
+    "Take coffee in the Peanuts Cafe beside the shop"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Book a timed entry ticket in advance; re-entry is not permitted",
+   "hours": "Weekdays 10:00-18:00, weekends to 19:00",
+   "sources": [
+    "https://snoopymuseum.tokyo/s/smt/page/english",
+    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
+    "https://en.wikipedia.org/wiki/Snoopy_Museum_Tokyo"
+   ],
+   "level": "some"
   }
  ]
 }

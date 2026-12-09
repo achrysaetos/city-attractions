@@ -68,11 +68,6 @@
    "skip": "Historic aqueduct, no visitor draw in this area"
   },
   {
-   "id": "Q11095134",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small animation museum in Ogikubo with drawing workshops that will delight anime fans but is niche for others"
-  },
-  {
    "id": "Q6630072",
    "verdict": "skip",
    "skip": "judged not worth it: Pleasant local pond park in Suginami suburbia, but with no distinctive sight to justify a traveller's trip."
@@ -402,6 +397,28 @@
    "lat": 35.7034425,
    "lon": 139.6012256,
    "coords": "https://www.suginamigaku.org/2025/05/soleil.html"
+  },
+  {
+   "id": "Q11095134",
+   "verdict": "worth",
+   "name": "Suginami Animation Museum",
+   "local": "杉並アニメーションミュージアム",
+   "cat": "museum",
+   "why": "Hands-on exhibits on how Japanese animation is made, in the ward that lays claim to more animation studios than any other in Japan.",
+   "do": [
+    "Make a short animation hands-on",
+    "Try cel painting in a workshop",
+    "Watch anime screenings"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Most exhibit text is in Japanese only, so pair a visit with a Japanese-speaking companion.",
+   "hours": "10:00-18:00, closed Mon",
+   "sources": [
+    "https://sam.or.jp/",
+    "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide",
+    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+   ],
+   "level": "rich"
   }
  ]
 }

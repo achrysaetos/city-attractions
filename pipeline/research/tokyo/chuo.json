@@ -117,19 +117,9 @@
    "level": "rich"
   },
   {
-   "id": "Q100930819",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Historic kilometre-zero bridge now covered by an expressway, a meaningful marker but mostly looking while in Nihonbashi."
-  },
-  {
    "id": "Q1249041",
    "verdict": "skip",
    "skip": "station-side office and mall district"
-  },
-  {
-   "id": "Q864700",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Private Mitsui art museum in Nihonbashi; go only for a specific exhibition."
   },
   {
    "id": "Q3082575",
@@ -210,29 +200,14 @@
    "skip": "ordinary bridge"
   },
   {
-   "id": "Q28685888",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A luxury mall whose free rooftop garden is a pleasant pause in Ginza, but not a reason to cross town."
-  },
-  {
    "id": "Q51371009",
    "verdict": "skip",
    "skip": "judged not worth a detour: A small Kyobashi museum and screening theatre for Japanese film heritage, worth it mainly for cinephiles or a fitting screening."
   },
   {
-   "id": "Q3503320",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Shrine known for safe-childbirth prayers that is worth a stop in Ningyocho but not a traveller destination"
-  },
-  {
    "id": "Q11481526",
    "verdict": "skip",
    "skip": "ordinary bridge"
-  },
-  {
-   "id": "Q865607",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Free Bank of Japan money museum in Nihonbashi; niche but fine if nearby."
   },
   {
    "id": "Q106852453",
@@ -275,11 +250,6 @@
    "id": "Q11088946",
    "verdict": "skip",
    "skip": "ordinary road"
-  },
-  {
-   "id": "Q3335477",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small Tsukiji shrine for market workers, a nice pause combined with eating in the outer market rather than a destination."
   },
   {
    "id": "Q63148045",
@@ -464,11 +434,6 @@
    "skip": "small local museum"
   },
   {
-   "id": "n1420767886",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Tiny low-cost kite collection in Nihonbashi that takes fifteen to thirty minutes if nearby, not a destination."
-  },
-  {
    "id": "n14245163949",
    "verdict": "skip",
    "skip": "small private gallery"
@@ -485,16 +450,6 @@
    "sources": [
     "https://www.iris1946-en.com/museum/"
    ]
-  },
-  {
-   "id": "n3258775394",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A free, high-quality contemporary gallery in Ginza, worth popping into if nearby rather than travelling across Tokyo."
-  },
-  {
-   "id": "n3258793182",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Tiny free graphic-design gallery in Ginza's DNP building, worth popping into if passing in Ginza but not a destination."
   },
   {
    "id": "n4041178521",
@@ -945,6 +900,222 @@
     "https://www.tsujihan-jp.com/",
     "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
    ]
+  },
+  {
+   "id": "Q3503320",
+   "verdict": "worth",
+   "name": "Suitengū",
+   "local": "水天宮",
+   "cat": "religious",
+   "why": "Dog-day queues of expectant families give this safe-childbirth shrine a local life unlike ordinary sightseeing shrines.",
+   "do": [
+    "Rub zodiac sign on Kodakara Inu statue",
+    "Buy cotton belly-band amulet at counter",
+    "See kappa holding baby kappa statue"
+   ],
+   "best": "A weekday that is not a dog day",
+   "visit": "30 min",
+   "tip": "Give praying families space and avoid photography during prayers.",
+   "hours": "Gates 7:00–18:00; amulet counter 8:00–18:00",
+   "sources": [
+    "https://everythingtokyo.jp/suitengu-shrine/",
+    "https://www.suitengu.or.jp/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "n3258793182",
+   "verdict": "worth",
+   "name": "Ginza Graphic Gallery",
+   "local": "ギンザ・グラフィック・ギャラリー",
+   "cat": "museum",
+   "img": "Ginza Graphic Gallery, Tokyo - Apr 19, 2006.jpg",
+   "why": "Free rotating graphic-design exhibitions and a browsable design library fill the DNP gallery near Ginza Station.",
+   "do": [
+    "See rotating poster design exhibitions",
+    "Browse design annuals in gallery library"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Exhibitions change regularly and the gallery closes between shows.",
+   "hours": "Mon–Sat 11:00–19:00; closed Sun",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/186/index.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q865607",
+   "verdict": "worth",
+   "name": "Currency Museum of the Bank of Japan",
+   "local": "貨幣博物館",
+   "cat": "museum",
+   "why": "Coins and notes from Japan's first currency to modern yen fill a free Bank of Japan museum across from the bank's historic head office.",
+   "do": [
+    "Trace coins and notes from ancient to modern",
+    "Listen with English audio guide on phone"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Entry stops at 16:00; the museum closes on Mondays except holidays.",
+   "hours": "9:30–16:30, entry to 16:00; closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3033.html",
+    "https://www.imes.boj.or.jp/cm/english/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q100930819",
+   "verdict": "worth",
+   "name": "Nihonbashi Bridge",
+   "local": "日本橋",
+   "cat": "historic",
+   "why": "1911 stone bridge marking kilometre zero for roads from Tokyo, one of the few historic bridges remaining in the city.",
+   "do": [
+    "Cross bridge on foot in fifteen minutes",
+    "Find kilometre-zero marker set in bridge"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+    "https://www.japan-guide.com/e/e3033.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "n3258775394",
+   "verdict": "worth",
+   "name": "Shiseido Gallery",
+   "local": "資生堂ギャラリー",
+   "cat": "museum",
+   "img": "Tokyo Ginza Shiseido Building.jpg",
+   "why": "Japan's oldest operating art gallery, opened in 1919, runs free contemporary exhibitions in a red Ricardo Bofill building in Ginza.",
+   "do": [
+    "See free contemporary art exhibitions",
+    "Notice red Ricardo Bofill building exterior"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Opening hours change between exhibitions, so check the schedule first.",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/125/index.html",
+    "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q28685888",
+   "verdict": "worth",
+   "name": "Ginza Six",
+   "local": "銀座シックス",
+   "cat": "view",
+   "why": "Rooftop garden, a large art bookshop, a basement Noh theatre and food floors sit in Ginza's largest shopping complex.",
+   "do": [
+    "Rest in rooftop garden above Ginza floors",
+    "Browse Tsutaya art bookshop shelves",
+    "Graze food and dining floors inside"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.japan-guide.com/e/e3005.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q217475",
+   "verdict": "worth",
+   "name": "Tokyo Stock Exchange",
+   "local": "東京証券取引所",
+   "cat": "museum",
+   "lat": 35.682583,
+   "lon": 139.778889,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q217475.json",
+   "img": "Tokyo Stock Exchange.JPG",
+   "why": "A free visitors gallery looks over the TSE Arrows trading floor, with exhibits on the history of Japan's securities market.",
+   "do": [
+    "Watch trading floor from visitors gallery",
+    "Play simulated trading game on guided tour",
+    "Use English audio guide for market history"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Self-guided visits need no booking, but large luggage is refused at entry.",
+   "hours": "Mon–Fri 9:00–16:30, entry to 16:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3033.html",
+    "https://www.jpx.co.jp/english/corporate/learning/tour/arrows/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q3335477",
+   "verdict": "worth",
+   "name": "Namiyoke Inari Shrine",
+   "local": "波除稲荷神社",
+   "cat": "religious",
+   "why": "The shrine guarding Tsukiji's reclaimed shore since 1659 keeps a giant lion head where visitors place wish sticks.",
+   "do": [
+    "Place wish stick in giant lion mouth box",
+    "Visit in June for Tsukiji Lion Festival",
+    "Combine with outer market lanes nearby"
+   ],
+   "visit": "30 min",
+   "tip": "The main lion festival is held each June.",
+   "sources": [
+    "https://www.timeout.com/tokyo/attractions/namiyoke-inari-shrine",
+    "https://www.namiyoke.or.jp/",
+    "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "n1420767886",
+   "verdict": "worth",
+   "name": "Kite Museum",
+   "local": "凧の博物館",
+   "cat": "museum",
+   "img": "Taimeiken 200306e.jpg",
+   "why": "Over 100 collected kites crowd a small museum room, from giant samurai woodblock designs to dried-leaf kites from overseas.",
+   "do": [
+    "Spot giant samurai-print kite overhead",
+    "See kites from Japan and across Asia"
+   ],
+   "visit": "30 min",
+   "tip": "Exhibit explanations are sparse; the display is a private collection on show.",
+   "sources": [
+    "https://www.timeout.com/tokyo/museums/kite-museum",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q864700",
+   "verdict": "gem",
+   "name": "Mitsui Memorial Museum",
+   "local": "三井記念美術館",
+   "cat": "museum",
+   "why": "Tea ceremony utensils, Noh costumes, swords and paintings from the Mitsui family fill galleries inside the historic Mitsui Main Building.",
+   "do": [
+    "See tea utensils, Noh costumes and swords",
+    "Ride lift to seventh-floor galleries",
+    "Look for reconstructed teahouse in shows"
+   ],
+   "visit": "1–2 hours",
+   "tip": "There is no permanent exhibition, so check the current show first.",
+   "hours": "10:00–17:00, entry to 16:30; closed Mon",
+   "fee": "¥1,200–¥1,500 by exhibition",
+   "sources": [
+    "https://www.japan-guide.com/e/e3033.html",
+    "https://www.mitsui-museum.jp/english/english.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   ],
+   "level": "some"
   }
  ]
 }

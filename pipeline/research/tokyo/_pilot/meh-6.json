@@ -1,0 +1,404 @@
+[
+  {
+    "id": "Q28684231",
+    "name": "Shimokitazawa Tollywood",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/film/tollywood"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11401205",
+    "name": "Kita City Asukayama Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:machidaonsenrotengarden",
+    "name": "Machida Onsen Roten Garden",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Machida"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/health-and-beauty/roten-garden"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:fujitvbuilding",
+    "name": "Fuji TV Building",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"},
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3008.html"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/fuji-tv-building/396581"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/fuji-tv-building"},
+      {"name": "JNTO", "url": "https://www.japan.travel/en/destinations/kanto/tokyo/odaiba/"},
+      {"name": "Rough Guides", "url": "https://www.roughguides.com/japan/things-to-do-in-tokyo/"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11561683",
+    "name": "Shibuya Kōen-dōri",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3007.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10855424",
+    "name": "Science Museum",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/science-museum-tokyo/396749"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/japan-science-foundation-science-museum"},
+      {"name": "JNTO", "url": "https://www.japan.travel/en/destinations/kanto/tokyo/tokyo-station-and-marunouchi/"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q115265693",
+    "name": "Tokyo Station Gallery",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/tokyo-station-gallery/1503575"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/art/tokyo-station-gallery"},
+      {"name": "Condé Nast Traveler", "url": "https://www.cntraveler.com/destinations/tokyo"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:yakitoritaisho",
+    "name": "Yakitori Taisho",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Suginami"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11559505",
+    "name": "Fire Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/fire-museum"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q55522587",
+    "name": "Rokuya Great Buddha",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q1710283",
+    "name": "Tokyo Mosque",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/tokyo-camii"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/western-tokyo/yoyogi/index.html"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/tokyo-camii"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11370077",
+    "name": "Kuhonbutsu Jōshin-ji",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11514016",
+    "name": "Showa Retro Packaging Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q720383",
+    "name": "Asagaya",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11533314",
+    "name": "Rinshi-no-mori Park",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/rinshi-no-mori-park"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "n12308555809",
+    "name": "Ibasen Ukiyo-e Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q85880820",
+    "name": "Haruki Murakami Library",
+    "publishers": [
+      {"name": "Tokyo Cheapo", "url": "https://tokyocheapo.com/entertainment/the-haruki-murakami-library/"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/news/tokyo-is-getting-a-haruki-murakami-library-on-waseda-university-campus-091621"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q728781",
+    "name": "Eisei Bunko Museum",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/art/eisei-bunko-museum"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11405341",
+    "name": "Kita-Senju",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/northern-tokyo/kita-senju/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q96707302",
+    "name": "Toshima City Tokiwaso Manga Museum",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3052.html"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/art/toshima-kuritsu-tokiwaso-manga-museum"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/anime-and-manga/animetourism88/index.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11555197",
+    "name": "Hōmyōji",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Toshima"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/ikosan-homyoji"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q862884",
+    "name": "Tokyo Photographic Art Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"},
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3054_art.html"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/art/tokyo-photographic-art-museum"},
+      {"name": "JNTO", "url": "https://www.japan.travel/en/destinations/kanto/tokyo/nakameguro-and-around/"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/top-museum/396455"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11426038",
+    "name": "Jonanjima Seaside Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Ota"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "n9210529918",
+    "name": "Seiko Museum Ginza",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3005.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11371454",
+    "name": "Futako-Tamagawa",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/western-tokyo/futako-tamagawa/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q42312615",
+    "name": "Otonashi Water Park",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/otonashi-shinsui-park"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:kitchennagasaki",
+    "name": "Kitchen Nagasaki",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/restaurants/kitchen-nagasaki"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1534481",
+    "name": "Gokoku-ji",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/gokokuji"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11095134",
+    "name": "Suginami Animation Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Suginami"},
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3054_other.html"},
+      {"name": "Tokyo Cheapo", "url": "https://tokyocheapo.com/entertainment/museums-and-exhibitions/suginami-animation-museum/"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/suginami-animation-museum/1504793"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/suginami-animation-museum"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/anime-and-manga/animetourism88/index.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11547673",
+    "name": "Mohri Garden",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/mohri-garden/1503244"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/mohri-garden"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q17228916",
+    "name": "Seiryu Shrine",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q5977267",
+    "name": "Sayama Prefectural Natural Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q24834461",
+    "name": "Snoopy Museum Tokyo",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Machida"},
+      {"name": "Tokyo Cheapo", "url": "https://tokyocheapo.com/entertainment/museums-and-exhibitions/snoopy-museum-peanuts-cafe/"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/art/snoopy-museum"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:cinemaneko",
+    "name": "Cinema Neko",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:umenoyu",
+    "name": "Ume-no-yu",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q63788026",
+    "name": "Suwa Shrine, Tachikawa",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11579596",
+    "name": "Hakusan Shrine",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/things-to-do/hakusan-shrine"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1338856",
+    "name": "National Diet Building",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"},
+      {"name": "Tokyo Cheapo", "url": "https://tokyocheapo.com/entertainment/sightseeing/national-diet-building-free-tour/"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/national-diet/396297"},
+      {"name": "JNTO", "url": "https://www.japan.travel/en/destinations/kanto/tokyo/tokyo-station-and-marunouchi/"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/things-to-do/national-diet-tour"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11362056",
+    "name": "Setagaya Public Theatre",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/theatre/setagaya-public-theatre"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q123090537",
+    "name": "Musashi Kokubunji Man'yō Garden",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:fussabasesidestreet",
+    "name": "Fussa Base Side Street",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/outlying-area/okutama-and-around/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "n1420767886",
+    "name": "Kite Museum",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/kite-museum/396145"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/kite-museum"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/kite-museum"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11533893",
+    "name": "Somei Cemetery",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/things-to-do/somei-cemetury"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11573006",
+    "name": "Oji Inari-jinja",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/oji-inari-shrine"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q21018928",
+    "name": "Katsushika Shibamata Tora-san Museum",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3047.html"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q864700",
+    "name": "Mitsui Memorial Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Chuo"},
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3033.html"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/mitsui-memorial-museum/1235587"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/museums/mitsui-memorial-museum"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q6128676",
+    "name": "Tokyo Anime Center",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"},
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3052.html"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/anime-and-manga/animetourism88/index.html"}
+    ],
+    "keep": true
+  }
+]

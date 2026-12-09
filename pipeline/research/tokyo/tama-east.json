@@ -245,11 +245,6 @@
    "skip": "judged not worth it: Historic canal now running quietly through residential west Tokyo, with no clear visitor payoff for a traveller."
   },
   {
-   "id": "Q10860225",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A small zoo inside Inokashira Park in Kichijoji, a family add-on to a park day rather than a destination by itself."
-  },
-  {
    "id": "Q11480773",
    "verdict": "skip",
    "skip": "judged not worth a detour: A local Chofu shrine on the bus route to Jindai-ji, worth a glance if passing through but not a reason to go to Chofu."
@@ -756,6 +751,28 @@
    "lat": 35.65359925,
    "lon": 139.545099,
    "coords": "https://shops.alwayssaisei.co.jp/detail/1490001/"
+  },
+  {
+   "id": "Q10860225",
+   "verdict": "worth",
+   "name": "Inokashira Park Zoo",
+   "local": "井の頭自然文化園",
+   "cat": "entertainment",
+   "why": "A small zoo in two parts holds squirrels and marmots in the main park, with birds and pond fish in the annex.",
+   "do": [
+    "Visit the petting zoo with marmots and squirrels",
+    "See birds and fish by the pond in the annex"
+   ],
+   "visit": "1–2 hours",
+   "tip": "The annex is a five-minute walk outside the main zoo gate.",
+   "hours": "9:30–17:00, entry to 16:00; closed Mon",
+   "fee": "¥400",
+   "sources": [
+    "https://www.japan-guide.com/e/e3080.html",
+    "https://www.tokyo-zoo.net/inokashira/visitor-info/tickets/index.html",
+    "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html"
+   ],
+   "level": "some"
   }
  ]
 }

@@ -8,11 +8,6 @@
    "skip": "Former day-labourer district with no visitor sights"
   },
   {
-   "id": "Q1038727",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A vast waterfront park with a Ferris wheel and bird sanctuary that works as part of an aquarium day out, not as a standalone trip."
-  },
-  {
    "id": "Q11424081",
    "verdict": "skip",
    "skip": "judged not worth a detour: A subway museum in Kasai with real trains and a driving simulator for rail fans and kids, niche for everyone else."
@@ -66,11 +61,6 @@
     "https://en.wikivoyage.org/wiki/Tokyo/East"
    ],
    "level": "some"
-  },
-  {
-   "id": "Q11608171",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A major yakuyoke temple in Adachi where locals queue for goma prayers and January daruma, a pilgrimage site rather than a traveller sight."
   },
   {
    "id": "Q8193312",
@@ -538,6 +528,51 @@
     "https://www.tokyo-np.co.jp/article/324631",
     "https://note.ur-net.go.jp/n/nda6db7d86f80",
     "https://ja.wikipedia.org/wiki/西葛西"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q1038727",
+   "verdict": "gem",
+   "name": "Kasai Rinkai Park",
+   "local": "葛西臨海公園",
+   "cat": "nature",
+   "why": "A reclaimed bayfront park built to restore Tokyo Bay habitat, with tidal flats, a bird sanctuary, beaches and lawns across the water from Tokyo Disney Resort.",
+   "do": [
+    "Walk trails and beaches facing Tokyo Bay",
+    "Visit the Sea Bird Sanctuary marshes",
+    "See sunset from the Crystal View observatory"
+   ],
+   "best": "Clear afternoons, when Mt Fuji can appear over the bay",
+   "visit": "Half a day",
+   "tip": "Entry to the park is free; the aquarium and Ferris wheel charge separately.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3024.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/kasai/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11608171",
+   "verdict": "worth",
+   "name": "Nishiarai Daishi",
+   "local": "總持寺",
+   "cat": "religious",
+   "why": "One of the Kantō region's great Shingon temples, founded by tradition in 826 and busy year-round with seasonal festivals, flower displays and stalls on the approach.",
+   "do": [
+    "Pray at the main hall and washing Jizō",
+    "Eat street snacks on the temple approach",
+    "See seasonal flowers in the grounds"
+   ],
+   "best": "The 21st of the month, a traditional festival day",
+   "visit": "1 hour",
+   "tip": "Grounds hours are 9:00–16:30.",
+   "hours": "9:00–16:30",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/615/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East",
+    "https://www.adachikanko.net/en/recommend/nishiaraidaishi_hana"
    ],
    "level": "rich"
   }

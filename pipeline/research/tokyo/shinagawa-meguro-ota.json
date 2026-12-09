@@ -104,11 +104,6 @@
    "level": "some"
   },
   {
-   "id": "Q11254393",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A pleasant neighbourhood aquarium with dolphin shows that suits families nearby, not a Tokyo highlight worth crossing town for."
-  },
-  {
    "id": "Q6147936",
    "verdict": "skip",
    "skip": "ordinary station district"
@@ -876,6 +871,25 @@
    "lat": 35.5457315,
    "lon": 139.7685951,
    "coords": "https://www.openstreetmap.org/node/6348017141"
+  },
+  {
+   "id": "Q11254393",
+   "verdict": "worth",
+   "name": "Shinagawa Aquarium",
+   "local": "しながわ水族館",
+   "cat": "entertainment",
+   "why": "A long tank tunnel and sea-creature exhibits fill a compact aquarium by the bay in Shinagawa Ward.",
+   "do": [
+    "Walk through the long tank tunnel",
+    "Explore the sea-creature exhibits"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa"
+   ],
+   "level": "some"
   }
  ]
 }

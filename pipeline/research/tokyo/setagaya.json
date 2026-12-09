@@ -85,16 +85,6 @@
    "skip": "judged not worth a detour: A charming museum of Sazae-san creator Machiko Hasegawa and her sister's art collection in Sakura-shinmachi, niche but sweet."
   },
   {
-   "id": "Q4388776",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A huge grassy local park in Setagaya for picnics and dog-walking, pleasant for residents but not a visitor destination."
-  },
-  {
-   "id": "Q3892314",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A handsome museum in Kinuta Park, worth it for a show if you are in Setagaya but too far out for a general trip."
-  },
-  {
    "id": "Q11371454",
    "verdict": "skip",
    "skip": "judged not worth a detour: Pleasant suburban shopping and riverside hub, but not worth a special trip from central Tokyo."
@@ -106,16 +96,6 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Seikad%C5%8D_Bunko_Art_Museum"
    ]
-  },
-  {
-   "id": "Q11610224",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A neighbourhood Setagaya park with a plum grove and playground near Shimokitazawa, a local pause rather than a destination."
-  },
-  {
-   "id": "Q11362060",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A mini steam train, skate and BMX plaza and playgrounds suit families in Sangenjaya, but it is not a general traveller sight."
   },
   {
    "id": "Q11667807",
@@ -451,6 +431,86 @@
    "lat": 35.6632503,
    "lon": 139.6697585,
    "coords": "https://www.openstreetmap.org/node/13455153501"
+  },
+  {
+   "id": "Q11610224",
+   "verdict": "worth",
+   "name": "Hanegi Park",
+   "local": "羽根木公園",
+   "cat": "nature",
+   "why": "About 670 plum trees bloom from mid-December to early March, with a festival each February since 1978.",
+   "do": [
+    "Walk the plum grove in February",
+    "Join weekend tea service and mochi pounding at the festival",
+    "Buy plum sweets at festival stalls"
+   ],
+   "best": "February plum festival, mainly on weekends",
+   "visit": "1-2 hours",
+   "tip": "Five minutes on foot from Umegaoka Station.",
+   "fee": "Free",
+   "sources": [
+    "https://everythingtokyo.jp/events/setagaya-plum-festival/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11362060",
+   "verdict": "worth",
+   "name": "Setagaya Park",
+   "local": "世田谷公園",
+   "cat": "nature",
+   "why": "A large park near Sangenjaya with a pool and sports grounds, plus a mini steam train and a retired locomotive for children to play on.",
+   "do": [
+    "Ride the mini steam train",
+    "Play on the retired steam locomotive",
+    "Swim in the park pool"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3892314",
+   "verdict": "worth",
+   "name": "Setagaya Art Museum",
+   "local": "世田谷美術館",
+   "cat": "museum",
+   "why": "A collection of more than 18,000 works by local and international artists sits inside Kinuta Park.",
+   "do": [
+    "See collection and special exhibitions",
+    "Attend a concert, screening or workshop"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Three annex galleries sit in other Setagaya neighbourhoods.",
+   "hours": "10:00-18:00, closed Mon",
+   "fee": "Varies by exhibition",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/614/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q4388776",
+   "verdict": "worth",
+   "name": "Kinuta Park",
+   "local": "砧公園",
+   "cat": "nature",
+   "why": "About 840 cherry trees ring wide lawns that fill with families for picnics in blossom season.",
+   "do": [
+    "Picnic with families under the cherry trees",
+    "Look for birds at the bird sanctuary",
+    "Cycle or use the children's play areas"
+   ],
+   "best": "Cherry blossom season",
+   "visit": "2-3 hours",
+   "tip": "About 20 minutes on foot from Yoga Station.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/901/index.html"
+   ],
+   "level": "some"
   }
  ]
 }

@@ -79,11 +79,6 @@
    "skip": "judged not worth a detour: A serene Bunkyo temple with an azalea garden, lovely if you are in the Ikebukuro and Otsuka area but not a cross-city trip."
   },
   {
-   "id": "Q1760591",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Serene Confucian temple and shogunate school site built in 1690 in woods near Ochanomizu, a minor historic stop with Kanda Shrine."
-  },
-  {
    "id": "Q733748",
    "verdict": "skip",
    "dup": "Q564554"
@@ -184,19 +179,9 @@
    "level": "rich"
   },
   {
-   "id": "Q496733",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A looking-heavy museum beside Tokyo Dome that will delight baseball fans but is skippable for anyone else."
-  },
-  {
    "id": "Q2928236",
    "verdict": "skip",
    "skip": "judged not worth a detour: A city hall with a free 25th-floor observation deck, a decent view if you are at Tokyo Dome but not a place to send a traveller."
-  },
-  {
-   "id": "Q11381448",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Quiet Tokugawa temple with a small garden; nice if passing Koishikawa, not a trip in itself."
   },
   {
    "id": "Q564554",
@@ -624,6 +609,64 @@
     "https://micetimes.jp/korakuen-hall-renewal",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
    ]
+  },
+  {
+   "id": "Q11381448",
+   "verdict": "worth",
+   "name": "Denzū-in",
+   "local": "伝通院",
+   "cat": "religious",
+   "why": "A Tokugawa family temple holding the grave of Ieyasu's mother, also the setting of Nagai Kafū's story 'Denzūin'.",
+   "do": [
+    "Visit the grave of Ieyasu's mother",
+    "See the temple halls"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
+    "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q496733",
+   "verdict": "worth",
+   "name": "Baseball Hall of Fame and Museum",
+   "local": "野球殿堂",
+   "cat": "museum",
+   "why": "Inside Tokyo Dome, a museum traces Japanese baseball history, with a hall of fame honouring players who shaped the professional game.",
+   "do": [
+    "See exhibits on Japanese baseball history",
+    "Find Hall of Fame honorees inside the dome"
+   ],
+   "visit": "1 hour",
+   "hours": "10:00–17:00, to 18:00 on game days",
+   "fee": "¥800",
+   "sources": [
+    "https://www.japan-guide.com/e/e3039.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1760591",
+   "verdict": "worth",
+   "name": "Yushima Seido",
+   "local": "湯島聖堂",
+   "cat": "religious",
+   "why": "A Confucius shrine covered in black lacquer, built around the shogunate's academy and still holding a bronze statue of Confucius.",
+   "do": [
+    "View the black-lacquered halls and statue",
+    "Enter the main hall on weekends"
+   ],
+   "visit": "30 min",
+   "hours": "9:30–17:00, to 16:00 in winter",
+   "fee": "Free; ¥200 for main hall on weekends",
+   "sources": [
+    "https://www.japan-guide.com/e/e3074.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "look"
   }
  ]
 }

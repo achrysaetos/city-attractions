@@ -180,11 +180,6 @@
    "level": "some"
   },
   {
-   "id": "Q3329572",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A Japanese-painting museum in Hiroo to visit when an exhibition appeals, otherwise a look-only gallery."
-  },
-  {
    "id": "Q11561670",
    "verdict": "worth",
    "name": "Shibuya Hikarie",
@@ -286,11 +281,6 @@
    "level": "some"
   },
   {
-   "id": "Q1770607",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Fashion mall on Omotesando; fine to browse if in Harajuku, not worth a trip."
-  },
-  {
    "id": "Q8011176",
    "verdict": "skip",
    "skip": "ordinary avenue"
@@ -315,24 +305,9 @@
    "level": "some"
   },
   {
-   "id": "Q6128676",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A small rotating anime exhibition and pop-up shop in Shibuya MODI worth 20 minutes for fans, not a destination for others."
-  },
-  {
    "id": "Q5364749",
    "verdict": "skip",
    "skip": "shopping mall terrace with restaurants"
-  },
-  {
-   "id": "Q1710283",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Japan's largest mosque in Ottoman style with a Turkish culture centre in Yoyogi-Uehara, a short visit if nearby rather than a traveller destination."
-  },
-  {
-   "id": "Q685328",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Cylindrical youth-fashion mall in Shibuya worth a browse for shoppers but a generic mall for most travellers"
   },
   {
    "id": "Q11561690",
@@ -1022,6 +997,154 @@
     "https://www.sakuratei.co.jp/",
     "https://tokyocheapo.com/restaurant/sakuratei",
     "https://en.wikivoyage.org/wiki/Tokyo/Harajuku"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q685328",
+   "verdict": "worth",
+   "name": "Shibuya 109",
+   "local": "渋谷109",
+   "cat": "architecture",
+   "why": "A trend-setting fashion complex for young women with more than a hundred boutiques on ten floors, long treated as an emblem of Shibuya.",
+   "do": [
+    "Browse the boutiques across ten floors",
+    "Shop for the latest youth fashion"
+   ],
+   "hours": "10:00–21:00, restaurants 11:00–21:00",
+   "sources": [
+    "https://www.japan-guide.com/e/e3007.html",
+    "https://www.gotokyo.org/en/spot/66/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q16944532",
+   "verdict": "worth",
+   "name": "Former Asakura House",
+   "local": "旧朝倉家住宅",
+   "cat": "historic",
+   "img": "Kyu Asakura House 20241020.jpg",
+   "lat": 35.647489,
+   "lon": 139.700925,
+   "coords": "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%9C%9D%E5%80%89%E5%AE%B6%E4%BD%8F%E5%AE%85",
+   "why": "A 1919 wooden mansion and strolling garden, an Important Cultural Property preserved beside Hillside Terrace in Daikanyama.",
+   "do": [
+    "Tour the Japanese and Western-style rooms",
+    "Walk the garden with seasonal flowers"
+   ],
+   "best": "Spring azaleas or autumn leaves",
+   "visit": "30–45 min",
+   "hours": "10:00–18:00, to 16:30 Nov–Feb; closed Mon",
+   "fee": "¥100",
+   "sources": [
+    "https://www.japan-guide.com/e/e3007_daikanyama.html",
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-daikanyama",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/daikanyama/index.html",
+    "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%9C%9D%E5%80%89%E5%AE%B6%E4%BD%8F%E5%AE%85"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q3329572",
+   "verdict": "worth",
+   "name": "Yamatane Museum of Art",
+   "local": "山種美術館",
+   "cat": "museum",
+   "why": "Japan's first museum devoted to nihonga painting, holding works by Hayami Gyoshu and later Japanese-style painters.",
+   "do": [
+    "See Hayami Gyoshu paintings in the collection",
+    "Visit a rotating nihonga exhibition"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1 hour",
+   "hours": "10:00–17:00, entry to 16:30",
+   "sources": [
+    "https://www.yamatane-museum.jp/english/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1770607",
+   "verdict": "worth",
+   "name": "Laforet Harajuku",
+   "local": "ラフォーレ原宿",
+   "cat": "architecture",
+   "why": "A trend-setting seven-floor fashion complex in Harajuku aimed mainly at young women, with events and exhibitions on the top floor.",
+   "do": [
+    "Browse seven floors of fashion boutiques",
+    "Catch an event on the top floor"
+   ],
+   "hours": "11:00–20:00",
+   "sources": [
+    "https://www.japan-guide.com/e/e3006.html",
+    "https://www.gotokyo.org/en/spot/35/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1710283",
+   "verdict": "worth",
+   "name": "Tokyo Mosque",
+   "local": "東京ジャーミイ",
+   "cat": "religious",
+   "why": "An Ottoman-style mosque and Turkish culture centre in Ōyama-chō, with a prayer hall, café and bookstore.",
+   "do": [
+    "Join the free weekend guided tour",
+    "Drink coffee at the culture centre café"
+   ],
+   "best": "Weekends for the guided tour",
+   "visit": "1 hour",
+   "tip": "Free guided tours run Saturday, Sunday and holidays from 14:30.",
+   "sources": [
+    "https://www.tokyocamii.org/",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/yoyogi/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q862884",
+   "verdict": "worth",
+   "name": "Tokyo Photographic Art Museum",
+   "local": "東京都写真美術館",
+   "cat": "museum",
+   "img": "Tokyo Metropolitan Museum of Photography entrance 2011 January.jpg",
+   "lat": 35.6417,
+   "lon": 139.7132,
+   "coords": "https://en.wikipedia.org/wiki/Tokyo_Photographic_Art_Museum",
+   "why": "Tokyo's main photography museum in Yebisu Garden Place, showing rotating exhibitions from a large permanent collection.",
+   "do": [
+    "See a photography exhibition",
+    "Browse the museum shop for art books"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Ebisu",
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-ebisu-restaurants-cafes-bars-and-shops",
+    "https://en.wikipedia.org/wiki/Tokyo_Photographic_Art_Museum"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q6128676",
+   "verdict": "worth",
+   "name": "Tokyo Anime Center",
+   "local": "東京アニメセンター",
+   "cat": "museum",
+   "why": "Rotating exhibitions on anime, manga and games, with pop-up shops and character goods, on the second floor of Shibuya MODI.",
+   "do": [
+    "See the current anime or game exhibition",
+    "Browse pop-up shops and character goods"
+   ],
+   "hours": "11:00–19:00, varies by exhibition",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shibuya",
+    "https://tokyoanimecenter.jp/en/about/shibuya"
    ],
    "level": "some"
   }

@@ -28,11 +28,6 @@
    "dup": "Q6631907"
   },
   {
-   "id": "Q242803",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A vast, historically weighty shrine worth seeing if history interests you or you are nearby, but essentially a look-and-walk visit."
-  },
-  {
    "id": "Q500681",
    "verdict": "essential",
    "name": "Imperial Palace",
@@ -96,16 +91,6 @@
    "visit": "Half a day",
    "tip": "Check voltage and warranty terms on electronics sold for the Japanese market.",
    "level": "rich"
-  },
-  {
-   "id": "Q2660430",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Picturesque Nikolai-do cathedral by Ochanomizu, mostly a look from outside."
-  },
-  {
-   "id": "Q1338856",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Imposing parliament building to look at or tour on a weekday if nearby Nagatacho, but mostly just looking."
   },
   {
    "id": "Q386246",
@@ -173,11 +158,6 @@
    "level": "some"
   },
   {
-   "id": "Q2855971",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Yasukuni Shrine's war-artifact museum rewards only those already visiting the shrine with a specific history interest."
-  },
-  {
    "id": "Q5369428",
    "verdict": "skip",
    "skip": "judged not worth a detour: A historic Imperial Palace gate you view from the moat for two minutes on a palace walk, not a destination in itself."
@@ -221,19 +201,9 @@
    "skip": "look-only sight that 2 of the major guides feature"
   },
   {
-   "id": "Q1378533",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Central Tokyo's oldest Western-style park is a pleasant green break near Ginza, but not a destination in itself."
-  },
-  {
    "id": "Q1376701",
    "verdict": "skip",
    "skip": "judged not worth a detour: A handy Ginza-side station and shopping district, but the neighbourhood label itself is not a place to send a traveller."
-  },
-  {
-   "id": "Q1075966",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A pleasant moated park by the Budokan and National Museum of Modern Art, worth a stroll if you are already in Kitanomaru."
   },
   {
    "id": "Q338861",
@@ -290,11 +260,6 @@
     "https://www.japan-guide.com/e/e3003.html"
    ],
    "level": "some"
-  },
-  {
-   "id": "Q10855424",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Hands-on science museum in Kitanomaru Park aimed largely at school groups and children, fine if nearby but not an adult destination."
   },
   {
    "id": "Q2404952",
@@ -458,11 +423,6 @@
    "skip": "site of a closed college"
   },
   {
-   "id": "Q3788883",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Somber exhibits on wartime and postwar daily life in Kudanshita, mostly in Japanese and only compelling for history buffs."
-  },
-  {
    "id": "Q11524717",
    "verdict": "worth",
    "name": "Tokyo Daijingu",
@@ -480,11 +440,6 @@
    "visit": "30 min",
    "hours": "6:00–21:00",
    "level": "some"
-  },
-  {
-   "id": "Q3815458",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Red-brick Marunouchi art museum reopened in November 2024; go only if the current exhibition appeals."
   },
   {
    "id": "Q11480479",
@@ -613,11 +568,6 @@
    "visit": "1–2 hours",
    "tip": "The restaurant specialises only in monkfish dishes.",
    "level": "some"
-  },
-  {
-   "id": "Q115265693",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Gallery inside Tokyo Station's Marunouchi building that is only as good as its current exhibition, best as a drop-in when passing through."
   },
   {
    "id": "Q111948762",
@@ -1081,6 +1031,227 @@
    "lat": 35.695808,
    "lon": 139.758668,
    "coords": "https://www.timeout.com/tokyo/bars-and-pubs/yon"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Maruzen Marunouchi",
+   "local": "丸善丸の内本店",
+   "cat": "neighborhood",
+   "geocode": "丸善丸の内本店",
+   "why": "Bookstore occupying four floors of Marunouchi Oazo opposite Tokyo Station, with a large foreign-language section.",
+   "do": [
+    "Browse four floors of books and foreign titles"
+   ],
+   "sources": [
+    "https://www.japan-guide.com/e/e3037.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q3815458",
+   "verdict": "worth",
+   "name": "Mitsubishi Ichigokan Museum",
+   "local": "三菱一号館美術館",
+   "cat": "museum",
+   "why": "19th-century Western art shown in a rebuilt 1894 brick office block, Marunouchi's first Western-style building.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3054_art.html",
+    "https://www.japan-guide.com/e/e3037.html"
+   ],
+   "do": [
+    "See 19th-century Western paintings",
+    "Browse exhibitions in the brick museum"
+   ],
+   "visit": "1 hour",
+   "hours": "10:00–18:00, Fri to 20:00; closed Mon",
+   "level": "some"
+  },
+  {
+   "id": "Q2660430",
+   "verdict": "worth",
+   "name": "Holy Resurrection Cathedral",
+   "local": "ニコライ堂",
+   "cat": "religious",
+   "why": "Russian Orthodox cathedral with a green dome and bell tower, rebuilt in 1929 beside Ochanomizu station.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3074.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   ],
+   "do": [
+    "Admire the dome and bell tower from street",
+    "Step inside during afternoon opening hours"
+   ],
+   "visit": "30 min",
+   "tip": "Interior opening hours are short and irregular closing days occur.",
+   "hours": "13:00–16:00; to 15:30 Oct–Mar",
+   "fee": "¥300 donation",
+   "level": "look"
+  },
+  {
+   "id": "Q1378533",
+   "verdict": "worth",
+   "name": "Hibiya Park",
+   "local": "日比谷公園",
+   "cat": "nature",
+   "why": "Japan's first modern Western-style park, opened in 1903, with fountains, flower beds and lawns near the palace moat.",
+   "sources": [
+    "https://visit-chiyoda.tokyo/app/en/spot/detail/444",
+    "https://visit-chiyoda.tokyo/app/en/area"
+   ],
+   "do": [
+    "Walk first and second flower gardens",
+    "See large fountain south of park",
+    "Watch blossom around Kumogata Pond"
+   ],
+   "best": "Mid-May to mid-June for roses; April for blossom",
+   "visit": "1–2 hours",
+   "level": "some"
+  },
+  {
+   "id": "Q242803",
+   "verdict": "worth",
+   "name": "Yasukuni Shrine",
+   "local": "靖国神社",
+   "cat": "religious",
+   "why": "Shrine honouring about 2.5 million war dead, politically controversial and set among hundreds of cherry trees.",
+   "sources": [
+    "https://www.japan-guide.com/e/e2321.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   ],
+   "do": [
+    "Walk the shrine approach under cherry trees",
+    "See Tokyo's representative cherry tree",
+    "Visit the Yūshūkan museum beside the shrine"
+   ],
+   "best": "Late March to early April for cherry blossoms",
+   "visit": "1 hour",
+   "hours": "6:00–18:00; to 17:00 Nov–Feb",
+   "fee": "Free",
+   "level": "some"
+  },
+  {
+   "id": "Q3788883",
+   "verdict": "worth",
+   "name": "National Showa Memorial Museum",
+   "local": "昭和館",
+   "cat": "museum",
+   "why": "Everyday life in wartime and postwar Japan told through clothes, letters and newsreels, with an English audio guide.",
+   "do": [
+    "See wartime clothes, letters and goods",
+    "Watch newsreels in film room"
+   ],
+   "visit": "1 hour",
+   "hours": "10:00–17:30; closed Mon",
+   "fee": "¥400",
+   "sources": [
+    "https://www.lonelyplanet.com/points-of-interest/national-showa-memorial-museum/1308435",
+    "https://www.japan.travel/en/spot/1720/",
+    "https://www.gotokyo.org/en/spot/646/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q2855971",
+   "verdict": "worth",
+   "name": "Yūshūkan",
+   "local": "遊就館",
+   "cat": "museum",
+   "why": "War museum beside Yasukuni Shrine presenting Japan's wars from a conservative Japanese perspective, with English information.",
+   "sources": [
+    "https://www.japan-guide.com/e/e2321.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   ],
+   "do": [
+    "See kamikaze letters and human torpedo",
+    "Read English panels on Pacific War"
+   ],
+   "visit": "1 hour",
+   "tip": "Exhibits reflect a conservative Japanese viewpoint on the wars.",
+   "hours": "9:00–16:30",
+   "fee": "¥1,000",
+   "level": "some"
+  },
+  {
+   "id": "Q1075966",
+   "verdict": "worth",
+   "name": "Kitanomaru Park",
+   "local": "北の丸公園",
+   "cat": "nature",
+   "why": "Wooded former castle bailey north of the palace, holding the Budokan, Science Museum and modern art museum.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
+    "https://tokyocheapo.com/entertainment/sightseeing/tokyo-imperial-palace-guide"
+   ],
+   "do": [
+    "Walk shaded paths around moat and lake",
+    "Rent paddle boat on moat in season",
+    "Enter park through old Edo gates"
+   ],
+   "best": "April to November for paddle boats on the moat",
+   "visit": "1–2 hours",
+   "level": "some"
+  },
+  {
+   "id": "Q10855424",
+   "verdict": "worth",
+   "name": "Science Museum",
+   "local": "科学技術館",
+   "cat": "museum",
+   "why": "Four floors of hands-on science and technology exhibits, from bicycle tech and driving simulators to construction and energy.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/435/index.html"
+   ],
+   "do": [
+    "Try driving and vehicle simulators",
+    "Test hands-on construction exhibits",
+    "Explore four floors of science displays"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Many displays are in Japanese, with English-caption rooms and guides available.",
+   "hours": "9:30–16:50; closed some Wednesdays",
+   "fee": "¥950",
+   "level": "rich"
+  },
+  {
+   "id": "Q115265693",
+   "verdict": "worth",
+   "name": "Tokyo Station Gallery",
+   "local": "東京ステーションギャラリー",
+   "cat": "museum",
+   "why": "Temporary art exhibitions inside the historic Marunouchi station building, with about five shows a year.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/128/index.html"
+   ],
+   "do": [
+    "See temporary exhibition in station building"
+   ],
+   "visit": "1 hour",
+   "tip": "Admission varies by exhibition, and the gallery closes between shows.",
+   "hours": "10:00–18:00, Fri to 20:00; closed Mon",
+   "level": "some"
+  },
+  {
+   "id": "Q1338856",
+   "verdict": "worth",
+   "name": "National Diet Building",
+   "local": "国会議事堂",
+   "cat": "architecture",
+   "why": "Pyramid-roofed parliament built from Japanese materials, fronted by broad lawns in Nagatacho.",
+   "sources": [
+    "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/tours.htm",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   ],
+   "do": [
+    "Join the free English House tour",
+    "Photograph the chamber from the guided route"
+   ],
+   "best": "Weekday afternoons for the English tour",
+   "visit": "1 hour",
+   "tip": "English tours need advance email booking and a passport; security checks apply.",
+   "fee": "Free",
+   "level": "some"
   }
  ]
 }
