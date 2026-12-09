@@ -4,70 +4,18 @@
  "places": [
   {
    "id": "Q13714801",
-   "verdict": "worth",
-   "name": "Dongping National Forest Park",
-   "local": "东平国家森林公园",
-   "cat": "nature",
-   "why": "Shanghai's largest planted forest covers 358 hectares with lakes, wisteria corridors and themed gardens set among dense woodland.",
-   "do": [
-    "Try plane rides and shark-reef battle boats",
-    "Barbecue and camp in the forest clearing",
-    "Meet deer, swans and peacocks on forest paths"
-   ],
-   "best": "Spring and autumn, for blossom and cooler forest walks",
-   "visit": "Half a day",
-   "tip": "Allow extra time for the long island bus journey from the city.",
-   "img": "Dongping_Na_Fo_Park_01.jpg",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Chongming",
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
-    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html",
-    "https://en.wikipedia.org/wiki/Dongping_National_Forest_Park"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Shanghai's biggest forest park on Chongming, a long excursion unless you are already on the island."
   },
   {
    "id": "Q287380",
-   "verdict": "worth",
-   "name": "Changxing Island",
-   "local": "长兴岛",
-   "cat": "neighborhood",
-   "why": "Citrus orchards, riverside cycling paths and a large country park make a quiet day trip across the Yangtze tunnel-bridge.",
-   "do": [
-    "Cycle the riverside paths between citrus orchards",
-    "Pick citrus fruit in the orchards in season",
-    "Camp and boat along the island's lakes and lanes"
-   ],
-   "visit": "Half a day",
-   "tip": "Rent a scooter or bicycle on the island for the long distances.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Chongming",
-    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html",
-    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large rural Yangtze island; only pays off as a planned cycling or farm day trip, not a casual stop."
   },
   {
    "id": "Q15897605",
-   "verdict": "worth",
-   "name": "Chongming Confucian Temple",
-   "local": "崇明学宫",
-   "cat": "religious",
-   "why": "The largest Confucian temple complex in the Shanghai area houses a museum of island history, ancient boats and folk customs.",
-   "do": [
-    "Walk the gate, pond and bridge sequence",
-    "Explore boat and folk-custom halls",
-    "Read the museum panels on island history"
-   ],
-   "best": "Tuesday to Sunday mornings",
-   "visit": "1 hour",
-   "img": "Confucian_temple_statues.jpg",
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E5%B4%87%E6%98%8E%E5%AD%A6%E5%AE%AB",
-    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
-    "https://zh.wikivoyage.org/wiki/%E4%B8%8A%E6%B5%B7/%E5%B4%87%E6%98%8E"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Chongming's historic temple-school complex in Chengqiao is worth a look only if already touring the island town."
   },
   {
    "id": "w421475292",
@@ -79,71 +27,18 @@
   },
   {
    "id": "r13745975",
-   "verdict": "gem",
-   "name": "Xisha National Wetland Park",
-   "local": "西沙国家湿地公园",
-   "cat": "nature",
-   "why": "Boardwalks cross tidal flats and reed beds to a water forest of trees standing in shallow water, with sunset over the Yangtze.",
-   "do": [
-    "Walk boardwalks through reeds and tidal flats",
-    "Take a boat ride into the water forest",
-    "Watch sunset over the Yangtze from the shore"
-   ],
-   "best": "Late afternoon, for sunset over the Yangtze",
-   "visit": "2–3 hours",
-   "tip": "Check tide times; the park closes during spring tides.",
-   "img": "西沙湿地，崇明，上海 Chongming, ShangHai 06-04-13 - panoramio.jpg",
-   "sources": [
-    "https://www.smartshanghai.com/event/1-day-trip-chongming-island-xisha-wetland-hiking-and-water-forest-canoeing-at-chongming-island-shanghai-2026-06-28",
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
-    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
-    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A 6.8-kilometre boardwalk through Chongming's west wetlands is pleasant on a Chongming trip, but Dongtan is the bigger draw."
   },
   {
    "id": "w451842931",
-   "verdict": "worth",
-   "name": "Changxing Island Country Park",
-   "local": "长兴岛郊野公园",
-   "cat": "nature",
-   "why": "A large country park with fir woodland, lawns, a lake and activity zones for karting, adventure courses and farm picking.",
-   "do": [
-    "Cross suspension bridges on the adventure courses",
-    "Race the off-road kart track at the park",
-    "Pick strawberries and orchard fruit in season"
-   ],
-   "best": "Spring, for strawberry picking in the fields",
-   "visit": "Half a day",
-   "img": "长兴岛郊野公园月季花海 01.jpg",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
-    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Huge free country park on Changxing Island; great for a cycling day trip, too far for a casual visit."
   },
   {
    "id": "w412904907",
-   "verdict": "worth",
-   "name": "Mingzhu Lake Park",
-   "local": "明珠湖公园",
-   "cat": "nature",
-   "why": "A natural lake with woodland shores, boating and a daily release of wild geese over the water.",
-   "do": [
-    "Ride a boat from the northern pier",
-    "Watch the daily wild goose release",
-    "Feed the wild geese at the lake shore"
-   ],
-   "best": "Late morning, for the 10:30 goose release",
-   "visit": "1–2 hours",
-   "tip": "The goose release runs daily at 10:30 and 14:00.",
-   "img": "崇明岛明珠湖.jpg",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
-    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
-    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Wetland lake park on Chongming Island; only as part of a Chongming day trip."
   },
   {
    "id": "w1069602705",
@@ -179,198 +74,23 @@
   },
   {
    "id": "w413843901",
-   "verdict": "worth",
-   "name": "Xincheng Park",
-   "local": "崇明新城公园",
-   "cat": "nature",
-   "why": "A lakeside ecological park in Chongming New Town with a waterside stage, green buildings and sunset views over the water.",
-   "do": [
-    "Jog the lake paths at sunset",
-    "Walk the waterside stage area",
-    "Watch sunset over the lake"
-   ],
-   "best": "Evening, for sunset over the lake",
-   "visit": "1 hour",
-   "sources": [
-    "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Ordinary new-town park in Chongming's county seat, with nothing to draw a Shanghai traveller there."
   },
   {
    "id": "w1016550190",
-   "verdict": "worth",
-   "name": "Ruihua Orchard",
-   "local": "光明瑞华果园",
-   "cat": "nature",
-   "why": "More than 1,500 mu of orchard park with spring peach blossom, strawberry picking, fishing and barbecue areas.",
-   "do": [
-    "Pick strawberries under overhead vines in spring",
-    "Barbecue at the self-service barbecue area",
-    "Fish in the leisure angling area"
-   ],
-   "best": "March and April, for peach blossom and strawberries",
-   "visit": "Half a day",
-   "fee": "CNY 50",
-   "sources": [
-    "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html",
-    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth it: Commercial picking orchard in Chongming — a seasonal farm visit, not a sight worth travelling to Chongming for alone."
   },
   {
    "id": "w413345691",
-   "verdict": "worth",
-   "name": "Yingzhou Park",
-   "local": "瀛洲公园",
-   "cat": "nature",
-   "why": "A small riverside park opposite Chongming Academy where locals gather for tai chi, chess and Yueju opera under dense trees by the dock.",
-   "do": [
-    "Watch tai chi, chess and Yueju opera by the dock",
-    "Stroll to the river along the shaded corridors",
-    "Sit in the pavilion corridor by the dock"
-   ],
-   "visit": "30 min",
-   "tip": "Combine with Chongming Academy across Aoshan Road.",
-   "sources": [
-    "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Ordinary riverside park in Chongming's county seat with no sights to draw a traveller across the island."
   },
   {
    "id": "w1017022247",
-   "verdict": "worth",
-   "name": "Lotus Expo Garden",
-   "local": "荷花博览园",
-   "cat": "nature",
-   "why": "Hundreds of lotus varieties fill ponds in western Chongming, flowering in a compact seasonal display each summer.",
-   "do": [
-    "Walk pond paths among flowering lotus",
-    "Ride the small train loop around the ponds in summer",
-    "Fish for crayfish in the ponds in summer"
-   ],
-   "best": "Mid-June to August, at peak lotus bloom",
-   "visit": "1 hour",
-   "sources": [
-    "https://www.shobserver.com/sgh/detail?id=4018713",
-    "https://shcm.gov.cn/wwb/011010/011010001/011010001001/20240719/1b956204-9353-4c9b-b43e-a6e180d79cfa.html"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Jiangnan Sanmin Cultural Village",
-   "local": "江南三民文化村",
-   "cat": "neighborhood",
-   "lat": 31.69559,
-   "lon": 121.48763,
-   "coords": "https://www.openstreetmap.org/way/1533914522",
-   "why": "A Jiangnan folk-culture village preserves homespun weaving, dragon displays and local crafts in halls and courtyards.",
-   "do": [
-    "Weave on old looms in the homespun cloth museum",
-    "Rub ink over a carved dragon board to take home",
-    "Explore the dragon palace and carved board halls"
-   ],
-   "best": "March, during Dragon Head festival events",
-   "visit": "1–2 hours",
-   "fee": "CNY 60",
-   "sources": [
-    "https://www.timeoutshanghai.com/venue/Travel/67912/Jiangnan-Sanmin-Traditional-Village.html",
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
-    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
-   "name": "Shou'an Temple and Jin'ao Hill",
-   "local": "寿安寺金鳌山景区",
-   "cat": "religious",
-   "lat": 31.616642,
-   "lon": 121.41727,
-   "coords": "https://www.openstreetmap.org/way/1369777292",
-   "why": "Chongming's oldest temple grows around a Jiangnan garden on an artificial turtle-shaped hill, with lotus ponds and bamboo groves.",
-   "do": [
-    "Copy scriptures in the open scripture room",
-    "Eat vegetarian lunch from 11:00 at the temple",
-    "Stroll the Jin'ao Hill garden paths and pagoda"
-   ],
-   "best": "Morning, ahead of the 11:00 vegetarian lunch",
-   "visit": "1 hour",
-   "tip": "Vegetarian lunch is served from 11:00 to 11:30, subject to availability.",
-   "fee": "Free",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20250317/2b92a6519c0e4febae732b6d7c264a86.html",
-    "https://en.wikipedia.org/wiki/Shou%27an_Temple_Chongming",
-    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
-   "qid": "Q1834296",
-   "verdict": "worth",
-   "name": "Hengsha Island",
-   "local": "横沙岛",
-   "cat": "neighborhood",
-   "lat": 31.3375,
-   "lon": 121.837222,
-   "coords": "https://www.wikidata.org/wiki/Q1834296",
-   "why": "A ferry-only island at the Yangtze mouth keeps 1980s Shanghai farm lanes, a giant rice-field picture and orchard farms, with quiet roads for a full loop ride.",
-   "do": [
-    "Cycle the quiet lanes between ponds and orchards",
-    "Pick fruit and vegetables at Yuanchu Huaixin Farm",
-    "Drink coffee and snack at the farm"
-   ],
-   "visit": "Full day",
-   "sources": [
-    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html",
-    "https://en.wikipedia.org/wiki/Hengsha_Island"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Qian Xiaoju Creative Farm",
-   "local": "前小桔创意农场",
-   "cat": "entertainment",
-   "gcj": [
-    31.407125,
-    121.698192
-   ],
-   "coords": "https://www.trip.com/travel-guide/attraction/shanghai/qianxiaoju-chuangyi-farm-32950106",
-   "why": "A citrus farm on Changxing Island runs hands-on Chongming craft sessions, from homespun appliqué and tie-dye to stove-flower painting, alongside orange picking and farm animals.",
-   "do": [
-    "Make homespun appliqué and tie-dye a T-shirt",
-    "Try stove-flower painting and clay flower pots",
-    "Pick oranges and meet small farm animals"
-   ],
-   "visit": "Half a day",
-   "sources": [
-    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Yingdong Village",
-   "local": "瀛东村",
-   "cat": "neighborhood",
-   "geocode": "瀛东村",
-   "why": "A farming village on Chongming's east coast greets Shanghai's earliest sunrise, with paddleboards and kayaks on its water park and camping under dark summer skies.",
-   "do": [
-    "Watch sunrise at Shanghai's earliest sunrise spot",
-    "Paddle a board or kayak on the village water park",
-    "Camp out and stargaze on summer nights"
-   ],
-   "visit": "2-3 hours",
-   "sources": [
-    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Seasonal lotus garden in far north Baoshan; lovely in lotus season, just a pond park otherwise."
   },
   {
    "id": null,
@@ -378,7 +98,10 @@
    "name": "Shanyi Lou",
    "local": "善意楼",
    "cat": "food",
-   "gcj": [31.6266185, 121.3952243],
+   "gcj": [
+    31.6266185,
+    121.3952243
+   ],
    "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/136413737.html",
    "why": "A popular Chengqiao bakery for Chongming rice cakes and rice wine, where bakers experiment with new rice desserts and mooncake variations.",
    "do": [

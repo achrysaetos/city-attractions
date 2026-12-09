@@ -67,22 +67,8 @@
   },
   {
    "id": "Q80813",
-   "verdict": "worth",
-   "name": "Jinmao Tower",
-   "local": "金茂大厦",
-   "cat": "view",
-   "why": "An 88-floor tower with a 31-storey atrium, an 88th-floor deck and an outdoor skywalk 340 metres above the street.",
-   "do": [
-    "Walk the outdoor skywalk on the 88th floor",
-    "Use the 88th-floor observation deck",
-    "Drink at Cloud 9 on floor 87"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
-   ],
-   "visit": "1 hour",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Iconic Lujiazui tower, but its 88th-floor deck is just a view platform — Shanghai Tower and the North Bund give better skyline payoffs."
   },
   {
    "id": "Q855376",
@@ -170,21 +156,8 @@
   },
   {
    "id": "Q10868005",
-   "verdict": "worth",
-   "name": "Maglev Museum",
-   "local": "上海磁浮交通科技馆",
-   "cat": "museum",
-   "why": "A museum on the first floor of Longyang Road maglev station covers the history and technology of magnetic levitation in five sections over 1,250 square metres.",
-   "do": [
-    "Walk through the five exhibition sections",
-    "See how the Shanghai maglev line works",
-    "Combine the museum with a maglev ride to the airport"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-    "http://www.smtdc.com/en/xnlv5.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small interactive maglev museum free with a same-day maglev ticket at Longyang Road — a fun 20 minutes if riding the Airport Express, not a destination itself."
   },
   {
    "id": "Q973987",
@@ -378,22 +351,8 @@
   },
   {
    "id": "Q23825",
-   "verdict": "worth",
-   "name": "Oriental Art Center",
-   "local": "上海东方艺术中心",
-   "cat": "entertainment",
-   "why": "Five glass petal halls shaped like a butterfly orchid rise off Century Avenue, housing concert and opera halls plus an antique music box gallery.",
-   "do": [
-    "Visit the antique music box and automata gallery",
-    "Watch a concert in the petal-shaped halls",
-    "Enter the exhibition hall on the second floor"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
-    "https://en.wikipedia.org/wiki/Oriental_Art_Center"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Major Pudong concert/performance venue — go only for a specific show you are booked for, as the building alone is not a sight."
   },
   {
    "id": "Q1365598",
@@ -402,21 +361,8 @@
   },
   {
    "id": "Q10867792",
-   "verdict": "worth",
-   "name": "Bund Sightseeing Tunnel",
-   "local": "上海外滩观光隧道",
-   "cat": "entertainment",
-   "why": "Five-minute automated pod ride under the Huangpu River between the Bund and Lujiazui, through a tunnel lit with coloured lights.",
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
-    "https://www.timeoutshanghai.com/features/Around_Town-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html"
-   ],
-   "do": [
-    "Ride the pod from the Bund to Pudong",
-    "Cross under the Huangpu River by tunnel"
-   ],
-   "visit": "15 min",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Campy light-show cable car under the Huangpu, fun kitsch if you are already on the Bund but overpriced as a trip."
   },
   {
    "id": "w490617201",
@@ -425,25 +371,8 @@
   },
   {
    "id": "Q15893841",
-   "verdict": "worth",
-   "name": "Binjiang Forest Park",
-   "local": "滨江森林公园",
-   "cat": "nature",
-   "why": "Riverfront woods and wetlands at the Yangtze mouth spread over 241 hectares, with spring flower areas.",
-   "do": [
-    "Walk the ecological forest paths",
-    "Visit the spring flower areas",
-    "Walk to the river viewing platform"
-   ],
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E6%BB%A8%E6%B1%9F%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD",
-    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA"
-   ],
-   "best": "Spring for the flower areas",
-   "visit": "Half a day",
-   "tip": "Buses from metro stations are infrequent, so check return times first.",
-   "img": "上海滨江森林公园 09.jpg",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large Yangtze-side forest park in Pudong's Gaoqiao for cycling and walking; nice if you are in the north-east."
   },
   {
    "id": "Q847819",
@@ -507,21 +436,8 @@
   },
   {
    "id": "Q109346936",
-   "verdict": "worth",
-   "name": "Shanghai Urban History and Development Museum",
-   "local": "上海城市历史发展陈列馆",
-   "cat": "museum",
-   "why": "Old Shanghai is recreated in the base of the Oriental Pearl Tower, from treaty-port streets to modern development, in galleries included with tower admission.",
-   "do": [
-    "See bronze lions from the old HSBC building",
-    "Walk from old city walls to treaty-port Shanghai",
-    "Find the Armstrong cannon made by the Jiangnan Arsenal"
-   ],
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
-    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9F%8E%E5%B8%82%E5%8E%86%E5%8F%B2%E5%8F%91%E5%B1%95%E9%99%88%E5%88%97%E9%A6%86"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large history museum in the Oriental Pearl Tower base with ageing displays — fine if already at the Pearl Tower, not a must-see."
   },
   {
    "id": "Q127598344",
@@ -708,42 +624,13 @@
   },
   {
    "id": "n4719781191",
-   "verdict": "gem",
-   "name": "Xinchang Ancient Town",
-   "local": "新场古镇",
-   "cat": "neighborhood",
-   "why": "A preserved water town with Ming, Qing and Republic buildings, stone embankments and arch bridges in south Pudong.",
-   "do": [
-    "Walk Xinchang Old Street by the canals",
-    "Cross the old arch bridges",
-    "Find the Lust, Caution filming street"
-   ],
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA",
-    "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9C%BA%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)"
-   ],
-   "visit": "Half a day",
-   "img": "Xinchang.jpg",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Pleasant lived-in water town in south Pudong, but a long detour unless you are already that side."
   },
   {
    "id": "n11539204826",
-   "verdict": "worth",
-   "name": "Sanlin Old Street",
-   "local": "三林老街",
-   "cat": "neighborhood",
-   "why": "Sanlin's canal old street keeps local life, dragon dance heritage and porcelain carving in a historic character zone.",
-   "do": [
-    "Walk the Sanlin canal old street",
-    "Eat benbang dishes at Sanlin Benbang Guan",
-    "Look for Sanlin porcelain carving"
-   ],
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%9E%97%E9%95%87"
-   ],
-   "best": "Around Lantern Festival for the dragon dance",
-   "visit": "1-2 hours",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Old street in Pudong's Sanlin town, a local wander rather than a sightseeing trip."
   },
   {
    "id": "n1294141764",
@@ -752,21 +639,8 @@
   },
   {
    "id": "n1489398730",
-   "verdict": "worth",
-   "name": "Aurora Art Museum",
-   "local": "震旦美术馆",
-   "cat": "museum",
-   "why": "Lujiazui museum of historic Chinese treasures, from porcelain and Buddhist sculpture to a burial suit made of tiny jade panels.",
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "See porcelain and Buddhist sculpture displays",
-    "Find the jade-panel burial suit in the collection"
-   ],
-   "visit": "1–2 hours",
-   "img": "Aurora Art Museum, Shanghai.jpg",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small corporate jade-and-porcelain museum in Lujiazui; filler only if you are already there."
   },
   {
    "id": "n5235626021",
@@ -780,28 +654,8 @@
   },
   {
    "id": "w189577232",
-   "verdict": "gem",
-   "name": "Modern Art Museum Shanghai",
-   "local": "艺仓美术馆",
-   "cat": "museum",
-   "why": "A former coal warehouse on Binjiang Avenue keeps its elevated coal channel and raw industrial interior as art galleries.",
-   "do": [
-    "Walk through the former coal warehouse",
-    "Notice the elevated coal transport channel",
-    "See contemporary art exhibitions"
-   ],
-   "sources": [
-    "https://www.smartshanghai.com/venue/14077/modern_art_museum_",
-    "https://www.mamsh.com/contact",
-    "https://zh.wikipedia.org/wiki/%E8%89%BA%E4%BB%93%E7%BE%8E%E6%9C%AF%E9%A6%86"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Closed on Mondays.",
-   "lat": 31.21982,
-   "lon": 121.50755,
-   "coords": "https://zh.wikipedia.org/wiki/%E8%89%BA%E4%BB%93%E7%BE%8E%E6%9C%AF%E9%A6%86",
-   "img": "Modern Art Museum Shanghai,Lobby,Nov 2019,SH.jpg",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Art museum in a converted Pudong coal warehouse on the riverside — a pleasant industrial space with cafe/bar, but secondary unless walking Pudong's south bank."
   },
   {
    "id": "w301743511",
@@ -822,57 +676,6 @@
    "id": "n11539204829",
    "verdict": "skip",
    "dup": "n11539204826"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
-   "name": "Chen Guichun Residence",
-   "local": "陈桂春住宅",
-   "cat": "historic",
-   "why": "A carved 1917 courtyard house survived Lujiazui redevelopment and now houses the Wu Changshuo Memorial Hall among the towers.",
-   "do": [
-    "See the carved details and cement floor tiles",
-    "Walk the courtyard house rooms",
-    "Look up at the towers from the courtyard"
-   ],
-   "sources": [
-    "https://www.meet-in-shanghai.net/cn/news/its-free-there-is-a-centuryold-carved-building-in-lujiazui-508878/",
-    "https://zh.wikipedia.org/wiki/%E9%99%88%E6%A1%82%E6%98%A5%E4%BD%8F%E5%AE%85"
-   ],
-   "qid": "Q67933012",
-   "lat": 31.23886,
-   "lon": 121.50259,
-   "coords": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%A1%82%E6%98%A5%E4%BD%8F%E5%AE%85",
-   "visit": "30 min-1 hour",
-   "tip": "Entry is free and no reservation is needed.",
-   "hours": "Tue-Sun 10:00-17:00, Sat to 20:00; closed Mon",
-   "fee": "Free",
-   "img": "Chenguichun Zhuzhai.JPG",
-   "level": "look"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
-   "name": "Gaoqiao Old Town",
-   "local": "高桥老街",
-   "cat": "neighborhood",
-   "why": "Old streets along two creeks hold Yangxian Hall, historic houses and Gaoqiao embroidery, north of the riverfront forest park.",
-   "do": [
-    "Walk the old streets along the creeks",
-    "Visit Yangxian Hall in the old town",
-    "Buy Gaoqiao songbing pancakes"
-   ],
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%A1%A5%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)"
-   ],
-   "qid": "Q3372973",
-   "lat": 31.34519,
-   "lon": 121.57114,
-   "coords": "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%A1%A5%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)",
-   "visit": "Half a day",
-   "tip": "Combine the old streets with Binjiang Forest Park nearby.",
-   "img": "Gaoqiao Yangxiantang.JPG",
-   "level": "some"
   },
   {
    "id": null,
@@ -953,26 +756,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Chuansha Ancient Town",
-   "local": "川沙古镇",
-   "cat": "neighborhood",
-   "why": "Walled Pudong town of around 400 years with Ming city walls and the historic Zhongshi Street and Liuzao Port areas, a quieter side of Pudong near Disney.",
-   "sources": [
-    "https://english.pudong.gov.cn/2026-10/13/c_1218808.htm"
-   ],
-   "do": [
-    "Climb the Ming city wall",
-    "Walk Zhongshi Street and Liuzao Port",
-    "Visit the Gothic Chuansha Catholic Church on Zhongshi Street"
-   ],
-   "visit": "Half a day",
-   "geocode": "川沙古镇",
-   "img": "Chuansha Oldstreet Paifang.jpg",
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Zhoupu Night Market",
    "local": "周浦夜市",
    "cat": "food",
@@ -1009,31 +792,6 @@
    "tip": "Weekday evenings start later than weekend afternoons; check current hours before going.",
    "sources": [
     "https://www.smartshanghai.com/venue/5577/Flair",
-    "https://www.ritzcarlton.com/en/hotels/china/shanghai-pudong/dining/flair"
-   ],
-   "lat": 31.238357,
-   "lon": 121.497872,
-   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q406446.json",
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "AURA Lounge",
-   "local": "Aura Lounge",
-   "cat": "entertainment",
-   "why": "Day-to-evening lounge on the 52nd floor with afternoon tea by day and live jazz and whiskies in a dimly lit room by night.",
-   "do": [
-    "Take afternoon tea in the lounge by day",
-    "Listen to live jazz over a whisky",
-    "Order light fare between sets"
-   ],
-   "best": "Early evening, for afternoon tea into live music",
-   "visit": "1-2 hours",
-   "tip": "Music and cocktails run late; afternoon tea ends before the evening jazz sets.",
-   "sources": [
-    "https://www.smartshanghai.com/venue/15991/aura",
-    "https://www.smartshanghai.com/listings/nightlife/jazz/",
     "https://www.ritzcarlton.com/en/hotels/china/shanghai-pudong/dining/flair"
    ],
    "lat": 31.238357,
@@ -1089,30 +847,6 @@
    ],
    "geocode": "上海大歌剧院",
    "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
-   "name": "Pudong Muslim Market",
-   "local": "浦东穆斯林市场",
-   "cat": "food",
-   "why": "Friday market outside Pudong Mosque on Yuanshen Road, with Xinjiang stalls run for local Uyghur residents rather than visitors.",
-   "do": [
-    "Eat lamb skewers and rice pilaf at the stalls",
-    "Try steamed pumpkin and lamb dumplings",
-    "Buy dried fruit, nuts and handicrafts"
-   ],
-   "best": "Friday daytime",
-   "visit": "1 hour",
-   "tip": "Go on Friday, when the mosque market is at its largest.",
-   "sources": [
-    "https://www.smartshanghai.com/venue/15896/pudong_muslim_market_yuanshen_lu",
-    "https://www.smartshanghai.com/listings/dining/markets/"
-   ],
-   "lat": 31.235806,
-   "lon": 121.533111,
-   "coords": "https://zh.wikipedia.org/wiki/%E6%B5%A6%E4%B8%9C%E6%B8%85%E7%9C%9F%E5%AF%BA",
-   "level": "rich"
   },
   {
    "id": null,

@@ -34,44 +34,13 @@
   },
   {
    "id": "Q22100477",
-   "verdict": "worth",
-   "name": "Shanghai Metro Museum",
-   "local": "上海地铁博物馆",
-   "cat": "museum",
-   "why": "China's first metro museum, with train simulators, dioramas of Line 1 and Line 4, and a walk-through mock-up tunnel.",
-   "do": [
-    "Drive a metro simulator",
-    "Walk the mock-up subway tunnel",
-    "Ride the 5D cinema"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Many exhibits are aimed at children and signs are partly in Chinese only.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Shanghai_Metro_Museum",
-    "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Interactive metro simulators and trains at the Line 10 depot museum; fun for transport fans and children, niche for others."
   },
   {
    "id": "Q25103981",
-   "verdict": "worth",
-   "name": "Shanghai Aerospace Enthusiasts Center",
-   "local": "上海航宇科普中心",
-   "cat": "museum",
-   "why": "Outdoor rows of Chinese military aircraft and a walk-through ex-JAL DC-8, with early jets, helicopters and missiles.",
-   "do": [
-    "Walk through the DC-8 airliner",
-    "Inspect J-5, J-6 and Q-5 aircraft",
-    "Try the flight simulators"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Less rewarding without an interest in aircraft; simulators cost extra.",
-   "img": "Shanghai_Aerospace_Enthusiasts_Center.jpg",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Shanghai_Aerospace_Enthusiasts_Center",
-    "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small aviation-models museum on Humin Road by Jinjiang Park; niche, only for space and plane fans nearby."
   },
   {
    "id": "Q16928594",
@@ -80,25 +49,8 @@
   },
   {
    "id": "Q15952046",
-   "verdict": "worth",
-   "name": "Minhang Museum",
-   "local": "闵行博物馆",
-   "cat": "museum",
-   "why": "Maqiao culture finds, 700 years of Shanghai County history, and more than 300 Chinese folk instruments in one district museum.",
-   "do": [
-    "See Maqiao culture pottery and stone tools",
-    "Browse the folk instrument halls",
-    "Follow 700 years of Shanghai County history"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Sits in Minhang Cultural Park with the Haipai Art Museum and Powerlong Museum nearby.",
-   "img": "Minhang_Museum.jpg",
-   "sources": [
-    "https://www.meet-in-shanghai.net/en/minhang-district/minhang-museum-768158/",
-    "https://zh.wikipedia.org/wiki/%E9%97%B5%E8%A1%8C%E5%8D%9A%E7%89%A9%E9%A6%86",
-    "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A district museum of Maqiao culture and folk instruments beside Qibao, interesting only if already in Qibao."
   },
   {
    "id": "Q109347288",
@@ -124,46 +76,13 @@
   },
   {
    "id": "Q53236264",
-   "verdict": "worth",
-   "name": "Minhang Cultural Park",
-   "local": "闵行文化公园",
-   "cat": "nature",
-   "why": "April brings a sea of baby-blue-eyes flowers, and willow-lined paths follow the Puhuitang River past arch bridges and a camping lawn.",
-   "do": [
-    "Photograph the blue flower fields in spring",
-    "Stroll the Puhuitang River paths",
-    "Picnic or camp on the large lawn"
-   ],
-   "best": "April-May for the nemophila flower sea",
-   "hours": "Open 24 hours; flower area 5:00-21:00",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-Parks/20240521/70ed19bc071b4deab8f4b4a1922460eb.html",
-    "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Big local park by Qibao with a lake and an art museum; nice if nearby, not a traveller destination."
   },
   {
    "id": "Q105062173",
-   "verdict": "worth",
-   "name": "Pujiang Country Park",
-   "local": "浦江郊野公园",
-   "cat": "nature",
-   "why": "Shanghai's most visited country park: 15 square kilometres of forest, wetlands, farmland and riverside trails closest to the centre.",
-   "do": [
-    "Cycle the riverside promenade",
-    "Try the treetop adventure at Fly Joy Forest",
-    "Birdwatch in the wetlands in autumn"
-   ],
-   "best": "Autumn and winter for bird watching; spring for peach blossom",
-   "visit": "Half a day",
-   "tip": "The park has several themed areas spread wide; pick one entrance area first.",
-   "hours": "8:30-17:00",
-   "sources": [
-    "https://www.meet-in-shanghai.net/en/minhang-district/pujiang-country-park-806815/",
-    "https://www.meet-in-shanghai.net/en/country-park/shanghai-pujiang-country-park-scenic-area-693278/",
-    "https://www.meet-in-shanghai.net/en/news/enjoy-discounted-treat-at-minhangs-vast-array-of-tourism-options-358183/"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Nearest country park to the centre, in Minhang; a pleasant cycling or walking day out, but not worth a special trip."
   },
   {
    "id": "Q51373360",
@@ -172,22 +91,8 @@
   },
   {
    "id": "w100676642",
-   "verdict": "worth",
-   "name": "Minhang Sports Park",
-   "local": "闵行体育公园",
-   "cat": "nature",
-   "why": "84 hectares with Jinxiu Lake boating and cycling, a lakeside boardwalk, camphor tree grids and an Emerald Mountain overlook, the largest multifunctional park in southwest Shanghai.",
-   "do": [
-    "Boat or cycle around Jinxiu Lake",
-    "Walk the lakeside boardwalk",
-    "Climb Emerald Mountain for the overlook"
-   ],
-   "hours": "5:00-21:00",
-   "fee": "Free",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-Parks/20250224/9b7ac41b072a42afaeaa055348688923.html"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Minhang's large residents' sports park by Qibao is for locals' exercise, not visitors."
   },
   {
    "id": "w629862306",
@@ -242,23 +147,8 @@
   },
   {
    "id": "w1395127231",
-   "verdict": "worth",
-   "name": "Xinzhuang Plum Garden",
-   "local": "莘庄梅园",
-   "cat": "nature",
-   "why": "Host garden of the annual Xinzhuang plum exhibition, with more than 120 plum varieties and a concentrated grove of weeping plums.",
-   "do": [
-    "Photograph weeping plum trees in the inner garden",
-    "Compare early and late plum varieties",
-    "Taste plum-flavoured drinks from the mobile cafe"
-   ],
-   "best": "Late February to early March, around the plum exhibition",
-   "visit": "1-2 hours",
-   "hours": "5:00-21:00; nursery garden 6:00-18:00",
-   "sources": [
-    "https://whlyj.sh.gov.cn/gqfc/20260227/8aa6875d7a704d09ac242082af94e2ba.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A plum-blossom corner of Xinzhuang Park, lovely in January and February and ordinary the rest of the year."
   },
   {
    "id": "w170102528",
@@ -282,48 +172,13 @@
   },
   {
    "id": "r13494088",
-   "verdict": "worth",
-   "name": "Shanghai Haipai Art Museum",
-   "local": "上海海派艺术馆",
-   "cat": "museum",
-   "why": "Public art museum for Shanghai-style painting, with permanent Haipai masters and free rotating exhibitions in Minhang Cultural Park.",
-   "do": [
-    "See Haipai painting by modern Chinese masters",
-    "Join workshops in the public art spaces",
-    "Pair with Minhang Museum next door"
-   ],
-   "visit": "1-2 hours",
-   "hours": "Tue-Sun 9:30-16:30, closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://www.smartshanghai.com/venue/16364/shanghai_haipai_art_museum_xinzhen_lu",
-    "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20241225/698e668579c2450b93e0722c869c3a84.html",
-    "https://www.meet-in-shanghai.net/cn/art-museum/shanghai-art-museum-066064/",
-    "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Local art museum inside Minhang Cultural Park; niche unless you are in Qibao or Minhang."
   },
   {
    "id": "w745536122",
-   "verdict": "worth",
-   "name": "Shanghai Powerlong Museum",
-   "local": "宝龙美术馆",
-   "cat": "museum",
-   "why": "Private art museum across three floors, with a permanent modern collection, spiral walkway and glass dome beside Caobao Road in Qibao.",
-   "do": [
-    "Walk the circular passage in Hall 1",
-    "See modern works from the Shucang collection",
-    "Visit the museum restaurant and bookstore"
-   ],
-   "visit": "1-2 hours",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Powerlong_Art_Museum",
-    "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20241225/698e668579c2450b93e0722c869c3a84.html",
-    "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html",
-    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai/"
-   ],
-   "img": "3631689070721_.pic_hd.jpg",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Private Powerlong art museum in Minhang — solid rotating shows if in the south-west, but not a reason to cross Shanghai."
   },
   {
    "id": "w297574999",
@@ -332,28 +187,6 @@
    "sources": [
     "https://www.thepaper.cn/newsDetail_forward_28715708"
    ]
-  },
-  {
-   "id": null,
-   "qid": "Q109348117",
-   "verdict": "gem",
-   "name": "Hanxiang Water Expo Park",
-   "local": "韩湘水博园",
-   "cat": "nature",
-   "why": "A park of ancient trees and some fifty old bridges on the Huangpu, with Maqiao culture exhibits and kayaking on the river.",
-   "do": [
-    "Cross the five-arch Hanxiang Bridge",
-    "Kayak or paddleboard on the water",
-    "See the Maqiao culture simulation museum"
-   ],
-   "visit": "2-3 hours",
-   "hours": "8:00-17:00",
-   "sources": [
-    "https://www.meet-in-shanghai.net/en/minhang-district/hanxiang-water-expo-park-292429/",
-    "https://zh.wikipedia.org/wiki/%E9%9F%A9%E6%B9%98%E6%B0%B4%E5%8D%9A%E5%9B%AD",
-    "https://www.meet-in-shanghai.net/en/news/enjoy-discounted-treat-at-minhangs-vast-array-of-tourism-options-358183/"
-   ],
-   "level": "rich"
   },
   {
    "id": null,
@@ -378,26 +211,6 @@
   },
   {
    "id": null,
-   "qid": "Q109365345",
-   "verdict": "worth",
-   "name": "Qibao Catholic Church",
-   "local": "七宝天主堂",
-   "cat": "religious",
-   "why": "Catholic church dating to 1866 on South Street in Qibao old town, rebuilt after its bell tower was destroyed in 1949 and listed as district heritage in 2000.",
-   "do": [
-    "View the 1866 church building on South Street",
-    "Continue into the Qibao old streets nearby"
-   ],
-   "visit": "30 min",
-   "geocode": "七宝天主堂",
-   "img": "Qibao_Tianzhutang.jpg",
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E4%B8%83%E5%AE%9D%E5%9C%A3%E6%AF%8D%E5%8D%87%E5%A4%A9%E5%A0%82"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
    "verdict": "worth",
    "name": "Jinjiang Night Market",
    "local": "锦江夜市",
@@ -408,7 +221,10 @@
     "Browse market stalls by Hongmei Road"
    ],
    "visit": "1 hour",
-   "gcj": [31.139699, 121.408824],
+   "gcj": [
+    31.139699,
+    121.408824
+   ],
    "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/748.html",
    "sources": [
     "https://www.nomadotravel.app/en/guides/shanghai-food-street-guide"
@@ -429,7 +245,10 @@
    ],
    "visit": "Half a day",
    "hours": "10:00-17:00",
-   "gcj": [31.144047, 121.347213],
+   "gcj": [
+    31.144047,
+    121.347213
+   ],
    "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/5707914.html",
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html",
@@ -450,7 +269,10 @@
     "Walk among the preserved 1980s factory buildings"
    ],
    "visit": "1-2 hours",
-   "gcj": [31.1336698, 121.4108157],
+   "gcj": [
+    31.1336698,
+    121.4108157
+   ],
    "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/124062702.html",
    "sources": [
     "https://www.meet-in-shanghai.net/en/news/a-plethora-of-cultural-industrial-parks-in-minhang-723155/",

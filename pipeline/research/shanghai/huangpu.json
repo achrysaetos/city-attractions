@@ -73,25 +73,8 @@
   },
   {
    "id": "Q41728",
-   "verdict": "worth",
-   "name": "Site of the First National Congress of the CPC",
-   "local": "中国共产党第一次全国代表大会会址",
-   "cat": "museum",
-   "why": "Shikumen house where the party held its first congress in 1921, now a memorial with documents, photos and relics in the adjacent hall.",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
-    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
-    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Tour the congress meeting-room house",
-    "See documents and relics in the memorial hall"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1 hour",
-   "tip": "Pair with Xintiandi, which surrounds the site.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Foundational CCP congress site museum in Xintiandi; meaningful, but exhibit-heavy and reservation-based."
   },
   {
    "id": "Q579977",
@@ -146,46 +129,13 @@
   },
   {
    "id": "Q23812",
-   "verdict": "worth",
-   "name": "Park Hotel Shanghai",
-   "local": "国际饭店",
-   "cat": "historic",
-   "why": "Art Deco tower that was Asia's tallest building when completed in 1934, still drawing queues for butterfly pastries at its deli.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Park_Hotel_Shanghai",
-    "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
-   ],
-   "do": [
-    "Buy butterfly pastries at the deli counter",
-    "Admire the Art Deco tower from Nanjing Road"
-   ],
-   "best": "Morning for pastries",
-   "visit": "30 min",
-   "tip": "Expect a queue at the deli when buying butterfly pastries.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Landmark 1934 art-deco hotel at People's Square to admire from outside, with no visitor experience inside."
   },
   {
    "id": "Q30991",
-   "verdict": "gem",
-   "name": "Great World",
-   "local": "上海大世界",
-   "cat": "entertainment",
-   "why": "1917 indoor amusement arcade reopened with traditional opera, acrobatics, magic and folk performances in its small theatres.",
-   "sources": [
-    "https://www.jfdaily.com/wx/detail.do?id=758369",
-    "https://en.wikipedia.org/wiki/Great_World",
-    "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513"
-   ],
-   "do": [
-    "Watch a traditional opera or acrobatics show",
-    "Try the distorting mirrors by the entrance",
-    "Browse folk craft stalls in the atrium"
-   ],
-   "best": "Afternoon shows",
-   "visit": "2 hours",
-   "tip": "Check the day's performance schedule on arrival.",
-   "img": "Shanghai luna park.jpg",
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic 1917 amusement arcade reopened in 2017 — fun distorting mirrors and shows, but much is dated; only for old-school entertainment fans nearby."
   },
   {
    "id": "Q1325611",
@@ -214,59 +164,18 @@
   },
   {
    "id": "Q631946",
-   "verdict": "worth",
-   "name": "Xiaotaoyuan Mosque",
-   "local": "小桃园清真寺",
-   "cat": "religious",
-   "why": "Shanghai's largest mosque blends Chinese and Islamic styles in the Old City, with a separate women's mosque next door.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
-   ],
-   "do": [
-    "View the Chinese and Islamic halls from outside",
-    "Pass the separate women's mosque next door"
-   ],
-   "visit": "30 min",
-   "tip": "Next door stands a separate women's mosque.",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth it: Shanghai's largest working mosque — exterior architecture only for most visitors, not set up as a general tourist attraction."
   },
   {
    "id": "Q10927926",
-   "verdict": "worth",
-   "name": "Holy Trinity Church",
-   "local": "圣三一堂",
-   "cat": "religious",
-   "why": "Gothic Revival church by George Gilbert Scott near the Bund, consecrated in 1869 in the old British concession.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Shanghai",
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
-   ],
-   "do": [
-    "Photograph the Gothic Revival exterior",
-    "Pass the church between the Bund and People's Square"
-   ],
-   "visit": "20 min",
-   "tip": "The church stands on Jiujiang Road, east of People's Square.",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic Gothic church near the Bund; worth a look on a Bund walk, but there is no real visitor visit inside."
   },
   {
    "id": "Q41712",
-   "verdict": "worth",
-   "name": "Sun Yat-sen's Former Residence",
-   "local": "上海中山故居",
-   "cat": "museum",
-   "why": "House bought for Sun Yat-sen in 1918, where the founder of the Republic of China lived in Shanghai, open as a museum since 1961.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Tour Sun Yat-sen's former residence house",
-    "See displays on his Shanghai years"
-   ],
-   "best": "Weekday mornings",
-   "visit": "45 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small former-residence house museum near Fuxing Park; a pleasant 20-minute stop, not a destination."
   },
   {
    "id": "Q1078123",
@@ -429,41 +338,13 @@
   },
   {
    "id": "Q3271039",
-   "verdict": "worth",
-   "name": "Huaihai Road",
-   "local": "淮海路",
-   "cat": "neighborhood",
-   "why": "Former Avenue Joffre shopping street that locals favour over Nanjing Road, lined with plane trees and upscale stores.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html"
-   ],
-   "do": [
-    "Stroll the plane-tree shopping street",
-    "Browse boutiques on the side streets"
-   ],
-   "best": "Late afternoon",
-   "visit": "1–2 hours",
-   "img": "Huaihai Road (M).JPG",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Upscale local shopping street for a stroll and cafes, but not an experience in itself."
   },
   {
    "id": "Q10867765",
-   "verdict": "worth",
-   "name": "Zhou Enlai's Former Residence",
-   "local": "上海周公馆",
-   "cat": "historic",
-   "why": "1920s French-style house on Sinan Road that served as the Communist Party's Shanghai office in 1946, now a museum.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-    "https://zh.wikipedia.org/wiki/%E6%80%9D%E5%8D%97%E5%85%AC%E9%A6%86"
-   ],
-   "do": [
-    "Tour the 1946 party office house",
-    "See exhibits on his Shanghai negotiations"
-   ],
-   "visit": "45 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small free memorial house in the former French Concession, a minor add-on to a Sinan Road walk."
   },
   {
    "id": "Q7236419",
@@ -495,80 +376,23 @@
   },
   {
    "id": "Q779273",
-   "verdict": "worth",
-   "name": "Shanghai History Museum",
-   "local": "上海市历史博物馆",
-   "cat": "museum",
-   "why": "Museum in the 1934 Race Club clubhouse with an Opium War cannon and bronze lions once guarding HSBC on the Bund.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
-   ],
-   "do": [
-    "Browse Shanghai history from 1843 to 1949",
-    "See the Opium War cannon",
-    "Find the HSBC bronze lions inside"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1–2 hours",
-   "tip": "Entrance is below the tower in the east building.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free People's Square museum of old Shanghai; a solid half-hour introduction, but exhibits only."
   },
   {
    "id": "Q1626937",
-   "verdict": "worth",
-   "name": "K11 Sky Garden",
-   "local": "香港新世界大厦",
-   "cat": "view",
-   "why": "Free rooftop sky gardens on the sixth floor of the K11 tower on Huaihai Road, with tables, chairs and open views over the city.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
-   ],
-   "do": [
-    "Ride the lift to the sixth-floor sky gardens",
-    "Sit at tables in the rooftop garden"
-   ],
-   "best": "Evening",
-   "visit": "30 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Mall rooftop terrace with a city view at K11, nice if shopping at Xintiandi but not a trip."
   },
   {
    "id": "Q11139200",
-   "verdict": "worth",
-   "name": "Chenxiang Ge Temple",
-   "local": "沉香阁",
-   "cat": "religious",
-   "why": "Working Buddhist nunnery in the Old City with a statue carved from rare wood on its upper floor.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Burn incense with local worshippers",
-    "See the rare-wood statue upstairs"
-   ],
-   "visit": "30 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small Guanyin temple in the old city near Yuyuan, worth dropping in for incense if already in the bazaar area."
   },
   {
    "id": "Q1088040",
-   "verdict": "worth",
-   "name": "Huangpu Park",
-   "local": "黄浦公园",
-   "cat": "nature",
-   "why": "Oldest park in Shanghai at the Bund's north tip, with the People's Heroes monument and a small Bund history museum.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
-   ],
-   "do": [
-    "Stroll the park lawns at the Bund's north tip",
-    "Visit the Bund Historical Museum in the park",
-    "Walk to the People's Heroes monument tower"
-   ],
-   "best": "Morning",
-   "visit": "45 min",
-   "tip": "The famous dogs-and-Chinese sign never existed; unaccompanied Chinese were banned until 1928.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic park at the north end of the Bund by Waibaidu Bridge — a pleasant stroll or pass-through, not a destination in itself."
   },
   {
    "id": "Q11177876",
@@ -621,25 +445,8 @@
   },
   {
    "id": "Q6964451",
-   "verdict": "worth",
-   "name": "Nanxiang Steamed Bun Restaurant",
-   "local": "南翔馒头店",
-   "cat": "food",
-   "why": "Yuyuan bazaar institution since 1900 serving hand-folded xiaolongbao with thin wrappers and pouring broth.",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20241202/6665817ddeb34ab48abd60567025498c.html",
-    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Queue for takeaway xiaolongbao",
-    "Sit upstairs for crab buns and egg soup",
-    "Taste pork and crab soup buns"
-   ],
-   "best": "Morning",
-   "visit": "45 min",
-   "tip": "Mind the hot broth inside the buns.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic Yuyuan bun shop, but long tourist queues and thick-skinned dumplings mean eating xiaolongbao elsewhere is better."
   },
   {
    "id": "w428202603",
@@ -665,39 +472,13 @@
   },
   {
    "id": "Q3581457",
-   "verdict": "worth",
-   "name": "Dongjiadu Cathedral",
-   "local": "董家渡圣方济各沙勿略堂",
-   "cat": "religious",
-   "why": "Neo-Baroque cathedral built in 1853 outside the old city wall, restored with its original appearance preserved in the renewed Dongjiadu area.",
-   "sources": [
-    "https://www.citynewsservice.cn/articles/shanghaidaily/in-focus/dongjiadu-takes-vibrant-green-approach-to-historical-preservation-4m3rqa3m",
-    "https://en.wikipedia.org/wiki/St._Francis_Xavier_Church_(Shanghai)"
-   ],
-   "do": [
-    "View the restored Neo-Baroque facade from the road"
-   ],
-   "visit": "30 min",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Shanghai's grand old Gothic Catholic cathedral in the old-city lanes is impressive outside and a working church inside."
   },
   {
    "id": "Q27967278",
-   "verdict": "worth",
-   "name": "Former Site of the Provisional Government of the Republic of Korea",
-   "local": "大韩民国临时政府旧址 (上海)",
-   "cat": "museum",
-   "why": "Shikumen house that served as headquarters of Korea's government in exile from 1926 to 1932, now preserved as a museum by South Korea.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%A9%E6%B0%91%E5%9B%BD%E4%B8%B4%E6%97%B6%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80_(%E4%B8%8A%E6%B5%B7)"
-   ],
-   "do": [
-    "Tour the exile government headquarters house",
-    "See displays on the Korean independence movement"
-   ],
-   "visit": "45 min",
-   "tip": "Explanations are in Chinese and Korean only.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small shikumen-lane memorial to Korea's provisional government, interesting if passing Madang Road but not a standalone trip."
   },
   {
    "id": "Q6858992",
@@ -711,23 +492,8 @@
   },
   {
    "id": "Q5209879",
-   "verdict": "worth",
-   "name": "Old City Wall (Dajing Pavilion)",
-   "local": "大境阁",
-   "cat": "historic",
-   "why": "Last preserved section of Shanghai's old city wall with the Dajing Pavilion, a rare survivor from the walled town.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Climb to the Dajing Pavilion",
-    "Walk the surviving city wall section"
-   ],
-   "best": "Morning",
-   "visit": "30 min",
-   "tip": "It stands on Dajing Road near Dashijie metro.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny temple on a surviving stretch of old city wall, a fifteen-minute detour near Yu Garden."
   },
   {
    "id": "Q11140758",
@@ -756,21 +522,8 @@
   },
   {
    "id": "Q19840123",
-   "verdict": "worth",
-   "name": "Fuyou Road Mosque",
-   "local": "福佑路清真寺",
-   "cat": "religious",
-   "why": "Mosque founded in 1870 near Yuyuan Garden, rebuilt several times into its present Chinese-style halls.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
-   ],
-   "do": [
-    "View the mosque halls from Fuyou Road",
-    "Pass the halls on an Old City bazaar walk"
-   ],
-   "visit": "30 min",
-   "tip": "Walk east from Yuyuan Garden metro to reach Fuyou Road.",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic mosque worth a look from the street in the old city, but it is an active place of worship rather than a visitor attraction."
   },
   {
    "id": "Q23128",
@@ -814,59 +567,18 @@
   },
   {
    "id": "Q3517674",
-   "verdict": "worth",
-   "name": "Baiyun Guan Temple",
-   "local": "海上白云观",
-   "cat": "religious",
-   "why": "Small Taoist temple in the Old City known for guardian statues for each Chinese zodiac year.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Find the guardian statue for your zodiac year",
-    "Burn incense in the temple halls"
-   ],
-   "visit": "30 min",
-   "tip": "Look for your zodiac guardian, the temple's best-known feature.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Working Taoist temple near People's Square where locals burn incense — interesting to watch worship, but small and easily missed, a detour not a headline sight."
   },
   {
    "id": "Q11175428",
-   "verdict": "worth",
-   "name": "Chartered Bank Building",
-   "local": "麦加利银行大楼",
-   "cat": "food",
-   "why": "1920s bank building on the Bund restored as Bund 18, a dining and gallery destination that houses the Mr and Mrs Bund restaurant.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-    "https://en.wikipedia.org/wiki/Chartered_Bank_Building,_Shanghai",
-    "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
-   ],
-   "do": [
-    "Book a table at Mr and Mrs Bund inside",
-    "Look at the restored bank facade outside"
-   ],
-   "visit": "1 hour",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Handsome Bund 18 facade you will see anyway on the Bund; a destination only if eating at Mr & Mrs Bund."
   },
   {
    "id": "Q10933595",
-   "verdict": "worth",
-   "name": "Grand Cinema",
-   "local": "大光明电影院",
-   "cat": "architecture",
-   "why": "Hudec cinema of 1933 on West Nanjing Road, still screening films behind an Art Deco interior with marble, stucco and a photo gallery.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Grand_Theatre_(Shanghai)"
-   ],
-   "do": [
-    "Catch a film in the main hall",
-    "See the gallery of old cinema photographs",
-    "Admire the Art Deco marble interior"
-   ],
-   "visit": "1 hour",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Beautiful 1933 Art Deco cinema still screening films; go only for a film."
   },
   {
    "id": "Q11072666",
@@ -900,23 +612,8 @@
   },
   {
    "id": "Q10867740",
-   "verdict": "worth",
-   "name": "Bund City Hall",
-   "local": "外滩·老市府",
-   "cat": "architecture",
-   "why": "Former Municipal Council block behind the Bund reopened with a pedestrian courtyard and historic interiors now open to the public.",
-   "sources": [
-    "https://www.smartshanghai.com/venue/34184/bund_city_hall"
-   ],
-   "do": [
-    "Wander the central courtyard",
-    "Visit the public rooftop terrace",
-    "Look for accessible historic interiors"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1 hour",
-   "tip": "Allow time to wander; public access is woven through the block.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The Bund's grandest bank building now houses Pudong Development Bank, a facade to admire on the promenade rather than a place to go inside."
   },
   {
    "id": "Q11074115",
@@ -955,41 +652,13 @@
   },
   {
    "id": "Q10926155",
-   "verdict": "worth",
-   "name": "Cathay Theatre",
-   "local": "国泰电影院",
-   "cat": "architecture",
-   "why": "Art deco cinema from 1932 on Huaihai Road, called splendid among French Concession landmarks to seek out.",
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Admire the art deco facade from Huaihai Road"
-   ],
-   "visit": "20 min",
-   "tip": "Best seen while strolling the east end of Huaihai Road.",
-   "img": "Cateay cinema of shanghai.jpg",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: 1932 Art Deco cinema on Huaihai Road; admire the facade, but it is just a working movie theatre inside."
   },
   {
    "id": "Q2384843",
-   "verdict": "gem",
-   "name": "Saint Nicholas' Church",
-   "local": "圣尼古拉堂",
-   "cat": "architecture",
-   "why": "1930s Russian Orthodox church turned into a poetry bookshop, with shelves rising to the dome without hiding the walls.",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-BookstoresLibraries/20240905/a6a7873538d340b9b5c1f57de4c60cab.html",
-    "https://en.wikipedia.org/wiki/Saint_Nicholas%27_Church,_Shanghai"
-   ],
-   "do": [
-    "Browse poetry shelves under the dome",
-    "Look for a poetry recital or lecture"
-   ],
-   "best": "Weekday afternoons",
-   "visit": "30 min",
-   "tip": "Look for Sinan Books signage at 16 Gaolan Road.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny former Russian Orthodox church on Gaolan Road, now a bookshop; a two-minute peek on a Dongping Road walk."
   },
   {
    "id": "Q109412006",
@@ -1123,20 +792,8 @@
   },
   {
    "id": "n4366077883",
-   "verdict": "worth",
-   "name": "Dong Tai Xiang",
-   "local": "东泰祥",
-   "cat": "food",
-   "why": "Century-old noodle and bun shop near People's Square, celebrated for spicy meat noodles and pan-fried buns.",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20250414/e62a71db9da54e6fbfecadadcb0dbeff.html"
-   ],
-   "do": [
-    "Order spicy meat noodles",
-    "Try the pan-fried buns"
-   ],
-   "visit": "30 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Ordinary restaurant on Chongqing North Road — eatable if passing in Jing'an, but far better destination restaurants are nearby."
   },
   {
    "id": "n4543454589",
@@ -1173,20 +830,8 @@
   },
   {
    "id": "n4684987289",
-   "verdict": "worth",
-   "name": "Zhen Laodafang",
-   "local": "真老大房",
-   "cat": "food",
-   "why": "Old snack shop famed for meat mooncakes, with juicy filling inside flaky baked pastry.",
-   "sources": [
-    "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
-   ],
-   "do": [
-    "Eat a golden-baked meat mooncake",
-    "Buy meat mooncakes from the counter"
-   ],
-   "visit": "30 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Old-brand Nanjing Road shop for baked snacks and dried meats, a passing snack stop rather than a destination meal."
   },
   {
    "id": "n5042024840",
@@ -1239,19 +884,8 @@
   },
   {
    "id": "n6307549585",
-   "verdict": "worth",
-   "name": "A Niang Mian Guan",
-   "local": "阿娘面馆",
-   "cat": "food",
-   "why": "Small Ningbo noodle shop famed for yellow croaker noodles in a rich broth over noodles.",
-   "sources": [
-    "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
-   ],
-   "do": [
-    "Order yellow croaker noodles"
-   ],
-   "visit": "30 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: The 33-year-old Sinan Road noodle institution closed in April 2026, so do not go."
   },
   {
    "id": "w389701812",
@@ -1294,20 +928,8 @@
   },
   {
    "id": "Q10932356",
-   "verdict": "worth",
-   "name": "Gutzlaff Signal Tower",
-   "local": "外滩信号台",
-   "cat": "view",
-   "why": "1907 Beaux-Arts signal tower at the south end of the Bund that once flagged typhoon warnings, now housing a small Bund history museum and cafe.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Gutzlaff_Signal_Tower"
-   ],
-   "do": [
-    "Visit the small Bund history museum downstairs",
-    "Take tea in the first-floor cafe"
-   ],
-   "visit": "30 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The Bund's 1907 weather-signal tower is a landmark to spot at the south end of the promenade, with nothing inside to visit."
   },
   {
    "id": "w299012534",
@@ -1401,21 +1023,8 @@
   },
   {
    "id": "Q10906894",
-   "verdict": "worth",
-   "name": "West Nanjing Road",
-   "local": "南京西路",
-   "cat": "neighborhood",
-   "why": "Continuation of Nanjing Road west from People's Park to Jing'an Temple, a broad upmarket shopping street along the park's north side.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Walk west from People's Park toward Jing'an Temple",
-    "Browse upmarket stores along the street"
-   ],
-   "visit": "1 hour",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Luxury shopping boulevard you will pass through, not a destination for experiences."
   },
   {
    "id": "Q17498488",
@@ -1424,22 +1033,8 @@
   },
   {
    "id": "Q16858547",
-   "verdict": "worth",
-   "name": "World Expo Museum",
-   "local": "上海世博会博物馆",
-   "cat": "museum",
-   "why": "Only official Expo museum, in the former Urban Footprint pavilion, with halls on Expo history from Shanghai 2010 and earlier expos.",
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E4%B8%96%E5%8D%9A%E4%BC%9A%E5%8D%9A%E7%89%A9%E9%A6%86",
-    "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513"
-   ],
-   "do": [
-    "Walk the three floors of Expo halls",
-    "See the animated Qingming scroll exhibit"
-   ],
-   "visit": "2 hours",
-   "tip": "Combine with the Power Station of Art up the riverfront.",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Expo 2010 museum in the former Expo Boulevard complex — interesting for Expo fans, but largely boards and models in a quiet complex."
   },
   {
    "id": "Q13403051",
@@ -1640,19 +1235,8 @@
   },
   {
    "id": "Q59601035",
-   "verdict": "worth",
-   "name": "Former Residence of Liu Haisu",
-   "local": "刘海粟旧居",
-   "cat": "historic",
-   "why": "Former home of painter Liu Haisu in the French Concession, listed among landmarks to seek out in the old concession streets.",
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Tour the painter's former residence"
-   ],
-   "visit": "45 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Painter Liu Haisu's former house in Xuhui — a tiny look-around memorial for art-history fans, with nothing to do there for most travellers."
   },
   {
    "id": "w260232833",
@@ -1733,21 +1317,8 @@
   },
   {
    "id": "n5053277922",
-   "verdict": "worth",
-   "name": "Shanghai Liuli Art Museum",
-   "local": "上海琉璃艺术博物馆",
-   "cat": "museum",
-   "why": "Glass art museum beside Tianzifang, its walls built from thousands of coloured glass bricks and giant peony panels lit at night.",
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%90%89%E7%92%83%E8%89%BA%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86"
-   ],
-   "do": [
-    "See glass artworks inside the museum",
-    "View the glass-brick walls from Taikang Road",
-    "Return after dark for lit peony panels"
-   ],
-   "visit": "45 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Niche glass-art museum by Tianzifang; lovely pieces, but only worth it if you are already around Xintiandi and Tianzifang."
   },
   {
    "id": "n5070865558",
@@ -1756,20 +1327,8 @@
   },
   {
    "id": "n5156435622",
-   "verdict": "worth",
-   "name": "Bund Historical Museum",
-   "local": "外滩历史纪念馆",
-   "cat": "museum",
-   "why": "Small museum in Huangpu Park with old photographs and exhibits on the Bund's history.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
-   ],
-   "do": [
-    "Browse old Bund photographs",
-    "See exhibits on Bund buildings"
-   ],
-   "visit": "30 min",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny Bund-history museum on the waterfront; a passing peek if you are already on the Bund."
   },
   {
    "id": "n6917485861",
@@ -1783,23 +1342,8 @@
   },
   {
    "id": "n7994171678",
-   "verdict": "worth",
-   "name": "Shanghai Jiushi Art Museum",
-   "local": "上海久事美术馆",
-   "cat": "museum",
-   "lat": 31.235556,
-   "lon": 121.486806,
-   "coords": "https://www.wikidata.org/wiki/Q23132",
-   "why": "Art museum run by Jiushi Group in historic Bund buildings, staging international exhibitions from Chagall to Gaudi alongside education programmes.",
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%B9%85%E4%BA%8B%E7%BE%8E%E6%9C%AF%E9%A6%86"
-   ],
-   "do": [
-    "See a rotating international exhibition",
-    "Visit galleries inside a historic Bund building"
-   ],
-   "visit": "1 hour",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "judged not worth it: Reopened in 2026 at 1 The Bund with contemporary shows and interactive programmes in a Bund landmark building."
   },
   {
    "id": "w372180467",
@@ -1957,29 +1501,6 @@
   {
    "id": null,
    "verdict": "gem",
-   "name": "Dongtai Road Antique Market",
-   "local": "东台路古玩市场",
-   "cat": "neighborhood",
-   "lat": 31.2233,
-   "lon": 121.476,
-   "coords": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-   "why": "Largest antique market in the city, in side streets off Dongtai Road near Laoximen, where bargaining is expected.",
-   "do": [
-    "Hunt through antique stalls",
-    "Bargain hard before buying"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1 hour",
-   "tip": "Prices start high; bargain hard for antiques.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
-    "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
    "name": "Ah Da's Spring Onion Pancakes",
    "local": "阿大葱油饼",
    "cat": "food",
@@ -2087,51 +1608,6 @@
     "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Captain's Bar",
-   "local": "船长酒吧",
-   "cat": "food",
-   "lat": 31.2373006,
-   "lon": 121.4849665,
-   "coords": "https://www.openstreetmap.org/node/784179386",
-   "why": "A rooftop bar on a Fuzhou Road hostel, a short walk from the Bund, draws backpackers and visitors for drinks with views over the riverfront.",
-   "do": [
-    "Drink on the rooftop terrace near the Bund",
-    "Climb to the terrace for Bund views",
-    "Meet backpackers and visitors at the bar"
-   ],
-   "visit": "1 hour",
-   "tip": "Find it on the roof of the hostel at 37 Fuzhou Road, near Sichuan Middle Road.",
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-    "https://www.openstreetmap.org/node/784179386"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Jinhua Road Snack Stalls",
-   "local": "金华路",
-   "cat": "food",
-   "lat": 31.2367899,
-   "lon": 121.4733818,
-   "coords": "https://www.openstreetmap.org/way/51317415",
-   "why": "A short side street off East Nanjing Road holds stalls selling snacks such as wolf-tooth fries with chilli, onion and cumin, and octopus on a stick.",
-   "do": [
-    "Eat wolf-tooth fries with chilli and cumin",
-    "Try octopus on a stick",
-    "Snack at stalls just off East Nanjing Road"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "level": "some"
   },
   {
    "id": null,
