@@ -1141,7 +1141,9 @@
     "https://www.tunahachi.co.jp/store/53.html",
     "https://www.tunahachi.co.jp/store/1.html"
    ],
-   "geocode": "天ぷら新宿つな八 総本店 別館"
+   "lat": 35.690813,
+   "lon": 139.702045,
+   "coords": "https://www.tunahachi.co.jp/store/53.html"
   },
   {
    "id": null,
@@ -1162,7 +1164,9 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
     "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
    ],
-   "geocode": "新宿割烹中嶋"
+   "lat": 35.6902146,
+   "lon": 139.703962,
+   "coords": "https://www.openstreetmap.org/node/4385167594"
   },
   {
    "id": null,

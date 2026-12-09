@@ -1221,7 +1221,9 @@
     "https://www.japan-guide.com/e/e3004.html"
    ],
    "level": "some",
-   "geocode": "甘味処梅園"
+   "lat": 35.7123843,
+   "lon": 139.7963354,
+   "coords": "https://www.openstreetmap.org/node/4520376989"
   },
   {
    "id": null,

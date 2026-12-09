@@ -1418,7 +1418,9 @@
     "https://www.timeout.com/tokyo/restaurants/chanoma"
    ],
    "level": "rich",
-   "geocode": "チャノマ"
+   "lat": 35.732377,
+   "lon": 139.704049,
+   "coords": "https://www.timeout.com/tokyo/restaurants/chanoma"
   },
   {
    "id": null,

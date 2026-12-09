@@ -1051,7 +1051,9 @@
     "https://ja.wikipedia.org/wiki/%E8%AA%BF%E5%B8%83%E5%B8%82"
    ],
    "level": "some",
-   "geocode": "鬼太郎茶屋"
+   "lat": 35.6540407,
+   "lon": 139.5447697,
+   "coords": "https://www.openstreetmap.org/node/12358472978"
   },
   {
    "id": null,
@@ -1142,7 +1144,9 @@
     "https://en.wikivoyage.org/wiki/Chofu"
    ],
    "level": "some",
-   "geocode": "もつやき処い志井本店"
+   "lat": 35.65359925,
+   "lon": 139.545099,
+   "coords": "https://shops.alwayssaisei.co.jp/detail/1490001/"
   }
  ]
 }

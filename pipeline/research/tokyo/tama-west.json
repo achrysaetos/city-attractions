@@ -1017,7 +1017,9 @@
     "https://metropolisjapan.com/adventures-in-okutama-town/"
    ],
    "level": "some",
-   "geocode": "玉川屋"
+   "lat": 35.8016476,
+   "lon": 139.1843811,
+   "coords": "https://www.openstreetmap.org/node/1656057764"
   },
   {
    "id": null,
@@ -1040,7 +1042,9 @@
     "https://global.tama.metro.tokyo.lg.jp/itineraries/tokyo-mountains-mt-mitake-mt-takao/"
    ],
    "level": "rich",
-   "geocode": "つるつる温泉"
+   "lat": 35.7795187,
+   "lon": 139.1920903,
+   "coords": "https://www.openstreetmap.org/way/301795292"
   },
   {
    "id": null,

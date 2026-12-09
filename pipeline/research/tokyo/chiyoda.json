@@ -1420,7 +1420,9 @@
     "https://www.timeout.com/tokyo/things-to-do/best-restaurants-cafes-shops-and-things-to-do-in-jimbocho"
    ],
    "level": "rich",
-   "geocode": "肆"
+   "lat": 35.695808,
+   "lon": 139.758668,
+   "coords": "https://www.timeout.com/tokyo/bars-and-pubs/yon"
   },
   {
    "id": null,

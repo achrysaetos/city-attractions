@@ -1147,7 +1147,9 @@
     "https://www.timeout.com/tokyo/restaurants/tonki"
    ],
    "level": "rich",
-   "geocode": "とんかつ とんき 目黒本店"
+   "lat": 35.633628,
+   "lon": 139.714239,
+   "coords": "https://www.timeout.com/tokyo/restaurants/tonki"
   },
   {
    "id": null,
@@ -1298,7 +1300,9 @@
     "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html"
    ],
    "level": "rich",
-   "geocode": "江戸小路"
+   "lat": 35.5457315,
+   "lon": 139.7685951,
+   "coords": "https://www.openstreetmap.org/node/6348017141"
   }
  ]
 }

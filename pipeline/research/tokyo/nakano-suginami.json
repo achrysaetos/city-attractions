@@ -643,7 +643,9 @@
     "https://rurubu.jp/andmore/article/24461",
     "https://www.suginamigaku.org/2025/05/soleil.html"
    ],
-   "geocode": "それいゆ"
+   "lat": 35.7034425,
+   "lon": 139.6012256,
+   "coords": "https://www.suginamigaku.org/2025/05/soleil.html"
   },
   {
    "id": null,

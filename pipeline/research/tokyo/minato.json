@@ -1674,7 +1674,9 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
    ],
    "level": "rich",
-   "geocode": "精進料理醍醐"
+   "lat": 35.663506,
+   "lon": 139.74896,
+   "coords": "https://www.timeout.com/tokyo/restaurants/daigo"
   },
   {
    "id": null,

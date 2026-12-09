@@ -1150,7 +1150,9 @@
     "https://www.timeout.com/tokyo/restaurants/tamawarai"
    ],
    "level": "some",
-   "geocode": "玉笑"
+   "lat": 35.664441,
+   "lon": 139.704676,
+   "coords": "https://www.timeout.com/tokyo/restaurants/tamawarai"
   },
   {
    "id": null,
@@ -1197,7 +1199,9 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
    ],
    "level": "some",
-   "geocode": "ムルギー"
+   "lat": 35.6589719,
+   "lon": 139.6965652,
+   "coords": "https://murugi.co.jp/"
   },
   {
    "id": null,
@@ -1217,7 +1221,9 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
    ],
    "level": "some",
-   "geocode": "東急フードショー"
+   "lat": 35.658278,
+   "lon": 139.698694,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q5364903.json"
   },
   {
    "id": null,
@@ -1240,7 +1246,9 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"
    ],
    "level": "some",
-   "geocode": "立喰酒場ぶり"
+   "lat": 35.647996,
+   "lon": 139.707823,
+   "coords": "https://www.timeout.com/tokyo/bars-and-pubs/buri"
   },
   {
    "id": null,
