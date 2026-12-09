@@ -1,0 +1,176 @@
+[
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "id": "Q10895707",
+  "name": "Jōkan-ji",
+  "local": "浄閑寺"
+ },
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "id": "Q8193312",
+  "name": "Tokyo Budokan",
+  "local": "東京武道館"
+ },
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "id": "Q11370961",
+  "name": "Kameari Park",
+  "local": "亀有公園"
+ },
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "id": null,
+  "name": "Tower Hall Funabori Observation Deck",
+  "local": "タワーホール船堀展望室"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q1760591",
+  "name": "Yushima Seido",
+  "local": "湯島聖堂"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q1193480",
+  "name": "St. Mary's Cathedral",
+  "local": "東京カテドラル聖マリア大聖堂"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q48807898",
+  "name": "Akamon",
+  "local": "赤門"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q2928236",
+  "name": "Bunkyo Civic Center",
+  "local": "文京区役所"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q11381448",
+  "name": "Denzū-in",
+  "local": "伝通院"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q11677380",
+  "name": "Rinshō-in Temple",
+  "local": "麟祥院"
+ },
+ {
+  "area": "bunkyo",
+  "id": null,
+  "name": "Harima-zaka Cherry Trees",
+  "local": "播磨坂桜並木"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q2660430",
+  "name": "Holy Resurrection Cathedral",
+  "local": "ニコライ堂"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q1359892",
+  "name": "Tokyo International Forum",
+  "local": "東京国際フォーラム"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q5369428",
+  "name": "Sakurada Gate",
+  "local": "桜田門"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q11611065",
+  "name": "Hijiri-bashi Bridge",
+  "local": "聖橋"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q17211768",
+  "name": "Nijubashi Bridge",
+  "local": "二重橋"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q3023897",
+  "name": "Meiji Seimei Kan",
+  "local": "明治生命館"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q11482436",
+  "name": "Masakado's Tomb",
+  "local": "将門塚"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q11244578",
+  "name": "Old Ministry of Justice Building",
+  "local": "法務省旧本館"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q11590603",
+  "name": "Catholic Kanda Church",
+  "local": "神田教会"
+ },
+ {
+  "area": "chuo",
+  "id": "Q100930819",
+  "name": "Nihonbashi Bridge",
+  "local": "日本橋"
+ },
+ {
+  "area": "chuo",
+  "id": "Q11603476",
+  "name": "Old Cathedral of St. Joseph",
+  "local": "築地教会"
+ },
+ {
+  "area": "chuo",
+  "id": "Q24876140",
+  "name": "GinzaNovo",
+  "local": "東急プラザ銀座"
+ },
+ {
+  "area": "chuo",
+  "id": "Q63148045",
+  "name": "Takarada Ebisu Shrine",
+  "local": "宝田恵比寿神社"
+ },
+ {
+  "area": "chuo",
+  "id": "Q118114706",
+  "name": "Fukutoku Shrine",
+  "local": "福徳神社"
+ },
+ {
+  "area": "chuo",
+  "id": "n2018990111",
+  "name": "Nichido Art Gallery",
+  "local": "日動画廊"
+ },
+ {
+  "area": "chuo",
+  "id": "n1420767886",
+  "name": "Kite Museum",
+  "local": "凧の博物館"
+ },
+ {
+  "area": "chuo",
+  "id": "n3258775394",
+  "name": "Shiseido Gallery",
+  "local": "資生堂ギャラリー"
+ },
+ {
+  "area": "chuo",
+  "id": "n5412443691",
+  "name": "Caretta Shiodome Observation Deck",
+  "local": "46階展望スペース"
+ }
+]

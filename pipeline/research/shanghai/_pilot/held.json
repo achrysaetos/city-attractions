@@ -1,0 +1,23 @@
+[
+ {
+  "area": "hongkou-yangpu",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Hongkou Gaotuan Food Factory",
+  "local": "虹口糕团食品厂",
+  "cat": "food",
+  "geocode": "虹口糕团食品厂",
+  "why": "The flagship shop at Sichuan North Road makes the niangaotuan it invented in 1956: fried youtiao wrapped in flattened rice cake, made and sold on site.",
+  "do": [
+   "Eat a niangaotuan made fresh in the shop",
+   "Try the black sesame coffee or red bean tea"
+  ],
+  "visit": "30 min",
+  "tip": "The flagship store sits in Baohua Commercial Plaza at the Shanyin Road corner",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/虹口糕团食品厂"
+  ],
+  "level": "some"
+ }
+]

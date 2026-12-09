@@ -18,7 +18,8 @@ EVENT = re.compile(r"festival|matsuri|fireworks|art night|bon (odori|dance)|hall
                    r"open-base|friendship festival|hozuki-ichi|祭|花火|盆踊り", re.I)
 MAJOR = ("japan-guide.com", "timeout.com", "lonelyplanet.com", "gotokyo.org", "wikivoyage.org", "smartshanghai.com",
          "guide.michelin.com", "culinarybackstreets.com", "travelchinaguide.com", "meet-in-shanghai.net",
-         "english.shanghai.gov.cn", "theculturetrip.com", "atlasobscura.com", "tokyocheapo.com")
+         "shanghai.gov.cn", "sh.gov.cn", "timeoutshanghai.com", "theculturetrip.com", "atlasobscura.com",
+         "tokyocheapo.com")
 
 
 def domain(url):
@@ -37,7 +38,7 @@ def main(city):
              for n in (e.get("name"), e.get("local")) if n}
     held, stats = [], {"levels": 0, "added": 0, "event": 0, "thin": 0, "dupe": 0}
     for lens in sorted((HERE / city / "_pilot").glob("*.experience.json")):
-        area = lens.name.removesuffix(".experience.json")
+        area = lens.name.split(".")[0]  # huangpu.experience.json, huangpu.nightlife.experience.json
         path, doc = files[area]
         lv = json.loads(lens.read_text())
         by_id = {x["id"]: x for x in lv.get("levels", []) if x.get("id")}

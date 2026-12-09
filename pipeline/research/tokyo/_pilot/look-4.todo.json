@@ -1,0 +1,158 @@
+[
+ {
+  "area": "taito",
+  "id": "Q11376985",
+  "name": "Imado Shrine",
+  "local": "今戸神社"
+ },
+ {
+  "area": "taito",
+  "id": "Q59268117",
+  "name": "Shitamachi Museum Annex",
+  "local": "下町風俗資料館付設展示場"
+ },
+ {
+  "area": "taito",
+  "id": null,
+  "name": "Kiyomizu Kannondō",
+  "local": "清水観音堂"
+ },
+ {
+  "area": "taito",
+  "id": null,
+  "name": "Hanazono Inari Shrine",
+  "local": "花園稲荷神社"
+ },
+ {
+  "area": "taito",
+  "id": null,
+  "name": "Asakusa Culture Tourist Information Center",
+  "local": "浅草文化観光センター"
+ },
+ {
+  "area": "tama-east",
+  "id": "Q3482770",
+  "name": "Shōfuku-ji",
+  "local": "正福寺"
+ },
+ {
+  "area": "tama-east",
+  "id": "Q22119349",
+  "name": "Tanashi Shrine",
+  "local": "田無神社"
+ },
+ {
+  "area": "tama-east",
+  "id": "Q17210727",
+  "name": "JRA Racing Museum",
+  "local": "JRA競馬博物館"
+ },
+ {
+  "area": "tama-east",
+  "id": "n13881574780",
+  "name": "Mitaka City Gallery of Art",
+  "local": "三鷹市美術ギャラリー"
+ },
+ {
+  "area": "tama-east",
+  "id": "n2383934564",
+  "name": "Reversible Destiny Lofts",
+  "local": "三鷹天命反転住宅"
+ },
+ {
+  "area": "tama-south-west",
+  "id": "Q6940153",
+  "name": "Musashi Imperial Graveyard",
+  "local": "武蔵陵墓地"
+ },
+ {
+  "area": "tama-south-west",
+  "id": "Q11514059",
+  "name": "Emperor Shōwa Memorial Museum",
+  "local": "昭和天皇記念館"
+ },
+ {
+  "area": "tama-south-west",
+  "id": "Q11510578",
+  "name": "Hinojuku Honjin",
+  "local": "日野宿本陣"
+ },
+ {
+  "area": "tama-west",
+  "id": "Q30922759",
+  "name": "Jindai Keyaki Sacred Zelkova",
+  "local": "御岳の神代ケヤキ"
+ },
+ {
+  "area": "tama-west",
+  "id": "w396681679",
+  "name": "Former Inaba Family Residence",
+  "local": "旧稲葉家住宅"
+ },
+ {
+  "area": "tama-west",
+  "id": null,
+  "name": "Maimaizu Well",
+  "local": "まいまいず井戸"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q602942",
+  "name": "Sunshine 60",
+  "local": "サンシャイン60"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11447015",
+  "name": "Myōkō-ji Temple",
+  "local": "妙行寺"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11573004",
+  "name": "Ōji Shrine",
+  "local": "王子神社"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11552247",
+  "name": "Ikebukuro Nishiguchi Park",
+  "local": "池袋西口公園"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11369831",
+  "name": "Joren-ji Temple",
+  "local": "乗蓮寺"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11400774",
+  "name": "Hokutopia",
+  "local": "北とぴあ"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q22124501",
+  "name": "Oizumi Anime Gate",
+  "local": "大泉アニメゲート"
+ },
+ {
+  "area": "urayasu",
+  "id": "Q11511029",
+  "name": "Former Udagawa Family Residence",
+  "local": "旧宇田川家住宅"
+ },
+ {
+  "area": "urayasu",
+  "id": "Q11511023",
+  "name": "Former Otsuka Family Residence",
+  "local": "旧大塚家住宅"
+ },
+ {
+  "area": "urayasu",
+  "id": null,
+  "name": "Former Clinic",
+  "local": "旧医院"
+ }
+]

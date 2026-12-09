@@ -24,7 +24,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
     "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
     "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q10867798",
@@ -46,7 +47,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Qingpu",
     "https://www.travelchinaguide.com/attraction/shanghai/grand-view-garden.htm",
     "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q2665600",
@@ -56,7 +58,7 @@
    "cat": "nature",
    "why": "Shanghai's largest freshwater lake, 62 square kilometres of water at the head of the Huangpu River, with a cycling greenway along its shore.",
    "do": [
-    "Cycle the lakeside greenway",
+    "Cycle the 50-kilometre lakeside greenway",
     "Kayak or sail on open water",
     "Walk the shore at sunset"
    ],
@@ -66,7 +68,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Qingpu",
     "https://www.travelchinaguide.com/attraction/shanghai/dianshan-lake.htm"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q28416029",
@@ -87,7 +90,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Qingpu",
     "https://zh.wikipedia.org/wiki/%E6%9B%B2%E6%B0%B4%E5%9B%AD",
     "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w67020913",
@@ -98,12 +102,13 @@
    "why": "About a kilometre of old houses along the canal in Zhujiajiao, from Fangsheng Bridge to the Handicraft Exhibition Hall, with shops and stalls making it the main walk of the old town.",
    "do": [
     "Stroll the full kilometre from Fangsheng Bridge",
-    "Browse old houses lining the canal street",
-    "Stop at the Handicraft Exhibition Hall at the street's end"
+    "Eat braised pork and rice dumplings along the street",
+    "Browse canal-side shops and old houses"
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6395154",
@@ -115,7 +120,7 @@
    "do": [
     "Board the simulated aircraft carrier",
     "Tour a decommissioned naval submarine",
-    "Walk Wisdom Avenue past 160 statues"
+    "Pedal a boat on the lake at the aquatic area"
    ],
    "best": "Spring or autumn, when weather is comfortable",
    "visit": "Half a day",
@@ -127,7 +132,8 @@
     "https://en.wikipedia.org/wiki/Oriental_Land_(Qingpu)",
     "https://www.travelchinaguide.com/attraction/shanghai/oriental-land.htm",
     "https://www.smartshanghai.com/articles/activities/hey-check-out-this-friggin-aircraft-carrier-out-by-zhujiazhao"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11078914",
@@ -139,7 +145,7 @@
    "do": [
     "Cross the five arches over the Dianpu River",
     "Watch boats pass beneath the bridge",
-    "View the bridge at sunset"
+    "Stay at sunset as lanterns light the river"
    ],
    "best": "At sunset, when lanterns light the river",
    "visit": "30 min",
@@ -148,7 +154,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
     "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
     "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q61965427",
@@ -160,7 +167,7 @@
    "do": [
     "See collection paintings and installations",
     "Walk the museum's river and bamboo quadrangle",
-    "Stop for coffee at Yuz Café"
+    "Stop for coffee at Yuz Cafe"
    ],
    "visit": "2–3 hours",
    "tip": "Check the current exhibition programme before making the trip to Panlong.",
@@ -169,7 +176,8 @@
    "sources": [
     "http://www.yuzmshanghai.org/?lang=en",
     "http://www.yuzmshanghai.org/journey/?lang=en"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:qingpumuseum",
@@ -190,7 +198,8 @@
     "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%B5%A6%E5%8D%9A%E7%89%A9%E9%A6%86",
     "https://en.wikivoyage.org/wiki/Shanghai/Qingpu",
     "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q63170470",
@@ -201,8 +210,7 @@
    "why": "An active Buddhist temple at the north end of Caohe Street, whose upper hall gives one of the best views over Zhujiajiao's canals and bridges.",
    "do": [
     "Climb to the upper hall for canal views",
-    "Ring the temple bell",
-    "Look across bridges and rooftops to the river"
+    "Ring the temple bell"
    ],
    "visit": "30 min",
    "tip": "Included only on the complete town pass, not the basic pass.",
@@ -210,7 +218,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
     "https://www.smartshanghai.com/articles/travelsightseeing/outbound-the-hermits-guide-to-zhujiajiao",
     "https://www.nickkembel.com/zhujiajiao-water-town-shanghai/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w888009889",
@@ -233,7 +242,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
     "https://www.smartshanghai.com/articles/advertorial/brand-studio-sams-club-make-a-day-trip-out-of-it",
     "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q134613489",
@@ -250,7 +260,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
     "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E8%A7%92%E5%9F%8E%E9%9A%8D%E5%BA%99"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:kezhiyuan",
@@ -262,7 +273,7 @@
    "do": [
     "Wander ponds, pavilions and the zigzag bridge",
     "See the lion pavilion and five-storey tower",
-    "Hear Kunqu opera in the garden at night"
+    "Browse the main hall, garden and artificial hill"
    ],
    "visit": "1–2 hours",
    "tip": "Hexin Garden next door holds antiques and draws far fewer visitors.",
@@ -273,7 +284,8 @@
     "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
     "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html",
     "https://www.smartshanghai.com/articles/travelsightseeing/outbound-the-hermits-guide-to-zhujiajiao"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n4415804093",
@@ -294,7 +306,8 @@
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
     "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q18192727",
@@ -342,7 +355,8 @@
     "https://www.travelchinaguide.com/attraction/shanghai/former-residence-of-chenyun.htm",
     "https://en.wikivoyage.org/wiki/Shanghai/Qingpu",
     "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:qingdynastypostoffice",
@@ -363,7 +377,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
     "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
     "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:thetowngodtemple",
@@ -387,7 +402,8 @@
    "tip": "Weekends draw about 300 pickers a day, so weekdays are quieter.",
    "sources": [
     "https://mp.weixin.qq.com/s/ZW2ryIhtmRZl5yuui6Pwqw"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w1288645008",
@@ -415,7 +431,8 @@
     "https://zh.wikipedia.org/wiki/%E5%B4%A7%E6%B3%BD%E9%81%97%E5%9D%80",
     "https://www.cnto.com.sg/%e5%8d%9a%e7%89%a9%e9%a6%86%e8%af%b4-%e4%bb%8e%e8%8c%85%e8%8d%89%e5%b1%8b%e5%88%b0%e6%91%a9%e5%a4%a9%e6%a5%bc%ef%bc%9a%e5%b4%a7%e6%b3%bd%e9%81%97%e5%9d%80%e5%8d%9a%e7%89%a9%e9%a6%86%e9%87%8c/",
     "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w531432744",
@@ -446,7 +463,8 @@
     "https://en.wikipedia.org/wiki/Jinze",
     "https://www.meet-in-shanghai.net/en/tourist-attraction/shanghai-jinze-ancient-town-380219/",
     "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -461,7 +479,7 @@
    "why": "A lived-in water town of two streets along Shihe Creek, Shangtang and Xiatang, with old houses, narrow lanes, temples and guild halls preserved along the water.",
    "do": [
     "Walk Shangtang and Xiatang streets along the creek",
-    "Cross more than ten stone bridges by boat or on foot",
+    "Ride a Jiangnan boat past more than ten stone bridges",
     "Eat braised jiaobai, the town's wild rice shoots"
    ],
    "visit": "Half a day",
@@ -472,7 +490,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
     "https://www.meet-in-shanghai.net/en/news/exploring-shanghais-ancient-towns-and-streets-315474/",
     "https://zh.wikipedia.org/wiki/%E7%BB%83%E5%A1%98%E9%95%87"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -487,8 +506,8 @@
    "why": "A revived Jiangnan town by Panlong waterways, mixing restored Ming and Qing buildings and ten historic bridges with shops, cafés and the Yuz Museum.",
    "do": [
     "Stroll restored lanes, bridges and waterside shops",
-    "Visit the Cheng Family Ancestral Hall and Panlong'an",
-    "Spend an evening under the town lights"
+    "Drink coffee in a cafe in a restored house",
+    "Browse craft markets in the old lanes"
    ],
    "best": "At night, when the restored town is lit",
    "visit": "2–3 hours",
@@ -497,7 +516,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
     "https://english.shanghai.gov.cn/en-CityTour/20240823/073fc55cc65043deaf99220090afac0f.html",
     "https://www.meet-in-shanghai.net/en/qingpu-district/panlong-tiandi-626847/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -520,7 +540,92 @@
     "https://www.shzhysmuseum.com/",
     "https://www.thepaper.cn/newsDetail_forward_34336560",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%8D%8E%E5%8D%B0%E5%88%B7%E5%8D%9A%E7%89%A9%E9%A6%86"
-   ]
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hemu Water Street",
+   "local": "和睦水街",
+   "cat": "neighborhood",
+   "geocode": "和睦水街",
+   "why": "A 300-metre riverside village street where more than 20 cafes, restaurants, book bars and teahouses line both banks of the Xujing River in Hemu village.",
+   "do": [
+    "Drink tea in a courtyard teahouse by the river",
+    "Eat at refined riverside restaurants on the street",
+    "Stroll to book bars and cafes along both banks"
+   ],
+   "best": "Spring, for rapeseed flowers by the old village houses",
+   "tip": "Find it at 195 Hemu Road in Zhaoxiang town, near Bailian Outlets",
+   "sources": [
+    "https://www.shqp.gov.cn/english/news2023/20250311/1273543.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20261009/990fd12831dd4fd5a91dbd9c6e34d40c.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20240510/04640d0503c242019bc5c7381ea9e0b6.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai Meifan Yacht Club",
+   "local": "上海美帆游艇俱乐部",
+   "cat": "entertainment",
+   "geocode": "上海美帆游艇俱乐部",
+   "why": "A sailing club on the shore of Dianshan Lake that rents sailboats and kayaks to visitors and runs training courses and sailing events.",
+   "do": [
+    "Sail a boat on Dianshan Lake from the club dock",
+    "Paddle a kayak from the club shore",
+    "Join a sailing lesson or short holiday class"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Book hire or lessons ahead on 021-59262835 before going to 588 Jinshang Road",
+   "sources": [
+    "http://www.syclub.net/",
+    "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html",
+    "https://www.trip.com/travel-guide/attraction/shanghai/shanghai-meifan-yacht-club-112366264/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hexin Garden",
+   "local": "和心园",
+   "cat": "nature",
+   "geocode": "和心园",
+   "why": "A quiet garden beside Kezhi Garden filled with Ming and Qing antiques, stone tablets and rocks, including a twin pagoda reassembled from Sichuan.",
+   "do": [
+    "Browse Ming and Qing antiques in the garden",
+    "See the reassembled twin pagoda in the central garden",
+    "Hear Kunqu opera when a performance is scheduled"
+   ],
+   "tip": "Choose the town combo ticket that includes Hexin Garden as well as Kezhi Garden",
+   "sources": [
+    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
+    "https://www.smartshanghai.com/articles/travelsightseeing/outbound-the-hermits-guide-to-zhujiajiao"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Art-M Cultural and Creative Industry Park",
+   "local": "阿特麦文化创意产业园",
+   "cat": "entertainment",
+   "geocode": "阿特麦文化创意产业园",
+   "why": "A creative park in converted factory buildings in Liantang town that hosts intangible heritage workshops, farming experiences and exhibitions.",
+   "do": [
+    "Join an intangible heritage workshop in the park",
+    "Browse exhibitions across the factory park courtyards",
+    "Try a farming experience in the park grounds"
+   ],
+   "tip": "Find it at 39 Lane 6186 Laozhufeng Road in Liantang town",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261009/990fd12831dd4fd5a91dbd9c6e34d40c.html",
+    "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
+   ],
+   "level": "some"
   }
  ]
 }

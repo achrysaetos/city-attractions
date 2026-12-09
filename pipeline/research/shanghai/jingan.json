@@ -10,9 +10,9 @@
    "cat": "religious",
    "why": "Buddhist temple first built in 247 and rebuilt on West Nanjing Road, with teak halls, a 15-tonne silver Buddha and incense smoke among the malls.",
    "do": [
-    "See the silver Buddha in the Mahavira Hall",
-    "See the jade Buddha and Guanyin statues",
-    "Stroll the courtyards between halls"
+    "See the silver Buddha in Mahavira Hall",
+    "Eat a vegetarian meal at the rear restaurant",
+    "Stroll courtyards between the halls"
    ],
    "best": "Weekday mornings",
    "visit": "1–2 hours",
@@ -21,7 +21,8 @@
     "https://www.lonelyplanet.com/points-of-interest/jingan-temple/369583",
     "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an",
     "https://www.meet-in-shanghai.net/en/jingan-district/jing%E2%80%99an-temple-129056"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6202198",
@@ -31,15 +32,16 @@
    "cat": "nature",
    "why": "Shaded park opposite the temple on the former Bubbling Well Road Cemetery, with a pond, pavilion and residents dancing and playing xiangqi.",
    "do": [
-    "Stroll past the pond and Chinese pavilion",
-    "Watch older residents practising dance",
+    "Stroll past the pond and pavilion",
+    "Watch older residents dancing in the park",
     "Find xiangqi games in the south-east corner"
    ],
    "visit": "30 min",
    "sources": [
     "https://www.lonelyplanet.com/points-of-interest/jingan-park/1537629",
     "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q10925316",
@@ -49,16 +51,17 @@
    "cat": "museum",
    "why": "Warehouse on Suzhou Creek held by a Chinese battalion in 1937 as a symbolic stand facing the foreign concessions across the creek.",
    "do": [
-    "Tour the memorial hall in the warehouse",
-    "Read about the 1937 defence of the warehouse",
-    "Walk the Suzhou Creek bank beside the building"
+    "Tour the free memorial hall inside",
+    "Read about the 1937 defence inside",
+    "Walk the Suzhou Creek bank beside it"
    ],
    "visit": "30 min–1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
     "https://www.smartshanghai.com/venue/16908/sihang_warehouse_museum_guangfu_lu",
     "https://www.smartshanghai.com/articles/travel-and-sightseeing/shanghai-on-foot-6-good-places-to-start-wandering"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q25112750",
@@ -69,15 +72,16 @@
    "why": "Park of scattered international sculptures, metal cows and a cello pyramid, with cherry blossom to the west in spring.",
    "do": [
     "Browse sculptures scattered across the lawns",
-    "See cherry blossom on the west side in spring",
-    "Visit the Natural History Museum in the park"
+    "Walk the park paths between sculptures",
+    "See cherry blossom on the west side in spring"
    ],
    "best": "Spring for cherry blossom",
    "visit": "1 hour",
    "sources": [
     "https://www.lonelyplanet.com/points-of-interest/jingan-sculpture-park/1538621",
     "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q23161",
@@ -95,7 +99,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Moller_Villa",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q1312291",
@@ -106,7 +111,7 @@
    "why": "Purpose-built museum in Jing'an Sculpture Park since 2015, with dinosaur skeletons, stuffed animals and galleries from the Big Bang to human evolution.",
    "do": [
     "See dinosaur skeletons and animatronic models",
-    "Browse stuffed animals in the River of Life gallery",
+    "Browse stuffed animals in River of Life gallery",
     "Look at fossils and dinosaur eggs"
    ],
    "visit": "2 hours",
@@ -114,7 +119,8 @@
     "https://www.lonelyplanet.com/points-of-interest/shanghai-natural-history-museum/1536659",
     "https://en.wikipedia.org/wiki/Shanghai_Natural_History_Museum",
     "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w424580488",
@@ -125,13 +131,14 @@
    "why": "Trendy north Jing'an street of bakeries, cafes, noodle shops and bars, centred on the Present complex in a former towel factory.",
    "do": [
     "Eat crab roe soup dumplings at Fumai Baozi",
-    "Browse shops and cafes in The Present complex",
+    "Browse shops in The Present factory complex",
     "Take coffee at Dia Coffee on Yanping Road"
    ],
    "visit": "1–2 hours",
    "sources": [
     "https://www.timeoutshanghai.com/features/Things_to_Do-Shanghai_walks/105524/10-great-gems-on-Yanping-Road.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q7488495",
@@ -141,9 +148,9 @@
    "cat": "museum",
    "why": "Museum in a replica of the 1909 Shanghai North station building, with locomotives outside and train models and simulators inside.",
    "do": [
-    "See the two locomotives outside the museum",
+    "See locomotives parked outside the museum",
     "See train models and the locomotive simulator",
-    "Browse photographs and railway artifacts"
+    "Browse railway photographs and artifacts"
    ],
    "visit": "1 hour",
    "tip": "English audio commentary and a guide are available on request.",
@@ -151,7 +158,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
     "https://en.wikipedia.org/wiki/Shanghai_Railway_Museum",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q10934825",
@@ -162,15 +170,16 @@
    "why": "Downtown Shanghai's largest green space, planted for tulip and peach-blossom festivals in spring.",
    "do": [
     "See tulips at the spring festival",
-    "See peach blossom in spring",
-    "Walk the park paths and lawns"
+    "Walk the park paths and lawns",
+    "See peach blossom in spring"
    ],
    "best": "Spring for tulip and peach-blossom festivals",
    "visit": "1–2 hours",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q56271471",
@@ -187,7 +196,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q7488418",
@@ -197,9 +207,9 @@
    "cat": "entertainment",
    "why": "Permanent indoor circus arena for ERA2 Spirit of Shanghai, mixing acrobatics, martial arts, dance and a motorcycle globe act.",
    "do": [
-    "Watch the ERA2 acrobatic show",
+    "Watch the ERA2 Spirit of Shanghai show",
     "See aerial, trapeze and bicycle acts",
-    "Watch motorcyclists ride inside a steel globe"
+    "Watch motorcyclists ride in a steel globe"
    ],
    "visit": "2 hours",
    "tip": "The arena has its own Line 1 metro station.",
@@ -209,7 +219,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
     "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
     "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q10931806",
@@ -240,14 +251,15 @@
    "img": "Majestic Theatre (20170909101737).jpg",
    "why": "Fan Wenzhao's 1941 Art Deco theatre at Jiangning and Fengxian Roads, with a rounded entrance tower, tall geometric windows and a curved stair inside the foyer.",
    "do": [
-    "View the rounded entrance tower at Jiangning Road corner",
-    "Book a show to see the circular foyer and curved stair"
+    "View the rounded tower at Jiangning Road corner",
+    "Book a show to see the foyer and curved stair"
    ],
    "visit": "30 min–1 hour",
    "tip": "Interior access outside ticketed events was not confirmed after the May 2025 reopening.",
    "sources": [
     "https://shanghaistorymap.com/places/majestic-theatre/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n13460019101",
@@ -262,14 +274,15 @@
    "cat": "architecture",
    "why": "Art Deco apartment block where Eileen Chang lived in the 1940s and wrote Love in a Fallen City and The Golden Cangue.",
    "do": [
-    "View the salmon-pink Art Deco facade from the street"
+    "View the salmon-pink facade from the street"
    ],
    "visit": "15 min",
    "tip": "Private residences, so viewing is from outside only.",
    "sources": [
     "https://en.wikipedia.org/wiki/Changde_Apartment",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q10924201",
@@ -285,15 +298,16 @@
    "img": "333 Tongren Road Shanghai.JPG",
    "why": "László Hudec's late-1930s house for paint merchant Wu Tongwen, clad in green glazed tiles with curved walls and terraces stepping back above a south garden.",
    "do": [
-    "View the green glazed tiles from Tongren Road",
-    "Look for curved terraces stepping back above the garden"
+    "View green glazed tiles from Tongren Road",
+    "Look for terraces stepping back above the garden"
    ],
    "visit": "15 min",
    "tip": "The house is a working planning institute, so viewing is from the street.",
    "sources": [
     "https://shanghaistorymap.com/places/green-house/",
     "https://shanghaistorymap.com/walks/jingan-lanes-walk/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "w258100653",
@@ -309,7 +323,7 @@
    "why": "Street of cafes, brunch spots, boutiques and small bars near the old French Concession border, listed on Jing'an food walks.",
    "do": [
     "Eat brunch at a street cafe",
-    "Browse boutiques along the road",
+    "Browse boutiques along Julu Road",
     "Drink at a small bar in the evening"
    ],
    "visit": "1 hour",
@@ -317,7 +331,8 @@
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html",
     "https://shanghaistorymap.com/areas/jingan/",
     "https://english.shanghai.gov.cn/en-CityTour/20250226/04e7dc8da2b54713939c4ef3aeb5b804.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q15926250",
@@ -342,15 +357,16 @@
    "cat": "historic",
    "why": "1936 Spanish-style lane estate of new-style lilong houses behind an ornate over-street gateway, named for the old Bubbling Well.",
    "do": [
-    "See the ornate gateway building at the lane mouth",
-    "Look along the main lane at Spanish-style houses"
+    "See the ornate gateway at the lane mouth",
+    "Look along the lane at Spanish-style houses"
    ],
    "visit": "15 min",
    "tip": "View the gateway from Yuyuan Road; the lane is lived-in.",
    "sources": [
     "https://zh.wikipedia.org/wiki/%E6%B6%8C%E6%B3%89%E5%9D%8A",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q4505163",
@@ -396,14 +412,15 @@
    "img": "Mao Zedong former residence (circa. 1920) in Jing'an, Shanghai.jpg",
    "why": "Two-storey house at 63 Anyi Road where Mao Zedong lived from May to July 1920, now standing alone among high-rises beside Jing'an Kerry Centre.",
    "do": [
-    "View the surviving two-storey house from Anyi Road",
-    "See the house set among surrounding high-rises"
+    "View the two-storey house from Anyi Road",
+    "See the house standing among high-rises"
    ],
    "visit": "15 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an",
     "https://zh.wikipedia.org/wiki/1920%E5%B9%B4%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%AF%93%E6%89%80%E6%97%A7%E5%9D%80"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "n12074779376",
@@ -414,13 +431,14 @@
    "why": "Shikumen house in Jiaxiu Lane where Mao Zedong lived with Yang Kaihui and their sons in 1924, now with a wax family scene and exhibition hall.",
    "do": [
     "See the wax scene of Mao at his desk",
-    "Walk the shikumen lane with poem inscriptions on walls"
+    "Walk the shikumen lane with poem inscriptions"
    ],
    "visit": "30 min",
    "sources": [
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%97%A7%E5%B1%85",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w1447303291",
@@ -469,7 +487,7 @@
    "why": "Contemporary photography museum on Suzhou Creek in a former warehouse, with rotating exhibitions, a terrace cafe and rooftop lounge.",
    "do": [
     "See rotating photography exhibitions",
-    "Eat or drink at the terrace cafe or rooftop lounge"
+    "Eat at the terrace cafe or rooftop lounge"
    ],
    "visit": "1–2 hours",
    "hours": "10:30–23:00 daily, last entry 22:00",
@@ -477,7 +495,8 @@
    "sources": [
     "https://www.smartshanghai.com/venue/28417/fotografiska",
     "https://www.smartshanghai.com/articles/travel-and-sightseeing/shanghai-on-foot-6-good-places-to-start-wandering"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n11770725674",
@@ -497,15 +516,16 @@
    "cat": "historic",
    "why": "Six-storey 1914 flour mill on the Suzhou Creek bank, with red-brick piers, grey-brick walls and Fuxin Flour Company characters on the south wall.",
    "do": [
-    "See the Fuxin characters on the south wall",
-    "View the brick mill and warehouse from the creekside path"
+    "See Fuxin characters on the south wall",
+    "View the brick mill from the creekside path"
    ],
    "visit": "15 min",
    "tip": "Exterior only: the mill and warehouse are viewed from the street or creekside path.",
    "sources": [
     "https://shanghaistorymap.com/places/fuxin-flour-mill-no-1/",
     "https://shanghaistorymap.com/walks/suzhou-creek-walk/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -520,8 +540,8 @@
    "coords": "https://shanghaistorymap.com/places/zhang-yuan/",
    "why": "Restored shikumen compound off West Nanjing Road, the largest surviving stone-gate lane complex, now lanes of shops, cafes and galleries.",
    "do": [
-    "Walk lanes of stone-gate houses and carved gateways",
-    "See different lane-house styles side by side",
+    "Walk lanes of stone-gate houses",
+    "Browse shops and galleries in lane houses",
     "Sit in a cafe inside a restored lane house"
    ],
    "visit": "1 hour",
@@ -530,7 +550,8 @@
     "https://www.swireproperties.com/en/portfolio/current-developments/zhangyuan/",
     "https://english.shanghai.gov.cn/en-CityTour/20251217/76a0a060c63f4fe69e592e2aff8382d0.html",
     "https://shanghaistorymap.com/places/zhang-yuan/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -542,15 +563,17 @@
    "img": "Wujiang Road Shanghai.JPG",
    "why": "Pedestrian food street off West Nanjing Road, lined with snack stalls and small restaurants serving pan-fried buns, skewers and noodles.",
    "do": [
-    "Eat pan-fried buns and skewers from street stalls",
-    "Snack along the pedestrian lane at night"
+    "Eat pan-fried buns from street stalls",
+    "Snack along the pedestrian lane at night",
+    "Try skewers and noodles from small restaurants"
    ],
    "visit": "30 min–1 hour",
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20251217/76a0a060c63f4fe69e592e2aff8382d0.html",
     "https://zh.wikipedia.org/wiki/%E5%90%B4%E6%B1%9F%E8%B7%AF",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -565,8 +588,8 @@
    "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q3481394.json",
    "why": "1955 Stalinist neoclassical complex built as the Sino-Soviet Friendship Building, with a 110-metre tower topped by a red star.",
    "do": [
+    "Walk the courtyards and gardens",
     "View the central tower from Yan'an Road",
-    "Walk the landscaped internal courtyards and gardens",
     "Photograph the colonnaded wings and fountain plaza"
    ],
    "visit": "30 min–1 hour",
@@ -575,7 +598,8 @@
     "https://www.lonelyplanet.com/points-of-interest/shanghai-exhibition-centre/369593",
     "https://en.wikipedia.org/wiki/Shanghai_Exhibition_Centre",
     "https://www.meet-in-shanghai.net/en/guide/initially-a-tribute-to-sinosoviet-ties-exhibition-center-retains-prominence-356111/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -598,7 +622,8 @@
     "https://www.lonelyplanet.com/points-of-interest/paramount-ballroom/369633",
     "https://en.wikipedia.org/wiki/Paramount_(Shanghai)",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -621,7 +646,8 @@
    "sources": [
     "https://www.meet-in-shanghai.net/en/guide/the-culinary-roots-of-the-jingan-temple-area-are-deep-and-delectable-764421/",
     "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%B6%E6%B2%99%E7%82%B9%E5%BF%83%E5%BA%97"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -644,7 +670,8 @@
     "https://www.meet-in-shanghai.net/en/guide/the-culinary-roots-of-the-jingan-temple-area-are-deep-and-delectable-764421/",
     "https://zh.wikipedia.org/wiki/%E6%A2%85%E9%BE%99%E9%95%87%E9%85%92%E5%AE%B6",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -656,15 +683,16 @@
    "img": "Kaisiling head office-20220828.jpg",
    "why": "Western-style pastry house founded in 1928 on West Nanjing Road, famous for chestnut cakes loved by writer Eileen Chang.",
    "do": [
-    "Buy a chestnut cake at the bakery counter",
-    "Eat Western-style desserts"
+    "Buy a chestnut cake at the counter",
+    "Eat Western-style desserts from the bakery"
    ],
    "visit": "30 min",
    "sources": [
     "https://www.meet-in-shanghai.net/en/guide/the-culinary-roots-of-the-jingan-temple-area-are-deep-and-delectable-764421/",
     "https://zh.wikipedia.org/wiki/%E5%87%AF%E5%8F%B8%E4%BB%A4",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -680,7 +708,7 @@
    "why": "Large 1930s new-style lilong estate of red-brick houses with small gardens, entered from a lane mouth on West Nanjing Road.",
    "do": [
     "Enter the lane at 1025 West Nanjing Road",
-    "Look along red-brick lanes with front gardens"
+    "Walk red-brick lanes with front gardens"
    ],
    "visit": "30 min",
    "tip": "Houses are private homes, so keep voices low in the lanes.",
@@ -688,7 +716,8 @@
     "https://zh.wikipedia.org/wiki/%E9%9D%99%E5%AE%89%E5%88%AB%E5%A2%85",
     "https://shanghaistorymap.com/places/jingan-villa/",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -700,7 +729,7 @@
    "img": "陝西北路.jpg",
    "why": "Plane-tree street of protected mansions, churches and the Ohel Rachel Synagogue, described as an open-air museum of architecture.",
    "do": [
-    "Walk the street looking at protected mansions",
+    "Walk the street past protected mansions",
     "See the Ohel Rachel Synagogue exterior",
     "Look for Grace Baptist Church on the street"
    ],
@@ -709,7 +738,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20251217/76a0a060c63f4fe69e592e2aff8382d0.html",
     "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E5%8C%97%E8%B7%AF",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -719,14 +749,122 @@
    "cat": "food",
    "why": "Shaanxi North Road snack shop on the city's tangyuan lists for pork tangyuan and black-sesame tangyuan.",
    "do": [
-    "Order pork tangyuan",
-    "Order black-sesame tangyuan"
+    "Order pork tangyuan from the counter",
+    "Order black-sesame tangyuan to eat"
    ],
    "visit": "30 min",
    "geocode": "美心点心店",
    "sources": [
     "https://view.inews.qq.com/a/20250206A0530J00"
-   ]
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q48997325",
+   "verdict": "worth",
+   "name": "Prada Rong Zhai",
+   "local": "荣宅",
+   "cat": "museum",
+   "lat": 31.22858,
+   "lon": 121.45126,
+   "coords": "https://zh.wikipedia.org/wiki/%E8%8D%A3%E5%AE%85",
+   "why": "1918 mansion of industrialist Rong Zongjing, restored by Prada, reopened in 2017 with rotating cultural exhibitions inside its stained-glass rooms.",
+   "do": [
+    "See rotating exhibitions inside the restored mansion",
+    "Book free entry through the WeChat mini-program",
+    "Look at stained glass and carved fireplaces"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Exhibitions rotate; entry is free but needs advance booking.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-ArtExhibitions/20251013/dc6265ee72f547be9bd6b30da6d6b544.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20251217/76a0a060c63f4fe69e592e2aff8382d0.html",
+    "https://zh.wikipedia.org/wiki/%E8%8D%A3%E5%AE%85"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "New Pengpu Night Market",
+   "local": "新彭浦夜市",
+   "cat": "food",
+   "geocode": "新彭浦夜市",
+   "why": "Renovated night market near Pengpu Xincun station, with more than 1,700 businesses, snack carts and noodle eateries on Changzhong Road.",
+   "do": [
+    "Snack from carts and stalls after dark",
+    "Eat at a noodle eatery in the market",
+    "Browse stalls along Changzhong Road"
+   ],
+   "best": "After dark",
+   "visit": "1–2 hours",
+   "tip": "Get off at Pengpu Xincun Station on Metro Line 1.",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/guide/here-is-a-list-of-snack-streets-to-savor-in-shanghai-892150"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Lvyangcun Restaurant",
+   "local": "绿杨邨酒家",
+   "cat": "food",
+   "geocode": "绿杨邨酒家",
+   "why": "Yangzhou restaurant founded in 1936 in the Jing'an Temple area, blending Yangzhou dishes with Sichuan flavours.",
+   "do": [
+    "Eat chicken steamed in Huadiao wine",
+    "Try crab roe lion's head meatballs",
+    "Order mushroom vegetable buns"
+   ],
+   "visit": "1 hour",
+   "tip": "Find it at 282 Fengxian Road in Jing'an District.",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/guide/the-culinary-roots-of-the-jingan-temple-area-are-deep-and-delectable-764421/",
+    "https://hillsshanghai.com/blogs/explore-shanghai/where-to-eat-2",
+    "https://www.micselect.com/en/restaurants/lvyangcunjiujia"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai Printing Typeface Museum",
+   "local": "上海印刷字体博物馆",
+   "cat": "museum",
+   "geocode": "上海印刷字体博物馆",
+   "why": "Small exhibition in a Xinzha Road alley tracing Chinese characters from handwriting through lead type to digital fonts.",
+   "do": [
+    "Trace characters from handwriting to lead type",
+    "See how everyday typefaces became standardised"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20251217/76a0a060c63f4fe69e592e2aff8382d0.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Wan Ling Tea House",
+   "cat": "food",
+   "geocode": "Wan Ling Tea House",
+   "why": "Family-run tea house near Jing'an Temple running hands-on Chinese tea ceremony workshops and tastings in English and Chinese.",
+   "do": [
+    "Join a hands-on tea ceremony workshop",
+    "Taste three teas in a 2-hour experience",
+    "Sit in the walled garden with tea"
+   ],
+   "visit": "2 hours",
+   "tip": "Visits are by appointment only, and booking sends directions.",
+   "sources": [
+    "https://www.wanlingteahouse.com/pages/shanghai-tea-house",
+    "https://www.wanlingteahouse.com/pages/chinese-tea-classes",
+    "https://www.smartshanghai.com/venue/14981/wan_ling_tea_house_yuqing_lu"
+   ],
+   "level": "rich"
   }
  ]
 }

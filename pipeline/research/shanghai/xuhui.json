@@ -21,7 +21,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://www.meet-in-shanghai.net/en/xuhui-district/longhua-temple-744469",
     "https://english.shanghai.gov.cn/en-HeritageZones/20240621/1045b154b8f34b64977155a8d9b67582.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q49633",
@@ -41,7 +42,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q2571993",
@@ -61,7 +63,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://english.shanghai.gov.cn/en-HeritageZones/20240516/795623b394c440529375ad36a0c62c08.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q2371438",
@@ -81,7 +84,8 @@
    "sources": [
     "https://english.shanghai.gov.cn/en-Parks/20231220/bfe6a47b21c74edd96d6aa6e547be48c.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11111537",
@@ -100,7 +104,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://en.wikipedia.org/wiki/Guilin_Park"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11124219",
@@ -120,7 +125,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q760271",
@@ -146,7 +152,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6802124",
@@ -166,7 +173,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://en.wikipedia.org/wiki/Xujiahui_Park"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q19825547",
@@ -186,7 +194,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q616272",
@@ -211,7 +220,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "food:jialing-market-breakfast-stalls",
@@ -230,7 +240,8 @@
    "tip": "Most items cost only a few yuan each.",
    "sources": [
     "https://english.shanghai.gov.cn/en-TrendyStores/20260323/ff1d7ff12575416aa040d888cd879c46.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11124225",
@@ -251,7 +262,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://english.shanghai.gov.cn/en-ScenicSpots/20231218/596192f5f59048bbbc3fa54d92304e93.html",
     "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q19854145",
@@ -275,7 +287,8 @@
    "tip": "Allow time for hands-on installations across four exhibition floors.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q41770",
@@ -295,7 +308,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://english.shanghai.gov.cn/en-HeritageZones/20240621/1045b154b8f34b64977155a8d9b67582.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q10867774",
@@ -312,7 +326,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9B%BD%E9%99%85%E7%A4%BC%E6%8B%9C%E5%A0%82"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q3360263",
@@ -323,7 +338,7 @@
    "why": "Former Avenue Pétain, a plane-tree boulevard of mansions turned restaurants and bars, running from Changshu Road south to Xujiahui.",
    "do": [
     "Walk the restaurant blocks near Hengshan Road station",
-    "Look into mansions along side lanes",
+    "Eat on restaurant terraces in the middle blocks",
     "Continue south to Xujiahui and the cathedral"
    ],
    "best": "Evenings, when restaurant terraces fill",
@@ -332,7 +347,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://english.shanghai.gov.cn/en-HeritageZones/20240516/795623b394c440529375ad36a0c62c08.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11063576",
@@ -364,7 +380,8 @@
    "sources": [
     "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240730/9a296c977b41481a8410642d36aaa9c3.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q85852944",
@@ -386,7 +403,8 @@
     "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955",
     "https://www.shanghaitourism.org/west-bund-shanghai/",
     "https://whlyj.sh.gov.cn/gqfc/20240307/953e7bc4242b47f2ac8151eeaef440ca.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q97395464",
@@ -408,7 +426,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q24835672",
@@ -443,7 +462,8 @@
    "tip": "Booking through the museum's WeChat account is required before visiting.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6729387",
@@ -473,7 +493,8 @@
    "sources": [
     "https://www.meet-in-shanghai.net/cn/guide/hundreds-of-flavors-under-the-plane-tree-feel-the-trend-and-fireworks-coexist-287120/",
     "https://www.smartshanghai.com/venue/25690/wuzhong_market"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "n4694442089",
@@ -494,7 +515,8 @@
    "sources": [
     "https://www.smartshanghai.com/venue/4669/Jesse_(Tianping_Lu)_shanghai",
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11178507",
@@ -545,7 +567,8 @@
    "visit": "30 min",
    "sources": [
     "https://zh.wikipedia.org/wiki/%E8%91%A3%E6%B5%A9%E4%BA%91%E8%88%AA%E8%BF%90%E5%8D%9A%E7%89%A9%E9%A6%86"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q15917322",
@@ -556,14 +579,15 @@
    "why": "Street of small designer clothing shops and silk qipao makers, with bars and restaurants on the blocks toward Shanxi South Road.",
    "do": [
     "Browse small designer clothing shops",
-    "Look for made-to-measure silk qipao shops",
+    "Order a made-to-measure silk qipao fitting",
     "Eat and drink on blocks near Fumin Road"
    ],
    "visit": "1 hour",
    "tip": "Silk qipao shops cluster between Maoming South and Shanxi South roads.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q4745937",
@@ -614,7 +638,8 @@
     "https://whlyj.sh.gov.cn/gqfc/20240307/953e7bc4242b47f2ac8151eeaef440ca.html",
     "https://www.shanghaitourism.org/west-bund-shanghai/",
     "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:centrepompidouandwestbundmuseum",
@@ -629,12 +654,13 @@
    "cat": "museum",
    "why": "Museum on the women forced into sexual slavery by the Japanese army in the Second World War, kept inside Shanghai Normal University's Xuhui campus.",
    "do": [
-    "Find the museum on Shanghai Normal University's east campus"
+    "Read the memorial exhibits in Wenyuan Building"
    ],
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:fuxingroad",
@@ -652,7 +678,8 @@
    "tip": "Start from South Shaanxi Road station, exit 6, one block south of Huaihai Road.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:yuzmuseum",
@@ -682,7 +709,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "wv:metrostationexhibition",
@@ -713,7 +741,8 @@
    "fee": "Free",
    "sources": [
     "https://www.meet-in-shanghai.net/cn/news/the-venue-is-reopened-a-literary-walk-under-the-plane-tree-911521/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "w1271909276",
@@ -734,7 +763,8 @@
     "https://whlyj.sh.gov.cn/gqfc/20240307/953e7bc4242b47f2ac8151eeaef440ca.html",
     "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955",
     "https://www.shanghaitourism.org/west-bund-shanghai/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w1376876640",
@@ -756,9 +786,9 @@
    "img": "Xuhui Riverside Shanghai.jpg",
    "why": "Landscaped Huangpu promenade past converted coal wharves, fuel tanks and cement works, linking the West Bund museums along the water.",
    "do": [
-    "Walk or cycle the riverside path between museums",
+    "Cycle the riverside path between the museums",
     "Sit on lawns facing Pudong across the river",
-    "Continue south past the skate park"
+    "Watch skaters at the skate park to the south"
    ],
    "best": "Late afternoon before sunset",
    "visit": "Half a day",
@@ -767,7 +797,8 @@
     "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955",
     "https://www.shanghaitourism.org/west-bund-shanghai/",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -791,7 +822,8 @@
    "sources": [
     "https://www.thepaper.cn/newsDetail_forward_28835697",
     "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -815,7 +847,8 @@
    "sources": [
     "https://www.meet-in-shanghai.net/cn/guide/the-foreigner-was-shocked-on-this-small-road-of-more-than-100-meters-in-shanghai-there-are-18-coffee-shops-573017/",
     "https://www.meet-in-shanghai.net/cn/guide/hundreds-of-flavors-under-the-plane-tree-feel-the-trend-and-fireworks-coexist-287120/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -840,7 +873,8 @@
    "sources": [
     "https://www.meet-in-shanghai.net/cn/museums/shanghai-tushan-bay-museum-471389/",
     "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -866,7 +900,8 @@
    "sources": [
     "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -892,7 +927,8 @@
    "sources": [
     "http://www.qianxslib.sjtu.edu.cn/visit",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -917,7 +953,8 @@
    "sources": [
     "https://mzj.sh.gov.cn/lnb-xw/20240704/29c5c27d3c084348bda5cf3f005ca407.html",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -942,7 +979,8 @@
    "sources": [
     "https://www.meet-in-shanghai.net/cn/news/the-venue-is-reopened-a-literary-walk-under-the-plane-tree-911521/",
     "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -969,7 +1007,8 @@
     "https://www.meet-in-shanghai.net/cn/news/the-venue-is-reopened-a-literary-walk-under-the-plane-tree-911521/",
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html",
     "https://english.shanghai.gov.cn/en-HeritageZones/20240516/795623b394c440529375ad36a0c62c08.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -991,7 +1030,8 @@
    "tip": "The 1930s room and stage are part of the evening experience.",
    "sources": [
     "https://www.smartshanghai.com/venue/19171/ren_he_guan_zhaojiabang_lu"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -1009,7 +1049,8 @@
    "geocode": "光明邨大酒家",
    "sources": [
     "https://view.inews.qq.com/a/20250206A0530J00"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -1030,6 +1071,179 @@
    "visit": "2–3 hours",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "JZ Club (Hengshan 8)",
+   "local": "爵士上海俱乐部",
+   "cat": "entertainment",
+   "level": "rich",
+   "why": "Daily live jazz from house and visiting bands in a Hengshan Road club that SmartShanghai calls a synonym for jazz in China.",
+   "do": [
+    "Hear the house band play nightly sets",
+    "Catch a visiting guest band set",
+    "Drink at the bar between jazz sets"
+   ],
+   "best": "Evenings, when the house band plays late sets",
+   "visit": "2 hours",
+   "tip": "Check the lineup before going; sets run past midnight on Friday and Saturday.",
+   "geocode": "爵士上海俱乐部",
+   "sources": [
+    "https://www.smartshanghai.com/venue/31267/jz_club"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "West Bund Theatre",
+   "local": "西岸大剧院",
+   "cat": "entertainment",
+   "level": "rich",
+   "why": "A 1,673-seat riverside theatre opened in 2025 for touring jazz and musical theatre productions beside Gate M on the Huangpu.",
+   "do": [
+    "Book a musical or jazz night in the grand hall",
+    "See a chamber show in the 208-seat studio",
+    "Eat riverside around Gate M before the show"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Check listings before the trip; the programme changes by production.",
+   "geocode": "西岸大剧院",
+   "sources": [
+    "https://www.smartshanghai.com/venue/33458/west_bund_theatre",
+    "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q63396848",
+   "verdict": "worth",
+   "name": "Shanghai Symphony Hall",
+   "local": "上海交响乐团音乐厅",
+   "cat": "entertainment",
+   "level": "rich",
+   "lat": 31.213366,
+   "lon": 121.447005,
+   "coords": "https://www.wikidata.org/wiki/Q63396848",
+   "img": "Shanghai Symphony Hall (20191021080658).jpg",
+   "why": "Home hall of the Shanghai Symphony Orchestra since 2014, with a 1,200-seat main hall and a 400-seat recital hall above Metro Line 10.",
+   "do": [
+    "Hear the Shanghai Symphony Orchestra in the main hall",
+    "Attend a chamber concert in the recital hall",
+    "Look up the wonton-skin roofline from Fuxing Road"
+   ],
+   "visit": "2 hours",
+   "tip": "Book through the orchestra site before travelling; programmes change by season.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%93%8D%E4%B9%90%E5%9B%A2%E9%9F%B3%E4%B9%90%E5%8E%85",
+    "https://www.shsymphony.com/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Senator Saloon",
+   "cat": "entertainment",
+   "level": "rich",
+   "why": "A dim, wood-panelled bourbon bar running for almost two decades, pouring prohibition-era and barrel-aged cocktails with US bar snacks.",
+   "do": [
+    "Order a barrel-aged bourbon cocktail at the bar",
+    "Try a prohibition-era classic from the menu",
+    "Snack on US bar food with the drinks"
+   ],
+   "best": "Evenings from 17:00, when the lounge opens",
+   "visit": "1–2 hours",
+   "geocode": "Senator Saloon",
+   "sources": [
+    "https://www.smartshanghai.com/venue/7340/Senator_Saloon"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Xiao Taoyuan Doujiang & Youtiao (Fuxing Lu)",
+   "local": "小桃园豆浆油条 (复兴中路店)",
+   "cat": "food",
+   "level": "rich",
+   "why": "A cheap, dependable breakfast counter near Fuxing and Xiangyang roads serving youtiao, soy milk, tofu pudding and egg pancakes almost around the clock.",
+   "do": [
+    "Dip youtiao into a bowl of doujiang",
+    "Order danbing egg pancakes and wontons",
+    "Eat late after a night out, until 2am"
+   ],
+   "best": "Early morning, or late at night until 02:00",
+   "visit": "30 min",
+   "tip": "A full breakfast costs around ¥20, so order several small items.",
+   "hours": "Daily 05:00-02:00",
+   "geocode": "小桃园豆浆油条",
+   "sources": [
+    "https://www.smartshanghai.com/venue/34703/xiao_taoyuan_fuxing_lu"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Jiashan Market",
+   "local": "嘉善老市",
+   "cat": "food",
+   "level": "rich",
+   "why": "A former vegetable market in a lane between Shaanxi South and Jiashan roads, now a leafy courtyard of restaurants and a local breakfast cafeteria.",
+   "do": [
+    "Eat youtiao and doujiang at the breakfast cafeteria",
+    "Sit in the courtyard or rooftop garden between venues",
+    "Browse the small restaurants opening into the courtyard"
+   ],
+   "best": "Mornings for breakfast, lunchtime for the courtyard",
+   "visit": "1 hour",
+   "tip": "Enter from Lane 550 Shaanxi South Road, between Shaanxi Nan and Jiashan roads.",
+   "geocode": "嘉善老市",
+   "sources": [
+    "https://www.smartshanghai.com/venue/5792/Jiashan_Market"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yunzhou Curio Town",
+   "local": "云洲古玩城",
+   "cat": "neighborhood",
+   "level": "rich",
+   "why": "A maze-like antique market beside Jiashan Road station, with weekend outdoor stalls and small vendors selling curios from teapots to propaganda posters.",
+   "do": [
+    "Bargain with weekend stallholders in the lane",
+    "Browse the maze of indoor curio vendors",
+    "Hunt old enamel bowls, caps and teapots"
+   ],
+   "best": "Weekends, when outdoor stalls line the lane",
+   "visit": "1–2 hours",
+   "tip": "Start outdoors on the lane, then work through the indoor floors.",
+   "geocode": "云洲古玩城",
+   "sources": [
+    "https://www.smartshanghai.com/venue/4880/Yunzhou_Curio_Town"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yongfoo Élite",
+   "local": "雍福会",
+   "cat": "food",
+   "level": "rich",
+   "why": "Shanghainese fine dining in a former consulate villa with antique Chinese furniture, a koi pond, gardens and live music.",
+   "do": [
+    "Dine on Shanghainese dishes in the villa rooms",
+    "Sit by the koi pond and gardens after dinner",
+    "Listen to live music in the manor rooms"
+   ],
+   "best": "Lunch or dinner bookings in the garden rooms",
+   "visit": "2 hours",
+   "tip": "Book a table ahead; typical spend is over ¥500 per person.",
+   "geocode": "雍福会",
+   "sources": [
+    "https://www.smartshanghai.com/venue/1964/Yongfoo_Elite_shanghai",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
    ]
   }
  ]

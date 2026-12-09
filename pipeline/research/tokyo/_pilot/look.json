@@ -1,0 +1,680 @@
+[
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "id": "Q10895707",
+  "name": "Jōkan-ji",
+  "local": "浄閑寺"
+ },
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "id": "Q8193312",
+  "name": "Tokyo Budokan",
+  "local": "東京武道館"
+ },
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "id": "Q11370961",
+  "name": "Kameari Park",
+  "local": "亀有公園"
+ },
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "id": null,
+  "name": "Tower Hall Funabori Observation Deck",
+  "local": "タワーホール船堀展望室"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q1760591",
+  "name": "Yushima Seido",
+  "local": "湯島聖堂"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q1193480",
+  "name": "St. Mary's Cathedral",
+  "local": "東京カテドラル聖マリア大聖堂"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q48807898",
+  "name": "Akamon",
+  "local": "赤門"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q2928236",
+  "name": "Bunkyo Civic Center",
+  "local": "文京区役所"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q11381448",
+  "name": "Denzū-in",
+  "local": "伝通院"
+ },
+ {
+  "area": "bunkyo",
+  "id": "Q11677380",
+  "name": "Rinshō-in Temple",
+  "local": "麟祥院"
+ },
+ {
+  "area": "bunkyo",
+  "id": null,
+  "name": "Harima-zaka Cherry Trees",
+  "local": "播磨坂桜並木"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q2660430",
+  "name": "Holy Resurrection Cathedral",
+  "local": "ニコライ堂"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q1359892",
+  "name": "Tokyo International Forum",
+  "local": "東京国際フォーラム"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q5369428",
+  "name": "Sakurada Gate",
+  "local": "桜田門"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q11611065",
+  "name": "Hijiri-bashi Bridge",
+  "local": "聖橋"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q17211768",
+  "name": "Nijubashi Bridge",
+  "local": "二重橋"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q3023897",
+  "name": "Meiji Seimei Kan",
+  "local": "明治生命館"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q11482436",
+  "name": "Masakado's Tomb",
+  "local": "将門塚"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q11244578",
+  "name": "Old Ministry of Justice Building",
+  "local": "法務省旧本館"
+ },
+ {
+  "area": "chiyoda",
+  "id": "Q11590603",
+  "name": "Catholic Kanda Church",
+  "local": "神田教会"
+ },
+ {
+  "area": "chuo",
+  "id": "Q100930819",
+  "name": "Nihonbashi Bridge",
+  "local": "日本橋"
+ },
+ {
+  "area": "chuo",
+  "id": "Q11603476",
+  "name": "Old Cathedral of St. Joseph",
+  "local": "築地教会"
+ },
+ {
+  "area": "chuo",
+  "id": "Q24876140",
+  "name": "GinzaNovo",
+  "local": "東急プラザ銀座"
+ },
+ {
+  "area": "chuo",
+  "id": "Q63148045",
+  "name": "Takarada Ebisu Shrine",
+  "local": "宝田恵比寿神社"
+ },
+ {
+  "area": "chuo",
+  "id": "Q118114706",
+  "name": "Fukutoku Shrine",
+  "local": "福徳神社"
+ },
+ {
+  "area": "chuo",
+  "id": "n2018990111",
+  "name": "Nichido Art Gallery",
+  "local": "日動画廊"
+ },
+ {
+  "area": "chuo",
+  "id": "n1420767886",
+  "name": "Kite Museum",
+  "local": "凧の博物館"
+ },
+ {
+  "area": "chuo",
+  "id": "n3258775394",
+  "name": "Shiseido Gallery",
+  "local": "資生堂ギャラリー"
+ },
+ {
+  "area": "chuo",
+  "id": "n5412443691",
+  "name": "Caretta Shiodome Observation Deck",
+  "local": "46階展望スペース"
+ },
+ {
+  "area": "minato",
+  "id": "Q96091681",
+  "name": "TV Asahi Building",
+  "local": "テレビ朝日本社ビル"
+ },
+ {
+  "area": "minato",
+  "id": "Q11567255",
+  "name": "Karasumori Shrine",
+  "local": "烏森神社"
+ },
+ {
+  "area": "minato",
+  "id": "Q97376118",
+  "name": "Shiogama Shrine",
+  "local": "鹽竈神社"
+ },
+ {
+  "area": "minato",
+  "id": "Q10856360",
+  "name": "Taitoku-in Mausoleum",
+  "local": "台徳院霊廟"
+ },
+ {
+  "area": "minato",
+  "id": "Q76843738",
+  "name": "Ni-Tele Really Big Clock",
+  "local": "日テレ大時計"
+ },
+ {
+  "area": "minato",
+  "id": "Q11614668",
+  "name": "Shiba Tōshō-gū",
+  "local": "芝東照宮"
+ },
+ {
+  "area": "minato",
+  "id": "Q106060693",
+  "name": "Odaiba Statue of Liberty",
+  "local": "自由の女神像"
+ },
+ {
+  "area": "minato",
+  "id": "Q7497865",
+  "name": "Old Shinbashi Railway Station",
+  "local": "旧新橋停車場"
+ },
+ {
+  "area": "minato",
+  "id": "w151331461",
+  "name": "Shinbashi Steam Locomotive Square",
+  "local": "SL広場"
+ },
+ {
+  "area": "minato",
+  "id": "w30516556",
+  "name": "Sangedatsumon Gate",
+  "local": "三解脱門"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11538589",
+  "name": "Baishoin Temple",
+  "local": "梅照院"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11446948",
+  "name": "Myohoji Temple",
+  "local": "妙法寺"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11657218",
+  "name": "Asagaya Shinmei-gu",
+  "local": "阿佐ヶ谷神明宮"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11373756",
+  "name": "Igusa Hachimangu",
+  "local": "井草八幡宮"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11630556",
+  "name": "Kansen-ji Temple",
+  "local": "観泉寺"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": null,
+  "name": "Mabashi Inari Shrine",
+  "local": "馬橋稲荷神社"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q5046710",
+  "name": "Carrot Tower",
+  "local": "キャロットタワー"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q24859574",
+  "name": "Setagaya Daikanyashiki",
+  "local": "世田谷代官屋敷"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q11362095",
+  "name": "Setagaya Castle Park",
+  "local": "世田谷城址公園"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q3575233",
+  "name": "Zenyōmitsu-ji",
+  "local": "善養密寺"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q11402307",
+  "name": "Kitazawa Hachimangū",
+  "local": "北沢八幡宮"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q11515494",
+  "name": "Saishō-ji (Me-ao Fudō)",
+  "local": "目青不動尊（最勝寺）"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q104698211",
+  "name": "Kagawa Archives & Resource Center",
+  "local": "賀川豊彦記念松沢資料館"
+ },
+ {
+  "area": "setagaya",
+  "id": "n1056757093",
+  "name": "Mukai Junkichi Annex",
+  "local": "向井潤吉アトリエ館"
+ },
+ {
+  "area": "setagaya",
+  "id": "w683582215",
+  "name": "Former Yamada Residence",
+  "local": "旧山田家住宅"
+ },
+ {
+  "area": "setagaya",
+  "id": null,
+  "name": "Shōin Shrine",
+  "local": "松陰神社"
+ },
+ {
+  "area": "setagaya",
+  "id": null,
+  "name": "Setagaya Hachimangū",
+  "local": "世田谷八幡宮"
+ },
+ {
+  "area": "setagaya",
+  "id": null,
+  "name": "Ōkura Daibutsu (Myōhō-ji)",
+  "local": "大蔵大仏（妙法寺）"
+ },
+ {
+  "area": "setagaya",
+  "id": null,
+  "name": "Shiro-Hige Cream Puff Factory",
+  "local": "白髭のシュークリーム工房"
+ },
+ {
+  "area": "shibuya",
+  "id": "Q186486",
+  "name": "Hachikō",
+  "local": "忠犬ハチ公"
+ },
+ {
+  "area": "shibuya",
+  "id": "Q11512130",
+  "name": "Myth of Tomorrow",
+  "local": "明日の神話"
+ },
+ {
+  "area": "shibuya",
+  "id": "Q116281743",
+  "name": "SHIBUYA SKY",
+  "local": "渋谷スカイ"
+ },
+ {
+  "area": "shibuya",
+  "id": "Q11647638",
+  "name": "Konnō Hachimangū",
+  "local": "金王八幡宮"
+ },
+ {
+  "area": "shibuya",
+  "id": "n13611655703",
+  "name": "Sarugaku-tsuka Burial Mound",
+  "local": "猿楽塚"
+ },
+ {
+  "area": "shinagawa-meguro-ota",
+  "id": "Q11568958",
+  "name": "Kumano Shrine",
+  "local": "熊野神社"
+ },
+ {
+  "area": "shinagawa-meguro-ota",
+  "id": "Q11436418",
+  "name": "Omori Shell Mounds",
+  "local": "大森貝塚"
+ },
+ {
+  "area": "shinagawa-meguro-ota",
+  "id": "Q11648348",
+  "name": "Suzugamori Execution Grounds",
+  "local": "鈴ヶ森刑場"
+ },
+ {
+  "area": "shinagawa-meguro-ota",
+  "id": "Q11418401",
+  "name": "Honsen-ji Temple",
+  "local": "品川寺"
+ },
+ {
+  "area": "shinagawa-meguro-ota",
+  "id": "n7249343082",
+  "name": "Terminal 2 Observation Deck (South)",
+  "local": null
+ },
+ {
+  "area": "shinjuku",
+  "id": "Q430349",
+  "name": "Nishi-Shinjuku",
+  "local": "西新宿"
+ },
+ {
+  "area": "shinjuku",
+  "id": "Q11664822",
+  "name": "Suga Shrine",
+  "local": "須賀神社"
+ },
+ {
+  "area": "shinjuku",
+  "id": "Q85763829",
+  "name": "Godzilla Head",
+  "local": "ゴジラヘッド"
+ },
+ {
+  "area": "shinjuku",
+  "id": "Q11635471",
+  "name": "Akagi Shrine",
+  "local": "赤城神社"
+ },
+ {
+  "area": "shinjuku",
+  "id": "Q109702546",
+  "name": "Cross Shinjuku Vision",
+  "local": "クロス新宿ビジョン"
+ },
+ {
+  "area": "shinjuku",
+  "id": "Q11418909",
+  "name": "Zenkoku-ji Temple",
+  "local": "善國寺"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q11582043",
+  "name": "Sumo Museum",
+  "local": "相撲博物館"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q21014218",
+  "name": "Ryogoku Fireworks Museum",
+  "local": "両国花火資料館"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q11630974",
+  "name": "Kototoi Bridge",
+  "local": "言問橋"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q3049659",
+  "name": "Ekō-in",
+  "local": "回向院"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q11525324",
+  "name": "Tokyo Memorial Hall",
+  "local": "東京都慰霊堂"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q24895832",
+  "name": "Great Kanto Earthquake Memorial Museum",
+  "local": "東京都復興記念館"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q15961648",
+  "name": "Center of the Tokyo Raids and War Damage",
+  "local": "東京大空襲・戦災資料センター"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q11520364",
+  "name": "Honjo Matsuzakacho Park",
+  "local": "本所松坂町公園"
+ },
+ {
+  "area": "sumida-koto",
+  "id": "Q104698200",
+  "name": "Basho Museum",
+  "local": "江東区芭蕉記念館"
+ },
+ {
+  "area": "sumida-koto",
+  "id": null,
+  "name": "Tokyo Big Sight",
+  "local": "東京国際展示場"
+ },
+ {
+  "area": "taito",
+  "id": "Q670049",
+  "name": "Asakusa Shrine",
+  "local": "浅草神社"
+ },
+ {
+  "area": "taito",
+  "id": "Q2378708",
+  "name": "Kaminarimon",
+  "local": "雷門"
+ },
+ {
+  "area": "taito",
+  "id": "Q17218754",
+  "name": "Tennō-ji",
+  "local": "天王寺"
+ },
+ {
+  "area": "taito",
+  "id": "Q11376985",
+  "name": "Imado Shrine",
+  "local": "今戸神社"
+ },
+ {
+  "area": "taito",
+  "id": "Q59268117",
+  "name": "Shitamachi Museum Annex",
+  "local": "下町風俗資料館付設展示場"
+ },
+ {
+  "area": "taito",
+  "id": null,
+  "name": "Kiyomizu Kannondō",
+  "local": "清水観音堂"
+ },
+ {
+  "area": "taito",
+  "id": null,
+  "name": "Hanazono Inari Shrine",
+  "local": "花園稲荷神社"
+ },
+ {
+  "area": "taito",
+  "id": null,
+  "name": "Asakusa Culture Tourist Information Center",
+  "local": "浅草文化観光センター"
+ },
+ {
+  "area": "tama-east",
+  "id": "Q3482770",
+  "name": "Shōfuku-ji",
+  "local": "正福寺"
+ },
+ {
+  "area": "tama-east",
+  "id": "Q22119349",
+  "name": "Tanashi Shrine",
+  "local": "田無神社"
+ },
+ {
+  "area": "tama-east",
+  "id": "Q17210727",
+  "name": "JRA Racing Museum",
+  "local": "JRA競馬博物館"
+ },
+ {
+  "area": "tama-east",
+  "id": "n13881574780",
+  "name": "Mitaka City Gallery of Art",
+  "local": "三鷹市美術ギャラリー"
+ },
+ {
+  "area": "tama-east",
+  "id": "n2383934564",
+  "name": "Reversible Destiny Lofts",
+  "local": "三鷹天命反転住宅"
+ },
+ {
+  "area": "tama-south-west",
+  "id": "Q6940153",
+  "name": "Musashi Imperial Graveyard",
+  "local": "武蔵陵墓地"
+ },
+ {
+  "area": "tama-south-west",
+  "id": "Q11514059",
+  "name": "Emperor Shōwa Memorial Museum",
+  "local": "昭和天皇記念館"
+ },
+ {
+  "area": "tama-south-west",
+  "id": "Q11510578",
+  "name": "Hinojuku Honjin",
+  "local": "日野宿本陣"
+ },
+ {
+  "area": "tama-west",
+  "id": "Q30922759",
+  "name": "Jindai Keyaki Sacred Zelkova",
+  "local": "御岳の神代ケヤキ"
+ },
+ {
+  "area": "tama-west",
+  "id": "w396681679",
+  "name": "Former Inaba Family Residence",
+  "local": "旧稲葉家住宅"
+ },
+ {
+  "area": "tama-west",
+  "id": null,
+  "name": "Maimaizu Well",
+  "local": "まいまいず井戸"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q602942",
+  "name": "Sunshine 60",
+  "local": "サンシャイン60"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11447015",
+  "name": "Myōkō-ji Temple",
+  "local": "妙行寺"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11573004",
+  "name": "Ōji Shrine",
+  "local": "王子神社"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11552247",
+  "name": "Ikebukuro Nishiguchi Park",
+  "local": "池袋西口公園"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11369831",
+  "name": "Joren-ji Temple",
+  "local": "乗蓮寺"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q11400774",
+  "name": "Hokutopia",
+  "local": "北とぴあ"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "id": "Q22124501",
+  "name": "Oizumi Anime Gate",
+  "local": "大泉アニメゲート"
+ },
+ {
+  "area": "urayasu",
+  "id": "Q11511029",
+  "name": "Former Udagawa Family Residence",
+  "local": "旧宇田川家住宅"
+ },
+ {
+  "area": "urayasu",
+  "id": "Q11511023",
+  "name": "Former Otsuka Family Residence",
+  "local": "旧大塚家住宅"
+ },
+ {
+  "area": "urayasu",
+  "id": null,
+  "name": "Former Clinic",
+  "local": "旧医院"
+ }
+]

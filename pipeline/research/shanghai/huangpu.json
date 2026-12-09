@@ -16,13 +16,14 @@
     "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
    ],
    "do": [
-    "Cross the zigzag bridge to the lakeside teahouse",
+    "Walk pavilions, rockeries and koi ponds",
     "Find the Exquisite Jade Rock",
-    "Walk pavilions and koi ponds"
+    "Wander the maze of paths and halls"
    ],
    "best": "Weekday mornings before crowds",
    "visit": "1–2 hours",
-   "tip": "Bring a passport; ticketed sights may request it."
+   "tip": "Bring a passport; ticketed sights may request it.",
+   "level": "some"
   },
   {
    "id": "Q125474",
@@ -38,12 +39,13 @@
    ],
    "do": [
     "Walk the promenade from Waibaidu Bridge south",
-    "View Lujiazui towers across the Huangpu",
-    "Photograph the floodlit facades at night"
+    "Watch Pudong towers from the riverfront",
+    "Photograph floodlit facades after dark"
    ],
    "best": "Early morning or after dark",
    "visit": "2–3 hours",
-   "tip": "East Nanjing Road station is a 5–10 minute walk west of the Bund."
+   "tip": "East Nanjing Road station is a 5–10 minute walk west of the Bund.",
+   "level": "some"
   },
   {
    "id": "Q289901",
@@ -61,12 +63,13 @@
    ],
    "do": [
     "Burn incense at the main halls",
-    "Snack in the streets around the temple square",
-    "Return after dark when buildings are lit"
+    "Snack at stalls around the temple square",
+    "Wander bazaar streets after dark"
    ],
    "best": "Morning for incense; evening for lights",
    "visit": "1 hour",
-   "tip": "Combine with Yuyuan Garden and the bazaar streets next door."
+   "tip": "Combine with Yuyuan Garden and the bazaar streets next door.",
+   "level": "rich"
   },
   {
    "id": "Q41728",
@@ -82,13 +85,13 @@
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
    ],
    "do": [
-    "Tour the congress meeting room house",
-    "See documents and relics in the memorial hall",
-    "Walk to the Xintiandi lanes outside"
+    "Tour the congress meeting-room house",
+    "See documents and relics in the memorial hall"
    ],
    "best": "Weekday mornings",
    "visit": "1 hour",
-   "tip": "Pair with Xintiandi, which surrounds the site."
+   "tip": "Pair with Xintiandi, which surrounds the site.",
+   "level": "some"
   },
   {
    "id": "Q579977",
@@ -103,13 +106,14 @@
     "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
    ],
    "do": [
-    "Walk from the Bund to People's Square",
-    "Look up at colonial-era balconies and cupolas",
-    "Browse flagship stores and bookshops"
+    "Walk the pedestrian street from the Bund",
+    "Browse flagship stores and bookshops",
+    "Look up at balconies, plasterwork and cupolas"
    ],
    "best": "After dark for billboards",
    "visit": "1–2 hours",
-   "tip": "It is mobbed in shopping hours; go early or late."
+   "tip": "It is mobbed in shopping hours; go early or late.",
+   "level": "some"
   },
   {
    "id": "Q1051293",
@@ -124,14 +128,15 @@
     "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
    ],
    "do": [
-    "See the ancient bronze galleries",
+    "Explore the ancient bronze galleries",
     "Browse ceramics, jade and calligraphy",
-    "Compare vessels with the ding-shaped building"
+    "Catch a special exhibition if one is running"
    ],
    "best": "Weekday mornings",
    "visit": "2–3 hours",
    "tip": "Closed Mondays; special exhibitions sometimes run into the evening.",
-   "img": "The shanghai museum.jpg"
+   "img": "The shanghai museum.jpg",
+   "level": "some"
   },
   {
    "id": "Q1326515",
@@ -149,12 +154,13 @@
    ],
    "do": [
     "Stroll the shikumen lanes",
-    "Visit the First Congress memorial nearby",
-    "Eat or drink in a lane-house restaurant"
+    "Eat or drink in a lane-house restaurant",
+    "Browse boutiques in the restored lanes"
    ],
    "best": "Late afternoon into evening",
    "visit": "2 hours",
-   "tip": "Look up for shikumen gateways while wandering."
+   "tip": "Look up for shikumen gateways while wandering.",
+   "level": "rich"
   },
   {
    "id": "Q23812",
@@ -168,13 +174,13 @@
     "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
    ],
    "do": [
-    "Admire the Art Deco tower from Nanjing Road",
-    "Buy butterfly pastries at the Park Hotel deli",
-    "Look across from People's Park"
+    "Buy butterfly pastries at the deli counter",
+    "Admire the Art Deco tower from Nanjing Road"
    ],
    "best": "Morning for pastries",
    "visit": "30 min",
-   "tip": "Expect a queue at the deli when buying butterfly pastries."
+   "tip": "Expect a queue at the deli when buying butterfly pastries.",
+   "level": "some"
   },
   {
    "id": "Q30991",
@@ -196,7 +202,8 @@
    "best": "Afternoon shows",
    "visit": "2 hours",
    "tip": "Check the day's performance schedule on arrival.",
-   "img": "Shanghai luna park.jpg"
+   "img": "Shanghai luna park.jpg",
+   "level": "rich"
   },
   {
    "id": "Q1325611",
@@ -211,12 +218,12 @@
    ],
    "do": [
     "See a performance in the main hall",
-    "Walk past the glass arch facing the square",
-    "Combine with a People's Square museum visit"
+    "Walk past the glass arch facing the square"
    ],
    "best": "Performance evenings",
    "visit": "2–3 hours",
-   "tip": "Check the programme before planning an evening around the square."
+   "tip": "Check the programme before planning an evening around the square.",
+   "level": "some"
   },
   {
    "id": "Q213087",
@@ -233,7 +240,8 @@
     "Photograph the dome and Ionic-column facade",
     "Find the replica bronze lions at the entrance"
    ],
-   "visit": "20 min"
+   "visit": "20 min",
+   "level": "look"
   },
   {
    "id": "Q631946",
@@ -246,12 +254,12 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
    ],
    "do": [
-    "Admire the mixed Chinese and Islamic halls from outside",
-    "Learn the mosque history at the gate",
-    "Combine with nearby Old City temples"
+    "View the Chinese and Islamic halls from outside",
+    "Pass the separate women's mosque next door"
    ],
    "visit": "30 min",
-   "tip": "Next door stands a separate women's mosque."
+   "tip": "Next door stands a separate women's mosque.",
+   "level": "look"
   },
   {
    "id": "Q10927926",
@@ -265,11 +273,12 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
    ],
    "do": [
-    "View the Gothic Revival exterior",
-    "Pass it on a walk between the Bund and People's Square"
+    "Photograph the Gothic Revival exterior",
+    "Pass the church between the Bund and People's Square"
    ],
    "visit": "20 min",
-   "tip": "The church stands on Jiujiang Road, east of People's Square."
+   "tip": "The church stands on Jiujiang Road, east of People's Square.",
+   "level": "look"
   },
   {
    "id": "Q41712",
@@ -283,11 +292,12 @@
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
    ],
    "do": [
-    "Tour Sun Yat-sen's former residence",
+    "Tour Sun Yat-sen's former residence house",
     "See displays on his Shanghai years"
    ],
    "best": "Weekday mornings",
-   "visit": "45 min"
+   "visit": "45 min",
+   "level": "some"
   },
   {
    "id": "Q1078123",
@@ -303,13 +313,13 @@
     "https://www.travelchinaguide.com/attraction/shanghai/"
    ],
    "do": [
-    "Cross the open square between museums",
-    "People-watch from the green belts",
-    "Use the square as a hub for nearby sights"
+    "Cross the open square between the museums",
+    "People-watch from the green belts"
    ],
    "best": "Early morning or evening",
    "visit": "30–60 min",
-   "tip": "Shanghai Museum, Grand Theatre and Urban Planning Hall face the square."
+   "tip": "Shanghai Museum, Grand Theatre and Urban Planning Hall face the square.",
+   "level": "some"
   },
   {
    "id": "Q5196503",
@@ -324,9 +334,10 @@
    ],
    "do": [
     "Photograph the clocktower from the promenade",
-    "Compare its facade with the HSBC Building next door"
+    "Compare its facade with the HSBC Building"
    ],
-   "visit": "15 min"
+   "visit": "15 min",
+   "level": "look"
   },
   {
    "id": "Q10867684",
@@ -342,7 +353,8 @@
     "Stroll the lawns and paths beside the square",
     "Relax among the pigeons in the afternoon"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "Q7083702",
@@ -357,12 +369,13 @@
    ],
    "do": [
     "Wander lanes between Renmin and Zhonghua Roads",
-    "Temple-hop among City God, Wenmiao and Baiyun",
+    "Visit City God, Wenmiao and Baiyun temples",
     "Snack through the Old Street stalls"
    ],
    "best": "Morning for temples, evening for lights",
    "visit": "Half a day",
-   "tip": "The wall is gone; Renmin Lu ring road marks its line."
+   "tip": "The wall is gone; Renmin Lu ring road marks its line.",
+   "level": "rich"
   },
   {
    "id": "Q7800264",
@@ -381,11 +394,12 @@
    "do": [
     "Get lost in the shikumen lanes",
     "Browse craft shops and studios",
-    "Stop for coffee in a lane-house cafe"
+    "Drink coffee in a lane-house cafe"
    ],
    "best": "Morning",
    "visit": "1–2 hours",
-   "tip": "Residents still live here; keep voices down in residential lanes."
+   "tip": "Residents still live here; keep voices down in residential lanes.",
+   "level": "rich"
   },
   {
    "id": "Q1909323",
@@ -401,11 +415,11 @@
    ],
    "do": [
     "Walk the temple halls",
-    "Browse the secondhand book market",
-    "Combine with the Old City temples nearby"
+    "Browse the secondhand book market"
    ],
    "best": "Morning",
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "Q5510954",
@@ -420,13 +434,14 @@
     "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091"
    ],
    "do": [
-    "Watch ballroom dancing and tai chi early",
+    "Watch ballroom dancing and tai chi at dawn",
     "Walk the French garden lawns",
-    "Find singers and mahjong groups at dawn"
+    "Find singing and mahjong groups at dawn"
    ],
    "best": "Early morning",
    "visit": "1 hour",
-   "tip": "Go at dawn to see the park in daily use."
+   "tip": "Go at dawn to see the park in daily use.",
+   "level": "some"
   },
   {
    "id": "Q713922",
@@ -443,12 +458,13 @@
    ],
    "do": [
     "Study the room-sized downtown model",
-    "Trace the city's growth on the first floor",
-    "View People's Park from the upper floors"
+    "Trace the city's growth through the exhibits",
+    "View People's Park from the fifth-floor cafe"
    ],
    "best": "Weekday mornings",
    "visit": "1–2 hours",
-   "tip": "Stop at the fifth-floor cafe for views over People's Park."
+   "tip": "Stop at the fifth-floor cafe for views over People's Park.",
+   "level": "some"
   },
   {
    "id": "Q2121198",
@@ -462,13 +478,14 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html"
    ],
    "do": [
-    "Walk across the truss bridge",
+    "Cross the truss bridge on foot",
     "Photograph the Bund and creek junction",
     "Watch boats pass below"
    ],
    "best": "Sunset",
    "visit": "30 min",
-   "tip": "Combine with the north Bund promenade and Huangpu Park."
+   "tip": "Combine with the north Bund promenade and Huangpu Park.",
+   "level": "look"
   },
   {
    "id": "Q3271039",
@@ -483,12 +500,12 @@
    ],
    "do": [
     "Stroll the plane-tree shopping street",
-    "Browse boutiques on side streets",
-    "Combine with Xintiandi and Sinan Mansions"
+    "Browse boutiques on the side streets"
    ],
    "best": "Late afternoon",
    "visit": "1–2 hours",
-   "img": "Huaihai Road (M).JPG"
+   "img": "Huaihai Road (M).JPG",
+   "level": "some"
   },
   {
    "id": "Q10867765",
@@ -503,10 +520,10 @@
    ],
    "do": [
     "Tour the 1946 party office house",
-    "See exhibits on negotiations in Shanghai",
-    "Stroll the Sinan Mansions villas outside"
+    "See exhibits on his Shanghai negotiations"
    ],
-   "visit": "45 min"
+   "visit": "45 min",
+   "level": "some"
   },
   {
    "id": "Q7236419",
@@ -528,7 +545,8 @@
    ],
    "best": "Weekday afternoons",
    "visit": "2 hours",
-   "tip": "Check whether a special exhibition needs a separate ticket."
+   "tip": "Check whether a special exhibition needs a separate ticket.",
+   "level": "some"
   },
   {
    "id": "Q5470093",
@@ -547,13 +565,14 @@
     "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
    ],
    "do": [
+    "Browse Shanghai history from 1843 to 1949",
     "See the Opium War cannon",
-    "Find the HSBC bronze lions",
-    "Browse Shanghai history from 1843 to 1949"
+    "Find the HSBC bronze lions inside"
    ],
    "best": "Weekday mornings",
    "visit": "1–2 hours",
-   "tip": "Entrance is below the tower in the east building."
+   "tip": "Entrance is below the tower in the east building.",
+   "level": "some"
   },
   {
    "id": "Q1626937",
@@ -567,10 +586,11 @@
    ],
    "do": [
     "Ride the lift to the sixth-floor sky gardens",
-    "Sit out over the city in the evening"
+    "Sit at tables in the rooftop garden"
    ],
    "best": "Evening",
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "Q11139200",
@@ -584,10 +604,11 @@
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
    ],
    "do": [
-    "See the rare-wood statue upstairs",
-    "Burn incense with local worshippers"
+    "Burn incense with local worshippers",
+    "See the rare-wood statue upstairs"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "Q1088040",
@@ -600,13 +621,14 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
    ],
    "do": [
-    "Walk to the Heroes Memorial Tower",
-    "Visit the Bund historical museum",
-    "View the creek and river junction"
+    "Stroll the park lawns at the Bund's north tip",
+    "Visit the Bund Historical Museum in the park",
+    "Walk to the People's Heroes monument tower"
    ],
    "best": "Morning",
    "visit": "45 min",
-   "tip": "The famous dogs-and-Chinese sign never existed; unaccompanied Chinese were banned until 1928."
+   "tip": "The famous dogs-and-Chinese sign never existed; unaccompanied Chinese were banned until 1928.",
+   "level": "some"
   },
   {
    "id": "Q11177876",
@@ -621,12 +643,13 @@
    ],
    "do": [
     "Walk the restaurant street made famous by Blossoms",
-    "Queue for butterfly pastries at the Park Hotel deli",
+    "Eat at restaurants on Huanghe Road",
     "Look for Tai Sheng Yuan, the series prototype"
    ],
    "best": "Evening",
    "visit": "1 hour",
-   "tip": "Go outside peak meal hours to walk the street comfortably."
+   "tip": "Go outside peak meal hours to walk the street comfortably.",
+   "level": "some"
   },
   {
    "id": "Q113504669",
@@ -645,11 +668,11 @@
     "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
    ],
    "do": [
-    "Order the shrimp stir-fry",
-    "Try classic benbang dishes",
-    "Combine with other Fuzhou Road restaurants"
+    "Order the shrimp stir-fry in red sauce",
+    "Eat classic benbang dishes"
    ],
-   "visit": "1–2 hours"
+   "visit": "1–2 hours",
+   "level": "some"
   },
   {
    "id": "Q6127052",
@@ -675,7 +698,8 @@
    ],
    "best": "Morning",
    "visit": "45 min",
-   "tip": "Mind the hot broth inside the buns."
+   "tip": "Mind the hot broth inside the buns.",
+   "level": "some"
   },
   {
    "id": "w428202603",
@@ -688,11 +712,11 @@
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E8%80%81%E9%A5%AD%E5%BA%97"
    ],
    "do": [
-    "Eat classic benbang dishes",
-    "Combine with Yuyuan Garden next door"
+    "Eat classic benbang dishes in Yuyuan"
    ],
    "visit": "1 hour",
-   "img": "上海老饭店 - panoramio.jpg"
+   "img": "上海老饭店 - panoramio.jpg",
+   "level": "some"
   },
   {
    "id": "w460316441",
@@ -711,10 +735,10 @@
     "https://en.wikipedia.org/wiki/St._Francis_Xavier_Church_(Shanghai)"
    ],
    "do": [
-    "View the restored cathedral facade from Dongjiadu Road",
-    "See the Neo-Baroque facade built in 1853"
+    "View the restored Neo-Baroque facade from the road"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "look"
   },
   {
    "id": "Q27967278",
@@ -732,7 +756,8 @@
     "See displays on the Korean independence movement"
    ],
    "visit": "45 min",
-   "tip": "Explanations are in Chinese and Korean only."
+   "tip": "Explanations are in Chinese and Korean only.",
+   "level": "some"
   },
   {
    "id": "Q6858992",
@@ -757,11 +782,12 @@
    ],
    "do": [
     "Climb to the Dajing Pavilion",
-    "Walk the surviving wall section"
+    "Walk the surviving city wall section"
    ],
    "best": "Morning",
    "visit": "30 min",
-   "tip": "It stands on Dajing Road near Dashijie metro."
+   "tip": "It stands on Dajing Road near Dashijie metro.",
+   "level": "some"
   },
   {
    "id": "Q11140758",
@@ -776,12 +802,12 @@
    ],
    "do": [
     "Visit the Peace Gallery artifacts and photos",
-    "Listen to the house jazz band in the evening",
-    "Admire the green copper pyramid roof"
+    "Listen to the house jazz band in the evening"
    ],
    "best": "Evening for the jazz bar",
    "visit": "1 hour",
-   "tip": "The hotel sits where Nanjing Road meets the Bund promenade."
+   "tip": "The hotel sits where Nanjing Road meets the Bund promenade.",
+   "level": "some"
   },
   {
    "id": "Q23126",
@@ -800,11 +826,11 @@
    ],
    "do": [
     "View the mosque halls from Fuyou Road",
-    "Walk east from Yuyuan Garden station",
-    "Combine with the Old City bazaar"
+    "Pass the halls on an Old City bazaar walk"
    ],
    "visit": "30 min",
-   "tip": "Walk east from Yuyuan Garden metro to reach Fuyou Road."
+   "tip": "Walk east from Yuyuan Garden metro to reach Fuyou Road.",
+   "level": "look"
   },
   {
    "id": "Q23128",
@@ -818,13 +844,13 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
    ],
    "do": [
-    "Book a table at a Bund-view restaurant",
-    "Visit galleries and shops inside the building",
-    "Look at the restored facade from the promenade"
+    "Book a table at Jean-Georges or Canton Table",
+    "Browse galleries and shops inside the building"
    ],
    "best": "Lunch or dinner",
    "visit": "2 hours",
-   "tip": "Enter via Guangdong Road; a small private dining room sits in the old dome."
+   "tip": "Enter via Guangdong Road; a small private dining room sits in the old dome.",
+   "level": "some"
   },
   {
    "id": "Q16926516",
@@ -838,12 +864,13 @@
    ],
    "do": [
     "Read the handwritten profile cards",
-    "Walk between umbrella advertisements",
+    "Walk between the umbrella advertisements",
     "Watch parents chat in the park corner"
    ],
    "best": "Weekend afternoons",
    "visit": "30 min",
-   "tip": "Observe respectfully; the market is a real family ritual, not a show."
+   "tip": "Observe respectfully; the market is a real family ritual, not a show.",
+   "level": "some"
   },
   {
    "id": "Q3517674",
@@ -858,10 +885,11 @@
    ],
    "do": [
     "Find the guardian statue for your zodiac year",
-    "Burn incense in the halls"
+    "Burn incense in the temple halls"
    ],
    "visit": "30 min",
-   "tip": "Look for your zodiac guardian, the temple's best-known feature."
+   "tip": "Look for your zodiac guardian, the temple's best-known feature.",
+   "level": "some"
   },
   {
    "id": "Q11175428",
@@ -877,9 +905,10 @@
    ],
    "do": [
     "Book a table at Mr and Mrs Bund inside",
-    "Look at the restored bank facade from the promenade"
+    "Look at the restored bank facade outside"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "Q10933595",
@@ -892,11 +921,12 @@
     "https://en.wikipedia.org/wiki/Grand_Theatre_(Shanghai)"
    ],
    "do": [
-    "Admire the Art Deco interior and marble",
+    "Catch a film in the main hall",
     "See the gallery of old cinema photographs",
-    "Catch a film in the main hall"
+    "Admire the Art Deco marble interior"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "Q11072666",
@@ -940,12 +970,13 @@
    ],
    "do": [
     "Wander the central courtyard",
-    "Look for accessible historic interiors",
-    "Visit the public rooftop terrace"
+    "Visit the public rooftop terrace",
+    "Look for accessible historic interiors"
    ],
    "best": "Weekday mornings",
    "visit": "1 hour",
-   "tip": "Allow time to wander; public access is woven through the block."
+   "tip": "Allow time to wander; public access is woven through the block.",
+   "level": "some"
   },
   {
    "id": "Q11074115",
@@ -993,12 +1024,12 @@
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
    ],
    "do": [
-    "Admire the art deco facade from Huaihai Road",
-    "Combine with a Huaihai Road walk"
+    "Admire the art deco facade from Huaihai Road"
    ],
    "visit": "20 min",
    "tip": "Best seen while strolling the east end of Huaihai Road.",
-   "img": "Cateay cinema of shanghai.jpg"
+   "img": "Cateay cinema of shanghai.jpg",
+   "level": "look"
   },
   {
    "id": "Q2384843",
@@ -1013,12 +1044,12 @@
    ],
    "do": [
     "Browse poetry shelves under the dome",
-    "See church walls between bookcases",
     "Look for a poetry recital or lecture"
    ],
    "best": "Weekday afternoons",
    "visit": "30 min",
-   "tip": "Look for Sinan Books signage at 16 Gaolan Road."
+   "tip": "Look for Sinan Books signage at 16 Gaolan Road.",
+   "level": "some"
   },
   {
    "id": "Q109412006",
@@ -1041,10 +1072,10 @@
     "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
    ],
    "do": [
-    "Eat Huaiyang dishes on Fuzhou Road",
-    "Combine with bookshops along the street"
+    "Eat Huaiyang dishes on Fuzhou Road"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "Q97185539",
@@ -1063,7 +1094,8 @@
     "Add curry beef vermicelli soup"
    ],
    "visit": "30 min",
-   "tip": "Old shops moved off South Yunnan Road for renovation in 2026; check the current branch."
+   "tip": "Old shops moved off South Yunnan Road for renovation in 2026; check the current branch.",
+   "level": "some"
   },
   {
    "id": "Q97186694",
@@ -1077,9 +1109,10 @@
    ],
    "do": [
     "Order signature Shanghai dim sum",
-    "Try Shanghai dishes by Yuyuan"
+    "Eat Shanghai dishes beside Yuyuan"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "n11113090006",
@@ -1093,11 +1126,11 @@
     "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513"
    ],
    "do": [
-    "Eat Cantonese dishes on Fuzhou Road",
-    "Dine at the Fuzhou Road flagship"
+    "Eat Cantonese dishes on Fuzhou Road"
    ],
    "visit": "1–2 hours",
-   "img": "Xing Hua Lou at 343 Fuzhou Road-20220828.jpg"
+   "img": "Xing Hua Lou at 343 Fuzhou Road-20220828.jpg",
+   "level": "some"
   },
   {
    "id": "n11159225701",
@@ -1122,10 +1155,10 @@
    ],
    "do": [
     "Order crab xiaolongbao",
-    "Add wontons",
-    "Expect a queue and quick turnover"
+    "Add a plate of wontons"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "n13649867901",
@@ -1138,10 +1171,10 @@
     "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
    ],
    "do": [
-    "Order noodles tossed with pickled mustard greens",
-    "Go outside the lunchtime rush"
+    "Order noodles tossed with pickled mustard greens"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "n13850348701",
@@ -1162,7 +1195,8 @@
     "Order spicy meat noodles",
     "Try the pan-fried buns"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "n4543454589",
@@ -1175,11 +1209,11 @@
     "https://localshanghai.com/where-to-eat-xiaolongbao-shanghai"
    ],
    "do": [
-    "Order a basket of soup dumplings",
-    "Compare fillings and piece counts on the menu"
+    "Order a basket of soup dumplings"
    ],
    "visit": "30 min",
-   "hours": "7:30–20:30"
+   "hours": "7:30–20:30",
+   "level": "some"
   },
   {
    "id": "n4674500189",
@@ -1192,10 +1226,10 @@
     "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
    ],
    "do": [
-    "Eat in the Blossoms prototype restaurant",
-    "Book a private room well ahead in holidays"
+    "Eat in the Blossoms prototype restaurant"
    ],
-   "visit": "1–2 hours"
+   "visit": "1–2 hours",
+   "level": "some"
   },
   {
    "id": "n4684987289",
@@ -1211,7 +1245,8 @@
     "Eat a golden-baked meat mooncake",
     "Buy meat mooncakes from the counter"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "n5042024840",
@@ -1224,10 +1259,10 @@
     "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20250414/e62a71db9da54e6fbfecadadcb0dbeff.html"
    ],
    "do": [
-    "Order braised pig trotter noodles",
-    "Eat at the Guangdong Road dining room"
+    "Order braised pig trotter noodles"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "n5056455522",
@@ -1240,10 +1275,10 @@
     "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20250414/e62a71db9da54e6fbfecadadcb0dbeff.html"
    ],
    "do": [
-    "Order sesame paste noodles",
-    "Eat in the small Yandang Road dining room"
+    "Order sesame paste noodles"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "n5901636685",
@@ -1259,7 +1294,8 @@
     "Buy double-fill buns and strip cakes",
     "Try the sugar-free sesame tangyuan"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "n6307549585",
@@ -1272,10 +1308,10 @@
     "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
    ],
    "do": [
-    "Order yellow croaker noodles",
-    "Try the rich salty broth with the noodles"
+    "Order yellow croaker noodles"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "w389701812",
@@ -1298,7 +1334,8 @@
     "Stock up on Shanghai specialities"
    ],
    "visit": "45 min",
-   "img": "Shanghai First Food Hall (2024).jpg"
+   "img": "Shanghai First Food Hall (2024).jpg",
+   "level": "some"
   },
   {
    "id": "Q15924612",
@@ -1327,10 +1364,10 @@
    ],
    "do": [
     "Visit the small Bund history museum downstairs",
-    "Take tea in the first-floor cafe",
-    "Photograph the tower from the Bund promenade"
+    "Take tea in the first-floor cafe"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "w299012534",
@@ -1351,11 +1388,11 @@
    ],
    "do": [
     "See a rotating contemporary exhibition",
-    "Admire the restored Art Deco building",
     "Relax on the rooftop terrace"
    ],
    "visit": "1 hour",
-   "tip": "Shows rotate; check the current exhibition before going."
+   "tip": "Shows rotate; check the current exhibition before going.",
+   "level": "some"
   },
   {
    "id": "Q10915117",
@@ -1437,7 +1474,8 @@
     "Walk west from People's Park toward Jing'an Temple",
     "Browse upmarket stores along the street"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "Q17498488",
@@ -1457,11 +1495,11 @@
    ],
    "do": [
     "Walk the three floors of Expo halls",
-    "See the animated Qingming scroll exhibit",
-    "See pavilion objects from Chinese and world expos"
+    "See the animated Qingming scroll exhibit"
    ],
    "visit": "2 hours",
-   "tip": "Combine with the Power Station of Art up the riverfront."
+   "tip": "Combine with the Power Station of Art up the riverfront.",
+   "level": "some"
   },
   {
    "id": "Q13403051",
@@ -1477,7 +1515,8 @@
     "Walk through the shikumen house rooms",
     "See period furniture and domestic displays"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "Q10904533",
@@ -1652,12 +1691,12 @@
    ],
    "do": [
     "Listen to a Beijing opera performance",
-    "Choose a highlights programme if short on time",
-    "Arrive via People's Square along Fuzhou Road"
+    "Choose a highlights programme if short on time"
    ],
    "best": "Evenings",
    "visit": "2 hours",
-   "tip": "Some full operas run three hours; pick a highlights show if unsure."
+   "tip": "Some full operas run three hours; pick a highlights show if unsure.",
+   "level": "some"
   },
   {
    "id": "Q59601035",
@@ -1672,7 +1711,8 @@
    "do": [
     "Tour the painter's former residence"
    ],
-   "visit": "45 min"
+   "visit": "45 min",
+   "level": "some"
   },
   {
    "id": "w260232833",
@@ -1697,12 +1737,12 @@
    ],
    "do": [
     "Drink tea by the goldfish pond",
-    "Sit upstairs for views over the square",
-    "Cross the zigzag path to reach it"
+    "Sit upstairs for views over the square"
    ],
    "best": "Morning",
    "visit": "30 min",
-   "tip": "Upstairs brings views and snacks with the tea."
+   "tip": "Upstairs brings views and snacks with the tea.",
+   "level": "some"
   },
   {
    "id": "wv:jiuquqiaobridge",
@@ -1722,14 +1762,14 @@
    ],
    "do": [
     "Ride the ferry across the Huangpu",
-    "Watch the Bund skyline from the deck",
-    "Walk to Lujiazui on arrival"
+    "Watch the Bund skyline from the deck"
    ],
    "best": "Sunset",
    "visit": "30 min",
    "tip": "Ferries run about every 15 minutes.",
    "hours": "About 06:00–22:00",
-   "fee": "A couple of yuan"
+   "fee": "A couple of yuan",
+   "level": "some"
   },
   {
    "id": "n10738290457",
@@ -1762,11 +1802,12 @@
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%90%89%E7%92%83%E8%89%BA%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86"
    ],
    "do": [
+    "See glass artworks inside the museum",
     "View the glass-brick walls from Taikang Road",
-    "See glass artworks inside",
-    "Return after dark for the lit peony panels"
+    "Return after dark for lit peony panels"
    ],
-   "visit": "45 min"
+   "visit": "45 min",
+   "level": "some"
   },
   {
    "id": "n5070865558",
@@ -1785,10 +1826,10 @@
    ],
    "do": [
     "Browse old Bund photographs",
-    "See exhibits on Bund buildings",
-    "Combine with Huangpu Park"
+    "See exhibits on Bund buildings"
    ],
-   "visit": "30 min"
+   "visit": "30 min",
+   "level": "some"
   },
   {
    "id": "n6917485861",
@@ -1817,7 +1858,8 @@
     "See a rotating international exhibition",
     "Visit galleries inside a historic Bund building"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "w372180467",
@@ -1918,7 +1960,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
     "https://zh.wikipedia.org/wiki/%E6%80%9D%E5%8D%97%E5%85%AC%E9%A6%86"
    ],
-   "img": "Sinan Mansions, Shanghai.jpg"
+   "img": "Sinan Mansions, Shanghai.jpg",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1929,8 +1972,8 @@
    "cat": "neighborhood",
    "why": "Behind-Bund blocks at the creek mouth where the British consulate and early nonprofits clustered, now restored halls, galleries and shops.",
    "do": [
-    "Walk Yuanmingyuan Road pedestrian street",
-    "Visit Rockbund Art Museum on Huqiu Road",
+    "Walk the Yuanmingyuan Road pedestrian street",
+    "Browse galleries and shops in restored halls",
     "Admire restored consulate and club buildings"
    ],
    "best": "Morning",
@@ -1941,7 +1984,8 @@
     "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091",
     "https://en.wikipedia.org/wiki/Rockbund_Art_Museum"
    ],
-   "img": "Waitanyuan at night.jpg"
+   "img": "Waitanyuan at night.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -1967,7 +2011,8 @@
     "https://english.shanghai.gov.cn/en-BookstoresLibraries/20240905/a6a7873538d340b9b5c1f57de4c60cab.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
    ],
-   "img": "Fuzhou Road Henan Road.JPG"
+   "img": "Fuzhou Road Henan Road.JPG",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1981,8 +2026,7 @@
    "why": "Largest antique market in the city, in side streets off Dongtai Road near Laoximen, where bargaining is expected.",
    "do": [
     "Hunt through antique stalls",
-    "Bargain hard before buying",
-    "Combine with a walk east to Yuyuan"
+    "Bargain hard before buying"
    ],
    "best": "Weekday mornings",
    "visit": "1 hour",
@@ -1990,7 +2034,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
     "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -2003,14 +2048,15 @@
    "coords": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
    "why": "Tiny stall famous for hot spring-onion pancakes, with queues that can stretch for hours.",
    "do": [
-    "Queue for hot cong you bing",
+    "Queue for hot spring-onion pancakes",
     "Eat the pancakes while hot"
    ],
    "best": "Early morning",
    "visit": "20 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -2027,7 +2073,8 @@
     "Try the crab-and-pork tangtuan"
    ],
    "visit": "30 min",
-   "geocode": "宁波汤团店"
+   "geocode": "宁波汤团店",
+   "level": "some"
   },
   {
    "id": null,
@@ -2045,7 +2092,98 @@
     "Order a bespoke garment from a tailor"
    ],
    "visit": "1–2 hours",
-   "geocode": "陆家浜路布料市场"
+   "geocode": "陆家浜路布料市场",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Huangpu River Cruise",
+   "local": "浦江游览",
+   "cat": "entertainment",
+   "lat": 31.2305882,
+   "lon": 121.4937792,
+   "coords": "https://www.openstreetmap.org/node/530696824",
+   "why": "45-minute to one-hour boat trips from the South Bund put Bund facades and Pudong towers on opposite decks, with open-air views along the river.",
+   "do": [
+    "Board a cruise at Shiliupu Quay on the South Bund",
+    "Ride past Bund facades and Pudong towers",
+    "Watch the riverfront skyline from the deck"
+   ],
+   "visit": "1 hour",
+   "tip": "Board at a Shiliupu Quay terminal on Zhongshan East 2nd Road and arrive half an hour early.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Cook in Shanghai",
+   "cat": "entertainment",
+   "geocode": "Cook in Shanghai",
+   "why": "Home-style classes start with a wet-market tour to buy ingredients, then cook three dishes and eat them with a gongfu tea ceremony.",
+   "do": [
+    "Tour a wet market and buy ingredients",
+    "Make soup dumplings, jiaozi or noodles",
+    "Eat your dishes and drink gongfu tea"
+   ],
+   "visit": "3-4 hours",
+   "tip": "Book ahead; teaching is in English and recipe cards give English, pinyin and Chinese names.",
+   "sources": [
+    "https://www.cookinshanghai.com/cooking-classes/public-cooking-classes/",
+    "https://www.cookinshanghai.com/presentation/",
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Captain's Bar",
+   "local": "船长酒吧",
+   "cat": "food",
+   "lat": 31.2373006,
+   "lon": 121.4849665,
+   "coords": "https://www.openstreetmap.org/node/784179386",
+   "why": "A rooftop bar on a Fuzhou Road hostel, a short walk from the Bund, draws backpackers and visitors for drinks with views over the riverfront.",
+   "do": [
+    "Drink on the rooftop terrace near the Bund",
+    "Climb to the terrace for Bund views",
+    "Meet backpackers and visitors at the bar"
+   ],
+   "visit": "1 hour",
+   "tip": "Find it on the roof of the hostel at 37 Fuzhou Road, near Sichuan Middle Road.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.openstreetmap.org/node/784179386"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Jinhua Road Snack Stalls",
+   "local": "金华路",
+   "cat": "food",
+   "lat": 31.2367899,
+   "lon": 121.4733818,
+   "coords": "https://www.openstreetmap.org/way/51317415",
+   "why": "A short side street off East Nanjing Road holds stalls selling snacks such as wolf-tooth fries with chilli, onion and cumin, and octopus on a stick.",
+   "do": [
+    "Eat wolf-tooth fries with chilli and cumin",
+    "Try octopus on a stick",
+    "Snack at stalls just off East Nanjing Road"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "level": "some"
   }
  ]
 }

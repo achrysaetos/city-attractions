@@ -24,7 +24,8 @@
     "https://www.lonelyplanet.com/points-of-interest/qibao/1242268",
     "https://en.wikivoyage.org/wiki/Shanghai/Minhang",
     "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "w690428910",
@@ -48,7 +49,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Shanghai_Metro_Museum",
     "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q25103981",
@@ -68,7 +70,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Shanghai_Aerospace_Enthusiasts_Center",
     "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q16928594",
@@ -94,7 +97,8 @@
     "https://www.meet-in-shanghai.net/en/minhang-district/minhang-museum-768158/",
     "https://zh.wikipedia.org/wiki/%E9%97%B5%E8%A1%8C%E5%8D%9A%E7%89%A9%E9%A6%86",
     "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q109347288",
@@ -115,7 +119,8 @@
     "https://en.wikipedia.org/wiki/Qibao_Temple",
     "https://english.shanghai.gov.cn/en-CityTour/20261207/7a6743bbc93541088c270c7ca890f4a0.html",
     "https://www.meet-in-shanghai.net/en/minhang-district/qibao-ancient-town-746455/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q53236264",
@@ -134,7 +139,8 @@
    "sources": [
     "https://english.shanghai.gov.cn/en-Parks/20240521/70ed19bc071b4deab8f4b4a1922460eb.html",
     "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q105062173",
@@ -144,9 +150,9 @@
    "cat": "nature",
    "why": "Shanghai's most visited country park: 15 square kilometres of forest, wetlands, farmland and riverside trails closest to the centre.",
    "do": [
-    "Cycle or walk the riverside promenade",
-    "Birdwatch in the wetlands in autumn",
-    "Visit the Miracle Garden flower displays"
+    "Cycle the riverside promenade",
+    "Try the treetop adventure at Fly Joy Forest",
+    "Birdwatch in the wetlands in autumn"
    ],
    "best": "Autumn and winter for bird watching; spring for peach blossom",
    "visit": "Half a day",
@@ -156,7 +162,8 @@
     "https://www.meet-in-shanghai.net/en/minhang-district/pujiang-country-park-806815/",
     "https://www.meet-in-shanghai.net/en/country-park/shanghai-pujiang-country-park-scenic-area-693278/",
     "https://www.meet-in-shanghai.net/en/news/enjoy-discounted-treat-at-minhangs-vast-array-of-tourism-options-358183/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q51373360",
@@ -171,15 +178,16 @@
    "cat": "nature",
    "why": "84 hectares with Jinxiu Lake boating and cycling, a lakeside boardwalk, camphor tree grids and an Emerald Mountain overlook, the largest multifunctional park in southwest Shanghai.",
    "do": [
-    "Boat or cycle on Jinxiu Lake",
+    "Boat or cycle around Jinxiu Lake",
     "Walk the lakeside boardwalk",
-    "Walk up Emerald Mountain for the overlook"
+    "Climb Emerald Mountain for the overlook"
    ],
    "hours": "5:00-21:00",
    "fee": "Free",
    "sources": [
     "https://english.shanghai.gov.cn/en-Parks/20250224/9b7ac41b072a42afaeaa055348688923.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "w629862306",
@@ -249,7 +257,8 @@
    "hours": "5:00-21:00; nursery garden 6:00-18:00",
    "sources": [
     "https://whlyj.sh.gov.cn/gqfc/20260227/8aa6875d7a704d09ac242082af94e2ba.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w170102528",
@@ -291,7 +300,8 @@
     "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20241225/698e668579c2450b93e0722c869c3a84.html",
     "https://www.meet-in-shanghai.net/cn/art-museum/shanghai-art-museum-066064/",
     "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w745536122",
@@ -312,7 +322,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html",
     "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai/"
    ],
-   "img": "3631689070721_.pic_hd.jpg"
+   "img": "3631689070721_.pic_hd.jpg",
+   "level": "some"
   },
   {
    "id": "w297574999",
@@ -341,7 +352,8 @@
     "https://www.meet-in-shanghai.net/en/minhang-district/hanxiang-water-expo-park-292429/",
     "https://zh.wikipedia.org/wiki/%E9%9F%A9%E6%B9%98%E6%B0%B4%E5%8D%9A%E5%9B%AD",
     "https://www.meet-in-shanghai.net/en/news/enjoy-discounted-treat-at-minhangs-vast-array-of-tourism-options-358183/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -361,7 +373,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Koreatown,_Shanghai",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%9F%A9%E5%9B%BD%E8%A1%97"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -380,7 +393,8 @@
    "img": "Qibao_Tianzhutang.jpg",
    "sources": [
     "https://zh.wikipedia.org/wiki/%E4%B8%83%E5%AE%9D%E5%9C%A3%E6%AF%8D%E5%8D%87%E5%A4%A9%E5%A0%82"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -397,7 +411,49 @@
    "geocode": "锦江夜市",
    "sources": [
     "https://www.nomadotravel.app/en/guides/shanghai-food-street-guide"
-   ]
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Maikejiang Cultural and Creative Park",
+   "local": "麦可将文创园",
+   "cat": "entertainment",
+   "why": "An artisan park in Minhang with pottery, glass-blowing and woodwork classes, Carton King's paper buildings and paper train, and a restaurant with paper furniture.",
+   "do": [
+    "Make pottery in a Taobebe Ceramics class",
+    "Ride the paper train through the gardens",
+    "Eat hotpot at the Carton King paper restaurant"
+   ],
+   "visit": "Half a day",
+   "hours": "10:00-17:00",
+   "geocode": "麦可将文创园",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html",
+    "https://www.meet-in-shanghai.net/cn/tourist-attraction/shanghai-michael-cultural-and-creative-park-123026/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Reeb 1987 Creative Park",
+   "local": "力波1987创意园",
+   "cat": "entertainment",
+   "why": "The former Reeb beer factory in Meilong Town, rebuilt as a creative park with a craft brewery restaurant and a 34-metre climbing wall inside an old silo.",
+   "do": [
+    "Climb the 34-metre wall in the former brewery",
+    "Drink craft beer at the brewery restaurant",
+    "Walk among the preserved 1980s factory buildings"
+   ],
+   "visit": "1-2 hours",
+   "geocode": "力波1987创意园",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/news/a-plethora-of-cultural-industrial-parks-in-minhang-723155/",
+    "https://zh.wikipedia.org/wiki/%E5%8A%9B%E6%B3%A2%E5%95%A4%E9%85%92"
+   ],
+   "level": "rich"
   }
  ]
 }

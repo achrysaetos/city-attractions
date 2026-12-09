@@ -21,7 +21,8 @@
    ],
    "best": "Early morning or after dark",
    "visit": "1-2 hours",
-   "tip": "Descend one floor from the upper deck to reach the glass floor."
+   "tip": "Descend one floor from the upper deck to reach the glass floor.",
+   "level": "some"
   },
   {
    "id": "Q18547",
@@ -33,14 +34,15 @@
    "do": [
     "Ride the lift to floors 118 and 119",
     "Visit the damper art space on floor 126",
-    "Look down on the Lujiazui towers"
+    "Browse books at Duoyun Bookstore on floor 52"
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
    ],
    "visit": "1-2 hours",
-   "tip": "Duoyun Bookstore on floor 52 has skyline views from its windows."
+   "tip": "Duoyun Bookstore on floor 52 has skyline views from its windows.",
+   "level": "some"
   },
   {
    "id": "Q80852",
@@ -60,7 +62,8 @@
     "https://www.timeoutshanghai.com/features/Around_Town-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html",
     "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "Q80813",
@@ -78,7 +81,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "Q855376",
@@ -98,7 +102,8 @@
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA"
    ],
    "visit": "2-3 hours",
-   "tip": "Focus on the robot and space halls rather than the dated animal hall."
+   "tip": "Focus on the robot and space halls rather than the dated animal hall.",
+   "level": "rich"
   },
   {
    "id": "Q865312",
@@ -120,7 +125,8 @@
     "https://www.travelchinaguide.com/attraction/shanghai/"
    ],
    "visit": "Full day",
-   "tip": "Head for the Zootopia land early in the day."
+   "tip": "Head for the Zootopia land early in the day.",
+   "level": "rich"
   },
   {
    "id": "Q1074628",
@@ -140,7 +146,8 @@
    ],
    "best": "At dusk and after dark",
    "visit": "Half a day",
-   "tip": "Metro Line 2 to Lujiazui Station is the easiest starting point."
+   "tip": "Metro Line 2 to Lujiazui Station is the easiest starting point.",
+   "level": "some"
   },
   {
    "id": "Q847713",
@@ -150,15 +157,16 @@
    "cat": "nature",
    "why": "Shanghai's largest park spreads lawns, woods and a lake over 140 hectares east of Lujiazui.",
    "do": [
-    "Walk the lakeside paths",
-    "Rent a bicycle for the park roads",
-    "Sit on the wide central lawns"
+    "Rent a tandem bicycle for the park roads",
+    "Rent a sightseeing boat on the lake",
+    "Play frisbee on the wide lawns"
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA"
    ],
-   "visit": "Half a day"
+   "visit": "Half a day",
+   "level": "rich"
   },
   {
    "id": "Q10868005",
@@ -175,7 +183,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "http://www.smtdc.com/en/xnlv5.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q973987",
@@ -200,7 +209,8 @@
     "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
     "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/"
    ],
-   "visit": "2 hours"
+   "visit": "2 hours",
+   "level": "some"
   },
   {
    "id": "Q21512567",
@@ -229,7 +239,8 @@
    ],
    "visit": "2 hours",
    "hours": "9:30-16:00, last entry 15:30; closed Mon",
-   "fee": "¥30; 65+ and children 6 and under free"
+   "fee": "¥30; 65+ and children 6 and under free",
+   "level": "some"
   },
   {
    "id": "Q43119",
@@ -252,7 +263,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
    ],
-   "visit": "Half a day"
+   "visit": "Half a day",
+   "level": "rich"
   },
   {
    "id": "Q124211936",
@@ -273,7 +285,8 @@
    "visit": "2-3 hours",
    "tip": "Entry is free but daily numbers are capped, so book ahead.",
    "hours": "10:00-18:00, no entry after 17:00; closed Tue",
-   "fee": "Free"
+   "fee": "Free",
+   "level": "some"
   },
   {
    "id": "Q2859205",
@@ -291,7 +304,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
    ],
-   "visit": "1-2 hours"
+   "visit": "1-2 hours",
+   "level": "some"
   },
   {
    "id": "Q7488439",
@@ -308,14 +322,15 @@
    "do": [
     "Watch the killer whale show",
     "Ride the gondola between park halves",
-    "See polar bears and penguins"
+    "Ride the launch coaster and river rapids"
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "https://en.wikivoyage.org/wiki/Shanghai/Nanhui"
    ],
    "visit": "Half a day",
-   "hours": "9:00-18:00"
+   "hours": "9:00-18:00",
+   "level": "rich"
   },
   {
    "id": "Q18712414",
@@ -331,7 +346,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong"
    ],
-   "visit": "1-2 hours"
+   "visit": "1-2 hours",
+   "level": "some"
   },
   {
    "id": "Q15121188",
@@ -348,7 +364,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Nanhui"
    ],
    "visit": "1 hour",
-   "img": "Dishui Lake 1.jpg"
+   "img": "Dishui Lake 1.jpg",
+   "level": "look"
   },
   {
    "id": "Q910848",
@@ -379,14 +396,15 @@
    "why": "Five glass petal halls shaped like a butterfly orchid rise off Century Avenue, housing concert and opera halls plus an antique music box gallery.",
    "do": [
     "Visit the antique music box and automata gallery",
-    "Enter the exhibition hall on the second floor",
-    "See the glass ceiling change color after dark"
+    "Watch a concert in the petal-shaped halls",
+    "Enter the exhibition hall on the second floor"
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
     "https://en.wikipedia.org/wiki/Oriental_Art_Center"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1365598",
@@ -408,7 +426,8 @@
     "Ride the pod from the Bund to Pudong",
     "Cross under the Huangpu River by tunnel"
    ],
-   "visit": "15 min"
+   "visit": "15 min",
+   "level": "look"
   },
   {
    "id": "w490617201",
@@ -434,7 +453,8 @@
    "best": "Spring for the flower areas",
    "visit": "Half a day",
    "tip": "Buses from metro stations are infrequent, so check return times first.",
-   "img": "上海滨江森林公园 09.jpg"
+   "img": "上海滨江森林公园 09.jpg",
+   "level": "some"
   },
   {
    "id": "Q847819",
@@ -460,8 +480,8 @@
    "why": "The former Expo C-zone and steelworks became a 2-square-kilometre park with hollow Twin Hills and a glasshouse garden.",
    "do": [
     "Climb Twin Hills for river views",
-    "Tour the Shanghai Greenhouse halls",
-    "Walk the Houtan riverside wetlands"
+    "Ride a shared bike along the riverside path",
+    "Tour the Shanghai Greenhouse halls"
    ],
    "sources": [
     "https://www.smartshanghai.com/venue/23767/shanghai_expo_culture_park_shibo_da_dao",
@@ -469,7 +489,8 @@
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%B8%96%E5%8D%9A%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD"
    ],
    "visit": "Half a day",
-   "tip": "The Greenhouse and Shenyuan Garden have separate tickets."
+   "tip": "The Greenhouse and Shenyuan Garden have separate tickets.",
+   "level": "some"
   },
   {
    "id": "Q30595198",
@@ -487,7 +508,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA"
    ],
-   "visit": "2-3 hours"
+   "visit": "2-3 hours",
+   "level": "some"
   },
   {
    "id": "Q15930264",
@@ -509,7 +531,8 @@
    "sources": [
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9F%8E%E5%B8%82%E5%8E%86%E5%8F%B2%E5%8F%91%E5%B1%95%E9%99%88%E5%88%97%E9%A6%86"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q127598344",
@@ -591,7 +614,8 @@
    "tip": "Last entry is 20:00, in time for terrace views across the river.",
    "hours": "Mon-Sun 10:00-21:00, last entry 20:00",
    "fee": "Adults ¥100-150",
-   "img": "Museum of Art Pudong.jpg"
+   "img": "Museum of Art Pudong.jpg",
+   "level": "some"
   },
   {
    "id": "w226450242",
@@ -710,7 +734,8 @@
     "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9C%BA%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)"
    ],
    "visit": "Half a day",
-   "img": "Xinchang.jpg"
+   "img": "Xinchang.jpg",
+   "level": "some"
   },
   {
    "id": "n11539204826",
@@ -721,14 +746,15 @@
    "why": "Sanlin's canal old street keeps local life, dragon dance heritage and porcelain carving in a historic character zone.",
    "do": [
     "Walk the Sanlin canal old street",
-    "Look for Sanlin porcelain carving",
-    "Visit at Lantern Festival for the dragon dance"
+    "Eat benbang dishes at Sanlin Benbang Guan",
+    "Look for Sanlin porcelain carving"
    ],
    "sources": [
     "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%9E%97%E9%95%87"
    ],
    "best": "Around Lantern Festival for the dragon dance",
-   "visit": "1-2 hours"
+   "visit": "1-2 hours",
+   "level": "some"
   },
   {
    "id": "n1294141764",
@@ -750,7 +776,8 @@
     "Find the jade-panel burial suit in the collection"
    ],
    "visit": "1–2 hours",
-   "img": "Aurora Art Museum, Shanghai.jpg"
+   "img": "Aurora Art Museum, Shanghai.jpg",
+   "level": "some"
   },
   {
    "id": "n5235626021",
@@ -784,7 +811,8 @@
    "lat": 31.21982,
    "lon": 121.50755,
    "coords": "https://zh.wikipedia.org/wiki/%E8%89%BA%E4%BB%93%E7%BE%8E%E6%9C%AF%E9%A6%86",
-   "img": "Modern Art Museum Shanghai,Lobby,Nov 2019,SH.jpg"
+   "img": "Modern Art Museum Shanghai,Lobby,Nov 2019,SH.jpg",
+   "level": "some"
   },
   {
    "id": "w301743511",
@@ -830,7 +858,8 @@
    "tip": "Entry is free and no reservation is needed.",
    "hours": "Tue-Sun 10:00-17:00, Sat to 20:00; closed Mon",
    "fee": "Free",
-   "img": "Chenguichun Zhuzhai.JPG"
+   "img": "Chenguichun Zhuzhai.JPG",
+   "level": "look"
   },
   {
    "id": null,
@@ -853,7 +882,8 @@
    "coords": "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%A1%A5%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)",
    "visit": "Half a day",
    "tip": "Combine the old streets with Binjiang Forest Park nearby.",
-   "img": "Gaoqiao Yangxiantang.JPG"
+   "img": "Gaoqiao Yangxiantang.JPG",
+   "level": "some"
   },
   {
    "id": null,
@@ -878,7 +908,8 @@
    "tip": "Book tickets ahead through the park WeChat mini program.",
    "hours": "Tue-Sun 9:00-21:00, last entry 20:30; closed Mon",
    "fee": "Adult ¥98",
-   "img": "Expo Cultural Park Greenhouse 20251129.jpg"
+   "img": "Expo Cultural Park Greenhouse 20251129.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -901,7 +932,8 @@
    "lon": 121.9017,
    "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q127869507.json",
    "visit": "Half a day",
-   "tip": "Combine with a Lingang museum day at Astronomy or Maritime."
+   "tip": "Combine with a Lingang museum day at Astronomy or Maritime.",
+   "level": "rich"
   },
   {
    "id": null,
@@ -921,7 +953,8 @@
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%AE%8B%E5%9F%8E"
    ],
    "qid": "Q109417895",
-   "visit": "Half a day"
+   "visit": "Half a day",
+   "level": "rich"
   },
   {
    "id": null,
@@ -940,7 +973,8 @@
    ],
    "visit": "Half a day",
    "geocode": "川沙古镇",
-   "img": "Chuansha Oldstreet Paifang.jpg"
+   "img": "Chuansha Oldstreet Paifang.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -958,7 +992,145 @@
    ],
    "best": "19:30–21:30 for peak crowds and stall selection",
    "visit": "1–2 hours",
-   "geocode": "周浦夜市"
+   "geocode": "周浦夜市",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Flair Rooftop Restaurant & Bar",
+   "cat": "food",
+   "why": "Split-level rooftop terrace on the 58th floor of the IFC tower, facing the Pearl Tower and the Bund across the Huangpu River.",
+   "do": [
+    "Drink sundown cocktails on the rooftop terrace",
+    "Order pan-Asian bar bites with a skyline view",
+    "Take weekend high tea on the terrace"
+   ],
+   "best": "At sunset, as the Bund lights come on",
+   "visit": "1-2 hours",
+   "tip": "Weekday evenings start later than weekend afternoons; check current hours before going.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/5577/Flair",
+    "https://www.ritzcarlton.com/en/hotels/china/shanghai-pudong/dining/flair"
+   ],
+   "lat": 31.238357,
+   "lon": 121.497872,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q406446.json",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "AURA Lounge",
+   "local": "Aura Lounge",
+   "cat": "entertainment",
+   "why": "Day-to-evening lounge on the 52nd floor with afternoon tea by day and live jazz and whiskies in a dimly lit room by night.",
+   "do": [
+    "Take afternoon tea in the lounge by day",
+    "Listen to live jazz over a whisky",
+    "Order light fare between sets"
+   ],
+   "best": "Early evening, for afternoon tea into live music",
+   "visit": "1-2 hours",
+   "tip": "Music and cocktails run late; afternoon tea ends before the evening jazz sets.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/15991/aura",
+    "https://www.smartshanghai.com/listings/nightlife/jazz/",
+    "https://www.ritzcarlton.com/en/hotels/china/shanghai-pudong/dining/flair"
+   ],
+   "lat": 31.238357,
+   "lon": 121.497872,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q406446.json",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Cream Club",
+   "local": "奶油俱乐部",
+   "cat": "entertainment",
+   "why": "Underground live-music room near the Pudong riverside walkway, with gigs, DJs and a back patio of food stalls and craft beer.",
+   "do": [
+    "Watch a rock, electronic or DJ set up close",
+    "Eat street food or pizza on the back patio",
+    "Play pool and drink West Coast IPAs at the bar"
+   ],
+   "best": "Evenings, when gigs and DJ nights are on",
+   "visit": "2-3 hours",
+   "tip": "Check the live music listings first, as the room is event-led on most nights.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/33364/cream_club",
+    "https://www.smartshanghai.com/listings/nightlife/live-music-venues/"
+   ],
+   "geocode": "奶油俱乐部",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q85873917",
+   "verdict": "worth",
+   "name": "Shanghai Grand Opera House",
+   "local": "上海大歌剧院",
+   "cat": "entertainment",
+   "why": "New fan-shaped opera house by Expo Culture Park with three halls for opera, dance drama and symphonic concerts.",
+   "do": [
+    "Watch opera or a dance drama in Harmony Hall",
+    "See traditional Chinese opera in Soar Theatre",
+    "Watch the fan exterior from the river at sunset"
+   ],
+   "best": "On a performance night during the opening season",
+   "visit": "2-3 hours",
+   "tip": "The elevated public viewing space was not open at opening; book performance tickets ahead.",
+   "sources": [
+    "https://www.smartshanghai.com/wire/shanghai-life/shanghai-grand-opera-house-opens-this-october-what-you-need-to-know",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%A4%A7%E6%AD%8C%E5%8A%87%E9%99%A2"
+   ],
+   "geocode": "上海大歌剧院",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Pudong Muslim Market",
+   "local": "浦东穆斯林市场",
+   "cat": "food",
+   "why": "Friday market outside Pudong Mosque on Yuanshen Road, with Xinjiang stalls run for local Uyghur residents rather than visitors.",
+   "do": [
+    "Eat lamb skewers and rice pilaf at the stalls",
+    "Try steamed pumpkin and lamb dumplings",
+    "Buy dried fruit, nuts and handicrafts"
+   ],
+   "best": "Friday daytime",
+   "visit": "1 hour",
+   "tip": "Go on Friday, when the mosque market is at its largest.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/15896/pudong_muslim_market_yuanshen_lu",
+    "https://www.smartshanghai.com/listings/dining/markets/"
+   ],
+   "lat": 31.235806,
+   "lon": 121.533111,
+   "coords": "https://zh.wikipedia.org/wiki/%E6%B5%A6%E4%B8%9C%E6%B8%85%E7%9C%9F%E5%AF%BA",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shangyuan Lu Night Market",
+   "local": "上元路夜市",
+   "cat": "food",
+   "why": "Night market down near Lingang, a local evening food stop away from central Pudong and its sight complexes.",
+   "do": [
+    "Eat skewers and fried street snacks at the stalls",
+    "Browse cooked-food, produce and goods stalls"
+   ],
+   "best": "6:30-9:30pm, the usual night-market peak",
+   "visit": "1-2 hours",
+   "tip": "Pair with a Lingang museum or Haichang day, as it sits down near Lingang.",
+   "sources": [
+    "https://www.smartshanghai.com/articles/dining/shanghai-night-markets-smartshanghai-s-2026-guide"
+   ],
+   "geocode": "上元路夜市",
+   "level": "rich"
   }
  ]
 }

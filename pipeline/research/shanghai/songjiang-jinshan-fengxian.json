@@ -10,9 +10,9 @@
    "cat": "historic",
    "why": "A 5,000-year-old settlement site, presented in lakeside museums that rise partly out of the water and in halls shaped like buried pottery.",
    "do": [
-    "See relics in the Archaeological Museum",
-    "Walk to the partly submerged Cultural Museum",
-    "Explore temples, towers and the lakeside park"
+    "Explore relics in the Archaeological Museum",
+    "Walk into the partly submerged Cultural Museum",
+    "Visit temples and folk halls around the lakeside park"
    ],
    "visit": "Half a day",
    "tip": "Allow half a day; the site and lakeside halls cover a large area.",
@@ -21,7 +21,8 @@
     "https://www.lonelyplanet.com/points-of-interest/guangfulini-ancient-relics-park/1626611",
     "https://english.shanghai.gov.cn/en-Parks/20240531/4574dec641a74faea2bba41381471b50.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q30191",
@@ -31,9 +32,9 @@
    "cat": "neighborhood",
    "why": "A 2006 English market-town copy with cobbled lanes, a church copied from Bristol and red phone boxes, largely empty outside the photo spots.",
    "do": [
-    "Walk the cobbled commercial lanes and squares",
-    "Photograph the church and wedding shoots",
-    "Stroll the lake promenade"
+    "Browse Zhongshuge bookstore in Thames Town",
+    "Walk the cobbled lanes and church square",
+    "Stroll the lakeside promenade"
    ],
    "best": "Weekday mornings, when lanes are quiet",
    "visit": "2–3 hours",
@@ -41,7 +42,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang",
     "https://en.wikipedia.org/wiki/Thames_Town"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q41841",
@@ -56,14 +58,15 @@
    "cat": "religious",
    "why": "Shanghai's oldest mosque, a Yuan-to-Ming hall built in Chinese palace style with Arabic calligraphy, in a lane near Zuibaichi Park station.",
    "do": [
-    "See the Ming and Yuan prayer halls",
-    "See Chinese halls with Arabic calligraphy"
+    "See Ming and Yuan halls with Arabic calligraphy",
+    "Look at Chinese-style halls and the gate tower"
    ],
    "visit": "30 min",
    "sources": [
     "https://en.wikipedia.org/wiki/Songjiang_Mosque",
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q5443436",
@@ -73,15 +76,16 @@
    "cat": "neighborhood",
    "why": "A canal town on the old Wu-Yue border with stone bridges, lanes and shops, known for Jinshan peasant painting and characteristic local foods.",
    "do": [
-    "Walk the old lanes and Three Bridges",
-    "Ride a canal boat through the town",
-    "Look for peasant-painting galleries"
+    "Ride a canal boat through the old town",
+    "Make folk handicrafts in the lanes",
+    "Eat pork trotter and Zhuangyuan cake specialties"
    ],
    "visit": "Half a day",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
     "https://en.wikipedia.org/wiki/Fengjing"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q7495625",
@@ -91,16 +95,17 @@
    "cat": "nature",
    "why": "Two wooded hills, the higher a forest-park summit at 118 metres with a basilica and an old observatory, reached by paths and stairs.",
    "do": [
-    "Climb West Sheshan to the basilica",
-    "Walk the forest park paths",
-    "Visit the observatory museum"
+    "Climb West Sheshan forest paths to the summit",
+    "Walk shaded forest trails on both hills",
+    "Watch sunset from the summit after the climb"
    ],
    "best": "May, for the pilgrimage season",
    "visit": "1–2 hours",
    "sources": [
     "https://en.wikipedia.org/wiki/Sheshan_Hill",
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q855246",
@@ -110,15 +115,16 @@
    "cat": "entertainment",
    "why": "A large Songjiang theme park with seven themed areas, more than 100 attractions and major roller coasters including a diving coaster.",
    "do": [
-    "Ride the Diving Coaster",
-    "Try the wooden Fireball coaster",
-    "Walk the seven themed zones"
+    "Ride the Diving Coaster and Fireball wooden coaster",
+    "Watch circus and stunt shows in the themed zones",
+    "Play through seven themed amusement areas"
    ],
    "visit": "Half a day",
    "sources": [
     "https://en.wikipedia.org/wiki/Happy_Valley_Shanghai",
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q21817068",
@@ -128,16 +134,17 @@
    "cat": "entertainment",
    "why": "China's first Legoland, opened in July 2025 in Fengjing, with eight themed areas, more than 75 interactive attractions and a Miniland of Lego China.",
    "do": [
-    "Ride the Big Lego Coaster",
-    "See Lego replicas in Miniland",
-    "Try the Monkey King attraction"
+    "Try interactive rides and shows across eight areas",
+    "Ride the Big Lego Coaster with the family",
+    "See Lego replicas of China in Miniland"
    ],
    "visit": "Half a day",
    "fee": "¥319–599 by date",
    "sources": [
     "https://en.wikipedia.org/wiki/Legoland_Shanghai",
     "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11084700",
@@ -147,15 +154,16 @@
    "cat": "nature",
    "why": "A historic garden in old Songjiang assembling relocated halls, a carved Ming screen wall, an old stone bridge and a bamboo pavilion around the square pagoda.",
    "do": [
-    "See the carved brick screen wall",
-    "Cross Wangxian Bridge in the garden",
-    "Visit the bamboo He Lou Xuan pavilion"
+    "Stroll the historic garden around the square pagoda",
+    "See the carved brick screen wall and old halls",
+    "Cross the old stone bridge in the garden"
    ],
    "visit": "1–2 hours",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang",
     "https://zh.wikipedia.org/wiki/%E6%96%B9%E5%A1%94%E5%9C%92"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q136439846",
@@ -165,15 +173,17 @@
    "cat": "food",
    "why": "Shanghai's largest open-air night market, with more than 100 stalls of regional street food near Sijing metro station.",
    "do": [
-    "Eat from stall to stall through the market",
-    "Try grilled skewers, duck neck and barbecue"
+    "Eat stall to stall through 100 food stalls",
+    "Try grilled skewers, duck neck and barbecue",
+    "Sip rice wine and shaved ice between stalls"
    ],
    "best": "After 16:30, when stalls set up",
    "visit": "1–2 hours",
    "hours": "Daily 16:30–00:00; weekends to 02:00",
    "sources": [
     "https://english.shanghai.gov.cn/en-PlanANightOut/20260611/02482adef79945c59420be335c9b99d3.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11076639",
@@ -183,13 +193,15 @@
    "cat": "historic",
    "why": "A ruined 1079 pagoda on Tianma Hill leaning at 7.1 degrees, steeper than Pisa, left alone after fires destroyed the rest of the temple.",
    "do": [
-    "Climb to the leaning pagoda"
+    "Climb Tianma Hill to the leaning pagoda",
+    "Look at the ruined tower leaning 7.1 degrees"
    ],
    "visit": "30 min–1 hour",
    "sources": [
     "https://en.wikipedia.org/wiki/Huzhu_Pagoda",
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q51844",
@@ -199,15 +211,16 @@
    "cat": "religious",
    "why": "A rebuilt Guanyin temple in Zhujing whose hall holds a 27-metre thousand-armed Guanyin and a cloisonné Shancai statue, behind bronze doors with Buddha reliefs.",
    "do": [
-    "See the thousand-armed Guanyin statue",
+    "See the thousand-armed Guanyin in the main hall",
     "Toss coins to the copper fish in the courtyard",
-    "Look at the bronze doors with Buddha reliefs"
+    "Look at bronze doors with Buddha reliefs"
    ],
    "visit": "1 hour",
    "sources": [
     "https://en.wikipedia.org/wiki/Donglin_Temple_(Shanghai)",
     "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q2330137",
@@ -217,16 +230,17 @@
    "cat": "religious",
    "why": "China's national Marian shrine, a 1930s granite basilica on West Sheshan with a bronze Madonna on the bell tower and a May pilgrimage tradition.",
    "do": [
-    "Climb the Stations of the Cross path",
-    "See the bronze Madonna on the tower",
-    "Look inside the granite basilica"
+    "Climb the Stations of the Cross path uphill",
+    "Look inside the granite basilica",
+    "See the bronze Madonna on the bell tower"
    ],
    "best": "May, when pilgrims gather",
    "visit": "30 min–1 hour",
    "sources": [
     "https://en.wikipedia.org/wiki/Sheshan_Basilica",
     "https://en.wikipedia.org/wiki/Sheshan_Hill"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q8075048",
@@ -236,8 +250,9 @@
    "cat": "nature",
    "why": "One of Shanghai's five classical gardens, a Song-dynasty private garden on a lotus pond with pavilions, corridors and old trees.",
    "do": [
-    "Walk the corridors around the lotus pond",
-    "See peonies in spring and lotus in summer"
+    "Walk corridors and pavilions around the lotus pond",
+    "See peonies in spring and lotus in summer",
+    "Browse the painting museum inside the garden"
    ],
    "best": "Spring for peonies, summer for lotus",
    "visit": "1 hour",
@@ -245,7 +260,8 @@
     "https://english.shanghai.gov.cn/en-Parks/20240605/57f36b612a4743abb48e1f32d349f75f.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang",
     "https://en.wikipedia.org/wiki/Zuibaichi"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:jinshanzuifishingvillage",
@@ -257,13 +273,15 @@
    "why": "A Hangzhou Bay fishing village described as Shanghai's last surviving coastal fishing village, with seafood, teahouses and small folk museums.",
    "do": [
     "Eat seafood-speciality dishes in the village",
-    "Visit the small fishery museums"
+    "Drink tea in village teahouses",
+    "Visit the small fishery and folk museums"
    ],
    "visit": "1–2 hours",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
     "https://en.wikipedia.org/wiki/Jinshan,_Shanghai"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q894641",
@@ -273,9 +291,9 @@
    "cat": "nature",
    "why": "A 207-hectare botanical garden in the Sheshan resort, with more than 20 specialised gardens and seasonal flower shows through the year.",
    "do": [
-    "Walk the specialised gardens",
-    "Climb Chenshan hill in the park",
-    "Come for cherry blossom, orchid or rose shows"
+    "Walk more than 20 specialised garden areas",
+    "Climb Chenshan hill inside the botanical garden",
+    "See Victoria water lilies flower at dusk"
    ],
    "best": "Late February to March for cherry blossom",
    "visit": "Half a day",
@@ -285,7 +303,8 @@
     "https://english.shanghai.gov.cn/en-Parks/20240322/1964faa2a0e34379b090950cb6bb1857.html",
     "https://www.smartshanghai.com/venue/12187/shanghai_chenshan_botanic_gardens",
     "https://www.csnbgsh.cn/sites/chenshan2020/static/zhinan.ashx"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w342886857",
@@ -300,14 +319,16 @@
    "cat": "religious",
    "why": "A rebuilt Chan temple in old Songjiang centred on a 46.5-metre pagoda, with a pond crowded with fish at the gate.",
    "do": [
-    "Look up at the Yuanying Pagoda",
-    "Watch fish in the temple pond"
+    "Stroll the temple garden around Yuanying Pagoda",
+    "Touch fish in the crowded temple pond",
+    "Look up at the 46.5-metre pagoda"
    ],
    "visit": "30 min–1 hour",
    "sources": [
     "https://en.wikipedia.org/wiki/Xilin_Chan_Temple",
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q109350983",
@@ -323,16 +344,17 @@
    "img": "碧海金沙水上樂園.jpg",
    "why": "A large artificial beach resort on Hangzhou Bay in Haiwan, with imported sand, a swimming area and water sports in summer.",
    "do": [
-    "Swim in the beach water area",
-    "Try sailing, windsurfing or kayaking",
-    "Walk the sandy beach"
+    "Swim in the shallow beach water area",
+    "Try sailing, kayaking or windsurfing in summer",
+    "Eat at beachside restaurants in the resort"
    ],
    "best": "June to September",
    "visit": "Half a day",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Fengxian",
     "https://english.shanghai.gov.cn/en-CityTour/20250305/4a868eb7851348a18301dcabc48857e7.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "wv:citybeach",
@@ -343,16 +365,17 @@
    "img": "Jinshan City Beach,Shanghai.jpg",
    "why": "A Hangzhou Bay beach strip in Jinshan with sand, a long walkway and summer sailing, boating and beach-sports events.",
    "do": [
-    "Walk the 1.7-kilometre silver walkway",
-    "Swim or sail in summer",
-    "Watch kite and beach volleyball events"
+    "Walk the 1.7-kilometre silver seaside walkway",
+    "Sail or ride a water bike in summer",
+    "Swim in the floating pool off the beach"
    ],
    "best": "Summer",
    "visit": "Half a day",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
     "https://en.wikipedia.org/wiki/Jinshan,_Shanghai"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11062663",
@@ -362,15 +385,16 @@
    "cat": "neighborhood",
    "why": "A 600-year-old water-town street in Fengxian with Ming and Qing buildings, stone bridges over the Nanqiaotang and residents still living along it.",
    "do": [
-    "Walk the old street by the river",
-    "Cross the stone bridges",
-    "Eat local food in Zhuanghang"
+    "Walk the old street along the Nanqiaotang River",
+    "Cross stone bridges over the river lanes",
+    "Eat local Zhuanghang dishes in town"
    ],
    "visit": "1–2 hours",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Fengxian",
     "https://english.shanghai.gov.cn/en-CityTour/20250305/4a868eb7851348a18301dcabc48857e7.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "r20263193",
@@ -380,16 +404,17 @@
    "cat": "nature",
    "why": "A large man-made forest park by Hangzhou Bay with lakes, meadows and a 40,000-tree plum garden, far from the city crowds.",
    "do": [
-    "Walk the plum garden",
-    "Stroll the lakes and meadows",
-    "See a cultural exhibition"
+    "Ride forest karts and amusement rides in the park",
+    "Cruise or try water sports on the lakes",
+    "Walk the 40,000-tree plum garden"
    ],
    "visit": "Half a day",
    "hours": "Daily 8:30–16:30, entry to 15:30",
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20250305/4a868eb7851348a18301dcabc48857e7.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Fengxian"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q10886470",
@@ -399,14 +424,15 @@
    "cat": "museum",
    "why": "A Jesuit observatory of about 1899 on West Sheshan, now a museum around one of China's oldest telescopes.",
    "do": [
-    "Visit the observatory museum",
-    "See one of China's oldest telescopes"
+    "See one of China's oldest telescopes",
+    "Read museum signs on early astronomy instruments"
    ],
    "visit": "30 min–1 hour",
    "sources": [
     "https://en.wikipedia.org/wiki/Sheshan_Observatory",
     "https://en.wikipedia.org/wiki/Sheshan_Hill"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "w1434976390",
@@ -421,16 +447,17 @@
    "cat": "entertainment",
    "why": "A working film base recreating 1930s Nanjing Road, shikumen alleys and a steel bridge, where a live shoot may be under way.",
    "do": [
-    "Ride the circular tram",
-    "Walk the 1930s Nanjing Road set",
-    "Look for a film crew at work"
+    "Ride the circular tram around the film sets",
+    "Walk the 1930s Nanjing Road and shikumen sets",
+    "Taste street snacks on the Nanjing Road set"
    ],
    "visit": "Half a day",
    "tip": "Commercial filming is prohibited in the park.",
    "hours": "8:30–16:30, entry to 15:30",
    "sources": [
     "https://english.shanghai.gov.cn/en-ScenicSpots/20240528/732ccc77c52b4b1381dfcf54f27629fc.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:jinshanweiwarofresistanceheritagepark",
@@ -440,14 +467,15 @@
    "cat": "historic",
    "why": "The landing site of Japanese troops at Jinshanwei in November 1937, marked by monuments and a museum inside a reconstructed Ming fort.",
    "do": [
-    "See monuments at the 1937 landing site",
-    "Visit the museum inside the reconstructed fort"
+    "Walk monuments at the 1937 Jinshanwei landing site",
+    "Visit the war museum inside the reconstructed fort"
    ],
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
     "https://zh.wikipedia.org/wiki/%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E9%87%91%E5%B1%B1%E5%8D%AB%E5%9F%8E%E7%99%BB%E9%99%86%E5%9C%B0%E7%82%B9"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w560752371",
@@ -477,15 +505,16 @@
    "cat": "nature",
    "why": "A flower park in Zhujing divided into Flower Sea, Plum Garden, Fragrant Flower Garden and Autumn Scenery Garden, with seasonal festivals.",
    "do": [
-    "See poppies in the spring Flower Sea",
-    "Walk the plum garden in winter",
+    "Walk Flower Sea poppy fields in spring",
+    "Walk the plum garden in winter blossom",
     "Watch birds in the wetlands"
    ],
    "best": "Spring for poppies, winter for plum blossom",
    "visit": "Half a day",
    "sources": [
     "https://www.meet-in-shanghai.net/en/jinshan-district/shanghai-blooming-garden-695590/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w1249395118",
@@ -506,13 +535,14 @@
    "img": "Sculpture in Shanghai Sculpture Park 01.jpg",
    "why": "A sculpture park around Moon Lake in the Sheshan resort, with more than 80 works set around the lake's four seasonal shores.",
    "do": [
-    "Walk the four seasonal shores",
-    "Find sculptures around Moon Lake"
+    "Walk four seasonal shores around Moon Lake",
+    "Find sculptures along the lakeshore paths"
    ],
    "visit": "Half a day",
    "sources": [
     "https://english.shanghai.gov.cn/en-Parks/20240307/be61b54f54474c009a2de006bff1f35d.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q41818",
@@ -537,16 +567,17 @@
    "cat": "entertainment",
    "why": "A vegetable theme park in Haiwan with more than 200 fruits and vegetables, hands-on planting and tasting, a mini train and go-karts.",
    "do": [
-    "Try hands-on planting and tasting",
-    "Ride the mini train",
-    "Try off-road go-karting"
+    "Plant and taste vegetables hands-on",
+    "Ride the mini train through the gardens",
+    "Try off-road go-karting and playgrounds"
    ],
    "visit": "Half a day",
    "hours": "Daily 8:00–18:00, entry to 17:00",
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20250305/4a868eb7851348a18301dcabc48857e7.html",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82%E8%8F%9C%E5%9B%AD"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "w346466415",
@@ -571,9 +602,8 @@
    "cat": "museum",
    "why": "A national first-grade museum by Jinhai Lake, with a history hall from the Neolithic onward and a hall devoted to the coastal seawalls that shaped Fengxian.",
    "do": [
-    "See the History Hall",
-    "Explore the Haitang seawall hall",
-    "Walk the lakeside museum buildings"
+    "Explore the History Hall from Neolithic onward",
+    "See the Haitang seawall hall by Jinhai Lake"
    ],
    "visit": "1–2 hours",
    "hours": "Tue–Sun 9:00–16:30, entry to 16:00; closed Mon",
@@ -581,7 +611,8 @@
    "sources": [
     "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240524/f313b761067c4d9ab6e757ecedd0c848.html",
     "https://english.shanghai.gov.cn/en-CityTour/20250305/4a868eb7851348a18301dcabc48857e7.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w560752372",
@@ -606,13 +637,15 @@
    "cat": "neighborhood",
    "why": "A preserved old street in Nanqiao, Fengxian, lined with Ming and Qing style buildings, teahouses and snack shops, quieter than the big water towns.",
    "do": [
-    "Walk the old street teahouses and shops",
-    "Eat local snacks along the street"
+    "Walk the Ming-Qing style old street in Nanqiao",
+    "Drink tea in teahouses along the street",
+    "Eat local snacks from street shops"
    ],
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Fengxian"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w1193266464",
@@ -627,14 +660,15 @@
    "cat": "museum",
    "why": "A district museum with Liangzhu culture finds, stone, jade and pottery from the Spring and Autumn and Warring States periods, and works by Dong Qichang and Zhang Daqian.",
    "do": [
-    "See Liangzhu culture artefacts",
-    "Look for works by Dong Qichang and Zhang Daqian"
+    "See Liangzhu jade, stone and pottery artefacts",
+    "Look for Dong Qichang and Zhang Daqian works"
    ],
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
     "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E5%8D%9A%E7%89%A9%E9%A6%86"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:tenthousandbuddhapavilion",
@@ -644,14 +678,15 @@
    "cat": "religious",
    "why": "Large Ming-founded nunnery complex built in wood with tenon-and-mortise joinery, with grand halls, towers and a vegetarian restaurant inside.",
    "do": [
-    "Walk the wooden halls and towers",
+    "Walk wooden halls and towers built in timber",
     "Ride the lift between pavilion floors",
-    "Eat vegetarian food in the inside restaurant"
+    "Eat vegetarian food in the temple restaurant"
    ],
    "visit": "1 hour",
    "sources": [
     "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n1440339470",
@@ -728,15 +763,16 @@
    "img": "Li Ta.jpg",
    "why": "A seven-storey brick-and-wood pagoda in Shihuandang, rebuilt in the Southern Song and repaired in Qing times, with Buddha carvings in its brickwork.",
    "do": [
-    "Look for carved Buddha figures on the brickwork",
-    "Walk around the pagoda in Litahui town"
+    "Walk around the seven-storey brick pagoda",
+    "Look for Buddha carvings in the brickwork"
    ],
    "visit": "30 min",
    "sources": [
     "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A1%94",
     "https://english.shanghai.gov.cn/en-ScenicSpots/20240823/5633cdee571e4140a7dabdd4fc240dc1.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -748,14 +784,15 @@
    "img": "古华园照壁北面 202608.jpg",
    "why": "Nanqiao's classical-style garden park, built from 1984 with lakes, stone bridges and pavilions in Ming and Qing styles, including the Three Women Temple area.",
    "do": [
-    "Walk the lakeside pavilions and bridges",
-    "See the Three Women Temple"
+    "Walk lakes, bridges and pavilions in the garden",
+    "See the Three Women Temple in the park"
    ],
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Fengxian",
     "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%8D%8E%E5%9B%AD"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -770,14 +807,132 @@
    "coords": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%B5%B7%E6%B9%96",
    "why": "A goldfish-shaped artificial lake in Fengxian New Town, designed as earth sculpture, ringed by parks and the Fengxian Museum.",
    "do": [
-    "Walk the parkland around Jinhai Lake",
-    "Visit the Fengxian Museum by the lake"
+    "Walk parkland paths around the goldfish-shaped lake",
+    "Visit Fengxian Museum on the lakeshore"
    ],
    "visit": "1–2 hours",
    "sources": [
     "https://zh.wikipedia.org/wiki/%E9%87%91%E6%B5%B7%E6%B9%96",
     "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240524/f313b761067c4d9ab6e757ecedd0c848.html"
-   ]
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Jinshan Farmer Paintings Leisure Park",
+   "local": "金山农民画村",
+   "cat": "neighborhood",
+   "geocode": "金山农民画村",
+   "why": "Paintings are created and mounted by resident farmers in Zhonghong Village, where Jinshan peasant painting originated in Fengjing.",
+   "do": [
+    "Watch painters create and mount paintings",
+    "Browse certified original paintings for sale"
+   ],
+   "sources": [
+    "https://www.travelchinaguide.com/cityguides/shanghai/jinshan-district.htm",
+    "https://www.travelchinaguide.com/attraction/shanghai/fengjing-ancient-town.htm",
+    "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Huami Zhuanghang Scenic Area",
+   "local": "花米庄行",
+   "cat": "neighborhood",
+   "geocode": "花米庄行",
+   "why": "Rapeseed fields and farm tourism in Zhuanghang pair spring flower walks with local dishes, snacks and tea in a working farming town.",
+   "do": [
+    "Walk rapeseed fields in spring flower season",
+    "Taste local dishes and snacks in Zhuanghang",
+    "Drink tea in a teahouse by the fields"
+   ],
+   "best": "March to April for the rapeseed flower festival",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250305/4a868eb7851348a18301dcabc48857e7.html",
+    "https://www.travelchinaguide.com/cityguides/shanghai/fengxian-district.htm"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Zhangze Lamb Food Street",
+   "local": "张泽羊肉非遗街区",
+   "cat": "food",
+   "geocode": "张泽羊肉非遗街区",
+   "why": "Long-established eateries on Zhennan Road in Yexie serve Zhangze lamb cooked by inherited techniques, often with traditional shaojiu spirits.",
+   "do": [
+    "Eat braised Zhangze lamb at old local eateries",
+    "Taste lamb dishes with traditional shaojiu",
+    "Browse the lamb restaurants along Zhennan Road"
+   ],
+   "tip": "Recommended names include Fengtiaoyushun Mutton Restaurant and Xinming Barrel Mutton.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261209/e8759afdddf94eb982de1b58c9f2741c.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yexie Intangible Heritage Experience Hall",
+   "local": "叶榭非遗体验馆",
+   "cat": "museum",
+   "geocode": "叶榭非遗体验馆",
+   "why": "Hands-on workshops at No 141 Zhuting Road teach Yexie ruangao rice-cake making alongside weaving tools and folk traditions from the town.",
+   "do": [
+    "Make traditional ruangao rice cakes in a workshop",
+    "See weaving tools and handwoven fabrics on display",
+    "Eat handmade noodles at Laogalu next door"
+   ],
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261209/e8759afdddf94eb982de1b58c9f2741c.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q16868448",
+   "verdict": "worth",
+   "name": "Playa Maya Water Park",
+   "local": "上海玛雅海滩水上公园",
+   "cat": "entertainment",
+   "lat": 31.096339,
+   "lon": 121.215071,
+   "coords": "https://www.wikidata.org/wiki/Q16868448",
+   "why": "More than 40 water attractions in Sheshan range from fast slides to calm play areas, with lights and performances on summer evenings.",
+   "do": [
+    "Ride water slides and drift attractions all day",
+    "Play in calm pools and slide areas",
+    "Watch evening lights and performances in summer"
+   ],
+   "best": "Summer evenings, when the park stays lit for shows",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20260812/e83f89099ae6432097bbfc0ddded3847.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%8E%9B%E9%9B%85%E6%B5%B7%E6%BB%A9%E6%B0%B4%E4%B8%8A%E5%85%AC%E5%9B%AD"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Chantilly Art Center",
+   "local": "香地艺术中心",
+   "cat": "museum",
+   "geocode": "香地艺术中心",
+   "why": "A renovated farmhouse art space in Chedun fields hosts rotating exhibitions and hands-on craft workshops along the Huangpu riverbank cycling route.",
+   "do": [
+    "Join hands-on craft workshops at the art center",
+    "Browse rotating exhibitions in a farmhouse gallery",
+    "Rest in reading nooks inside the art space"
+   ],
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261119/f801a57f72c94dddb2bcccd33cce6bc6.html"
+   ],
+   "level": "some"
   }
  ]
 }

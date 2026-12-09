@@ -22,7 +22,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
     "https://www.smartshanghai.com/venue/15207/guyi_garden_huyi_gonglu"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q171358",
@@ -34,7 +35,7 @@
    "do": [
     "Tour the grandstand, podium and control room",
     "Drive a kart on the SIC Karting Land circuit",
-    "Watch a race weekend from the main grandstand"
+    "Test-drive a Porsche at the experience centre"
    ],
    "best": "Race weekends, or weekdays outside events",
    "visit": "Half a day",
@@ -44,7 +45,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9B%BD%E9%99%85%E8%B5%9B%E8%BD%A6%E5%9C%BA"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q866006",
@@ -56,7 +58,7 @@
    "do": [
     "Eat steamed Nanxiang xiaolongbao on the old streets",
     "Cross canal bridges to the Twin Pagodas square",
-    "Stop in Tanyuan Garden off the old street"
+    "Fold your own buns at the Xiaolongbao Experience Center"
    ],
    "best": "Weekday mornings",
    "visit": "Half a day",
@@ -65,7 +67,8 @@
     "https://english.shanghai.gov.cn/en-ScenicSpots/20240318/d27e0a0fd8a647f38e8da351b13cfeec.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://www.travelchinaguide.com/cityguides/shanghai/jiading-district.htm"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q7267962",
@@ -77,7 +80,7 @@
    "do": [
     "Walk the Peach Blossom Pond area",
     "View maples in late autumn",
-    "Continue to the Lu Yanshao Art Museum next door"
+    "Walk to the Lu Yanshao Art Museum next door"
    ],
    "best": "Late autumn for maples",
    "visit": "1 hour",
@@ -87,7 +90,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df",
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q16868453",
@@ -98,8 +102,8 @@
    "why": "Home of the Shanghai Cherry Blossom Festival, with large cherry plantings across a 430-hectare forest park.",
    "do": [
     "Walk Cherry Blossom Island at peak bloom in spring",
-    "Visit the dinosaur park and children's carnival areas",
-    "Boat and picnic on the park lawns"
+    "Ride boats and picnic on the park lawns",
+    "Visit the dinosaur park and children's carnival"
    ],
    "best": "Late March to mid-April for cherry blossom",
    "visit": "Half a day",
@@ -109,7 +113,8 @@
     "https://english.shanghai.gov.cn/en-Parks/20240319/a809632bf77141e7bd8e60768f18a0a5.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
     "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q10867978",
@@ -121,7 +126,7 @@
    "do": [
     "Enter through the kaleidoscope entrance",
     "Watch a glassblowing demonstration",
-    "Try hands-on glass activities at the Kids Museum"
+    "Color your own glass piece in a workshop"
    ],
    "best": "Weekdays outside school holidays",
    "visit": "1–2 hours",
@@ -132,7 +137,8 @@
     "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240422/1647f6bbe90e42dd8b2a1ee30a3a81e5.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
     "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "w708724977",
@@ -154,7 +160,8 @@
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Baoshan"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q17023898",
@@ -173,7 +180,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E6%B7%9E%E6%B2%AA%E6%8A%97%E6%88%98%E7%BA%AA%E5%BF%B5%E5%85%AC%E5%9B%AD"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q10923985",
@@ -193,7 +201,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q7488401",
@@ -216,7 +225,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q17370498",
@@ -235,7 +245,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df",
     "https://english.shanghai.gov.cn/en-ScenicSpots/20240307/e4943031059d46beb01777251c6950d1.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q17023426",
@@ -256,7 +267,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
     "https://www.shanghai.gov.cn/nw17239/20261116/fa1c919cdcfe47c296b36206774acbfb.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q15877669",
@@ -280,7 +292,8 @@
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df",
     "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6191420",
@@ -297,7 +310,7 @@
    "do": [
     "Study bracket sets under the deep Tang-style eaves",
     "Walk covered corridors between the main halls",
-    "Visit in autumn for red maples at the entrance"
+    "Sit for tea in the temple tea house"
    ],
    "best": "Autumn, for maples against dark timber halls",
    "visit": "1 hour",
@@ -308,7 +321,8 @@
     "https://english.shanghai.gov.cn/en-SeasonalTreats-travelinshanghai/20251031/c1cb51b78c324eebaa52b1a8b7d6e42b.html",
     "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
     "https://www.meet-in-shanghai.net/en/news/exploring-shanghais-ancient-towns-and-streets-315474/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n11135889801",
@@ -334,7 +348,8 @@
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "r2289142",
@@ -412,9 +427,9 @@
    "cat": "view",
    "why": "A 180-metre riverside viewing tower with 360-degree views over the Yangtze mouth and Baoshan waterfront.",
    "do": [
-    "Ride to the 360-degree observation level",
-    "See the Yangtze mouth from the tower",
-    "Have coffee in the tower cafe"
+    "Walk the rooftop skywalk 180 metres above the river",
+    "Try a free-fall jump inside the tower",
+    "Drink coffee in the cloud cafe"
    ],
    "best": "Clear afternoons",
    "visit": "30 min–1 hour",
@@ -422,7 +437,8 @@
    "sources": [
     "https://www.shanghai.gov.cn/nw17239/20261116/fa1c919cdcfe47c296b36206774acbfb.html",
     "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "w71531784",
@@ -476,7 +492,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df",
     "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:antingoldstreet",
@@ -488,8 +505,8 @@
    "why": "A historic street along Antingjing River with Yong'an Pagoda, Puti Temple, bridges and dyeing workshops.",
    "do": [
     "Climb Yong'an Pagoda for views over the street",
-    "Walk Anting Old Street beside the river",
-    "Try dyeing and printing craft experiences"
+    "Try dyeing and printing craft experiences",
+    "Race a virtual F1 car on the old street"
    ],
    "best": "Weekday mornings",
    "visit": "1–2 hours",
@@ -498,7 +515,8 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
     "https://www.meet-in-shanghai.net/en/news/exploring-shanghais-ancient-towns-and-streets-315474/",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "wv:chinaindustrialdesignmuseum",
@@ -513,7 +531,8 @@
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Baoshan"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:tanyuan",
@@ -533,7 +552,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://english.shanghai.gov.cn/en-ScenicSpots/20240318/d27e0a0fd8a647f38e8da351b13cfeec.html",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:yunxiangtemple",
@@ -551,7 +571,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://www.travelchinaguide.com/cityguides/shanghai/jiading-district.htm"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n11562459314",
@@ -572,7 +593,8 @@
     "https://english.shanghai.gov.cn/en-ScenicSpots/20240307/e4943031059d46beb01777251c6950d1.html",
     "https://www.meet-in-shanghai.net/en/news/exploring-shanghais-ancient-towns-and-streets-315474/",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n11562464580",
@@ -597,7 +619,8 @@
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df",
     "https://www.shobserver.com/wx/detail.do?id=1046455",
     "https://www.travelchinaguide.com/cityguides/shanghai/jiading-district.htm"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "n5746188821",
@@ -639,7 +662,8 @@
    "visit": "1–2 hours",
    "sources": [
     "https://www.meet-in-shanghai.net/en/news/exploring-shanghais-ancient-towns-and-streets-315474/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -655,7 +679,7 @@
    "do": [
     "Walk the Nordic-style streets by the lake",
     "See the clock tower and red-roofed houses",
-    "Camp or paddleboard on the lake in summer"
+    "Paddleboard on the lake in summer"
    ],
    "best": "Spring and autumn afternoons",
    "visit": "Half a day",
@@ -663,7 +687,8 @@
    "sources": [
     "https://www.jiemian.com/article/11497682.html",
     "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -690,7 +715,8 @@
     "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
     "https://www.shanghai.gov.cn/nw17239/20261116/fa1c919cdcfe47c296b36206774acbfb.html",
     "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -714,7 +740,8 @@
    "sources": [
     "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
     "https://www.shanghai.gov.cn/nw17239/20261116/fa1c919cdcfe47c296b36206774acbfb.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -737,7 +764,8 @@
    "sources": [
     "https://www.shbsq.gov.cn/shbs/nlybs/20190327/161870.html",
     "https://www.shanghai.gov.cn/nw17239/20261116/fa1c919cdcfe47c296b36206774acbfb.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -759,7 +787,8 @@
    "sources": [
     "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html",
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%BF%9D%E5%88%A9%E5%A4%A7%E5%89%A7%E9%99%A2"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -780,7 +809,8 @@
    "sources": [
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df",
     "https://zh.wikipedia.org/wiki/%E9%99%86%E4%BF%A8%E5%B0%91%E8%89%BA%E6%9C%AF%E9%99%A2"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -801,7 +831,131 @@
    "sources": [
     "https://zh.wikipedia.org/wiki/%E9%9F%A9%E5%A4%A9%E8%A1%A1%E7%BE%8E%E6%9C%AF%E9%A6%86",
     "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df"
-   ]
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai Ceramic Science and Art Museum",
+   "local": "上海陶瓷科技艺术馆",
+   "cat": "museum",
+   "geocode": "上海陶瓷科技艺术馆",
+   "why": "Shanghai's first museum combining ceramic art display, ceramic science and hands-on making, with chances to throw a cup on a wheel or paint a piece.",
+   "do": [
+    "Throw a cup on a pottery wheel and paint it",
+    "Join a ceramic jewellery-making activity",
+    "Walk twelve display zones from raw clay to finished ware"
+   ],
+   "tip": "Book pottery activities by phone before you go",
+   "hours": "Tue-Sun 9:30-16:30; closed Monday",
+   "fee": "30 yuan",
+   "sources": [
+    "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+    "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "https://www.shanghai.gov.cn/nw17239/20260917/d6979c3a0420472c96b7fbd041856327.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q97189415",
+   "verdict": "worth",
+   "name": "Malu Grape Theme Park",
+   "local": "马陆葡萄主题公园",
+   "cat": "entertainment",
+   "geocode": "马陆葡萄主题公园",
+   "why": "The core vineyards behind the Malu grape name, with picking gardens, more than a hundred grape varieties and a science hall in Jiading's grape town.",
+   "do": [
+    "Pick ripe grapes yourself in the picking garden",
+    "Walk the grape corridor and science garden",
+    "Let children loose in the children's playground"
+   ],
+   "best": "Late May to mid-October, the grape season",
+   "sources": [
+    "https://www.meet-in-shanghai.net/cn/star-rated-park/malu-grape-theme-park-366374",
+    "https://zh.wikipedia.org/wiki/%E9%A9%AC%E9%99%86%E8%91%A1%E8%90%84%E4%B8%BB%E9%A2%98%E5%85%AC%E5%9B%AD",
+    "https://nyncw.sh.gov.cn/mtbd/20251020/b190d8af0dba4387ab5b78d7b5e06bd3.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Nanxiang Xiaolongbao Experience Center",
+   "local": "南翔小笼馒头文化体验馆",
+   "cat": "food",
+   "geocode": "南翔小笼馒头文化体验馆",
+   "why": "A workshop in the xiaolongbao birthplace town where artisans teach visitors to knead dough, roll wrappers and pleat the signature eighteen folds.",
+   "do": [
+    "Knead dough and roll wrappers with artisan guidance",
+    "Pleat your own buns into eighteen folds",
+    "Learn the 1871 history of Nanxiang xiaolongbao"
+   ],
+   "sources": [
+    "http://english.jiading.gov.cn/2026-07/03/c_1195579.htm",
+    "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai International Automobile City Miniature Park",
+   "local": "大梦微城-上海国际汽车城微缩景观主题乐园",
+   "cat": "entertainment",
+   "geocode": "上海汽车会展中心",
+   "why": "A 1:87 miniature world of running model trains, tiny crowds and hidden buttons that set rescue scenes and farm animals in motion.",
+   "do": [
+    "Press hidden buttons to set miniature scenes moving",
+    "Walk five miniature regions from cities to snow country",
+    "Follow model trains between tiny towns and stations"
+   ],
+   "hours": "Tue-Sun 9:30-17:00; closed Monday except holidays",
+   "sources": [
+    "http://sh.people.com.cn/n2/2024/1018/c134768-41012992.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Yaoyao Mutton Restaurant",
+   "local": "尧尧羊肉馆",
+   "cat": "food",
+   "geocode": "尧尧羊肉馆",
+   "why": "The last Dachang shop still making white-cut mutton by the district heritage recipe, simmering it in a broth kept on the boil for over twenty years.",
+   "do": [
+    "Eat white-cut mutton simmered in the old broth",
+    "Slurp mutton noodles made in the same broth",
+    "Watch mutton sliced to order at the counter"
+   ],
+   "best": "Early morning from the 5:00 opening",
+   "hours": "Daily 5:00-18:00",
+   "sources": [
+    "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "https://www.shanghai.gov.cn/nw17239/20251114/82289bb795734db3a7f6917a345548a3.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Gao Laozhuang Green Legend",
+   "local": "高老庄·绿色传奇",
+   "cat": "food",
+   "geocode": "上海市宝山区菊联路118号",
+   "why": "Home kitchen of the master behind Baoshan braised huifish, cooked by his two-sears-three-braises method until the fish belly thickens the sauce itself.",
+   "do": [
+    "Eat signature braised huifish, seared twice then braised",
+    "Taste the fish belly that thickens the sauce"
+   ],
+   "hours": "Daily 10:00-21:30",
+   "sources": [
+    "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html"
+   ],
+   "level": "some"
   }
  ]
 }

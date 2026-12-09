@@ -1,0 +1,176 @@
+[
+ {
+  "area": "minato",
+  "id": "Q96091681",
+  "name": "TV Asahi Building",
+  "local": "テレビ朝日本社ビル"
+ },
+ {
+  "area": "minato",
+  "id": "Q11567255",
+  "name": "Karasumori Shrine",
+  "local": "烏森神社"
+ },
+ {
+  "area": "minato",
+  "id": "Q97376118",
+  "name": "Shiogama Shrine",
+  "local": "鹽竈神社"
+ },
+ {
+  "area": "minato",
+  "id": "Q10856360",
+  "name": "Taitoku-in Mausoleum",
+  "local": "台徳院霊廟"
+ },
+ {
+  "area": "minato",
+  "id": "Q76843738",
+  "name": "Ni-Tele Really Big Clock",
+  "local": "日テレ大時計"
+ },
+ {
+  "area": "minato",
+  "id": "Q11614668",
+  "name": "Shiba Tōshō-gū",
+  "local": "芝東照宮"
+ },
+ {
+  "area": "minato",
+  "id": "Q106060693",
+  "name": "Odaiba Statue of Liberty",
+  "local": "自由の女神像"
+ },
+ {
+  "area": "minato",
+  "id": "Q7497865",
+  "name": "Old Shinbashi Railway Station",
+  "local": "旧新橋停車場"
+ },
+ {
+  "area": "minato",
+  "id": "w151331461",
+  "name": "Shinbashi Steam Locomotive Square",
+  "local": "SL広場"
+ },
+ {
+  "area": "minato",
+  "id": "w30516556",
+  "name": "Sangedatsumon Gate",
+  "local": "三解脱門"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11538589",
+  "name": "Baishoin Temple",
+  "local": "梅照院"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11446948",
+  "name": "Myohoji Temple",
+  "local": "妙法寺"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11657218",
+  "name": "Asagaya Shinmei-gu",
+  "local": "阿佐ヶ谷神明宮"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11373756",
+  "name": "Igusa Hachimangu",
+  "local": "井草八幡宮"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": "Q11630556",
+  "name": "Kansen-ji Temple",
+  "local": "観泉寺"
+ },
+ {
+  "area": "nakano-suginami",
+  "id": null,
+  "name": "Mabashi Inari Shrine",
+  "local": "馬橋稲荷神社"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q5046710",
+  "name": "Carrot Tower",
+  "local": "キャロットタワー"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q24859574",
+  "name": "Setagaya Daikanyashiki",
+  "local": "世田谷代官屋敷"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q11362095",
+  "name": "Setagaya Castle Park",
+  "local": "世田谷城址公園"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q3575233",
+  "name": "Zenyōmitsu-ji",
+  "local": "善養密寺"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q11402307",
+  "name": "Kitazawa Hachimangū",
+  "local": "北沢八幡宮"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q11515494",
+  "name": "Saishō-ji (Me-ao Fudō)",
+  "local": "目青不動尊（最勝寺）"
+ },
+ {
+  "area": "setagaya",
+  "id": "Q104698211",
+  "name": "Kagawa Archives & Resource Center",
+  "local": "賀川豊彦記念松沢資料館"
+ },
+ {
+  "area": "setagaya",
+  "id": "n1056757093",
+  "name": "Mukai Junkichi Annex",
+  "local": "向井潤吉アトリエ館"
+ },
+ {
+  "area": "setagaya",
+  "id": "w683582215",
+  "name": "Former Yamada Residence",
+  "local": "旧山田家住宅"
+ },
+ {
+  "area": "setagaya",
+  "id": null,
+  "name": "Shōin Shrine",
+  "local": "松陰神社"
+ },
+ {
+  "area": "setagaya",
+  "id": null,
+  "name": "Setagaya Hachimangū",
+  "local": "世田谷八幡宮"
+ },
+ {
+  "area": "setagaya",
+  "id": null,
+  "name": "Ōkura Daibutsu (Myōhō-ji)",
+  "local": "大蔵大仏（妙法寺）"
+ },
+ {
+  "area": "setagaya",
+  "id": null,
+  "name": "Shiro-Hige Cream Puff Factory",
+  "local": "白髭のシュークリーム工房"
+ }
+]
