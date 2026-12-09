@@ -22,7 +22,9 @@ export function parseRoute(hash: string, cities: readonly CityEntry[]): Route | 
   const city = parseCity(parts[0], cities);
   if (!city) return null;
   const id = parts[1];
-  return { city, placeId: id && /^[\w-]{1,64}$/.test(id) ? (id as PlaceId) : null, via: "url" };
+  // Ids come from Wikidata, OSM, food lists and research ("Q1", "w12", "food:x", "wv:豫园"); the city data decides
+  // whether one exists, so the route only bounds the length.
+  return { city, placeId: id && id.length <= 128 ? (id as PlaceId) : null, via: "url" };
 }
 
 function parseCity(s: string | null | undefined, cities: readonly CityEntry[]): CitySlug | null {

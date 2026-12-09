@@ -29,6 +29,13 @@ check("malformed percent-encoding in the hash does not throw", () => {
   eq(r.placeId, null, "initialRoute drops the malformed place");
 });
 
+check("ids from every source round-trip through the hash", () => {
+  for (const id of ["Q183536", "wv:asannoniwa", "food:jialing-market-breakfast-stalls", "w123456", "wv:豫园"]) {
+    const r = parseRoute(`#/tokyo/${encodeURIComponent(id)}`, cities);
+    eq(r?.placeId, id, `placeId ${id}`);
+  }
+});
+
 check("a well-formed hash still parses", () => {
   const r = parseRoute("#/tokyo/Q183536", cities);
   eq(r.city, "tokyo", "city");
