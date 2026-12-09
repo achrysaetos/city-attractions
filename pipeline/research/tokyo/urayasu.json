@@ -148,25 +148,8 @@
   },
   {
    "id": "Q11511029",
-   "verdict": "worth",
-   "name": "Former Udagawa Family Residence",
-   "local": "旧宇田川家住宅",
-   "cat": "historic",
-   "img": "Former Udagawa Family Residence.jpg",
-   "why": "Merchant house built in 1869 and used as rice, oil and kimono shops, with a shopfront and living quarters in one building.",
-   "do": [
-    "Step from shopfront into living quarters",
-    "Look through the old merchant house rooms"
-   ],
-   "visit": "30 min",
-   "tip": "Free entry; closed Mondays and Thursdays.",
-   "hours": "10:15–16:00, to 15:00 Dec–Mar; closed Mon, Thu",
-   "fee": "Free",
-   "sources": [
-    "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005590.html",
-    "https://www.urayasu-kankou.jp/sightseeing/2035/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11348247",
@@ -180,25 +163,8 @@
   },
   {
    "id": "Q11511023",
-   "verdict": "worth",
-   "name": "Former Otsuka Family Residence",
-   "local": "旧大塚家住宅",
-   "cat": "historic",
-   "img": "Kyu-otuka.jpg",
-   "why": "Late-Edo fisherman and farmer house under a thatched roof, with an attic room used to store goods and shelter during floods.",
-   "do": [
-    "Walk through the thatched farmhouse rooms",
-    "Find the attic used during floods"
-   ],
-   "visit": "30 min",
-   "tip": "Free entry; closed Mondays and Thursdays.",
-   "hours": "10:15–16:00, to 15:00 Dec–Mar; closed Mon, Thu",
-   "fee": "Free",
-   "sources": [
-    "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005589.html",
-    "https://www.urayasu-kankou.jp/sightseeing/2035/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "n12066062140",
@@ -255,31 +221,6 @@
     "https://en.wikivoyage.org/wiki/Urayasu"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Former Clinic",
-   "local": "旧医院",
-   "cat": "historic",
-   "img": "Former Hamano Hospital.jpg",
-   "lat": 35.66097,
-   "lon": 139.89416,
-   "coords": "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005591.html",
-   "why": "First Western-style building in Urayasu, built in 1929 with a Western clinic front and Japanese-style living quarters.",
-   "do": [
-    "Look into the waiting room and pharmacy",
-    "Compare the Western front with Japanese rooms"
-   ],
-   "visit": "30 min",
-   "tip": "Interior viewing is weekends only, 10:00–16:00.",
-   "hours": "10:00–16:00; closed Mon–Fri",
-   "fee": "Free",
-   "sources": [
-    "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005591.html",
-    "https://www.city.urayasu.lg.jp/kanko/joho/1002044.html"
-   ],
-   "level": "look"
   },
   {
    "id": null,

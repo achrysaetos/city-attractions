@@ -76,23 +76,8 @@
   },
   {
    "id": "Q10895707",
-   "verdict": "worth",
-   "name": "Jōkan-ji",
-   "local": "浄閑寺",
-   "cat": "religious",
-   "why": "The cemetery of the Shin-Yoshihara pleasure quarter, where courtesans who died without family were buried and a memorial tower still stands.",
-   "do": [
-    "See the Shin-Yoshihara memorial tower",
-    "Find the Nagai Kafū poem monument",
-    "Walk quietly through the temple cemetery"
-   ],
-   "visit": "20 min",
-   "tip": "This is an active temple and burial ground, so keep visits quiet and brief.",
-   "sources": [
-    "https://www.city.arakawa.tokyo.jp/a020/foreign/en/240015.html",
-    "https://en.wikipedia.org/wiki/J%C5%8Dkan-ji"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q901219",
@@ -142,21 +127,8 @@
   },
   {
    "id": "Q8193312",
-   "verdict": "worth",
-   "name": "Tokyo Budokan",
-   "local": "東京武道館",
-   "cat": "architecture",
-   "why": "A 1989 martial arts hall by Kijō Rokkaku, its diamond-patterned exterior meant to evoke a human-made mountain meeting sea and sky.",
-   "do": [
-    "View the diamond-patterned exterior from the park",
-    "Walk through the open passageway"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/East",
-    "https://spopita.jp/buraristadium/article03"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q17191904",
@@ -506,22 +478,8 @@
   },
   {
    "id": "Q11370961",
-   "verdict": "worth",
-   "name": "Kameari Park",
-   "local": "亀有公園",
-   "cat": "nature",
-   "why": "The park named in the Kochikame manga, with bronze statues of Ryo-san by the entrance and a bench statue for photos.",
-   "do": [
-    "Pose with the Ryo-san statues at the gate",
-    "Sit on the bench beside Ryo-san",
-    "See the Yoshino cherry trees in spring"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://www.gltjp.com/en/directory/item/11183/",
-    "https://www.gotokyo.org/en/spot/1228/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q97206336",
@@ -889,32 +847,6 @@
     "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "qid": "Q85872174",
-   "verdict": "worth",
-   "name": "Tower Hall Funabori Observation Deck",
-   "local": "タワーホール船堀展望室",
-   "cat": "view",
-   "img": "View from the Funabori Tower,Tokyo,Japan.jpg",
-   "lat": 35.684389,
-   "lon": 139.864861,
-   "coords": "https://www.wikidata.org/wiki/Q85872174",
-   "why": "The observation room of Tower Hall Funabori, 103 metres up a ward hall tower, with a 360-degree panorama over Edogawa and its rivers.",
-   "do": [
-    "Ride the observation elevator to the top",
-    "Look out over the Edogawa and Arakawa rivers",
-    "Return after dark for the night view"
-   ],
-   "best": "Clear days, and evenings before 21:30",
-   "visit": "30 min",
-   "tip": "The observation elevator runs from 9:00 to 21:30, weather permitting.",
-   "hours": "9:00–21:30 observation elevator",
-   "sources": [
-    "https://www.towerhall.jp/facility/"
-   ],
-   "level": "look"
   },
   {
    "id": null,

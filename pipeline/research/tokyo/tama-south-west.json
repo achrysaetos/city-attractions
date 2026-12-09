@@ -73,22 +73,8 @@
   },
   {
    "id": "Q6940153",
-   "verdict": "worth",
-   "name": "Musashi Imperial Graveyard",
-   "local": "武蔵陵墓地",
-   "cat": "historic",
-   "why": "The wooded burial ground of emperors Taisho and Showa, approached by a zelkova-lined road from the old Koshu Kaido.",
-   "do": [
-    "Walk the zelkova-lined approach from the Koshu Kaido",
-    "View the imperial mausolea from the paths"
-   ],
-   "visit": "1 hour",
-   "tip": "Treat the site as a quiet memorial ground and stay on the approach paths",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Musashi_Imperial_Graveyard",
-    "https://en.wikivoyage.org/wiki/Hachioji"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q63788026",
@@ -478,19 +464,8 @@
   },
   {
    "id": "Q11514059",
-   "verdict": "worth",
-   "name": "Emperor Shōwa Memorial Museum",
-   "local": "昭和天皇記念館",
-   "cat": "museum",
-   "why": "A museum in the southwest corner of Showa Memorial Park displaying photos and personal belongings of Emperor Showa, from his botanical collection to the car used for travel.",
-   "do": [
-    "See photos and personal belongings of Emperor Showa",
-    "View the botanical collection and imperial car"
-   ],
-   "sources": [
-    "https://www.japan-guide.com/e/e3034_showa.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q6632026",
@@ -532,22 +507,8 @@
   },
   {
    "id": "Q11510578",
-   "verdict": "worth",
-   "name": "Hinojuku Honjin",
-   "local": "日野宿本陣",
-   "cat": "historic",
-   "img": "Hinojuku honjin.jpg",
-   "why": "The only Edo-period honjin lodging house building left in Tokyo, where Shinsengumi founders trained in its dojo.",
-   "do": [
-    "Walk through the surviving Edo-period honjin rooms",
-    "See where Shinsengumi founders trained in the dojo"
-   ],
-   "visit": "30-60 min",
-   "tip": "The honjin stands in Hino's old post town on the Koshu Kaido",
-   "sources": [
-    "https://www.city.hino.lg.jp/5makoto/miru/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11359412",

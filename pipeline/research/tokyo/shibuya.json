@@ -531,21 +531,8 @@
   },
   {
    "id": "Q11647638",
-   "verdict": "worth",
-   "name": "Konnō Hachimangū",
-   "local": "金王八幡宮",
-   "cat": "religious",
-   "why": "A quiet shrine on the site of the Shibuya family's residence, holding lion masks carved by Hidari Jingoro.",
-   "do": [
-    "See the Jingoro lion masks and portable shrine",
-    "Find the stone linked to Shibuya Castle"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shibuya"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q6884419",
@@ -887,20 +874,8 @@
   },
   {
    "id": "n13611655703",
-   "verdict": "worth",
-   "name": "Sarugaku-tsuka Burial Mound",
-   "local": "猿楽塚",
-   "cat": "historic",
-   "why": "A pair of sixth- or seventh-century burial mounds tucked inside Hillside Terrace, with a small shrine on the larger mound.",
-   "do": [
-    "Walk between the Hillside Terrace buildings",
-    "See the shrine on the larger mound"
-   ],
-   "sources": [
-    "https://www.tokyo-cci.or.jp/shibuya/file/map_Shibuya_en.pdf",
-    "https://foundjapan.jp/en/2005_daikanyama"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "n6389006185",

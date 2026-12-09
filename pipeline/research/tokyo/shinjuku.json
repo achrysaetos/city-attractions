@@ -121,39 +121,13 @@
   },
   {
    "id": "Q430349",
-   "verdict": "worth",
-   "cat": "neighborhood",
-   "why": "A grid of skyscrapers west of the station, built around the twin towers of the metropolitan government.",
-   "do": [
-    "Walk the grid of office towers",
-    "View government towers and lights from streets"
-   ],
-   "best": "Weekday evenings",
-   "visit": "1 hour",
-   "sources": [
-    "https://www.japan-guide.com/e/e3011.html",
-    "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html"
-   ],
-   "name": "Nishi-Shinjuku",
-   "local": "西新宿",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11664822",
-   "verdict": "worth",
-   "cat": "religious",
-   "why": "Stairs at this small shrine became a pilgrimage spot for anime film fans.",
-   "do": [
-    "Photograph the Your Name shrine stairs",
-    "Visit the small shrine buildings"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
-   ],
-   "name": "Suga Shrine",
-   "local": "須賀神社",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q3126680",
@@ -714,21 +688,8 @@
   },
   {
    "id": "Q109702546",
-   "verdict": "worth",
-   "cat": "view",
-   "why": "A giant 3D calico cat flicks its tail and twitches its ears on the billboard above the station's east side.",
-   "do": [
-    "Watch the animated cat from the east square",
-    "Photograph the billboard after dark"
-   ],
-   "best": "Daytime and evening from the east exit",
-   "visit": "15 min",
-   "sources": [
-    "https://www.gotokyo.org/en/new-and-now/new-and-trending/221121/topics.html"
-   ],
-   "name": "Cross Shinjuku Vision",
-   "local": "クロス新宿ビジョン",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q11628256",

@@ -330,22 +330,8 @@
   },
   {
    "id": "Q24859574",
-   "verdict": "worth",
-   "name": "Setagaya Daikanyashiki",
-   "local": "世田谷代官屋敷",
-   "cat": "historic",
-   "why": "The thatched residence of the Edo-period magistrates who ran the area survives on Boro-ichi street.",
-   "do": [
-    "Walk the thatched main house and gatehouse",
-    "Continue along Boro-ichi street to Kamimachi station"
-   ],
-   "visit": "30 min",
-   "tip": "Stalls fill Boro-ichi street for four market days a year.",
-   "sources": [
-    "https://sg50th.tokyo/en/kamimati/",
-    "https://en.wikipedia.org/wiki/Setagaya"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11645747",
@@ -374,21 +360,8 @@
   },
   {
    "id": "Q11362095",
-   "verdict": "worth",
-   "name": "Setagaya Castle Park",
-   "local": "世田谷城址公園",
-   "cat": "historic",
-   "why": "Earthworks and dry moats from the Kira clan castle survive in a wooded hill park, the ward's only designated historic park.",
-   "do": [
-    "Walk the castle earthworks and dry moats",
-    "Climb the wooded hill in the park"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://www.city.setagaya.lg.jp/02075/9121.html",
-    "https://www.tokyu.co.jp/area/miyanosaka/article/arti-01K49091R4PNEDGH0TMVHF6YBV"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11362100",
@@ -410,60 +383,18 @@
   },
   {
    "id": "Q3575233",
-   "verdict": "worth",
-   "name": "Zenyōmitsu-ji",
-   "local": "善養密寺",
-   "cat": "religious",
-   "why": "Stone statues and a collection of Gandhara art from India, Central Asia and China are the draw at this temple near Todoroki Valley.",
-   "do": [
-    "See the stone statues in the grounds",
-    "Look for the unusual guardian dogs"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://deepjapan.org/lush-green-and-wild-welcome-to-todoroki-valley",
-    "https://en.wikipedia.org/wiki/Zeny%C5%8Dmitsu-ji"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11402307",
-   "verdict": "worth",
-   "name": "Kitazawa Hachimangū",
-   "local": "北沢八幡宮",
-   "cat": "religious",
-   "why": "The main shrine of Shimokitazawa, with numerous small shrines on its grounds and a large festival with portable shrines each September.",
-   "do": [
-    "See the small shrines around the grounds",
-    "Join the September festival crowds"
-   ],
-   "best": "September, for the annual festival",
-   "visit": "30 min",
-   "sources": [
-    "https://www.japan-experience.com/all-about-japan/tokyo/temples-shrines/kitazawahachiman"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11515494",
-   "verdict": "worth",
-   "name": "Saishō-ji (Me-ao Fudō)",
-   "local": "目青不動尊（最勝寺）",
-   "cat": "religious",
-   "why": "The blue-eyed Fudō image is one of Edo's Five Coloured Fudō, in a green temple a few minutes from Sangenjaya station.",
-   "do": [
-    "Pray before the bronze standing Fudō figure",
-    "Rest in the quiet green grounds"
-   ],
-   "visit": "30 min",
-   "tip": "The main image is a hidden Buddha and is not shown.",
-   "hours": "Gate 6:00-17:00",
-   "sources": [
-    "https://kyogakuin.or.jp/",
-    "https://sg50th.tokyo/en/temples.html",
-    "https://tokyoweekender.com/japan-life/traverse-the-twists-and-turns-of-sangenjaya-area-guide/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q38276497",
@@ -592,21 +523,8 @@
   },
   {
    "id": "Q104698211",
-   "verdict": "worth",
-   "name": "Kagawa Archives & Resource Center",
-   "local": "賀川豊彦記念松沢資料館",
-   "cat": "museum",
-   "why": "Diaries, manuscripts and letters from the work of Toyohiko Kagawa, a Christian evangelist and activist in labor and cooperative movements, are on show near Kami-Kitazawa Station.",
-   "do": [
-    "See Kagawa's diaries, manuscripts and letters",
-    "Learn about his work in labor and cooperative movements"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/913/index.html",
-    "https://www.t-kagawa.or.jp/en"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q104708392",
@@ -625,20 +543,8 @@
   },
   {
    "id": "n1056757093",
-   "verdict": "worth",
-   "name": "Mukai Junkichi Annex",
-   "local": "向井潤吉アトリエ館",
-   "cat": "museum",
-   "why": "Painter Junkichi Mukai's studio-home, with elements brought from rural Iwate, preserves his paintings of thatched-roof folk houses in residential Setagaya.",
-   "do": [
-    "See the preserved wooden atelier",
-    "Look at paintings of thatched-roof folk houses"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.timeout.com/tokyo/museums/setagaya-art-museum-mukai-junkichi-atelier"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "n14242408101",
@@ -672,21 +578,8 @@
   },
   {
    "id": "w683582215",
-   "verdict": "worth",
-   "name": "Former Yamada Residence",
-   "local": "旧山田家住宅",
-   "cat": "historic",
-   "why": "Built around 1937, this Western-style house in Seijo Mitsuike Ryokuchi mixes Japanese rooms inside its Western exterior.",
-   "do": [
-    "Walk through the house rooms",
-    "See the mix of Western and Japanese rooms"
-   ],
-   "visit": "30 min",
-   "hours": "9:30-16:30, closed Mon",
-   "sources": [
-    "https://www.city.setagaya.lg.jp/02059/3411.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": null,
@@ -740,79 +633,6 @@
   },
   {
    "id": null,
-   "qid": "Q132473111",
-   "verdict": "worth",
-   "name": "Shōin Shrine",
-   "local": "松陰神社",
-   "cat": "religious",
-   "lat": 35.647233,
-   "lon": 139.656089,
-   "coords": "https://en.wikipedia.org/wiki/Sh%C5%8Din_shrine",
-   "why": "The grave of Yoshida Shōin, teacher of young leaders of the Meiji Restoration, draws prayerful visitors.",
-   "do": [
-    "See the replica of Shōin's small school in the grounds",
-    "Visit the grave of Yoshida Shōin in the grounds"
-   ],
-   "visit": "30 min",
-   "tip": "A few minutes on foot from Shōin-jinja-mae station.",
-   "fee": "Free",
-   "sources": [
-    "https://sg50th.tokyo/en/syouinzinzya/",
-    "https://sg50th.tokyo/en/temples.html"
-   ],
-   "img": "Shoin shrine main building - april 30 2017.jpg",
-   "level": "look"
-  },
-  {
-   "id": null,
-   "qid": "Q11362061",
-   "verdict": "worth",
-   "name": "Setagaya Hachimangū",
-   "local": "世田谷八幡宮",
-   "cat": "religious",
-   "lat": 35.648889,
-   "lon": 139.644444,
-   "coords": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE",
-   "why": "A shrine beside Miyanosaka station with its own sumo ring, once counted among Edo's three great sumo venues.",
-   "do": [
-    "See the sumo ring in the shrine grounds",
-    "Climb the stone steps beside Miyanosaka station"
-   ],
-   "best": "September, when sumo bouts are held at the autumn festival",
-   "visit": "30 min",
-   "tip": "Combine with Gōtoku-ji, five minutes on foot away.",
-   "sources": [
-    "https://sg50th.tokyo/en/temples.html"
-   ],
-   "img": "Setagaya hachimangu.JPG",
-   "level": "look"
-  },
-  {
-   "id": null,
-   "qid": "Q11261248",
-   "verdict": "worth",
-   "name": "Ōkura Daibutsu (Myōhō-ji)",
-   "local": "大蔵大仏（妙法寺）",
-   "cat": "religious",
-   "lat": 35.631917,
-   "lon": 139.606722,
-   "coords": "https://www.wikidata.org/wiki/Q11261248",
-   "why": "An eight-metre bronze Buddha at Myōhō-ji rotates 180 degrees at 17:00 to face Setagaya-dori street.",
-   "do": [
-    "Watch the Buddha turn to face the street at 17:00",
-    "See the automated ossuary in the statue base"
-   ],
-   "best": "Around 17:00 for the rotation",
-   "visit": "30 min",
-   "tip": "Statue faces the main hall by day and the street by night.",
-   "sources": [
-    "https://www.japanbyweb.com/the-great-buddha-in-setagaya/"
-   ],
-   "img": "Ookura daibutsu 2404.jpg",
-   "level": "look"
-  },
-  {
-   "id": null,
    "qid": "Q17212884",
    "verdict": "worth",
    "name": "Futakotamagawa Park",
@@ -858,28 +678,6 @@
     "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Shiro-Hige Cream Puff Factory",
-   "local": "白髭のシュークリーム工房",
-   "cat": "food",
-   "lat": 35.658979,
-   "lon": 139.662781,
-   "coords": "https://www.openstreetmap.org/node/14134678701",
-   "why": "Cream puffs shaped like Totoro, in seasonal flavours from strawberry to chocolate.",
-   "do": [
-    "Buy a Totoro-shaped cream puff",
-    "Try a seasonal flavour"
-   ],
-   "visit": "30 min",
-   "tip": "Three minutes from Setagaya-Daita Station.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
-    "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
-   ],
-   "level": "look"
   },
   {
    "id": null,

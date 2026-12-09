@@ -1,0 +1,382 @@
+[
+  {
+    "area": "minato",
+    "id": "Q96091681",
+    "name": "TV Asahi Building",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/586/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/tv-asahi/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "minato",
+    "id": "Q11567255",
+    "name": "Karasumori Shrine",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/karasumori-shrine"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "minato",
+    "id": "Q97376118",
+    "name": "Shiogama Shrine",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "minato",
+    "id": "Q10856360",
+    "name": "Taitoku-in Mausoleum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "minato",
+    "id": "Q76843738",
+    "name": "Ni-Tele Really Big Clock",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/ni-tele-really-big-clock/1607164"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/nittele-giant-clock/"
+      },
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/the-giant-ghibli-clock-tokyo-japan"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "minato",
+    "id": "Q11614668",
+    "name": "Shiba Tōshō-gū",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/511/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/shiba-toshogu/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "minato",
+    "id": "Q106060693",
+    "name": "Odaiba Statue of Liberty",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/statue-of-liberty/1315530"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/odaiba-statue-of-liberty"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/363/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/statue-of-liberty-replica-odaiba/"
+      },
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/odaiba-statue-of-liberty"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "minato",
+    "id": "Q7497865",
+    "name": "Old Shinbashi Railway Station",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "minato",
+    "id": "w151331461",
+    "name": "Shinbashi Steam Locomotive Square",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+      },
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/shimbashi-station-sl-square"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "minato",
+    "id": "w30516556",
+    "name": "Sangedatsumon Gate",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/sangedatsumon/1504309"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "nakano-suginami",
+    "id": "Q11538589",
+    "name": "Baishoin Temple",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/araiyakushi-baishoin"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/398/index.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "nakano-suginami",
+    "id": "Q11446948",
+    "name": "Myohoji Temple",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/horinouchi-myohoji"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1003/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "nakano-suginami",
+    "id": "Q11657218",
+    "name": "Asagaya Shinmei-gu",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/asagaya-shinmeiguu-shrine"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "nakano-suginami",
+    "id": "Q11373756",
+    "name": "Igusa Hachimangu",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/museums/igusa-hachimangu"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "nakano-suginami",
+    "id": "Q11630556",
+    "name": "Kansen-ji Temple",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "nakano-suginami",
+    "id": null,
+    "name": "Mabashi Inari Shrine",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/mabashi-inari-shrine"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": "Q5046710",
+    "name": "Carrot Tower",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/sky-carrot-carrot-tower"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/carrot-tower/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "setagaya",
+    "id": "Q24859574",
+    "name": "Setagaya Daikanyashiki",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": "Q11362095",
+    "name": "Setagaya Castle Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": "Q3575233",
+    "name": "Zenyōmitsu-ji",
+    "publishers": [
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/zenyoji-temple-tokyo"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": "Q11402307",
+    "name": "Kitazawa Hachimangū",
+    "publishers": [
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/kitazawa-hachiman-shrine/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": "Q11515494",
+    "name": "Saishō-ji (Me-ao Fudō)",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": "Q104698211",
+    "name": "Kagawa Archives & Resource Center",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/913/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": "n1056757093",
+    "name": "Mukai Junkichi Annex",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/museums/setagaya-art-museum-mukai-junkichi-atelier"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": "w683582215",
+    "name": "Former Yamada Residence",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": null,
+    "name": "Shōin Shrine",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": null,
+    "name": "Setagaya Hachimangū",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/setagaya-hachimangu"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/setagaya-hachimangu-shrine/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": null,
+    "name": "Ōkura Daibutsu (Myōhō-ji)",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "setagaya",
+    "id": null,
+    "name": "Shiro-Hige Cream Puff Factory",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/restaurants/shiro-higes-cream-puff-factory"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/restaurant/shirohige-cream-puff-factory/"
+      }
+    ],
+    "keep": false
+  }
+]

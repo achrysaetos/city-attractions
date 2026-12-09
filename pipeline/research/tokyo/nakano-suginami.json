@@ -280,23 +280,8 @@
   },
   {
    "id": "Q11446948",
-   "verdict": "worth",
-   "name": "Myohoji Temple",
-   "local": "妙法寺",
-   "cat": "religious",
-   "why": "A temple founded in 1615 with a nationally designated cast-iron gate blending Japanese and Western design, plus iris ponds in early summer.",
-   "do": [
-    "See the cast-iron gate up close",
-    "View iris and hydrangea by the pond in June",
-    "Ring the temple bell on New Year's Eve"
-   ],
-   "best": "June for iris, or New Year's Eve for bell-ringing",
-   "visit": "30 min",
-   "tip": "On New Year's Eve the gates close before reopening at 23:30 for bell-ringing.",
-   "sources": [
-    "https://experience-suginami.tokyo/2016/11/myohoji-temple/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q3425473",
@@ -333,23 +318,8 @@
   },
   {
    "id": "Q11657218",
-   "verdict": "worth",
-   "name": "Asagaya Shinmei-gu",
-   "local": "阿佐ヶ谷神明宮",
-   "cat": "religious",
-   "why": "A spacious, quiet shrine a short walk north of Asagaya Station, known for a rite against eight misfortunes found nowhere else in Japan.",
-   "do": [
-    "Visit the outdoor Noh stage",
-    "Stroll the quiet shrine grounds",
-    "Eat at festival stalls in autumn"
-   ],
-   "best": "Late March for the cherry blossom party",
-   "visit": "30 min",
-   "sources": [
-    "https://experience-suginami.tokyo/2015/12/shinmeigu-shrine/",
-    "https://www.gltjp.com/ja/article/item/10752"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q30266015",
@@ -392,21 +362,8 @@
   },
   {
    "id": "Q11373756",
-   "verdict": "worth",
-   "name": "Igusa Hachimangu",
-   "local": "井草八幡宮",
-   "cat": "religious",
-   "why": "A spacious shrine founded around 1190, with Suginami's oldest wooden shrine building and cherry trees along the north approach.",
-   "do": [
-    "Walk the cherry-lined north approach",
-    "See the 1664 vermilion shrine hall"
-   ],
-   "best": "Spring for cherry blossoms along the approach",
-   "visit": "30 min",
-   "sources": [
-    "https://experience-suginami.tokyo/2016/06/igusa-hachimangu-shrine/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11495806",
@@ -420,23 +377,8 @@
   },
   {
    "id": "Q11630556",
-   "verdict": "worth",
-   "name": "Kansen-ji Temple",
-   "local": "観泉寺",
-   "cat": "religious",
-   "why": "The old Imagawa clan temple, founded in 1597, with the clan's graves, a koi pond, bamboo grove and an 80-year-old weeping cherry.",
-   "do": [
-    "See the Imagawa clan graves",
-    "Walk the bamboo grove and koi pond",
-    "Ring the bell on New Year's Eve"
-   ],
-   "best": "Spring for the weeping cherry, or New Year's Eve",
-   "visit": "30 min",
-   "sources": [
-    "https://suginamigaku.org/2019/02/kansenji.html",
-    "https://www.city.suginami.tokyo.jp/s113/7424.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q29408066",
@@ -617,29 +559,6 @@
     "https://ja.wikipedia.org/wiki/氷川神社_(杉並区)"
    ],
    "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q11667992",
-   "verdict": "worth",
-   "name": "Mabashi Inari Shrine",
-   "local": "馬橋稲荷神社",
-   "cat": "religious",
-   "lat": 35.703361,
-   "lon": 139.642806,
-   "coords": "https://ja.wikipedia.org/wiki/馬橋稲荷神社",
-   "img": "Mabashi inari jinja Suginami Tokyo 2024-05-05 03.jpg",
-   "why": "A quiet shrine with one of Tokyo's three dragon-carved stone torii gates, an ascending and a descending dragon carved in its pillars.",
-   "do": [
-    "Study the dragon carvings on the stone torii",
-    "See the large bell in the zuishinmon gate"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://experience-suginami.tokyo/2016/11/mabashi-inari-shrine/",
-    "https://ja.wikipedia.org/wiki/馬橋稲荷神社"
-   ],
-   "level": "look"
   },
   {
    "id": null,

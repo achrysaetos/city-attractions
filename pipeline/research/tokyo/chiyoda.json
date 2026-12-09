@@ -295,22 +295,8 @@
   },
   {
    "id": "Q11611065",
-   "verdict": "worth",
-   "name": "Hijiri-bashi Bridge",
-   "local": "聖橋",
-   "cat": "view",
-   "why": "1927 arch bridge where three train lines cross the Kanda River valley at stacked levels below the railing.",
-   "sources": [
-    "https://romantabi.com/en/ochanomizu-station/"
-   ],
-   "do": [
-    "Watch trains cross below bridge railing",
-    "Photograph red subway train leaving tunnel"
-   ],
-   "best": "Afternoon, when the east-facing view is not backlit",
-   "visit": "15 min",
-   "tip": "Keep to the railing edge; the bridge carries commuters and students.",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q1378533",
@@ -619,41 +605,13 @@
   },
   {
    "id": "Q3023897",
-   "verdict": "worth",
-   "name": "Meiji Seimei Kan",
-   "local": "明治生命館",
-   "cat": "architecture",
-   "why": "Classical Showa-era office building across the moat from the palace, now housing the Seikado Bunko Art Museum.",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/920/index.html",
-    "https://www.tokyoartbeat.com/en/events/-/The-Fascination-of-Masks-Collecting-Recreating-and-Performing/C2046006/2026-11-21"
-   ],
-   "do": [
-    "Look at classical stone facade from moat",
-    "Enter historic hall for current exhibition"
-   ],
-   "visit": "30 min",
-   "fee": "Free",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q11482436",
-   "verdict": "worth",
-   "name": "Masakado's Tomb",
-   "local": "将門塚",
-   "cat": "historic",
-   "why": "Stone mound in Otemachi said to hold Taira no Masakado's head, ringed by frog figures left for safe journeys.",
-   "do": [
-    "See stone mound and frog figures",
-    "Read tomb legends on on-site plaque"
-   ],
-   "visit": "15 min",
-   "tip": "Treat the small shrine respectfully; offerings are left by visitors for safe trips.",
-   "sources": [
-    "https://www.atlasobscura.com/places/taira-no-masakados-grave",
-    "https://visit-chiyoda.tokyo/app/en/spot/detail/65"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q2972676",
@@ -662,21 +620,8 @@
   },
   {
    "id": "Q11244578",
-   "verdict": "worth",
-   "name": "Old Ministry of Justice Building",
-   "local": "法務省旧本館",
-   "cat": "architecture",
-   "why": "1895 red-brick ministry headquarters in Kasumigaseki, restored to its original exterior in 1994.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Old_Ministry_of_Justice_Building",
-    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
-   ],
-   "do": [
-    "Admire red-brick exterior from Sakuradamon"
-   ],
-   "visit": "15 min",
-   "tip": "It is a working government building, so viewing is from outside.",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q7797685",
@@ -991,22 +936,8 @@
   },
   {
    "id": "Q11590603",
-   "verdict": "worth",
-   "name": "Catholic Kanda Church",
-   "local": "神田教会",
-   "cat": "religious",
-   "why": "One of Tokyo's oldest Catholic churches, rebuilt after the 1923 earthquake with stone walls and rows of stained glass.",
-   "do": [
-    "Admire stone facade and stained glass",
-    "Look along stained-glass windows inside"
-   ],
-   "visit": "15–30 min",
-   "tip": "Services are held on Friday mornings and Sunday mornings.",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/97/index.html",
-    "https://tokyo.catholic.jp/en/parishes/tokyo/kanda/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11456189",

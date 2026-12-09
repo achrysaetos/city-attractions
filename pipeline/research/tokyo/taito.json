@@ -718,21 +718,8 @@
   },
   {
    "id": "Q11376985",
-   "verdict": "worth",
-   "name": "Imado Shrine",
-   "local": "今戸神社",
-   "cat": "religious",
-   "why": "A matchmaking shrine honours Izanagi and Izanami, with beckoning-cat figures tied to Imado pottery.",
-   "do": [
-    "See the beckoning-cat figures in the grounds",
-    "Buy a cat charm or ema plaque"
-   ],
-   "visit": "30 min",
-   "tip": "About a 15-minute walk north from Asakusa Station.",
-   "sources": [
-    "https://matcha-jp.com/en/945"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11583299",
@@ -784,20 +771,8 @@
   },
   {
    "id": "Q59268117",
-   "verdict": "worth",
-   "name": "Shitamachi Museum Annex",
-   "local": "下町風俗資料館付設展示場",
-   "cat": "historic",
-   "why": "A preserved century-old liquor store in Yanaka shows how shitamachi shops once looked.",
-   "do": [
-    "Look inside the preserved century-old sake store"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
-    "https://www.taitogeibun.net/shitamachi/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "w821539905",
@@ -1021,30 +996,6 @@
    "sources": [
     "https://www.japan-guide.com/e/e3019.html",
     "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
-   "qid": "Q28692916",
-   "verdict": "worth",
-   "name": "Hanazono Inari Shrine",
-   "local": "花園稲荷神社",
-   "cat": "religious",
-   "lat": 35.71386,
-   "lon": 139.7723792,
-   "coords": "https://www.openstreetmap.org/way/220491278",
-   "img": "Hanazono-Inari-jinja (Ueno).jpg",
-   "why": "A small Inari shrine next to Gojō Tenjinsha lines its steps with vermilion torii gates.",
-   "do": [
-    "Walk up the staircase of red torii gates",
-    "Visit neighbouring Gojō Tenjinsha"
-   ],
-   "best": "Autumn, when surrounding leaves turn colour",
-   "visit": "15 min",
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes",
-    "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%A2%9D%E5%A4%A9%E7%A5%9E%E7%A4%BE_(%E5%8F%B0%E6%9D%B1%E5%8C%BA)"
    ],
    "level": "look"
   },

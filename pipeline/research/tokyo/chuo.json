@@ -196,20 +196,8 @@
   },
   {
    "id": "Q11603476",
-   "verdict": "worth",
-   "name": "Old Cathedral of St. Joseph",
-   "local": "築地教会",
-   "cat": "religious",
-   "why": "A neoclassical facade with six Doric columns marks Tokyo's first Catholic church, rebuilt in 1927 after the Great Kanto earthquake.",
-   "do": [
-    "Look at columned Greek-temple facade",
-    "Stand on former Tsukiji settlement site"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Old_Cathedral_of_St._Joseph,_Tokyo"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q4844361",
@@ -421,21 +409,8 @@
   },
   {
    "id": "Q63148045",
-   "verdict": "worth",
-   "name": "Takarada Ebisu Shrine",
-   "local": "宝田恵比寿神社",
-   "cat": "religious",
-   "why": "Quiet Ebisu shrine hidden among houses and a parking lot in Nihonbashi, once counted among the Nihonbashi Seven Lucky Gods.",
-   "do": [
-    "Pray briefly with local worshippers",
-    "Visit 19-20 October for Bettara-ichi fair"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi",
-    "https://ja.wikipedia.org/wiki/%E5%AE%9D%E7%94%B0%E6%81%B5%E6%AF%94%E5%AF%BF%E7%A5%9E%E7%A4%BE"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q111948753",
@@ -551,19 +526,8 @@
   },
   {
    "id": "n2018990111",
-   "verdict": "worth",
-   "name": "Nichido Art Gallery",
-   "local": "日動画廊",
-   "cat": "museum",
-   "why": "Well-known side-street gallery near Ginza Station exit B9, frequented by collectors from Europe and the United States.",
-   "do": [
-    "Browse paintings and photography shows"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Ginza"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "n2019045933",
@@ -773,22 +737,8 @@
   },
   {
    "id": "n5412443691",
-   "verdict": "worth",
-   "name": "Caretta Shiodome Observation Deck",
-   "local": "46階展望スペース",
-   "cat": "view",
-   "img": "View of Ginza from Caretta Shiodome Sep 29, 2019.jpg",
-   "why": "The 46th-floor restaurants and bars of Caretta Shiodome look out over Tokyo Bay and the Shiodome skyline.",
-   "do": [
-    "Look over Tokyo Bay from 46th floor",
-    "Combine with Ad Museum in same building"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shiodome",
-    "https://www.gotokyo.org/en/destinations/central-tokyo/shiodome-and-shimbashi/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "n5872601797",

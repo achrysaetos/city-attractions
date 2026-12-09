@@ -1,0 +1,508 @@
+[
+  {
+    "area": "arakawa-adachi-katsushika-edogawa",
+    "id": "Q10895707",
+    "name": "Jōkan-ji",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Taito"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "arakawa-adachi-katsushika-edogawa",
+    "id": "Q8193312",
+    "name": "Tokyo Budokan",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/East"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "arakawa-adachi-katsushika-edogawa",
+    "id": "Q11370961",
+    "name": "Kameari Park",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1124/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "arakawa-adachi-katsushika-edogawa",
+    "id": null,
+    "name": "Tower Hall Funabori Observation Deck",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/tower-hall-funabori"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1214/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "bunkyo",
+    "id": "Q1760591",
+    "name": "Yushima Seido",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/yushima-seido/396933"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/271/index.html"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3074.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "bunkyo",
+    "id": "Q1193480",
+    "name": "St. Mary's Cathedral",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/st-marys-cathedral-tokyo"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/7/index.html"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/tokyo2020/outstanding-architectural-accomplishments-in-tokyo/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "bunkyo",
+    "id": "Q48807898",
+    "name": "Akamon",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "bunkyo",
+    "id": "Q2928236",
+    "name": "Bunkyo Civic Center",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/bunkyo-civic-center-observation-lounge"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/story/guide/tokyos-visual-splendor-a-guide-to-the-citys-best-views/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/entertainment/best-views-tokyo-observation-decks/"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3057.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "bunkyo",
+    "id": "Q11381448",
+    "name": "Denzū-in",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/travel/denzuin-temple"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1005/index.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "bunkyo",
+    "id": "Q11677380",
+    "name": "Rinshō-in Temple",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "bunkyo",
+    "id": null,
+    "name": "Harima-zaka Cherry Trees",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q2660430",
+    "name": "Holy Resurrection Cathedral",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/nikolai-cathedral/396927"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/destinations/central-tokyo/kanda-and-jimbocho/index.html"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3074.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q1359892",
+    "name": "Tokyo International Forum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/tokyo-international-forum/396433"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/tokyo-international-forum"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/440/index.html"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/1713/"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3037.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q5369428",
+    "name": "Sakurada Gate",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/virtual-sports/index.html"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/662/"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/entertainment/sightseeing/tokyo-imperial-palace-guide/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q11611065",
+    "name": "Hijiri-bashi Bridge",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/503/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q17211768",
+    "name": "Nijubashi Bridge",
+    "publishers": [
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3017.html"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/662/"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/entertainment/sightseeing/tokyo-imperial-palace-guide/"
+      },
+      {
+        "name": "Rough Guides",
+        "url": "https://www.roughguides.com/japan/things-to-do-in-tokyo/"
+      },
+      {
+        "name": "Frommer's",
+        "url": "https://www.frommers.com/destinations/tokyo/attractions/the-imperial-palace-kyokyo"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q3023897",
+    "name": "Meiji Seimei Kan",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/museums/meiji-seimeikan"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/920/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q11482436",
+    "name": "Masakado's Tomb",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/taira-no-masakados-tomb"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/blog/home-delivery/200526.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q11244578",
+    "name": "Old Ministry of Justice Building",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "chiyoda",
+    "id": "Q11590603",
+    "name": "Catholic Kanda Church",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/97/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "chuo",
+    "id": "Q100930819",
+    "name": "Nihonbashi Bridge",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/nihonbashi/396919"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/44/index.html"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3033.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chuo",
+    "id": "Q11603476",
+    "name": "Old Cathedral of St. Joseph",
+    "publishers": [
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/2120/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "chuo",
+    "id": "Q24876140",
+    "name": "GinzaNovo",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/shopping/tokyu-plaza-ginza"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/663/index.html"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3005.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chuo",
+    "id": "Q63148045",
+    "name": "Takarada Ebisu Shrine",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/takarada-ebisu-shrine"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "chuo",
+    "id": "Q118114706",
+    "name": "Fukutoku Shrine",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/fukutoku-shrine"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/642/index.html"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/blog/scott/150108.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chuo",
+    "id": "n2018990111",
+    "name": "Nichido Art Gallery",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Ginza"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "chuo",
+    "id": "n1420767886",
+    "name": "Kite Museum",
+    "publishers": [
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/museums/kite-museum"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html"
+      },
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/kite-museum"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chuo",
+    "id": "n3258775394",
+    "name": "Shiseido Gallery",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/shiseido-gallery/396403"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/art/shiseido-gallery"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/125/index.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "chuo",
+    "id": "n5412443691",
+    "name": "Caretta Shiodome Observation Deck",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/441/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/entertainment/best-views-tokyo-observation-decks/"
+      }
+    ],
+    "keep": false
+  }
+]

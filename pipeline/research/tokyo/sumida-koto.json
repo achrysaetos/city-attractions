@@ -403,37 +403,13 @@
   },
   {
    "id": "Q21014218",
-   "verdict": "worth",
-   "name": "Ryogoku Fireworks Museum",
-   "local": "両国花火資料館",
-   "cat": "museum",
-   "why": "Traditional fireworks and classic event posters in a small free museum in Ryogoku.",
-   "do": [
-    "See traditional fireworks displays",
-    "Browse classic event posters"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
-    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q11630974",
-   "verdict": "worth",
-   "name": "Kototoi Bridge",
-   "local": "言問橋",
-   "cat": "view",
-   "why": "A Sumida River bridge for Skytree views, with pleasure boats passing below by day and tower lights reflecting on the water at night.",
-   "do": [
-    "Cross the bridge over the Sumida River",
-    "Watch Skytree lights reflect on the river at night"
-   ],
-   "best": "At night, for tower lights on the water",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/936/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q7076776",
@@ -485,36 +461,13 @@
   },
   {
    "id": "Q3049659",
-   "verdict": "worth",
-   "name": "Ekō-in",
-   "local": "回向院",
-   "cat": "religious",
-   "why": "Temple raised for victims of the 1657 Great Fire, and the venue of the first professional sumo tournaments.",
-   "do": [
-    "Visit the temple raised after the 1657 Great Fire",
-    "Stand where early professional sumo was held"
-   ],
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide",
-    "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11525324",
-   "verdict": "worth",
-   "name": "Tokyo Memorial Hall",
-   "local": "東京都慰霊堂",
-   "cat": "historic",
-   "why": "A memorial hall in Yokoamicho Park remembering victims of the Tokyo air raids, with a Korean victims monument beside it.",
-   "do": [
-    "Pay respects in the memorial hall",
-    "See the Korean victims monument in the park"
-   ],
-   "sources": [
-    "https://www.japan-guide.com/e/e3022.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q17220332",
@@ -599,20 +552,8 @@
   },
   {
    "id": "Q24895832",
-   "verdict": "worth",
-   "name": "Great Kanto Earthquake Memorial Museum",
-   "local": "東京都復興記念館",
-   "cat": "museum",
-   "why": "Displays from the 1923 Great Kanto Earthquake and foreign relief efforts, in Yokoamicho Park in Ryōgoku.",
-   "do": [
-    "See earthquake remains and relief exhibits"
-   ],
-   "hours": "9:00–17:00, entry to 16:30; closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3022.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q6941729",
@@ -656,22 +597,8 @@
   },
   {
    "id": "Q15961648",
-   "verdict": "worth",
-   "name": "Center of the Tokyo Raids and War Damage",
-   "local": "東京大空襲・戦災資料センター",
-   "cat": "museum",
-   "why": "A privately built museum and archive of the Great Tokyo Air Raid, with exhibits on civilian life under bombing from 1944.",
-   "do": [
-    "See exhibits on civilian wartime life",
-    "Read the English leaflet on the air raids"
-   ],
-   "tip": "Allow extra time for the bus ride from Kiyosumi-Shirakawa to Kitasuna.",
-   "hours": "Tue–Sun 10:30–16:00; closed Mon",
-   "fee": "Adults ¥300",
-   "sources": [
-    "https://tokyo-sensai.net/english"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q6403923",
@@ -727,18 +654,8 @@
   },
   {
    "id": "Q11520364",
-   "verdict": "worth",
-   "name": "Honjo Matsuzakacho Park",
-   "local": "本所松坂町公園",
-   "cat": "historic",
-   "why": "The site of Kira Mansion in Honjo, where the 47 ronin killed Kira Yoshinaka, now marked by memorials, a statue and a well in a small park.",
-   "do": [
-    "See the memorials and well on the mansion site"
-   ],
-   "sources": [
-    "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11525110",
@@ -818,19 +735,8 @@
   },
   {
    "id": "Q104698200",
-   "verdict": "worth",
-   "name": "Basho Museum",
-   "local": "江東区芭蕉記念館",
-   "cat": "museum",
-   "why": "A small museum on haiku poet Matsuo Basho in Fukagawa, Koto, with permanent and special exhibitions on Basho and haiku culture.",
-   "do": [
-    "See displays on Basho and haiku in Fukagawa"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/East",
-    "https://www.kcf.or.jp/basho/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q120451522",

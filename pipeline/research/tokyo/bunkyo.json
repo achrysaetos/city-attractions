@@ -202,22 +202,8 @@
   },
   {
    "id": "Q48807898",
-   "verdict": "worth",
-   "name": "Akamon",
-   "local": "赤門",
-   "cat": "historic",
-   "why": "The red gate built in 1827 for a shogun's daughter marrying into the Maeda family, on the Hongo street entrance to the University of Tokyo campus.",
-   "do": [
-    "Enter Hongo campus through the Red Gate",
-    "Photograph the vermilion gate"
-   ],
-   "visit": "10 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
-    "https://www.japan-experience.com/all-about-japan/tokyo/attractions-excursions/kanda-yushima",
-    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q564646",
@@ -530,22 +516,8 @@
   },
   {
    "id": "Q11677380",
-   "verdict": "worth",
-   "name": "Rinshō-in Temple",
-   "local": "麟祥院",
-   "cat": "religious",
-   "why": "Built in 1624 at the wish of Lady Kasuga, wet-nurse to the third Tokugawa shogun, the temple holds her grave behind a hedge of trifoliate orange trees.",
-   "do": [
-    "Visit the grave of Lady Kasuga",
-    "See the trifoliate orange hedge"
-   ],
-   "visit": "20 min",
-   "tip": "Local legend says wishes pass through holes in Lady Kasuga's tombstone.",
-   "sources": [
-    "https://b-kanko.jp/spot/217",
-    "https://www.japan-experience.com/all-about-japan/tokyo/attractions-excursions/kanda-yushima"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11506477",
@@ -921,27 +893,6 @@
     "https://www.timeout.com/tokyo/restaurants/nezu-kamachiku"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Harima-zaka Cherry Trees",
-   "local": "播磨坂桜並木",
-   "cat": "nature",
-   "geocode": "播磨坂桜並木",
-   "img": "Bunkyo-City-Tokyo 2024-08-02 052.jpg",
-   "why": "A slope in Koishikawa lined with cherry trees forms a named blossom walk where Kasuga-dōri crosses at Koishikawa 5-chōme.",
-   "do": [
-    "Walk under the cherry trees in blossom season",
-    "Photograph the slope from Kasuga-dori"
-   ],
-   "best": "Late March to early April",
-   "visit": "30 min",
-   "sources": [
-    "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E9%80%9A%E3%82%8A",
-    "https://www.japan-guide.com/e/e3050.html"
-   ],
-   "level": "look"
   },
   {
    "id": null,

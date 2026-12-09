@@ -147,23 +147,8 @@
   },
   {
    "id": "Q3482770",
-   "verdict": "worth",
-   "name": "Shōfuku-ji",
-   "local": "正福寺",
-   "cat": "religious",
-   "why": "Its Jizō hall, rebuilt in 1407, is a National Treasure and the oldest intact building in Tokyo Prefecture.",
-   "do": [
-    "Look up at the curved roofs and eaves",
-    "View the copper-covered lower roof",
-    "Return on 3 November to enter the hall"
-   ],
-   "best": "3 November for the Jizō festival",
-   "visit": "30 min",
-   "tip": "The hall interior opens to lay visitors only at the November festival.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Sh%C5%8Dfuku-ji_(Higashimurayama)"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q7076787",
@@ -540,42 +525,13 @@
   },
   {
    "id": "Q22119349",
-   "verdict": "worth",
-   "name": "Tanashi Shrine",
-   "local": "田無神社",
-   "cat": "religious",
-   "why": "Records reach back to the late 13th century, and the present main hall holds carving by Edo-period sculptor Shunpyō Shimamura, finished around 1875.",
-   "do": [
-    "See the carved inner shrine in the main hall",
-    "Pray to the golden dragon for recovery or success",
-    "Browse the handmade-goods market in May"
-   ],
-   "best": "May, for the handmade-goods market",
-   "visit": "30 min",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/504/index.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/nishi-tokyo/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q17210727",
-   "verdict": "worth",
-   "name": "JRA Racing Museum",
-   "local": "JRA競馬博物館",
-   "cat": "museum",
-   "why": "A horseracing museum by the grandstand tells the history of Japanese racing at Tokyo Racecourse.",
-   "do": [
-    "See horseracing history exhibits by the grandstand"
-   ],
-   "best": "On a race day at Tokyo Racecourse",
-   "visit": "30 min",
-   "tip": "Entry needs no extra fee beyond the racecourse.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Fuchu_(Tokyo)",
-    "https://en.wikipedia.org/wiki/Tokyo_Racecourse"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11320933",
@@ -763,21 +719,8 @@
   },
   {
    "id": "n13881574780",
-   "verdict": "worth",
-   "name": "Mitaka City Gallery of Art",
-   "local": "三鷹市美術ギャラリー",
-   "cat": "museum",
-   "why": "A display room on Osamu Dazai and rotating special exhibitions fill a small gallery above Mitaka Station in the Coral building.",
-   "do": [
-    "See the Osamu Dazai display room",
-    "Browse a rotating special exhibition"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Mitaka",
-    "https://mitaka-sportsandculture.or.jp/gallery/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "n1420764126",
@@ -858,24 +801,8 @@
   },
   {
    "id": "n2383934564",
-   "verdict": "worth",
-   "name": "Reversible Destiny Lofts",
-   "local": "三鷹天命反転住宅",
-   "cat": "architecture",
-   "img": "Reversible Destiny Lofts.jpg",
-   "why": "Colourful apartment buildings by Shūsaku Arakawa and Madeline Gins, made to challenge how people live, in memory of Helen Keller.",
-   "do": [
-    "Book a guided architectural tour of the lofts",
-    "Photograph the colourful exterior from the road"
-   ],
-   "best": "On a booked architectural tour",
-   "visit": "1 hour",
-   "tip": "The lofts are homes, so entry is by tour or appointment only.",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html",
-    "https://www.rdloftsmitaka.com/architectural-tours/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "n4514786638",

@@ -539,41 +539,13 @@
   },
   {
    "id": "Q96091681",
-   "verdict": "worth",
-   "name": "TV Asahi Building",
-   "local": "テレビ朝日本社ビル",
-   "cat": "architecture",
-   "why": "Glass-fronted TV Asahi headquarters in Roppongi Hills, its entrance atrium open to visitors with character photo spots and a shop.",
-   "do": [
-    "Look through the glass atrium displays",
-    "Find Doraemon character photo spots",
-    "Browse the TV Asahi shop"
-   ],
-   "visit": "15-30 min",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/586/index.html",
-    "https://www.japan-guide.com/e/e3031_hills.html",
-    "https://tokyocheapo.com/place/tv-asahi/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q11567255",
-   "verdict": "worth",
-   "name": "Karasumori Shrine",
-   "local": "烏森神社",
-   "cat": "religious",
-   "why": "Small Heian-period shrine tucked between commercial buildings a minute from Shinbashi Station.",
-   "do": [
-    "Visit the shrine grounds",
-    "Pray between the office blocks"
-   ],
-   "visit": "15-30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q3575225",
@@ -750,19 +722,8 @@
   },
   {
    "id": "Q97376118",
-   "verdict": "worth",
-   "name": "Shiogama Shrine",
-   "local": "鹽竈神社",
-   "cat": "religious",
-   "why": "Small shrine with a surrounding park in a quiet Shinbashi neighbourhood, a remnant of a Date samurai clan household grounds.",
-   "do": [
-    "Visit the shrine grounds and small park"
-   ],
-   "visit": "15-30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q3266874",
@@ -865,23 +826,8 @@
   },
   {
    "id": "Q10856360",
-   "verdict": "worth",
-   "name": "Taitoku-in Mausoleum",
-   "local": "台徳院霊廟",
-   "cat": "historic",
-   "why": "Tokugawa family mausoleum at the rear of Zojoji, with the tombs of six shoguns and a 1:10 model of the buildings destroyed during the war.",
-   "do": [
-    "Visit the mausoleum tombs at the rear of Zojoji",
-    "See the 1:10 model of the former mausoleum"
-   ],
-   "visit": "30-45 min",
-   "fee": "500 yen mausoleum; 1000 yen with museum",
-   "tip": "Mausoleum and museum keep limited hours and close on Tuesdays.",
-   "sources": [
-    "https://www.japan-guide.com/e/e3010.html",
-    "https://www.gotokyo.org/en/spot/47/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11672880",
@@ -1084,22 +1030,8 @@
   },
   {
    "id": "Q11614668",
-   "verdict": "worth",
-   "name": "Shiba Tōshō-gū",
-   "local": "芝東照宮",
-   "cat": "religious",
-   "why": "Toshogu shrine founded in 1617 inside Zojoji grounds, set among trees with an ancient ginkgo believed planted under Tokugawa Iemitsu.",
-   "do": [
-    "Visit the shrine grounds among the trees",
-    "See the ancient ginkgo tree"
-   ],
-   "visit": "15-30 min",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/tokyo-tower-and-around",
-    "http://www.shibatoshogu.com/",
-    "https://www.gotokyo.org/en/spot/423/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q18700589",
@@ -1326,40 +1258,13 @@
   },
   {
    "id": "Q7497865",
-   "verdict": "worth",
-   "name": "Old Shinbashi Railway Station",
-   "local": "旧新橋停車場",
-   "cat": "historic",
-   "why": "Reconstruction of the terminus of Japan's first railway on its original Shiodome site, showing remaining bits.",
-   "do": [
-    "See the reconstructed station building",
-    "Look for remains of the first station",
-    "Eat in the station restaurants"
-   ],
-   "visit": "30-45 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
-   ],
-   "img": "Old Shimbashi Station Platform.jpg",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "w151331461",
-   "verdict": "worth",
-   "name": "Shinbashi Steam Locomotive Square",
-   "local": "SL広場",
-   "cat": "historic",
-   "why": "Historic steam locomotive on display in the square outside Shinbashi Hibiya exit, a popular meeting point.",
-   "do": [
-    "Photograph the steam locomotive",
-    "Meet by the train at the Hibiya exit",
-    "See it lit up at year end"
-   ],
-   "visit": "15-30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "wv:fujifilmsquare",
@@ -1554,21 +1459,8 @@
   },
   {
    "id": "w30516556",
-   "verdict": "worth",
-   "name": "Sangedatsumon Gate",
-   "local": "三解脱門",
-   "cat": "historic",
-   "why": "Zojoji's main gate, built in 1622 and the only temple building to survive fires, earthquakes and war.",
-   "do": [
-    "Pass through the 1622 gate into Zojoji",
-    "Photograph the gate on the temple approach"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://www.japan-guide.com/e/e3010.html",
-    "https://www.gotokyo.org/en/spot/47/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "w411271985",

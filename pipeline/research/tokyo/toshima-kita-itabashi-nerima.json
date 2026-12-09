@@ -333,20 +333,8 @@
   },
   {
    "id": "Q11447015",
-   "verdict": "worth",
-   "name": "Myōkō-ji Temple",
-   "local": "妙行寺",
-   "cat": "religious",
-   "why": "A Sugamo temple where legend places the grave of Oiwa, the wronged heroine of Yotsuya Kaidan, a ghost story that was a direct inspiration for the Ring films.",
-   "do": [
-    "Look for the legendary grave of Oiwa",
-    "Walk over from Honmyōji Temple in Sugamo"
-   ],
-   "visit": "20-30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11532638",
@@ -535,21 +523,8 @@
   },
   {
    "id": "Q11573004",
-   "verdict": "worth",
-   "name": "Ōji Shrine",
-   "local": "王子神社",
-   "cat": "religious",
-   "why": "One of Tokyo's most important shrines, dating to the 1320s and enshrining Izanami and Amaterasu, on the north side of Asukayama Park.",
-   "do": [
-    "Pass through the shrine by Asukayama Park",
-    "Pay respects on the way to the cherry trees"
-   ],
-   "visit": "20-30 min",
-   "sources": [
-    "https://www.gotokyo.org/en/story/walks-and-tours/oji",
-    "https://en.wikipedia.org/wiki/%C5%8Cji_Shrine"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11271573",
@@ -594,21 +569,8 @@
   },
   {
    "id": "Q11552247",
-   "verdict": "worth",
-   "name": "Ikebukuro Nishiguchi Park",
-   "local": "池袋西口公園",
-   "cat": "neighborhood",
-   "why": "The west-exit plaza of Ikebukuro, rebuilt with the ring-shaped Global Ring stage for open-air concerts and festivals.",
-   "do": [
-    "Check the Global Ring stage programme",
-    "Meet by the ring in the west-exit plaza"
-   ],
-   "visit": "30 min",
-   "tip": "Events run at various times; check the stage programme on arrival.",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11573006",
@@ -657,40 +619,13 @@
   },
   {
    "id": "Q11369831",
-   "verdict": "worth",
-   "name": "Joren-ji Temple",
-   "local": "乗蓮寺",
-   "cat": "religious",
-   "why": "Home to the 13-metre bronze Tokyo Daibutsu, the third-largest Buddha statue in Japan when completed, in a quiet Akatsuka precinct.",
-   "do": [
-    "Stand before the 13-metre bronze Tokyo Daibutsu",
-    "Combine with a walk in Akatsuka Park nearby"
-   ],
-   "visit": "30-45 min",
-   "hours": "9:00-16:00, last entry 15:45",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html",
-    "https://itabashi-kanko.jp/see?tanslate_lng=en",
-    "https://www.tokyo-daibutsu.com/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11400774",
-   "verdict": "worth",
-   "name": "Hokutopia",
-   "local": "北とぴあ",
-   "cat": "view",
-   "why": "The 17th-floor observatory lobby of the Kita Ward civic tower, with views over Asukayama Park and toward the Tokyo Skytree.",
-   "do": [
-    "Ride to the 17th-floor observatory lobby",
-    "Look for Asukayama Park and the Tokyo Skytree"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://kanko.city.kita.lg.jp/en/oji-en"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q9011001",
@@ -840,22 +775,8 @@
   },
   {
    "id": "Q22124501",
-   "verdict": "worth",
-   "name": "Oizumi Anime Gate",
-   "local": "大泉アニメゲート",
-   "cat": "historic",
-   "why": "Life-size bronze statues of Astro Boy, Joe Yabuki, Maetel and Lum at Oizumi-gakuen Station mark Nerima as the birthplace of TV anime.",
-   "do": [
-    "Photograph the life-size bronze characters",
-    "Start an Oizumi anime walk at the north exit"
-   ],
-   "visit": "15 min",
-   "tip": "Combine with the Toei Animation Museum in Oizumi.",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html",
-    "https://www.sportsjourney.jp/routes/route-24"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11263157",

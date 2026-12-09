@@ -1,0 +1,386 @@
+[
+  {
+    "area": "jingan",
+    "id": "Q56271471",
+    "name": "Song Jiaoren's Tomb",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "jingan",
+    "id": "Q15921548",
+    "name": "Changde Apartment",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/changde-apartment/1537640"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=171561&q=Changde%20Apartment"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "jingan",
+    "id": "Q21017031",
+    "name": "Green House (Wu Tongwen House)",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/guide/the-green-house-the-most-luxurious-residence-in-the-far-east-490747/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "jingan",
+    "id": "Q11151766",
+    "name": "Bubbling Well Lane",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=171697&q=Bubbling%20Well%20Lane"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "jingan",
+    "id": "wv:formerresidenceofchairmanmaotsetung",
+    "name": "Former Residence of Mao Zedong (1920)",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/former-residence-of-mao-zedong/1115572"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=359408&q=Mao%20Former%20Residence"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "jingan",
+    "id": "n12452294170",
+    "name": "Fuxin Flour Mill No. 1",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "minhang",
+    "id": null,
+    "name": "Qibao Catholic Church",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/catholic-church/1242264"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=179400&q=Qibao%20Church"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/churches.htm"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "pudong",
+    "id": "Q15121188",
+    "name": "Dishui Lake",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/observing-the-stars/dishui-lake-735877/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "pudong",
+    "id": "Q10867792",
+    "name": "Bund Sightseeing Tunnel",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/bund-sightseeing-tunnel/369477"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Around_Town-Landmarks/2085/The-Bund-Sightseeing-Tunnel.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=358036&q=Bund%20Sightseeing%20Tunnel"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/bund-sightseeing-tunnel.htm"
+      },
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/bund-sightseeing-tunnel-2"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "qingpu",
+    "id": "Q11078914",
+    "name": "Fangsheng Bridge",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/fangsheng-bridge/1413396"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Zhujiajiao"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm"
+      },
+      {
+        "name": "China Highlights",
+        "url": "https://www.chinahighlights.com/shanghai/attraction/zhujiajiao-water-town.htm"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "songjiang-jinshan-fengxian",
+    "id": "Q18595959",
+    "name": "Songjiang Mosque",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=350882&q=Songjiang%20Mosque"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/mosques/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "songjiang-jinshan-fengxian",
+    "id": "Q10886470",
+    "name": "Sheshan Observatory",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=288669&q=Sheshan%20Observatory"
+      },
+      {
+        "name": "That's Shanghai",
+        "url": "https://www.thatsmags.com/shanghai/directory/23982/sheshan-observatory"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/observing-the-stars/sheshan-observatory-101023/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "songjiang-jinshan-fengxian",
+    "id": null,
+    "name": "Li Pagoda",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "xuhui",
+    "id": "Q11124219",
+    "name": "Wukang Mansion",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Things_to_Do-Historical_Buildings-_Things_to_Do-Landmarks/70473/Wukang-Mansion.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=354845&q=Wukang%20Mansion"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/wukang-road.htm"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "xuhui",
+    "id": "Q19825547",
+    "name": "Guangqi Park and Memorial Hall",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/guangqi-park/1490877"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/national-key-cultural-relics-protection-unit/tomb-of-xu-guangqi-358928/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "xuhui",
+    "id": "Q41770",
+    "name": "Longhua Martyrs' Cemetery",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/martyrs-cemetary-memorial/369509"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=173636&q=Longhua%20Martyrs"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+      },
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/longhua-martyrs-cemetery"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/revolutionary-memorial-site/shanghai-longhua-martyrs-cemetery-780440/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "xuhui",
+    "id": "Q10867774",
+    "name": "Community Church",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/community-church/369483"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Things_to_Do-Temples__Churches/20677/Hengshan-Community-Church.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=350763&q=Community%20Church"
+      },
+      {
+        "name": "That's Shanghai",
+        "url": "https://www.thatsmags.com/shanghai/directory/2566/hengshan-community-church-protestant"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/churches.htm"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "xuhui",
+    "id": "Q5006985",
+    "name": "C. Y. Tung Maritime Museum",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/cy-tung-maritime-museum/1096100"
+      },
+      {
+        "name": "That's Shanghai",
+        "url": "https://www.thatsmags.com/shanghai/directory/2595/cytung-maritime-museum"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "xuhui",
+    "id": "wv:formersiteofpathe",
+    "name": "Former Site of Pathe",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "xuhui",
+    "id": "n4470004600",
+    "name": "Zhang Leping Former Residence",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Things_to_Do-Historical_Buildings/73205/Old-residence-of-Zhang-Leping-.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=169754&q=Zhang%20Leping"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "xuhui",
+    "id": null,
+    "name": "Xuhui Art Museum",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/search/click?i=354951&q=Xuhui%20Art%20Museum"
+      },
+      {
+        "name": "That's Shanghai",
+        "url": "https://www.thatsmags.com/shanghai/directory/2596/xuhui-art-museum"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "xuhui",
+    "id": null,
+    "name": "Ke Ling's Former Residence",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "xuhui",
+    "id": null,
+    "name": "Xia Yan's Former Residence",
+    "publishers": [],
+    "keep": false
+  }
+]

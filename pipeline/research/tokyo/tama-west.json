@@ -268,20 +268,8 @@
   },
   {
    "id": "Q30922759",
-   "verdict": "worth",
-   "name": "Jindai Keyaki Sacred Zelkova",
-   "local": "御岳の神代ケヤキ",
-   "cat": "nature",
-   "why": "A thousand-year-old zelkova, about 30 metres tall with a trunk over 8 metres around, stands on the approach to Musashi Mitake Shrine.",
-   "do": [
-    "Stand beneath the giant sacred zelkova",
-    "Walk the shrine approach past the tree"
-   ],
-   "sources": [
-    "https://www.mlit.go.jp/tagengo-db/R3-00521.html",
-    "https://ja.wikipedia.org/wiki/御岳ノ神代欅"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q10871744",
@@ -719,22 +707,8 @@
   },
   {
    "id": "w396681679",
-   "verdict": "worth",
-   "name": "Former Inaba Family Residence",
-   "local": "旧稲葉家住宅",
-   "cat": "historic",
-   "why": "A Tokyo-designated old house in central Ome, one of the preserved buildings along the retro shopping streets.",
-   "do": [
-    "Look over a preserved old Ome house",
-    "Stroll the retro shops on nearby streets"
-   ],
-   "best": "With a retro Ome street walk",
-   "visit": "30 min",
-   "sources": [
-    "https://ja.wikipedia.org/wiki/青梅市",
-    "https://global.tama.metro.tokyo.lg.jp/articles/stepping-back-in-time-in-tokyo-exploring-omes-culture-and-traditions/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": null,
@@ -1094,29 +1068,6 @@
     "https://metropolisjapan.com/adventures-in-okutama-town/"
    ],
    "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Maimaizu Well",
-   "local": "まいまいず井戸",
-   "cat": "historic",
-   "img": "Maimaizu.JPG",
-   "lat": 35.758306,
-   "lon": 139.317159,
-   "coords": "https://www.openstreetmap.org/way/180102755",
-   "why": "A snail-shaped spiral well over 900 years old in the Gonokami Shrine grounds at Hamura, dug before vertical shafts.",
-   "do": [
-    "Stand at the edge of the sealed well",
-    "Pair with Gonokami Shrine next door"
-   ],
-   "best": "With a Hamura station-area walk",
-   "visit": "30 min",
-   "sources": [
-    "https://global.tama.metro.tokyo.lg.jp/articles/6-things-to-do-in-west-tokyo-a-day-trip-to-fussa-mizuho-and-hamura/",
-    "https://ja.wikipedia.org/wiki/まいまいず井戸"
-   ],
-   "level": "look"
   },
   {
    "id": null,

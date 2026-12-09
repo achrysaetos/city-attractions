@@ -246,21 +246,8 @@
   },
   {
    "id": "Q11568958",
-   "verdict": "worth",
-   "name": "Kumano Shrine",
-   "local": "熊野神社",
-   "cat": "religious",
-   "why": "An 800-year-old shrine among trees in Jiyugaoka draws visitors for yakuyoke purification prayers and its amulets.",
-   "do": [
-    "See the tree-shaded shrine grounds",
-    "Buy a protective amulet"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q16944532",
@@ -269,39 +256,13 @@
   },
   {
    "id": "Q11436418",
-   "verdict": "worth",
-   "name": "Omori Shell Mounds",
-   "local": "大森貝塚",
-   "cat": "historic",
-   "why": "The garden site of Japan's first excavated shell mound, dug in 1877 by Edward Morse, with monuments and a preserved portion of the mound.",
-   "do": [
-    "See the preserved portion of the shell mound",
-    "Read the Morse monument in the park"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "sources": [
-    "https://www.atlasobscura.com/places/omori-shell-mound"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q11648348",
-   "verdict": "worth",
-   "name": "Suzugamori Execution Grounds",
-   "local": "鈴ヶ森刑場",
-   "cat": "historic",
-   "why": "An Edo-period execution site outside the old city gates, where the stone bases for the stake and cross survive among memorial monuments.",
-   "do": [
-    "Find the stake and crucifixion stone bases",
-    "See the memorial monuments and temple"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "sources": [
-    "https://www.atlasobscura.com/places/suzugamori-execution-grounds"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q11418382",
@@ -574,21 +535,8 @@
   },
   {
    "id": "Q11418401",
-   "verdict": "worth",
-   "name": "Honsen-ji Temple",
-   "local": "品川寺",
-   "cat": "religious",
-   "why": "A temple off the old Tokaido post-town road holding the first of the Edo Roku Jizo, six statues placed at the entrances to Edo.",
-   "do": [
-    "See the first Edo Roku Jizo statue",
-    "Combine the visit with Shinagawa-juku"
-   ],
-   "best": "Daytime with the Shinagawa-juku walk",
-   "visit": "30 min",
-   "sources": [
-    "https://kamakuraguide.com/en/tokyo/shinagawa-shuku/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q11618312",
@@ -783,22 +731,8 @@
   },
   {
    "id": "n7249343082",
-   "verdict": "worth",
-   "name": "Terminal 2 Observation Deck (South)",
-   "cat": "view",
-   "img": "Haneda Airport Terminal 2 tenbou.JPG",
-   "why": "A rooftop deck at Haneda Terminal 2 gives open views of runways and aircraft movements for plane watchers.",
-   "do": [
-    "Watch take-offs and landings from the deck"
-   ],
-   "best": "Daytime in clear weather",
-   "visit": "30 min",
-   "tip": "Terminal 1 and 2 decks close at 22:00, so plan a daytime visit.",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html",
-    "https://en.wikivoyage.org/wiki/Tokyo_Haneda_Airport"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "w82592236",
