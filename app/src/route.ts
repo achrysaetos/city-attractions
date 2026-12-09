@@ -25,7 +25,7 @@ export function parseRoute(hash: string, cities: readonly CityEntry[]): Route | 
   return { city, placeId: id && /^[\w-]{1,64}$/.test(id) ? (id as PlaceId) : null, via: "url" };
 }
 
-export function parseCity(s: string | null | undefined, cities: readonly CityEntry[]): CitySlug | null {
+function parseCity(s: string | null | undefined, cities: readonly CityEntry[]): CitySlug | null {
   const slug = s?.toLowerCase();
   return cities.find((c) => c.slug === slug)?.slug ?? null;
 }

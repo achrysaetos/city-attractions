@@ -1,8 +1,8 @@
 import type { Place } from "./domain.ts";
 
-export type FactKind = "visit" | "best" | "hours" | "fee" | "station" | "tip" | "heritage" | "since" | "web";
+type FactKind = "visit" | "best" | "hours" | "fee" | "station" | "tip" | "heritage" | "since" | "web";
 
-export type Fact = { kind: FactKind; label: string; value: string; href?: string; note?: string };
+type Fact = { kind: FactKind; label: string; value: string; href?: string; note?: string };
 
 const SINCE_LABEL: Partial<Record<Place["cat"], string>> = {
   religious: "Founded",

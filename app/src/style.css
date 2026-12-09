@@ -272,8 +272,8 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .detail-meta { display: flex; flex-wrap: wrap; margin: 0; font-size: 0.875rem; color: var(--ink-2); }
 /* Dot-separated rows. Each dot hangs in the gap before its item; an item that wraps to a new line puts
    its dot outside the row's left edge, where the clip hides it, so no line starts with a dot. */
-.place-meta, .detail-meta, p.open-status { gap: 2px 18px; overflow: clip; }
-:is(.place-meta, .detail-meta, p.open-status) > span + span::before { content: "·" / ""; display: inline-block; width: 18px; margin-left: -18px; text-align: center; font-weight: 450; color: var(--ink-3); }
+.place-meta, .detail-meta { gap: 2px 18px; overflow: clip; }
+:is(.place-meta, .detail-meta) > span + span::before { content: "·" / ""; display: inline-block; width: 18px; margin-left: -18px; text-align: center; font-weight: 450; color: var(--ink-3); }
 .trip { color: var(--link); font-weight: 600; }
 .icon-button { flex: none; width: 44px; height: 44px; display: grid; place-items: center; margin: -2px -6px 0 0; border: 0; border-radius: 50%; background: var(--fill); color: var(--ink-2); }
 .icon-button:active { background: var(--fill-pressed); }

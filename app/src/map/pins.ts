@@ -11,17 +11,17 @@ export const SOURCE = "places";
 export const SELECTED_SOURCE = "place-selected";
 
 /** Paint for the place layers: the selected place's own pin and name step aside for its marker. */
-export const HIDE_SELECTED: ExpressionSpecification = ["case", ["boolean", ["feature-state", "selected"], false], 0, 1];
+const HIDE_SELECTED: ExpressionSpecification = ["case", ["boolean", ["feature-state", "selected"], false], 0, 1];
 
 /** MapLibre places the top layer first. Must-see pins are always placed; their names come next and
  *  avoid every must-see pin; then gems and spots collide by rank, each carrying its own name with
  *  text-optional. So a name only ever appears beside its own pin and yields before its pin does.
  *  Measured against one bottom label layer, which mostly showed names whose pins had lost the collision. */
 export const LAYERS = { rest: "place-pins", mustLabels: "place-labels-must", must: "place-pins-must", selected: "place-selected-space" } as const;
-export type LayerId = (typeof LAYERS)[keyof typeof LAYERS];
+type LayerId = (typeof LAYERS)[keyof typeof LAYERS];
 export const TAP_LAYERS: readonly LayerId[] = [LAYERS.must, LAYERS.mustLabels, LAYERS.rest];
 
-export type PinImageId = `pin|${Glyph}|${Level}`;
+type PinImageId = `pin|${Glyph}|${Level}`;
 export type PinProps = { id: string; name: string; label: string; cat: Category; tier: Tier; lvl: Level; rank: number; pin: PinImageId; crowd: number };
 
 export function toFeatures(places: readonly Place[]): FeatureCollection<Point, PinProps> {
@@ -42,7 +42,7 @@ const CROWD_PX = 24;
 
 /** For each must-see, the zoom below which it would sit on a better-ranked must-see. Must-sees always
  *  show, so below that zoom it is drawn small instead of piling onto its neighbour. */
-export function crowdZooms(places: readonly Place[]): Map<string, number> {
+function crowdZooms(places: readonly Place[]): Map<string, number> {
   const must = places.filter((p) => p.tier === "icon").sort((a, b) => a.rank - b.rank);
   const out = new Map<string, number>();
   must.forEach((p, i) => {
@@ -83,7 +83,7 @@ const tierIs = (t: Tier): ExpressionSpecification => ["==", ["get", "tier"], t];
 /** Gems outrank spots four to one, so curated finds reach the first screen instead of losing every collision to popular spots. */
 const SORT_KEY: ExpressionSpecification = ["case", tierIs("gem"), ["/", ["get", "rank"], 4], ["get", "rank"]];
 
-export type FilteredLayerId = Exclude<LayerId, typeof LAYERS.selected>;
+type FilteredLayerId = Exclude<LayerId, typeof LAYERS.selected>;
 export const FILTERED_LAYERS: readonly FilteredLayerId[] = [LAYERS.rest, LAYERS.mustLabels, LAYERS.must];
 
 export function layerFilter(layer: FilteredLayerId, f: Filters): FilterSpecification {

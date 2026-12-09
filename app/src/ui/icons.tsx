@@ -23,7 +23,7 @@ export function PlaceDisc({ place, size }: { place: Place; size?: number }) {
   return <PinDisc glyph={place.glyph} color={LEVELS[levelOf(place)].fill} tier={place.tier} size={size} />;
 }
 
-export function Spark({ x, y, r }: { x: number; y: number; r: number }) {
+function Spark({ x, y, r }: { x: number; y: number; r: number }) {
   const pts = Array.from({ length: 8 }, (_, i) => {
     const a = (i * Math.PI) / 4 - Math.PI / 2;
     const rr = i % 2 === 0 ? r : r * 0.38;
@@ -52,7 +52,7 @@ export function GemMark({ size = 14 }: { size?: number }) {
   );
 }
 
-type IconName = "close" | "chevron" | "search" | "copy" | "share" | "directions" | "wiki" | "locate" | "locate-on" | "locate-off" | "check" | "retry" | "clock";
+type IconName = "close" | "chevron" | "search" | "copy" | "share" | "directions" | "wiki" | "locate" | "locate-on" | "locate-off" | "check" | "retry";
 
 const ICON_PATHS: Record<IconName, string> = {
   close: "M6 6l12 12M18 6L6 18",
@@ -67,7 +67,6 @@ const ICON_PATHS: Record<IconName, string> = {
   "locate-off": "M3 11l18-8-8 18-2-8z",
   check: "M5 12l5 5L19 7",
   retry: "M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5",
-  clock: "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7.5V12l3 2",
 };
 
 export function Icon({ name, size = 20 }: { name: IconName; size?: number }) {

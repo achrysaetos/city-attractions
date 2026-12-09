@@ -1,6 +1,5 @@
 import { render } from "preact";
 import "./style.css";
-import "./traveler.css";
 import { basemapStyle } from "./map/basemap.ts";
 import { loadFirstStyle } from "./map/firstStyle.ts";
 import { registerServiceWorker } from "./offline.ts";

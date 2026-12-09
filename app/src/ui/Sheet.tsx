@@ -1,7 +1,6 @@
 import type { ComponentChildren } from "preact";
 import { useLayoutEffect, useRef } from "preact/hooks";
 import * as S from "../state.ts";
-import { tick } from "./haptics.ts";
 
 const DETENTS: readonly S.Detent[] = ["peek", "half", "full"];
 const FLICK = 0.45; // px per ms
@@ -64,7 +63,6 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
         const at = visible + (y0 - y);
         // Pulled well below peek with a place open: put the place away, as Maps does.
         if (at < lo - 48 && S.route.peek().placeId) {
-          tick();
           S.closePlace();
           place(visible, true);
           return;
@@ -77,10 +75,7 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
           next = stops.reduce((a, b) => (Math.abs(b.px - at) < Math.abs(a.px - at) ? b : a)).k;
         }
         if (next === detent) place(visible, true);
-        else {
-          tick();
-          S.setDetent(next);
-        }
+        else S.setDetent(next);
       },
     };
   };

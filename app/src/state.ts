@@ -11,9 +11,7 @@
  */
 import { batch, computed, effect, signal, type ReadonlySignal } from "@preact/signals";
 import { cityList, TIERS, type CityEntry, type CitySlug, type LngLat, type Place, type PlaceId } from "./domain.ts";
-import { now } from "./clock.ts";
 import { counts, matches, NO_FILTERS, type Filters } from "./filters.ts";
-import { localTime, openStatus, scheduleOf, type LocalTime } from "./hours.ts";
 import { endsWatch, step, watchPosition, type GeoEvent, type GeoState } from "./geo.ts";
 import { distanceM, formatDistance, loadCityData, type CityData } from "./places.ts";
 import { formatHash, initialRoute, parseRoute, rememberCity, type Route, type Via } from "./route.ts";
@@ -21,25 +19,25 @@ import { buildIndex, type SearchIndex } from "./search.ts";
 
 export type Detent = "peek" | "half" | "full";
 
-export type CityLoad =
+type CityLoad =
   | { readonly status: "loading"; readonly slug: CitySlug }
   | { readonly status: "ready"; readonly data: CityData }
   | { readonly status: "error"; readonly slug: CitySlug };
 
 /** Settled map view, limited to the part of the screen the sheet does not cover. */
-export type Viewport = { readonly west: number; readonly south: number; readonly east: number; readonly north: number; readonly zoom: number };
+type Viewport = { readonly west: number; readonly south: number; readonly east: number; readonly north: number; readonly zoom: number };
 
 /** Measured by the UI: `bar` is the bottom edge of the search bar, `top` of the chips below it, `peek` the
  *  collapsed sheet height, `panel` the left panel width on wide screens (0 on phones). */
-export type Layout = { readonly width: number; readonly height: number; readonly bar: number; readonly top: number; readonly peek: number; readonly panel: number };
+type Layout = { readonly width: number; readonly height: number; readonly bar: number; readonly top: number; readonly peek: number; readonly panel: number };
 
 export type Padding = { readonly top: number; readonly bottom: number; readonly left: number; readonly right: number };
 
 export type Toast = { readonly id: number; readonly text: string; readonly action?: { readonly label: string; readonly run: () => void } };
 
-export type SortOrder = "top" | "near";
+type SortOrder = "top" | "near";
 
-export type ExploreItem = { readonly place: Place; readonly m: number | null };
+type ExploreItem = { readonly place: Place; readonly m: number | null };
 
 export const cities: readonly CityEntry[] = cityList();
 const first = initialRoute(location.hash, cities);
@@ -73,20 +71,6 @@ export const data = computed<CityData | null>(() => {
   return l.status === "ready" && l.data.slug === _route.value.city ? l.data : null;
 });
 
-/** Wall-clock time in the city on screen, ticking each minute. */
-export const cityTime: ReadonlySignal<LocalTime> = computed(() => localTime(city.value.zone, now.value));
-
-/** Places whose listed hours say they're shut right now. */
-export const closedNow: ReadonlySignal<ReadonlySet<string>> = computed(() => {
-  const t = cityTime.value;
-  const out = new Set<string>();
-  for (const p of data.value?.places ?? []) {
-    const s = scheduleOf(p);
-    if (s && openStatus(s, t).kind === "closed") out.add(p.id);
-  }
-  return out;
-});
-
 export const searchIndex = computed<SearchIndex | null>(() => (data.value ? buildIndex(data.value.places, [city.value.slug, city.value.name]) : null));
 
 export const selected = computed<Place | null>(() => {
@@ -106,21 +90,16 @@ export const explore = computed(() => {
   const f = _filters.value;
   const me = here.value;
   const items: ExploreItem[] = [];
-  let mustSee = 0, gems = 0, shut = 0;
-  const rest = { ...f, closed: null };
+  let mustSee = 0, gems = 0;
   for (const p of places) {
     if (v && (p.lat < v.south || p.lat > v.north || p.lon < v.west || p.lon > v.east)) continue;
-    if (!matches(p, rest)) continue;
-    if (f.closed?.has(p.id)) {
-      shut++;
-      continue;
-    }
+    if (!matches(p, f)) continue;
     if (p.tier === "icon") mustSee++;
     if (p.tier === "gem") gems++;
     items.push({ place: p, m: me ? distanceM(me, p) : null });
   }
   if (sortOrder.value === "near") items.sort((a, b) => a.m! - b.m!);
-  return { items, mustSee, gems, shut };
+  return { items, mustSee, gems };
 });
 
 export const chipCounts = computed(() => counts(data.value?.places ?? [], _filters.value));
@@ -193,21 +172,6 @@ export function setDetent(d: Detent): void {
 
 export function setFilters(update: (f: Filters) => Filters): void {
   _filters.value = update(_filters.value);
-}
-
-/** "Open now" snapshots the closed set; the effect below keeps it current as the minutes pass. */
-export function toggleOpenNow(): void {
-  _filters.value = { ..._filters.value, closed: _filters.value.closed ? null : closedNow.value };
-}
-effect(() => {
-  const closed = closedNow.value;
-  const f = _filters.peek();
-  if (f.closed && !sameSet(f.closed, closed)) _filters.value = { ...f, closed };
-});
-function sameSet(a: ReadonlySet<string>, b: ReadonlySet<string>): boolean {
-  if (a.size !== b.size) return false;
-  for (const x of a) if (!b.has(x)) return false;
-  return true;
 }
 
 export function setSort(s: SortOrder): void {

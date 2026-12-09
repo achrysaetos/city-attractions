@@ -153,7 +153,7 @@ export function insideBBox(p: LngLat, [s, w, n, e]: readonly [number, number, nu
 }
 
 const COMMONS_WIDTHS = [250, 330, 500, 960] as const;
-export type PhotoWidth = (typeof COMMONS_WIDTHS)[number];
+type PhotoWidth = (typeof COMMONS_WIDTHS)[number];
 
 /** Direct upload.wikimedia.org thumbnail, skipping Special:FilePath's two redirects. */
 export function photoUrl(file: string, width: PhotoWidth): string {

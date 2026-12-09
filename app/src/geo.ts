@@ -16,7 +16,7 @@ export type GeoEvent =
   | { readonly type: "userPanned" }
   | { readonly type: "cityChanged" };
 
-export type GeoEffect = "startWatch" | "stopWatch" | "toastOutside" | "toastDenied" | "toastUnavailable" | null;
+type GeoEffect = "startWatch" | "stopWatch" | "toastOutside" | "toastDenied" | "toastUnavailable" | null;
 
 type Step = { readonly state: GeoState; readonly effect: GeoEffect };
 const OFF: GeoState = { kind: "off" };

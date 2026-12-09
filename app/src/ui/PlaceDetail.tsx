@@ -5,10 +5,9 @@ import { formatHash } from "../route.ts";
 import * as S from "../state.ts";
 import { PlaceButton } from "./Explore.tsx";
 import { GemMark, Icon, PlaceDisc } from "./icons.tsx";
-import { OpenStatus } from "./OpenStatus.tsx";
 import { Photo, type PhotoCredit } from "./Photo.tsx";
 
-export type FactRow = { readonly kind: string; readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
+type FactRow = { readonly kind: string; readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
 
 /** Mounted with key={place.id}: focus moves to the heading on open and back to the opener on close. */
 export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts?: readonly FactRow[]; credit?: PhotoCredit | null }) {
@@ -95,7 +94,6 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
             <span>{cat.label}</span>
             {m !== null && <span class="trip">{formatTrip(m)}</span>}
           </p>
-          <OpenStatus place={place} />
         </div>
         <button type="button" class="icon-button close" aria-label="Close place" onClick={S.closePlace}>
           <Icon name="close" size={20} />

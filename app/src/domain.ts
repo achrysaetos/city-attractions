@@ -53,8 +53,6 @@ export type Level = keyof typeof LEVELS;
 /** Places ranked this high or better that aren't must-sees or gems still get a glyph. */
 export const TOP_RANK = 120;
 export const levelOf = (p: Pick<Place, "tier" | "rank">): Level => (p.tier === "icon" ? "must" : p.tier === "gem" ? "gem" : p.rank <= TOP_RANK ? "top" : "more");
-export const TIER_KEYS = Object.keys(TIERS) as Tier[];
-
 export type PlaceId = string & { readonly __brand: "PlaceId" };
 export type CitySlug = string & { readonly __brand: "CitySlug" };
 
@@ -104,8 +102,6 @@ export type CityEntry = {
   readonly center: readonly [number, number];
   readonly bbox: BBox;
   readonly timeZones: readonly string[];
-  /** IANA zone the city's clocks follow, for open-now. */
-  readonly zone: string;
   /** BCP 47 tag of local names, so screen readers and fonts pick the right script. */
   readonly lang: string;
   readonly directions: (p: Place) => string;
@@ -117,7 +113,6 @@ const CITIES = {
     center: [139.75, 35.68],
     bbox: [35.5, 138.94, 35.9, 139.93],
     timeZones: ["Asia/Tokyo"],
-    zone: "Asia/Tokyo",
     lang: "ja",
     directions: (p: Place) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`,
   },
@@ -126,7 +121,6 @@ const CITIES = {
     center: [121.47, 31.23],
     bbox: [30.68, 120.85, 31.88, 122.0],
     timeZones: ["Asia/Shanghai", "Asia/Chongqing", "Asia/Harbin", "Asia/Urumqi", "Asia/Hong_Kong", "Asia/Macau", "Asia/Taipei"],
-    zone: "Asia/Shanghai",
     lang: "zh-CN",
     directions: (p: Place) =>
       `https://uri.amap.com/marker?position=${p.lon},${p.lat}&name=${encodeURIComponent(p.local ?? p.name)}&coordinate=wgs84&callnative=1`,
@@ -136,7 +130,6 @@ const CITIES = {
     center: [135.768, 35.012],
     bbox: [34.87, 135.55, 35.33, 135.88],
     timeZones: [],
-    zone: "Asia/Tokyo",
     lang: "ja",
     directions: (p: Place) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`,
   },
