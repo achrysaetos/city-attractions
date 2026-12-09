@@ -1,0 +1,875 @@
+{
+ "city": "shanghai",
+ "area": "pudong",
+ "places": [
+  {
+   "id": "Q223207",
+   "verdict": "essential",
+   "name": "Oriental Pearl TV Tower",
+   "local": "东方明珠广播电视塔",
+   "cat": "view",
+   "why": "Pink spheres mark the symbol of new Shanghai, with a glass floor walkway 259 metres over the Huangpu River and Pudong towers.",
+   "do": [
+    "Walk the glass floor at 259 metres",
+    "Ride between the sphere decks",
+    "Look across the Huangpu to the Bund"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html",
+    "https://www.timeoutshanghai.com/photo/47217/The-ultimate-Shanghai-bucket-list-for-families.html"
+   ],
+   "best": "Early morning or after dark",
+   "visit": "1-2 hours",
+   "tip": "Descend one floor from the upper deck to reach the glass floor."
+  },
+  {
+   "id": "Q18547",
+   "verdict": "essential",
+   "name": "Shanghai Tower",
+   "local": "上海中心大厦",
+   "cat": "view",
+   "why": "China's tallest building rises 632 metres, with lifts at 18 metres per second to decks on floors 118 and 119.",
+   "do": [
+    "Ride the lift to floors 118 and 119",
+    "Visit the damper art space on floor 126",
+    "Look down on the Lujiazui towers"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Duoyun Bookstore on floor 52 has skyline views from its windows."
+  },
+  {
+   "id": "Q80852",
+   "verdict": "worth",
+   "name": "Shanghai World Financial Center",
+   "local": "上海环球金融中心",
+   "cat": "view",
+   "why": "The bottle-opener tower reaches 492 metres, with glass-floored decks on floors 94, 97 and 100 looking down on Jin Mao Tower.",
+   "do": [
+    "Cross the glass floor on floor 100",
+    "Look down on Jinmao Tower from floor 94",
+    "Visit the floor 94 exhibition area"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://www.timeoutshanghai.com/photo/47217/The-ultimate-Shanghai-bucket-list-for-families.html"
+   ],
+   "visit": "1 hour"
+  },
+  {
+   "id": "Q80813",
+   "verdict": "worth",
+   "name": "Jinmao Tower",
+   "local": "金茂大厦",
+   "cat": "view",
+   "why": "An 88-floor tower with a 31-storey atrium, an 88th-floor deck and an outdoor skywalk 340 metres above the street.",
+   "do": [
+    "Walk the outdoor skywalk on the 88th floor",
+    "Use the 88th-floor observation deck",
+    "Drink at Cloud 9 on floor 87"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+   ],
+   "visit": "1 hour"
+  },
+  {
+   "id": "Q855376",
+   "verdict": "worth",
+   "name": "Shanghai Science and Technology Museum",
+   "local": "上海科技馆",
+   "cat": "museum",
+   "why": "Hands-on science halls beside Century Park suit families, with robots, space navigation and a large science cinema.",
+   "do": [
+    "See the World of Robots displays",
+    "Visit the Space Navigation Zone",
+    "Watch a film in the science cinema"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://www.timeoutshanghai.com/photo/47217/The-ultimate-Shanghai-bucket-list-for-families.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Focus on the robot and space halls rather than the dated animal hall."
+  },
+  {
+   "id": "Q865312",
+   "verdict": "worth",
+   "name": "Shanghai Disneyland",
+   "local": "上海迪士尼乐园",
+   "cat": "entertainment",
+   "why": "Disney's first pirate land, a TRON coaster and the tallest Disney castle sit in mainland China's only Disney theme park.",
+   "do": [
+    "Ride TRON Lightcycle Power Run",
+    "Explore Treasure Cove and Adventure Isle",
+    "Enter the Enchanted Storybook Castle"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://en.wikivoyage.org/wiki/Shanghai/Nanhui",
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+   ],
+   "visit": "Full day",
+   "tip": "Head for the Zootopia land early in the day."
+  },
+  {
+   "id": "Q1074628",
+   "verdict": "essential",
+   "name": "Lujiazui",
+   "local": "陆家嘴金融贸易区",
+   "cat": "neighborhood",
+   "why": "A bend of the Huangpu lined by the Pearl Tower and three supertall towers, facing the historic Bund across the river.",
+   "do": [
+    "Walk the riverside promenade facing the Bund",
+    "Cross the elevated walkway from Lujiazui Station",
+    "Watch tower lights from the riverbank at night"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250527/0ed4212054564179be6a914ba23c32b1.html"
+   ],
+   "best": "At dusk and after dark",
+   "visit": "Half a day",
+   "tip": "Metro Line 2 to Lujiazui Station is the easiest starting point."
+  },
+  {
+   "id": "Q847713",
+   "verdict": "worth",
+   "name": "Century Park",
+   "local": "世纪公园",
+   "cat": "nature",
+   "why": "Shanghai's largest park spreads lawns, woods and a lake over 140 hectares east of Lujiazui.",
+   "do": [
+    "Walk the lakeside paths",
+    "Rent a bicycle for the park roads",
+    "Sit on the wide central lawns"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA"
+   ],
+   "visit": "Half a day"
+  },
+  {
+   "id": "Q10868005",
+   "verdict": "skip",
+   "skip": "small specialist museum in a station"
+  },
+  {
+   "id": "Q973987",
+   "verdict": "skip",
+   "dup": "Q865312"
+  },
+  {
+   "id": "Q5099572",
+   "verdict": "gem",
+   "name": "China Art Museum Shanghai",
+   "local": "中华艺术宫",
+   "cat": "museum",
+   "why": "The red Expo 2010 China Pavilion now holds modern Chinese art, topped by a 110-metre animated Qingming scroll.",
+   "do": [
+    "Watch the animated Qingming scroll film",
+    "Start at the top floor and work down the galleries",
+    "See the red lattice crown of the pavilion"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250527/0ed4212054564179be6a914ba23c32b1.html"
+   ],
+   "visit": "2 hours"
+  },
+  {
+   "id": "Q21512567",
+   "verdict": "skip",
+   "dup": "Q865312"
+  },
+  {
+   "id": "Q406446",
+   "verdict": "skip",
+   "skip": "office towers and mall"
+  },
+  {
+   "id": "Q10874083",
+   "verdict": "worth",
+   "name": "China Maritime Museum",
+   "local": "中国航海博物馆",
+   "cat": "museum",
+   "why": "China's national maritime museum by Dishui Lake has six halls on maritime history, safety and navigation.",
+   "do": [
+    "Tour the maritime history hall",
+    "See the navigation and safety exhibits"
+   ],
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Nanhui"
+   ],
+   "visit": "2 hours",
+   "hours": "9:30-16:00, last entry 15:30; closed Mon",
+   "fee": "¥30; 65+ and children 6 and under free"
+  },
+  {
+   "id": "Q43119",
+   "verdict": "skip",
+   "dup": "Q15121188"
+  },
+  {
+   "id": "Q6140007",
+   "verdict": "worth",
+   "name": "Shanghai Wild Animal Park",
+   "local": "上海野生动物园",
+   "cat": "entertainment",
+   "why": "Drive-through safari zones, feeding buses and walk areas hold animals from several continents, including giant pandas.",
+   "do": [
+    "Ride through the drive-through safari zones",
+    "Walk the pedestrian animal zones",
+    "See giant pandas and golden monkeys"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+   ],
+   "visit": "Half a day"
+  },
+  {
+   "id": "Q124211936",
+   "verdict": "worth",
+   "name": "Shanghai Museum East",
+   "local": "上海博物馆东馆",
+   "cat": "museum",
+   "why": "Ancient Chinese art across bronzes, jade, ceramics and calligraphy, in the Shanghai Museum's east branch opened in 2024.",
+   "do": [
+    "See the bronze and jade galleries",
+    "Browse ceramics and calligraphy displays",
+    "Book a free timed ticket in advance"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Entry is free but daily numbers are capped, so book ahead.",
+   "hours": "10:00-18:00, no entry after 17:00; closed Tue",
+   "fee": "Free"
+  },
+  {
+   "id": "Q2859205",
+   "verdict": "worth",
+   "name": "Shanghai Ocean Aquarium",
+   "local": "上海海洋水族馆",
+   "cat": "entertainment",
+   "why": "A 155-metre underwater tunnel passes reef, kelp forest and shark exhibits, with a China Zone for Yangtze life.",
+   "do": [
+    "Walk the underwater tunnel",
+    "Visit the China Zone exhibits",
+    "Watch sharks through the glass tunnels"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+   ],
+   "visit": "1-2 hours"
+  },
+  {
+   "id": "Q7488439",
+   "verdict": "skip",
+   "dup": "Q125245263"
+  },
+  {
+   "id": "Q19851614",
+   "verdict": "worth",
+   "name": "Shanghai Haichang Ocean Park",
+   "local": "上海海昌海洋公园",
+   "cat": "entertainment",
+   "why": "Polar bears, penguins and a killer whale show sit in tundra and tropical halves joined by a gondola.",
+   "do": [
+    "Watch the killer whale show",
+    "Ride the gondola between park halves",
+    "See polar bears and penguins"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://en.wikivoyage.org/wiki/Shanghai/Nanhui"
+   ],
+   "visit": "Half a day",
+   "hours": "9:00-18:00"
+  },
+  {
+   "id": "Q18712414",
+   "verdict": "worth",
+   "name": "Long Museum",
+   "local": "龙美术馆（浦东馆）",
+   "cat": "museum",
+   "why": "A private museum founded by collectors Liu Yiqian and Wang Wei, showing pieces from their collection in Pudong.",
+   "do": [
+    "See collecting highlights from the founders",
+    "Visit the Pudong branch galleries"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong"
+   ],
+   "visit": "1-2 hours"
+  },
+  {
+   "id": "Q15121188",
+   "verdict": "worth",
+   "name": "Dishui Lake",
+   "local": "滴水湖",
+   "cat": "nature",
+   "why": "A circular man-made lake anchors Lingang New City, near the China Maritime Museum.",
+   "do": [
+    "Walk the circular lake shore",
+    "Combine the lake with the Maritime Museum"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Nanhui"
+   ],
+   "visit": "1 hour"
+  },
+  {
+   "id": "Q910848",
+   "verdict": "skip",
+   "skip": "ordinary road bridge"
+  },
+  {
+   "id": "Q3373088",
+   "verdict": "skip",
+   "dup": "Q5099572"
+  },
+  {
+   "id": "Q1194232",
+   "verdict": "skip",
+   "skip": "ordinary road bridge"
+  },
+  {
+   "id": "Q770149",
+   "verdict": "skip",
+   "skip": "arena, entry for events only"
+  },
+  {
+   "id": "Q23825",
+   "verdict": "skip",
+   "skip": "concert hall, event entry only"
+  },
+  {
+   "id": "Q1365598",
+   "verdict": "skip",
+   "skip": "ordinary road bridge"
+  },
+  {
+   "id": "Q10867792",
+   "verdict": "skip",
+   "skip": "overpriced tourist tunnel"
+  },
+  {
+   "id": "w490617201",
+   "verdict": "skip",
+   "dup": "Q865312"
+  },
+  {
+   "id": "Q15893841",
+   "verdict": "worth",
+   "name": "Binjiang Forest Park",
+   "local": "滨江森林公园",
+   "cat": "nature",
+   "why": "Riverfront woods and wetlands at the Yangtze mouth spread over 241 hectares, with spring flower areas.",
+   "do": [
+    "Walk the ecological forest paths",
+    "Visit the spring flower areas",
+    "Walk to the river viewing platform"
+   ],
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E6%BB%A8%E6%B1%9F%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA"
+   ],
+   "best": "Spring for the flower areas",
+   "visit": "Half a day",
+   "tip": "Buses from metro stations are infrequent, so check return times first."
+  },
+  {
+   "id": "Q847819",
+   "verdict": "skip",
+   "skip": "ordinary road bridge"
+  },
+  {
+   "id": "Q20984187",
+   "verdict": "skip",
+   "skip": "minor working mosque"
+  },
+  {
+   "id": "Q3752626",
+   "verdict": "skip",
+   "skip": "ordinary main road"
+  },
+  {
+   "id": "Q125245263",
+   "verdict": "worth",
+   "name": "Expo Culture Park",
+   "local": "上海世博文化公园",
+   "cat": "nature",
+   "why": "The former Expo C-zone and steelworks became a 2-square-kilometre park with hollow Twin Hills and a glasshouse garden.",
+   "do": [
+    "Climb Twin Hills for river views",
+    "Tour the Shanghai Greenhouse halls",
+    "Walk the Houtan riverside wetlands"
+   ],
+   "sources": [
+    "https://www.smartshanghai.com/venue/23767/shanghai_expo_culture_park_shibo_da_dao",
+    "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240920/f8e071816c464d0692d1bf886739c068.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%B8%96%E5%8D%9A%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD"
+   ],
+   "visit": "Half a day",
+   "tip": "The Greenhouse and Shenyuan Garden have separate tickets."
+  },
+  {
+   "id": "Q30595198",
+   "verdict": "gem",
+   "name": "Shanghai Astronomy Museum",
+   "local": "上海天文馆",
+   "cat": "museum",
+   "why": "The largest planetarium building has a spiral form and dome theatre by Dishui Lake, with meteorite collections.",
+   "do": [
+    "Watch a show in the dome theatre",
+    "Walk the spiral gallery",
+    "See meteorite and astronomy collections"
+   ],
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA"
+   ],
+   "visit": "2-3 hours"
+  },
+  {
+   "id": "Q15930264",
+   "verdict": "skip",
+   "dup": "Q1074628"
+  },
+  {
+   "id": "Q109346936",
+   "verdict": "skip",
+   "dup": "Q223207"
+  },
+  {
+   "id": "Q127598344",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q53377",
+   "verdict": "skip",
+   "skip": "small former residence museum"
+  },
+  {
+   "id": "Q131902616",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w141750469",
+   "verdict": "skip",
+   "skip": "ordinary coastal park"
+  },
+  {
+   "id": "w421482170",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w421482169",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w1064509417",
+   "verdict": "skip",
+   "skip": "ordinary riverside park"
+  },
+  {
+   "id": "w414785510",
+   "verdict": "skip",
+   "skip": "ordinary eco park"
+  },
+  {
+   "id": "r6285378",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w867465876",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "n4339617605",
+   "verdict": "skip",
+   "dup": "Q18547"
+  },
+  {
+   "id": "w817845297",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q109260108",
+   "verdict": "gem",
+   "name": "Museum of Art Pudong",
+   "local": "浦东美术馆",
+   "cat": "museum",
+   "why": "Jean Nouvel's marble and glass museum faces the Bund, with thirteen halls and a rooftop terrace over the Huangpu.",
+   "do": [
+    "Walk the rooftop terrace",
+    "See the Mirror Hall glass facade",
+    "Visit a major loan exhibition"
+   ],
+   "sources": [
+    "https://www.smartshanghai.com/venue/23780/pudong_museum_of_art_binjiang_dadao",
+    "https://www.meet-in-shanghai.net/en/pudong-new-area/museum-of-art-pudong-339658"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Last entry is 20:00, in time for terrace views across the river.",
+   "hours": "Mon-Sun 10:00-21:00, last entry 20:00",
+   "fee": "Adults ¥100-150"
+  },
+  {
+   "id": "w226450242",
+   "verdict": "skip",
+   "skip": "ordinary eco park"
+  },
+  {
+   "id": "w1195185289",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w1417463601",
+   "verdict": "skip",
+   "skip": "ordinary riverside park"
+  },
+  {
+   "id": "w68797762",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w727185851",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w868440473",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w881272065",
+   "verdict": "skip",
+   "skip": "ordinary peach park"
+  },
+  {
+   "id": "w450546969",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w1204386351",
+   "verdict": "skip",
+   "skip": "ordinary country park"
+  },
+  {
+   "id": "w1499495845",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q4504911",
+   "verdict": "skip",
+   "skip": "minor local church"
+  },
+  {
+   "id": "w407440826",
+   "verdict": "skip",
+   "skip": "ordinary wetland park"
+  },
+  {
+   "id": "Q22100461",
+   "verdict": "skip",
+   "dup": "Q125245263"
+  },
+  {
+   "id": "Q109346935",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "Q67933008",
+   "verdict": "skip",
+   "skip": "minor ancestral hall"
+  },
+  {
+   "id": "w74385402",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q18551790",
+   "verdict": "skip",
+   "skip": "ordinary road"
+  },
+  {
+   "id": "w89348551",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w53577983",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10870443",
+   "verdict": "skip",
+   "skip": "ordinary road"
+  },
+  {
+   "id": "n4719781191",
+   "verdict": "gem",
+   "name": "Xinchang Ancient Town",
+   "local": "新场古镇",
+   "cat": "neighborhood",
+   "why": "A preserved water town with Ming, Qing and Republic buildings, stone embankments and arch bridges in south Pudong.",
+   "do": [
+    "Walk Xinchang Old Street by the canals",
+    "Cross the old arch bridges",
+    "Find the Lust, Caution filming street"
+   ],
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA",
+    "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9C%BA%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)"
+   ],
+   "visit": "Half a day"
+  },
+  {
+   "id": "n11539204826",
+   "verdict": "worth",
+   "name": "Sanlin Old Street",
+   "local": "三林老街",
+   "cat": "neighborhood",
+   "why": "Sanlin's canal old street keeps local life, dragon dance heritage and porcelain carving in a historic character zone.",
+   "do": [
+    "Walk the Sanlin canal old street",
+    "Look for Sanlin porcelain carving",
+    "Visit at Lantern Festival for the dragon dance"
+   ],
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%9E%97%E9%95%87"
+   ],
+   "best": "Around Lantern Festival for the dragon dance",
+   "visit": "1-2 hours"
+  },
+  {
+   "id": "n1294141764",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "n1489398730",
+   "verdict": "skip",
+   "skip": "small private museum"
+  },
+  {
+   "id": "n5235626021",
+   "verdict": "skip",
+   "skip": "minor local viewpoint"
+  },
+  {
+   "id": "n7593843082",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "w189577232",
+   "verdict": "gem",
+   "name": "Modern Art Museum Shanghai",
+   "local": "艺仓美术馆",
+   "cat": "museum",
+   "why": "A former coal warehouse on Binjiang Avenue keeps its elevated coal channel and raw industrial interior as art galleries.",
+   "do": [
+    "Walk through the former coal warehouse",
+    "Notice the elevated coal transport channel",
+    "See contemporary art exhibitions"
+   ],
+   "sources": [
+    "https://www.smartshanghai.com/venue/14077/modern_art_museum_",
+    "https://www.mamsh.com/contact",
+    "https://zh.wikipedia.org/wiki/%E8%89%BA%E4%BB%93%E7%BE%8E%E6%9C%AF%E9%A6%86"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Closed on Mondays.",
+   "lat": 31.21982,
+   "lon": 121.50755,
+   "coords": "https://zh.wikipedia.org/wiki/%E8%89%BA%E4%BB%93%E7%BE%8E%E6%9C%AF%E9%A6%86"
+  },
+  {
+   "id": "w301743511",
+   "verdict": "skip",
+   "skip": "exhibition centre, event entry only"
+  },
+  {
+   "id": "w658628732",
+   "verdict": "skip",
+   "skip": "small exhibition hall"
+  },
+  {
+   "id": "n11314399772",
+   "verdict": "skip",
+   "dup": "Q1074628"
+  },
+  {
+   "id": "n11539204829",
+   "verdict": "skip",
+   "dup": "n11539204826"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Chen Guichun Residence",
+   "local": "陈桂春住宅",
+   "cat": "historic",
+   "why": "A carved 1917 courtyard house survived Lujiazui redevelopment and now houses the Wu Changshuo Memorial Hall among the towers.",
+   "do": [
+    "See the carved details and cement floor tiles",
+    "Walk the courtyard house rooms",
+    "Look up at the towers from the courtyard"
+   ],
+   "sources": [
+    "https://www.meet-in-shanghai.net/cn/news/its-free-there-is-a-centuryold-carved-building-in-lujiazui-508878/",
+    "https://zh.wikipedia.org/wiki/%E9%99%88%E6%A1%82%E6%98%A5%E4%BD%8F%E5%AE%85"
+   ],
+   "qid": "Q67933012",
+   "lat": 31.23886,
+   "lon": 121.50259,
+   "coords": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%A1%82%E6%98%A5%E4%BD%8F%E5%AE%85",
+   "visit": "30 min-1 hour",
+   "tip": "Entry is free and no reservation is needed.",
+   "hours": "Tue-Sun 10:00-17:00, Sat to 20:00; closed Mon",
+   "fee": "Free"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Gaoqiao Old Town",
+   "local": "高桥老街",
+   "cat": "neighborhood",
+   "why": "Old streets along two creeks hold Yangxian Hall, historic houses and Gaoqiao embroidery, north of the riverfront forest park.",
+   "do": [
+    "Walk the old streets along the creeks",
+    "Visit Yangxian Hall in the old town",
+    "Buy Gaoqiao songbing pancakes"
+   ],
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%A1%A5%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)"
+   ],
+   "qid": "Q3372973",
+   "lat": 31.34519,
+   "lon": 121.57114,
+   "coords": "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%A1%A5%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)",
+   "visit": "Half a day",
+   "tip": "Combine the old streets with Binjiang Forest Park nearby."
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai Greenhouse",
+   "local": "上海温室花园",
+   "cat": "nature",
+   "why": "Three glasshouse halls for desert, rainforest and flowering plants rise over the former Shanggang steelworks site.",
+   "do": [
+    "Walk the suspended walkway over the halls",
+    "See rainforest plants in Clouds Forest",
+    "Visit desert plants in Sand Mirage"
+   ],
+   "sources": [
+    "https://www.smartshanghai.com/venue/32516/expo_cultural_park_greenhouse_garden",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%B8%96%E5%8D%9A%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD"
+   ],
+   "lat": 31.18026,
+   "lon": 121.470403,
+   "coords": "https://www.openstreetmap.org/node/12802472267",
+   "visit": "1-2 hours",
+   "tip": "Book tickets ahead through the park WeChat mini program.",
+   "hours": "Tue-Sun 9:00-21:00, last entry 20:30; closed Mon",
+   "fee": "Adult ¥98"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai L+SNOW",
+   "local": "上海耀雪冰雪世界",
+   "cat": "entertainment",
+   "why": "Opened in 2024 by Dishui Lake, the indoor ski resort has slopes with a vertical drop of nearly 60 metres in sub-zero halls.",
+   "do": [
+    "Ski the indoor slopes",
+    "Ride the Snow Country train",
+    "Skate on the indoor ice rink"
+   ],
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E8%80%80%E9%9B%AA%E5%86%B0%E9%9B%AA%E4%B8%96%E7%95%8C"
+   ],
+   "qid": "Q127869507",
+   "lat": 30.9214,
+   "lon": 121.9017,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q127869507.json",
+   "visit": "Half a day",
+   "tip": "Combine with a Lingang museum day at Astronomy or Maritime."
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai Romance Park",
+   "local": "上海千古情",
+   "cat": "entertainment",
+   "why": "A Songcheng performance park in the Expo area stages a large dance and acrobatics show on Shanghai history, with immersive themed streets.",
+   "do": [
+    "Watch the Shanghai Eternal Love main show",
+    "Walk the themed time-travel streets",
+    "See acrobatics and song-and-dance scenes"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250527/0ed4212054564179be6a914ba23c32b1.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%AE%8B%E5%9F%8E"
+   ],
+   "qid": "Q109417895",
+   "visit": "Half a day"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Huangpu River Ferry",
+   "local": "东昌路渡口",
+   "cat": "entertainment",
+   "why": "The crossing from Dongchang Road Pier to Fuxing East Road passes the Pearl Tower, with river views of both banks.",
+   "do": [
+    "Cross the Huangpu by ferry",
+    "Watch the Pearl Tower from mid-river",
+    "Ride at night when both banks are lit"
+   ],
+   "sources": [
+    "https://www.timeoutshanghai.com/photo/47217/The-ultimate-Shanghai-bucket-list-for-families.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong"
+   ],
+   "lat": 31.2319107,
+   "lon": 121.4986053,
+   "coords": "https://www.openstreetmap.org/node/530695728",
+   "best": "At night for lit banks",
+   "visit": "15 min",
+   "tip": "Use the ferry instead of the Bund Sightseeing Tunnel for the crossing."
+  }
+ ]
+}

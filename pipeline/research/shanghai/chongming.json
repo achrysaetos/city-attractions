@@ -1,0 +1,264 @@
+{
+  "city": "shanghai",
+  "area": "chongming",
+  "places": [
+    {
+      "id": "Q13714801",
+      "verdict": "gem",
+      "name": "Dongping National Forest Park",
+      "local": "东平国家森林公园",
+      "cat": "nature",
+      "why": "Shanghai's largest planted forest covers 358 hectares with lakes, wisteria corridors and themed gardens set among dense woodland.",
+      "do": [
+        "Stroll forest paths and lakeside gardens",
+        "Visit deer, swans and peacocks in the park",
+        "Camp and barbecue at the forest campsite"
+      ],
+      "best": "Spring and autumn, for blossom and cooler forest walks",
+      "visit": "Half a day",
+      "tip": "Allow extra time for the long island bus journey from the city.",
+      "img": "Dongping_Na_Fo_Park_01.jpg",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Shanghai/Chongming",
+        "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+        "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html",
+        "https://en.wikipedia.org/wiki/Dongping_National_Forest_Park"
+      ]
+    },
+    {
+      "id": "Q287380",
+      "verdict": "worth",
+      "name": "Changxing Island",
+      "local": "长兴岛",
+      "cat": "neighborhood",
+      "why": "Citrus orchards, riverside cycling paths and a large country park make a quiet day trip across the Yangtze tunnel-bridge.",
+      "do": [
+        "Cycle the island's riverside paths",
+        "Pick citrus in orchards in season",
+        "Visit Changxing Island Country Park"
+      ],
+      "visit": "Half a day",
+      "tip": "Rent a scooter or bicycle on the island for the long distances.",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Shanghai/Chongming",
+        "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html",
+        "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"
+      ]
+    },
+    {
+      "id": "Q15897605",
+      "verdict": "worth",
+      "name": "Chongming Confucian Temple",
+      "local": "崇明学宫",
+      "cat": "religious",
+      "why": "The largest Confucian temple complex in the Shanghai area houses a museum of island history, ancient boats and folk customs.",
+      "do": [
+        "Walk the gate, pond and bridge sequence",
+        "See ancient boats and folk displays in the halls",
+        "Read the museum panels on island history"
+      ],
+      "best": "Tuesday to Sunday mornings",
+      "visit": "1 hour",
+      "img": "Confucian_temple_statues.jpg",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%B4%87%E6%98%8E%E5%AD%A6%E5%AE%AB",
+        "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+        "https://zh.wikivoyage.org/wiki/%E4%B8%8A%E6%B5%B7/%E5%B4%87%E6%98%8E"
+      ]
+    },
+    {
+      "id": "w421475292",
+      "verdict": "skip",
+      "skip": "Ecological restoration area, not a visitor park",
+      "sources": [
+        "https://m.jfdaily.com/wx/detail.do?id=1029146"
+      ]
+    },
+    {
+      "id": "r13745975",
+      "verdict": "gem",
+      "name": "Xisha National Wetland Park",
+      "local": "西沙国家湿地公园",
+      "cat": "nature",
+      "why": "Boardwalks cross tidal flats and reed beds to a water forest of trees standing in shallow water, with sunset over the Yangtze.",
+      "do": [
+        "Walk the boardwalks through reeds and tidal flats",
+        "Paddle a canoe through the water forest",
+        "Watch sunset over the river from the wetland"
+      ],
+      "best": "Late afternoon, for sunset over the Yangtze",
+      "visit": "2–3 hours",
+      "tip": "Check tide times; the park closes during spring tides.",
+      "sources": [
+        "https://www.smartshanghai.com/event/1-day-trip-chongming-island-xisha-wetland-hiking-and-water-forest-canoeing-at-chongming-island-shanghai-2026-06-28",
+        "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+        "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+        "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+      ]
+    },
+    {
+      "id": "w451842931",
+      "verdict": "worth",
+      "name": "Changxing Island Country Park",
+      "local": "长兴岛郊野公园",
+      "cat": "nature",
+      "why": "A large country park with fir woodland, lawns, a lake and activity zones for karting, adventure courses and farm picking.",
+      "do": [
+        "Try the forest adventure courses and kart track",
+        "Pick strawberries and orchard fruit in season",
+        "Walk the lake paths and lawns"
+      ],
+      "best": "Spring, for strawberry picking in the fields",
+      "visit": "Half a day",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+        "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+      ]
+    },
+    {
+      "id": "w412904907",
+      "verdict": "worth",
+      "name": "Mingzhu Lake Park",
+      "local": "明珠湖公园",
+      "cat": "nature",
+      "why": "A natural lake with woodland shores, boating and a daily release of wild geese over the water.",
+      "do": [
+        "Ride a boat on the lake",
+        "Watch the wild geese release",
+        "Feed the geese at the lake shore"
+      ],
+      "best": "Late morning, for the 10:30 goose release",
+      "visit": "1–2 hours",
+      "tip": "The goose release runs daily at 10:30 and 14:00.",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+        "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+        "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+      ]
+    },
+    {
+      "id": "w1069602705",
+      "verdict": "skip",
+      "skip": "Expo site closed after temporary 2021 reopening",
+      "sources": [
+        "https://whlyj.sh.gov.cn/gqfc/20210720/2718d71900d84d2e8a3a2434a7969f9b.html"
+      ]
+    },
+    {
+      "id": "w1016002075",
+      "verdict": "gem",
+      "name": "Dongtan Wetland Park",
+      "local": "崇明东滩湿地公园",
+      "cat": "nature",
+      "why": "Reed marshes on a major Asia-Pacific flyway hold flocks of migratory birds, with boardwalks to a sunrise pavilion at the estuary.",
+      "do": [
+        "Walk wooden boardwalks through the reed marshes",
+        "Watch migratory birds from pavilions and hides",
+        "Look for wild Yangtze alligators on guided walks"
+      ],
+      "best": "November to March for peak migration, or at sunrise",
+      "visit": "2–3 hours",
+      "tip": "Arrive near sunrise for birds and quieter boardwalks.",
+      "img": "Dongtan.jpg",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+        "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html",
+        "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+        "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B4%87%E6%98%8E%E4%B8%9C%E6%BB%A9%E9%B8%9F%E7%B1%BB%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA"
+      ]
+    },
+    {
+      "id": "w413843901",
+      "verdict": "skip",
+      "skip": "Ordinary new-town neighbourhood park",
+      "sources": [
+        "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html"
+      ]
+    },
+    {
+      "id": "w1016550190",
+      "verdict": "skip",
+      "skip": "Seasonal farm picking attraction",
+      "sources": [
+        "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html",
+        "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm"
+      ]
+    },
+    {
+      "id": "w413345691",
+      "verdict": "skip",
+      "skip": "Small ordinary town park",
+      "sources": [
+        "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html"
+      ]
+    },
+    {
+      "id": "w1017022247",
+      "verdict": "worth",
+      "name": "Lotus Expo Garden",
+      "local": "荷花博览园",
+      "cat": "nature",
+      "why": "Hundreds of lotus varieties fill ponds in western Chongming, flowering in a compact seasonal display each summer.",
+      "do": [
+        "Walk pond paths among flowering lotus",
+        "Ride the small train around the lotus ponds",
+        "Fish for crayfish in the ponds"
+      ],
+      "best": "Mid-June to August, at peak lotus bloom",
+      "visit": "1 hour",
+      "sources": [
+        "https://www.shobserver.com/sgh/detail?id=4018713",
+        "https://shcm.gov.cn/wwb/011010/011010001/011010001001/20240719/1b956204-9353-4c9b-b43e-a6e180d79cfa.html"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Jiangnan Sanmin Cultural Village",
+      "local": "江南三民文化村",
+      "cat": "neighborhood",
+      "lat": 31.69559,
+      "lon": 121.48763,
+      "coords": "https://www.openstreetmap.org/way/1533914522",
+      "why": "A Jiangnan folk-culture village preserves homespun weaving, dragon displays and local crafts in halls and courtyards.",
+      "do": [
+        "See homespun cloth woven on old looms",
+        "Visit the dragon palace and carved board museum",
+        "Try a pottery demonstration in the village"
+      ],
+      "best": "March, during Dragon Head festival events",
+      "visit": "1–2 hours",
+      "fee": "CNY 60",
+      "sources": [
+        "https://www.timeoutshanghai.com/venue/Travel/67912/Jiangnan-Sanmin-Traditional-Village.html",
+        "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+        "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "gem",
+      "name": "Shou'an Temple and Jin'ao Hill",
+      "local": "寿安寺金鳌山景区",
+      "cat": "religious",
+      "lat": 31.616642,
+      "lon": 121.41727,
+      "coords": "https://www.openstreetmap.org/way/1369777292",
+      "why": "Chongming's oldest temple grows around a Jiangnan garden on an artificial turtle-shaped hill, with lotus ponds and bamboo groves.",
+      "do": [
+        "Stroll the Jin'ao Hill garden paths and pagoda",
+        "Eat a vegetarian lunch at the temple",
+        "Copy scriptures or read in the temple library"
+      ],
+      "best": "Morning, ahead of the 11:00 vegetarian lunch",
+      "visit": "1 hour",
+      "tip": "Vegetarian lunch is served from 11:00 to 11:30, subject to availability.",
+      "fee": "Free",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-ScenicSpots/20250317/2b92a6519c0e4febae732b6d7c264a86.html",
+        "https://en.wikipedia.org/wiki/Shou%27an_Temple_Chongming",
+        "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm"
+      ]
+    }
+  ]
+}
