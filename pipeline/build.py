@@ -267,7 +267,7 @@ def attach_research(places, added, city):
     wanted = [e["qid"] for e in added if e.get("qid")]
     entities = fetch_entities(wanted, cities.label_langs(city)) if wanted else {}
     labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
-    pool, out = list(places), []
+    pool, out, owner = list(places), [], {}
     for e in added:
         ent = entities.get(e.get("qid"))
         point = (e["lat"], e["lon"]) if "lat" in e else (ent and ent["coord"]) or geocode((e.get("geocode"), e.get("local"), e.get("name")), city)
@@ -288,11 +288,12 @@ def attach_research(places, added, city):
             out.append(p)
         if not research.keep(p.research):
             p.research = e
+        owner[id(e)] = p
         p.coords.setdefault("research", point)
         p.names["research"] = e["name"]
         if e.get("local"):
             p.names.setdefault("research_local", e["local"])
-    return out
+    return out, owner
 
 
 def registered(register, places, city, in_city):
@@ -866,7 +867,8 @@ def build(slug, city):
     places, _ = gather(city, slug)
     places += attach_food(places, food.load(slug), city)
     verdicts = research.load(slug)
-    places += attach_research(places, verdicts.added, city)
+    added, owner = attach_research(places, verdicts.added, city)
+    places += added
     pairs = []
     for p in places:
         if p.entity:
@@ -883,7 +885,10 @@ def build(slug, city):
     out, kept = [], []
     for p in places:
         cat = category(p)
-        if {p.qid, *p.osm_ids} & gone:
+        # Research checks closures against current sources itself; the closure list only filters what it has not
+        # judged. Every disagreement so far was the list's (Sea Life Park open during its rebuild, Ginza Sony Park
+        # on the demolished Sony Building's item).
+        if {p.qid, *p.osm_ids} & gone and not research.keep(p.research):
             continue
         name = display_name(p, lang)
         if not name:
@@ -935,8 +940,8 @@ def build(slug, city):
     ctx.save_sources()
 
     if verdicts:
-        shown = {id(p.research) for p, _ in kept}
-        lost = [e["name"] for e in verdicts.added if research.keep(e) and id(e) not in shown]
+        shown = {id(p) for p, _ in kept}
+        lost = [e["name"] for e in verdicts.added if research.keep(e) and id(owner.get(id(e))) not in shown]
         if lost:
             print(f"  research: {len(lost)} added places are not on the map: {', '.join(lost)}", file=sys.stderr)
         unused = verdicts.unused()
