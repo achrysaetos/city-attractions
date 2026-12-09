@@ -217,13 +217,38 @@
   },
   {
    "id": "Q11555197",
-   "verdict": "skip",
-   "skip": "Minor local temple"
+   "verdict": "worth",
+   "name": "Hōmyōji",
+   "local": "法明寺",
+   "cat": "religious",
+   "why": "The ward's oldest temple, founded in 810, with a cherry-lined approach, a rare bell carved with measuring designs and a morning-glory mound painted by Sakai Hoitsu.",
+   "do": [
+    "Walk the cherry-lined approach in spring",
+    "Look for the bell carved with measuring designs",
+    "Visit during the Oeshiki festival in mid-October"
+   ],
+   "best": "Late March to early April for cherry blossom",
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Toshima",
+    "https://zoushigaya-mirai.tokyo/guide"
+   ]
   },
   {
    "id": "Q11520109",
-   "verdict": "skip",
-   "skip": "Minor local temple"
+   "verdict": "worth",
+   "name": "Honmyōji Temple",
+   "local": "本妙寺",
+   "cat": "religious",
+   "why": "A temple tied to the Meireki fire, an inferno said to have broken out here and killed over 100,000 people, with graves of famous swordsmen and officials.",
+   "do": [
+    "Find the graves of Chiba Shusaku and Toyama Kinshiro",
+    "Combine with the Sugamo shopping street and Kogan-ji Temple"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
+   ]
   },
   {
    "id": "Q11605492",
@@ -247,8 +272,22 @@
   },
   {
    "id": "Q6631678",
-   "verdict": "skip",
-   "skip": "Ordinary neighbourhood park"
+   "verdict": "worth",
+   "name": "Hikarigaoka Park",
+   "local": "光が丘公園",
+   "cat": "nature",
+   "why": "A sprawling park on a former military airfield, with about 1,000 cherry trees, ginkgo avenues and a bird sanctuary among 17,000 trees.",
+   "do": [
+    "Picnic under the cherry trees in spring",
+    "Walk the ginkgo avenues in autumn",
+    "Visit the bird sanctuary at weekends"
+   ],
+   "best": "Early April for cherry blossom; late autumn for ginkgo",
+   "visit": "1-2 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html",
+    "https://www.gotokyo.org/en/spot/426/index.html"
+   ]
   },
   {
    "id": "Q55533542",
@@ -279,8 +318,19 @@
   },
   {
    "id": "Q11447015",
-   "verdict": "skip",
-   "skip": "Minor temple; ghost legend only"
+   "verdict": "worth",
+   "name": "Myōkō-ji Temple",
+   "local": "妙行寺",
+   "cat": "religious",
+   "why": "A Sugamo temple where legend places the grave of Oiwa, the wronged heroine of Yotsuya Kaidan, a ghost story that was a direct inspiration for the Ring films.",
+   "do": [
+    "Look for the legendary grave of Oiwa",
+    "Walk over from Honmyoji Temple in Sugamo"
+   ],
+   "visit": "20-30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
+   ]
   },
   {
    "id": "Q11532638",
@@ -289,8 +339,20 @@
   },
   {
    "id": "Q11579601",
-   "verdict": "skip",
-   "skip": "Minor local shrine"
+   "verdict": "worth",
+   "name": "Hakusan Shrine, Nerima",
+   "local": "白山神社",
+   "cat": "religious",
+   "why": "A Nerima shrine famous for two zelkova trees about 800 years old, a designated natural monument, and a lively autumn festival carrying its portable shrine.",
+   "do": [
+    "Look up at the two 800-year-old zelkova trees",
+    "Watch the autumn portable-shrine festival"
+   ],
+   "best": "Autumn festival season",
+   "visit": "20-30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/North"
+   ]
   },
   {
    "id": "Q28154514",
@@ -324,13 +386,38 @@
   },
   {
    "id": "Q11475353",
-   "verdict": "skip",
-   "skip": "Minor floodgate relic"
+   "verdict": "worth",
+   "name": "Old Iwabuchi Sluice Gates",
+   "local": "岩淵水門",
+   "cat": "historic",
+   "why": "A historic red floodgate on the Arakawa, replaced by larger blue gates, reached by a pleasant walk through the riverside park.",
+   "do": [
+    "Walk the riverside park to the red floodgate",
+    "Stroll the Arakawa riverbank after the floodgate"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/North"
+   ]
   },
   {
    "id": "Q5158903",
-   "verdict": "skip",
-   "skip": "Small specialist memorial garden"
+   "verdict": "worth",
+   "name": "Makino Memorial Garden",
+   "local": "牧野記念庭園",
+   "cat": "nature",
+   "why": "A free garden and memorial hall honouring Makino Tomitaro, a pioneer of Japanese botany, with tools, manuscripts and plant specimens on display.",
+   "do": [
+    "Look at Makino's tools, manuscripts and specimens",
+    "Walk the garden planting through the seasons"
+   ],
+   "visit": "30-45 min",
+   "hours": "9:00-17:00; closed Tue",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1210/index.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
+   ]
   },
   {
    "id": "Q11250698",
@@ -395,8 +482,21 @@
   },
   {
    "id": "Q11254595",
-   "verdict": "skip",
-   "skip": "Part of Asukayama Park museum cluster"
+   "verdict": "worth",
+   "name": "Shibusawa Memorial Museum",
+   "local": "渋沢史料館",
+   "cat": "museum",
+   "why": "A museum on the site of Eiichi Shibusawa's former residence, displaying materials on his life and work, with the Bankoro cottage and Seien Bunko library open inside.",
+   "do": [
+    "Browse displays on Shibusawa Eiichi's life and work",
+    "Step inside the Bankoro cottage and Seien Bunko",
+    "Visit with Asukayama Park and the Paper Museum"
+   ],
+   "visit": "45 min-1 hour",
+   "sources": [
+    "https://www.gotokyo.org/en/story/walks-and-tours/oji",
+    "https://www.shibusawa.or.jp/museum/"
+   ]
   },
   {
    "id": "Q11367409",
@@ -410,8 +510,20 @@
   },
   {
    "id": "Q11573004",
-   "verdict": "skip",
-   "skip": "Neighbourhood shrine by Asukayama Park"
+   "verdict": "worth",
+   "name": "Ōji Shrine",
+   "local": "王子神社",
+   "cat": "religious",
+   "why": "One of Tokyo's most important shrines, dating to the 1320s and enshrining Izanami and Amaterasu, on the north side of Asukayama Park.",
+   "do": [
+    "Pass through the shrine on the north side of Asukayama Park",
+    "Visit on the way to Asukayama Park's cherry trees"
+   ],
+   "visit": "20-30 min",
+   "sources": [
+    "https://www.gotokyo.org/en/story/walks-and-tours/oji",
+    "https://en.wikipedia.org/wiki/%C5%8Cji_Shrine"
+   ]
   },
   {
    "id": "Q11271573",
@@ -535,8 +647,19 @@
   },
   {
    "id": "Q11400774",
-   "verdict": "skip",
-   "skip": "Municipal office building"
+   "verdict": "worth",
+   "name": "Hokutopia",
+   "local": "北とぴあ",
+   "cat": "view",
+   "why": "The 17th-floor observatory lobby of the Kita Ward civic tower, with views over Asukayama Park and toward the Tokyo Skytree.",
+   "do": [
+    "Take in the view from the 17th-floor observatory lobby",
+    "Look for Asukayama Park and the Tokyo Skytree"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://kanko.city.kita.lg.jp/en/oji-en"
+   ]
   },
   {
    "id": "Q9011001",
@@ -633,7 +756,8 @@
    "sources": [
     "https://www.city.toshima.lg.jp/bunka/bunka/shiryokan/kyusenkyoshikan/",
     "https://zoushigaya-mirai.tokyo/guide"
-   ]
+   ],
+   "img": "Zoshigaya Missionary Museum.jpg"
   },
   {
    "id": "Q118233280",
@@ -717,8 +841,20 @@
   },
   {
    "id": "Q97189034",
-   "verdict": "skip",
-   "skip": "Minor local shrine"
+   "verdict": "worth",
+   "name": "Nerima Ōtori Shrine",
+   "local": "練馬大鳥神社",
+   "cat": "religious",
+   "why": "Home of Nerima's Tori-no-Ichi cock-market festival each November, with food stalls and traditional festival booths dating to the Edo period.",
+   "do": [
+    "Graze the November festival food stalls",
+    "Browse the traditional market booths"
+   ],
+   "best": "November, on the festival days of the cock",
+   "visit": "30-45 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/North"
+   ]
   },
   {
    "id": "Q11493944",
@@ -742,8 +878,20 @@
   },
   {
    "id": "Q11401205",
-   "verdict": "skip",
-   "skip": "Part of Asukayama Park museum cluster"
+   "verdict": "worth",
+   "name": "Kita City Asukayama Museum",
+   "local": "北区飛鳥山博物館",
+   "cat": "museum",
+   "why": "A museum in Asukayama Park presenting Kita Ward local-history materials and the early history of the area around Oji.",
+   "do": [
+    "Browse the ward's local-history materials",
+    "Combine with the Paper and Shibusawa museums"
+   ],
+   "visit": "30-45 min",
+   "sources": [
+    "https://www.gotokyo.org/en/story/walks-and-tours/oji",
+    "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%8D%9A%E7%89%A9%E9%A4%A8"
+   ]
   },
   {
    "id": "Q11448881",
@@ -762,8 +910,20 @@
   },
   {
    "id": "Q42312615",
-   "verdict": "skip",
-   "skip": "Small streamside neighbourhood park"
+   "verdict": "worth",
+   "name": "Otonashi Water Park",
+   "local": "音無親水公園",
+   "cat": "nature",
+   "why": "A waterfront park in Oji with a line of cherry trees, a picturesque bridge and lighting along the Otonashi River.",
+   "do": [
+    "Walk the cherry-lined waterfront in spring",
+    "Cross the picturesque bridge over the water"
+   ],
+   "best": "Spring for the cherry trees",
+   "visit": "30 min",
+   "sources": [
+    "https://kanko.city.kita.lg.jp/en/oji-en"
+   ]
   },
   {
    "id": "Q104696866",
@@ -788,7 +948,7 @@
   {
    "id": "wv:akasuimon",
    "verdict": "skip",
-   "skip": "Same floodgate as Old Iwabuchi Sluice Gates"
+   "dup": "Q11475353"
   },
   {
    "id": "Q111121654",
@@ -802,8 +962,20 @@
   },
   {
    "id": "wv:manten",
-   "verdict": "skip",
-   "skip": "Planetarium inside Sunshine City complex"
+   "verdict": "worth",
+   "name": "Konica Minolta Planetarium Manten",
+   "local": "満天",
+   "cat": "entertainment",
+   "why": "A planetarium in Sunshine City showing star programmes, CG science shows and relaxing healing programmes under a full-sky dome.",
+   "do": [
+    "Lie back for a planetarium star programme",
+    "Try a CG science show or a healing programme"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
+   ]
   },
   {
    "id": "wv:stageup",
@@ -924,7 +1096,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3066.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/sugamo/index.html"
-   ]
+   ],
+   "img": "Sugamo Jizodori Shōtengai.jpg"
   },
   {
    "id": "n6534087850",
@@ -943,8 +1116,19 @@
   },
   {
    "id": "w242000475",
-   "verdict": "skip",
-   "skip": "Small farmhouse experience centre"
+   "verdict": "worth",
+   "name": "Kita-ku Furusato Farmhouse Experience Center",
+   "local": "北区ふるさと農業体験館",
+   "cat": "historic",
+   "why": "A preserved farmhouse complex in Akabane Nature Observatory Park where visitors tour old folk houses and try hands-on traditional activities.",
+   "do": [
+    "Tour the preserved folk houses",
+    "Try a hands-on traditional activity"
+   ],
+   "visit": "45 min-1 hour",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html"
+   ]
   },
   {
    "id": "w819446112",
@@ -979,7 +1163,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/469/index.html",
     "https://zoushigaya-mirai.tokyo/guide"
-   ]
+   ],
+   "img": "Zoshigaya Kishimojindo.jpg"
   },
   {
    "id": null,
@@ -1001,7 +1186,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/1856/index.html",
     "https://www.timeout.com/tokyo/things-to-do/anime-tokyo-station"
-   ]
+   ],
+   "img": "Anime Tokyo Station - 35mm Film.jpg"
   },
   {
    "id": null,
@@ -1023,7 +1209,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3038.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
-   ]
+   ],
+   "img": "Otome road in Ikebukuro, Tokyo, Japan.jpg"
   },
   {
    "id": null,
@@ -1032,7 +1219,9 @@
    "name": "Happy Road Oyama Shopping Street",
    "local": "ハッピーロード大山商店街",
    "cat": "food",
-   "geocode": "ハッピーロード大山商店街",
+   "lat": 35.748844,
+   "lon": 139.698546,
+   "coords": "https://www.openstreetmap.org/way/50206282",
    "why": "A half-kilometre Showa-era arcade of over 200 family shops and food stalls, from yakitori and takoyaki to tonkatsu counters.",
    "do": [
     "Graze yakitori and takoyaki stalls",
@@ -1044,7 +1233,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/1024/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html"
-   ]
+   ],
+   "img": "Happy Road Oyama 01.jpg"
   },
   {
    "id": null,
@@ -1064,7 +1254,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/90/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html"
-   ]
+   ],
+   "img": "赤羽一番街 - panoramio (1).jpg"
   },
   {
    "id": null,
@@ -1086,17 +1277,19 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Toshima",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
     "https://kanko.city.kita.lg.jp/en/oji-en"
-   ]
+   ],
+   "img": "Tokyo Sakura Tram (都電荒川線).jpg"
   },
   {
    "id": null,
+   "qid": "Q10860833",
    "verdict": "worth",
    "name": "Toshimaen Niwa no Yu",
    "local": "豊島園 庭の湯",
    "cat": "entertainment",
    "lat": 35.744083,
    "lon": 139.647972,
-   "coords": "https://ja.wikipedia.org/wiki/豊島園_庭の湯",
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q10860833.json",
    "why": "A natural hot-spring complex in a Japanese garden by Toshimaen Station, with swimsuit pool zones, saunas and an outdoor jacuzzi.",
    "do": [
     "Soak in the outdoor hot-spring baths",
@@ -1110,7 +1303,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/health-and-beauty/niwa-no-yu",
     "https://www.sportsjourney.jp/routes/route-24"
-   ]
+   ],
+   "img": "Toshimaen Niwa-no-yu.JPG"
   },
   {
    "id": null,
@@ -1132,7 +1326,8 @@
     "https://kanko.city.kita.lg.jp/en/oji-en",
     "https://en.wikivoyage.org/wiki/Arts_in_Japan",
     "https://recosche.com/en/events/465"
-   ]
+   ],
+   "img": "Shinohara Engeijo.jpg"
   },
   {
    "id": null,
@@ -1151,7 +1346,8 @@
    "visit": "20-30 min",
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"
-   ]
+   ],
+   "img": "Otsuka-Tokyo---2024 001.jpg"
   },
   {
    "id": null,
@@ -1169,7 +1365,8 @@
    "sources": [
     "https://www.gotokyo.org/en/story/walks-and-tours/ikebukuro/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
-   ]
+   ],
+   "img": "無敵家拉麵 (16202542752).jpg"
   },
   {
    "id": null,

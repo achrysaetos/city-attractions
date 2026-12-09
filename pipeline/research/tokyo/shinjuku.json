@@ -71,8 +71,22 @@
   },
   {
    "id": "Q14862239",
-   "verdict": "skip",
-   "skip": "stadium, entry for events only"
+   "verdict": "worth",
+   "name": "Japan National Stadium",
+   "local": "国立競技場",
+   "cat": "entertainment",
+   "why": "Stadium tours walk the track and locker rooms of the Tokyo 2020 main stadium, designed by Kengo Kuma.",
+   "do": [
+    "Walk the running track on the tour",
+    "See the Olympic torch and podium displays",
+    "Look inside the athletes' locker rooms"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Check the latest tour schedule on the website before going.",
+   "sources": [
+    "https://www.timeout.com/tokyo/news/you-can-now-visit-the-japan-national-stadium-041322",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ]
   },
   {
    "id": "Q1201889",
@@ -197,8 +211,22 @@
   },
   {
    "id": "Q3142926",
-   "verdict": "skip",
-   "skip": "ordinary station neighbourhood"
+   "verdict": "worth",
+   "name": "Takadanobaba",
+   "local": "高田馬場",
+   "cat": "neighborhood",
+   "why": "Student district by Waseda University with cheap izakaya, karaoke and Burmese restaurants around the station.",
+   "do": [
+    "Eat cheap izakaya food with students",
+    "Try Burmese dishes near the station",
+    "Sing karaoke in a student-priced room"
+   ],
+   "best": "Evenings",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://tokyocheapo.com/locations/central-tokyo/takadanobaba",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ]
   },
   {
    "id": "Q10429485",
@@ -254,7 +282,7 @@
    "hours": "10:00–18:00, Fri to 20:00; closed Mon",
    "sources": [
     "https://www.sompo-museum.org/en/information/visit/",
-     "https://www.sompo-museum.org/en/collection/",
+    "https://www.sompo-museum.org/en/collection/",
     "https://www.gotokyo.org/en/spot/350/index.html"
    ],
    "name": "Sompo Museum of Art",
@@ -472,8 +500,23 @@
   },
   {
    "id": "Q28690678",
-   "verdict": "skip",
-   "skip": "retro game arcade"
+   "verdict": "worth",
+   "name": "Game Center Mikado",
+   "local": "ゲーセンミカド",
+   "cat": "entertainment",
+   "why": "Retro arcade in Takadanobaba with over 100 classic cabinets, from Street Fighter II to rare racing and rhythm games.",
+   "do": [
+    "Play Street Fighter II and 1980s classics",
+    "Watch a fighting game tournament",
+    "Try rare racing and rhythm cabinets"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Check the tournament schedule online before visiting.",
+   "hours": "10:00–23:30",
+   "fee": "Per play, mostly ¥100",
+   "sources": [
+    "https://japantravel.navitime.com/en/area/jp/guide/NTJarticle0025-en"
+   ]
   },
   {
    "id": "Q3594031",
@@ -482,8 +525,21 @@
   },
   {
    "id": "Q10950260",
-   "verdict": "skip",
-   "skip": "ordinary neighbourhood park"
+   "verdict": "worth",
+   "name": "Toyama Park",
+   "local": "戸山公園",
+   "cat": "nature",
+   "why": "Large park with a sports centre section and a quieter Mount Hakone side that draws crowds for cherry blossom.",
+   "do": [
+    "Walk the Mount Hakone side in blossom season",
+    "Watch yabusame horseback archery in October",
+    "Use the sports facilities in the Okubo section"
+   ],
+   "best": "Cherry blossom season on the Hakone side",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://tokyocheapo.com/locations/central-tokyo/takadanobaba"
+   ]
   },
   {
    "id": "Q698078",
@@ -536,8 +592,24 @@
   },
   {
    "id": "Q85880820",
-   "verdict": "skip",
-   "skip": "university library, narrow interest"
+   "verdict": "worth",
+   "name": "Haruki Murakami Library",
+   "local": "早稲田大学国際文学館",
+   "cat": "museum",
+   "why": "Kengo Kuma library holding Murakami's books in 50 languages, first editions, a listening lounge and a café.",
+   "do": [
+    "Read Murakami translations in the reading spaces",
+    "Listen to records from Murakami's collection",
+    "See first editions and the replica study"
+   ],
+   "visit": "1 hour",
+   "tip": "Groups of under 21 can visit without a reservation; check closing days first.",
+   "hours": "10:00–17:00; closed Wed",
+   "fee": "Free",
+   "sources": [
+    "https://www.timeout.com/tokyo/news/the-new-haruki-murakami-library-at-tokyos-waseda-university-will-open-in-2021-112420",
+    "https://www.waseda.jp/culture/wihl/en"
+   ]
   },
   {
    "id": "Q11584141",
@@ -577,8 +649,23 @@
   },
   {
    "id": "Q140042196",
-   "verdict": "skip",
-   "skip": "sports museum, narrow interest"
+   "verdict": "worth",
+   "name": "Japan Olympic Museum",
+   "local": "日本オリンピックミュージアム",
+   "cat": "museum",
+   "why": "Museum across from the National Stadium tracing Olympic history, with a hands-on area to try Olympic sports.",
+   "do": [
+    "Try Olympic sports in the hands-on area",
+    "Learn about the games held in Japan",
+    "Pair with a National Stadium visit"
+   ],
+   "visit": "1 hour",
+   "tip": "Closest station is Gaienmae on the Ginza line.",
+   "hours": "10:00–17:00, entry to 16:30",
+   "fee": "¥500",
+   "sources": [
+    "https://www.japan-guide.com/e/e2260.html"
+   ]
   },
   {
    "id": "Q3788869",
@@ -688,8 +775,23 @@
   },
   {
    "id": "Q24862403",
-   "verdict": "skip",
-   "skip": "small literary or atelier memorial museum"
+   "verdict": "worth",
+   "name": "Natsume Soseki Memorial Museum",
+   "local": "新宿区立漱石山房記念館",
+   "cat": "museum",
+   "why": "Museum on the site where Soseki spent his last nine years, with a recreation of his study and a café.",
+   "do": [
+    "Tour the recreated study where Soseki wrote",
+    "Read about Soseki's life and works upstairs",
+    "Rest in the first-floor café"
+   ],
+   "visit": "30–60 min",
+   "tip": "Free English audio guides are available at the museum.",
+   "hours": "10:00–18:00; closed Mon",
+   "fee": "¥500 adults, ¥100 children",
+   "sources": [
+    "https://museums-in-japan.com/natsume-soseki-memorial-museum-memories-of-a-japans-great-writer"
+   ]
   },
   {
    "id": "Q21019073",
@@ -749,8 +851,20 @@
   },
   {
    "id": "Q11524090",
-   "verdict": "skip",
-   "dup": "Q1201889"
+   "verdict": "worth",
+   "name": "Tokyo Opera City Art Gallery",
+   "local": "東京オペラシティアートギャラリー",
+   "cat": "museum",
+   "why": "Contemporary art gallery in Tokyo Opera City Tower showing fashion, design and architecture exhibitions.",
+   "do": [
+    "See a rotating contemporary exhibition",
+    "Browse fashion, design and architecture shows"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/art/tokyo-opera-city-art-gallery",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ]
   },
   {
    "id": "Q11382880",
@@ -764,8 +878,22 @@
   },
   {
    "id": "wv:shinjukusanchomeandrelatedredlightdistrictstotheeastofthestation",
-   "verdict": "skip",
-   "dup": "Q836198"
+   "verdict": "worth",
+   "name": "Shinjuku-sanchōme",
+   "local": "新宿三丁目",
+   "cat": "neighborhood",
+   "why": "Izakaya streets east of the station draw office workers after work, beside Isetan and Marui department stores.",
+   "do": [
+    "Drink with office workers in the izakaya lanes",
+    "Browse Isetan and Marui department stores",
+    "Walk the billboard streets east of the station"
+   ],
+   "best": "Evenings, when the izakaya fill up",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+    "https://tokyocheapo.com/locations/central-tokyo/shinjuku"
+   ]
   },
   {
    "id": "n13915543276",
@@ -808,8 +936,22 @@
   },
   {
    "id": "n10794948205",
-   "verdict": "skip",
-   "skip": "small game museum"
+   "verdict": "worth",
+   "name": "Natsuge Mikado",
+   "local": "ナツゲーミュージアム",
+   "cat": "entertainment",
+   "why": "Revived retro game museum in Takadanobaba with classic cabinets and vintage pinball in a relaxed room.",
+   "do": [
+    "Play vintage pinball machines",
+    "Try classic cabinets in a relaxed room",
+    "Bring family for a nostalgia stop"
+   ],
+   "visit": "1 hour",
+   "tip": "It opens later than the main Mikado arcade, so check hours first.",
+   "hours": "13:00–22:00",
+   "sources": [
+    "https://japantravel.navitime.com/en/area/jp/guide/NTJarticle0025-en"
+   ]
   },
   {
    "id": "n12434584778",
@@ -907,7 +1049,8 @@
     "https://www.timeout.com/tokyo/things-to-do/one-day-in-shinjuku",
     "https://tokyocheapo.com/locations/central-tokyo/shinjuku",
     "https://en.wikipedia.org/wiki/Shinjuku_Ni-ch%C5%8Dme"
-   ]
+   ],
+   "img": "Shinjuku Ni-chōme.jpg"
   },
   {
    "id": null,
@@ -932,7 +1075,8 @@
     "https://www.japan-guide.com/e/e3011.html",
     "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
-   ]
+   ],
+   "img": "Isetan Shinjuku 2018.jpg"
   },
   {
    "id": null,
@@ -956,7 +1100,8 @@
     "https://tokyocheapo.com/place/thermae-yu/",
     "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shinjuku",
     "https://www.japan.travel/en/destinations/kanto/tokyo/shinjuku"
-   ]
+   ],
+   "img": "Thermae-yu Shinjuku.jpg"
   }
  ]
 }

@@ -414,8 +414,22 @@
   },
   {
    "id": "Q42311591",
-   "verdict": "skip",
-   "skip": "Ordinary neighbourhood park"
+   "verdict": "worth",
+   "name": "Shiba Park",
+   "local": "芝公園",
+   "cat": "nature",
+   "why": "One of the oldest parks in Japan, opened in 1873, with lawns and woods around Zojoji and Tokyo Tower rising beside it.",
+   "do": [
+    "Walk the lawns and wooded paths",
+    "See the Autumn Leaf Valley in fall",
+    "Picnic with Tokyo Tower views"
+   ],
+   "best": "Cherry blossom and autumn seasons",
+   "visit": "45-60 min",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/tokyo-tower-and-around",
+    "https://www.gotokyo.org/en/spot/423/index.html"
+   ]
   },
   {
    "id": "Q4832008",
@@ -434,7 +448,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato",
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
-   ]
+   ],
+   "img": "Azabu-Jūban ichinohashi.jpg"
   },
   {
    "id": "Q555255",
@@ -498,8 +513,23 @@
   },
   {
    "id": "Q96091681",
-   "verdict": "skip",
-   "skip": "TV studio office building"
+   "verdict": "worth",
+   "name": "TV Asahi Building",
+   "local": "テレビ朝日本社ビル",
+   "cat": "architecture",
+   "why": "Glass-fronted TV Asahi headquarters in Roppongi Hills, its entrance atrium open to visitors with character photo spots and a shop.",
+   "do": [
+    "Look through the glass atrium displays",
+    "Find Doraemon character photo spots",
+    "Browse the TV Asahi shop"
+   ],
+   "visit": "15-30 min",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/586/index.html",
+    "https://www.japan-guide.com/e/e3031_hills.html",
+    "https://tokyocheapo.com/place/tv-asahi/"
+   ]
   },
   {
    "id": "Q11567255",
@@ -595,13 +625,42 @@
   },
   {
    "id": "Q11660645",
-   "verdict": "skip",
-   "skip": "Theatre entered only for musicals"
+   "verdict": "worth",
+   "name": "Dentsu Shiki Theater Umi",
+   "local": "電通四季劇場［海］",
+   "cat": "entertainment",
+   "why": "1,200-seat theatre in Caretta Shiodome home to Shiki musical productions, opened in 2002 with Mamma Mia.",
+   "do": [
+    "See a Shiki musical production",
+    "Eat in Caretta Shiodome before the show"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://www.shiki.jp/theatres/0905/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
+   ]
   },
   {
    "id": "Q11547673",
-   "verdict": "skip",
-   "dup": "Q1071084"
+   "verdict": "worth",
+   "name": "Mohri Garden",
+   "local": "毛利庭園",
+   "cat": "nature",
+   "why": "Traditional Japanese garden behind Mori Tower, its pond home to medaka fish descended from fish flown on the Space Shuttle.",
+   "do": [
+    "Walk around the pond and garden paths",
+    "Look for the space fish in the pond",
+    "Visit in cherry blossom season"
+   ],
+   "best": "Late March to early April for cherry blossom",
+   "visit": "30-45 min",
+   "hours": "7:00-23:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031_hills.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
+    "https://www.timeout.com/tokyo/museums/mohri-garden"
+   ]
   },
   {
    "id": "Q11661908",
@@ -656,8 +715,18 @@
   },
   {
    "id": "Q97376118",
-   "verdict": "skip",
-   "skip": "Minor neighbourhood shrine"
+   "verdict": "worth",
+   "name": "Shiogama Shrine",
+   "local": "鹽竈神社",
+   "cat": "religious",
+   "why": "Small shrine with a surrounding park in a quiet Shinbashi neighbourhood, a remnant of a Date samurai clan household grounds.",
+   "do": [
+    "Visit the shrine grounds and small park"
+   ],
+   "visit": "15-30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+   ]
   },
   {
    "id": "Q3266874",
@@ -681,8 +750,21 @@
   },
   {
    "id": "Q11550512",
-   "verdict": "skip",
-   "skip": "Small corporate exhibition museum"
+   "verdict": "worth",
+   "name": "Panasonic Shiodome Museum of Art",
+   "local": "パナソニック汐留美術館",
+   "cat": "museum",
+   "why": "Art museum on the fourth floor of the Panasonic Tokyo Shiodome Building, holding a Georges Rouault collection and changing exhibitions.",
+   "do": [
+    "See a changing exhibition",
+    "Look for works from the Rouault collection"
+   ],
+   "visit": "45-60 min",
+   "hours": "10:00-18:00, closed Wed (open holidays)",
+   "sources": [
+    "https://panasonic.co.jp/ew/museum/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
+   ]
   },
   {
    "id": "Q3329598",
@@ -744,8 +826,22 @@
   },
   {
    "id": "Q10856360",
-   "verdict": "skip",
-   "dup": "Q249139"
+   "verdict": "worth",
+   "name": "Taitoku-in Mausoleum",
+   "local": "台徳院霊廟",
+   "cat": "historic",
+   "why": "Tokugawa family mausoleum at the rear of Zojoji, with the tombs of six shoguns and a 1:10 model of the buildings destroyed during the war.",
+   "do": [
+    "Visit the mausoleum tombs at the rear of Zojoji",
+    "See the 1:10 model of the former mausoleum"
+   ],
+   "visit": "30-45 min",
+   "fee": "500 yen mausoleum; 1000 yen with museum",
+   "tip": "Mausoleum and museum keep limited hours and close on Tuesdays.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3010.html",
+    "https://www.gotokyo.org/en/spot/47/index.html"
+   ]
   },
   {
    "id": "Q11672880",
@@ -858,7 +954,8 @@
    "visit": "15-30 min",
    "sources": [
     "https://www.ntv.co.jp/shiodome/shop/tokei.html"
-   ]
+   ],
+   "img": "Ghibli Clock 2025.jpg"
   },
   {
    "id": "Q11655265",
@@ -867,8 +964,24 @@
   },
   {
    "id": "Q11235312",
-   "verdict": "skip",
-   "skip": "Corporate broadcasting museum"
+   "verdict": "worth",
+   "name": "NHK Museum of Broadcasting",
+   "local": "NHK放送博物館",
+   "cat": "museum",
+   "why": "Free broadcasting museum in Atago with around 30,000 items, an 8K theatre and hands-on studio displays on four floors.",
+   "do": [
+    "See retro cameras and microphones",
+    "Watch the 8K theatre screening",
+    "Try the broadcast studio experience"
+   ],
+   "visit": "1 hour",
+   "hours": "9:30-16:30, closed Mondays",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/842/index.html",
+    "https://www.japan.travel/en/spot/1722/",
+    "https://www.japan.travel/en/destinations/kanto/tokyo/tokyo-tower-and-around/"
+   ]
   },
   {
    "id": "Q11614619",
@@ -896,7 +1009,8 @@
    "hours": "7:00-20:00",
    "sources": [
     "http://www.toyokawainari-tokyo.jp/english/"
-   ]
+   ],
+   "img": "Toyokawa Inari Betsuin.jpg"
   },
   {
    "id": "Q11607153",
@@ -925,8 +1039,21 @@
   },
   {
    "id": "Q11614668",
-   "verdict": "skip",
-   "skip": "Minor shrine beside Zojoji"
+   "verdict": "worth",
+   "name": "Shiba Tōshō-gū",
+   "local": "芝東照宮",
+   "cat": "religious",
+   "why": "Toshogu shrine founded in 1617 inside Zojoji grounds, set among trees with an ancient ginkgo believed planted under Tokugawa Iemitsu.",
+   "do": [
+    "Visit the shrine grounds among the trees",
+    "See the ancient ginkgo tree"
+   ],
+   "visit": "15-30 min",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/tokyo-tower-and-around",
+    "http://www.shibatoshogu.com/",
+    "https://www.gotokyo.org/en/spot/423/index.html"
+   ]
   },
   {
    "id": "Q18700589",
@@ -1110,8 +1237,18 @@
   },
   {
    "id": "Q106060693",
-   "verdict": "skip",
-   "dup": "Q5368576"
+   "verdict": "worth",
+   "name": "Odaiba Statue of Liberty",
+   "local": "自由の女神像",
+   "cat": "view",
+   "why": "Small replica of the Statue of Liberty on the Odaiba waterfront, a gift from France framed by Tokyo Tower, the bay and Rainbow Bridge.",
+   "do": [
+    "Photograph the statue against the bay and bridge"
+   ],
+   "visit": "15-30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ]
   },
   {
    "id": "Q104698226",
@@ -1120,8 +1257,21 @@
   },
   {
    "id": "Q139250219",
-   "verdict": "skip",
-   "skip": "Photo trick attraction in Decks mall"
+   "verdict": "worth",
+   "name": "Tokyo Trick Art Museum",
+   "local": "東京トリックアート迷宮館",
+   "cat": "entertainment",
+   "why": "Trick-art museum in Decks Tokyo Beach where visitors pose inside large paintings to make photographs that break reality.",
+   "do": [
+    "Pose inside trick-art paintings for photos"
+   ],
+   "visit": "45-60 min",
+   "hours": "11:00-21:00, last entry 20:30",
+   "fee": "1200 yen adults; 800 yen children",
+   "sources": [
+    "https://www.trickart.info/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ]
   },
   {
    "id": "n1420787831",
@@ -1138,7 +1288,8 @@
    "visit": "45-60 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
-   ]
+   ],
+   "img": "Sen-oku Hakuko Kan Tokyo 20240410.jpg"
   },
   {
    "id": "Q7497865",
@@ -1155,7 +1306,8 @@
    "visit": "30-45 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
-   ]
+   ],
+   "img": "Old Shimbashi Station Platform.jpg"
   },
   {
    "id": "w151331461",
@@ -1207,7 +1359,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3008.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
-   ]
+   ],
+   "img": "FujiTV Building.JPG"
   },
   {
    "id": "Q140692564",
@@ -1235,7 +1388,8 @@
    "tip": "Weekday hours only; tastings change daily.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "img": "JSScenterimage1.jpg"
   },
   {
    "id": "w1427083500",
@@ -1362,8 +1516,20 @@
   },
   {
    "id": "w30516556",
-   "verdict": "skip",
-   "dup": "Q249139"
+   "verdict": "worth",
+   "name": "Sangedatsumon Gate",
+   "local": "三解脱門",
+   "cat": "historic",
+   "why": "Zojoji's main gate, built in 1622 and the only temple building to survive fires, earthquakes and war.",
+   "do": [
+    "Pass through the 1622 gate into Zojoji",
+    "Photograph the gate on the temple approach"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://www.japan-guide.com/e/e3010.html",
+    "https://www.gotokyo.org/en/spot/47/index.html"
+   ]
   },
   {
    "id": "w411271985",
@@ -1392,7 +1558,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3058.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "img": "Azabudai Hills 4.jpg"
   },
   {
    "id": null,
@@ -1416,7 +1583,8 @@
    "sources": [
     "https://www.admt.jp/en/guide/",
     "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
-   ]
+   ],
+   "img": "Ad Museum Tokyo.JPG"
   },
   {
    "id": null,
@@ -1440,7 +1608,8 @@
    "sources": [
     "http://www.sarashina-honten.com",
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "img": "Azabunagasaka Sarashina1.JPG"
   },
   {
    "id": null,
@@ -1460,7 +1629,8 @@
    "sources": [
     "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/nodaiwa-azabu-Iikura-honten-1194124",
     "https://www.timeout.com/tokyo/restaurants/nodaiwa"
-   ]
+   ],
+   "img": "Unagi restaurant by Koichi Suzuki in Tokyo.JPG"
   },
   {
    "id": null,
@@ -1487,6 +1657,9 @@
    "name": "Ramen Jirō Mita Main Shop",
    "local": "ラーメン二郎三田本店",
    "cat": "food",
+   "lat": 35.6480533,
+   "lon": 139.7416382,
+   "coords": "https://www.openstreetmap.org/node/6574474386",
    "why": "The flagship shop of the Jiro ramen style serves huge bowls of thick noodles, fatty pork and salty broth to a devoted queue.",
    "do": [
     "Order the small ramen with garlic",
@@ -1497,7 +1670,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Ramen_Jiro"
    ],
-   "geocode": "ラーメン二郎三田本店"
+   "img": "二郎三田本店.jpg"
   }
  ]
 }

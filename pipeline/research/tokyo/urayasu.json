@@ -1,106 +1,348 @@
 {
-  "city": "tokyo",
-  "area": "urayasu",
-  "places": [
-    {"id": "Q843997", "verdict": "essential", "name": "Tokyo Disneyland", "local": "東京ディズニーランド", "cat": "entertainment",
-     "why": "First Disney park outside the United States, opened in 1983 around Cinderella Castle with seven themed lands, parades and seasonal decorations.",
-     "do": ["Ride in Fantasyland and Tomorrowland", "Watch a parade through the lands", "Meet Disney characters in Toontown"],
-     "best": "Weekdays, arriving early", "visit": "Full day",
-     "tip": "Disney Premier Access is booked in the official app for popular rides and shows.",
-     "hours": "Hours vary by date, typically 8:00–22:00", "fee": "From ¥8,400",
-     "sources": ["https://www.japan-guide.com/e/e3016_land.html", "https://www.gotokyo.org/en/destinations/beyond-tokyo/tokyo-disney.html", "https://en.wikivoyage.org/wiki/Tokyo_Disney_Resort", "https://www.timeout.com/tokyo/attractions/tokyo-disney-resort"]},
-    {"id": "Q1202341", "verdict": "essential", "name": "Tokyo DisneySea", "local": "東京ディズニーシー", "cat": "entertainment",
-     "why": "Ocean-themed sister park opened in 2001, with eight ports from a Venetian harbour to a volcano-centred Jules Verne island.",
-     "do": ["Ride a gondola in Mediterranean Harbor", "Enter Fantasy Springs with a pass", "Watch the harbour water show"],
-     "best": "Weekdays, arriving early", "visit": "Full day",
-     "tip": "Fantasy Springs needs a Standby Pass or paid Premier Access in addition to a park ticket.",
-     "hours": "Hours vary by date, typically 8:00–22:00", "fee": "From ¥8,400",
-     "sources": ["https://www.japan-guide.com/e/e3016_sea.html", "https://www.gotokyo.org/en/destinations/beyond-tokyo/tokyo-disney.html", "https://en.wikivoyage.org/wiki/Tokyo_Disney_Resort", "https://www.timeout.com/tokyo/attractions/tokyo-disney-resort"]},
-    {"id": "Q605492", "verdict": "skip", "skip": "whole resort, covered by its two parks"},
-    {"id": "Q2777874", "verdict": "skip", "skip": "ride inside Tokyo Disneyland"},
-    {"id": "Q2777879", "verdict": "skip", "skip": "attraction inside Tokyo Disneyland"},
-    {"id": "Q65046459", "verdict": "skip", "skip": "themed port inside Tokyo DisneySea"},
-    {"id": "Q65044325", "verdict": "skip", "skip": "land at Hong Kong Disneyland, not Urayasu",
-     "sources": ["https://en.wikipedia.org/wiki/World_of_Frozen"]},
-    {"id": "Q2744001", "verdict": "skip", "skip": "ride inside Tokyo DisneySea"},
-    {"id": "Q3506650", "verdict": "skip", "skip": "removed from Tokyo Disneyland in 2022",
-     "sources": ["https://en.wikipedia.org/wiki/Swiss_Family_Treehouse"]},
-    {"id": "Q935409", "verdict": "skip", "skip": "themed port inside Tokyo DisneySea"},
-    {"id": "Q11332978", "verdict": "skip", "skip": "walk-through inside Tokyo DisneySea"},
-    {"id": "Q11350364", "verdict": "skip", "skip": "themed port inside Tokyo DisneySea"},
-    {"id": "Q30921752", "verdict": "skip", "skip": "show inside Tokyo DisneySea"},
-    {"id": "Q30921756", "verdict": "skip", "skip": "show inside Tokyo DisneySea"},
-    {"id": "Q11558212", "verdict": "gem", "name": "Urayasu City Folk Museum", "local": "浦安市郷土博物館", "cat": "museum",
-     "why": "Real fishing-town buildings moved here recreate 1952 Urayasu around seashell lanes, with boats, tools and workshops to try.",
-     "do": ["Walk the recreated 1952 streets", "Ride a beka boat on the canal", "Try a hands-on workshop"],
-     "visit": "1–2 hours",
-     "tip": "Admission is free, and English exhibit text is available through the Pocket Curator app.",
-     "hours": "9:30–17:00; closed Mon", "fee": "Free",
-     "sources": ["https://www.visitchiba.jp/things/urayasu-city-folk-museum/", "https://www.city.urayasu.lg.jp/kanko/kyodo/index.html", "https://www.urayasu-kankou.jp/sightseeing/2035/"]},
-    {"id": "Q11308639", "verdict": "skip", "skip": "exhibit inside Tokyo Disneyland"},
-    {"id": "Q11511029", "verdict": "worth", "name": "Former Udagawa Family Residence", "local": "旧宇田川家住宅", "cat": "historic",
-     "why": "Merchant house built in 1869 and used as rice, oil and kimono shops, with a shopfront and living quarters in one building.",
-     "do": ["Look inside the shop and living rooms", "See the shopfront-to-home layout"],
-     "visit": "30 min",
-     "tip": "Free entry; closed Mondays and Thursdays.",
-     "hours": "10:15–16:00, to 15:00 Dec–Mar; closed Mon, Thu", "fee": "Free",
-     "sources": ["https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005590.html", "https://www.urayasu-kankou.jp/sightseeing/2035/"]},
-    {"id": "Q11348247", "verdict": "skip", "skip": "area inside Tokyo DisneySea"},
-    {"id": "Q11317957", "verdict": "skip", "skip": "play area inside Tokyo Disneyland"},
-    {"id": "Q11511023", "verdict": "worth", "name": "Former Otsuka Family Residence", "local": "旧大塚家住宅", "cat": "historic",
-     "why": "Late-Edo fisherman and farmer house under a thatched roof, with an attic room used to store goods and shelter during floods.",
-     "do": ["Look through the old farmhouse rooms", "Find the attic used in floods"],
-     "visit": "30 min",
-     "tip": "Free entry; closed Mondays and Thursdays.",
-     "hours": "10:15–16:00, to 15:00 Dec–Mar; closed Mon, Thu", "fee": "Free",
-     "sources": ["https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005589.html", "https://www.urayasu-kankou.jp/sightseeing/2035/"]},
-    {"id": "n12066062140", "verdict": "skip", "skip": "obscure rock, no visitor draw"},
-    {"id": null, "verdict": "worth", "name": "Seiryu Shrine", "local": "清瀧神社", "cat": "religious",
-     "lat": 35.6621431, "lon": 139.8912165, "coords": "https://www.openstreetmap.org/node/2282795178",
-     "why": "Sea-god shrine founded around 1196, with carved dragons, waves and Urashima Taro scenes on the main hall.",
-     "do": ["See the carved hall exterior", "Visit the small Fuji mound", "Collect a seasonal goshuin stamp"],
-     "visit": "30 min",
-     "tip": "Pair the visit with the other shrines of the Urayasu Sanja.",
-     "hours": "9:00–16:30",
-     "sources": ["https://www.urayasu-kankou.jp/sightseeing/2035/", "https://seiryuujinja.com/history/keidaini_tuite/"]},
-    {"id": null, "verdict": "worth", "name": "Spa & Hotel Maihama Eurasia", "local": "スパ＆ホテル舞浜ユーラシア", "cat": "entertainment",
-     "lat": 35.6271803, "lon": 139.8956551, "coords": "https://www.openstreetmap.org/way/1240440758",
-     "why": "Day-use baths fed by a natural spring from 1,700 metres underground, minutes from the Disney parks.",
-     "do": ["Soak in the open-air hot spring baths", "Try the resort-view grand sauna", "Spend a rest afternoon between park days"],
-     "visit": "2–3 hours",
-     "tip": "Day-use bathing is open to non-guests, with towels included in the fee.",
-     "hours": "11:00–1:00; SPA+ to 8:00 next day", "fee": "Adults ¥2,100 weekdays, ¥2,600 weekends",
-     "sources": ["https://my-spa.jp/spa?wovn=en", "https://my-spa.jp/spa/price/?wovn=en", "https://en.wikivoyage.org/wiki/Urayasu"]},
-    {"id": null, "verdict": "worth", "name": "Former Clinic", "local": "旧医院", "cat": "historic",
-     "lat": 35.66097, "lon": 139.89416, "coords": "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005591.html",
-     "why": "First Western-style building in Urayasu, built in 1929 with a Western clinic front and Japanese-style living quarters.",
-     "do": ["Look into the waiting room and pharmacy", "Compare the Western and Japanese rooms"],
-     "visit": "30 min",
-     "tip": "Interior viewing is weekends only, 10:00–16:00.",
-     "hours": "10:00–16:00; closed Mon–Fri", "fee": "Free",
-     "sources": ["https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005591.html", "https://www.city.urayasu.lg.jp/kanko/joho/1002044.html"]},
-    {"id": null, "verdict": "worth", "name": "Satsumaya", "local": "さつまや焼蛤本舗 本店", "cat": "food",
-     "lat": 35.6627294, "lon": 139.8929173, "coords": "https://rurubu.jp/andmore/spot/80009954",
-     "why": "Grilled hama clam and asari skewers brushed with a secret sauce, hand-made at a shop founded in early Showa.",
-     "do": ["Buy a grilled clam skewer", "Try the ginger asari shigure"],
-     "visit": "15 min",
-     "tip": "Closed Mondays and the third Tuesday.",
-     "hours": "8:30–18:00; closed Mon, third Tue",
-     "sources": ["https://www.urayasu-kankou.jp/gourmet-shopping/273/", "https://urayasu-shoutenkai.jp/nekozane1/satsumaya/", "https://rurubu.jp/andmore/spot/80009954"]},
-    {"id": null, "verdict": "worth", "name": "Urayasu Motomachi", "local": "浦安元町", "cat": "neighborhood",
-     "lat": 35.661752, "lon": 139.892171, "coords": "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005590.html",
-     "why": "Original fishing-town streets along the Sakasegawa, with preserved houses, shrines, old shops and boat inns.",
-     "do": ["Walk Flower Street and the Sakasegawa banks", "Stop at the preserved houses and clinic", "Board a yakatabune from a boat inn"],
-     "visit": "Half a day",
-     "tip": "The preserved houses and former clinic sit a few minutes apart on foot.",
-     "sources": ["https://www.urayasu-kankou.jp/history", "https://www.urayasu-kankou.jp/sightseeing/2035/", "https://www.city.urayasu.lg.jp/kanko/joho/1002044.html"]},
-    {"id": null, "verdict": "worth", "name": "Urayasu Shared Yakatabune Boats", "local": "浦安乗合屋形船", "cat": "entertainment",
-     "lat": 35.6654722, "lon": 139.8870833, "coords": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E6%A9%8B",
-     "why": "Evening dinner cruises from old boat inns on the old Edogawa, with tempura fried on board and bay views toward Odaiba.",
-     "do": ["Book a shared boat for two or more", "Eat tempura fried in the boat kitchen", "Watch the bay lights from the deck"],
-     "visit": "3 hours",
-     "tip": "Sailings run on selected dates only, so check the schedule and book ahead.",
-     "fee": "¥12,000–13,000 including food and drink",
-     "sources": ["https://www.urayasu-kankou.jp/yakatabune/", "https://www.urayasu-kankou.jp/sightseeing/2035/", "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E5%B8%82"]}
-  ]
+ "city": "tokyo",
+ "area": "urayasu",
+ "places": [
+  {
+   "id": "Q843997",
+   "verdict": "essential",
+   "name": "Tokyo Disneyland",
+   "local": "東京ディズニーランド",
+   "cat": "entertainment",
+   "why": "First Disney park outside the United States, opened in 1983 around Cinderella Castle with seven themed lands, parades and seasonal decorations.",
+   "do": [
+    "Ride in Fantasyland and Tomorrowland",
+    "Watch a parade through the lands",
+    "Meet Disney characters in Toontown"
+   ],
+   "best": "Weekdays, arriving early",
+   "visit": "Full day",
+   "tip": "Disney Premier Access is booked in the official app for popular rides and shows.",
+   "hours": "Hours vary by date, typically 8:00–22:00",
+   "fee": "From ¥8,400",
+   "sources": [
+    "https://www.japan-guide.com/e/e3016_land.html",
+    "https://www.gotokyo.org/en/destinations/beyond-tokyo/tokyo-disney.html",
+    "https://en.wikivoyage.org/wiki/Tokyo_Disney_Resort",
+    "https://www.timeout.com/tokyo/attractions/tokyo-disney-resort"
+   ]
+  },
+  {
+   "id": "Q1202341",
+   "verdict": "essential",
+   "name": "Tokyo DisneySea",
+   "local": "東京ディズニーシー",
+   "cat": "entertainment",
+   "why": "Ocean-themed sister park opened in 2001, with eight ports from a Venetian harbour to a volcano-centred Jules Verne island.",
+   "do": [
+    "Ride a gondola in Mediterranean Harbor",
+    "Enter Fantasy Springs with a pass",
+    "Watch the harbour water show"
+   ],
+   "best": "Weekdays, arriving early",
+   "visit": "Full day",
+   "tip": "Fantasy Springs needs a Standby Pass or paid Premier Access in addition to a park ticket.",
+   "hours": "Hours vary by date, typically 8:00–22:00",
+   "fee": "From ¥8,400",
+   "sources": [
+    "https://www.japan-guide.com/e/e3016_sea.html",
+    "https://www.gotokyo.org/en/destinations/beyond-tokyo/tokyo-disney.html",
+    "https://en.wikivoyage.org/wiki/Tokyo_Disney_Resort",
+    "https://www.timeout.com/tokyo/attractions/tokyo-disney-resort"
+   ]
+  },
+  {
+   "id": "Q605492",
+   "verdict": "skip",
+   "skip": "whole resort, covered by its two parks"
+  },
+  {
+   "id": "Q2777874",
+   "verdict": "skip",
+   "skip": "ride inside Tokyo Disneyland"
+  },
+  {
+   "id": "Q2777879",
+   "verdict": "skip",
+   "skip": "attraction inside Tokyo Disneyland"
+  },
+  {
+   "id": "Q65046459",
+   "verdict": "skip",
+   "dup": "Q1202341"
+  },
+  {
+   "id": "Q65044325",
+   "verdict": "skip",
+   "skip": "land at Hong Kong Disneyland, not Urayasu",
+   "sources": [
+    "https://en.wikipedia.org/wiki/World_of_Frozen"
+   ]
+  },
+  {
+   "id": "Q2744001",
+   "verdict": "skip",
+   "skip": "ride inside Tokyo DisneySea"
+  },
+  {
+   "id": "Q3506650",
+   "verdict": "skip",
+   "skip": "removed from Tokyo Disneyland in 2022",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Swiss_Family_Treehouse"
+   ]
+  },
+  {
+   "id": "Q935409",
+   "verdict": "skip",
+   "dup": "Q1202341"
+  },
+  {
+   "id": "Q11332978",
+   "verdict": "skip",
+   "skip": "walk-through inside Tokyo DisneySea"
+  },
+  {
+   "id": "Q11350364",
+   "verdict": "skip",
+   "dup": "Q1202341"
+  },
+  {
+   "id": "Q30921752",
+   "verdict": "skip",
+   "skip": "show inside Tokyo DisneySea"
+  },
+  {
+   "id": "Q30921756",
+   "verdict": "skip",
+   "skip": "show inside Tokyo DisneySea"
+  },
+  {
+   "id": "Q11558212",
+   "verdict": "gem",
+   "name": "Urayasu City Folk Museum",
+   "local": "浦安市郷土博物館",
+   "cat": "museum",
+   "why": "Real fishing-town buildings moved here recreate 1952 Urayasu around seashell lanes, with boats, tools and workshops to try.",
+   "do": [
+    "Walk the recreated 1952 streets",
+    "Ride a beka boat on the canal",
+    "Try a hands-on workshop"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Admission is free, and English exhibit text is available through the Pocket Curator app.",
+   "hours": "9:30–17:00; closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.visitchiba.jp/things/urayasu-city-folk-museum/",
+    "https://www.city.urayasu.lg.jp/kanko/kyodo/index.html",
+    "https://www.urayasu-kankou.jp/sightseeing/2035/"
+   ]
+  },
+  {
+   "id": "Q11308639",
+   "verdict": "skip",
+   "skip": "exhibit inside Tokyo Disneyland"
+  },
+  {
+   "id": "Q11511029",
+   "verdict": "worth",
+   "name": "Former Udagawa Family Residence",
+   "local": "旧宇田川家住宅",
+   "cat": "historic",
+   "img": "Former Udagawa Family Residence.jpg",
+   "why": "Merchant house built in 1869 and used as rice, oil and kimono shops, with a shopfront and living quarters in one building.",
+   "do": [
+    "Look inside the shop and living rooms",
+    "See the shopfront-to-home layout"
+   ],
+   "visit": "30 min",
+   "tip": "Free entry; closed Mondays and Thursdays.",
+   "hours": "10:15–16:00, to 15:00 Dec–Mar; closed Mon, Thu",
+   "fee": "Free",
+   "sources": [
+    "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005590.html",
+    "https://www.urayasu-kankou.jp/sightseeing/2035/"
+   ]
+  },
+  {
+   "id": "Q11348247",
+   "verdict": "skip",
+   "skip": "area inside Tokyo DisneySea"
+  },
+  {
+   "id": "Q11317957",
+   "verdict": "skip",
+   "skip": "play area inside Tokyo Disneyland"
+  },
+  {
+   "id": "Q11511023",
+   "verdict": "worth",
+   "name": "Former Otsuka Family Residence",
+   "local": "旧大塚家住宅",
+   "cat": "historic",
+   "img": "Kyu-otuka.jpg",
+   "why": "Late-Edo fisherman and farmer house under a thatched roof, with an attic room used to store goods and shelter during floods.",
+   "do": [
+    "Look through the old farmhouse rooms",
+    "Find the attic used in floods"
+   ],
+   "visit": "30 min",
+   "tip": "Free entry; closed Mondays and Thursdays.",
+   "hours": "10:15–16:00, to 15:00 Dec–Mar; closed Mon, Thu",
+   "fee": "Free",
+   "sources": [
+    "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005589.html",
+    "https://www.urayasu-kankou.jp/sightseeing/2035/"
+   ]
+  },
+  {
+   "id": "n12066062140",
+   "verdict": "skip",
+   "skip": "obscure rock, no visitor draw"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Seiryu Shrine",
+   "local": "清瀧神社",
+   "cat": "religious",
+   "img": "Seiryu jinja urayasu haiden.JPG",
+   "lat": 35.6621431,
+   "lon": 139.8912165,
+   "coords": "https://www.openstreetmap.org/node/2282795178",
+   "why": "Sea-god shrine founded around 1196, with carved dragons, waves and Urashima Taro scenes on the main hall.",
+   "do": [
+    "See the carved hall exterior",
+    "Visit the small Fuji mound",
+    "Collect a seasonal goshuin stamp"
+   ],
+   "visit": "30 min",
+   "tip": "Pair the visit with the other shrines of the Urayasu Sanja.",
+   "hours": "9:00–16:30",
+   "sources": [
+    "https://www.urayasu-kankou.jp/sightseeing/2035/",
+    "https://seiryuujinja.com/history/keidaini_tuite/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Spa & Hotel Maihama Eurasia",
+   "local": "スパ＆ホテル舞浜ユーラシア",
+   "cat": "entertainment",
+   "lat": 35.6271803,
+   "lon": 139.8956551,
+   "coords": "https://www.openstreetmap.org/way/1240440758",
+   "why": "Day-use baths fed by a natural spring from 1,700 metres underground, minutes from the Disney parks.",
+   "do": [
+    "Soak in the open-air hot spring baths",
+    "Try the resort-view grand sauna",
+    "Spend a rest afternoon between park days"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Day-use bathing is open to non-guests, with towels included in the fee.",
+   "hours": "11:00–1:00; SPA+ to 8:00 next day",
+   "fee": "Adults ¥2,100 weekdays, ¥2,600 weekends",
+   "sources": [
+    "https://my-spa.jp/spa?wovn=en",
+    "https://my-spa.jp/spa/price/?wovn=en",
+    "https://en.wikivoyage.org/wiki/Urayasu"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Former Clinic",
+   "local": "旧医院",
+   "cat": "historic",
+   "img": "Former Hamano Hospital.jpg",
+   "lat": 35.66097,
+   "lon": 139.89416,
+   "coords": "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005591.html",
+   "why": "First Western-style building in Urayasu, built in 1929 with a Western clinic front and Japanese-style living quarters.",
+   "do": [
+    "Look into the waiting room and pharmacy",
+    "Compare the Western and Japanese rooms"
+   ],
+   "visit": "30 min",
+   "tip": "Interior viewing is weekends only, 10:00–16:00.",
+   "hours": "10:00–16:00; closed Mon–Fri",
+   "fee": "Free",
+   "sources": [
+    "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005591.html",
+    "https://www.city.urayasu.lg.jp/kanko/joho/1002044.html"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Satsumaya",
+   "local": "さつまや焼蛤本舗 本店",
+   "cat": "food",
+   "lat": 35.6627294,
+   "lon": 139.8929173,
+   "coords": "https://rurubu.jp/andmore/spot/80009954",
+   "why": "Grilled hama clam and asari skewers brushed with a secret sauce, hand-made at a shop founded in early Showa.",
+   "do": [
+    "Buy a grilled clam skewer",
+    "Try the ginger asari shigure"
+   ],
+   "visit": "15 min",
+   "tip": "Closed Mondays and the third Tuesday.",
+   "hours": "8:30–18:00; closed Mon, third Tue",
+   "sources": [
+    "https://www.urayasu-kankou.jp/gourmet-shopping/273/",
+    "https://urayasu-shoutenkai.jp/nekozane1/satsumaya/",
+    "https://rurubu.jp/andmore/spot/80009954"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Urayasu Motomachi",
+   "local": "浦安元町",
+   "cat": "neighborhood",
+   "img": "Horie flower shopping street urayasu.JPG",
+   "lat": 35.661752,
+   "lon": 139.892171,
+   "coords": "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005590.html",
+   "why": "Original fishing-town streets along the Sakasegawa, with preserved houses, shrines, old shops and boat inns.",
+   "do": [
+    "Walk Flower Street and the Sakasegawa banks",
+    "Stop at the preserved houses and clinic",
+    "Board a yakatabune from a boat inn"
+   ],
+   "visit": "Half a day",
+   "tip": "The preserved houses and former clinic sit a few minutes apart on foot.",
+   "sources": [
+    "https://www.urayasu-kankou.jp/history",
+    "https://www.urayasu-kankou.jp/sightseeing/2035/",
+    "https://www.city.urayasu.lg.jp/kanko/joho/1002044.html"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Urayasu Shared Yakatabune Boats",
+   "local": "浦安乗合屋形船",
+   "cat": "entertainment",
+   "lat": 35.6654722,
+   "lon": 139.8870833,
+   "coords": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E6%A9%8B",
+   "why": "Evening dinner cruises from old boat inns on the old Edogawa, with tempura fried on board and bay views toward Odaiba.",
+   "do": [
+    "Book a shared boat for two or more",
+    "Eat tempura fried in the boat kitchen",
+    "Watch the bay lights from the deck"
+   ],
+   "visit": "3 hours",
+   "tip": "Sailings run on selected dates only, so check the schedule and book ahead.",
+   "fee": "¥12,000–13,000 including food and drink",
+   "sources": [
+    "https://www.urayasu-kankou.jp/yakatabune/",
+    "https://www.urayasu-kankou.jp/sightseeing/2035/",
+    "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E5%B8%82"
+   ]
+  }
+ ]
 }

@@ -130,7 +130,8 @@
    ],
    "best": "Weekday mornings",
    "visit": "2–3 hours",
-   "tip": "Closed Mondays; special exhibitions sometimes run into the evening."
+   "tip": "Closed Mondays; special exhibitions sometimes run into the evening.",
+   "img": "The shanghai museum.jpg"
   },
   {
    "id": "Q1326515",
@@ -194,7 +195,8 @@
    ],
    "best": "Afternoon shows",
    "visit": "2 hours",
-   "tip": "Check the day's performance schedule on arrival."
+   "tip": "Check the day's performance schedule on arrival.",
+   "img": "Shanghai luna park.jpg"
   },
   {
    "id": "Q1325611",
@@ -218,8 +220,20 @@
   },
   {
    "id": "Q213087",
-   "verdict": "skip",
-   "skip": "part of the Bund"
+   "verdict": "worth",
+   "name": "HSBC Building",
+   "local": "汇丰银行大楼",
+   "cat": "architecture",
+   "why": "1923 neoclassical bank at the centre of the Bund, once the largest bank building in the Far East, with a dome whose mosaics were restored after rediscovery in 1997.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://en.wikipedia.org/wiki/HSBC_Building,_the_Bund"
+   ],
+   "do": [
+    "Photograph the dome and Ionic-column facade",
+    "Find the replica bronze lions at the entrance"
+   ],
+   "visit": "20 min"
   },
   {
    "id": "Q631946",
@@ -299,13 +313,36 @@
   },
   {
    "id": "Q5196503",
-   "verdict": "skip",
-   "skip": "part of the Bund"
+   "verdict": "worth",
+   "name": "Customs House",
+   "local": "江海关大楼",
+   "cat": "architecture",
+   "why": "1927 clocktower building at the centre of the Bund, nicknamed Big Ching and counted among the symbols of the waterfront.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Photograph the clocktower from the promenade",
+    "Compare its facade with the HSBC Building next door"
+   ],
+   "visit": "15 min"
   },
   {
    "id": "Q10867684",
-   "verdict": "skip",
-   "dup": "Q1078123"
+   "verdict": "worth",
+   "name": "People's Park",
+   "local": "人民公园",
+   "cat": "nature",
+   "why": "Park on the northern part of the old racecourse beside People's Square, used for afternoon strolls among pigeons and lawns.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "do": [
+    "Stroll the lawns and paths beside the square",
+    "Relax among the pigeons in the afternoon"
+   ],
+   "visit": "30 min"
   },
   {
    "id": "Q7083702",
@@ -450,7 +487,8 @@
     "Combine with Xintiandi and Sinan Mansions"
    ],
    "best": "Late afternoon",
-   "visit": "1–2 hours"
+   "visit": "1–2 hours",
+   "img": "Huaihai Road (M).JPG"
   },
   {
    "id": "Q10867765",
@@ -519,8 +557,20 @@
   },
   {
    "id": "Q1626937",
-   "verdict": "skip",
-   "skip": "mall"
+   "verdict": "worth",
+   "name": "K11 Sky Garden",
+   "local": "香港新世界大厦",
+   "cat": "view",
+   "why": "Free rooftop sky gardens on the sixth floor of the K11 tower on Huaihai Road, with tables, chairs and open views over the city.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+   ],
+   "do": [
+    "Ride the lift to the sixth-floor sky gardens",
+    "Sit out over the city in the evening"
+   ],
+   "best": "Evening",
+   "visit": "30 min"
   },
   {
    "id": "Q11139200",
@@ -641,7 +691,8 @@
     "Eat classic benbang dishes",
     "Combine with Yuyuan Garden next door"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "img": "上海老饭店 - panoramio.jpg"
   },
   {
    "id": "w460316441",
@@ -667,8 +718,21 @@
   },
   {
    "id": "Q27967278",
-   "verdict": "skip",
-   "skip": "small specialist museum"
+   "verdict": "worth",
+   "name": "Former Site of the Provisional Government of the Republic of Korea",
+   "local": "大韩民国临时政府旧址 (上海)",
+   "cat": "museum",
+   "why": "Shikumen house that served as headquarters of Korea's government in exile from 1926 to 1932, now preserved as a museum by South Korea.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%A9%E6%B0%91%E5%9B%BD%E4%B8%B4%E6%97%B6%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80_(%E4%B8%8A%E6%B5%B7)"
+   ],
+   "do": [
+    "Tour the exile government headquarters house",
+    "See displays on the Korean independence movement"
+   ],
+   "visit": "45 min",
+   "tip": "Explanations are in Chinese and Korean only."
   },
   {
    "id": "Q6858992",
@@ -801,13 +865,38 @@
   },
   {
    "id": "Q11175428",
-   "verdict": "skip",
-   "skip": "part of the Bund"
+   "verdict": "worth",
+   "name": "Chartered Bank Building",
+   "local": "麦加利银行大楼",
+   "cat": "food",
+   "why": "1920s bank building on the Bund restored as Bund 18, a dining and gallery destination that houses the Mr and Mrs Bund restaurant.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://en.wikipedia.org/wiki/Chartered_Bank_Building,_Shanghai",
+    "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
+   ],
+   "do": [
+    "Book a table at Mr and Mrs Bund inside",
+    "Look at the restored bank facade from the promenade"
+   ],
+   "visit": "1 hour"
   },
   {
    "id": "Q10933595",
-   "verdict": "skip",
-   "skip": "cinema, enter only for a film"
+   "verdict": "worth",
+   "name": "Grand Cinema",
+   "local": "大光明电影院",
+   "cat": "architecture",
+   "why": "Hudec cinema of 1933 on West Nanjing Road, still screening films behind an Art Deco interior with marble, stucco and a photo gallery.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grand_Theatre_(Shanghai)"
+   ],
+   "do": [
+    "Admire the Art Deco interior and marble",
+    "See the gallery of old cinema photographs",
+    "Catch a film in the main hall"
+   ],
+   "visit": "1 hour"
   },
   {
    "id": "Q11072666",
@@ -908,7 +997,8 @@
     "Combine with a Huaihai Road walk"
    ],
    "visit": "20 min",
-   "tip": "Best seen while strolling the east end of Huaihai Road."
+   "tip": "Best seen while strolling the east end of Huaihai Road.",
+   "img": "Cateay cinema of shanghai.jpg"
   },
   {
    "id": "Q2384843",
@@ -1006,7 +1096,8 @@
     "Eat Cantonese dishes on Fuzhou Road",
     "Dine at the Fuzhou Road flagship"
    ],
-   "visit": "1–2 hours"
+   "visit": "1–2 hours",
+   "img": "Xing Hua Lou at 343 Fuzhou Road-20220828.jpg"
   },
   {
    "id": "n11159225701",
@@ -1206,7 +1297,8 @@
     "Browse snacks and local food gifts",
     "Stock up on Shanghai specialities"
    ],
-   "visit": "45 min"
+   "visit": "45 min",
+   "img": "Shanghai First Food Hall (2024).jpg"
   },
   {
    "id": "Q15924612",
@@ -1225,8 +1317,20 @@
   },
   {
    "id": "Q10932356",
-   "verdict": "skip",
-   "skip": "small history exhibition, part of the Bund"
+   "verdict": "worth",
+   "name": "Gutzlaff Signal Tower",
+   "local": "外滩信号台",
+   "cat": "view",
+   "why": "1907 Beaux-Arts signal tower at the south end of the Bund that once flagged typhoon warnings, now housing a small Bund history museum and cafe.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gutzlaff_Signal_Tower"
+   ],
+   "do": [
+    "Visit the small Bund history museum downstairs",
+    "Take tea in the first-floor cafe",
+    "Photograph the tower from the Bund promenade"
+   ],
+   "visit": "30 min"
   },
   {
    "id": "w299012534",
@@ -1602,8 +1706,19 @@
   },
   {
    "id": "wv:jiuquqiaobridge",
-   "verdict": "skip",
-   "skip": "part of the Yuyuan bazaar"
+   "verdict": "worth",
+   "name": "Jiuquqiao Bridge",
+   "local": "九曲桥",
+   "cat": "architecture",
+   "why": "Zigzag bridge over the goldfish pond by City God Temple, leading to the Mid-Lake Pavilion Teahouse in the Yuyuan bazaar.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
+   ],
+   "do": [
+    "Cross the zigzag bridge to the teahouse",
+    "Photograph the pond and pavilions from the turns"
+   ],
+   "visit": "15 min"
   },
   {
    "id": "wv:huangpuriverferry",
@@ -1649,8 +1764,20 @@
   },
   {
    "id": "n5053277922",
-   "verdict": "skip",
-   "skip": "small specialist museum"
+   "verdict": "worth",
+   "name": "Shanghai Liuli Art Museum",
+   "local": "上海琉璃艺术博物馆",
+   "cat": "museum",
+   "why": "Glass art museum beside Tianzifang, its walls built from thousands of coloured glass bricks and giant peony panels lit at night.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%90%89%E7%92%83%E8%89%BA%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86"
+   ],
+   "do": [
+    "View the glass-brick walls from Taikang Road",
+    "See glass artworks inside",
+    "Return after dark for the lit peony panels"
+   ],
+   "visit": "45 min"
   },
   {
    "id": "n5070865558",
@@ -1686,8 +1813,22 @@
   },
   {
    "id": "n7994171678",
-   "verdict": "skip",
-   "skip": "small specialist museum"
+   "verdict": "worth",
+   "name": "Shanghai Jiushi Art Museum",
+   "local": "上海久事美术馆",
+   "cat": "museum",
+   "lat": 31.235556,
+   "lon": 121.486806,
+   "coords": "https://www.wikidata.org/wiki/Q23132",
+   "why": "Art museum run by Jiushi Group in historic Bund buildings, staging international exhibitions from Chagall to Gaudi alongside education programmes.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%B9%85%E4%BA%8B%E7%BE%8E%E6%9C%AF%E9%A6%86"
+   ],
+   "do": [
+    "See a rotating international exhibition",
+    "Visit galleries inside a historic Bund building"
+   ],
+   "visit": "1 hour"
   },
   {
    "id": "w372180467",
@@ -1787,7 +1928,8 @@
     "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
     "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
     "https://zh.wikipedia.org/wiki/%E6%80%9D%E5%8D%97%E5%85%AC%E9%A6%86"
-   ]
+   ],
+   "img": "Sinan Mansions, Shanghai.jpg"
   },
   {
    "id": null,
@@ -1809,7 +1951,8 @@
     "https://zh.wikipedia.org/wiki/%E5%A4%96%E6%BB%A9%E6%BA%90",
     "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091",
     "https://en.wikipedia.org/wiki/Rockbund_Art_Museum"
-   ]
+   ],
+   "img": "Waitanyuan at night.jpg"
   },
   {
    "id": null,
@@ -1834,7 +1977,8 @@
     "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)",
     "https://english.shanghai.gov.cn/en-BookstoresLibraries/20240905/a6a7873538d340b9b5c1f57de4c60cab.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
-   ]
+   ],
+   "img": "Fuzhou Road Henan Road.JPG"
   },
   {
    "id": null,

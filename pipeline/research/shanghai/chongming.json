@@ -89,6 +89,7 @@
       "best": "Late afternoon, for sunset over the Yangtze",
       "visit": "2–3 hours",
       "tip": "Check tide times; the park closes during spring tides.",
+      "img": "西沙湿地，崇明，上海 Chongming, ShangHai 06-04-13 - panoramio.jpg",
       "sources": [
         "https://www.smartshanghai.com/event/1-day-trip-chongming-island-xisha-wetland-hiking-and-water-forest-canoeing-at-chongming-island-shanghai-2026-06-28",
         "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
@@ -110,6 +111,7 @@
       ],
       "best": "Spring, for strawberry picking in the fields",
       "visit": "Half a day",
+      "img": "长兴岛郊野公园月季花海 01.jpg",
       "sources": [
         "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
         "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
@@ -130,6 +132,7 @@
       "best": "Late morning, for the 10:30 goose release",
       "visit": "1–2 hours",
       "tip": "The goose release runs daily at 10:30 and 14:00.",
+      "img": "崇明岛明珠湖.jpg",
       "sources": [
         "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
         "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
@@ -169,16 +172,37 @@
     },
     {
       "id": "w413843901",
-      "verdict": "skip",
-      "skip": "Ordinary new-town neighbourhood park",
+      "verdict": "worth",
+      "name": "Xincheng Park",
+      "local": "崇明新城公园",
+      "cat": "nature",
+      "why": "A lakeside ecological park in Chongming New Town with a waterside stage, green buildings and sunset views over the water.",
+      "do": [
+        "Jog the lake paths at sunset",
+        "Walk the waterside stage area",
+        "Watch sunset over the lake"
+      ],
+      "best": "Evening, for sunset over the lake",
+      "visit": "1 hour",
       "sources": [
         "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html"
       ]
     },
     {
       "id": "w1016550190",
-      "verdict": "skip",
-      "skip": "Seasonal farm picking attraction",
+      "verdict": "worth",
+      "name": "Ruihua Orchard",
+      "local": "光明瑞华果园",
+      "cat": "nature",
+      "why": "More than 1,500 mu of orchard park with spring peach blossom, strawberry picking, fishing and barbecue areas.",
+      "do": [
+        "Pick strawberries in the orchard",
+        "See peach blossom in March and April",
+        "Barbecue with family and friends"
+      ],
+      "best": "March and April, for peach blossom and strawberries",
+      "visit": "Half a day",
+      "fee": "CNY 50",
       "sources": [
         "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html",
         "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm"
@@ -186,8 +210,18 @@
     },
     {
       "id": "w413345691",
-      "verdict": "skip",
-      "skip": "Small ordinary town park",
+      "verdict": "worth",
+      "name": "Yingzhou Park",
+      "local": "瀛洲公园",
+      "cat": "nature",
+      "why": "A small riverside park opposite Chongming Academy where locals gather for tai chi, chess and Yueju opera under dense trees by the dock.",
+      "do": [
+        "Stroll to the river by the old dock",
+        "Watch tai chi, chess and Yueju opera",
+        "Sit in the shaded pavilion corridors"
+      ],
+      "visit": "30 min",
+      "tip": "Combine with Chongming Academy across Aoshan Road.",
       "sources": [
         "https://shcm.gov.cn/wwb/011010/011010001/011010001002/20220322/ef425199-b565-4ffa-82e8-6859eca85903.html"
       ]

@@ -232,8 +232,20 @@
   },
   {
    "id": "Q5369428",
-   "verdict": "skip",
-   "dup": "Q500681"
+   "verdict": "worth",
+   "name": "Sakurada Gate",
+   "local": "桜田門",
+   "cat": "historic",
+   "why": "Largest surviving gate of Edo Castle, a double gate around a square courtyard where chief minister Ii Naosuke was assassinated in 1860.",
+   "do": [
+    "View the double gate across the moat",
+    "Stroll Kokyo Gaien around the gate"
+   ],
+   "visit": "15–30 min",
+   "sources": [
+    "https://www.japan.travel/en/spot/662/",
+    "https://www.env.go.jp/garden/kokyogaien/english/sakurada-mon_gate.html"
+   ]
   },
   {
    "id": "Q1689258",
@@ -391,8 +403,20 @@
   },
   {
    "id": "Q5363328",
-   "verdict": "skip",
-   "dup": "Q418096"
+   "verdict": "worth",
+   "name": "Akihabara Radio Kaikan",
+   "local": "秋葉原ラジオ会館",
+   "cat": "architecture",
+   "why": "Ten-storey Akihabara landmark rebuilt in 2014, packing more than 30 shops for figures, models, cards and electronics parts.",
+   "do": [
+    "Browse figure and model shops on the upper floors",
+    "Hunt trading cards and manga goods at K-Books"
+   ],
+   "visit": "1 hour",
+   "hours": "10:00–20:00",
+   "sources": [
+    "https://www.japan-guide.com/e/e3003.html"
+   ]
   },
   {
    "id": "Q10855424",
@@ -473,8 +497,22 @@
   },
   {
    "id": "Q17211768",
-   "verdict": "skip",
-   "dup": "Q500681"
+   "verdict": "worth",
+   "name": "Nijubashi Bridge",
+   "local": "二重橋",
+   "cat": "view",
+   "why": "Twin bridges to the inner palace gate, viewed from Kokyo Gaien plaza with the Fushimi-yagura turret behind them.",
+   "do": [
+    "Photograph the twin bridges from Kokyo Gaien plaza",
+    "Walk the plaza pines toward the palace moat"
+   ],
+   "visit": "15–30 min",
+   "tip": "The bridges open only for ceremonies and state guests, so viewing is from the plaza.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3017.html",
+    "https://www.japan.travel/en/spot/662/",
+    "https://www.env.go.jp/garden/kokyogaien/english/point01.html"
+   ]
   },
   {
    "id": "Q166621",
@@ -569,8 +607,21 @@
   },
   {
    "id": "Q11482436",
-   "verdict": "skip",
-   "skip": "small mound in an office district"
+   "verdict": "worth",
+   "name": "Masakado's Tomb",
+   "local": "将門塚",
+   "cat": "historic",
+   "why": "Stone mound in Otemachi said to hold Taira no Masakado's head, ringed by frog figures left for safe journeys.",
+   "do": [
+    "See the stone monument and frog figures",
+    "Read the tomb legends on the on-site plaque"
+   ],
+   "visit": "15 min",
+   "tip": "Treat the small shrine respectfully; offerings are left by visitors for safe trips.",
+   "sources": [
+    "https://www.atlasobscura.com/places/taira-no-masakados-grave",
+    "https://visit-chiyoda.tokyo/app/en/spot/detail/65"
+   ]
   },
   {
    "id": "Q2972676",
@@ -606,8 +657,23 @@
   },
   {
    "id": "Q3788883",
-   "verdict": "skip",
-   "skip": "narrow memorial museum"
+   "verdict": "worth",
+   "name": "National Showa Memorial Museum",
+   "local": "昭和館",
+   "cat": "museum",
+   "why": "Everyday life in wartime and postwar Japan told through clothes, letters and newsreels, with an English audio guide.",
+   "do": [
+    "See wartime clothes, letters and daily goods",
+    "Watch newsreels in the film room"
+   ],
+   "visit": "1 hour",
+   "hours": "10:00–17:30; closed Mon",
+   "fee": "¥400",
+   "sources": [
+    "https://www.lonelyplanet.com/points-of-interest/national-showa-memorial-museum/1308435",
+    "https://www.japan.travel/en/spot/1720/",
+    "https://www.gotokyo.org/en/spot/646/index.html"
+   ]
   },
   {
    "id": "Q11524717",
@@ -735,8 +801,23 @@
   },
   {
    "id": "Q11495238",
-   "verdict": "skip",
-   "skip": "narrow political museum"
+   "verdict": "worth",
+   "name": "Parliamentary Museum",
+   "local": "憲政記念館",
+   "cat": "museum",
+   "why": "Free museum on Japan's constitutional history beside the Diet Building, with documents, videos and a garden view.",
+   "do": [
+    "See Diet history exhibits and videos",
+    "View the Diet Building from the museum side"
+   ],
+   "visit": "30 min–1 hour",
+   "hours": "9:30–17:00",
+   "fee": "Free",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
+    "https://www.gotokyo.org/en/spot/608/index.html",
+    "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kensei/kensei_e.htm"
+   ]
   },
   {
    "id": "Q85880847",
@@ -755,7 +836,8 @@
    "visit": "1 hour",
    "tip": "English explanations cover the criminal materials displays.",
    "hours": "10:00–17:00, Sat to 16:00; closed Sun and holidays",
-   "fee": "Free"
+   "fee": "Free",
+   "img": "Meiji University Museum (Criminal Materials) 20171129.jpg"
   },
   {
    "id": "Q139731135",
@@ -828,8 +910,20 @@
   },
   {
    "id": "Q11561179",
-   "verdict": "skip",
-   "skip": "small neighbourhood park"
+   "verdict": "worth",
+   "name": "Shimizudani Park",
+   "local": "清水谷公園",
+   "cat": "nature",
+   "why": "Forested valley park in Kioicho with a pond and waterfall, flower beds and cherry trees off the Akasaka streets.",
+   "do": [
+    "Walk the shaded paths to the pond and waterfall",
+    "See the Okubo memorial at the park centre"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://tokyocheapo.com/place/shimizudani-park/",
+    "https://www.japan-experience.com/all-about-japan/tokyo/parks-gardens/shimizudani-park-chiyoda-ward"
+   ]
   },
   {
    "id": "Q11421281",
@@ -854,8 +948,21 @@
   },
   {
    "id": "Q11590603",
-   "verdict": "skip",
-   "skip": "minor working church"
+   "verdict": "worth",
+   "name": "Catholic Kanda Church",
+   "local": "神田教会",
+   "cat": "religious",
+   "why": "One of Tokyo's oldest Catholic churches, rebuilt after the 1923 earthquake with stone walls and rows of stained glass.",
+   "do": [
+    "Admire the stone walls and cross-ornamented facade",
+    "Look along the stained-glass windows inside"
+   ],
+   "visit": "15–30 min",
+   "tip": "Services are held on Friday mornings and Sunday mornings.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/97/index.html",
+    "https://tokyo.catholic.jp/en/parishes/tokyo/kanda/"
+   ]
   },
   {
    "id": "Q11456189",
@@ -869,13 +976,41 @@
   },
   {
    "id": "Q11269143",
-   "verdict": "skip",
-   "skip": "narrow welfare museum"
+   "verdict": "worth",
+   "name": "Shokeikan",
+   "local": "しょうけい館",
+   "cat": "museum",
+   "why": "National hall sharing first-hand accounts and materials on wounded and sick servicemen and their families after the war.",
+   "do": [
+    "Listen to testimony with the free audio guide",
+    "See historical materials on wartime hardship"
+   ],
+   "visit": "1 hour",
+   "hours": "10:00–17:30; closed Mon",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1180/index.html",
+    "https://www.shokeikan.go.jp/english"
+   ]
   },
   {
    "id": "Q21019310",
-   "verdict": "skip",
-   "skip": "small specialist camera museum"
+   "verdict": "worth",
+   "name": "JCII Camera Museum",
+   "local": "日本カメラ博物館",
+   "cat": "museum",
+   "why": "About 300 Japanese and foreign cameras from the 1839 Giroux daguerreotype camera onward, in a basement near Hanzomon.",
+   "do": [
+    "Trace camera history from daguerreotype to digital",
+    "See the 1839 Giroux camera in the permanent display"
+   ],
+   "visit": "30 min–1 hour",
+   "hours": "10:00–17:00; closed Mon",
+   "fee": "¥300",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/637/index.html",
+    "https://www.japan-experience.com/all-about-japan/tokyo/museums-galleries/jcii-camera-museum",
+    "https://www.jcii-cameramuseum.jp/map-e/"
+   ]
   },
   {
    "id": "wv:maachecutekandamanseibashi",
@@ -904,7 +1039,8 @@
    "visit": "1 hour",
    "tip": "It also works as a recording studio and may close for two-hour blocks.",
    "hours": "Generally 11:00–19:00; check for temporary closures",
-   "fee": "¥2,000"
+   "fee": "¥2,000",
+   "img": "Museum of Extinct Media (55666828541).jpg"
   },
   {
    "id": "n11334772769",
@@ -922,12 +1058,26 @@
    ],
    "visit": "1 hour",
    "hours": "10:00–17:00; closed Mon",
-   "fee": "¥1,500"
+   "fee": "¥1,500",
+   "img": "Seikado Bunko Art Museum, Marunouchi, Chiyoda, Tokyo.jpg"
   },
   {
    "id": "n12151295691",
-   "verdict": "skip",
-   "skip": "restaurant floor in an office building"
+   "verdict": "worth",
+   "name": "Marunouchi House",
+   "local": "丸の内ハウス",
+   "cat": "view",
+   "why": "Seventh-floor terrace above Marunouchi restaurants, looking over Tokyo Station and the Imperial Palace grounds.",
+   "do": [
+    "Sit on the open terrace with a restaurant meal",
+    "Watch the district skyline from the terrace at dusk"
+   ],
+   "visit": "30 min–1 hour",
+   "fee": "Free",
+   "tip": "Terrace entry is free, but outside food and drink are not allowed.",
+   "sources": [
+    "https://tokyocheapo.com/place/terrace-at-marunouchi-house"
+   ]
   },
   {
    "id": "n12318738602",
@@ -985,7 +1135,8 @@
    ],
    "visit": "1–2 hours",
    "hours": "11:00–18:00, Fri and Sat to 20:00; closed Mon",
-   "fee": "Free"
+   "fee": "Free",
+   "img": "IMT 3F.jpg"
   },
   {
    "id": "n5449713526",
@@ -1073,7 +1224,8 @@
    "sources": [
     "https://visit-chiyoda.tokyo/app/en/spot/detail/462",
     "https://www.japan-guide.com/e/e3037.html"
-   ]
+   ],
+   "img": "Marunouchi Nakadōri street.JPG"
   },
   {
    "id": null,
@@ -1094,7 +1246,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/saboru-1",
     "https://visit-chiyoda.tokyo/app/en/spot/detail/482"
-   ]
+   ],
+   "img": "Cafe Sabouru 20211126 02.jpg"
   },
   {
    "id": null,
@@ -1116,7 +1269,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/bondy",
     "https://visit-chiyoda.tokyo/app/en/spot/detail/376"
-   ]
+   ],
+   "img": "202405111623 IMG 5725.jpg"
   },
   {
    "id": null,
@@ -1137,7 +1291,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/yosuko-saikan",
     "https://visit-chiyoda.tokyo/app/en/spot/detail/349"
-   ]
+   ],
+   "img": "Yosuko Saikan.jpg"
   }
  ]
 }

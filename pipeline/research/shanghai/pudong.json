@@ -162,8 +162,20 @@
   },
   {
    "id": "Q10868005",
-   "verdict": "skip",
-   "skip": "small specialist museum in a station"
+   "verdict": "worth",
+   "name": "Maglev Museum",
+   "local": "上海磁浮交通科技馆",
+   "cat": "museum",
+   "why": "A museum on the first floor of Longyang Road maglev station covers the history and technology of magnetic levitation in five sections over 1,250 square metres.",
+   "do": [
+    "Walk through the five exhibition sections",
+    "See how the Shanghai maglev line works",
+    "Combine the museum with a maglev ride to the airport"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "http://www.smtdc.com/en/xnlv5.html"
+   ]
   },
   {
    "id": "Q973987",
@@ -335,7 +347,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Nanhui"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "img": "Dishui Lake 1.jpg"
   },
   {
    "id": "Q910848",
@@ -359,8 +372,21 @@
   },
   {
    "id": "Q23825",
-   "verdict": "skip",
-   "skip": "concert hall, event entry only"
+   "verdict": "worth",
+   "name": "Oriental Art Center",
+   "local": "上海东方艺术中心",
+   "cat": "entertainment",
+   "why": "Five glass petal halls shaped like a butterfly orchid rise off Century Avenue, housing concert and opera halls plus an antique music box gallery.",
+   "do": [
+    "Visit the antique music box and automata gallery",
+    "Enter the exhibition hall on the second floor",
+    "See the glass ceiling change color after dark"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
+    "https://en.wikipedia.org/wiki/Oriental_Art_Center"
+   ]
   },
   {
    "id": "Q1365598",
@@ -407,7 +433,8 @@
    ],
    "best": "Spring for the flower areas",
    "visit": "Half a day",
-   "tip": "Buses from metro stations are infrequent, so check return times first."
+   "tip": "Buses from metro stations are infrequent, so check return times first.",
+   "img": "上海滨江森林公园 09.jpg"
   },
   {
    "id": "Q847819",
@@ -469,8 +496,20 @@
   },
   {
    "id": "Q109346936",
-   "verdict": "skip",
-   "dup": "Q223207"
+   "verdict": "worth",
+   "name": "Shanghai Urban History and Development Museum",
+   "local": "上海城市历史发展陈列馆",
+   "cat": "museum",
+   "why": "Old Shanghai is recreated in the base of the Oriental Pearl Tower, from treaty-port streets to modern development, in galleries included with tower admission.",
+   "do": [
+    "See bronze lions from the old HSBC building",
+    "Walk from old city walls to treaty-port Shanghai",
+    "Find the Armstrong cannon made by the Jiangnan Arsenal"
+   ],
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9F%8E%E5%B8%82%E5%8E%86%E5%8F%B2%E5%8F%91%E5%B1%95%E9%99%88%E5%88%97%E9%A6%86"
+   ]
   },
   {
    "id": "Q127598344",
@@ -551,7 +590,8 @@
    "visit": "2-3 hours",
    "tip": "Last entry is 20:00, in time for terrace views across the river.",
    "hours": "Mon-Sun 10:00-21:00, last entry 20:00",
-   "fee": "Adults ¥100-150"
+   "fee": "Adults ¥100-150",
+   "img": "Museum of Art Pudong.jpg"
   },
   {
    "id": "w226450242",
@@ -669,7 +709,8 @@
     "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B5%A6%E4%B8%9C%E6%96%B0%E5%8C%BA",
     "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9C%BA%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)"
    ],
-   "visit": "Half a day"
+   "visit": "Half a day",
+   "img": "Xinchang.jpg"
   },
   {
    "id": "n11539204826",
@@ -708,7 +749,8 @@
     "See porcelain and Buddhist sculpture displays",
     "Find the jade-panel burial suit in the collection"
    ],
-   "visit": "1–2 hours"
+   "visit": "1–2 hours",
+   "img": "Aurora Art Museum, Shanghai.jpg"
   },
   {
    "id": "n5235626021",
@@ -741,7 +783,8 @@
    "tip": "Closed on Mondays.",
    "lat": 31.21982,
    "lon": 121.50755,
-   "coords": "https://zh.wikipedia.org/wiki/%E8%89%BA%E4%BB%93%E7%BE%8E%E6%9C%AF%E9%A6%86"
+   "coords": "https://zh.wikipedia.org/wiki/%E8%89%BA%E4%BB%93%E7%BE%8E%E6%9C%AF%E9%A6%86",
+   "img": "Modern Art Museum Shanghai,Lobby,Nov 2019,SH.jpg"
   },
   {
    "id": "w301743511",
@@ -786,7 +829,8 @@
    "visit": "30 min-1 hour",
    "tip": "Entry is free and no reservation is needed.",
    "hours": "Tue-Sun 10:00-17:00, Sat to 20:00; closed Mon",
-   "fee": "Free"
+   "fee": "Free",
+   "img": "Chenguichun Zhuzhai.JPG"
   },
   {
    "id": null,
@@ -808,7 +852,8 @@
    "lon": 121.57114,
    "coords": "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%A1%A5%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)",
    "visit": "Half a day",
-   "tip": "Combine the old streets with Binjiang Forest Park nearby."
+   "tip": "Combine the old streets with Binjiang Forest Park nearby.",
+   "img": "Gaoqiao Yangxiantang.JPG"
   },
   {
    "id": null,
@@ -832,7 +877,8 @@
    "visit": "1-2 hours",
    "tip": "Book tickets ahead through the park WeChat mini program.",
    "hours": "Tue-Sun 9:00-21:00, last entry 20:30; closed Mon",
-   "fee": "Adult ¥98"
+   "fee": "Adult ¥98",
+   "img": "Expo Cultural Park Greenhouse 20251129.jpg"
   },
   {
    "id": null,
@@ -893,7 +939,8 @@
     "Visit the Gothic Chuansha Catholic Church on Zhongshi Street"
    ],
    "visit": "Half a day",
-   "geocode": "川沙古镇"
+   "geocode": "川沙古镇",
+   "img": "Chuansha Oldstreet Paifang.jpg"
   },
   {
    "id": null,
