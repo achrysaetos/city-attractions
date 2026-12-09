@@ -185,22 +185,8 @@
   },
   {
    "id": "Q10867695",
-   "verdict": "worth",
-   "name": "Yuan-Dynasty Sluice Gate Museum",
-   "local": "上海元代水闸遗址博物馆",
-   "cat": "museum",
-   "why": "The largest and best-preserved Yuan-dynasty flood gate in China, excavated more than seven metres deep with a walkway circling the timbers.",
-   "do": [
-    "Walk the raised circuit around the excavation",
-    "Look down at the timber piles in the pit"
-   ],
-   "visit": "1 hour",
-   "tip": "Xincun Road metro is a 1.2 km walk away; buses stop nearer the site.",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-CityTour/20250605/daf28cf549cd4daf891ee12f19cd63c4.html",
-    "https://en.wikivoyage.org/wiki/Shanghai/Putuo"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q4504910",
@@ -234,22 +220,8 @@
   },
   {
    "id": "Q10871992",
-   "verdict": "worth",
-   "name": "Mausoleum of Soong Ching Ling",
-   "local": "中华人民共和国名誉主席宋庆龄陵园",
-   "cat": "historic",
-   "why": "The former International Cemetery holds the Soong family tombs and a memorial hall amid graves of Chinese and foreign figures from old Shanghai.",
-   "do": [
-    "Visit the Soong Ching-ling memorial hall and family tombs",
-    "Walk among notable graves in the old cemetery",
-    "See the memorial square statue and monument"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Mausoleum_of_Soong_Ching_Ling",
-    "https://en.wikipedia.org/wiki/Tomb_of_Soong_Ching_Ling"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q10939428",
@@ -458,24 +430,8 @@
   },
   {
    "id": "wv:happinessalley",
-   "verdict": "worth",
-   "name": "Happiness Alley",
-   "local": "幸福里",
-   "cat": "neighborhood",
-   "why": "A short café-lined alley shortcut between Panyu Road and Xingfu Road, with a pond, fountain and a whimsical statue.",
-   "do": [
-    "Cut through the alley between Panyu and Xingfu roads",
-    "Sit by the pond fountain with a cafe coffee",
-    "Find the whimsical statue in the alley"
-   ],
-   "visit": "30 min",
-   "tip": "Combine with Columbia Circle and Xinhua Road nearby.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Changning",
-    "https://english.shanghai.gov.cn/en-CityTour/20250427/b2eff944fe05497ea6424937b170b84c.html",
-    "https://english.shanghai.gov.cn/en-CityTour/20240625/6ade9f55107f4292a915b798da64a59f.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q30943947",
@@ -812,30 +768,6 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250605/daf28cf549cd4daf891ee12f19cd63c4.html"
    ],
    "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Global Harbor Observation Deck",
-   "local": "环球港观光台",
-   "cat": "view",
-   "lat": 31.23417,
-   "lon": 121.407889,
-   "coords": "https://en.wikipedia.org/wiki/Global_Harbor_(Shanghai)",
-   "why": "A 52nd-floor deck at 258 metres with views across Suzhou Creek to the Lujiazui towers.",
-   "do": [
-    "View the Lujiazui skyline from the 52nd-floor deck",
-    "Look down on the bends of Suzhou Creek",
-    "See the skyline light up after dark"
-   ],
-   "best": "At nightfall, when the skyline lights up",
-   "visit": "1 hour",
-   "tip": "The deck is at 3300 Zhongshan North Road in the Global Harbor complex.",
-   "sources": [
-    "https://www.shanghai.gov.cn/nw17239/20260928/b7e4fcd79c274fb7b95a88f2cfe662df.html",
-    "https://en.wikipedia.org/wiki/Global_Harbor_(Shanghai)"
-   ],
-   "level": "look"
   },
   {
    "id": null,

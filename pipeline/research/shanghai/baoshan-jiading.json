@@ -230,23 +230,8 @@
   },
   {
    "id": "Q17370498",
-   "verdict": "worth",
-   "name": "Fahua Pagoda",
-   "local": "法华塔",
-   "cat": "historic",
-   "why": "A seven-storey brick-and-wood pagoda from 1205–1207 that has become the symbol of Jiading old town.",
-   "do": [
-    "Walk around the pagoda courtyard",
-    "Visit the Gu Weijun exhibition hall in the courtyard"
-   ],
-   "best": "Morning light over Zhouqiao Old Street",
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
-    "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df",
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20240307/e4943031059d46beb01777251c6950d1.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q17023426",
@@ -603,24 +588,8 @@
   },
   {
    "id": "n11562464581",
-   "verdict": "worth",
-   "name": "Bamboo Carving Museum",
-   "local": "竹刻博物馆",
-   "cat": "museum",
-   "img": "嘉定竹刻博物馆.jpeg",
-   "why": "A small museum of Jiading bamboo carving, the craft for which the old town is known, in the Fahua Pagoda courtyard.",
-   "do": [
-    "Browse bamboo carving displays",
-    "Read about the craft's Jiading history"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "sources": [
-    "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df",
-    "https://www.shobserver.com/wx/detail.do?id=1046455",
-    "https://www.travelchinaguide.com/cityguides/shanghai/jiading-district.htm"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "n5746188821",

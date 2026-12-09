@@ -183,21 +183,8 @@
   },
   {
    "id": "Q56271471",
-   "verdict": "worth",
-   "name": "Song Jiaoren's Tomb",
-   "local": "宋教仁墓",
-   "cat": "historic",
-   "why": "Tomb in Zhabei Park of Song Jiaoren, the KMT leader assassinated at the nearby station in 1913 after winning China's first parliamentary elections.",
-   "do": [
-    "Visit Song Jiaoren's tomb in Zhabei Park",
-    "See the tomb rebuilt after Cultural Revolution damage"
-   ],
-   "visit": "15 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Zhabei",
-    "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q7488418",
@@ -268,21 +255,8 @@
   },
   {
    "id": "Q15921548",
-   "verdict": "worth",
-   "name": "Changde Apartment",
-   "local": "常德公寓",
-   "cat": "architecture",
-   "why": "Art Deco apartment block where Eileen Chang lived in the 1940s and wrote Love in a Fallen City and The Golden Cangue.",
-   "do": [
-    "View the salmon-pink facade from the street"
-   ],
-   "visit": "15 min",
-   "tip": "Private residences, so viewing is from outside only.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Changde_Apartment",
-    "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q10924201",
@@ -291,23 +265,8 @@
   },
   {
    "id": "Q21017031",
-   "verdict": "worth",
-   "name": "Green House (Wu Tongwen House)",
-   "local": "吴同文住宅",
-   "cat": "architecture",
-   "img": "333 Tongren Road Shanghai.JPG",
-   "why": "László Hudec's late-1930s house for paint merchant Wu Tongwen, clad in green glazed tiles with curved walls and terraces stepping back above a south garden.",
-   "do": [
-    "View green glazed tiles from Tongren Road",
-    "Look for terraces stepping back above the garden"
-   ],
-   "visit": "15 min",
-   "tip": "The house is a working planning institute, so viewing is from the street.",
-   "sources": [
-    "https://shanghaistorymap.com/places/green-house/",
-    "https://shanghaistorymap.com/walks/jingan-lanes-walk/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "w258100653",
@@ -351,22 +310,8 @@
   },
   {
    "id": "Q11151766",
-   "verdict": "worth",
-   "name": "Bubbling Well Lane",
-   "local": "涌泉坊",
-   "cat": "historic",
-   "why": "1936 Spanish-style lane estate of new-style lilong houses behind an ornate over-street gateway, named for the old Bubbling Well.",
-   "do": [
-    "See the ornate gateway at the lane mouth",
-    "Look along the lane at Spanish-style houses"
-   ],
-   "visit": "15 min",
-   "tip": "View the gateway from Yuyuan Road; the lane is lived-in.",
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E6%B6%8C%E6%B3%89%E5%9D%8A",
-    "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q4505163",
@@ -510,22 +455,8 @@
   },
   {
    "id": "n12452294170",
-   "verdict": "worth",
-   "name": "Fuxin Flour Mill No. 1",
-   "local": "福新面粉一厂旧址",
-   "cat": "historic",
-   "why": "Six-storey 1914 flour mill on the Suzhou Creek bank, with red-brick piers, grey-brick walls and Fuxin Flour Company characters on the south wall.",
-   "do": [
-    "See Fuxin characters on the south wall",
-    "View the brick mill from the creekside path"
-   ],
-   "visit": "15 min",
-   "tip": "Exterior only: the mill and warehouse are viewed from the street or creekside path.",
-   "sources": [
-    "https://shanghaistorymap.com/places/fuxin-flour-mill-no-1/",
-    "https://shanghaistorymap.com/walks/suzhou-creek-walk/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": null,

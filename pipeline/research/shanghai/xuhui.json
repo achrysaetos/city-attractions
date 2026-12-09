@@ -554,21 +554,8 @@
   },
   {
    "id": "Q5006985",
-   "verdict": "worth",
-   "name": "C. Y. Tung Maritime Museum",
-   "local": "董浩云航运博物馆",
-   "cat": "museum",
-   "why": "Ship models and charts tracing Chinese navigation history, plus founder C. Y. Tung's shipping career, in a 1910 college building at Shanghai Jiao Tong University.",
-   "do": [
-    "See models of Chinese sailing ships",
-    "Look at charts and navigation displays",
-    "See the anchor beside the 1910 building"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E8%91%A3%E6%B5%A9%E4%BA%91%E8%88%AA%E8%BF%90%E5%8D%9A%E7%89%A9%E9%A6%86"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q15917322",
@@ -696,21 +683,8 @@
   },
   {
    "id": "wv:formersiteofpathe",
-   "verdict": "worth",
-   "name": "Former Site of Pathe",
-   "cat": "historic",
-   "why": "Red House at the edge of Xujiahui Park that housed Pathe's China record company, now admired from the park on official Xuhui walking routes.",
-   "do": [
-    "Admire the red-brick Pathe Villa",
-    "Combine with a walk in Xujiahui Park",
-    "Walk on along Hengshan Road"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
-    "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "wv:metrostationexhibition",
@@ -724,25 +698,8 @@
   },
   {
    "id": "n4470004600",
-   "verdict": "worth",
-   "name": "Zhang Leping Former Residence",
-   "local": "张乐平故居",
-   "cat": "historic",
-   "why": "Home for decades of Sanmao creator Zhang Leping, with the first floor as exhibition halls and the second restored as his 1950s-60s rooms.",
-   "do": [
-    "See Sanmao drawings in the exhibition halls",
-    "Look into the restored study and bedroom",
-    "Find the Sanmao statue in the garden"
-   ],
-   "best": "Tue, Thu to Sat",
-   "visit": "30 min",
-   "tip": "Free entry with no booking on open days; last entry is 16:00.",
-   "hours": "Tue, Thu, Fri, Sat 10:00-16:30",
-   "fee": "Free",
-   "sources": [
-    "https://www.meet-in-shanghai.net/cn/news/the-venue-is-reopened-a-literary-walk-under-the-plane-tree-911521/"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "w1271909276",
@@ -878,33 +835,6 @@
   },
   {
    "id": null,
-   "qid": "Q97183724",
-   "verdict": "worth",
-   "name": "Xuhui Art Museum",
-   "local": "徐汇艺术馆",
-   "cat": "museum",
-   "lat": 31.21214,
-   "lon": 121.44355,
-   "coords": "https://www.wikidata.org/wiki/Q97183724",
-   "img": "Xuhui Art Museum, Shanghai,Jun 2020.jpg",
-   "why": "Art exhibitions in a 1932 red-brick garden villa with arched hall and original timber staircase at 1413 Huaihai Middle Road.",
-   "do": [
-    "See current exhibitions in the villa halls",
-    "Look at the red-brick arches and timber stairs",
-    "Combine with Soong Ching-ling residence nearby"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "tip": "Last entry is 16:30.",
-   "hours": "Tue-Sun 9:00-17:00",
-   "sources": [
-    "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379",
-    "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
    "qid": "Q15925834",
    "verdict": "worth",
    "name": "Qian Xuesen Library & Museum",
@@ -955,60 +885,6 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
    ],
    "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q121311301",
-   "verdict": "worth",
-   "name": "Ke Ling's Former Residence",
-   "local": "柯灵故居",
-   "cat": "historic",
-   "img": "Keling Jiuju.jpg",
-   "geocode": "复兴西路147号",
-   "why": "Writer and critic Ke Ling's Spanish-style house on Fuxing West Road, with his books, manuscripts and letters from Qian Zhongshu, Yang Jiang and Xia Yan.",
-   "do": [
-    "See Ke Ling's books and correspondence",
-    "Look at manuscripts in the house museum",
-    "Combine with the other Hengfu writer houses nearby"
-   ],
-   "best": "Tue, Thu to Sat",
-   "visit": "30 min",
-   "tip": "Free on open days, with last entry at 16:00.",
-   "hours": "Tue, Thu, Fri, Sat 10:00-16:30",
-   "fee": "Free",
-   "sources": [
-    "https://www.meet-in-shanghai.net/cn/news/the-venue-is-reopened-a-literary-walk-under-the-plane-tree-911521/",
-    "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
-   "qid": "Q55694047",
-   "verdict": "worth",
-   "name": "Xia Yan's Former Residence",
-   "local": "夏衍旧居",
-   "cat": "historic",
-   "lat": 31.20498,
-   "lon": 121.44433,
-   "coords": "https://www.wikidata.org/wiki/Q55694047",
-   "why": "Playwright Xia Yan's 1949-1955 home in a brick-and-timber house mixing English and Spanish details, at 178 Urumqi South Road.",
-   "do": [
-    "See the restored rooms where Xia Yan lived",
-    "Look at the pointed-arch doorway and green lattice windows",
-    "Visit with Ke Ling and Zhang Leping houses nearby"
-   ],
-   "best": "Tue, Thu to Sat",
-   "visit": "30 min",
-   "tip": "Free on open days, with last entry at 16:00.",
-   "hours": "Tue, Thu, Fri, Sat 10:00-16:30",
-   "fee": "Free",
-   "sources": [
-    "https://www.meet-in-shanghai.net/cn/news/the-venue-is-reopened-a-literary-walk-under-the-plane-tree-911521/",
-    "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html",
-    "https://english.shanghai.gov.cn/en-HeritageZones/20240516/795623b394c440529375ad36a0c62c08.html"
-   ],
-   "level": "look"
   },
   {
    "id": null,

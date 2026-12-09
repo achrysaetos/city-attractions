@@ -227,21 +227,8 @@
   },
   {
    "id": "Q213087",
-   "verdict": "worth",
-   "name": "HSBC Building",
-   "local": "汇丰银行大楼",
-   "cat": "architecture",
-   "why": "1923 neoclassical bank at the centre of the Bund, once the largest bank building in the Far East, with a dome whose mosaics were restored after rediscovery in 1997.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-    "https://en.wikipedia.org/wiki/HSBC_Building,_the_Bund"
-   ],
-   "do": [
-    "Photograph the dome and Ionic-column facade",
-    "Find the replica bronze lions at the entrance"
-   ],
-   "visit": "20 min",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q631946",
@@ -323,21 +310,8 @@
   },
   {
    "id": "Q5196503",
-   "verdict": "worth",
-   "name": "Customs House",
-   "local": "江海关大楼",
-   "cat": "architecture",
-   "why": "1927 clocktower building at the centre of the Bund, nicknamed Big Ching and counted among the symbols of the waterfront.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
-   ],
-   "do": [
-    "Photograph the clocktower from the promenade",
-    "Compare its facade with the HSBC Building"
-   ],
-   "visit": "15 min",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q10867684",
@@ -468,24 +442,8 @@
   },
   {
    "id": "Q2121198",
-   "verdict": "worth",
-   "name": "Waibaidu Bridge",
-   "local": "外白渡桥",
-   "cat": "architecture",
-   "why": "First all-steel bridge in China at the Suzhou Creek mouth, a film location and photo spot between the Bund and the old concessions.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Waibaidu_Bridge",
-    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html"
-   ],
-   "do": [
-    "Cross the truss bridge on foot",
-    "Photograph the Bund and creek junction",
-    "Watch boats pass below"
-   ],
-   "best": "Sunset",
-   "visit": "30 min",
-   "tip": "Combine with the north Bund promenade and Huangpu Park.",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
   },
   {
    "id": "Q3271039",

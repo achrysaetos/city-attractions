@@ -755,27 +755,6 @@
   },
   {
    "id": null,
-   "qid": "Q55694672",
-   "verdict": "worth",
-   "name": "Li Pagoda",
-   "local": "李塔",
-   "cat": "historic",
-   "img": "Li Ta.jpg",
-   "why": "A seven-storey brick-and-wood pagoda in Shihuandang, rebuilt in the Southern Song and repaired in Qing times, with Buddha carvings in its brickwork.",
-   "do": [
-    "Walk around the seven-storey brick pagoda",
-    "Look for Buddha carvings in the brickwork"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A1%94",
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20240823/5633cdee571e4140a7dabdd4fc240dc1.html",
-    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
    "qid": "Q141748850",
    "verdict": "worth",
    "name": "Guhua Park",

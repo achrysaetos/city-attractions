@@ -351,21 +351,8 @@
   },
   {
    "id": "Q15121188",
-   "verdict": "worth",
-   "name": "Dishui Lake",
-   "local": "滴水湖",
-   "cat": "nature",
-   "why": "A circular man-made lake anchors Lingang New City, near the China Maritime Museum.",
-   "do": [
-    "Walk the circular lake shore",
-    "Combine the lake with the Maritime Museum"
-   ],
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Nanhui"
-   ],
-   "visit": "1 hour",
-   "img": "Dishui Lake 1.jpg",
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q910848",

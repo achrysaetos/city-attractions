@@ -207,23 +207,8 @@
   },
   {
    "id": "Q23170",
-   "verdict": "worth",
-   "name": "Tomb of Lu Xun",
-   "local": "鲁迅墓",
-   "cat": "historic",
-   "img": "Grave of Luxun.jpg",
-   "why": "Lu Xun's 1956 tomb in the park's northwest corner carries Mao Zedong's calligraphy inscription, flanked by a bronze statue and trees planted by Zhou Enlai.",
-   "do": [
-    "Read Mao's calligraphy on the tombstone",
-    "Stand by the bronze statue and trees"
-   ],
-   "visit": "20 min",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Tomb_of_Lu_Xun",
-    "https://en.wikipedia.org/wiki/Lu_Xun_Park",
-    "https://en.wikivoyage.org/wiki/Shanghai/Hongkou"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q97174005",
@@ -399,23 +384,8 @@
   },
   {
    "id": "Q30136",
-   "verdict": "worth",
-   "name": "Yangshupu Waterworks",
-   "local": "杨树浦水厂",
-   "cat": "historic",
-   "why": "China's first waterworks opened in 1883 behind castle-like walls with turrets and crenellations, and still supplies the city.",
-   "do": [
-    "Walk the 535-metre pier beside the plant",
-    "Look at the castle-like gatehouses and walls"
-   ],
-   "visit": "30 min",
-   "tip": "The water museum opens by telephone appointment on Tuesdays",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Yangshupu_Waterworks",
-    "https://shanghaistorymap.com/walks/yangpu-riverside-walk/",
-    "https://www.shyp.gov.cn/shypq/myyp/20250314/476077.html"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
   },
   {
    "id": "Q10867766",
@@ -424,21 +394,8 @@
   },
   {
    "id": "Q10872322",
-   "verdict": "worth",
-   "name": "Former Shanghai City Government Building",
-   "local": "中华民国上海市政府大厦",
-   "cat": "historic",
-   "why": "Built in 1933 for Shanghai's special-city government in the Jiangwan civic centre, the old city hall now fronts the sport university campus.",
-   "do": [
-    "View the 1933 facade from inside the west gate"
-   ],
-   "visit": "30 min",
-   "tip": "The building is a university office block today; view it from outside",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Yangpu",
-    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%AB%8B%E5%9B%BE%E4%B9%A6%E9%A6%86"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
   },
   {
    "id": "Q17370521",
@@ -764,29 +721,6 @@
   },
   {
    "id": null,
-   "qid": "Q495015",
-   "verdict": "worth",
-   "name": "Fudan University",
-   "local": "复旦大学",
-   "cat": "historic",
-   "lat": 31.298889,
-   "lon": 121.499167,
-   "coords": "https://www.wikidata.org/wiki/Q495015",
-   "img": "Fudan university.jpg",
-   "why": "The main campus west of Wujiaochang holds the Guanghua Building and a statue of Mao Zedong inside the front gate.",
-   "do": [
-    "Walk Handan Road to the front gate",
-    "See the Guanghua Building and campus statue",
-    "Watch students play on the basketball courts"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Yangpu"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
    "qid": "Q131469234",
    "verdict": "worth",
    "name": "Green Hill",
@@ -804,48 +738,6 @@
     "https://www.shyp.gov.cn/shypq/myyp/20250314/476077.html"
    ],
    "level": "some"
-  },
-  {
-   "id": null,
-   "qid": "Q15920604",
-   "verdict": "worth",
-   "name": "Tian'ai Road",
-   "local": "甜爱路",
-   "cat": "neighborhood",
-   "img": "Love Mailbox Tian'ai Road.JPG",
-   "why": "A 520-metre tree-lined lane by Lu Xun Park carries love poems on its walls and a heart-shaped postbox at the corner.",
-   "do": [
-    "Read the love poems along the lane wall",
-    "Post a letter at the heart-shaped postbox"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-CityTour/20261019/f8161698f64043c89934ead771853a5b.html",
-    "https://zh.wikipedia.org/wiki/甜爱路",
-    "https://www.shobserver.cn/sgh/detail?id=4070085"
-   ],
-   "level": "look"
-  },
-  {
-   "id": null,
-   "qid": "Q109346191",
-   "verdict": "worth",
-   "name": "Hengfengli",
-   "local": "恒丰里",
-   "cat": "neighborhood",
-   "img": "Hengfengli Shanghai.JPG",
-   "why": "Nearly a hundred early-1920s shikumen houses on Shanyin Road still form one of Hongkou's oldest lane neighbourhoods.",
-   "do": [
-    "Walk the brick shikumen lanes from outside",
-    "Look closely at the early-1920s lane houses"
-   ],
-   "visit": "30 min",
-   "tip": "Treat the lane as a lived-in neighbourhood and view houses from the street",
-   "sources": [
-    "https://www.shhk.gov.cn/qyfwy/030002/030002002/030002002004/20211005/4f8fee9f-17fc-45a1-bace-ab4b91f179b0.html",
-    "https://zh.wikipedia.org/wiki/虹口区"
-   ],
-   "level": "look"
   },
   {
    "id": null,
