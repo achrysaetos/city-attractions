@@ -1,0 +1,62 @@
+[
+ {
+  "area": "hongkou-yangpu",
+  "name": "Royal Workshop of Chinese Brush and Ink",
+  "local": "笔墨宫坊"
+ },
+ {
+  "area": "hongkou-yangpu",
+  "name": "Fantasy Bubble",
+  "local": "皂梦空间"
+ },
+ {
+  "area": "hongkou-yangpu",
+  "name": "Minghua Sugar Factory Warehouse",
+  "local": "明华糖厂仓库"
+ },
+ {
+  "area": "huangpu",
+  "name": "Ningbo Tangyuan Shop",
+  "local": "宁波汤团店"
+ },
+ {
+  "area": "jingan",
+  "name": "Shanghai Printing Typeface Museum",
+  "local": "上海印刷字体博物馆"
+ },
+ {
+  "area": "minhang",
+  "name": "Maikejiang Cultural and Creative Park",
+  "local": "麦可将文创园"
+ },
+ {
+  "area": "minhang",
+  "name": "Reeb 1987 Creative Park",
+  "local": "力波1987创意园"
+ },
+ {
+  "area": "qingpu",
+  "name": "Hemu Water Street",
+  "local": "和睦水街"
+ },
+ {
+  "area": "qingpu",
+  "name": "Art-M Cultural and Creative Industry Park",
+  "local": "阿特麦文化创意产业园"
+ },
+ {
+  "area": "songjiang-jinshan-fengxian",
+  "name": "Jinshan Farmer Paintings Leisure Park",
+  "local": "金山农民画村"
+ },
+ {
+  "area": "songjiang-jinshan-fengxian",
+  "name": "Zhangze Lamb Food Street",
+  "local": "张泽羊肉非遗街区"
+ },
+ {
+  "area": "songjiang-jinshan-fengxian",
+  "name": "Yexie Intangible Heritage Experience Hall",
+  "local": "叶榭非遗体验馆"
+ }
+]
