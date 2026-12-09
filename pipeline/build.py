@@ -1,7 +1,7 @@
 import json, math, re, sys, unicodedata
 from pathlib import Path
 
-import categories, details, food, official
+import categories, details, food, official, research
 import cities
 from area import city_area
 from osm import area_ha, enclosures, fetch_osm, inside, locate_streets
@@ -54,9 +54,10 @@ class Place:
         self.from_register = False
         self.official = None  # the city register entry that lists it: {"name", "kind", "tier", "source", ...}
         self.food = None  # the food list's entry: {"name", "kind", "level", "eat", ...} (food.py)
+        self.research = None  # the research entry this place was added from or matched to (research.py)
 
     def coord(self):
-        for src in ("osm", "wikidata", "voyage", "food"):
+        for src in ("research", "osm", "wikidata", "voyage", "food"):
             if src in self.coords:
                 return self.coords[src]
 
@@ -245,6 +246,40 @@ def attach_food(places, entries, city):
         p.names["food"] = e["name"]
         if e.get("local"):
             p.names.setdefault("food_local", e["local"])
+    return out
+
+
+def attach_research(places, added, city):
+    """Add the places the research found that the candidates lack. An added entry is an existing place when it
+    shares its Wikidata id, or a name within 250 m (two areas may add the same place on their border)."""
+    wanted = [e["qid"] for e in added if e.get("qid")]
+    entities = fetch_entities(wanted, cities.label_langs(city)) if wanted else {}
+    labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
+    pool, out = list(places), []
+    for e in added:
+        ent = entities.get(e.get("qid"))
+        point = (e["lat"], e["lon"]) if "lat" in e else ent and ent["coord"]
+        if not point:
+            print(f"  research: no coordinates for {e['name']}", file=sys.stderr)
+            continue
+        names = {norm(n) for n in (e.get("name"), e.get("local")) if n}
+        p = next((q for q in pool if e.get("qid") and q.qid == e["qid"]), None) or next(
+            (q for q in pool if km(point, q.coord()) < 0.25 and names & full_names(q)), None)
+        if p is None:
+            p = Place()
+            p.qid = e.get("qid")
+            if ent:
+                p.entity = {**ent, "class_labels": [labels.get(c, "") for c in ent["instance_of"]]}
+                for l, v in ent["labels"].items():
+                    p.names.setdefault(f"wd:{l}", v)
+            pool.append(p)
+            out.append(p)
+        if not research.keep(p.research):
+            p.research = e
+        p.coords.setdefault("research", point)
+        p.names["research"] = e["name"]
+        if e.get("local"):
+            p.names.setdefault("research_local", e["local"])
     return out
 
 
@@ -835,6 +870,8 @@ def build(slug, city):
     lang = city["local_lang"]
     places, _ = gather(city, slug)
     places += attach_food(places, food.load(slug), city)
+    verdicts = research.load(slug)
+    places += attach_research(places, verdicts.added, city)
     pairs = []
     for p in places:
         if p.entity:
@@ -852,18 +889,28 @@ def build(slug, city):
     out, kept = [], []
     for p in places:
         cat = category(p)
-        if not worth_visiting(p, cat):
-            continue
         if {p.qid, *p.osm_ids} & gone:
             continue
         name = display_name(p, lang)
         if not name:
             continue
         pid = p.qid or (p.osm_ids[0] if p.osm_ids else (p.food or {}).get("key") or "wv:" + norm(name))
-        exp = judged.get(pid)
-        level = experience_level(exp, cat) if judged else None  # a city without an overlay keeps its scores
-        if level == "none":
-            continue
+        if verdicts:
+            r = verdicts.verdict(p, pid)
+            if not research.keep(r):
+                continue
+            p.research = r
+            cat, name = r.get("cat") or cat, r.get("name") or name
+            if "lat" in r:
+                p.coords["research"] = (r["lat"], r["lon"])
+            exp, level = None, None
+        else:
+            if not worth_visiting(p, cat):
+                continue
+            exp = judged.get(pid)
+            level = experience_level(exp, cat) if judged else None  # a city without an overlay keeps its scores
+            if level == "none":
+                continue
         lat, lon = p.coord()
         wiki = p.entity["wiki"].get("en") if p.entity else None
         kept.append((p, name))
@@ -876,7 +923,8 @@ def build(slug, city):
             "views": p.views,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
             "aka": aliases(p, name, city_names) + [d for d in (p.food or {}).get("dishes", [])][:10],
-            "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage), ("food", p.food)) if ok],
+            "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage), ("food", p.food),
+                                    ("research", p.research)) if ok],
             "_listed": bool(p.voyage),
             **({"level": level} if level else {}),
             **({"do": exp["do"]} if exp and exp.get("do") else {}),
@@ -892,10 +940,22 @@ def build(slug, city):
             for k in ("best", "visit", "tip", "hours", "since"):
                 if p.food.get(k) and not entry.get(k):
                     entry[k] = p.food[k]
+        if p.research:
+            entry.update(research.card(p.research))
+            entry["local"] = p.research.get("local") or entry.get("local")
+            if p.research.get("why"):
+                entry.pop("whySrc", None)
     ctx.save_sources()
 
-    lift_food(out, kept)
-    out.sort(key=lambda x: (-x["score"], x["id"]))
+    if verdicts:
+        unused = verdicts.unused()
+        if unused:
+            print(f"  research: {len(unused)} judged ids are no longer candidates: {', '.join(unused[:20])}", file=sys.stderr)
+        tier = {x["id"]: p.research["verdict"] for x, (p, _) in zip(out, kept)}
+        out.sort(key=lambda x: (research.ORDER[tier[x["id"]]], -x["score"], x["id"]))
+    else:
+        lift_food(out, kept)
+        out.sort(key=lambda x: (-x["score"], x["id"]))
     read = sorted(x["views"] for x in out if "wikidata" in x["src"] and x["views"])
     quiet_floor = read[len(read) // 4] if read else 0
     for i, x in enumerate(out):
@@ -906,7 +966,7 @@ def build(slug, city):
         # Without that bar a gem was as often a local shrine or pocket park as a real find.
         backed = bool(x.get("heritage")) or ("wikidata" in x["src"] and x["views"] >= quiet_floor)
         gem = listed and backed and x["views"] < GEM_MAX_VIEWS and x["rank"] > GEM_MIN_RANK
-        x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if gem else "spot"
+        x["tier"] = research.TIER[tier[x["id"]]] if verdicts else "icon" if x["rank"] <= ICONS else "gem" if gem else "spot"
     OUT.mkdir(parents=True, exist_ok=True)
     doc = {"city": slug, "name": city["name"], "center": city["center"], "bbox": city["bbox"], "places": out}
     (OUT / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))

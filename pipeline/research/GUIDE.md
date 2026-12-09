@@ -13,7 +13,8 @@ The traveller cares about two failures equally. Missing a place worth the trip i
 
 1. Judge every candidate. Every candidate `id` appears exactly once in your output, with a verdict.
 2. Find what is missing. Work through the area systematically: each neighbourhood, each source above, each kind of place (below). Add every place that earns `essential`, `gem` or `worth` and is not already a candidate. Search the candidates by English and local name before adding, so you do not add a duplicate.
-3. Run `python3 research/check.py <city> <area>` from `pipeline/` and fix everything it reports. Do not stop until it prints `ok`.
+3. Do not open anything under `pipeline/benchmarks/`. It is the independent yardstick the results are scored against.
+4. Run `python3 research/check.py <city> <area>` from `pipeline/` and fix everything it reports. Do not stop until it prints `ok`.
 
 ## Verdicts
 
