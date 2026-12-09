@@ -18,9 +18,7 @@ let checked = 0, disagreements = 0;
 for (const slug of ["tokyo", "shanghai"]) {
   const json = JSON.parse(readFileSync(new URL(`../public/data/${slug}.json`, import.meta.url), "utf8"));
   const { places } = parseCityData(slug, json);
-  // A trip shows only its places: every fifth place stands in for them.
-  const trip = (f) => ({ ...f, only: new Set(places.filter((_, i) => i % 5 === 0).map((p) => p.id)) });
-  for (const f of [...samples, ...samples.map((f) => shut(f, places)), ...samples.map((f) => trip(shut(f, places)))]) {
+  for (const f of [...samples, ...samples.map((f) => shut(f, places))]) {
     const compiled = featureFilter(toExpression(f));
     for (const p of places) {
       const feature = { type: 1, properties: { id: p.id, cat: p.cat, tier: p.tier } };

@@ -79,7 +79,7 @@ function rove(e: KeyboardEvent) {
 /** Sits right after the last pressed chip, so clearing never pushes the pressed chips off-screen. */
 function Reset() {
   return (
-    <button type="button" class="chip chip-reset" tabIndex={-1} aria-label="Clear filters" onClick={() => S.setFilters((f) => ({ ...NO_FILTERS, only: f.only }))}>
+    <button type="button" class="chip chip-reset" tabIndex={-1} aria-label="Clear filters" onClick={() => S.setFilters(() => NO_FILTERS)}>
       <span class="chip-face">
         <Icon name="close" size={16} />
       </span>

@@ -23,11 +23,9 @@ render(<App />, document.getElementById("ui")!);
 
 /** Offline at launch leaves the list and search working; the map comes up when the connection returns. */
 function bootMap(): void {
-  Promise.all([import("./map/MapController.ts"), loadFirstStyle(basemapStyle(dark.peek())), import("./map/savedLayer.ts"), import("./map/planLayer.ts"), import("maplibre-gl/dist/maplibre-gl.css")]).then(
-    ([{ MapController }, basemap, { installSavedLayer }, { installPlanLayer }]) => {
+  Promise.all([import("./map/MapController.ts"), loadFirstStyle(basemapStyle(dark.peek())), import("maplibre-gl/dist/maplibre-gl.css")]).then(
+    ([{ MapController }, basemap]) => {
       const controller = new MapController(document.getElementById("map")!, basemap);
-      installSavedLayer(controller.map);
-      installPlanLayer(controller.map);
       window.__wander.map = controller.map;
       controller.map.once("idle", () => setTimeout(registerServiceWorker, 1000));
     },

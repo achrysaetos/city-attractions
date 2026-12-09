@@ -22,23 +22,7 @@ export function parseRoute(hash: string, cities: readonly CityEntry[]): Route | 
   const city = parseCity(parts[0], cities);
   if (!city) return null;
   const id = parts[1];
-  return { city, placeId: id && id !== LIST && /^[\w-]{1,64}$/.test(id) ? (id as PlaceId) : null, via: "url" };
-}
-
-const LIST = "list";
-const ID = /^[\w-]{1,64}$/;
-
-/** "#/tokyo/list/Q1,Q2" is a list someone shared: the city and its place ids, in order. */
-export function parseSharedList(hash: string, cities: readonly CityEntry[]): { city: CitySlug; ids: PlaceId[] } | null {
-  const parts = hashParts(hash);
-  const city = parseCity(parts[0], cities);
-  if (!city || parts[1] !== LIST || !parts[2]) return null;
-  const ids = [...new Set(parts[2].split(",").filter((x) => ID.test(x)))].slice(0, 100) as PlaceId[];
-  return ids.length ? { city, ids } : null;
-}
-
-export function formatSharedList(city: CitySlug, ids: readonly PlaceId[]): string {
-  return `#/${city}/${LIST}/${ids.join(",")}`;
+  return { city, placeId: id && /^[\w-]{1,64}$/.test(id) ? (id as PlaceId) : null, via: "url" };
 }
 
 export function parseCity(s: string | null | undefined, cities: readonly CityEntry[]): CitySlug | null {

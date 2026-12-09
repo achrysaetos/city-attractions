@@ -123,7 +123,7 @@ export const explore = computed(() => {
   return { items, mustSee, gems, shut };
 });
 
-export const chipCounts = computed(() => counts(data.value?.places ?? [], { ..._filters.value, only: null }));
+export const chipCounts = computed(() => counts(data.value?.places ?? [], _filters.value));
 
 export function detentPx(d: Detent, l: Layout = _layout.value): number {
   if (d === "peek") return l.peek;

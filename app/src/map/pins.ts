@@ -112,10 +112,8 @@ const textPaint = (dark: boolean) =>
 
 const restDisc: ExpressionSpecification = ["match", ["get", "lvl"], "gem", LEVELS.gem.disc, "top", LEVELS.top.disc, LEVELS.more.disc];
 
-/** Gem names from z12, the rest from z13; one zoom sooner when a filter has thinned the map, and every
- *  name at once when the map shows only a trip's few dozen places. */
+/** Gem names from z12, the rest from z13; one zoom sooner when a filter has thinned the map. */
 export function restText(f: Filters): ExpressionSpecification {
-  if (f.only) return ["get", "label"];
   const z = f.gemsOnly || f.cats !== "all" ? 11 : 12;
   return ["step", ["zoom"], "", z, ["case", tierIs("gem"), ["get", "label"], ""], z + 1, ["get", "label"]];
 }

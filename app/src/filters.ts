@@ -10,13 +10,11 @@ export type Filters = {
   /** "Open now": the places whose listed hours say they're shut at this minute, or null when off.
    *  Places with no hours, or hours the app can't read, stay: unknown is not closed. */
   readonly closed: ReadonlySet<string> | null;
-  /** A trip's places, when the map shows only those; null otherwise. Set by the trip, not by chips. */
-  readonly only: ReadonlySet<string> | null;
 };
 
-export const NO_FILTERS: Filters = { cats: "all", gemsOnly: false, closed: null, only: null };
+export const NO_FILTERS: Filters = { cats: "all", gemsOnly: false, closed: null };
 
-export const isActive = (f: Filters): boolean => f.cats !== "all" || f.gemsOnly || f.closed !== null || f.only !== null;
+export const isActive = (f: Filters): boolean => f.cats !== "all" || f.gemsOnly || f.closed !== null;
 
 export const isPressed = (f: Filters, cat: Category): boolean => f.cats !== "all" && f.cats.has(cat);
 
@@ -34,7 +32,6 @@ export const toggleGems = (f: Filters): Filters => ({ ...f, gemsOnly: !f.gemsOnl
 export function matches(p: Pick<Place, "id" | "cat" | "tier">, f: Filters): boolean {
   if (f.gemsOnly && p.tier !== "gem") return false;
   if (f.closed?.has(p.id)) return false;
-  if (f.only && !f.only.has(p.id)) return false;
   return f.cats === "all" || f.cats.has(p.cat);
 }
 
@@ -44,7 +41,6 @@ export function toExpression(f: Filters): ExpressionSpecification {
   if (f.gemsOnly) parts.push(["==", ["get", "tier"], "gem"]);
   if (f.cats !== "all") parts.push(["in", ["get", "cat"], ["literal", [...f.cats]]]);
   if (f.closed?.size) parts.push(["!", ["in", ["get", "id"], ["literal", [...f.closed]]]]);
-  if (f.only) parts.push(["in", ["get", "id"], ["literal", [...f.only]]]);
   return ["all", true, ...parts];
 }
 

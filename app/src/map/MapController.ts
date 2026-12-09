@@ -51,7 +51,7 @@ export class MapController {
       pitchWithRotate: false,
       dragRotate: false,
       touchPitch: false,
-      attributionControl: { compact: true, customAttribution: "Places: OpenStreetMap, Wikidata, Wikivoyage (CC BY-SA) · Walking routes: OSRM, FOSSGIS" },
+      attributionControl: { compact: true, customAttribution: "Places: OpenStreetMap, Wikidata, Wikivoyage (CC BY-SA)" },
       fadeDuration: 250,
     });
     this.map.touchZoomRotate.disableRotation();
