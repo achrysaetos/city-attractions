@@ -22,11 +22,12 @@ class Research:
         return bool(self.by_id or self.added)
 
     def verdict(self, p, pid):
-        """The entry that judges this place: its own, else an added entry that turned out to be this place."""
-        e = self.by_id.get(pid) or (p.research if p.research else None)
-        if e and e.get("id"):
-            self.used.add(e["id"])
-        return e
+        """The entry that judges this place. An added entry that turned out to be this place wins over the
+        place's own skip: that skip is usually a `dup` pointing at the very entry that was added."""
+        own = self.by_id.get(pid)
+        if own:
+            self.used.add(pid)
+        return own if keep(own) or not keep(p.research) else p.research
 
     def unused(self):
         return sorted(set(self.by_id) - self.used)

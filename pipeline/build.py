@@ -823,7 +823,7 @@ def display_name(p, lang):
         return plain  # the garden inside Meiji Shrine, not a second "Meiji Shrine"; but not "Tokyo Opera City Tower"
     if guide or wiki:
         return guide or wiki
-    for k in ("name:en", "name", f"wd:{lang}"):
+    for k in ("name:en", "name", f"wd:{lang}", "research"):
         if p.names.get(k):
             return p.names[k]
 
@@ -935,6 +935,10 @@ def build(slug, city):
     ctx.save_sources()
 
     if verdicts:
+        shown = {id(p.research) for p, _ in kept}
+        lost = [e["name"] for e in verdicts.added if research.keep(e) and id(e) not in shown]
+        if lost:
+            print(f"  research: {len(lost)} added places are not on the map: {', '.join(lost)}", file=sys.stderr)
         unused = verdicts.unused()
         if unused:
             print(f"  research: {len(unused)} judged ids are no longer candidates: {', '.join(unused[:20])}", file=sys.stderr)
