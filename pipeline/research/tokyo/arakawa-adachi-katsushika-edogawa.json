@@ -16,7 +16,7 @@
      "tip": "Last admission is 16:30 and simulators finish at 16:40.",
      "hours": "10:00–17:00, closed Mon", "fee": "Adult ¥220, child ¥100",
      "sources": ["https://en.wikivoyage.org/wiki/Tokyo/East", "https://www.chikahaku.jp/en/musguide.html"]},
-    {"id": "Q11534647", "verdict": "gem", "name": "Shibamata", "local": "柴又", "cat": "neighborhood",
+    {"id": "Q11534647", "verdict": "worth", "name": "Shibamata", "local": "柴又", "cat": "neighborhood",
      "why": "A shitamachi neighbourhood preserved around a temple approach of dango shops and river-fish restaurants, and the home town of Tora-san in the Otoko wa Tsurai yo films.",
      "do": ["Snack along the Taishakuten approach street", "Visit Taishakuten and its wood carvings", "Walk to the Edogawa riverbank and ferry"],
      "best": "Late morning, when the approach shops are open", "visit": "Half a day",
@@ -223,6 +223,12 @@
      "best": "Clear days, and evenings before 21:30", "visit": "30 min",
      "tip": "The observation elevator runs from 9:00 to 21:30, weather permitting.",
      "hours": "9:00–21:30 observation elevator",
-     "sources": ["https://www.towerhall.jp/facility/"]}
+     "sources": ["https://www.towerhall.jp/facility/"]},
+    {"id": null, "verdict": "gem", "name": "Nomiya Yokochō", "local": "飲み屋横丁", "cat": "food",
+     "geocode": "北千住飲み屋横丁",
+     "why": "A less touristy yokocho in Kita-Senju packs traditional bars into a claustrophobic alley of small drinking shops.",
+     "do": ["Bar-hop the tiny traditional bars", "Eat skewers in the alley"],
+     "best": "Evenings", "visit": "1 hour",
+     "sources": ["https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"]}
   ]
 }

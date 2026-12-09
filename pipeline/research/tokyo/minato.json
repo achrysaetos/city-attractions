@@ -67,7 +67,7 @@
   },
   {
    "id": "Q211861",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "Odaiba",
    "local": "お台場",
    "cat": "neighborhood",
@@ -82,7 +82,8 @@
    "tip": "Palette Town attractions closed in 2022; check what is open before going.",
    "sources": [
     "https://www.japan-guide.com/e/e3008.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba",
+    "https://www.japan-guide.com/e/e2164.html"
    ]
   },
   {
@@ -126,7 +127,7 @@
   },
   {
    "id": "Q1071084",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "Roppongi Hills",
    "local": "六本木ヒルズ",
    "cat": "architecture",
@@ -141,7 +142,8 @@
    "tip": "Mori Art Museum and City View tickets are linked.",
    "sources": [
     "https://www.japan-guide.com/e/e3031.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
+    "https://www.lonelyplanet.com/japan/tokyo/things-to-do"
    ]
   },
   {
@@ -1459,6 +1461,43 @@
     "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/nodaiwa-azabu-Iikura-honten-1194124",
     "https://www.timeout.com/tokyo/restaurants/nodaiwa"
    ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Gonpachi Nishi-Azabu",
+   "local": "権八西麻布",
+   "cat": "food",
+   "why": "A castle-like izakaya at the Nishi-Azabu crossing serves yakitori, grilled pork and soba in a rustic hall.",
+   "do": [
+    "Sit in the main hall or a private booth",
+    "Try yakitori and country-style dishes",
+    "Eat at the third-floor sushi restaurant"
+   ],
+   "best": "Evenings",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/gonpachi"
+   ],
+   "geocode": "権八西麻布"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Ramen Jirō Mita Main Shop",
+   "local": "ラーメン二郎三田本店",
+   "cat": "food",
+   "why": "The flagship shop of the Jiro ramen style serves huge bowls of thick noodles, fatty pork and salty broth to a devoted queue.",
+   "do": [
+    "Order the small ramen with garlic",
+    "Join the queue outside the Mita shop"
+   ],
+   "visit": "30 min",
+   "tip": "Portions are very large even for the small bowl.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ramen_Jiro"
+   ],
+   "geocode": "ラーメン二郎三田本店"
   }
  ]
 }

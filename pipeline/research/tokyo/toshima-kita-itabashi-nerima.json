@@ -1,330 +1,1193 @@
 {
-  "city": "tokyo",
-  "area": "toshima-kita-itabashi-nerima",
-  "places": [
-    {"id": "Q602942", "verdict": "worth", "name": "Sunshine 60", "local": "サンシャイン60", "cat": "view",
-     "why": "A 251-metre observatory in the sky-park style, with clear-day views toward Mt. Fuji and a panorama of Shinjuku towers after dark.",
-     "do": ["Take the lift to the 60th floor", "Look for Mt. Fuji on a clear day", "Return after dark for the city lights"],
-     "best": "Clear winter days; evenings for lights", "visit": "45 min – 1 hour",
-     "tip": "Prices vary by day, so check the date rate before going in.",
-     "hours": "11:00-21:00 (seasonal)", "fee": "¥700-1,200 depending on day",
-     "sources": ["https://www.gotokyo.org/en/spot/447/index.html", "https://www.japan-guide.com/e/e3038.html", "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro"]},
-    {"id": "Q3082256", "verdict": "worth", "name": "Kyū-Furukawa Teien", "local": "旧古河庭園", "cat": "nature",
-     "why": "A stone mansion by Josiah Conder above a rose terrace, with a Japanese garden of ponds and waterfalls on the slope below.",
-     "do": ["Tour the Western-style mansion rooms", "Walk the rose terrace in May", "Stroll the pond garden below"],
-     "best": "May to early summer for roses", "visit": "1 hour",
-     "tip": "The mansion has separate opening hours and admission from the garden.",
-     "hours": "9:00-17:00, entry to 16:30", "fee": "¥150; mansion admission extra",
-     "sources": ["https://www.tokyo-park.or.jp/park/format/index034.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html", "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro"]},
-    {"id": "Q542366", "verdict": "worth", "name": "Ikebukuro", "local": "池袋", "cat": "neighborhood",
-     "why": "Tokyo's busiest northern sub-centre, where department-store flagships, anime shops and cheap ramen lanes crowd around the station.",
-     "do": ["Browse animate and the Otome Road shops", "Eat a bowl of ramen on the east side", "Ride up Sunshine 60 for the view"],
-     "visit": "Half a day",
-     "tip": "Seibu is at the east exit and Tobu at the west exit, opposite to expectations.",
-     "sources": ["https://www.japan-guide.com/e/e3038.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"]},
-    {"id": "Q3541298", "verdict": "worth", "name": "Jujo", "local": "十条", "cat": "neighborhood",
-     "why": "A working neighbourhood shotengai with low prices, croquette stalls and the everyday bustle of a northern Tokyo shopping street.",
-     "do": ["Snack through Jujo Ginza shopping street", "Buy croquettes and fried snacks", "Watch taishu engeki at Shinohara Engeijo"],
-     "visit": "1-2 hours",
-     "sources": ["https://kanko.city.kita.lg.jp/en/oji-en"]},
-    {"id": "Q117148543", "verdict": "worth", "name": "Warner Bros Studio Tour Tokyo - The Making of Harry Potter", "local": "ワーナー ブラザース スタジオツアー東京 - メイキング・オブ・ハリー・ポッター", "cat": "entertainment",
-     "why": "Walk-through film sets from the Harry Potter series on the former Toshimaen amusement park site, a 20-minute ride from Ikebukuro.",
-     "do": ["Walk through recreated film sets", "Try green-screen broomstick photos", "Look at costumes and props on display"],
-     "visit": "Half a day",
-     "tip": "Tickets must be bought in advance for a set date and entry slot; they are not sold at the gate.",
-     "fee": "¥6,300-7,300 depending on day",
-     "sources": ["https://www.japan-guide.com/e/e3056.html", "https://www.wbstudiotour.jp/en/"]},
-    {"id": "Q1956181", "verdict": "skip", "skip": "Concert hall; entry only for performances"},
-    {"id": "Q1457455", "verdict": "worth", "name": "Zoshigaya Cemetery", "local": "雑司ヶ谷霊園", "cat": "historic",
-     "why": "A 10-hectare tree-shaded cemetery holding the graves of Soseki, Hearn, Nagai Kafu and Manjiro, used by locals as a quiet stroll.",
-     "do": ["Find the graves of Soseki and Hearn", "Walk the ginkgo and zelkova avenues", "Pick up the cemetery map before strolling"],
-     "best": "Spring green and autumn colour", "visit": "45 min – 1 hour",
-     "tip": "Keep voices down and stay on paths; the cemetery is a burial place, not a park.",
-     "sources": ["https://ja.wikipedia.org/wiki/豊島区", "https://en.wikivoyage.org/wiki/Tokyo/Toshima", "https://www.city.toshima.lg.jp/132/miryoku/shiru/jinja/zoshigaya-reien.html"]},
-    {"id": "Q6587321", "verdict": "worth", "name": "Kogan-ji Temple", "local": "高岩寺", "cat": "religious",
-     "why": "The Sugamo temple of the Togenuki Jizo, where visitors wash the Arai Kannon statue and press the wet part to an ailing body part.",
-     "do": ["Wash the Arai Kannon with a small towel", "Press the towel to the painful spot", "Join the festival mood on the 4th, 14th or 24th"],
-     "best": "Festival days: the 4th, 14th and 24th", "visit": "30 min",
-     "sources": ["https://www.japan-guide.com/e/e3066.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/sugamo/index.html"]},
-    {"id": "Q901172", "verdict": "worth", "name": "Asukayama Park", "local": "飛鳥山公園", "cat": "nature",
-     "why": "A hill park planted with about 650 cherry trees by Shogun Tokugawa Yoshimune, among Japan's first public parks and a classic hanami ground.",
-     "do": ["Picnic under the cherry trees in spring", "Ride the free monorail up from Oji Station", "Visit the Paper Museum and Shibusawa sites"],
-     "best": "Late March to early April for cherry blossom", "visit": "1-2 hours",
-     "tip": "The south side holds three museums; pair one museum visit with the blossom walk.",
-     "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/1191/index.html", "https://www.gotokyo.org/en/story/walks-and-tours/oji", "https://kanko.city.kita.lg.jp/en/oji-en"]},
-    {"id": "Q11635923", "verdict": "worth", "name": "Akabane", "local": "赤羽", "cat": "neighborhood",
-     "why": "A retro northern neighbourhood whose lantern-lit alleys by the east exit fill with workers drinking and eating from early afternoon.",
-     "do": ["Drink in the Akabane Ichibangai alleys", "Stroll north to the Arakawa riverbank", "Visit Asukayama Park and Oji by tram"],
-     "visit": "Half a day",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html", "https://www.gotokyo.org/en/spot/90/index.html"]},
-    {"id": "Q97211826", "verdict": "skip", "skip": "Supermarket chain headquarters"},
-    {"id": "Q5364305", "verdict": "worth", "name": "Namja Town", "local": "ナンジャタウン", "cat": "entertainment",
-     "why": "An indoor Showa-style townscape in Sunshine City built around gyoza from across Japan and a dedicated dessert alley.",
-     "do": ["Sample gyoza at the Gyoza Stadium", "Graze the dessert alley shops", "Ride the small indoor attractions"],
-     "visit": "2-3 hours",
-     "tip": "An entry ticket suits a food-focused visit; rides cost extra.",
-     "hours": "10:00-21:00, entry to 20:00", "fee": "¥1,200 entry; ¥3,700 with rides",
-     "sources": ["https://www.gotokyo.org/en/spot/626/index.html", "https://www.japan-guide.com/e/e3038.html"]},
-    {"id": "Q11555197", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q11520109", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q11605492", "verdict": "worth", "name": "Paper Museum", "local": "紙の博物館", "cat": "museum",
-     "why": "The museum of Japan's first Western-style paper industry, with washi displays and weekend hands-on papermaking in the birthplace of the trade.",
-     "do": ["Try weekend papermaking and make a postcard", "Trace washi from ancient times to today", "See the industrial heritage collection"],
-     "visit": "1 hour",
-     "tip": "Papermaking classes run on weekends; postcard reception is early afternoon.",
-     "sources": ["https://kanko.city.kita.lg.jp/en/oji-en", "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html", "https://papermuseum.jp/"]},
-    {"id": "Q6631678", "verdict": "skip", "skip": "Ordinary neighbourhood park"},
-    {"id": "Q55533542", "verdict": "gem", "name": "Jiyu Gakuen Myonichikan", "local": "自由学園明日館", "cat": "architecture",
-     "why": "Frank Lloyd Wright's 1921 schoolhouse around a lawn court, built in geometric timber patterns instead of stained glass to cut costs.",
-     "do": ["Join the afternoon building tour", "Look at the geometric hall windows", "Visit the Wright mini-museum upstairs"],
-     "visit": "1 hour",
-     "tip": "Check the tour calendar before going; rooms are also rented for events.",
-     "hours": "10:00-16:00 Tue-Fri; check tour days", "fee": "¥500",
-     "sources": ["https://www.gotokyo.org/en/spot/563/index.html", "https://jiyu.jp/en", "https://jiyu.jp/en/tour"]},
-    {"id": "Q52728642", "verdict": "skip", "skip": "Minor local shrine"},
-    {"id": "Q11447015", "verdict": "skip", "skip": "Minor temple; ghost legend only"},
-    {"id": "Q11532638", "verdict": "skip", "skip": "Bridge on a busy road"},
-    {"id": "Q11579601", "verdict": "skip", "skip": "Minor local shrine"},
-    {"id": "Q28154514", "verdict": "skip", "skip": "Small ward forest"},
-    {"id": "Q28154526", "verdict": "skip", "skip": "Sports park"},
-    {"id": "Q4388784", "verdict": "worth", "name": "Shakujii Park", "local": "石神井公園", "cat": "nature",
-     "why": "One of Tokyo's largest urban parks, centred on Sanpoji and Shakujii ponds with woodland paths, waterfowl and spring cherry blossom.",
-     "do": ["Rent a swan boat on Shakujii Pond", "Walk the Sanpoji Pond woodland paths", "Picnic under cherry trees in spring"],
-     "best": "Late March to early April for blossom", "visit": "2-3 hours",
-     "tip": "No fixed opening hours; ponds and castle ruins are spread across a large site.",
-     "sources": ["https://www.gotokyo.org/en/spot/433/index.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"]},
-    {"id": "Q11475353", "verdict": "skip", "skip": "Minor floodgate relic"},
-    {"id": "Q5158903", "verdict": "skip", "skip": "Small specialist memorial garden"},
-    {"id": "Q11250698", "verdict": "worth", "name": "Sunshine Aquarium", "local": "サンシャイン水族館", "cat": "entertainment",
-     "why": "A rooftop aquarium above Ikebukuro where penguins glide overhead against the city skyline and jellyfish drift through a lit tunnel.",
-     "do": ["Watch penguins from below the overhead tank", "Walk the jellyfish tunnel", "See sea lions in the Aqua Ring tank"],
-     "visit": "1-2 hours",
-     "tip": "Opening hours vary by season, so check the official calendar before going.",
-     "hours": "Hours vary by season", "fee": "¥2,600-3,200 depending on season",
-     "sources": ["https://www.gotokyo.org/en/spot/32/index.html", "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro", "https://www.timeout.com/tokyo/attractions/sunshine-aquarium"]},
-    {"id": "Q11533893", "verdict": "worth", "name": "Somei Cemetery", "local": "染井霊園", "cat": "historic",
-     "why": "A quiet cemetery holding the Mito Tokugawa graves and poets Futabatei Shimei and Takamura Kotaro, busiest under spring cherry blossom.",
-     "do": ["Find the graves of the writers buried here", "Walk the grounds in cherry blossom season"],
-     "best": "Late March to early April", "visit": "30-45 min",
-     "tip": "Treat the grounds as a burial place and keep to quiet paths.",
-     "sources": ["https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro", "https://ja.wikipedia.org/wiki/豊島区"]},
-    {"id": "Q1048740", "verdict": "worth", "name": "Ancient Orient Museum", "local": "古代オリエント博物館", "cat": "museum",
-     "why": "A Sunshine City museum of Mesopotamia and the ancient Near East, with touch-and-learn maps and rotating special exhibitions.",
-     "do": ["Try the touch-and-learn ancient maps", "Browse permanent Near Eastern collections", "Catch a special exhibition in season"],
-     "visit": "1 hour",
-     "tip": "Special exhibitions carry separate admission from the permanent collection.",
-     "hours": "10:00-17:00, last entry 16:30", "fee": "¥900 adults (permanent collection)",
-     "sources": ["https://aom-tokyo.com/english/"]},
-    {"id": "Q11254595", "verdict": "skip", "skip": "Part of Asukayama Park museum cluster"},
-    {"id": "Q11367409", "verdict": "skip", "skip": "Only a signboard remains"},
-    {"id": "Q2913606", "verdict": "skip", "skip": "Industrial waste plant"},
-    {"id": "Q11573004", "verdict": "skip", "skip": "Neighbourhood shrine by Asukayama Park"},
-    {"id": "Q11271573", "verdict": "skip", "skip": "Ordinary metropolitan park"},
-    {"id": "Q106836814", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q108134015", "verdict": "skip", "skip": "Railway level crossing"},
-    {"id": "Q52729136", "verdict": "skip", "skip": "Minor local shrine"},
-    {"id": "Q96707302", "verdict": "gem", "name": "Toshima City Tokiwaso Manga Museum", "local": "豊島区立トキワ荘マンガミュージアム", "cat": "museum",
-     "why": "The recreated apartment where Tezuka, Fujiko F. Fujio and Ishinomori lived, with rooms rebuilt down to the creaking staircase.",
-     "do": ["Tour the recreated manga artists' rooms", "Hear the rebuilt creaking staircase", "See displays on the artists who lived there"],
-     "visit": "1 hour",
-     "tip": "Entry is reservation-priority; same-day admission depends on capacity.",
-     "hours": "10:00-18:00, last entry 17:30",
-     "sources": ["https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro", "https://tokiwasomm.jp/"]},
-    {"id": "Q11552247", "verdict": "worth", "name": "Ikebukuro Nishiguchi Park", "local": "池袋西口公園", "cat": "neighborhood",
-     "why": "The west-exit plaza of Ikebukuro, rebuilt with the ring-shaped Global Ring stage for open-air concerts and festivals.",
-     "do": ["Watch an open-air concert at Global Ring", "Meet by the big ring after dark"],
-     "visit": "30 min",
-     "tip": "Events run at various times; check the stage programme on arrival.",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"]},
-    {"id": "Q11573006", "verdict": "worth", "name": "Oji Inari-jinja", "local": "王子稲荷神社", "cat": "religious",
-     "why": "A fox shrine in Oji known for its rows of fox statues and the New Year's Eve Kitsune-no-Gyoretsu parade in fox costume and makeup.",
-     "do": ["See the fox statues at the shrine", "Join the fox parade on New Year's Eve", "Get fox face painting for the parade"],
-     "best": "New Year's Eve for the fox parade", "visit": "20-30 min",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html", "https://kanko.city.kita.lg.jp/en/oji-en"]},
-    {"id": "Q11608080", "verdict": "skip", "skip": "Castle site without remains"},
-    {"id": "Q11485416", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q11527573", "verdict": "skip", "skip": "Ordinary small park"},
-    {"id": "Q11646320", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q11558567", "verdict": "skip", "skip": "Ordinary metropolitan park"},
-    {"id": "Q11369831", "verdict": "worth", "name": "Joren-ji Temple", "local": "乗蓮寺", "cat": "religious",
-     "why": "Home to the 13-metre bronze Tokyo Daibutsu, the third-largest Buddha statue in Japan when completed, in a quiet Akatsuka precinct.",
-     "do": ["Stand before the 13-metre bronze Buddha", "Combine with Akatsuka Park nearby"],
-     "visit": "30-45 min",
-     "hours": "9:00-16:00, last entry 15:45",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html", "https://itabashi-kanko.jp/see?tanslate_lng=en", "https://www.tokyo-daibutsu.com/"]},
-    {"id": "Q11400774", "verdict": "skip", "skip": "Municipal office building"},
-    {"id": "Q9011001", "verdict": "skip", "skip": "Small municipal botanical garden"},
-    {"id": "Q11608086", "verdict": "skip", "skip": "Part of Hakusan Shrine precincts"},
-    {"id": "Q11355120", "verdict": "skip", "skip": "Minor temple inside Shakujii Park"},
-    {"id": "Q11396206", "verdict": "worth", "name": "Philatelic Museum", "local": "切手の博物館", "cat": "museum",
-     "why": "A rare stamp museum holding about 350,000 kinds of stamps, shown in themed exhibitions that change every few months.",
-     "do": ["Make a collage from old stamps at a workshop", "Browse a themed stamp exhibition", "Visit the specialist stamp library"],
-     "visit": "45 min – 1 hour",
-     "tip": "Workshops run on the third Sunday of the month.",
-     "hours": "10:30-17:00; closed Mon", "fee": "¥200",
-     "sources": ["https://www.gotokyo.org/en/spot/347/index.html", "https://kitte-museum.jp/english/"]},
-    {"id": "Q116842873", "verdict": "worth", "name": "Mejiro Garden", "local": "目白庭園", "cat": "nature",
-     "why": "A compact strolling garden by Mejiro Station with a pond, small waterfall, teahouse and floating pavilion in changing seasonal planting.",
-     "do": ["Stroll to the waterfall and teahouse", "Sit on the banks of the central pond", "Visit in weeping-cherry or maple season"],
-     "visit": "30-45 min",
-     "hours": "9:00-17:00 (seasonal evenings to 19:00)",
-     "sources": ["https://www.gotokyo.org/en/spot/644/index.html", "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"]},
-    {"id": "Q18337440", "verdict": "worth", "name": "Toei Animation Museum", "local": "東映アニメーションミュージアム", "cat": "museum",
-     "why": "An interactive museum on the Toei studio lot in Oizumi, with production drawings and cels from the studio's earliest works to today.",
-     "do": ["Search the title panels for favourite series", "See original drawings and production materials", "Browse the museum shop for studio goods"],
-     "visit": "1 hour",
-     "tip": "Check the opening calendar first; Wednesdays and irregular days are closed.",
-     "hours": "11:00-16:00; closed Wed", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/1697/index.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"]},
-    {"id": "Q3915272", "verdict": "worth", "name": "Zoshigaya Missionary Museum", "local": "雑司が谷旧宣教師館", "cat": "architecture",
-     "why": "A 1907 Carpenter Gothic house built by an American missionary, the ward's oldest wooden Western-style building, preserved with its church office.",
-     "do": ["Tour the 1907 missionary house", "See the Carpenter Gothic dormers and clapboard walls", "Combine with Kishimojindo Temple nearby"],
-     "visit": "30 min",
-     "tip": "Free entry makes this an easy stop on the Zoshigaya temple walk.",
-     "hours": "9:00-16:30; closed Mon", "fee": "Free",
-     "sources": ["https://www.city.toshima.lg.jp/bunka/bunka/shiryokan/kyusenkyoshikan/", "https://zoushigaya-mirai.tokyo/guide"]},
-    {"id": "Q118233280", "verdict": "skip", "skip": "Ordinary park on castle site"},
-    {"id": "Q11271822", "verdict": "worth", "name": "Chihiro Art Museum Tokyo", "local": "ちひろ美術館・東京", "cat": "museum",
-     "why": "The world's first picture-book museum, devoted to Chihiro Iwasaki and illustrators from around the world, with a cafe facing the courtyard garden.",
-     "do": ["See original picture-book artwork", "Read in the picture-book cafe", "Stroll the neighbourhood Chihiro loved"],
-     "visit": "1 hour",
-     "sources": ["https://chihiro.jp/tokyo/", "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"]},
-    {"id": "Q6629664", "verdict": "skip", "skip": "Ordinary park with castle-site remains"},
-    {"id": "Q11481344", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q11608069", "verdict": "skip", "skip": "Small ward art museum"},
-    {"id": "Q17221056", "verdict": "skip", "skip": "Ordinary metropolitan park"},
-    {"id": "Q22124501", "verdict": "worth", "name": "Oizumi Anime Gate", "local": "大泉アニメゲート", "cat": "historic",
-     "why": "Life-size bronze statues of Astro Boy, Joe Yabuki, Maetel and Lum at Oizumi-gakuen Station mark Nerima as the birthplace of TV anime.",
-     "do": ["Photograph the life-size bronze characters", "Start an Oizumi anime walk at the north exit"],
-     "visit": "15 min",
-     "tip": "Combine with the Toei Animation Museum in Oizumi.",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html", "https://www.sportsjourney.jp/routes/route-24"]},
-    {"id": "Q11263157", "verdict": "worth", "name": "Banknote & Postage Stamp Museum", "local": "お札と切手の博物館", "cat": "museum",
-     "why": "A free museum beside the National Printing Bureau factory where anti-counterfeiting technology can be seen at work on real banknotes.",
-     "do": ["See anti-counterfeiting technology at work", "Browse permanent and special exhibitions"],
-     "visit": "45 min – 1 hour",
-     "hours": "9:30-17:00; closed Mon", "fee": "Free",
-     "sources": ["https://www.npb.go.jp/museum/", "https://kanko.city.kita.lg.jp/en/oji-en"]},
-    {"id": "Q97189034", "verdict": "skip", "skip": "Minor local shrine"},
-    {"id": "Q11493944", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q11607669", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q4700365", "verdict": "skip", "skip": "Small municipal botanical garden"},
-    {"id": "Q11577225", "verdict": "skip", "skip": "Small ward memorial museum"},
-    {"id": "Q11401205", "verdict": "skip", "skip": "Part of Asukayama Park museum cluster"},
-    {"id": "Q11448881", "verdict": "skip", "skip": "University museum of narrow interest"},
-    {"id": "Q11532663", "verdict": "skip", "skip": "Ward art museum"},
-    {"id": "Q11532661", "verdict": "skip", "skip": "Local science education hall"},
-    {"id": "Q42312615", "verdict": "skip", "skip": "Small streamside neighbourhood park"},
-    {"id": "Q104696866", "verdict": "skip", "skip": "Small ward history museum"},
-    {"id": "Q104804792", "verdict": "skip", "skip": "Earthen milestone mounds by a road"},
-    {"id": "Q104698258", "verdict": "skip", "skip": "Small ward history museum"},
-    {"id": "n251055430", "verdict": "skip", "skip": "Craft gallery-shop showroom"},
-    {"id": "wv:akasuimon", "verdict": "skip", "skip": "Same floodgate as Old Iwabuchi Sluice Gates"},
-    {"id": "Q111121654", "verdict": "skip", "skip": "Hotel"},
-    {"id": "wv:ikefukuro", "verdict": "skip", "skip": "Meeting-point statue in the station"},
-    {"id": "wv:manten", "verdict": "skip", "skip": "Planetarium inside Sunshine City complex"},
-    {"id": "wv:stageup", "verdict": "skip", "skip": "Karaoke box"},
-    {"id": "Q137374855", "verdict": "skip", "skip": "Small ward river museum"},
-    {"id": "Q104708375", "verdict": "skip", "skip": "University museum"},
-    {"id": "n10099374041", "verdict": "skip", "skip": "University research centre"},
-    {"id": "n12067181245", "verdict": "skip", "dup": "Q602942"},
-    {"id": "n12630065206", "verdict": "skip", "skip": "Minor historic marker"},
-    {"id": "n12882801890", "verdict": "skip", "skip": "Small biography museum"},
-    {"id": "n13253798201", "verdict": "skip", "skip": "Small private toy museum"},
-    {"id": "n13321786436", "verdict": "skip", "skip": "Character attraction inside Sunshine City"},
-    {"id": "n1420767194", "verdict": "skip", "skip": "Small local art museum"},
-    {"id": "n1420771385", "verdict": "skip", "skip": "Private museum by appointment"},
-    {"id": "n1420774587", "verdict": "skip", "skip": "Small local art museum"},
-    {"id": "n1420781066", "verdict": "skip", "skip": "Small specialist museum"},
-    {"id": "n1420789338", "verdict": "skip", "skip": "Small memorial art museum"},
-    {"id": "n1420796057", "verdict": "skip", "skip": "Small local history room"},
-    {"id": "n2467725074", "verdict": "skip", "skip": "Small local folk museum"},
-    {"id": "n4379340492", "verdict": "skip", "skip": "Commercial facility"},
-    {"id": "n4434538192", "verdict": "skip", "skip": "Commercial building"},
-    {"id": "n6018196685", "verdict": "skip", "skip": "Disaster-training centre for groups"},
-    {"id": "n6048351385", "verdict": "skip", "skip": "Sports training court"},
-    {"id": "n6127218288", "verdict": "worth", "name": "Sugamo Jizo-dori Shopping Street", "local": "巣鴨地蔵通り商店街", "cat": "neighborhood",
-     "why": "An 800-metre retro shopping street of over 200 shops for red lucky underwear, shio-daifuku sweets and temple goods, nicknamed the Old Ladies' Harajuku.",
-     "do": ["Buy lucky red underwear at Maruji", "Taste shio-daifuku rice cakes", "Wash the Arai Kannon at Kogan-ji Temple"],
-     "best": "The 4th, 14th or 24th for temple festival bustle", "visit": "1-2 hours",
-     "tip": "Most shops open 10:00-18:00, so visit in daytime.",
-     "hours": "Most shops 10:00-18:00",
-     "sources": ["https://www.japan-guide.com/e/e3066.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/sugamo/index.html"]},
-    {"id": "n6534087850", "verdict": "skip", "skip": "Rest facility for Tokiwaso-dori"},
-    {"id": "n8828795450", "verdict": "skip", "skip": "Shop building on Otome Road"},
-    {"id": "w1428873017", "verdict": "skip", "skip": "Private outdoor collection display"},
-    {"id": "w242000475", "verdict": "skip", "skip": "Small farmhouse experience centre"},
-    {"id": "w819446112", "verdict": "skip", "skip": "Children's traffic park"},
-    {"id": "n2125953396", "verdict": "skip", "skip": "Statue at Hokutopia"},
-    {"id": null, "verdict": "gem", "name": "Zoshigaya Kishimojindo Temple", "local": "雑司ヶ谷鬼子母神堂", "cat": "religious",
-     "lat": 35.722115, "lon": 139.713344, "coords": "https://www.openstreetmap.org/way/155570533",
-     "why": "A 1664 Important Cultural Property hall for the goddess of safe childbirth, down a zelkova avenue with a 700-year-old ginkgo in the precinct.",
-     "do": ["Walk the zelkova approach from Kishibojinmae", "See the 700-year-old ginkgo tree", "Eat osen dango at the Daikokudo shop"],
-     "best": "Mid-October for the Oeshiki festival", "visit": "45 min – 1 hour",
-     "tip": "Photography is forbidden inside the hall.",
-     "hours": "9:00-17:00 daily", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/469/index.html", "https://zoushigaya-mirai.tokyo/guide"]},
-    {"id": null, "verdict": "worth", "name": "Anime Tokyo Station", "local": "アニメ東京ステーション", "cat": "museum", "geocode": "アニメ東京ステーション",
-     "why": "A free three-floor anime archive near Ikebukuro East Exit, with about 50,000 production items and a searchable database of 180,000 episodes.",
-     "do": ["Search the anime database touch panels", "See cels and production drawings in the basement", "Catch the rotating special exhibition"],
-     "visit": "45 min – 1 hour",
-     "tip": "Special exhibitions are included in free admission.",
-     "hours": "11:00-19:00; closed Mon", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/1856/index.html", "https://www.timeout.com/tokyo/things-to-do/anime-tokyo-station"]},
-    {"id": null, "qid": "Q7108976", "verdict": "worth", "name": "Otome Road", "local": "乙女ロード", "cat": "neighborhood",
-     "lat": 35.730611, "lon": 139.718222, "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q7108976.json",
-     "why": "Ikebukuro's female-otaku street north of Sunshine City, lined with doujinshi, manga and cosplay shops centred on the animate flagship.",
-     "do": ["Browse girls' manga and doujinshi shops", "Visit the animate Ikebukuro flagship", "Look for cosplay and game goods"],
-     "visit": "1 hour",
-     "sources": ["https://www.japan-guide.com/e/e3038.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"]},
-    {"id": null, "qid": "Q11326500", "verdict": "worth", "name": "Happy Road Oyama Shopping Street", "local": "ハッピーロード大山商店街", "cat": "food", "geocode": "ハッピーロード大山商店街",
-     "why": "A half-kilometre Showa-era arcade of over 200 family shops and food stalls, from yakitori and takoyaki to tonkatsu counters.",
-     "do": ["Graze yakitori and takoyaki stalls", "Eat tonkatsu at a family counter", "Browse the arcade everyday shops"],
-     "visit": "1-2 hours",
-     "tip": "Come hungry; small stalls sell cheap snacks along the whole arcade.",
-     "sources": ["https://www.gotokyo.org/en/spot/1024/index.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html"]},
-    {"id": null, "verdict": "worth", "name": "Akabane Ichibangai Shopping Street", "local": "赤羽一番街商店街", "cat": "food", "geocode": "赤羽一番街商店街",
-     "why": "A narrow lantern-lit alley of dozens of izakayas by Akabane Station, evolved from a postwar black market into afternoon drinking territory.",
-     "do": ["Drink with locals from early afternoon", "Order oden and yakitori at a standing bar", "Stroll north to the Arakawa cherry trees"],
-     "visit": "1-2 hours",
-     "tip": "Many bars open during the day, not only at night.",
-     "sources": ["https://www.gotokyo.org/en/spot/90/index.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html"]},
-    {"id": null, "qid": "Q1064795", "verdict": "worth", "name": "Tokyo Sakura Tram (Toden Arakawa Line)", "local": "都電荒川線", "cat": "entertainment", "geocode": "都電荒川線",
-     "why": "Tokyo's last streetcar line, rattling at neighbourhood pace through Zoshigaya, Sugamo and Oji past temples, cemeteries and shotengai.",
-     "do": ["Ride the tram through Zoshigaya and Sugamo", "Get off for Kishimojindo and Asukayama Park", "Travel at street level between neighbourhoods"],
-     "visit": "1-2 hours",
-     "tip": "Use the tram for short hops between Zoshigaya, Sugamo and Oji.",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Toshima", "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html", "https://kanko.city.kita.lg.jp/en/oji-en"]},
-    {"id": null, "verdict": "worth", "name": "Toshimaen Niwa no Yu", "local": "豊島園 庭の湯", "cat": "entertainment",
-     "lat": 35.744083, "lon": 139.647972, "coords": "https://ja.wikipedia.org/wiki/豊島園_庭の湯",
-     "why": "A natural hot-spring complex in a Japanese garden by Toshimaen Station, with swimsuit pool zones, saunas and an outdoor jacuzzi.",
-     "do": ["Soak in the outdoor hot-spring baths", "Use the swimsuit pool and sauna zone", "Rest after the Harry Potter studio tour"],
-     "visit": "2-3 hours",
-     "tip": "Bathing is for junior-high age and above; the swimsuit zone allows mixed company.",
-     "hours": "Daily 10:00-23:00, last entry 22:00", "fee": "¥2,520 weekdays; ¥2,970 weekends",
-     "sources": ["https://www.timeout.com/tokyo/health-and-beauty/niwa-no-yu", "https://www.sportsjourney.jp/routes/route-24"]},
-    {"id": null, "verdict": "worth", "name": "Jujo Shinohara Engeijo", "local": "篠原演芸場", "cat": "entertainment",
-     "lat": 35.7618, "lon": 139.72418, "coords": "https://en.wikivoyage.org/wiki/Arts_in_Japan",
-     "why": "Tokyo's oldest theatre for popular taishu engeki in Jujo, where troupes improvise period melodrama and dance shows for local regulars.",
-     "do": ["Watch taishu melodrama and dance acts", "Buy a hand-made onigiri at the counter"],
-     "visit": "2-3 hours",
-     "tip": "Shows are in Japanese, but the simple stories play clearly without translation.",
-     "sources": ["https://kanko.city.kita.lg.jp/en/oji-en", "https://en.wikivoyage.org/wiki/Arts_in_Japan", "https://recosche.com/en/events/465"]},
-    {"id": null, "qid": "Q142331301", "verdict": "worth", "name": "Onigiri Bongo", "local": "おにぎりぼんご", "cat": "food", "geocode": "おにぎりぼんご",
-     "why": "An Otsuka onigiri institution with more than 50 fillings, from ume and salmon flakes to bacon-cheese and curry beef, served as a proper meal.",
-     "do": ["Queue for a hand-made onigiri", "Try an unusual filling combination", "Choose from more than 50 fillings"],
-     "visit": "20-30 min",
-     "sources": ["https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"]},
-    {"id": null, "verdict": "worth", "name": "Mutekiya", "local": "無敵家", "cat": "food", "geocode": "無敵家",
-     "why": "The Ikebukuro ramen shop with a permanent queue on the east side, in a neighbourhood where cheap bowls battle for best-in-district honours.",
-     "do": ["Join the queue for a bowl of ramen", "Eat on the east side near Junkudo bookstore"],
-     "visit": "30 min",
-     "sources": ["https://www.gotokyo.org/en/story/walks-and-tours/ikebukuro/index.html", "https://en.wikivoyage.org/wiki/Tokyo/Toshima"]},
-    {"id": null, "verdict": "worth", "name": "Tokiwaso-dori Showa Retro Museum", "local": "トキワ荘通り昭和レトロ館", "cat": "museum", "geocode": "トキワ荘通り昭和レトロ館",
-     "why": "A Showa-era museum in a preserved postwar commercial building, with four period rooms filled with daily-life objects and a manga library.",
-     "do": ["Step into the preserved Showa-period rooms", "Browse the manga library corner", "Walk Tokiwaso-dori with the manga museum"],
-     "visit": "30-45 min",
-     "sources": ["https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"]}
-  ]
+ "city": "tokyo",
+ "area": "toshima-kita-itabashi-nerima",
+ "places": [
+  {
+   "id": "Q602942",
+   "verdict": "worth",
+   "name": "Sunshine 60",
+   "local": "サンシャイン60",
+   "cat": "view",
+   "why": "A 251-metre observatory in the sky-park style, with clear-day views toward Mt. Fuji and a panorama of Shinjuku towers after dark.",
+   "do": [
+    "Take the lift to the 60th floor",
+    "Look for Mt. Fuji on a clear day",
+    "Return after dark for the city lights"
+   ],
+   "best": "Clear winter days; evenings for lights",
+   "visit": "45 min – 1 hour",
+   "tip": "Prices vary by day, so check the date rate before going in.",
+   "hours": "11:00-21:00 (seasonal)",
+   "fee": "¥700-1,200 depending on day",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/447/index.html",
+    "https://www.japan-guide.com/e/e3038.html",
+    "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro"
+   ]
+  },
+  {
+   "id": "Q3082256",
+   "verdict": "gem",
+   "name": "Kyū-Furukawa Teien",
+   "local": "旧古河庭園",
+   "cat": "nature",
+   "why": "A stone mansion by Josiah Conder above a rose terrace, with a Japanese garden of ponds and waterfalls on the slope below.",
+   "do": [
+    "Tour the Western-style mansion rooms",
+    "Walk the rose terrace in May",
+    "Stroll the pond garden below"
+   ],
+   "best": "May to early summer for roses",
+   "visit": "1 hour",
+   "tip": "The mansion has separate opening hours and admission from the garden.",
+   "hours": "9:00-17:00, entry to 16:30",
+   "fee": "¥150; mansion admission extra",
+   "sources": [
+    "https://www.tokyo-park.or.jp/park/format/index034.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
+    "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro"
+   ]
+  },
+  {
+   "id": "Q542366",
+   "verdict": "essential",
+   "name": "Ikebukuro",
+   "local": "池袋",
+   "cat": "neighborhood",
+   "why": "Tokyo's busiest northern sub-centre, where department-store flagships, anime shops and cheap ramen lanes crowd around the station.",
+   "do": [
+    "Browse animate and the Otome Road shops",
+    "Eat a bowl of ramen on the east side",
+    "Ride up Sunshine 60 for the view"
+   ],
+   "visit": "Half a day",
+   "tip": "Seibu is at the east exit and Tobu at the west exit, opposite to expectations.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3038.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
+   ]
+  },
+  {
+   "id": "Q3541298",
+   "verdict": "worth",
+   "name": "Jujo",
+   "local": "十条",
+   "cat": "neighborhood",
+   "why": "A working neighbourhood shotengai with low prices, croquette stalls and the everyday bustle of a northern Tokyo shopping street.",
+   "do": [
+    "Snack through Jujo Ginza shopping street",
+    "Buy croquettes and fried snacks",
+    "Watch taishu engeki at Shinohara Engeijo"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://kanko.city.kita.lg.jp/en/oji-en"
+   ]
+  },
+  {
+   "id": "Q117148543",
+   "verdict": "worth",
+   "name": "Warner Bros Studio Tour Tokyo - The Making of Harry Potter",
+   "local": "ワーナー ブラザース スタジオツアー東京 - メイキング・オブ・ハリー・ポッター",
+   "cat": "entertainment",
+   "why": "Walk-through film sets from the Harry Potter series on the former Toshimaen amusement park site, a 20-minute ride from Ikebukuro.",
+   "do": [
+    "Walk through recreated film sets",
+    "Try green-screen broomstick photos",
+    "Look at costumes and props on display"
+   ],
+   "visit": "Half a day",
+   "tip": "Tickets must be bought in advance for a set date and entry slot; they are not sold at the gate.",
+   "fee": "¥6,300-7,300 depending on day",
+   "sources": [
+    "https://www.japan-guide.com/e/e3056.html",
+    "https://www.wbstudiotour.jp/en/"
+   ]
+  },
+  {
+   "id": "Q1956181",
+   "verdict": "skip",
+   "skip": "Concert hall; entry only for performances"
+  },
+  {
+   "id": "Q1457455",
+   "verdict": "worth",
+   "name": "Zoshigaya Cemetery",
+   "local": "雑司ヶ谷霊園",
+   "cat": "historic",
+   "why": "A 10-hectare tree-shaded cemetery holding the graves of Soseki, Hearn, Nagai Kafu and Manjiro, used by locals as a quiet stroll.",
+   "do": [
+    "Find the graves of Soseki and Hearn",
+    "Walk the ginkgo and zelkova avenues",
+    "Pick up the cemetery map before strolling"
+   ],
+   "best": "Spring green and autumn colour",
+   "visit": "45 min – 1 hour",
+   "tip": "Keep voices down and stay on paths; the cemetery is a burial place, not a park.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/豊島区",
+    "https://en.wikivoyage.org/wiki/Tokyo/Toshima",
+    "https://www.city.toshima.lg.jp/132/miryoku/shiru/jinja/zoshigaya-reien.html"
+   ]
+  },
+  {
+   "id": "Q6587321",
+   "verdict": "worth",
+   "name": "Kogan-ji Temple",
+   "local": "高岩寺",
+   "cat": "religious",
+   "why": "The Sugamo temple of the Togenuki Jizo, where visitors wash the Arai Kannon statue and press the wet part to an ailing body part.",
+   "do": [
+    "Wash the Arai Kannon with a small towel",
+    "Press the towel to the painful spot",
+    "Join the festival mood on the 4th, 14th or 24th"
+   ],
+   "best": "Festival days: the 4th, 14th and 24th",
+   "visit": "30 min",
+   "sources": [
+    "https://www.japan-guide.com/e/e3066.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/sugamo/index.html"
+   ]
+  },
+  {
+   "id": "Q901172",
+   "verdict": "worth",
+   "name": "Asukayama Park",
+   "local": "飛鳥山公園",
+   "cat": "nature",
+   "why": "A hill park planted with about 650 cherry trees by Shogun Tokugawa Yoshimune, among Japan's first public parks and a classic hanami ground.",
+   "do": [
+    "Picnic under the cherry trees in spring",
+    "Ride the free monorail up from Oji Station",
+    "Visit the Paper Museum and Shibusawa sites"
+   ],
+   "best": "Late March to early April for cherry blossom",
+   "visit": "1-2 hours",
+   "tip": "The south side holds three museums; pair one museum visit with the blossom walk.",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1191/index.html",
+    "https://www.gotokyo.org/en/story/walks-and-tours/oji",
+    "https://kanko.city.kita.lg.jp/en/oji-en"
+   ]
+  },
+  {
+   "id": "Q11635923",
+   "verdict": "worth",
+   "name": "Akabane",
+   "local": "赤羽",
+   "cat": "neighborhood",
+   "why": "A retro northern neighbourhood whose lantern-lit alleys by the east exit fill with workers drinking and eating from early afternoon.",
+   "do": [
+    "Drink in the Akabane Ichibangai alleys",
+    "Stroll north to the Arakawa riverbank",
+    "Visit Asukayama Park and Oji by tram"
+   ],
+   "visit": "Half a day",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
+    "https://www.gotokyo.org/en/spot/90/index.html"
+   ]
+  },
+  {
+   "id": "Q97211826",
+   "verdict": "skip",
+   "skip": "Supermarket chain headquarters"
+  },
+  {
+   "id": "Q5364305",
+   "verdict": "worth",
+   "name": "Namja Town",
+   "local": "ナンジャタウン",
+   "cat": "entertainment",
+   "why": "An indoor Showa-style townscape in Sunshine City built around gyoza from across Japan and a dedicated dessert alley.",
+   "do": [
+    "Sample gyoza at the Gyoza Stadium",
+    "Graze the dessert alley shops",
+    "Ride the small indoor attractions"
+   ],
+   "visit": "2-3 hours",
+   "tip": "An entry ticket suits a food-focused visit; rides cost extra.",
+   "hours": "10:00-21:00, entry to 20:00",
+   "fee": "¥1,200 entry; ¥3,700 with rides",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/626/index.html",
+    "https://www.japan-guide.com/e/e3038.html"
+   ]
+  },
+  {
+   "id": "Q11555197",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11520109",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11605492",
+   "verdict": "worth",
+   "name": "Paper Museum",
+   "local": "紙の博物館",
+   "cat": "museum",
+   "why": "The museum of Japan's first Western-style paper industry, with washi displays and weekend hands-on papermaking in the birthplace of the trade.",
+   "do": [
+    "Try weekend papermaking and make a postcard",
+    "Trace washi from ancient times to today",
+    "See the industrial heritage collection"
+   ],
+   "visit": "1 hour",
+   "tip": "Papermaking classes run on weekends; postcard reception is early afternoon.",
+   "sources": [
+    "https://kanko.city.kita.lg.jp/en/oji-en",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
+    "https://papermuseum.jp/"
+   ]
+  },
+  {
+   "id": "Q6631678",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q55533542",
+   "verdict": "gem",
+   "name": "Jiyu Gakuen Myonichikan",
+   "local": "自由学園明日館",
+   "cat": "architecture",
+   "why": "Frank Lloyd Wright's 1921 schoolhouse around a lawn court, built in geometric timber patterns instead of stained glass to cut costs.",
+   "do": [
+    "Join the afternoon building tour",
+    "Look at the geometric hall windows",
+    "Visit the Wright mini-museum upstairs"
+   ],
+   "visit": "1 hour",
+   "tip": "Check the tour calendar before going; rooms are also rented for events.",
+   "hours": "10:00-16:00 Tue-Fri; check tour days",
+   "fee": "¥500",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/563/index.html",
+    "https://jiyu.jp/en",
+    "https://jiyu.jp/en/tour"
+   ]
+  },
+  {
+   "id": "Q52728642",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q11447015",
+   "verdict": "skip",
+   "skip": "Minor temple; ghost legend only"
+  },
+  {
+   "id": "Q11532638",
+   "verdict": "skip",
+   "skip": "Bridge on a busy road"
+  },
+  {
+   "id": "Q11579601",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q28154514",
+   "verdict": "skip",
+   "skip": "Small ward forest"
+  },
+  {
+   "id": "Q28154526",
+   "verdict": "skip",
+   "skip": "Sports park"
+  },
+  {
+   "id": "Q4388784",
+   "verdict": "worth",
+   "name": "Shakujii Park",
+   "local": "石神井公園",
+   "cat": "nature",
+   "why": "One of Tokyo's largest urban parks, centred on Sanpoji and Shakujii ponds with woodland paths, waterfowl and spring cherry blossom.",
+   "do": [
+    "Rent a swan boat on Shakujii Pond",
+    "Walk the Sanpoji Pond woodland paths",
+    "Picnic under cherry trees in spring"
+   ],
+   "best": "Late March to early April for blossom",
+   "visit": "2-3 hours",
+   "tip": "No fixed opening hours; ponds and castle ruins are spread across a large site.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/433/index.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
+   ]
+  },
+  {
+   "id": "Q11475353",
+   "verdict": "skip",
+   "skip": "Minor floodgate relic"
+  },
+  {
+   "id": "Q5158903",
+   "verdict": "skip",
+   "skip": "Small specialist memorial garden"
+  },
+  {
+   "id": "Q11250698",
+   "verdict": "worth",
+   "name": "Sunshine Aquarium",
+   "local": "サンシャイン水族館",
+   "cat": "entertainment",
+   "why": "A rooftop aquarium above Ikebukuro where penguins glide overhead against the city skyline and jellyfish drift through a lit tunnel.",
+   "do": [
+    "Watch penguins from below the overhead tank",
+    "Walk the jellyfish tunnel",
+    "See sea lions in the Aqua Ring tank"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Opening hours vary by season, so check the official calendar before going.",
+   "hours": "Hours vary by season",
+   "fee": "¥2,600-3,200 depending on season",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/32/index.html",
+    "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro",
+    "https://www.timeout.com/tokyo/attractions/sunshine-aquarium"
+   ]
+  },
+  {
+   "id": "Q11533893",
+   "verdict": "worth",
+   "name": "Somei Cemetery",
+   "local": "染井霊園",
+   "cat": "historic",
+   "why": "A quiet cemetery holding the Mito Tokugawa graves and poets Futabatei Shimei and Takamura Kotaro, busiest under spring cherry blossom.",
+   "do": [
+    "Find the graves of the writers buried here",
+    "Walk the grounds in cherry blossom season"
+   ],
+   "best": "Late March to early April",
+   "visit": "30-45 min",
+   "tip": "Treat the grounds as a burial place and keep to quiet paths.",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro",
+    "https://ja.wikipedia.org/wiki/豊島区"
+   ]
+  },
+  {
+   "id": "Q1048740",
+   "verdict": "worth",
+   "name": "Ancient Orient Museum",
+   "local": "古代オリエント博物館",
+   "cat": "museum",
+   "why": "A Sunshine City museum of Mesopotamia and the ancient Near East, with touch-and-learn maps and rotating special exhibitions.",
+   "do": [
+    "Try the touch-and-learn ancient maps",
+    "Browse permanent Near Eastern collections",
+    "Catch a special exhibition in season"
+   ],
+   "visit": "1 hour",
+   "tip": "Special exhibitions carry separate admission from the permanent collection.",
+   "hours": "10:00-17:00, last entry 16:30",
+   "fee": "¥900 adults (permanent collection)",
+   "sources": [
+    "https://aom-tokyo.com/english/"
+   ]
+  },
+  {
+   "id": "Q11254595",
+   "verdict": "skip",
+   "skip": "Part of Asukayama Park museum cluster"
+  },
+  {
+   "id": "Q11367409",
+   "verdict": "skip",
+   "skip": "Only a signboard remains"
+  },
+  {
+   "id": "Q2913606",
+   "verdict": "skip",
+   "skip": "Industrial waste plant"
+  },
+  {
+   "id": "Q11573004",
+   "verdict": "skip",
+   "skip": "Neighbourhood shrine by Asukayama Park"
+  },
+  {
+   "id": "Q11271573",
+   "verdict": "skip",
+   "skip": "Ordinary metropolitan park"
+  },
+  {
+   "id": "Q106836814",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q108134015",
+   "verdict": "skip",
+   "skip": "Railway level crossing"
+  },
+  {
+   "id": "Q52729136",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q96707302",
+   "verdict": "gem",
+   "name": "Toshima City Tokiwaso Manga Museum",
+   "local": "豊島区立トキワ荘マンガミュージアム",
+   "cat": "museum",
+   "why": "The recreated apartment where Tezuka, Fujiko F. Fujio and Ishinomori lived, with rooms rebuilt down to the creaking staircase.",
+   "do": [
+    "Tour the recreated manga artists' rooms",
+    "Hear the rebuilt creaking staircase",
+    "See displays on the artists who lived there"
+   ],
+   "visit": "1 hour",
+   "tip": "Entry is reservation-priority; same-day admission depends on capacity.",
+   "hours": "10:00-18:00, last entry 17:30",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro",
+    "https://tokiwasomm.jp/"
+   ]
+  },
+  {
+   "id": "Q11552247",
+   "verdict": "worth",
+   "name": "Ikebukuro Nishiguchi Park",
+   "local": "池袋西口公園",
+   "cat": "neighborhood",
+   "why": "The west-exit plaza of Ikebukuro, rebuilt with the ring-shaped Global Ring stage for open-air concerts and festivals.",
+   "do": [
+    "Watch an open-air concert at Global Ring",
+    "Meet by the big ring after dark"
+   ],
+   "visit": "30 min",
+   "tip": "Events run at various times; check the stage programme on arrival.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
+   ]
+  },
+  {
+   "id": "Q11573006",
+   "verdict": "gem",
+   "name": "Oji Inari-jinja",
+   "local": "王子稲荷神社",
+   "cat": "religious",
+   "why": "A fox shrine in Oji known for its rows of fox statues and the New Year's Eve Kitsune-no-Gyoretsu parade in fox costume and makeup.",
+   "do": [
+    "See the fox statues at the shrine",
+    "Join the fox parade on New Year's Eve",
+    "Get fox face painting for the parade"
+   ],
+   "best": "New Year's Eve for the fox parade",
+   "visit": "20-30 min",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
+    "https://kanko.city.kita.lg.jp/en/oji-en"
+   ]
+  },
+  {
+   "id": "Q11608080",
+   "verdict": "skip",
+   "skip": "Castle site without remains"
+  },
+  {
+   "id": "Q11485416",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11527573",
+   "verdict": "skip",
+   "skip": "Ordinary small park"
+  },
+  {
+   "id": "Q11646320",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11558567",
+   "verdict": "skip",
+   "skip": "Ordinary metropolitan park"
+  },
+  {
+   "id": "Q11369831",
+   "verdict": "worth",
+   "name": "Joren-ji Temple",
+   "local": "乗蓮寺",
+   "cat": "religious",
+   "why": "Home to the 13-metre bronze Tokyo Daibutsu, the third-largest Buddha statue in Japan when completed, in a quiet Akatsuka precinct.",
+   "do": [
+    "Stand before the 13-metre bronze Buddha",
+    "Combine with Akatsuka Park nearby"
+   ],
+   "visit": "30-45 min",
+   "hours": "9:00-16:00, last entry 15:45",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html",
+    "https://itabashi-kanko.jp/see?tanslate_lng=en",
+    "https://www.tokyo-daibutsu.com/"
+   ]
+  },
+  {
+   "id": "Q11400774",
+   "verdict": "skip",
+   "skip": "Municipal office building"
+  },
+  {
+   "id": "Q9011001",
+   "verdict": "skip",
+   "skip": "Small municipal botanical garden"
+  },
+  {
+   "id": "Q11608086",
+   "verdict": "skip",
+   "skip": "Part of Hakusan Shrine precincts"
+  },
+  {
+   "id": "Q11355120",
+   "verdict": "skip",
+   "skip": "Minor temple inside Shakujii Park"
+  },
+  {
+   "id": "Q11396206",
+   "verdict": "worth",
+   "name": "Philatelic Museum",
+   "local": "切手の博物館",
+   "cat": "museum",
+   "why": "A rare stamp museum holding about 350,000 kinds of stamps, shown in themed exhibitions that change every few months.",
+   "do": [
+    "Make a collage from old stamps at a workshop",
+    "Browse a themed stamp exhibition",
+    "Visit the specialist stamp library"
+   ],
+   "visit": "45 min – 1 hour",
+   "tip": "Workshops run on the third Sunday of the month.",
+   "hours": "10:30-17:00; closed Mon",
+   "fee": "¥200",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/347/index.html",
+    "https://kitte-museum.jp/english/"
+   ]
+  },
+  {
+   "id": "Q116842873",
+   "verdict": "worth",
+   "name": "Mejiro Garden",
+   "local": "目白庭園",
+   "cat": "nature",
+   "why": "A compact strolling garden by Mejiro Station with a pond, small waterfall, teahouse and floating pavilion in changing seasonal planting.",
+   "do": [
+    "Stroll to the waterfall and teahouse",
+    "Sit on the banks of the central pond",
+    "Visit in weeping-cherry or maple season"
+   ],
+   "visit": "30-45 min",
+   "hours": "9:00-17:00 (seasonal evenings to 19:00)",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/644/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"
+   ]
+  },
+  {
+   "id": "Q18337440",
+   "verdict": "worth",
+   "name": "Toei Animation Museum",
+   "local": "東映アニメーションミュージアム",
+   "cat": "museum",
+   "why": "An interactive museum on the Toei studio lot in Oizumi, with production drawings and cels from the studio's earliest works to today.",
+   "do": [
+    "Search the title panels for favourite series",
+    "See original drawings and production materials",
+    "Browse the museum shop for studio goods"
+   ],
+   "visit": "1 hour",
+   "tip": "Check the opening calendar first; Wednesdays and irregular days are closed.",
+   "hours": "11:00-16:00; closed Wed",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1697/index.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
+   ]
+  },
+  {
+   "id": "Q3915272",
+   "verdict": "worth",
+   "name": "Zoshigaya Missionary Museum",
+   "local": "雑司が谷旧宣教師館",
+   "cat": "architecture",
+   "why": "A 1907 Carpenter Gothic house built by an American missionary, the ward's oldest wooden Western-style building, preserved with its church office.",
+   "do": [
+    "Tour the 1907 missionary house",
+    "See the Carpenter Gothic dormers and clapboard walls",
+    "Combine with Kishimojindo Temple nearby"
+   ],
+   "visit": "30 min",
+   "tip": "Free entry makes this an easy stop on the Zoshigaya temple walk.",
+   "hours": "9:00-16:30; closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.city.toshima.lg.jp/bunka/bunka/shiryokan/kyusenkyoshikan/",
+    "https://zoushigaya-mirai.tokyo/guide"
+   ]
+  },
+  {
+   "id": "Q118233280",
+   "verdict": "skip",
+   "skip": "Ordinary park on castle site"
+  },
+  {
+   "id": "Q11271822",
+   "verdict": "worth",
+   "name": "Chihiro Art Museum Tokyo",
+   "local": "ちひろ美術館・東京",
+   "cat": "museum",
+   "why": "The world's first picture-book museum, devoted to Chihiro Iwasaki and illustrators from around the world, with a cafe facing the courtyard garden.",
+   "do": [
+    "See original picture-book artwork",
+    "Read in the picture-book cafe",
+    "Stroll the neighbourhood Chihiro loved"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://chihiro.jp/tokyo/",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
+   ]
+  },
+  {
+   "id": "Q6629664",
+   "verdict": "skip",
+   "skip": "Ordinary park with castle-site remains"
+  },
+  {
+   "id": "Q11481344",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11608069",
+   "verdict": "skip",
+   "skip": "Small ward art museum"
+  },
+  {
+   "id": "Q17221056",
+   "verdict": "skip",
+   "skip": "Ordinary metropolitan park"
+  },
+  {
+   "id": "Q22124501",
+   "verdict": "worth",
+   "name": "Oizumi Anime Gate",
+   "local": "大泉アニメゲート",
+   "cat": "historic",
+   "why": "Life-size bronze statues of Astro Boy, Joe Yabuki, Maetel and Lum at Oizumi-gakuen Station mark Nerima as the birthplace of TV anime.",
+   "do": [
+    "Photograph the life-size bronze characters",
+    "Start an Oizumi anime walk at the north exit"
+   ],
+   "visit": "15 min",
+   "tip": "Combine with the Toei Animation Museum in Oizumi.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html",
+    "https://www.sportsjourney.jp/routes/route-24"
+   ]
+  },
+  {
+   "id": "Q11263157",
+   "verdict": "worth",
+   "name": "Banknote & Postage Stamp Museum",
+   "local": "お札と切手の博物館",
+   "cat": "museum",
+   "why": "A free museum beside the National Printing Bureau factory where anti-counterfeiting technology can be seen at work on real banknotes.",
+   "do": [
+    "See anti-counterfeiting technology at work",
+    "Browse permanent and special exhibitions"
+   ],
+   "visit": "45 min – 1 hour",
+   "hours": "9:30-17:00; closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.npb.go.jp/museum/",
+    "https://kanko.city.kita.lg.jp/en/oji-en"
+   ]
+  },
+  {
+   "id": "Q97189034",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q11493944",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11607669",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q4700365",
+   "verdict": "skip",
+   "skip": "Small municipal botanical garden"
+  },
+  {
+   "id": "Q11577225",
+   "verdict": "skip",
+   "skip": "Small ward memorial museum"
+  },
+  {
+   "id": "Q11401205",
+   "verdict": "skip",
+   "skip": "Part of Asukayama Park museum cluster"
+  },
+  {
+   "id": "Q11448881",
+   "verdict": "skip",
+   "skip": "University museum of narrow interest"
+  },
+  {
+   "id": "Q11532663",
+   "verdict": "skip",
+   "skip": "Ward art museum"
+  },
+  {
+   "id": "Q11532661",
+   "verdict": "skip",
+   "skip": "Local science education hall"
+  },
+  {
+   "id": "Q42312615",
+   "verdict": "skip",
+   "skip": "Small streamside neighbourhood park"
+  },
+  {
+   "id": "Q104696866",
+   "verdict": "skip",
+   "skip": "Small ward history museum"
+  },
+  {
+   "id": "Q104804792",
+   "verdict": "skip",
+   "skip": "Earthen milestone mounds by a road"
+  },
+  {
+   "id": "Q104698258",
+   "verdict": "skip",
+   "skip": "Small ward history museum"
+  },
+  {
+   "id": "n251055430",
+   "verdict": "skip",
+   "skip": "Craft gallery-shop showroom"
+  },
+  {
+   "id": "wv:akasuimon",
+   "verdict": "skip",
+   "skip": "Same floodgate as Old Iwabuchi Sluice Gates"
+  },
+  {
+   "id": "Q111121654",
+   "verdict": "skip",
+   "skip": "Hotel"
+  },
+  {
+   "id": "wv:ikefukuro",
+   "verdict": "skip",
+   "skip": "Meeting-point statue in the station"
+  },
+  {
+   "id": "wv:manten",
+   "verdict": "skip",
+   "skip": "Planetarium inside Sunshine City complex"
+  },
+  {
+   "id": "wv:stageup",
+   "verdict": "skip",
+   "skip": "Karaoke box"
+  },
+  {
+   "id": "Q137374855",
+   "verdict": "skip",
+   "skip": "Small ward river museum"
+  },
+  {
+   "id": "Q104708375",
+   "verdict": "skip",
+   "skip": "University museum"
+  },
+  {
+   "id": "n10099374041",
+   "verdict": "skip",
+   "skip": "University research centre"
+  },
+  {
+   "id": "n12067181245",
+   "verdict": "skip",
+   "dup": "Q602942"
+  },
+  {
+   "id": "n12630065206",
+   "verdict": "skip",
+   "skip": "Minor historic marker"
+  },
+  {
+   "id": "n12882801890",
+   "verdict": "skip",
+   "skip": "Small biography museum"
+  },
+  {
+   "id": "n13253798201",
+   "verdict": "skip",
+   "skip": "Small private toy museum"
+  },
+  {
+   "id": "n13321786436",
+   "verdict": "skip",
+   "skip": "Character attraction inside Sunshine City"
+  },
+  {
+   "id": "n1420767194",
+   "verdict": "skip",
+   "skip": "Small local art museum"
+  },
+  {
+   "id": "n1420771385",
+   "verdict": "skip",
+   "skip": "Private museum by appointment"
+  },
+  {
+   "id": "n1420774587",
+   "verdict": "skip",
+   "skip": "Small local art museum"
+  },
+  {
+   "id": "n1420781066",
+   "verdict": "skip",
+   "skip": "Small specialist museum"
+  },
+  {
+   "id": "n1420789338",
+   "verdict": "skip",
+   "skip": "Small memorial art museum"
+  },
+  {
+   "id": "n1420796057",
+   "verdict": "skip",
+   "skip": "Small local history room"
+  },
+  {
+   "id": "n2467725074",
+   "verdict": "skip",
+   "skip": "Small local folk museum"
+  },
+  {
+   "id": "n4379340492",
+   "verdict": "skip",
+   "skip": "Commercial facility"
+  },
+  {
+   "id": "n4434538192",
+   "verdict": "skip",
+   "skip": "Commercial building"
+  },
+  {
+   "id": "n6018196685",
+   "verdict": "skip",
+   "skip": "Disaster-training centre for groups"
+  },
+  {
+   "id": "n6048351385",
+   "verdict": "skip",
+   "skip": "Sports training court"
+  },
+  {
+   "id": "n6127218288",
+   "verdict": "gem",
+   "name": "Sugamo Jizo-dori Shopping Street",
+   "local": "巣鴨地蔵通り商店街",
+   "cat": "neighborhood",
+   "why": "An 800-metre retro shopping street of over 200 shops for red lucky underwear, shio-daifuku sweets and temple goods, nicknamed the Old Ladies' Harajuku.",
+   "do": [
+    "Buy lucky red underwear at Maruji",
+    "Taste shio-daifuku rice cakes",
+    "Wash the Arai Kannon at Kogan-ji Temple"
+   ],
+   "best": "The 4th, 14th or 24th for temple festival bustle",
+   "visit": "1-2 hours",
+   "tip": "Most shops open 10:00-18:00, so visit in daytime.",
+   "hours": "Most shops 10:00-18:00",
+   "sources": [
+    "https://www.japan-guide.com/e/e3066.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/sugamo/index.html"
+   ]
+  },
+  {
+   "id": "n6534087850",
+   "verdict": "skip",
+   "skip": "Rest facility for Tokiwaso-dori"
+  },
+  {
+   "id": "n8828795450",
+   "verdict": "skip",
+   "skip": "Shop building on Otome Road"
+  },
+  {
+   "id": "w1428873017",
+   "verdict": "skip",
+   "skip": "Private outdoor collection display"
+  },
+  {
+   "id": "w242000475",
+   "verdict": "skip",
+   "skip": "Small farmhouse experience centre"
+  },
+  {
+   "id": "w819446112",
+   "verdict": "skip",
+   "skip": "Children's traffic park"
+  },
+  {
+   "id": "n2125953396",
+   "verdict": "skip",
+   "skip": "Statue at Hokutopia"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Zoshigaya Kishimojindo Temple",
+   "local": "雑司ヶ谷鬼子母神堂",
+   "cat": "religious",
+   "lat": 35.722115,
+   "lon": 139.713344,
+   "coords": "https://www.openstreetmap.org/way/155570533",
+   "why": "A 1664 Important Cultural Property hall for the goddess of safe childbirth, down a zelkova avenue with a 700-year-old ginkgo in the precinct.",
+   "do": [
+    "Walk the zelkova approach from Kishibojinmae",
+    "See the 700-year-old ginkgo tree",
+    "Eat osen dango at the Daikokudo shop"
+   ],
+   "best": "Mid-October for the Oeshiki festival",
+   "visit": "45 min – 1 hour",
+   "tip": "Photography is forbidden inside the hall.",
+   "hours": "9:00-17:00 daily",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/469/index.html",
+    "https://zoushigaya-mirai.tokyo/guide"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Anime Tokyo Station",
+   "local": "アニメ東京ステーション",
+   "cat": "museum",
+   "geocode": "アニメ東京ステーション",
+   "why": "A free three-floor anime archive near Ikebukuro East Exit, with about 50,000 production items and a searchable database of 180,000 episodes.",
+   "do": [
+    "Search the anime database touch panels",
+    "See cels and production drawings in the basement",
+    "Catch the rotating special exhibition"
+   ],
+   "visit": "45 min – 1 hour",
+   "tip": "Special exhibitions are included in free admission.",
+   "hours": "11:00-19:00; closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1856/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/anime-tokyo-station"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q7108976",
+   "verdict": "worth",
+   "name": "Otome Road",
+   "local": "乙女ロード",
+   "cat": "neighborhood",
+   "lat": 35.730611,
+   "lon": 139.718222,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q7108976.json",
+   "why": "Ikebukuro's female-otaku street north of Sunshine City, lined with doujinshi, manga and cosplay shops centred on the animate flagship.",
+   "do": [
+    "Browse girls' manga and doujinshi shops",
+    "Visit the animate Ikebukuro flagship",
+    "Look for cosplay and game goods"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.japan-guide.com/e/e3038.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q11326500",
+   "verdict": "worth",
+   "name": "Happy Road Oyama Shopping Street",
+   "local": "ハッピーロード大山商店街",
+   "cat": "food",
+   "geocode": "ハッピーロード大山商店街",
+   "why": "A half-kilometre Showa-era arcade of over 200 family shops and food stalls, from yakitori and takoyaki to tonkatsu counters.",
+   "do": [
+    "Graze yakitori and takoyaki stalls",
+    "Eat tonkatsu at a family counter",
+    "Browse the arcade everyday shops"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Come hungry; small stalls sell cheap snacks along the whole arcade.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1024/index.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Akabane Ichibangai Shopping Street",
+   "local": "赤羽一番街商店街",
+   "cat": "food",
+   "geocode": "赤羽一番街商店街",
+   "why": "A narrow lantern-lit alley of dozens of izakayas by Akabane Station, evolved from a postwar black market into afternoon drinking territory.",
+   "do": [
+    "Drink with locals from early afternoon",
+    "Order oden and yakitori at a standing bar",
+    "Stroll north to the Arakawa cherry trees"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Many bars open during the day, not only at night.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/90/index.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q1064795",
+   "verdict": "worth",
+   "name": "Tokyo Sakura Tram (Toden Arakawa Line)",
+   "local": "都電荒川線",
+   "cat": "entertainment",
+   "geocode": "都電荒川線",
+   "why": "Tokyo's last streetcar line, rattling at neighbourhood pace through Zoshigaya, Sugamo and Oji past temples, cemeteries and shotengai.",
+   "do": [
+    "Ride the tram through Zoshigaya and Sugamo",
+    "Get off for Kishimojindo and Asukayama Park",
+    "Travel at street level between neighbourhoods"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Use the tram for short hops between Zoshigaya, Sugamo and Oji.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Toshima",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
+    "https://kanko.city.kita.lg.jp/en/oji-en"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Toshimaen Niwa no Yu",
+   "local": "豊島園 庭の湯",
+   "cat": "entertainment",
+   "lat": 35.744083,
+   "lon": 139.647972,
+   "coords": "https://ja.wikipedia.org/wiki/豊島園_庭の湯",
+   "why": "A natural hot-spring complex in a Japanese garden by Toshimaen Station, with swimsuit pool zones, saunas and an outdoor jacuzzi.",
+   "do": [
+    "Soak in the outdoor hot-spring baths",
+    "Use the swimsuit pool and sauna zone",
+    "Rest after the Harry Potter studio tour"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Bathing is for junior-high age and above; the swimsuit zone allows mixed company.",
+   "hours": "Daily 10:00-23:00, last entry 22:00",
+   "fee": "¥2,520 weekdays; ¥2,970 weekends",
+   "sources": [
+    "https://www.timeout.com/tokyo/health-and-beauty/niwa-no-yu",
+    "https://www.sportsjourney.jp/routes/route-24"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Jujo Shinohara Engeijo",
+   "local": "篠原演芸場",
+   "cat": "entertainment",
+   "lat": 35.7618,
+   "lon": 139.72418,
+   "coords": "https://en.wikivoyage.org/wiki/Arts_in_Japan",
+   "why": "Tokyo's oldest theatre for popular taishu engeki in Jujo, where troupes improvise period melodrama and dance shows for local regulars.",
+   "do": [
+    "Watch taishu melodrama and dance acts",
+    "Buy a hand-made onigiri at the counter"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Shows are in Japanese, but the simple stories play clearly without translation.",
+   "sources": [
+    "https://kanko.city.kita.lg.jp/en/oji-en",
+    "https://en.wikivoyage.org/wiki/Arts_in_Japan",
+    "https://recosche.com/en/events/465"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q142331301",
+   "verdict": "worth",
+   "name": "Onigiri Bongo",
+   "local": "おにぎりぼんご",
+   "cat": "food",
+   "geocode": "おにぎりぼんご",
+   "why": "An Otsuka onigiri institution with more than 50 fillings, from ume and salmon flakes to bacon-cheese and curry beef, served as a proper meal.",
+   "do": [
+    "Queue for a hand-made onigiri",
+    "Try an unusual filling combination",
+    "Choose from more than 50 fillings"
+   ],
+   "visit": "20-30 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Mutekiya",
+   "local": "無敵家",
+   "cat": "food",
+   "geocode": "無敵家",
+   "why": "The Ikebukuro ramen shop with a permanent queue on the east side, in a neighbourhood where cheap bowls battle for best-in-district honours.",
+   "do": [
+    "Join the queue for a bowl of ramen",
+    "Eat on the east side near Junkudo bookstore"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.gotokyo.org/en/story/walks-and-tours/ikebukuro/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tokiwaso-dori Showa Retro Museum",
+   "local": "トキワ荘通り昭和レトロ館",
+   "cat": "museum",
+   "geocode": "トキワ荘通り昭和レトロ館",
+   "why": "A Showa-era museum in a preserved postwar commercial building, with four period rooms filled with daily-life objects and a manga library.",
+   "do": [
+    "Step into the preserved Showa-period rooms",
+    "Browse the manga library corner",
+    "Walk Tokiwaso-dori with the manga museum"
+   ],
+   "visit": "30-45 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"
+   ]
+  }
+ ]
 }
