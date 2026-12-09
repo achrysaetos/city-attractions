@@ -764,7 +764,9 @@
    "name": "Shanghai Printing Typeface Museum",
    "local": "上海印刷字体博物馆",
    "cat": "museum",
-   "geocode": "上海印刷字体博物馆",
+   "lat": 31.232404,
+   "lon": 121.453027,
+   "coords": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%8D%B0%E5%88%B7%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6%E6%89%80",
    "why": "Small exhibition in a Xinzha Road alley tracing Chinese characters from handwriting through lead type to digital fonts.",
    "do": [
     "Trace characters from handwriting to lead type",

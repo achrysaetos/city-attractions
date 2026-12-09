@@ -2031,7 +2031,8 @@
     "Try the crab-and-pork tangtuan"
    ],
    "visit": "30 min",
-   "geocode": "宁波汤团店",
+   "gcj": [31.2268992, 121.4914074],
+   "coords": "https://touch.go.qunar.com/poi/3173561",
    "level": "some"
   },
   {

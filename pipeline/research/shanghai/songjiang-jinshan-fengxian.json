@@ -802,7 +802,8 @@
    "name": "Jinshan Farmer Paintings Leisure Park",
    "local": "金山农民画村",
    "cat": "neighborhood",
-   "geocode": "金山农民画村",
+   "gcj": [30.921557, 121.015719],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/49767.html",
    "why": "Paintings are created and mounted by resident farmers in Zhonghong Village, where Jinshan peasant painting originated in Fengjing.",
    "do": [
     "Watch painters create and mount paintings",

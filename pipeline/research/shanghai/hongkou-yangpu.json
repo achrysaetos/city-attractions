@@ -868,7 +868,8 @@
    "name": "Fantasy Bubble",
    "local": "皂梦空间",
    "cat": "entertainment",
-   "geocode": "皂梦空间",
+   "gcj": [31.263572, 121.551436],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/25048920.html",
    "why": "A former soap factory hall where visitors make soap by hand, try interactive installations and browse the soap products.",
    "do": [
     "Make your own soap in the workshop",
