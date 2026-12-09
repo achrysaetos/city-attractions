@@ -31,11 +31,11 @@ Ask: would a well-informed friend who lives here tell a visitor to go?
   - stadiums, arenas and concert halls that you can only enter for an event;
   - universities, unless the campus is itself a sight;
   - corporate showrooms and small ward or company museums of narrow interest;
-  - a part of a larger place that the larger place already covers (a temple's gate, a park's pond), unless it is worth a separate trip;
+  - a part of a larger place that the larger place already covers (a temple's minor gate, a park's pond). A part keeps its own pin when guides recommend it by name and it gives the visitor something of its own: an interior open to visitors, a view, a separate experience. The HSBC Building's banking hall on the Bund and Kaminarimon at Sensō-ji keep pins; a side gate does not;
   - places that are closed, demolished or moved. Cite the source that says so;
   - duplicates. Set `dup` to the `id` of the entry that stays.
 
-When you are unsure between two verdicts, choose the lower one. A famous name does not raise the verdict. Page views do not matter.
+Between `essential`, `gem` and `worth`, when unsure choose the lower one. Between `worth` and `skip`, keep the place as `worth` when a knowledgeable source recommends it to visitors: a `worth` pin is small and gives way to better places on a crowded map, while a skipped place is gone. A famous name does not raise the verdict. Page views do not matter.
 
 `gem` is about being less known, not about being second best. A famous place that is not essential is `worth`, however good it is: a major national museum that most guides mention but few call a top sight is `worth`. A place that nearly every guide recommends and that crowds of visitors go to, such as a market street, is `essential` even if it is not grand. Count how many independent guides feature a place, and let that count decide between `essential` and `worth`.
 
