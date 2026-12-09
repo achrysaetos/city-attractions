@@ -984,7 +984,8 @@
    ],
    "best": "19:30–21:30 for peak crowds and stall selection",
    "visit": "1–2 hours",
-   "geocode": "周浦夜市",
+   "gcj": [31.116737, 121.576767],
+   "coords": "https://www.smartshanghai.com/venue/34646/zhoupu_night_market",
    "level": "rich"
   },
   {

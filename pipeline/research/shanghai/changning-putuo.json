@@ -798,7 +798,8 @@
    "name": "Lin Long Fang",
    "local": "麟笼坊",
    "cat": "food",
-   "geocode": "麟笼坊",
+   "gcj": [31.217705, 121.430031],
+   "coords": "https://www.smartshanghai.com/venue/6080/Lin_Long_Fang_",
    "why": "The lesser-known sister shop of Huangpu's Jia Jia Tangbao, steaming thin-skinned pork, crab-roe and shrimp tangbao near Jiangsu Road.",
    "do": [
     "Order a steamer of pork xiaolongbao",

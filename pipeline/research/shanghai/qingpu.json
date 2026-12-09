@@ -549,7 +549,8 @@
    "name": "Hemu Water Street",
    "local": "和睦水街",
    "cat": "neighborhood",
-   "geocode": "和睦水街",
+   "gcj": [31.1595746, 121.2381188],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/142155557.html",
    "why": "A 300-metre riverside village street where more than 20 cafes, restaurants, book bars and teahouses line both banks of the Xujing River in Hemu village.",
    "do": [
     "Drink tea in a courtyard teahouse by the river",
@@ -597,7 +598,8 @@
    "name": "Hexin Garden",
    "local": "和心园",
    "cat": "nature",
-   "geocode": "和心园",
+   "gcj": [31.112869, 121.053552],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/2037986.html",
    "why": "A quiet garden beside Kezhi Garden filled with Ming and Qing antiques, stone tablets and rocks, including a twin pagoda reassembled from Sichuan.",
    "do": [
     "Browse Ming and Qing antiques in the garden",
@@ -617,7 +619,8 @@
    "name": "Art-M Cultural and Creative Industry Park",
    "local": "阿特麦文化创意产业园",
    "cat": "entertainment",
-   "geocode": "阿特麦文化创意产业园",
+   "gcj": [30.977851, 121.032026],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/5706261.html",
    "why": "A creative park in converted factory buildings in Liantang town that hosts intangible heritage workshops, farming experiences and exhibitions.",
    "do": [
     "Join an intangible heritage workshop in the park",

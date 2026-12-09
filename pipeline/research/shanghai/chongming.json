@@ -378,7 +378,8 @@
    "name": "Shanyi Lou",
    "local": "善意楼",
    "cat": "food",
-   "geocode": "善意楼",
+   "gcj": [31.6266185, 121.3952243],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/136413737.html",
    "why": "A popular Chengqiao bakery for Chongming rice cakes and rice wine, where bakers experiment with new rice desserts and mooncake variations.",
    "do": [
     "Eat Chongming rice cakes fresh from the bakery",

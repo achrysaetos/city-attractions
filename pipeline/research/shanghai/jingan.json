@@ -612,6 +612,8 @@
    "local": "凯司令",
    "cat": "food",
    "img": "Kaisiling head office-20220828.jpg",
+   "gcj": [31.2288423, 121.458006],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/15043861.html",
    "why": "Western-style pastry house founded in 1928 on West Nanjing Road, famous for chestnut cakes loved by writer Eileen Chang.",
    "do": [
     "Buy a chestnut cake at the counter",
@@ -742,7 +744,8 @@
    "name": "Lvyangcun Restaurant",
    "local": "绿杨邨酒家",
    "cat": "food",
-   "geocode": "绿杨邨酒家",
+   "gcj": [31.2294572, 121.4555441],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/15371328.html",
    "why": "Yangzhou restaurant founded in 1936 in the Jing'an Temple area, blending Yangzhou dishes with Sichuan flavours.",
    "do": [
     "Eat chicken steamed in Huadiao wine",

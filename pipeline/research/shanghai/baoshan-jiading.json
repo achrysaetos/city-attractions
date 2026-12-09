@@ -917,7 +917,8 @@
    "name": "Yaoyao Mutton Restaurant",
    "local": "尧尧羊肉馆",
    "cat": "food",
-   "geocode": "尧尧羊肉馆",
+   "gcj": [31.3022245, 121.4147273],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/154778188.html",
    "why": "The last Dachang shop still making white-cut mutton by the district heritage recipe, simmering it in a broth kept on the boil for over twenty years.",
    "do": [
     "Eat white-cut mutton simmered in the old broth",
@@ -960,7 +961,8 @@
    "name": "Shanghai University Night Market",
    "local": "上海大学夜市",
    "cat": "food",
-   "geocode": "上海大学夜市",
+   "gcj": [31.315001, 121.385277],
+   "coords": "https://www.smartshanghai.com/venue/34647/shanghai_university_night_market",
    "why": "Two-part night market by the west gate of Shanghai University in Baoshan, from crayfish-and-beer plaza tables to a turf lot of food stalls.",
    "do": [
     "Eat crayfish with cold beer in the plaza",

@@ -1128,7 +1128,8 @@
    "best": "Lunch or dinner bookings in the garden rooms",
    "visit": "2 hours",
    "tip": "Book a table ahead; typical spend is over ¥500 per person.",
-   "geocode": "雍福会",
+   "gcj": [31.2094, 121.443001],
+   "coords": "https://www.smartshanghai.com/venue/1964/Yongfoo_Elite_shanghai",
    "sources": [
     "https://www.smartshanghai.com/venue/1964/Yongfoo_Elite_shanghai",
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"

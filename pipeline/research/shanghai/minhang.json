@@ -408,7 +408,8 @@
     "Browse market stalls by Hongmei Road"
    ],
    "visit": "1 hour",
-   "geocode": "锦江夜市",
+   "gcj": [31.139699, 121.408824],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/748.html",
    "sources": [
     "https://www.nomadotravel.app/en/guides/shanghai-food-street-guide"
    ],
@@ -428,7 +429,8 @@
    ],
    "visit": "Half a day",
    "hours": "10:00-17:00",
-   "geocode": "麦可将文创园",
+   "gcj": [31.144047, 121.347213],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/5707914.html",
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html",
     "https://www.meet-in-shanghai.net/cn/tourist-attraction/shanghai-michael-cultural-and-creative-park-123026/"
@@ -448,7 +450,8 @@
     "Walk among the preserved 1980s factory buildings"
    ],
    "visit": "1-2 hours",
-   "geocode": "力波1987创意园",
+   "gcj": [31.1336698, 121.4108157],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/124062702.html",
    "sources": [
     "https://www.meet-in-shanghai.net/en/news/a-plethora-of-cultural-industrial-parks-in-minhang-723155/",
     "https://zh.wikipedia.org/wiki/%E5%8A%9B%E6%B3%A2%E5%95%A4%E9%85%92"

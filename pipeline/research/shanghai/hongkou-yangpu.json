@@ -746,6 +746,8 @@
    "name": "Royal Workshop of Chinese Brush and Ink",
    "local": "笔墨宫坊",
    "cat": "entertainment",
+   "gcj": [31.303881, 121.551409],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/134723870.html",
    "why": "Visitors can watch intangible-heritage brush and ink making, see historic tools, and make painting implements by hand.",
    "do": [
     "Watch craftspeople make brushes and ink",
@@ -792,7 +794,8 @@
    ],
    "best": "First or fifteenth day of the lunar month for vegetarian dishes",
    "visit": "1 hour",
-   "geocode": "法善寺",
+   "gcj": [31.285542, 121.515243],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/1468077.html",
    "sources": [
     "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"
    ],

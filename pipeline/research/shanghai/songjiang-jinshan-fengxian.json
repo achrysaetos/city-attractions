@@ -842,7 +842,8 @@
    "name": "Zhangze Lamb Food Street",
    "local": "张泽羊肉非遗街区",
    "cat": "food",
-   "geocode": "张泽羊肉非遗街区",
+   "gcj": [30.9270337, 121.2775238],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/30959190.html",
    "why": "Long-established eateries on Zhennan Road in Yexie serve Zhangze lamb cooked by inherited techniques, often with traditional shaojiu spirits.",
    "do": [
     "Eat braised Zhangze lamb at old local eateries",
@@ -861,7 +862,8 @@
    "name": "Yexie Intangible Heritage Experience Hall",
    "local": "叶榭非遗体验馆",
    "cat": "museum",
-   "geocode": "叶榭非遗体验馆",
+   "gcj": [30.929628, 121.275033],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/150320991.html",
    "why": "Hands-on workshops at No 141 Zhuting Road teach Yexie ruangao rice-cake making alongside weaving tools and folk traditions from the town.",
    "do": [
     "Make traditional ruangao rice cakes in a workshop",
