@@ -24,10 +24,6 @@ async function shot(name, hash, colorScheme, act) {
 
 await shot("map", "#/shanghai", "light");
 await shot("place", "#/shanghai/Q125474", "light");
-await shot("trip", "#/shanghai", "light", async (p) => {
-  await p.getByRole("group", { name: "How many days?" }).getByRole("button", { name: "3 days" }).click();
-  await p.waitForTimeout(1500);
-});
 await shot("food", "#/shanghai", "light", async (p) => {
   await p.locator("button.chip", { hasText: "Food" }).click();
   await p.waitForTimeout(1000);
@@ -36,4 +32,4 @@ await shot("food", "#/shanghai", "light", async (p) => {
 });
 await shot("dark", "#/shanghai", "dark");
 await browser.close();
-console.log("wrote docs/screenshots/{map,place,trip,food,dark}.jpg");
+console.log("wrote docs/screenshots/{map,place,food,dark}.jpg");

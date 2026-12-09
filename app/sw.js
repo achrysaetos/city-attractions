@@ -4,8 +4,7 @@
 //   app shell (html, hashed js/css, icons)   precached per build, served from cache
 //   city data (/data/*.json)                 cached per build on first use, served from cache
 //   basemap style and tile index             network first, cache when offline
-//   tiles, fonts, sprites, Commons photos,   cache first, oldest entries trimmed past a cap
-//   walking routes
+//   tiles, fonts, sprites, Commons photos    cache first, oldest entries trimmed past a cap
 
 const VERSION = "__VERSION__";
 const SHELL = __SHELL__;
@@ -49,8 +48,6 @@ function route(req) {
     return { cache: MAP_CACHE, serve: fresh ? networkFirst : cacheFirst };
   }
   if (url.host === "upload.wikimedia.org") return { cache: PHOTO_CACHE, serve: cacheFirst };
-  // Street routes for a trip's walks: the same stops give the same route, so keep them for offline.
-  if (url.host === "routing.openstreetmap.de") return { cache: MAP_CACHE, serve: cacheFirst };
   return null;
 }
 

@@ -15,10 +15,20 @@ export type CityData = {
 export async function loadCityData(slug: CitySlug, signal?: AbortSignal): Promise<{ data: CityData; details: () => Promise<CityData> }> {
   const pins = await getJson<{ places: Row[] }>(pinsPath(slug), signal);
   const data = parseCityData(slug, pins);
-  const merge = (more: Record<string, Row>) => parseCityData(slug, { places: pins.places.map((r) => ({ ...r, ...more[r.id as string] })) });
-  const fetchDetails = () => getJson<Record<string, Row>>(detailsPath(slug), signal).then(merge);
+  const fetchDetails = () => getJson<Record<string, Row>>(detailsPath(slug), signal).then((more) => applyDetails(data, more));
   const details = () => fetchDetails().catch(() => new Promise<void>((ok) => addEventListener("online", () => ok(), { once: true })).then(fetchDetails));
   return { data, details };
+}
+
+/** Merges the details file into already-parsed places. Base fields are parsed once, from the pins
+ *  file; this parses only the detail fields, and a place with no details keeps its object identity,
+ *  so nothing downstream (the search index) sees a new array of new objects. */
+export function applyDetails(data: CityData, more: Record<string, unknown>): CityData {
+  const places = data.places.map((p) => {
+    const r = more[p.id];
+    return r && typeof r === "object" && !Array.isArray(r) ? { ...p, ...details(r as Row) } : p;
+  });
+  return { slug: data.slug, places, byId: new Map(places.map((p) => [p.id, p])) };
 }
 
 async function getJson<T>(url: string, signal?: AbortSignal): Promise<T> {
@@ -61,6 +71,14 @@ export function parseCityData(slug: CitySlug, json: unknown): CityData {
   return { slug, places, byId: new Map(places.map((p) => [p.id, p])) };
 }
 
+const isUrl = (s: string): boolean => {
+  try {
+    new URL(s);
+    return true;
+  } catch {
+    return false;
+  }
+};
 const num = (v: unknown): number | null => (typeof v === "number" && Number.isFinite(v) ? v : null);
 const obj = (v: unknown): Row | null => (v && typeof v === "object" && !Array.isArray(v) ? (v as Row) : null);
 
@@ -78,6 +96,10 @@ function details(r: Row): Partial<Place> {
   const st = obj(r.station), stName = str(st?.name), walk = num(st?.walk);
   const todo = Array.isArray(r.do) ? r.do.map(str).filter((d): d is string => !!d).map(cleanText) : [];
   if (todo.length) out.do = todo;
+  const sources = Array.isArray(r.sources)
+    ? [...new Set(r.sources.filter((s): s is string => typeof s === "string" && /^https?:\/\//.test(s) && isUrl(s)))]
+    : [];
+  if (sources.length) out.sources = sources;
   if (stName && walk !== null) out.station = { name: stName, local: str(st?.local), lines: Array.isArray(st?.lines) ? st.lines.filter((l): l is string => typeof l === "string") : [], walk };
   return out;
 }
@@ -87,7 +109,11 @@ const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"'
 function cleanText(s: string): string {
   return s
     .replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e: string) => {
-      if (e[0] === "#") return String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));
+      if (e[0] === "#") {
+        // Above U+10FFFF fromCodePoint throws; one bad row must never take down a city.
+        const cp = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+        return cp >= 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : "�";
+      }
       return ENTITIES[e.toLowerCase()] ?? m;
     })
     .replace(/<br\s*\/?>/gi, " ")
@@ -131,7 +157,7 @@ export function formatDistance(m: number): string {
 }
 
 /** "8 min walk" up to an hour, then the distance alone. */
-export function formatTrip(m: number): string {
+export function formatWalk(m: number): string {
   const min = walkMinutes(m);
   return min <= 60 ? `${min} min walk` : formatDistance(m);
 }
@@ -149,7 +175,7 @@ export function insideBBox(p: LngLat, [s, w, n, e]: readonly [number, number, nu
 }
 
 const COMMONS_WIDTHS = [250, 330, 500, 960] as const;
-export type PhotoWidth = (typeof COMMONS_WIDTHS)[number];
+type PhotoWidth = (typeof COMMONS_WIDTHS)[number];
 
 /** Direct upload.wikimedia.org thumbnail, skipping Special:FilePath's two redirects. */
 export function photoUrl(file: string, width: PhotoWidth): string {

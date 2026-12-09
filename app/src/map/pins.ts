@@ -11,17 +11,17 @@ export const SOURCE = "places";
 export const SELECTED_SOURCE = "place-selected";
 
 /** Paint for the place layers: the selected place's own pin and name step aside for its marker. */
-export const HIDE_SELECTED: ExpressionSpecification = ["case", ["boolean", ["feature-state", "selected"], false], 0, 1];
+const HIDE_SELECTED: ExpressionSpecification = ["case", ["boolean", ["feature-state", "selected"], false], 0, 1];
 
 /** MapLibre places the top layer first. Must-see pins are always placed; their names come next and
  *  avoid every must-see pin; then gems and spots collide by rank, each carrying its own name with
  *  text-optional. So a name only ever appears beside its own pin and yields before its pin does.
  *  Measured against one bottom label layer, which mostly showed names whose pins had lost the collision. */
 export const LAYERS = { rest: "place-pins", mustLabels: "place-labels-must", must: "place-pins-must", selected: "place-selected-space" } as const;
-export type LayerId = (typeof LAYERS)[keyof typeof LAYERS];
+type LayerId = (typeof LAYERS)[keyof typeof LAYERS];
 export const TAP_LAYERS: readonly LayerId[] = [LAYERS.must, LAYERS.mustLabels, LAYERS.rest];
 
-export type PinImageId = `pin|${Glyph}|${Level}`;
+type PinImageId = `pin|${Glyph}|${Level}`;
 export type PinProps = { id: string; name: string; label: string; cat: Category; tier: Tier; lvl: Level; rank: number; pin: PinImageId; crowd: number };
 
 export function toFeatures(places: readonly Place[]): FeatureCollection<Point, PinProps> {
@@ -42,7 +42,7 @@ const CROWD_PX = 24;
 
 /** For each must-see, the zoom below which it would sit on a better-ranked must-see. Must-sees always
  *  show, so below that zoom it is drawn small instead of piling onto its neighbour. */
-export function crowdZooms(places: readonly Place[]): Map<string, number> {
+function crowdZooms(places: readonly Place[]): Map<string, number> {
   const must = places.filter((p) => p.tier === "icon").sort((a, b) => a.rank - b.rank);
   const out = new Map<string, number>();
   must.forEach((p, i) => {
@@ -83,7 +83,7 @@ const tierIs = (t: Tier): ExpressionSpecification => ["==", ["get", "tier"], t];
 /** Gems outrank spots four to one, so curated finds reach the first screen instead of losing every collision to popular spots. */
 const SORT_KEY: ExpressionSpecification = ["case", tierIs("gem"), ["/", ["get", "rank"], 4], ["get", "rank"]];
 
-export type FilteredLayerId = Exclude<LayerId, typeof LAYERS.selected>;
+type FilteredLayerId = Exclude<LayerId, typeof LAYERS.selected>;
 export const FILTERED_LAYERS: readonly FilteredLayerId[] = [LAYERS.rest, LAYERS.mustLabels, LAYERS.must];
 
 export function layerFilter(layer: FilteredLayerId, f: Filters): FilterSpecification {
@@ -110,12 +110,10 @@ const textCommon = (size: number | ExpressionSpecification, discPx: number | Exp
 const textPaint = (dark: boolean) =>
   ({ "text-color": labelColor(dark), "text-halo-color": dark ? "rgba(18,17,16,0.92)" : "rgba(255,255,255,0.95)", "text-halo-width": 1.6, "text-halo-blur": 0.4 }) satisfies SymbolLayerSpecification["paint"];
 
-const restDisc: ExpressionSpecification = ["match", ["get", "lvl"], "gem", LEVELS.gem.disc, "top", LEVELS.top.disc, LEVELS.more.disc];
+const restDisc: ExpressionSpecification = ["match", ["get", "lvl"], "gem", LEVELS.gem.disc, LEVELS.top.disc];
 
-/** Gem names from z12, the rest from z13; one zoom sooner when a filter has thinned the map, and every
- *  name at once when the map shows only a trip's few dozen places. */
+/** Gem names from z12, the rest from z13; one zoom sooner when a filter has thinned the map. */
 export function restText(f: Filters): ExpressionSpecification {
-  if (f.only) return ["get", "label"];
   const z = f.gemsOnly || f.cats !== "all" ? 11 : 12;
   return ["step", ["zoom"], "", z, ["case", tierIs("gem"), ["get", "label"], ""], z + 1, ["get", "label"]];
 }
@@ -181,8 +179,8 @@ export function layerSpecs(f: Filters, dark: boolean): SymbolLayerSpecification[
   return [rest, mustLabels, must, selected];
 }
 
-/** Disc in the value colour with a ring (gold plus a spark for gems), white Maki glyph, soft shadow;
- *  the lowest level is a plain dot. Drawn at device pixel ratio on first use, so only pins on screen are rasterised. */
+/** Disc in the value colour with a ring (gold plus a spark for gems), white Maki glyph, soft shadow.
+ *  Drawn at device pixel ratio on first use, so only pins on screen are rasterised. */
 export function drawPin(glyph: Glyph, level: Level, dpr: number): { image: ImageData; pixelRatio: number } {
   const v = LEVELS[level];
   const d = v.disc;
@@ -202,18 +200,16 @@ export function drawPin(glyph: Glyph, level: Level, dpr: number): { image: Image
   g.fill();
   g.shadowColor = "transparent";
   g.beginPath();
-  g.arc(c, c, r - (level === "must" ? 2.5 : level === "more" ? 1.75 : 2), 0, Math.PI * 2);
+  g.arc(c, c, r - (level === "must" ? 2.5 : 2), 0, Math.PI * 2);
   g.fillStyle = v.fill;
   g.fill();
-  if (level !== "more") {
-    const gs = d * (level === "must" ? 0.56 : 0.54);
-    g.save();
-    g.translate(c - gs / 2, c - gs / 2);
-    g.scale(gs / 15, gs / 15);
-    g.fillStyle = "#ffffff";
-    g.fill(new Path2D(GLYPHS[glyph]));
-    g.restore();
-  }
+  const gs = d * (level === "must" ? 0.56 : 0.54);
+  g.save();
+  g.translate(c - gs / 2, c - gs / 2);
+  g.scale(gs / 15, gs / 15);
+  g.fillStyle = "#ffffff";
+  g.fill(new Path2D(GLYPHS[glyph]));
+  g.restore();
   if (level === "gem") drawSpark(g, c + r * 0.72, c - r * 0.72, 5);
   return { image: g.getImageData(0, 0, canvas.width, canvas.height), pixelRatio: dpr };
 }

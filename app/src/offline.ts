@@ -13,8 +13,8 @@ export const online: ReadonlySignal<boolean> = _online;
  *  instant, unless the connection is slow or Data Saver is on. */
 export function registerServiceWorker(): void {
   if (!import.meta.env.PROD || !("serviceWorker" in navigator)) return;
-  // Installed to the home screen: ask that saved places and the offline copy survive storage
-  // pressure. Browsers grant this silently for installed apps, so a browser tab never sees a prompt.
+  // Installed to the home screen: ask that the offline copy survives storage pressure.
+  // Browsers grant this silently for installed apps, so a browser tab never sees a prompt.
   if (matchMedia("(display-mode: standalone)").matches) void navigator.storage?.persist?.().catch(() => {});
   navigator.serviceWorker
     .register("/sw.js")

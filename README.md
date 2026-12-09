@@ -6,13 +6,12 @@ Tokyo, Shanghai and Kyoto are built. Adding a city is one command and a pipeline
 
 <p align="center">
   <img src="docs/screenshots/map.jpg" width="19%" alt="Shanghai map with must-see pins in red and hidden gems in gold">
-  <img src="docs/screenshots/place.jpg" width="19%" alt="Place card for The Bund with directions, save and a Commons photo">
-  <img src="docs/screenshots/trip.jpg" width="19%" alt="Three days in Shanghai, one colored walking route per day">
+  <img src="docs/screenshots/place.jpg" width="19%" alt="Place card for The Bund with why it is worth visiting, a Commons photo and directions">
   <img src="docs/screenshots/food.jpg" width="19%" alt="Food filter listing places to eat in view">
   <img src="docs/screenshots/dark.jpg" width="19%" alt="The Shanghai map in dark mode">
 </p>
 
-The map codes pins by value (must-see, hidden gem, everything else), a place card shows a photo, what the place is and how to get there, a trip length turns the best places into one walking route per day, food has its own list, and the app follows the phone's dark mode. Regenerate these with `node app/scripts/make-readme-screenshots.mjs` against a running preview build.
+The app does one thing: open a city, see a pin on every place genuinely worth visiting, tap a pin to learn why it is worth it and how to get there. The map codes pins by value (must-see, hidden gem, worth a look, one glyph pin per tier), the sheet at peek shows the places in view with a one-line summary, and a place card leads with the why, then a photo, Directions and Share, the practical facts (listed hours as text, fee, nearest station, time to allow, best time, tip), who recommends the place, and nearby places. Food has its own filter chip, and the app follows the phone's dark mode. Regenerate these with `node app/scripts/make-readme-screenshots.mjs` against a running preview build.
 
 ## How it works
 
@@ -47,7 +46,7 @@ All sources are open and free to redistribute.
 
 `pipeline/curation/<city>.json` maps a place ID to `{"status", "note", "source"}`. Status is `closed`, `demolished` or `relocated`, and `source` is the news article or official notice that says so. Entries without a source are ignored. A temporary refurbishment that ends within a few months is not a closure. Refresh the file by checking each listed museum, venue and attraction against recent news.
 
-The map shows more places as you zoom in. Must-see places are always visible. Other pins compete for space by rank, with hidden gems weighted ahead of ordinary spots, so every screen shows the best places that fit without overlapping.
+The map shows more places as you zoom in. Must-see places are always visible. Other pins compete for space by rank, with hidden gems weighted ahead of worth-a-look places, so every screen shows the best places that fit without overlapping. Every pin carries its category glyph; there is no undifferentiated dot level.
 
 ## Run it
 
@@ -68,7 +67,7 @@ The pipeline caches every HTTP response in `pipeline/.cache/`, so a rerun is fas
 ```sh
 cd app
 npm run build                     # strict type check and production bundle
-npm run check                     # search score against the benchmark queries, and filter agreement
+npm run check                     # search score against the benchmark queries, filter agreement, and boundary parsing
 node scripts/make-icons.mjs       # regenerate the PNG icons from public/icons/icon.svg (needs Chrome)
 ```
 
@@ -96,7 +95,7 @@ python3 -m unittest discover -s tests -t .   # dedupe, scoring, names, distances
 python3 evaluate.py                          # fails if any city finds under 90% of its benchmark must-sees
 
 cd ../app
-npm run check                                # search score against the benchmark queries, and filter agreement
+npm run check                                # search score against the benchmark queries, filter agreement, and boundary parsing
 npm run test:e2e                             # builds, then drives the app at phone size in Chromium
 ```
 
@@ -113,7 +112,7 @@ python3 evaluate.py kyoto
 
 `add_city.py` looks the city up on Wikidata and writes its entry to `pipeline/cities.json`: the centre, the bounding box of its OpenStreetMap boundary, the local Wikipedia language, the Wikivoyage page and the directions app (Amap in mainland China, Google Maps elsewhere). Check the bounding box. An administrative boundary can take in a lot of countryside. `extra_langs` adds more Wikidata label languages for name matching (Tokyo uses Chinese labels, Shanghai Japanese).
 
-`build.py` writes the city's data file and refreshes `app/public/data/cities.json`, an index of the built cities. The app does not read that index yet, so also add the city's centre, bounding box, time zones, local language and directions link to `CITIES` in `app/src/domain.ts`. `loadCities()` in `app/src/cities.ts` is the hook for reading the index instead.
+`build.py` writes the city's data file and refreshes `app/public/data/cities.json`, an index of the built cities. The app does not read that index at runtime (it is used for the manifest's city shortcuts); add the city's centre, bounding box, time zones, local language and directions link to `CITIES` in `app/src/domain.ts`.
 
 Write a benchmark before you trust the result. The quick form is a hand-written `pipeline/benchmarks/<city>.json` listing must-see places (`"kind": "icon"`) and hidden gems (`"kind": "gem"`) that someone who knows the city would expect, as Kyoto has. `evaluate.py` then reports which of them the build found and at what rank. The full form, as Tokyo and Shanghai have, is described under Measuring quality: research the benchmark into `pipeline/benchmarks/sources/`, run `benchmarks/resolve.py <city>`, judge the top 300 and check closures. Set `osm_boundary` in `cities.json` to the city's OSM relation (such as `R913067`) to keep only places inside its real boundary instead of the bounding box.
 

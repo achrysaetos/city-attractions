@@ -16,7 +16,6 @@ import { GLYPHS } from "../glyphs.ts";
 import * as S from "../state.ts";
 import { dark } from "../theme.ts";
 import { basemapStyle, tuneBasemap } from "./basemap.ts";
-import { tick } from "../ui/haptics.ts";
 import { drawPin, FILTERED_LAYERS, LAYERS, layerFilter, layerSpecs, parsePinImageId, restText, SELECTED_SOURCE, shortLabel, TAP_LAYERS, SOURCE, toFeatures, type PinProps } from "./pins.ts";
 
 
@@ -32,7 +31,6 @@ export class MapController {
   readonly map: MLMap;
   private readonly selectedMarker: Marker;
   private readonly meMarker: Marker;
-  private readonly disposers: (() => void)[] = [];
   /** Bumped on every style.load, so effects that need layers rerun once they exist. */
   private readonly styleEpoch = signal(0);
   private loadedSlug: string | null = null;
@@ -51,7 +49,7 @@ export class MapController {
       pitchWithRotate: false,
       dragRotate: false,
       touchPitch: false,
-      attributionControl: { compact: true, customAttribution: "Places: OpenStreetMap, Wikidata, Wikivoyage (CC BY-SA) · Walking routes: OSRM, FOSSGIS" },
+      attributionControl: { compact: true, customAttribution: "Places: OpenStreetMap, Wikidata, Wikivoyage (CC BY-SA)" },
       fadeDuration: 250,
     });
     this.map.touchZoomRotate.disableRotation();
@@ -77,15 +75,17 @@ export class MapController {
       this.map.getContainer().querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
     });
 
-    this.disposers.push(this.themeEffect(), this.cityEffect(), this.filterEffect(), this.selectionEffect(), this.cameraEffect(), this.geoEffect(), effect(() => {
+    // The controller lives for the page's lifetime; nothing tears it down.
+    this.themeEffect();
+    this.cityEffect();
+    this.filterEffect();
+    this.selectionEffect();
+    this.cameraEffect();
+    this.geoEffect();
+    effect(() => {
       void S.mapPadding.value;
       this.publishViewport();
-    }));
-  }
-
-  destroy(): void {
-    for (const d of this.disposers) d();
-    this.map.remove();
+    });
   }
 
   private onStyleLoad = (): void => {
@@ -120,15 +120,23 @@ export class MapController {
    *  A miss closes an open place. */
   private onClick = (e: MapMouseEvent): void => {
     const hit = this.pinAt(e.point.x, e.point.y);
-    if (hit) {
-      tick();
-      S.openPlace(hit, "pin");
-    }
+    if (hit) S.openPlace(hit, "pin");
     else if (S.route.peek().placeId) S.closePlace();
   };
 
+  private hoverRaf = 0;
+  private hoverPoint: { x: number; y: number } | null = null;
+
+  /** queryRenderedFeatures per mousemove is wasteful; at most one probe per animation frame, at the
+   *  latest point seen. */
   private onHover = (e: MapMouseEvent): void => {
-    this.map.getCanvas().style.cursor = this.pinAt(e.point.x, e.point.y, 16) ? "pointer" : "";
+    this.hoverPoint = { x: e.point.x, y: e.point.y };
+    if (this.hoverRaf) return;
+    this.hoverRaf = requestAnimationFrame(() => {
+      this.hoverRaf = 0;
+      const p = this.hoverPoint;
+      if (p) this.map.getCanvas().style.cursor = this.pinAt(p.x, p.y, 16) ? "pointer" : "";
+    });
   };
 
   private pinAt(x: number, y: number, box = TAP_BOX): PlaceId | null {

@@ -2,7 +2,7 @@ import { useSignalEffect } from "@preact/signals";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { CATEGORIES, TIERS, type Category, type CitySlug, type Place } from "../domain.ts";
 import { onlyCategory } from "../filters.ts";
-import { formatTrip, distanceM } from "../places.ts";
+import { formatWalk, distanceM } from "../places.ts";
 import { categoryFor, fold, search } from "../search.ts";
 import * as S from "../state.ts";
 import { GemMark, Icon, KIND_COLOR, PinDisc, PlaceDisc } from "./icons.tsx";
@@ -277,7 +277,7 @@ function PlaceRow({ place, query, meM }: { place: Place; query: string; meM: num
         <span class="result-meta">
           {CATEGORIES[place.cat].label} · {place.tier === "gem" && <GemMark size={11} />}
           {TIERS[place.tier].label}
-          {meM !== null && ` · ${formatTrip(meM)}`}
+          {meM !== null && ` · ${formatWalk(meM)}`}
         </span>
       </span>
     </>

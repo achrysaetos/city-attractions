@@ -10,6 +10,14 @@ if (!existsSync(new URL("index.html", dist))) {
   process.exit(1);
 }
 
+// The app fetches only the generated .pins/.details files; the unsplit public/data/<city>.json
+// files Vite copies verbatim must not ship.
+const unsplit = readdirSync(new URL("data/", dist)).filter((f) => f.endsWith(".json") && f !== "cities.json" && !/\.(pins|details)\.json$/.test(f));
+if (unsplit.length) {
+  console.error(`budget: unsplit city files in dist/data (nothing fetches them): ${unsplit.join(", ")}`);
+  process.exit(1);
+}
+
 const KB = 1024;
 const gz = (dir, f) => gzipSync(readFileSync(new URL(`${dir}/${f}`, dist)), { level: 9 }).length;
 const assets = readdirSync(new URL("assets/", dist)).filter((f) => /\.(js|css)$/.test(f));

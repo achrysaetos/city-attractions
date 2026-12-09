@@ -1,15 +1,14 @@
 import { useLayoutEffect, useMemo, useRef } from "preact/hooks";
 import { CATEGORIES, TIERS, type Place } from "../domain.ts";
-import { formatDistance, formatTrip, distanceM, nearby, walkMinutes } from "../places.ts";
+import { formatDistance, formatWalk, distanceM, nearby, walkMinutes } from "../places.ts";
 import { formatHash } from "../route.ts";
 import * as S from "../state.ts";
+import { recommendedBy } from "../details.ts";
 import { PlaceButton } from "./Explore.tsx";
 import { GemMark, Icon, PlaceDisc } from "./icons.tsx";
-import { OpenStatus } from "./OpenStatus.tsx";
-import { SaveButton } from "./Saved.tsx";
 import { Photo, type PhotoCredit } from "./Photo.tsx";
 
-export type FactRow = { readonly kind: string; readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
+type FactRow = { readonly kind: string; readonly label: string; readonly value: string; readonly href?: string; readonly note?: string };
 
 /** Mounted with key={place.id}: focus moves to the heading on open and back to the opener on close. */
 export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts?: readonly FactRow[]; credit?: PhotoCredit | null }) {
@@ -37,6 +36,7 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
     };
   }, []);
 
+  const recommends = recommendedBy(place);
   const near = useMemo(() => (data ? nearby(data.places, place, 6) : []), [data, place]);
   const anchor = useMemo(() => (data && !place.why ? nearestMustSee(data.places, place) : null), [data, place]);
 
@@ -94,9 +94,8 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
               {TIERS[place.tier].label}
             </span>
             <span>{cat.label}</span>
-            {m !== null && <span class="trip">{formatTrip(m)}</span>}
+            {m !== null && <span class="walk-time">{formatWalk(m)}</span>}
           </p>
-          <OpenStatus place={place} />
         </div>
         <button type="button" class="icon-button close" aria-label="Close place" onClick={S.closePlace}>
           <Icon name="close" size={20} />
@@ -104,26 +103,6 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
       </div>
 
       <div class="detail-body">
-        <div class="actions">
-          <a class="action primary" href={city.directions(place)} target="_blank" rel="noopener">
-            <Icon name="directions" size={22} />
-            <span>Directions</span>
-          </a>
-          <SaveButton place={place} />
-          {place.wiki && (
-            <a class="action" href={place.wiki} target="_blank" rel="noopener">
-              <Icon name="wiki" size={22} />
-              <span>Wikipedia</span>
-            </a>
-          )}
-          <button type="button" class="action" onClick={share}>
-            <Icon name="share" size={22} />
-            <span>Share</span>
-          </button>
-        </div>
-
-        <Photo key={place.id} place={place} credit={credit} />
-
         {place.why ? (
           <p class="why">
             {place.why}
@@ -144,23 +123,18 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
           </p>
         )}
 
-        {place.eat && (
-          <section class="eat" aria-labelledby={`${titleId}-eat`}>
-            <h3 id={`${titleId}-eat`}>What to eat</h3>
-            <p>{place.eat}</p>
-          </section>
-        )}
+        <Photo key={place.id} place={place} credit={credit} />
 
-        {place.do && place.do.length > 0 && (
-          <section class="things-to-do" aria-labelledby={`${titleId}-do`}>
-            <h3 id={`${titleId}-do`}>Things to do</h3>
-            <ul>
-              {place.do.map((d) => (
-                <li key={d}>{d}</li>
-              ))}
-            </ul>
-          </section>
-        )}
+        <div class="actions">
+          <a class="action primary" href={city.directions(place)} target="_blank" rel="noopener">
+            <Icon name="directions" size={22} />
+            <span>Directions</span>
+          </a>
+          <button type="button" class="action" onClick={share}>
+            <Icon name="share" size={22} />
+            <span>Share</span>
+          </button>
+        </div>
 
         {facts.length > 0 && (
           <dl class="facts">
@@ -180,6 +154,40 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
               </div>
             ))}
           </dl>
+        )}
+
+        {place.eat && (
+          <section class="eat" aria-labelledby={`${titleId}-eat`}>
+            <h3 id={`${titleId}-eat`}>What to eat</h3>
+            <p>{place.eat}</p>
+          </section>
+        )}
+
+        {place.do && place.do.length > 0 && (
+          <section class="things-to-do" aria-labelledby={`${titleId}-do`}>
+            <h3 id={`${titleId}-do`}>Things to do</h3>
+            <ul>
+              {place.do.map((d) => (
+                <li key={d}>{d}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {recommends.length > 0 && (
+          <section class="recommended" aria-labelledby={`${titleId}-rec`}>
+            <h3 id={`${titleId}-rec`}>Recommended by</h3>
+            <p>
+              {recommends.map((r, i) => (
+                <span key={r.url}>
+                  {i > 0 && ", "}
+                  <a href={r.url} target="_blank" rel="noopener">
+                    {r.name}
+                  </a>
+                </span>
+              ))}
+            </p>
+          </section>
         )}
 
         {near.length > 0 && (
