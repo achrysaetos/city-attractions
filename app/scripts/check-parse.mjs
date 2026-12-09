@@ -3,6 +3,7 @@
 import { parseRoute, initialRoute } from "../src/route.ts";
 import { applyDetails, parseCityData } from "../src/places.ts";
 import { splitCity } from "../src/cityFiles.ts";
+import { publisherName, recommendedBy } from "../src/details.ts";
 import { cityList } from "../src/domain.ts";
 
 const cities = cityList();
@@ -64,6 +65,37 @@ check("details merge parses the base rows once: untouched places keep identity",
   eq(merged.places[1] === base.places[1], true, "place without details is the same object");
   eq(merged.places[0].name, base.places[0].name, "base fields are not re-parsed");
   eq(merged.byId.get("QX") === merged.places[0], true, "byId follows the merge");
+});
+
+check("sources parse at the boundary: only http(s) URLs, deduplicated", () => {
+  const { places } = parseCityData("tokyo", { places: [row({ sources: ["https://www.japan-guide.com/a", "notaurl", 42, "https://www.japan-guide.com/a", "http://timeout.com/b"] })] });
+  eq(JSON.stringify(places[0].sources), JSON.stringify(["https://www.japan-guide.com/a", "http://timeout.com/b"]), "sources");
+});
+
+check("publisher names map known domains and fall back to the bare domain", () => {
+  const cases = [
+    ["https://www.japan-guide.com/e/e3000.html", "Japan Guide"],
+    ["https://www.timeout.com/tokyo", "Time Out"],
+    ["https://en.wikivoyage.org/wiki/Tokyo", "Wikivoyage"],
+    ["https://www.lonelyplanet.com/japan/tokyo", "Lonely Planet"],
+    ["https://www.gotokyo.org/en/spot/1", "GO TOKYO"],
+    ["https://www.smartshanghai.com/venue/1", "SmartShanghai"],
+    ["https://en.wikipedia.org/wiki/Tokyo_Tower", "Wikipedia"],
+    ["https://www.example.com/x", "example.com"],
+    ["https://sub.example.co.uk/x", "sub.example.co.uk"],
+  ];
+  for (const [url, want] of cases) eq(publisherName(url), want, url);
+  eq(publisherName("notaurl"), null, "unparseable");
+});
+
+check("recommendedBy deduplicates by publisher, first URL wins", () => {
+  const got = recommendedBy({ sources: ["https://www.japan-guide.com/a", "https://japan-guide.com/b", "https://en.wikipedia.org/wiki/X", "https://example.com/1"] });
+  eq(JSON.stringify(got), JSON.stringify([
+    { name: "Japan Guide", url: "https://www.japan-guide.com/a" },
+    { name: "Wikipedia", url: "https://en.wikipedia.org/wiki/X" },
+    { name: "example.com", url: "https://example.com/1" },
+  ]), "recommendedBy");
+  eq(JSON.stringify(recommendedBy({})), "[]", "no sources");
 });
 
 process.exitCode = failed ? 1 : 0;

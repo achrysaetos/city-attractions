@@ -110,7 +110,7 @@ const textCommon = (size: number | ExpressionSpecification, discPx: number | Exp
 const textPaint = (dark: boolean) =>
   ({ "text-color": labelColor(dark), "text-halo-color": dark ? "rgba(18,17,16,0.92)" : "rgba(255,255,255,0.95)", "text-halo-width": 1.6, "text-halo-blur": 0.4 }) satisfies SymbolLayerSpecification["paint"];
 
-const restDisc: ExpressionSpecification = ["match", ["get", "lvl"], "gem", LEVELS.gem.disc, "top", LEVELS.top.disc, LEVELS.more.disc];
+const restDisc: ExpressionSpecification = ["match", ["get", "lvl"], "gem", LEVELS.gem.disc, LEVELS.top.disc];
 
 /** Gem names from z12, the rest from z13; one zoom sooner when a filter has thinned the map. */
 export function restText(f: Filters): ExpressionSpecification {
@@ -179,8 +179,8 @@ export function layerSpecs(f: Filters, dark: boolean): SymbolLayerSpecification[
   return [rest, mustLabels, must, selected];
 }
 
-/** Disc in the value colour with a ring (gold plus a spark for gems), white Maki glyph, soft shadow;
- *  the lowest level is a plain dot. Drawn at device pixel ratio on first use, so only pins on screen are rasterised. */
+/** Disc in the value colour with a ring (gold plus a spark for gems), white Maki glyph, soft shadow.
+ *  Drawn at device pixel ratio on first use, so only pins on screen are rasterised. */
 export function drawPin(glyph: Glyph, level: Level, dpr: number): { image: ImageData; pixelRatio: number } {
   const v = LEVELS[level];
   const d = v.disc;
@@ -200,18 +200,16 @@ export function drawPin(glyph: Glyph, level: Level, dpr: number): { image: Image
   g.fill();
   g.shadowColor = "transparent";
   g.beginPath();
-  g.arc(c, c, r - (level === "must" ? 2.5 : level === "more" ? 1.75 : 2), 0, Math.PI * 2);
+  g.arc(c, c, r - (level === "must" ? 2.5 : 2), 0, Math.PI * 2);
   g.fillStyle = v.fill;
   g.fill();
-  if (level !== "more") {
-    const gs = d * (level === "must" ? 0.56 : 0.54);
-    g.save();
-    g.translate(c - gs / 2, c - gs / 2);
-    g.scale(gs / 15, gs / 15);
-    g.fillStyle = "#ffffff";
-    g.fill(new Path2D(GLYPHS[glyph]));
-    g.restore();
-  }
+  const gs = d * (level === "must" ? 0.56 : 0.54);
+  g.save();
+  g.translate(c - gs / 2, c - gs / 2);
+  g.scale(gs / 15, gs / 15);
+  g.fillStyle = "#ffffff";
+  g.fill(new Path2D(GLYPHS[glyph]));
+  g.restore();
   if (level === "gem") drawSpark(g, c + r * 0.72, c - r * 0.72, 5);
   return { image: g.getImageData(0, 0, canvas.width, canvas.height), pixelRatio: dpr };
 }

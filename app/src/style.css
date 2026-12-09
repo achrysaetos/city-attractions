@@ -45,7 +45,6 @@
   --value-must: #c2410c;
   --value-gem: #a86a00;
   --value-top: #4b5966;
-  --value-more: #8b95a0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "PingFang SC", "Noto Sans", system-ui, sans-serif;
   font-size: 100%;
   color: var(--ink);
@@ -174,11 +173,8 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .chip { pointer-events: auto; flex: none; height: 48px; padding: 0; border: 0; background: none; display: flex; align-items: center; }
 .chip-face { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px 0 8px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-1); font-size: 0.875rem; font-weight: 600; white-space: nowrap; transition: background 150ms ease, color 150ms ease, transform 120ms ease; }
 .chip:active .chip-face { transform: scale(0.96); }
-.chip .count { font-weight: 500; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .chip[aria-pressed="true"] .chip-face { background: var(--accent); color: var(--accent-ink); }
-.chip[aria-pressed="true"] .count { color: color-mix(in srgb, var(--accent-ink) 80%, transparent); }
 .chip-gem[aria-pressed="true"] .chip-face { background: var(--gem); color: var(--on-gem); }
-.chip-gem[aria-pressed="true"] .count { color: color-mix(in srgb, var(--on-gem) 75%, transparent); }
 .chip-gem[aria-pressed="true"] .gem-mark polygon { fill: #fff; stroke: var(--on-gem); }
 .chip[aria-pressed="true"] .pin-disc circle:first-child { fill: #fff; }
 .chip-gem .chip-face { padding-left: 10px; }
@@ -223,14 +219,11 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .tier-mark { flex: none; overflow: visible; }
 .tier-mark-ring { fill: #fff; filter: drop-shadow(0 0.5px 1px rgba(0, 0, 0, 0.35)); }
 .tier-mark-gem .tier-mark-ring { fill: #f2b705; }
-.tier-mark-fill { fill: var(--value-more); }
+.tier-mark-fill { fill: var(--value-top); }
 .tier-mark-icon .tier-mark-fill { fill: var(--value-must); }
 .tier-mark-gem .tier-mark-fill { fill: var(--value-gem); }
 .shimmer-line { display: inline-block; width: 60%; height: 0.8em; border-radius: 6px; background: linear-gradient(90deg, var(--shimmer-a) 25%, var(--shimmer-b) 50%, var(--shimmer-a) 75%); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
 @keyframes shimmer { to { background-position: -200% 0; } }
-.segmented { display: inline-flex; margin-top: 10px; padding: 3px; border-radius: 14px; background: var(--fill); }
-.segmented button { min-height: 44px; padding: 0 14px; border: 0; border-radius: 11px; background: none; font-size: 0.875rem; font-weight: 600; color: var(--ink-2); }
-.segmented button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-1); }
 .retry { margin-top: 12px; }
 .explore-empty, .more { padding: 8px 16px 16px; }
 .more .hint { margin: 8px 0 0; font-size: 0.8125rem; color: var(--ink-3); }
@@ -274,7 +267,7 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
    its dot outside the row's left edge, where the clip hides it, so no line starts with a dot. */
 .place-meta, .detail-meta { gap: 2px 18px; overflow: clip; }
 :is(.place-meta, .detail-meta) > span + span::before { content: "·" / ""; display: inline-block; width: 18px; margin-left: -18px; text-align: center; font-weight: 450; color: var(--ink-3); }
-.trip { color: var(--link); font-weight: 600; }
+.walk-time { color: var(--link); font-weight: 600; }
 .icon-button { flex: none; width: 44px; height: 44px; display: grid; place-items: center; margin: -2px -6px 0 0; border: 0; border-radius: 50%; background: var(--fill); color: var(--ink-2); }
 .icon-button:active { background: var(--fill-pressed); }
 .detail-body { padding: 0 16px 24px; }
@@ -331,6 +324,10 @@ body:has(.results:not([hidden])) #map .maplibregl-ctrl-bottom-right { display: n
 .things-to-do ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
 .things-to-do li { position: relative; padding-left: 20px; font-size: 0.9375rem; line-height: 1.4; }
 .things-to-do li::before { content: ""; position: absolute; left: 4px; top: 0.55em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.recommended { margin: 0 0 18px; }
+.recommended h3 { margin: 0 0 3px; font-size: 0.8125rem; font-weight: 600; color: var(--ink-2); letter-spacing: 0; }
+.recommended p { margin: 0; font-size: 0.9375rem; line-height: 1.45; }
+.recommended a { color: var(--link); text-decoration: none; font-weight: 600; }
 .nearby h3 { margin: 6px 0 4px; font-size: 1.125rem; font-weight: 700; letter-spacing: -0.01em; }
 .nearby .place-list { padding: 0; margin: 0 -8px; }
 

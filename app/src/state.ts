@@ -35,8 +35,6 @@ export type Padding = { readonly top: number; readonly bottom: number; readonly 
 
 export type Toast = { readonly id: number; readonly text: string; readonly action?: { readonly label: string; readonly run: () => void } };
 
-type SortOrder = "top" | "near";
-
 type ExploreItem = { readonly place: Place; readonly m: number | null };
 
 export const cities: readonly CityEntry[] = cityList();
@@ -50,7 +48,6 @@ const _geo = signal<GeoState>({ kind: "off" });
 const _viewport = signal<Viewport | null>(null);
 const _layout = signal<Layout>({ width: innerWidth, height: innerHeight, bar: 64, top: 120, peek: 96, panel: 0 });
 const _toast = signal<Toast | null>(null);
-const _sort = signal<SortOrder>("near");
 const _mapIssue = signal<"style" | "tiles" | null>(null);
 
 export const route: ReadonlySignal<Route> = _route;
@@ -92,8 +89,8 @@ export const here = computed<LngLat | null>(() => (_geo.value.kind === "on" ? _g
 
 export const wide = computed(() => _layout.value.panel > 0);
 
-export const sortOrder = computed<SortOrder>(() => (here.value ? _sort.value : "top"));
-
+/** Places in view: best first (rank), or nearest first once the traveller's location is known.
+ *  There is no sort toggle: the sheet at peek is a title and one summary line, nothing else. */
 export const explore = computed(() => {
   const places = data.value?.places ?? [];
   const v = _viewport.value;
@@ -108,7 +105,7 @@ export const explore = computed(() => {
     if (p.tier === "gem") gems++;
     items.push({ place: p, m: me ? distanceM(me, p) : null });
   }
-  if (sortOrder.value === "near") items.sort((a, b) => a.m! - b.m!);
+  if (me) items.sort((a, b) => a.m! - b.m!);
   return { items, mustSee, gems };
 });
 
@@ -182,10 +179,6 @@ export function setDetent(d: Detent): void {
 
 export function setFilters(update: (f: Filters) => Filters): void {
   _filters.value = update(_filters.value);
-}
-
-export function setSort(s: SortOrder): void {
-  _sort.value = s;
 }
 
 export function setViewport(v: Viewport): void {

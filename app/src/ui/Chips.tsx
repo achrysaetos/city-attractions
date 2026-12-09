@@ -5,8 +5,9 @@ import { isPressed, NO_FILTERS, toggleCategory, toggleGems } from "../filters.ts
 import * as S from "../state.ts";
 import { GemMark, Icon, KIND_COLOR, PinDisc } from "./icons.tsx";
 
-/** Category chips with the map's own glyphs. Counts follow the active filters; a chip's count is
- *  what pressing it would show. */
+/** Category chips with the map's own glyphs. Counts are screen-reader-only: printing them made
+ *  every chip wide enough that most categories sat off-screen at phone width, and the sheet's
+ *  title already says how many places are in view. */
 export function Chips() {
   const f = S.filters.value;
   const c = S.chipCounts.value;
@@ -82,10 +83,5 @@ function Reset() {
 }
 
 function Count({ n }: { n: number }) {
-  return (
-    <span class="count">
-      {n.toLocaleString()}
-      <span class="sr-only"> places</span>
-    </span>
-  );
+  return <span class="sr-only">, {n.toLocaleString()} places</span>;
 }

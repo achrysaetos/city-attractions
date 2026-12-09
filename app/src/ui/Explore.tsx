@@ -18,7 +18,6 @@ export function Explore({ hidden }: { hidden: boolean }) {
   const { items, mustSee, gems } = S.explore.value;
   const cityName = S.city.value.name;
   const filtered = isActive(S.filters.value);
-  const sort = S.sortOrder.value;
 
   const more = useRef<HTMLDivElement>(null);
   // Scrolling near the end loads the next page, as a native list would; the button stays for keyboards.
@@ -116,22 +115,18 @@ export function Explore({ hidden }: { hidden: boolean }) {
               )}
               {gems > 0 && (
                 <span class="sum-gem">
-                  <TierMark tier="gem" /> {gems} hidden {gems === 1 ? "gem" : "gems"}
+                  {/* "gems" visually so the summary fits one phone-width line at peek; SRs hear "hidden gems". */}
+                  <TierMark tier="gem" /> {gems} <span class="sr-only">hidden </span>
+                  {gems === 1 ? "gem" : "gems"}
                 </span>
               )}
               {count - mustSee - gems > 0 && (
                 <span class="sum-spot">
-                  <TierMark tier="spot" /> {(count - mustSee - gems).toLocaleString()} {mustSee + gems === 0 ? "worth a look" : "more"}
+                  <TierMark tier="spot" /> {(count - mustSee - gems).toLocaleString()} worth a look
                 </span>
               )}
             </p>
           )
-        )}
-        {S.here.value && count > 0 && (
-          <div class="segmented" role="group" aria-label="Sort places">
-            <button type="button" aria-pressed={sort === "near"} onClick={() => S.setSort("near")}>Nearest</button>
-            <button type="button" aria-pressed={sort === "top"} onClick={() => S.setSort("top")}>Top picks</button>
-          </div>
         )}
       </div>
       {count === 0 && filtered && (
@@ -140,7 +135,7 @@ export function Explore({ hidden }: { hidden: boolean }) {
         </div>
       )}
       {count > 0 && (
-        <ul class="place-list" aria-label={`Places in view, ${sort === "near" ? "nearest first" : "best first"}`}>
+        <ul class="place-list" aria-label="Places in view">
           {shown.map(({ place, m }) => (
             <li key={place.id}>
               <PlaceButton place={place} m={m} via="list" />

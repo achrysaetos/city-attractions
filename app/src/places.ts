@@ -71,6 +71,14 @@ export function parseCityData(slug: CitySlug, json: unknown): CityData {
   return { slug, places, byId: new Map(places.map((p) => [p.id, p])) };
 }
 
+const isUrl = (s: string): boolean => {
+  try {
+    new URL(s);
+    return true;
+  } catch {
+    return false;
+  }
+};
 const num = (v: unknown): number | null => (typeof v === "number" && Number.isFinite(v) ? v : null);
 const obj = (v: unknown): Row | null => (v && typeof v === "object" && !Array.isArray(v) ? (v as Row) : null);
 
@@ -88,6 +96,10 @@ function details(r: Row): Partial<Place> {
   const st = obj(r.station), stName = str(st?.name), walk = num(st?.walk);
   const todo = Array.isArray(r.do) ? r.do.map(str).filter((d): d is string => !!d).map(cleanText) : [];
   if (todo.length) out.do = todo;
+  const sources = Array.isArray(r.sources)
+    ? [...new Set(r.sources.filter((s): s is string => typeof s === "string" && /^https?:\/\//.test(s) && isUrl(s)))]
+    : [];
+  if (sources.length) out.sources = sources;
   if (stName && walk !== null) out.station = { name: stName, local: str(st?.local), lines: Array.isArray(st?.lines) ? st.lines.filter((l): l is string => typeof l === "string") : [], walk };
   return out;
 }

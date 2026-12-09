@@ -32,9 +32,9 @@ function Spark({ x, y, r }: { x: number; y: number; r: number }) {
   return <polygon points={pts} fill="#e0a100" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" />;
 }
 
-/** The map's tier language in miniature: a big ringed disc, a gold-ringed disc with a spark, a small dot. */
+/** The map's tier language in miniature: a big disc, a gold-ringed disc with a spark, a slate disc. */
 export function TierMark({ tier }: { tier: Tier }) {
-  const r = tier === "icon" ? 6.5 : tier === "gem" ? 5 : 3.6;
+  const r = tier === "icon" ? 6.5 : tier === "gem" ? 5.2 : 4.6;
   return (
     <svg class={`tier-mark tier-mark-${tier}`} width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
       <circle cx="8" cy="8" r={r + 1.5} class="tier-mark-ring" />
@@ -52,7 +52,7 @@ export function GemMark({ size = 14 }: { size?: number }) {
   );
 }
 
-type IconName = "close" | "chevron" | "search" | "copy" | "share" | "directions" | "wiki" | "locate" | "locate-on" | "locate-off" | "check" | "retry";
+type IconName = "close" | "chevron" | "search" | "copy" | "share" | "directions" | "locate" | "locate-on" | "locate-off" | "check" | "retry";
 
 const ICON_PATHS: Record<IconName, string> = {
   close: "M6 6l12 12M18 6L6 18",
@@ -61,7 +61,6 @@ const ICON_PATHS: Record<IconName, string> = {
   copy: "M9 9h10v11H9zM5 15V4h10",
   share: "M12 15V3M8 7l4-4 4 4M5 12v8h14v-8",
   directions: "M12 2l10 10-10 10L2 12zM9 14v-3h5M12 8.5l2.5 2.5L12 13.5",
-  wiki: "M3 6l4.5 12L12 8l4.5 10L21 6",
   locate: "M12 2v3M12 19v3M2 12h3M19 12h3M12 6.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z",
   "locate-on": "M3 11l18-8-8 18-2-8z",
   "locate-off": "M3 11l18-8-8 18-2-8z",
