@@ -12,7 +12,7 @@
    "do": [
     "Hike Trail 1 past Yakuoin Temple to the summit",
     "Ride the cable car or chairlift halfway up",
-    "Look for Mt Fuji from the summit on a clear morning"
+    "Eat at the summit restaurant and trail stalls"
    ],
    "best": "Weekdays; mid-Nov for maple colour, mid-Apr for late cherry blossom",
    "visit": "Half a day",
@@ -21,7 +21,8 @@
     "https://www.japan-guide.com/e/e3029.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/mt-takao-and-around/index.html",
     "https://en.wikivoyage.org/wiki/Hachioji"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q1133851",
@@ -42,7 +43,8 @@
     "https://www.gotokyo.org/en/spot/30/index.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html",
     "https://en.wikivoyage.org/wiki/Tama"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11464224",
@@ -57,9 +59,8 @@
    "cat": "historic",
    "why": "Restored stone walls and gates of a Hojo mountain castle that fell in 1590, set in forest above the city.",
    "do": [
-    "Walk the restored stone-paved approach to the Goshuden ruins",
-    "Climb the trail to the honmaru summit ruins",
-    "Follow the signed path from the guidance facility"
+    "Walk the stone-paved approach to the Goshuden ruins",
+    "Climb the trail to the honmaru summit ruins"
    ],
    "visit": "2-3 hours",
    "tip": "There is no toilet above the guidance facility, so use the facilities there first",
@@ -67,7 +68,8 @@
    "sources": [
     "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/hachioji/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6940153",
@@ -78,15 +80,15 @@
    "why": "The wooded burial ground of emperors Taisho and Showa, approached by a zelkova-lined road from the old Koshu Kaido.",
    "do": [
     "Walk the zelkova-lined approach from the Koshu Kaido",
-    "View the four imperial mausolea set in woodland",
-    "See the torii and smaller monuments in the grounds"
+    "View the imperial mausolea from the paths"
    ],
    "visit": "1 hour",
    "tip": "Treat the site as a quiet memorial ground and stay on the approach paths",
    "sources": [
     "https://en.wikipedia.org/wiki/Musashi_Imperial_Graveyard",
     "https://en.wikivoyage.org/wiki/Hachioji"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q63788026",
@@ -96,9 +98,9 @@
    "cat": "religious",
    "why": "Tachikawa's main shrine, founded in 811, draws crowds for lion dances, a sumo offering and a monthly antique market.",
    "do": [
-    "Walk the long approach to the shrine grounds",
-    "Watch a lion dance at a festival day",
-    "Browse the fourth-Sunday antique market"
+    "Pray at the main hall and walk the shrine grounds",
+    "Browse the fourth-Sunday antique market",
+    "Watch a lion dance on a festival day"
    ],
    "best": "Festival days and the fourth Sunday of the month",
    "visit": "30-60 min",
@@ -106,7 +108,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tachikawa",
     "https://newt.net/jpn/tokyo/mag-053015953730"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3915473",
@@ -117,8 +120,8 @@
    "why": "Tokyo's largest park spreads 180 hectares of flower fields, a Japanese garden and ginkgo avenues over a former US air base in Tachikawa.",
    "do": [
     "Rent a bicycle and loop the park paths",
-    "Walk the Japanese garden pond in autumn",
-    "Picnic on the wide lawns near the Tachikawa entrance"
+    "Picnic on the wide lawns by the Tachikawa gate",
+    "Paddle a boat on the park pond"
    ],
    "best": "Late spring for flowers; mid-Nov for ginkgo and maple colour",
    "visit": "Half a day",
@@ -129,7 +132,8 @@
     "https://www.japan-guide.com/e/e3034_showa.html",
     "https://en.wikivoyage.org/wiki/Tachikawa",
     "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q614896",
@@ -145,7 +149,8 @@
    "sources": [
     "https://hikesinjapan.yamakei-online.com/course/3.php",
     "https://tokyocheapo.com/entertainment/hiking-mount-jinba-to-mount-takao"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q48753510",
@@ -166,7 +171,8 @@
     "https://www.gotokyo.org/en/destinations/outlying-area/mt-takao-and-around/index.html",
     "https://www.takao599museum.jp/",
     "https://www.timeout.jp/tokyo/ja/things-to-do/things-to-do-in-takao"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q28683525",
@@ -182,14 +188,14 @@
    "why": "Earthworks, dry moats and a well survive at a major medieval castle held by Hojo Ujiteru in western Hachioji.",
    "do": [
     "Walk the surviving moats and earthen ramparts",
-    "Find the castle well in Takiyama Park",
-    "Pair the ruins with Hachioji Castle on a castle day"
+    "Find the castle well in Takiyama Park"
    ],
    "visit": "1-2 hours",
    "tip": "The remains are earthworks in a park rather than a standing castle",
    "sources": [
     "https://www.city.hachioji.tokyo.jp/kankobunka/003/monogatari/p026912.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1413736",
@@ -210,7 +216,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/283/index.html",
     "https://en.wikivoyage.org/wiki/Tama"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q1233913",
@@ -231,7 +238,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/488/index.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/hachioji/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3363841",
@@ -247,8 +255,8 @@
    "why": "One of the Kanto Three Fudos, this Hino temple holds important cultural properties and displays linked to Shinsengumi leader Hijikata Toshizo.",
    "do": [
     "Watch a goma fire ritual in the Fudo hall",
-    "See the Hijikata Toshizo displays and statue",
-    "Visit the hydrangea festival in June"
+    "Stroll the grounds for June hydrangeas",
+    "See Hijikata Toshizo displays and statue"
    ],
    "best": "June for the hydrangea festival",
    "visit": "1-2 hours",
@@ -257,7 +265,8 @@
     "https://www.takahatafudoson.or.jp/",
     "https://www.city.hino.lg.jp/5makoto/miru/index.html",
     "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/tama/tourism.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1213729",
@@ -268,7 +277,7 @@
    "why": "A free museum from Japan's polar research institute, with Antarctic exhibits and an aurora film shown in a four-metre dome theatre.",
    "do": [
     "Watch aurora images in the dome theatre",
-    "Browse exhibits on current Antarctic and Arctic observation",
+    "Browse exhibits on Antarctic and Arctic observation",
     "See research displays from the polar programme"
    ],
    "visit": "1-2 hours",
@@ -278,7 +287,8 @@
    "sources": [
     "https://www.nipr.ac.jp/science-museum/",
     "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11546271",
@@ -297,7 +307,8 @@
    "sources": [
     "https://buaiso.com/ki/info/introduction_en",
     "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11434239",
@@ -313,13 +324,13 @@
    "why": "A tengu temple on Trail 1 near the summit of Mt Takao, where visitors stop to pray for good fortune among long-nosed and crow-beaked guardian statues.",
    "do": [
     "Pray at the main hall on Trail 1",
-    "Spot the long-nosed and crow-beaked tengu statues",
-    "Pair the temple stop with the Mt Takao summit"
+    "Spot tengu statues along the temple approach"
    ],
    "sources": [
     "https://www.japan-guide.com/e/e3029.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/mt-takao-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11374577",
@@ -340,7 +351,8 @@
    "sources": [
     "https://www.keio-rail-land.jp/",
     "https://en.wikivoyage.org/wiki/Tama"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q4346458",
@@ -377,7 +389,8 @@
    "visit": "2-3 hours",
    "sources": [
     "https://www.faretart.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q21654130",
@@ -427,7 +440,8 @@
     "https://hanga-museum.jp/",
     "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
     "https://en.wikivoyage.org/wiki/Machida"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q2538644",
@@ -454,7 +468,8 @@
     "https://www.keio-mogusaen.jp/",
     "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/tama/tourism.html",
     "https://www.city.hino.lg.jp/5makoto/miru/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11329444",
@@ -470,12 +485,12 @@
    "why": "A museum in the southwest corner of Showa Memorial Park displaying photos and personal belongings of Emperor Showa, from his botanical collection to the car used for travel.",
    "do": [
     "See photos and personal belongings of Emperor Showa",
-    "View the botanical collection exhibits",
-    "Look at the car used by the Emperor for travel"
+    "View the botanical collection and imperial car"
    ],
    "sources": [
     "https://www.japan-guide.com/e/e3034_showa.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q6632026",
@@ -496,7 +511,8 @@
     "https://www.city.machida.tokyo.jp/bunka/park/shisetu/shikisai_no_mori/park01.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
     "https://en.wikivoyage.org/wiki/Machida"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6631493",
@@ -511,7 +527,8 @@
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Hachioji"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11510578",
@@ -523,13 +540,14 @@
    "why": "The only Edo-period honjin lodging house building left in Tokyo, where Shinsengumi founders trained in its dojo.",
    "do": [
     "Walk through the surviving Edo-period honjin rooms",
-    "Pair the visit with the Shinsengumi Furusato Museum nearby"
+    "See where Shinsengumi founders trained in the dojo"
    ],
    "visit": "30-60 min",
    "tip": "The honjin stands in Hino's old post town on the Koshu Kaido",
    "sources": [
     "https://www.city.hino.lg.jp/5makoto/miru/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11359412",
@@ -575,7 +593,8 @@
    "sources": [
     "https://hikesinjapan.yamakei-online.com/course/3.php",
     "https://tokyocheapo.com/entertainment/hiking-mount-jinba-to-mount-takao"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11578268",
@@ -593,7 +612,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
     "https://en.wikivoyage.org/wiki/Machida"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q107391037",
@@ -653,7 +673,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/354/index.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w370708420",
@@ -663,13 +684,13 @@
    "cat": "nature",
    "why": "A wooded park in Tama with spring cherry blossom, picnic lawns and the Former Tama Seiseki Memorial Hall standing in its grounds.",
    "do": [
-    "Stroll the wooded paths and picnic lawns",
-    "Visit for cherry blossom in spring",
-    "Pair the park with the Former Tama Seiseki Memorial Hall"
+    "Stroll the wooded paths and picnic on the lawns",
+    "Visit for cherry blossom in spring"
    ],
    "sources": [
     "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11511019",
@@ -680,7 +701,7 @@
    "why": "A Western-style hall built in 1930 for an imperial visit to Tama, with a bronze equestrian statue of Emperor Meiji and a tea salon.",
    "do": [
     "See the equestrian statue of Emperor Meiji",
-    "View calligraphy by figures of the Meiji Restoration era",
+    "View calligraphy by Meiji Restoration figures",
     "Take coffee in the hall's tea salon"
    ],
    "best": "Spring cherry or autumn colour in Sakuragaoka Park",
@@ -689,7 +710,8 @@
    "sources": [
     "https://www.city.tama.lg.jp/map/bunka/bunka/1004090.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1528356",
@@ -715,13 +737,14 @@
    "why": "Hino's city museum on the Shinsengumi tells the story in the town where several founders grew up and trained.",
    "do": [
     "See documents and relics of the Shinsengumi founders",
-    "Pair the museum with a walk to Hinojuku Honjin"
+    "Walk to Hinojuku Honjin in the old post town"
    ],
    "visit": "1-2 hours",
    "tip": "Combine with Hinojuku Honjin and Takahata Fudo for a Shinsengumi day in Hino",
    "sources": [
     "https://www.city.hino.lg.jp/5makoto/miru/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w225523653",
@@ -836,7 +859,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3029.html",
     "https://en.wikivoyage.org/wiki/Hachioji"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n4634590083",
@@ -863,13 +887,13 @@
    "why": "A station-side art museum in Tachikawa showing Tama-region artists alongside modern Japanese painting, sculpture and antique ceramics.",
    "do": [
     "See modern Japanese painting and sculpture",
-    "Browse antique ceramics from China and Japan",
-    "Call in between Tachikawa Station and Showa Kinen Park"
+    "Browse antique ceramics from China and Japan"
    ],
    "visit": "1 hour",
    "sources": [
     "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w132480478",
@@ -913,7 +937,8 @@
    "sources": [
     "https://www.ukai.co.jp/toriyama/",
     "https://en.wikivoyage.org/wiki/Hachioji"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "w304832439",
@@ -944,7 +969,8 @@
     "https://snoopymuseum.tokyo/s/smt/page/english",
     "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
     "https://en.wikipedia.org/wiki/Snoopy_Museum_Tokyo"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -959,15 +985,15 @@
    "why": "A retro postwar arcade in Machida, evolved from a black market, where small food shops and stalls still crowd a covered street.",
    "do": [
     "Graze the arcade's fried soup dumplings and snacks",
-    "Browse small independent shops and stalls",
-    "Compare the arcade with central Tokyo's Ameyoko"
+    "Browse small independent shops and stalls"
    ],
    "visit": "1-2 hours",
    "tip": "Arrive hungry and graze from stall to stall",
    "sources": [
     "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
     "https://en.wikivoyage.org/wiki/Machida"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -993,7 +1019,8 @@
     "https://www.takaosan-onsen.jp/english/index.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/mt-takao-and-around/index.html",
     "https://www.japan-guide.com/e/e3029.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -1017,7 +1044,92 @@
     "https://en.wikipedia.org/wiki/Mount_Jinba",
     "https://www.gotokyo.org/en/destinations/outlying-area/hachioji/index.html",
     "https://www.timeout.com/tokyo/things-to-do/best-nature-parks-escapes-attractions-in-tokyo"
-   ]
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Machida Onsen Roten Garden",
+   "local": "天然温泉ロテン・ガーデン",
+   "cat": "entertainment",
+   "geocode": "ロテン・ガーデン",
+   "why": "A natural hot-spring bathhouse in Machida with source-fed outdoor baths, rock saunas and two places to eat, built for a slow afternoon after sightseeing.",
+   "do": [
+    "Soak in the source-fed outdoor hot spring",
+    "Sweat in the rock sauna rooms",
+    "Eat at the cafe or Japanese restaurant"
+   ],
+   "visit": "2-3 hours",
+   "tip": "The two bath areas swap between men and women daily, so check which is assigned on arrival.",
+   "hours": "Mon-Thu 9:00-24:00, Fri-Sun 6:30-24:00",
+   "sources": [
+    "https://roten-garden.com/",
+    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Gokurakuyu Tama Center",
+   "local": "極楽湯多摩センター店",
+   "cat": "entertainment",
+   "geocode": "極楽湯 多摩センター店",
+   "why": "A large hot-spring bathhouse by Tama Center with indoor and outdoor baths, saunas, a massage booking and a dining hall for a set-meal dinner.",
+   "do": [
+    "Soak in indoor and outdoor hot-spring baths",
+    "Warm up in the saunas after Sanrio Puroland",
+    "Book a massage and eat a set meal"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Pair an evening bath with a Sanrio Puroland day, as both sit by Tama Center Station.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html",
+    "https://en.wikivoyage.org/wiki/Tama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Soba Kaiseki Muan",
+   "local": "蕎麦懐石 無庵",
+   "cat": "food",
+   "geocode": "蕎麦懐石 無庵",
+   "why": "Hand-cut soba and a seasonal kaiseki course are served in an old folk house in Tachikawa, with vegetables from the owner's own field and sake at dinner.",
+   "do": [
+    "Eat hand-cut soba made from house-milled flour",
+    "Book the seasonal kaiseki course for dinner",
+    "Order tempura and sake with the soba"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Closed Sundays; reserve online or by phone before making the trip to Akebonocho.",
+   "hours": "Lunch 11:30-14:30, dinner 17:30-21:00, closed Sun",
+   "sources": [
+    "https://www.muan-tokyo.com/",
+    "https://en.wikivoyage.org/wiki/Tachikawa"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kakishimaya",
+   "local": "柿島屋",
+   "cat": "food",
+   "geocode": "柿島屋",
+   "why": "A horsemeat restaurant in central Machida, in a business founded in 1884 to serve the old silk-road post town, now known for its horsemeat dishes.",
+   "do": [
+    "Eat horsemeat dishes at this 1884 Machida business",
+    "Order several small horsemeat plates to share"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Finish the meal with a walk through the food stalls of nearby Machida Nakamise.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Machida"
+   ],
+   "level": "rich"
   }
  ]
 }

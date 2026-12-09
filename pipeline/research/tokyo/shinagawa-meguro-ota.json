@@ -11,7 +11,7 @@
    "why": "A broad Nichiren temple on a hill where Nichiren is said to have died, with a five-storey pagoda from 1608 that survived the war.",
    "do": [
     "Climb the stone steps to the main hall",
-    "See the five-storey pagoda of 1608",
+    "Walk the temple grounds around the pagoda",
     "Visit during the O-Eshiki lantern festival"
    ],
    "best": "Early morning, with few crowds",
@@ -21,7 +21,8 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Ota",
     "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html",
     "https://en.japantravel.com/tokyo/guide-to-tokyu-ikegami-line-locations/58022"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3789149",
@@ -38,7 +39,8 @@
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1187503",
@@ -50,7 +52,7 @@
    "do": [
     "Wander the lanes off the station",
     "Eat cakes in the patisseries",
-    "See the La Vita canal development"
+    "Browse boutiques and cafes"
    ],
    "best": "Weekday afternoons",
    "visit": "2–3 hours",
@@ -58,7 +60,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/southern-tokyo/jiyugaoka/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q2613265",
@@ -74,8 +77,8 @@
    "why": "Station arcades and izakaya rows centre on winged gyoza shops and black-water bathhouses in Ota's old commercial hub.",
    "do": [
     "Eat winged gyoza near Keikyu Kamata",
-    "Walk the shopping arcades west of the station",
-    "Drink in the bars around JR Kamata"
+    "Walk the station shopping arcades",
+    "Drink in bars around JR Kamata"
    ],
    "best": "Evening, when the gyoza shops and bars fill",
    "visit": "2–3 hours",
@@ -83,7 +86,8 @@
    "sources": [
     "https://timeout.com/tokyo/things-to-do/kamata-area-guide",
     "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3091005",
@@ -104,7 +108,7 @@
    "why": "Two floors of preserved parasites include an 8.8-metre tapeworm shown beside a string cut to the same length.",
    "do": [
     "Measure the tapeworm against its matching string",
-    "Read the specimen labels on two floors"
+    "Read specimen labels on two floors"
    ],
    "best": "Weekday mornings",
    "visit": "30 min–1 hour",
@@ -112,7 +116,8 @@
    "fee": "Free",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11254393",
@@ -122,14 +127,16 @@
    "cat": "entertainment",
    "why": "A long tank tunnel and sea-creature exhibits fill a compact aquarium by the bay in Shinagawa Ward.",
    "do": [
-    "Walk through the long tank tunnel"
+    "Walk through the long tank tunnel",
+    "Explore the sea-creature exhibits"
    ],
    "best": "Weekday mornings",
    "visit": "1–2 hours",
    "sources": [
     "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6147936",
@@ -155,13 +162,14 @@
    "why": "More than 300 carved arhat statues, each with a different face, line the hall of a temple near Meguro Station.",
    "do": [
     "Compare the faces of the arhat statues",
-    "See the carvings dated 1687 to 1695"
+    "Look along the hall of carved arhats"
    ],
    "best": "Weekday mornings",
    "visit": "30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11426038",
@@ -172,7 +180,7 @@
    "why": "A Tokyo Bay beach park with a campground, barbecue areas and a skateboard plaza, close enough to Haneda to watch aircraft take off and land.",
    "do": [
     "Camp or barbecue by Tokyo Bay",
-    "Watch aircraft movements near Haneda",
+    "Skate at the skateboard plaza",
     "Walk the sandy beach"
    ],
    "best": "Daytime in clear weather",
@@ -181,7 +189,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Ota",
     "https://www.gotokyo.org/en/spot/494/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3541528",
@@ -201,7 +210,7 @@
    "cat": "museum",
    "why": "Rotating exhibitions of modern and contemporary art from Japan and abroad fill a ward gallery near Meguro Station.",
    "do": [
-    "Check the current exhibition before visiting",
+    "Check the current exhibition programme",
     "Browse the current special exhibition"
    ],
    "best": "Weekday afternoons during a special exhibition",
@@ -209,7 +218,8 @@
    "tip": "There are no permanent exhibitions, so check the programme first.",
    "sources": [
     "https://www.gotokyo.org/en/spot/322/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6630204",
@@ -226,7 +236,8 @@
    "visit": "1 hour",
    "sources": [
     "https://www.gotokyo.org/en/spot/856/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11441990",
@@ -241,14 +252,15 @@
    "cat": "religious",
    "why": "An 800-year-old shrine among trees in Jiyugaoka draws visitors for yakuyoke purification prayers and its amulets.",
    "do": [
-    "See the tree-shaded grounds",
-    "Buy a protective amulet at the shrine office"
+    "See the tree-shaded shrine grounds",
+    "Buy a protective amulet"
    ],
    "best": "Weekday mornings",
    "visit": "30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q16944532",
@@ -264,14 +276,14 @@
    "why": "The garden site of Japan's first excavated shell mound, dug in 1877 by Edward Morse, with monuments and a preserved portion of the mound.",
    "do": [
     "See the preserved portion of the shell mound",
-    "Read the Morse monument in the park",
-    "Find the second shellmound monument nearby"
+    "Read the Morse monument in the park"
    ],
    "best": "Weekday mornings",
    "visit": "30 min",
    "sources": [
     "https://www.atlasobscura.com/places/omori-shell-mound"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11648348",
@@ -282,14 +294,14 @@
    "why": "An Edo-period execution site outside the old city gates, where the stone bases for the stake and cross survive among memorial monuments.",
    "do": [
     "Find the stake and crucifixion stone bases",
-    "See the memorial monuments and temple",
-    "Walk from nearby Shinagawa Aquarium"
+    "See the memorial monuments and temple"
    ],
    "best": "Weekday mornings",
    "visit": "30 min",
    "sources": [
     "https://www.atlasobscura.com/places/suzugamori-execution-grounds"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11418382",
@@ -327,7 +339,8 @@
    "visit": "30 min–1 hour",
    "sources": [
     "https://tokyocheapo.com/place/meguro-fudoson-ryusenji-temple/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11597221",
@@ -344,7 +357,8 @@
    "visit": "30 min",
    "sources": [
     "https://ja.wikipedia.org/wiki/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11371013",
@@ -370,15 +384,15 @@
    "why": "A former forestry research forest with over 200 Japanese and foreign tree species and a giant camphor tree about 29 metres tall.",
    "do": [
     "Walk the perimeter path through the forest",
-    "Look for the giant camphor tree",
-    "See the Kawazu cherry blossom in late winter"
+    "Look for the giant camphor tree"
    ],
    "best": "Mid-February to early March for Kawazu cherry",
    "visit": "1 hour",
    "sources": [
     "https://en.japantravel.com/tokyo/four-picturesque-parks-in-shinagawa/69967",
     "https://shinagawa-kanko.or.jp/spot/rinshinomoripark"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11525002",
@@ -395,7 +409,8 @@
    "visit": "1–2 hours",
    "sources": [
     "https://en.wikipedia.org/wiki/Tokyo_Port_Wild_Bird_Park"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1954709",
@@ -424,7 +439,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
     "https://kamakuraguide.com/en/tokyo/shinagawa-shuku/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11527865",
@@ -445,7 +461,7 @@
    "why": "A roof garden park caps the stacked-loop Ohashi expressway junction, with planted terraces 15 to 35 metres above the street.",
    "do": [
     "Walk the loop of planted terraces",
-    "Look for Mt Fuji from the east viewing deck"
+    "Look for Mt Fuji from the viewing deck"
    ],
    "best": "Clear mornings for the view",
    "visit": "30 min–1 hour",
@@ -453,7 +469,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/%C5%8Chashi_Junction",
     "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q17228804",
@@ -464,14 +481,15 @@
    "why": "A former family home set out as 1950s daily life shows a laid dinner table and period rooms in a quiet wooden house.",
    "do": [
     "See the laid dinner table in the family home",
-    "Pick up the English leaflet at the entrance"
+    "Walk through the period rooms"
    ],
    "best": "Weekday mornings",
    "visit": "30 min–1 hour",
    "tip": "Displays are in Japanese, so the leaflet helps the visit make sense.",
    "sources": [
     "https://en.japantravel.com/tokyo/guide-to-tokyu-ikegami-line-locations/58022"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11558954",
@@ -512,14 +530,14 @@
    "why": "A hilltop park above Daikanyama with picnic lawns and city views, especially lively in cherry-blossom season.",
    "do": [
     "Picnic on the hilltop lawns",
-    "Take in city views from the top",
-    "Look out over the Meguro River and Nakameguro"
+    "Take in city views from the top"
    ],
    "best": "Spring for cherry blossom",
    "visit": "30 min–1 hour",
    "sources": [
     "https://www.gotokyo.org/en/destinations/western-tokyo/daikanyama/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11359993",
@@ -530,14 +548,14 @@
    "why": "A fourteenth-century shrine with a white-snake legend, a Benzaiten shrine behind the main hall and a money-washing basin.",
    "do": [
     "Wash a coin at the money-washing basin",
-    "See the Hakuja Benzaiten Shrine in the grounds",
-    "Buy an omamori amulet at the shrine"
+    "See the Hakuja Benzaiten Shrine"
    ],
    "best": "On an auspicious fair day",
    "visit": "30 min",
    "sources": [
     "https://www.nippon.com/en/articles/-/17081"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11286180",
@@ -563,13 +581,14 @@
    "why": "A temple off the old Tokaido post-town road holding the first of the Edo Roku Jizo, six statues placed at the entrances to Edo.",
    "do": [
     "See the first Edo Roku Jizo statue",
-    "Combine the visit with the Shinagawa-juku walk"
+    "Combine the visit with Shinagawa-juku"
    ],
    "best": "Daytime with the Shinagawa-juku walk",
    "visit": "30 min",
    "sources": [
     "https://kamakuraguide.com/en/tokyo/shinagawa-shuku/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11618312",
@@ -597,7 +616,8 @@
    "tip": "Nori-making sessions take advance applications, so check the event page first.",
    "sources": [
     "https://www.norimuseum.com/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q85773424",
@@ -654,7 +674,8 @@
    "visit": "30 min–1 hour",
    "sources": [
     "https://archi-depot.com/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q139973974",
@@ -673,7 +694,8 @@
    "tip": "Tours run in Japanese and entry is allowed only at the reserved time.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q142351770",
@@ -694,7 +716,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa",
     "https://www.showaneon.co.jp/museumu.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:anabluehangartour",
@@ -712,7 +735,8 @@
    "tip": "Reservations open a month ahead and tours run in Japanese.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "wv:tamagawadaitumulus",
@@ -731,7 +755,8 @@
    "tip": "The mounds look like small hills, so the pamphlet helps to pick them out.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n4773491042",
@@ -743,7 +768,6 @@
    "why": "About 800 cherry trees arch over the concrete canal at Nakameguro, lit at night during the spring blossom season.",
    "do": [
     "Walk the tree tunnel in blossom season",
-    "See the illuminated trees after dark",
     "Picnic along the riverside promenade"
    ],
    "best": "Early April, at night for the illuminations",
@@ -754,7 +778,8 @@
     "https://www.gotokyo.org/en/destinations/southern-tokyo/nakameguro/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Meguro",
     "https://en.wikivoyage.org/wiki/Tokyo/Gotanda"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n7249343082",
@@ -772,7 +797,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo_Haneda_Airport"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "w82592236",
@@ -796,7 +822,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/1236/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "wv:kuhonbutsurivergreenstreet",
@@ -814,7 +841,8 @@
    "visit": "30 min–1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:oihorseracecourse",
@@ -833,7 +861,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "wv:tamagawariver",
@@ -851,7 +880,8 @@
    "visit": "1–2 hours",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Ota"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q97371284",
@@ -869,7 +899,8 @@
    "visit": "1 hour",
    "sources": [
     "https://www.o-2.jp/en/contents/katsu-kinenkan"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q104698204",
@@ -891,7 +922,8 @@
    "visit": "30 min–1 hour",
    "sources": [
     "https://timeout.com/tokyo/things-to-do/one-day-in-nakameguro"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n1420782231",
@@ -946,7 +978,8 @@
    "fee": "Free",
    "sources": [
     "https://www.syougai.metro.tokyo.jp/sesaku/maedatei.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w331361982",
@@ -981,7 +1014,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/southern-tokyo/nakameguro/index.html",
     "https://timeout.com/tokyo/things-to-do/one-day-in-nakameguro"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -1007,7 +1041,8 @@
     "https://timeout.com/tokyo/shopping/togoshi-ginza",
     "https://www.gotokyo.org/en/spot/174/index.html",
     "https://ja.wikipedia.org/wiki/%E6%88%B8%E8%B6%8A%E9%8A%80%E5%BA%A7"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -1029,7 +1064,8 @@
    "tip": "Each shop keeps its own hours, so check before a special trip.",
    "sources": [
     "https://www.gotokyo.org/en/spot/704/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1054,7 +1090,8 @@
    "sources": [
     "https://megurogajoen.co.jp/hyakudan-kaidan/detail_en",
     "https://megurogajoen.co.jp/hyakudan-kaidan/info_en"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1080,7 +1117,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/539/index.html",
     "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%A2%85%E5%9C%92"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1102,7 +1140,8 @@
    "sources": [
     "https://en.japantravel.com/tokyo/guide-to-tokyu-ikegami-line-locations/58022",
     "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1126,7 +1165,8 @@
    "sources": [
     "https://timeout.com/tokyo/things-to-do/one-day-in-nakameguro",
     "https://www.gotokyo.org/en/destinations/southern-tokyo/nakameguro/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1152,7 +1192,8 @@
     "https://kamakuraguide.com/en/tokyo/shinagawa-shuku/",
     "https://www.japan-guide.com/e/e3040.html",
     "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1171,7 +1212,8 @@
    "tip": "English menus are available on request.",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/tonki"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -1189,7 +1231,140 @@
    "visit": "1 hour",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/nihao"
-   ]
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Heiwajima Onsen",
+   "local": "天然温泉平和島",
+   "cat": "entertainment",
+   "lat": 35.5851959,
+   "lon": 139.7399585,
+   "coords": "https://www.openstreetmap.org/node/2440397986",
+   "why": "A large natural hot-spring bathhouse in Heiwajima has many bath types, hot-stone saunas and carbonate baths under one roof near Haneda.",
+   "do": [
+    "Soak in the natural hot-spring baths",
+    "Try hot-stone sauna and carbonate baths",
+    "Compare the different bath types on site"
+   ],
+   "best": "Open 24 hours, handy near Haneda Airport",
+   "visit": "2–3 hours",
+   "sources": [
+    "https://tokyocheapo.com/place/heiwajima-onsen/",
+    "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%83%E3%82%B0%E3%83%95%E3%82%A1%E3%83%B3%E5%B9%B3%E5%92%8C%E5%B3%B6"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Pigment Tokyo",
+   "local": "PIGMENT TOKYO",
+   "cat": "entertainment",
+   "geocode": "PIGMENT TOKYO",
+   "why": "A Tennozu art-materials laboratory stocks about 4,500 pigment colours, ink sticks and brushes, and runs monthly hands-on workshops.",
+   "do": [
+    "Browse about 4,500 pigment colours",
+    "Join a monthly hands-on workshop",
+    "Ask staff artists about materials"
+   ],
+   "best": "During a booked workshop session",
+   "visit": "1–2 hours",
+   "tip": "Workshop places are released monthly, so reserve before going.",
+   "sources": [
+    "https://pigment.tokyo/pages/about",
+    "https://pigment.tokyo/collections/workshop",
+    "https://www.timeout.com/tokyo/shopping/pigment-tokyo"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "T.Y. Harbor",
+   "local": "T.Y.HARBOR",
+   "cat": "food",
+   "geocode": "T.Y.HARBOR",
+   "why": "Craft beer and American food are served at a Tennozu Isle brewery restaurant with a separate river lounge bar.",
+   "do": [
+    "Drink craft beer at the brewery restaurant",
+    "Eat American food and burgers in Tennozu Isle",
+    "Have a drink at the River Lounge bar"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%B4%B2%E3%82%A2%E3%82%A4%E3%83%AB",
+    "https://tabelog.com/en/tokyo/rstLst/?sw=T.Y.HARBOR"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kosoan",
+   "local": "古桑庵",
+   "cat": "food",
+   "geocode": "古桑庵",
+   "why": "A converted house tea room in Jiyugaoka serves matcha and Japanese sweets on tatami mats facing a small landscaped garden.",
+   "do": [
+    "Sip matcha with an azuki-bean sweet",
+    "Eat anmitsu or seasonal wagashi",
+    "Look out at the inner garden from tatami seats"
+   ],
+   "visit": "1 hour",
+   "tip": "Check closing days before going, as the tea room closes on Wednesdays and some Thursdays.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/kosoan",
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/jiyugaoka/index.html",
+    "http://kosoan.co.jp"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shinagawa Yakatabune Cruises",
+   "local": "屋形船",
+   "cat": "entertainment",
+   "lat": 35.6226528,
+   "lon": 139.750472,
+   "coords": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%B4%B2%E3%82%A2%E3%82%A4%E3%83%AB",
+   "why": "Pleasure-boat evenings from the Shinagawa waterfront serve Japanese food and drinks on board with karaoke and city lights after dark.",
+   "do": [
+    "Book an evening yakatabune cruise",
+    "Eat and drink on board while cruising",
+    "Sing karaoke and watch the city lights"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Book ahead, as scheduled cruises usually run in the evening outside peak seasons.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
+    "https://www.gotokyo.org/en/see-and-do/nature/waterfront/yakatabune-boat-cruises.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Edo Koji",
+   "local": "江戸小路",
+   "cat": "food",
+   "geocode": "江戸小路",
+   "why": "A replica Edo-period street inside Haneda Airport Terminal 3 lines up souvenir shops and restaurants beyond the Haneda Nihonbashi Bridge.",
+   "do": [
+    "Browse souvenir shops on the Edo-period street",
+    "Eat in the replica street restaurants",
+    "Write a wish on an ema tablet at Festival Plaza"
+   ],
+   "visit": "1 hour",
+   "tip": "Allow time before a flight, as the street is inside Terminal 3.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html"
+   ],
+   "level": "rich"
   }
  ]
 }

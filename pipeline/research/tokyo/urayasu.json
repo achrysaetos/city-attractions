@@ -10,7 +10,7 @@
    "cat": "entertainment",
    "why": "First Disney park outside the United States, opened in 1983 around Cinderella Castle with seven themed lands, parades and seasonal decorations.",
    "do": [
-    "Ride in Fantasyland and Tomorrowland",
+    "Ride attractions across the seven themed lands",
     "Watch a parade through the lands",
     "Meet Disney characters in Toontown"
    ],
@@ -24,7 +24,8 @@
     "https://www.gotokyo.org/en/destinations/beyond-tokyo/tokyo-disney.html",
     "https://en.wikivoyage.org/wiki/Tokyo_Disney_Resort",
     "https://www.timeout.com/tokyo/attractions/tokyo-disney-resort"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q1202341",
@@ -35,7 +36,7 @@
    "why": "Ocean-themed sister park opened in 2001, with eight ports from a Venetian harbour to a volcano-centred Jules Verne island.",
    "do": [
     "Ride a gondola in Mediterranean Harbor",
-    "Enter Fantasy Springs with a pass",
+    "Enter Fantasy Springs with a park pass",
     "Watch the harbour water show"
    ],
    "best": "Weekdays, arriving early",
@@ -48,7 +49,8 @@
     "https://www.gotokyo.org/en/destinations/beyond-tokyo/tokyo-disney.html",
     "https://en.wikivoyage.org/wiki/Tokyo_Disney_Resort",
     "https://www.timeout.com/tokyo/attractions/tokyo-disney-resort"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q605492",
@@ -124,9 +126,9 @@
    "cat": "museum",
    "why": "Real fishing-town buildings moved here recreate 1952 Urayasu around seashell lanes, with boats, tools and workshops to try.",
    "do": [
-    "Walk the recreated 1952 streets",
-    "Ride a beka boat on the canal",
-    "Try a hands-on workshop"
+    "Walk the recreated 1952 fishing-town streets",
+    "Enter relocated houses and shops",
+    "Make a wood craft in the workshop space"
    ],
    "visit": "1–2 hours",
    "tip": "Admission is free, and English exhibit text is available through the Pocket Curator app.",
@@ -136,7 +138,8 @@
     "https://www.visitchiba.jp/things/urayasu-city-folk-museum/",
     "https://www.city.urayasu.lg.jp/kanko/kyodo/index.html",
     "https://www.urayasu-kankou.jp/sightseeing/2035/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11308639",
@@ -152,8 +155,8 @@
    "img": "Former Udagawa Family Residence.jpg",
    "why": "Merchant house built in 1869 and used as rice, oil and kimono shops, with a shopfront and living quarters in one building.",
    "do": [
-    "Look inside the shop and living rooms",
-    "See the shopfront-to-home layout"
+    "Step from shopfront into living quarters",
+    "Look through the old merchant house rooms"
    ],
    "visit": "30 min",
    "tip": "Free entry; closed Mondays and Thursdays.",
@@ -162,7 +165,8 @@
    "sources": [
     "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005590.html",
     "https://www.urayasu-kankou.jp/sightseeing/2035/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11348247",
@@ -183,8 +187,8 @@
    "img": "Kyu-otuka.jpg",
    "why": "Late-Edo fisherman and farmer house under a thatched roof, with an attic room used to store goods and shelter during floods.",
    "do": [
-    "Look through the old farmhouse rooms",
-    "Find the attic used in floods"
+    "Walk through the thatched farmhouse rooms",
+    "Find the attic used during floods"
    ],
    "visit": "30 min",
    "tip": "Free entry; closed Mondays and Thursdays.",
@@ -193,7 +197,8 @@
    "sources": [
     "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005589.html",
     "https://www.urayasu-kankou.jp/sightseeing/2035/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "n12066062140",
@@ -212,8 +217,8 @@
    "coords": "https://www.openstreetmap.org/node/2282795178",
    "why": "Sea-god shrine founded around 1196, with carved dragons, waves and Urashima Taro scenes on the main hall.",
    "do": [
-    "See the carved hall exterior",
-    "Visit the small Fuji mound",
+    "Climb the small Fuji mound in the grounds",
+    "Look for dragons carved on the main hall",
     "Collect a seasonal goshuin stamp"
    ],
    "visit": "30 min",
@@ -222,7 +227,8 @@
    "sources": [
     "https://www.urayasu-kankou.jp/sightseeing/2035/",
     "https://seiryuujinja.com/history/keidaini_tuite/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -235,9 +241,9 @@
    "coords": "https://www.openstreetmap.org/way/1240440758",
    "why": "Day-use baths fed by a natural spring from 1,700 metres underground, minutes from the Disney parks.",
    "do": [
-    "Soak in the open-air hot spring baths",
-    "Try the resort-view grand sauna",
-    "Spend a rest afternoon between park days"
+    "Soak in open-air natural hot spring baths",
+    "Try saunas and bedrock baths in the spa",
+    "Eat at a restaurant after bathing"
    ],
    "visit": "2–3 hours",
    "tip": "Day-use bathing is open to non-guests, with towels included in the fee.",
@@ -247,7 +253,8 @@
     "https://my-spa.jp/spa?wovn=en",
     "https://my-spa.jp/spa/price/?wovn=en",
     "https://en.wikivoyage.org/wiki/Urayasu"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -262,7 +269,7 @@
    "why": "First Western-style building in Urayasu, built in 1929 with a Western clinic front and Japanese-style living quarters.",
    "do": [
     "Look into the waiting room and pharmacy",
-    "Compare the Western and Japanese rooms"
+    "Compare the Western front with Japanese rooms"
    ],
    "visit": "30 min",
    "tip": "Interior viewing is weekends only, 10:00–16:00.",
@@ -271,7 +278,8 @@
    "sources": [
     "https://www.city.urayasu.lg.jp/shisetsu/bunka/bunka/1005591.html",
     "https://www.city.urayasu.lg.jp/kanko/joho/1002044.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -284,7 +292,7 @@
    "coords": "https://rurubu.jp/andmore/spot/80009954",
    "why": "Grilled hama clam and asari skewers brushed with a secret sauce, hand-made at a shop founded in early Showa.",
    "do": [
-    "Buy a grilled clam skewer",
+    "Buy a grilled hamaguri clam skewer",
     "Try the ginger asari shigure"
    ],
    "visit": "15 min",
@@ -294,7 +302,8 @@
     "https://www.urayasu-kankou.jp/gourmet-shopping/273/",
     "https://urayasu-shoutenkai.jp/nekozane1/satsumaya/",
     "https://rurubu.jp/andmore/spot/80009954"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -309,7 +318,7 @@
    "why": "Original fishing-town streets along the Sakasegawa, with preserved houses, shrines, old shops and boat inns.",
    "do": [
     "Walk Flower Street and the Sakasegawa banks",
-    "Stop at the preserved houses and clinic",
+    "Stop at preserved houses, shrine and clinic",
     "Board a yakatabune from a boat inn"
    ],
    "visit": "Half a day",
@@ -318,7 +327,8 @@
     "https://www.urayasu-kankou.jp/history",
     "https://www.urayasu-kankou.jp/sightseeing/2035/",
     "https://www.city.urayasu.lg.jp/kanko/joho/1002044.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -342,7 +352,30 @@
     "https://www.urayasu-kankou.jp/yakatabune/",
     "https://www.urayasu-kankou.jp/sightseeing/2035/",
     "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E5%B8%82"
-   ]
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Iwataya Fishing Boats",
+   "local": "船宿岩田屋",
+   "cat": "entertainment",
+   "why": "Boat inn operating for over a century on the Old Edogawa, running beginner-friendly fishing trips for seasonal Tokyo Bay fish with rods and tackle for hire.",
+   "do": [
+    "Fish for seasonal Tokyo Bay species",
+    "Rent a rod and tackle at the inn",
+    "Sail from the Old Edogawa pier"
+   ],
+   "best": "Year-round, with the target fish changing by season",
+   "tip": "Beginners are welcome and rental rods are available, so no gear is needed.",
+   "geocode": "船宿岩田屋",
+   "sources": [
+    "https://www.urayasu-kankou.jp/index/1986/",
+    "https://iwataya-funayado.jp/fishing/",
+    "https://www.urayasu-kankou.jp/yakatabune-fishing"
+   ],
+   "level": "rich"
   }
  ]
 }

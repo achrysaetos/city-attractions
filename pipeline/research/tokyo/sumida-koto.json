@@ -12,7 +12,7 @@
    "do": [
     "Ride to the Tembo Deck at 350 metres",
     "Walk the spiral ramp of the Tembo Galleria",
-    "Look down through the glass floor panels"
+    "Look through the glass floor panels"
    ],
    "best": "Clear weather, for views toward Mt Fuji",
    "tip": "Book a timed ticket online in advance; same-day slots sell out on busy days.",
@@ -22,7 +22,8 @@
     "https://www.japan-guide.com/e/e3064.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Sumida"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q510109",
@@ -41,7 +42,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/East",
     "https://www.yumenoshima.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1191042",
@@ -63,7 +65,8 @@
     "https://www.japan-guide.com/e/e3070.html",
     "https://www.japan-guide.com/e/e3022.html",
     "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q4388146",
@@ -82,7 +85,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/East",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11633916",
@@ -104,7 +108,8 @@
     "https://www.japan-guide.com/e/e3013_market.html",
     "https://en.wikivoyage.org/wiki/Tokyo/East",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/toyosu/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q138537",
@@ -114,14 +119,16 @@
    "cat": "museum",
    "why": "Japan's first Antarctic research ship, kept in its expedition condition with free boarding at the Museum of Maritime Science.",
    "do": [
-    "Board the icebreaker before 16:30"
+    "Board the icebreaker Soya before 16:30",
+    "Walk the decks and narrow passages"
    ],
    "tip": "Steep stairs and narrow passages on board; wheelchairs cannot embark with the ship.",
    "hours": "10:00–17:00, boarding to 16:30; closed Mon",
    "fee": "Free",
    "sources": [
     "https://funenokagakukan.or.jp/soya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q654417",
@@ -131,15 +138,16 @@
    "cat": "religious",
    "why": "A major Hachiman shrine in Fukagawa, home to gold-decorated mikoshi carried through the streets at its festival.",
    "do": [
-    "See the gold-decorated mikoshi floats",
-    "Visit during the Fukagawa Hachiman festival",
-    "See the yokozuna ring-entering ritual held here"
+    "See gold-decorated mikoshi floats",
+    "Stroll the Fukagawa shrine grounds",
+    "Visit at Fukagawa Hachiman festival time"
    ],
    "best": "Festival days, when mikoshi fill the surrounding streets",
    "sources": [
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/fukagawa/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q176821",
@@ -159,7 +167,8 @@
     "https://www.japan-guide.com/e/e3022.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
     "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q656957",
@@ -184,7 +193,8 @@
    "best": "Spring, for the Oedo Fukagawa Sakura Festival on the canals",
    "sources": [
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/fukagawa/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3536037",
@@ -205,7 +215,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q97613610",
@@ -225,7 +236,8 @@
    "sources": [
     "https://www.teamlab.art/e/planets/",
     "https://www.japan-guide.com/e/e3013.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3329874",
@@ -244,7 +256,8 @@
     "https://www.japan-guide.com/e/e3022.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3915461",
@@ -260,7 +273,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3090685",
@@ -277,7 +291,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/East",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q30926669",
@@ -296,7 +311,8 @@
    "sources": [
     "https://www.smallworlds.jp/",
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11654956",
@@ -317,7 +333,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
     "https://www.japan-guide.com/e/e3022.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q5363436",
@@ -337,7 +354,8 @@
     "https://www.japan-guide.com/e/e3013.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/toyosu/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11511031",
@@ -355,7 +373,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3022.html",
     "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11525586",
@@ -396,7 +415,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11630974",
@@ -412,7 +432,8 @@
    "best": "At night, for tower lights on the water",
    "sources": [
     "https://www.gotokyo.org/en/spot/936/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q7076776",
@@ -429,7 +450,8 @@
    "fee": "¥150",
    "sources": [
     "https://www.gotokyo.org/en/spot/429/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1649688",
@@ -448,7 +470,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/141/index.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q65038183",
@@ -468,13 +491,14 @@
    "cat": "religious",
    "why": "Temple raised for victims of the 1657 Great Fire, and the venue of the first professional sumo tournaments.",
    "do": [
-    "Visit the temple of the 1657 fire victims",
+    "Visit the temple raised after the 1657 Great Fire",
     "Stand where early professional sumo was held"
    ],
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide",
     "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11525324",
@@ -489,7 +513,8 @@
    ],
    "sources": [
     "https://www.japan-guide.com/e/e3022.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q17220332",
@@ -507,7 +532,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3022.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11278723",
@@ -528,12 +554,14 @@
    "why": "Penguins, a jellyfish tunnel and a large goldfish exhibit on the upper floors of Tokyo Skytree Town.",
    "do": [
     "Walk through the jellyfish tunnel",
-    "Watch penguins and fur seals in the large tank"
+    "Watch penguins and fur seals in the large tank",
+    "See the large goldfish exhibit"
    ],
    "sources": [
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html",
     "https://www.japan-guide.com/e/e3064.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11410113",
@@ -556,7 +584,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Kameido_Tenjin_Shrine",
     "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%9D%B1%E5%8C%BA"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11516419",
@@ -582,7 +611,8 @@
    "fee": "Free",
    "sources": [
     "https://www.japan-guide.com/e/e3022.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q6941729",
@@ -621,7 +651,8 @@
    "sources": [
     "https://www.yumenoshima.jp/botanicalhall",
     "https://www.yumenoshima.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q15961648",
@@ -639,7 +670,8 @@
    "fee": "Adults ¥300",
    "sources": [
     "https://tokyo-sensai.net/english"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q6403923",
@@ -660,7 +692,8 @@
    "hours": "8:00–18:00",
    "sources": [
     "http://fukagawafudou.gr.jp/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q6630094",
@@ -704,7 +737,8 @@
    ],
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11525110",
@@ -734,7 +768,8 @@
    ],
    "sources": [
     "https://www.japan-guide.com/e/e3064_solamachi.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q106852594",
@@ -794,7 +829,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/East",
     "https://www.kcf.or.jp/basho/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q120451522",
@@ -833,7 +869,8 @@
    "sources": [
     "https://www.origami-noa.jp/",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n13945900004",
@@ -918,14 +955,14 @@
    "cat": "entertainment",
    "why": "A planetarium in Tokyo Solamachi with shows about the night sky and space, reached through the Skytree Town shops.",
    "do": [
-    "Watch a planetarium show in Solamachi",
-    "Combine a visit with the Skytree decks"
+    "Watch a planetarium show in Solamachi"
    ],
    "sources": [
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html",
     "https://www.japan-guide.com/e/e3064_solamachi.html",
     "https://planetarium.konicaminolta.jp/tenku/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w548936864",
@@ -965,7 +1002,8 @@
     "https://www.japan-guide.com/e/e3022.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html",
     "https://www.timeout.com/tokyo/things-to-do/tokyo-mizube-cruising-line-ryogoku-pier"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -987,7 +1025,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html",
     "https://www.timeout.com/tokyo/restaurants/best-coffee-shops-in-kiyosumi-shirakawa"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -1011,7 +1050,8 @@
     "https://sumidapark.jp/en/",
     "https://en.wikipedia.org/wiki/Sumida_Park",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1031,7 +1071,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
     "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1051,7 +1092,8 @@
    "tip": "Most visits are exterior views; interiors open only for events.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -1063,13 +1105,13 @@
    "why": "A traditional alley shop near Ryōgoku Station serves firm, aromatic seiro soba and fluffy sobagaki porridge.",
    "do": [
     "Eat seiro soba",
-    "Try sobagaki porridge with nori",
-    "Walk from Ryōgoku Station past the Edo-Tokyo Museum"
+    "Try sobagaki porridge with nori"
    ],
    "visit": "1 hour",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/hosokawa"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1089,7 +1131,8 @@
    "tip": "The bar is the best seat; food is secondary to the beer.",
    "sources": [
     "https://www.timeout.com/tokyo/bars-and-pubs/popeye"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -1109,6 +1152,199 @@
    "tip": "Prices are higher than a neighbourhood bathhouse.",
    "sources": [
     "https://www.japanrailclub.com/sumo-town-big-fun-7-things-to-do-in-ryogoku"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Toyosu Senkyaku Banrai",
+   "local": "豊洲 千客万来",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "豊洲 千客万来",
+   "why": "Edo-style food market beside Toyosu Market selling sushi, eel and street food, with a free rooftop footbath garden and a Manyo Club hot-spring spa in the same complex.",
+   "do": [
+    "Eat sushi and seafood street food",
+    "Soak feet in the free rooftop footbath garden",
+    "Bathe at the Toyosu Manyo Club spa"
+   ],
+   "visit": "2-3 hours",
+   "tip": "The rooftop footbath garden is free; the main spa baths are paid.",
+   "sources": [
+    "https://www.toyosu-senkyakubanrai.jp/languages/en/",
+    "https://tokyocheapo.com/place/toyosu-senkyaku-banrai/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shitamachi Ninjo Kirakira Tachibana Shotengai",
+   "local": "下町人情きらきら橘商店街",
+   "cat": "neighborhood",
+   "level": "some",
+   "geocode": "下町人情きらきら橘商店街",
+   "why": "Retro shopping street east of Tokyo Skytree with about 90 mostly food shops, busiest on the fourth Sunday for its morning market.",
+   "do": [
+    "Browse about 90 local food shops",
+    "Buy snacks and local foods",
+    "Visit on the fourth Sunday for the morning market"
+   ],
+   "best": "Fourth Sunday monthly, for the morning market",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/915/index.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ryogoku Edo Noren",
+   "local": "両国 江戸NOREN",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "両国 江戸NOREN",
+   "why": "Restaurant complex in the old Ryogoku Station building serving sushi, chanko-nabe, soba and monjayaki around a full-size sumo ring.",
+   "do": [
+    "Eat Edo-style sushi, soba or chanko-nabe",
+    "Try monjayaki at the Moheji counter",
+    "See the full-size sumo ring inside"
+   ],
+   "visit": "1-2 hours",
+   "tip": "A tourist information desk is inside the complex.",
+   "hours": "10:00-23:00; shop hours vary",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://www.jrtk.jp/edonoren/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Momonjya",
+   "local": "ももんじや",
+   "cat": "food",
+   "level": "some",
+   "geocode": "ももんじや",
+   "why": "Ryogoku game restaurant run by eleven generations since 1718, serving boar, deer and bear hotpots in tatami rooms.",
+   "do": [
+    "Order the boar hotpot course",
+    "Try a deer or bear hotpot course",
+    "Book a tatami room for dinner"
+   ],
+   "tip": "Dinner only; foreign-language menus are available.",
+   "hours": "Mon-Sat 17:00-21:00; closed Sun",
+   "sources": [
+    "https://momonjya.gorp.jp/",
+    "https://www.timeout.com/tokyo/restaurants/momonjiya",
+    "https://ja.wikipedia.org/wiki/%E3%82%82%E3%82%82%E3%82%93%E3%81%98%E5%B1%8B"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Oshiage Daikoku-yu",
+   "local": "押上温泉大黒湯",
+   "cat": "entertainment",
+   "level": "rich",
+   "geocode": "押上温泉大黒湯",
+   "why": "Neighbourhood sento opened in 1949 near Tokyo Skytree, with natural hot-spring water, outdoor baths and a tiled Skytree-and-Fuji mural.",
+   "do": [
+    "Soak in the outdoor hot-spring baths",
+    "Use the sauna on the outdoor or carbonated side",
+    "Drink in the lounge after bathing"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Towels can be rented at the counter; closed Tuesdays.",
+   "hours": "Weekdays from 15:00 to 10:00; closed Tue",
+   "fee": "Adults ¥600 bath; sauna extra",
+   "sources": [
+    "https://www.japan-guide.com/e/e3078.html",
+    "https://www.daikokuyu.com/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tokyo Mizube Cruising Line",
+   "local": "東京水辺ライン",
+   "cat": "entertainment",
+   "level": "some",
+   "geocode": "両国リバーセンター",
+   "why": "Sumida River boat from Ryogoku River Center passing bridges and Tokyo Skytree toward Asakusa and Odaiba.",
+   "do": [
+    "Board at the Ryogoku River Center pier",
+    "Cruise under Sumida River bridges to Odaiba",
+    "View Tokyo Skytree and Rainbow Bridge from the water"
+   ],
+   "tip": "Check the sailing schedule on the day; services can be suspended.",
+   "sources": [
+    "https://www.tokyo-park.or.jp/water/waterbus/",
+    "https://www.japan-guide.com/e/e3042.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q97280135",
+   "verdict": "worth",
+   "name": "Kameido Gyoza",
+   "local": "亀戸餃子",
+   "cat": "food",
+   "level": "some",
+   "geocode": "亀戸餃子",
+   "why": "Gyoza-only restaurant founded in 1953 in Kameido, serving vegetable-rich pan-fried dumplings with drinks and no rice.",
+   "do": [
+    "Eat gyoza fresh from the iron plates",
+    "Pair gyoza with beer, sake or shochu",
+    "Take a free bean-sprout plate with a third order"
+   ],
+   "tip": "Seating comes with two plates of five gyoza; no rice is served.",
+   "sources": [
+    "https://www.kameido-gyouza.co.jp/index.html",
+    "https://ja.wikipedia.org/wiki/%E4%BA%80%E6%88%B8%E9%A4%83%E5%AD%90"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ryogoku Monten Hall",
+   "local": "両国門天ホール",
+   "cat": "entertainment",
+   "level": "some",
+   "geocode": "両国門天ホール",
+   "why": "50-seat community hall in Ryogoku hosting concerts, storytelling, goze song and theatre in a flexible small room.",
+   "do": [
+    "Watch a concert in the 50-seat hall",
+    "Listen to storytelling or traditional song events",
+    "Check the hall schedule for public performances"
+   ],
+   "tip": "Tickets and programmes vary by event; book through the event listing.",
+   "sources": [
+    "http://www.monten.jp/index.html",
+    "http://www.monten.jp/schedule/",
+    "https://www.timeout.com/tokyo/art/ryogoku-monten-hall"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Koffee Mameya Kakeru",
+   "local": "コーヒーマメヤカケル",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "Koffee Mameya Kakeru",
+   "why": "Coffee bar in a former Kiyosumi publishing warehouse serving omakase-style tasting courses of different brews with paired sweets.",
+   "do": [
+    "Take a coffee tasting course at the counter",
+    "Compare cold brew, milk brew and espresso shots",
+    "Pair brews with Koffee Kashi sweets"
+   ],
+   "tip": "Counter seats face the baristas; tasting courses include paired sweets.",
+   "hours": "11:00-18:00 daily",
+   "fee": "Tasting courses from ¥2,500",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/koffee-mameya-kakeru",
+    "https://www.timeout.com/tokyo/restaurants/best-coffee-shops-in-kiyosumi-shirakawa"
    ]
   }
  ]

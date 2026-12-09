@@ -14,12 +14,13 @@
     "https://www.japan-guide.com/e/e3037.html"
    ],
    "do": [
-    "Admire the red-brick Marunouchi facade",
-    "Eat in Tokyo Ramen Street below the Yaesu side",
-    "Browse Gransta shops inside the gates"
+    "Eat ramen on the Yaesu-side Ramen Street",
+    "Browse Gransta shops inside the gates",
+    "Admire the red-brick Marunouchi facade"
    ],
    "visit": "30 min–1 hour",
-   "tip": "Use the west Marunouchi exit for the historic facade; shinkansen gates are on the Yaesu side."
+   "tip": "Use the west Marunouchi exit for the historic facade; shinkansen gates are on the Yaesu side.",
+   "level": "some"
   },
   {
    "id": "Q865913",
@@ -40,12 +41,13 @@
    "do": [
     "Walk the shrine approach under cherry trees",
     "See Tokyo's representative cherry tree",
-    "Visit the Yushukan museum beside the shrine"
+    "Visit the Yūshūkan museum beside the shrine"
    ],
    "best": "Late March to early April for cherry blossoms",
    "visit": "1 hour",
    "hours": "6:00–18:00; to 17:00 Nov–Feb",
-   "fee": "Free"
+   "fee": "Free",
+   "level": "some"
   },
   {
    "id": "Q500681",
@@ -59,13 +61,14 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Join the free guided tour of the inner grounds",
-    "View the Nijubashi bridges from Kokyo Gaien",
-    "Walk the moat paths in cherry-blossom season"
+    "Join the free guided tour of inner grounds",
+    "Walk moat paths around the palace grounds",
+    "View Nijubashi bridges from Kokyo Gaien"
    ],
    "best": "Weekday mornings; tours run at 10:00 and 13:30",
    "visit": "2–3 hours",
-   "tip": "Inner grounds are closed to the public except guided tours and two greeting days a year."
+   "tip": "Inner grounds are closed to the public except guided tours and two greeting days a year.",
+   "level": "some"
   },
   {
    "id": "Q717682",
@@ -79,14 +82,15 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Pass through the vermilion Zuishin-mon gate",
-    "Attend the Kanda Matsuri in mid-May",
-    "Buy a charm for business or matchmaking"
+    "Buy a charm for business or matchmaking",
+    "Wander the vermilion shrine grounds",
+    "Attend Kanda Matsuri stalls in mid-May"
    ],
    "best": "Mid-May in odd years for the Kanda Matsuri",
    "visit": "30 min–1 hour",
    "tip": "Festival days pack the grounds before noon.",
-   "fee": "Free"
+   "fee": "Free",
+   "level": "some"
   },
   {
    "id": "Q418096",
@@ -101,13 +105,14 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Akihabara"
    ],
    "do": [
-    "Browse electronics along Chuo-dori and side streets",
-    "Hunt figures, manga and retro games in shops",
+    "Browse electronics along Chuo-dori",
+    "Hunt figures, manga and retro games",
     "Try a maid cafe or capsule-toy hall"
    ],
    "best": "Sunday afternoons, when Chuo-dori closes to traffic",
    "visit": "Half a day",
-   "tip": "Check voltage and warranty terms on electronics sold for the Japanese market."
+   "tip": "Check voltage and warranty terms on electronics sold for the Japanese market.",
+   "level": "rich"
   },
   {
    "id": "Q2660430",
@@ -121,13 +126,14 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Admire the Russian-style dome and bell tower",
-    "Enter during the short afternoon opening hours"
+    "Admire the dome and bell tower from street",
+    "Step inside during afternoon opening hours"
    ],
    "visit": "30 min",
    "tip": "Interior opening hours are short and irregular closing days occur.",
    "hours": "13:00–16:00; to 15:30 Oct–Mar",
-   "fee": "¥300 donation"
+   "fee": "¥300 donation",
+   "level": "look"
   },
   {
    "id": "Q1338856",
@@ -141,13 +147,14 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Join the free English House of Representatives tour",
+    "Join the free English House tour",
     "Photograph the chamber from the guided route"
    ],
    "best": "Weekday afternoons for the English tour",
    "visit": "1 hour",
    "tip": "English tours need advance email booking and a passport; security checks apply.",
-   "fee": "Free"
+   "fee": "Free",
+   "level": "some"
   },
   {
    "id": "Q386246",
@@ -167,10 +174,11 @@
    ],
    "do": [
     "Walk the spiral ramp in the glass atrium",
-    "Look across the hall from the upper walkways"
+    "Look across the hall from upper walkways"
    ],
    "visit": "30 min–1 hour",
-   "tip": "The building is scheduled to close for renovation from January 2029 to March 2030."
+   "tip": "The building is scheduled to close for renovation from January 2029 to March 2030.",
+   "level": "look"
   },
   {
    "id": "Q1359908",
@@ -185,14 +193,15 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Browse Japanese and Western-style paintings",
-    "Visit the photography and video rooms",
-    "Rest in the fourth-floor room overlooking the palace"
+    "Browse modern Japanese paintings",
+    "Visit photography and video rooms",
+    "Rest overlooking palace from fourth floor"
    ],
    "best": "Weekday mornings",
    "visit": "1–2 hours",
    "hours": "10:00–17:00, Fri and Sat to 20:00; closed Mon",
-   "fee": "¥500"
+   "fee": "¥500",
+   "level": "some"
   },
   {
    "id": "Q702042",
@@ -205,10 +214,12 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Climb the torii-lined stair to the hilltop shrine",
-    "Attend Sanno Matsuri stalls and processions in June"
+    "Climb torii-lined stair to hilltop shrine",
+    "Wander grounds of the hilltop shrine",
+    "Attend Sanno Matsuri stalls in June"
    ],
-   "visit": "30 min–1 hour"
+   "visit": "30 min–1 hour",
+   "level": "some"
   },
   {
    "id": "Q2855971",
@@ -222,13 +233,14 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "See kamikaze letters and a human torpedo display",
-    "Read the English panels on the Pacific War"
+    "See kamikaze letters and human torpedo",
+    "Read English panels on Pacific War"
    ],
    "visit": "1 hour",
    "tip": "Exhibits reflect a conservative Japanese viewpoint on the wars.",
    "hours": "9:00–16:30",
-   "fee": "¥1,000"
+   "fee": "¥1,000",
+   "level": "some"
   },
   {
    "id": "Q5369428",
@@ -238,14 +250,15 @@
    "cat": "historic",
    "why": "Largest surviving gate of Edo Castle, a double gate around a square courtyard where chief minister Ii Naosuke was assassinated in 1860.",
    "do": [
-    "View the double gate across the moat",
-    "Stroll Kokyo Gaien around the gate"
+    "View double gate across the moat",
+    "Walk Kokyo Gaien paths around gate"
    ],
    "visit": "15–30 min",
    "sources": [
     "https://www.japan.travel/en/spot/662/",
     "https://www.env.go.jp/garden/kokyogaien/english/sakurada-mon_gate.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q1689258",
@@ -260,14 +273,15 @@
     "https://www.gotokyo.org/en/destinations/central-tokyo/kanda-and-jimbocho/index.html"
    ],
    "do": [
-    "Browse second-hand and rare bookshops",
-    "Drink coffee in a kissaten after book hunting",
+    "Browse second-hand bookshops",
+    "Drink coffee in a kissaten",
     "Eat curry in the Kanda curry district"
    ],
    "best": "Weekday afternoons; many bookshops close Sunday",
    "visit": "Half a day",
    "tip": "Kitazawa Bookstore on the second floor stocks English-language second-hand books.",
-   "hours": "Bookshops typically 10:00–18:30; many closed Sun"
+   "hours": "Bookshops typically 10:00–18:30; many closed Sun",
+   "level": "rich"
   },
   {
    "id": "Q1268102",
@@ -290,12 +304,13 @@
     "https://romantabi.com/en/ochanomizu-station/"
    ],
    "do": [
-    "Watch Marunouchi, Chuo and Sobu trains cross together",
-    "Feature the red subway train leaving its tunnel"
+    "Watch trains cross below bridge railing",
+    "Photograph red subway train leaving tunnel"
    ],
    "best": "Afternoon, when the east-facing view is not backlit",
    "visit": "15 min",
-   "tip": "Keep to the railing edge; the bridge carries commuters and students."
+   "tip": "Keep to the railing edge; the bridge carries commuters and students.",
+   "level": "look"
   },
   {
    "id": "Q1378533",
@@ -309,12 +324,13 @@
     "https://visit-chiyoda.tokyo/app/en/area"
    ],
    "do": [
-    "Walk the first and second flower gardens",
-    "See the large fountain south of the park",
-    "Watch cherry blossom and ginkgo colour around Kumogata Pond"
+    "Walk first and second flower gardens",
+    "See large fountain south of park",
+    "Watch blossom around Kumogata Pond"
    ],
    "best": "Mid-May to mid-June for roses; April for blossom",
-   "visit": "1–2 hours"
+   "visit": "1–2 hours",
+   "level": "some"
   },
   {
    "id": "Q1376701",
@@ -328,10 +344,11 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Eat yakitori under the railway arches",
-    "Walk the gado-shita restaurant streets by the station"
+    "Eat yakitori under railway arches",
+    "Walk restaurant streets beneath tracks"
    ],
-   "visit": "1 hour"
+   "visit": "1 hour",
+   "level": "some"
   },
   {
    "id": "Q1075966",
@@ -345,11 +362,13 @@
     "https://tokyocheapo.com/entertainment/sightseeing/tokyo-imperial-palace-guide"
    ],
    "do": [
-    "Walk shaded paths around the moat and lake",
-    "Enter through the old Edo gates"
+    "Walk shaded paths around moat and lake",
+    "Rent paddle boat on moat in season",
+    "Enter park through old Edo gates"
    ],
    "best": "April to November for paddle boats on the moat",
-   "visit": "1–2 hours"
+   "visit": "1–2 hours",
+   "level": "some"
   },
   {
    "id": "Q338861",
@@ -373,15 +392,16 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Stand on the tenshudai keep foundation",
-    "Walk the Ninomaru Japanese garden",
+    "Stand on tenshudai keep foundation",
+    "Walk Ninomaru Japanese garden",
     "See seasonal plum and cherry blossoms"
    ],
    "best": "March to April for plum and cherry blossoms",
    "visit": "1–2 hours",
    "tip": "Entry is through Otemon Gate near Otemachi station; return the entry card on exit.",
    "hours": "9:00–17:00 varying by season; closed Mon and Fri",
-   "fee": "Free"
+   "fee": "Free",
+   "level": "some"
   },
   {
    "id": "Q3120746",
@@ -395,11 +415,12 @@
     "https://www.gotokyo.org/en/destinations/central-tokyo/kanda-and-jimbocho/index.html"
    ],
    "do": [
-    "Browse musical instrument shops south of the station",
-    "Watch three train lines cross from Hijiri-bashi"
+    "Browse instrument shops south of station",
+    "Watch trains cross from Hijiri-bashi"
    ],
    "visit": "1 hour",
-   "tip": "Many instrument shops trade about 11:00 to 20:00, shorter on Sundays."
+   "tip": "Many instrument shops trade about 11:00 to 20:00, shorter on Sundays.",
+   "level": "some"
   },
   {
    "id": "Q5363328",
@@ -409,14 +430,15 @@
    "cat": "architecture",
    "why": "Ten-storey Akihabara landmark rebuilt in 2014, packing more than 30 shops for figures, models, cards and electronics parts.",
    "do": [
-    "Browse figure and model shops on the upper floors",
-    "Hunt trading cards and manga goods at K-Books"
+    "Browse figure and model shops upstairs",
+    "Hunt trading cards and manga goods"
    ],
    "visit": "1 hour",
    "hours": "10:00–20:00",
    "sources": [
     "https://www.japan-guide.com/e/e3003.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q10855424",
@@ -429,13 +451,15 @@
     "https://www.gotokyo.org/en/spot/435/index.html"
    ],
    "do": [
-    "Try hands-on exhibits on vehicles, construction and energy",
-    "Visit rooms with English captions and guides"
+    "Try driving and vehicle simulators",
+    "Test hands-on construction exhibits",
+    "Explore four floors of science displays"
    ],
    "visit": "2–3 hours",
    "tip": "Many displays are in Japanese, with English-caption rooms and guides available.",
    "hours": "9:30–16:50; closed some Wednesdays",
-   "fee": "¥950"
+   "fee": "¥950",
+   "level": "rich"
   },
   {
    "id": "Q2404952",
@@ -465,13 +489,14 @@
     "https://visit-chiyoda.tokyo/app/en/area"
    ],
    "do": [
-    "Walk the Chidorigafuchi Green Way under cherry trees",
-    "Rent a rowboat on the moat",
-    "Cross to Yasukuni Shrine cherry trees opposite"
+    "Walk Green Way under cherry trees",
+    "Rent rowboat on the moat",
+    "Cross to Yasukuni cherry trees opposite"
    ],
    "best": "Late March to early April for cherry blossoms",
    "visit": "30 min–1 hour",
-   "tip": "Rowboat hire is limited to a short stretch of moat."
+   "tip": "Rowboat hire is limited to a short stretch of moat.",
+   "level": "some"
   },
   {
    "id": "Q2882061",
@@ -489,11 +514,12 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Browse cafes in the converted brick station",
-    "See the 1912 diorama of the station area",
-    "Use the library and history exhibits inside"
+    "Browse cafes in converted brick station",
+    "See 1912 diorama of station area",
+    "Use library and history exhibits inside"
    ],
-   "visit": "30 min–1 hour"
+   "visit": "30 min–1 hour",
+   "level": "some"
   },
   {
    "id": "Q17211768",
@@ -503,8 +529,8 @@
    "cat": "view",
    "why": "Twin bridges to the inner palace gate, viewed from Kokyo Gaien plaza with the Fushimi-yagura turret behind them.",
    "do": [
-    "Photograph the twin bridges from Kokyo Gaien plaza",
-    "Walk the plaza pines toward the palace moat"
+    "Photograph twin bridges from Kokyo Gaien",
+    "Walk plaza pines toward palace moat"
    ],
    "visit": "15–30 min",
    "tip": "The bridges open only for ceremonies and state guests, so viewing is from the plaza.",
@@ -512,7 +538,8 @@
     "https://www.japan-guide.com/e/e3017.html",
     "https://www.japan.travel/en/spot/662/",
     "https://www.env.go.jp/garden/kokyogaien/english/point01.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q166621",
@@ -536,11 +563,12 @@
     "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html"
    ],
    "do": [
-    "Enter a ticket lottery for an AKB48 show",
-    "Browse Don Quijote floors around the theatre"
+    "Enter ticket lottery for idol show",
+    "Watch live singing and dancing show"
    ],
    "visit": "1–2 hours",
-   "tip": "Shows are in Japanese and tickets are usually allocated by lottery."
+   "tip": "Shows are in Japanese and tickets are usually allocated by lottery.",
+   "level": "rich"
   },
   {
    "id": "Q11508443",
@@ -559,12 +587,13 @@
     "https://www.japan-guide.com/e/e3018.html"
    ],
    "do": [
-    "See changing exhibitions of imperial paintings and crafts",
-    "Combine the museum with the East Gardens walk"
+    "See rotating imperial paintings and crafts",
+    "Combine museum with East Gardens walk"
    ],
    "visit": "1 hour",
    "tip": "The expanded museum fully reopened in November 2026 after renovation.",
-   "hours": "9:30–17:00"
+   "hours": "9:30–17:00",
+   "level": "some"
   },
   {
    "id": "Q10878907",
@@ -577,10 +606,11 @@
     "https://visit-chiyoda.tokyo/app/en/spot/detail/844"
    ],
    "do": [
-    "See the preserved Imperial Crown-style facade and entrance",
-    "Eat at Kudan-Shokudo or a cafe in the preserved block"
+    "View preserved Imperial Crown-style facade",
+    "Eat lunch in preserved hall restaurants"
    ],
-   "visit": "30 min–1 hour"
+   "visit": "30 min–1 hour",
+   "level": "some"
   },
   {
    "id": "Q140447904",
@@ -599,11 +629,12 @@
     "https://www.tokyoartbeat.com/en/events/-/The-Fascination-of-Masks-Collecting-Recreating-and-Performing/C2046006/2026-11-21"
    ],
    "do": [
-    "Look at the classical stone facade from the moat side",
-    "Enter for a Seikado Bunko exhibition"
+    "Look at classical stone facade from moat",
+    "Enter historic hall for current exhibition"
    ],
    "visit": "30 min",
-   "fee": "Free"
+   "fee": "Free",
+   "level": "look"
   },
   {
    "id": "Q11482436",
@@ -613,15 +644,16 @@
    "cat": "historic",
    "why": "Stone mound in Otemachi said to hold Taira no Masakado's head, ringed by frog figures left for safe journeys.",
    "do": [
-    "See the stone monument and frog figures",
-    "Read the tomb legends on the on-site plaque"
+    "See stone mound and frog figures",
+    "Read tomb legends on on-site plaque"
    ],
    "visit": "15 min",
    "tip": "Treat the small shrine respectfully; offerings are left by visitors for safe trips.",
    "sources": [
     "https://www.atlasobscura.com/places/taira-no-masakados-grave",
     "https://visit-chiyoda.tokyo/app/en/spot/detail/65"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q2972676",
@@ -640,10 +672,11 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
    ],
    "do": [
-    "Admire the red-brick exterior from Sakuradamon"
+    "Admire red-brick exterior from Sakuradamon"
    ],
    "visit": "15 min",
-   "tip": "It is a working government building, so viewing is from outside."
+   "tip": "It is a working government building, so viewing is from outside.",
+   "level": "look"
   },
   {
    "id": "Q7797685",
@@ -663,8 +696,8 @@
    "cat": "museum",
    "why": "Everyday life in wartime and postwar Japan told through clothes, letters and newsreels, with an English audio guide.",
    "do": [
-    "See wartime clothes, letters and daily goods",
-    "Watch newsreels in the film room"
+    "See wartime clothes, letters and goods",
+    "Watch newsreels in film room"
    ],
    "visit": "1 hour",
    "hours": "10:00–17:30; closed Mon",
@@ -673,7 +706,8 @@
     "https://www.lonelyplanet.com/points-of-interest/national-showa-memorial-museum/1308435",
     "https://www.japan.travel/en/spot/1720/",
     "https://www.gotokyo.org/en/spot/646/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11524717",
@@ -686,12 +720,13 @@
     "https://www.gotokyo.org/en/spot/42/index.html"
    ],
    "do": [
-    "Draw an English love omikuji fortune",
-    "Read wishes on colourful ema plaques",
-    "Pray for good relationships at the main hall"
+    "Draw English love omikuji fortune",
+    "Read wishes on colorful ema plaques",
+    "Pray for relationships at main hall"
    ],
    "visit": "30 min",
-   "hours": "6:00–21:00"
+   "hours": "6:00–21:00",
+   "level": "some"
   },
   {
    "id": "Q3815458",
@@ -705,10 +740,12 @@
     "https://www.japan-guide.com/e/e3037.html"
    ],
    "do": [
-    "See 19th-century Western paintings in the brick building"
+    "See 19th-century Western paintings",
+    "Browse exhibitions in the brick museum"
    ],
    "visit": "1 hour",
-   "hours": "10:00–18:00, Fri to 20:00; closed Mon"
+   "hours": "10:00–18:00, Fri to 20:00; closed Mon",
+   "level": "some"
   },
   {
    "id": "Q11480479",
@@ -790,9 +827,10 @@
    ],
    "do": [
     "Eat tsukemen dipping noodles at Rokurinsha",
-    "Compare regional ramen styles in one basement row"
+    "Compare regional ramen styles in one row"
    ],
-   "visit": "30 min–1 hour"
+   "visit": "30 min–1 hour",
+   "level": "some"
   },
   {
    "id": "Q11603463",
@@ -808,7 +846,7 @@
    "why": "Free museum on Japan's constitutional history beside the Diet Building, with documents, videos and a garden view.",
    "do": [
     "See Diet history exhibits and videos",
-    "View the Diet Building from the museum side"
+    "View Diet Building from museum grounds"
    ],
    "visit": "30 min–1 hour",
    "hours": "9:30–17:00",
@@ -817,7 +855,8 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda",
     "https://www.gotokyo.org/en/spot/608/index.html",
     "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kensei/kensei_e.htm"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q85880847",
@@ -830,14 +869,15 @@
     "https://www.timeout.com/tokyo/museums/meiji-university-museum"
    ],
    "do": [
-    "See Edo punishment tools and Western torture instruments",
-    "Browse traditional crafts and archaeology displays"
+    "See Edo punishment tools and guillotine",
+    "Browse crafts and archaeology displays"
    ],
    "visit": "1 hour",
    "tip": "English explanations cover the criminal materials displays.",
    "hours": "10:00–17:00, Sat to 16:00; closed Sun and holidays",
    "fee": "Free",
-   "img": "Meiji University Museum (Criminal Materials) 20171129.jpg"
+   "img": "Meiji University Museum (Criminal Materials) 20171129.jpg",
+   "level": "some"
   },
   {
    "id": "Q139731135",
@@ -860,11 +900,12 @@
     "https://isegen.com/english/history/"
    ],
    "do": [
-    "Order the signature ankou nabe monkfish hot pot",
-    "Sit in the surviving 1930 wooden dining rooms"
+    "Order signature ankou nabe hot pot",
+    "Sit in surviving 1930 wooden rooms"
    ],
    "visit": "1–2 hours",
-   "tip": "The restaurant specialises only in monkfish dishes."
+   "tip": "The restaurant specialises only in monkfish dishes.",
+   "level": "some"
   },
   {
    "id": "Q115265693",
@@ -877,11 +918,12 @@
     "https://www.gotokyo.org/en/spot/128/index.html"
    ],
    "do": [
-    "See a temporary exhibition in the station building"
+    "See temporary exhibition in station building"
    ],
    "visit": "1 hour",
    "tip": "Admission varies by exhibition, and the gallery closes between shows.",
-   "hours": "10:00–18:00, Fri to 20:00; closed Mon"
+   "hours": "10:00–18:00, Fri to 20:00; closed Mon",
+   "level": "some"
   },
   {
    "id": "Q111948762",
@@ -916,14 +958,15 @@
    "cat": "nature",
    "why": "Forested valley park in Kioicho with a pond and waterfall, flower beds and cherry trees off the Akasaka streets.",
    "do": [
-    "Walk the shaded paths to the pond and waterfall",
-    "See the Okubo memorial at the park centre"
+    "Walk shaded paths to pond and waterfall",
+    "See Okubo memorial at park center"
    ],
    "visit": "30 min",
    "sources": [
     "https://tokyocheapo.com/place/shimizudani-park/",
     "https://www.japan-experience.com/all-about-japan/tokyo/parks-gardens/shimizudani-park-chiyoda-ward"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11421281",
@@ -954,15 +997,16 @@
    "cat": "religious",
    "why": "One of Tokyo's oldest Catholic churches, rebuilt after the 1923 earthquake with stone walls and rows of stained glass.",
    "do": [
-    "Admire the stone walls and cross-ornamented facade",
-    "Look along the stained-glass windows inside"
+    "Admire stone facade and stained glass",
+    "Look along stained-glass windows inside"
    ],
    "visit": "15–30 min",
    "tip": "Services are held on Friday mornings and Sunday mornings.",
    "sources": [
     "https://www.gotokyo.org/en/spot/97/index.html",
     "https://tokyo.catholic.jp/en/parishes/tokyo/kanda/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11456189",
@@ -982,15 +1026,16 @@
    "cat": "museum",
    "why": "National hall sharing first-hand accounts and materials on wounded and sick servicemen and their families after the war.",
    "do": [
-    "Listen to testimony with the free audio guide",
-    "See historical materials on wartime hardship"
+    "Listen to testimony with free audio guide",
+    "See materials on wartime hardship"
    ],
    "visit": "1 hour",
    "hours": "10:00–17:30; closed Mon",
    "sources": [
     "https://www.gotokyo.org/en/spot/1180/index.html",
     "https://www.shokeikan.go.jp/english"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q21019310",
@@ -1000,8 +1045,8 @@
    "cat": "museum",
    "why": "About 300 Japanese and foreign cameras from the 1839 Giroux daguerreotype camera onward, in a basement near Hanzomon.",
    "do": [
-    "Trace camera history from daguerreotype to digital",
-    "See the 1839 Giroux camera in the permanent display"
+    "Trace camera history from daguerreotype",
+    "See 1839 Giroux camera in display"
    ],
    "visit": "30 min–1 hour",
    "hours": "10:00–17:00; closed Mon",
@@ -1010,7 +1055,8 @@
     "https://www.gotokyo.org/en/spot/637/index.html",
     "https://www.japan-experience.com/all-about-japan/tokyo/museums-galleries/jcii-camera-museum",
     "https://www.jcii-cameramuseum.jp/map-e/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:maachecutekandamanseibashi",
@@ -1033,14 +1079,16 @@
     "https://www.timeout.com/tokyo/things-to-do/best-restaurants-cafes-shops-and-things-to-do-in-jimbocho"
    ],
    "do": [
-    "Handle vintage cameras, Walkmans and early computers",
-    "Photograph rare devices such as the Anniversary Macintosh"
+    "Handle vintage cameras and Walkmans",
+    "Try out rare devices and photograph them",
+    "Browse densely packed obsolete media"
    ],
    "visit": "1 hour",
    "tip": "It also works as a recording studio and may close for two-hour blocks.",
    "hours": "Generally 11:00–19:00; check for temporary closures",
    "fee": "¥2,000",
-   "img": "Museum of Extinct Media (55666828541).jpg"
+   "img": "Museum of Extinct Media (55666828541).jpg",
+   "level": "rich"
   },
   {
    "id": "n11334772769",
@@ -1054,12 +1102,13 @@
     "https://www.gotokyo.org/en/see-and-do/arts-and-design/art-and-exhibitions/index.html"
    ],
    "do": [
-    "See a rotating exhibition of historic masks and art objects"
+    "See rotating exhibition of historic masks"
    ],
    "visit": "1 hour",
    "hours": "10:00–17:00; closed Mon",
    "fee": "¥1,500",
-   "img": "Seikado Bunko Art Museum, Marunouchi, Chiyoda, Tokyo.jpg"
+   "img": "Seikado Bunko Art Museum, Marunouchi, Chiyoda, Tokyo.jpg",
+   "level": "some"
   },
   {
    "id": "n12151295691",
@@ -1069,15 +1118,16 @@
    "cat": "view",
    "why": "Seventh-floor terrace above Marunouchi restaurants, looking over Tokyo Station and the Imperial Palace grounds.",
    "do": [
-    "Sit on the open terrace with a restaurant meal",
-    "Watch the district skyline from the terrace at dusk"
+    "Eat meal on open seventh-floor terrace",
+    "Watch station skyline from terrace at dusk"
    ],
    "visit": "30 min–1 hour",
    "fee": "Free",
    "tip": "Terrace entry is free, but outside food and drink are not allowed.",
    "sources": [
     "https://tokyocheapo.com/place/terrace-at-marunouchi-house"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n12318738602",
@@ -1130,13 +1180,14 @@
     "https://www.gotokyo.org/en/spot/474/index.html"
    ],
    "do": [
-    "Wander the specimen rooms without a set route",
-    "Compare fossils and instruments in glass cases"
+    "Wander specimen rooms without set route",
+    "Compare fossils and instruments in cases"
    ],
    "visit": "1–2 hours",
    "hours": "11:00–18:00, Fri and Sat to 20:00; closed Mon",
    "fee": "Free",
-   "img": "IMT 3F.jpg"
+   "img": "IMT 3F.jpg",
+   "level": "some"
   },
   {
    "id": "n5449713526",
@@ -1215,9 +1266,9 @@
    "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11367944.json",
    "why": "Tree-lined Marunouchi avenue closed to traffic at lunchtime, with outdoor tables, sculptures and winter illuminations.",
    "do": [
-    "Lunch at outdoor tables when the street closes to traffic",
-    "Look for sculptures along the avenue",
-    "Walk the winter illuminations after dark"
+    "Lunch outdoors when street closes to cars",
+    "Walk winter illuminations after dark",
+    "Look for sculptures along avenue"
    ],
    "best": "November to February for evening illuminations",
    "visit": "30 min–1 hour",
@@ -1225,7 +1276,8 @@
     "https://visit-chiyoda.tokyo/app/en/spot/detail/462",
     "https://www.japan-guide.com/e/e3037.html"
    ],
-   "img": "Marunouchi Nakadōri street.JPG"
+   "img": "Marunouchi Nakadōri street.JPG",
+   "level": "some"
   },
   {
    "id": null,
@@ -1238,16 +1290,17 @@
    "coords": "https://visit-chiyoda.tokyo/app/en/spot/detail/482",
    "why": "Jimbocho kissaten since 1955 with a tiki-filled interior, graffiti walls and rainbow cream sodas.",
    "do": [
-    "Drink a seven-colour cream soda",
-    "Eat the twice-baked pizza toast",
-    "Sit among trinkets and wall graffiti from regulars"
+    "Drink seven-color cream soda",
+    "Eat twice-baked pizza toast",
+    "Sit among tiki trinkets and graffiti"
    ],
    "visit": "30 min–1 hour",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/saboru-1",
     "https://visit-chiyoda.tokyo/app/en/spot/detail/482"
    ],
-   "img": "Cafe Sabouru 20211126 02.jpg"
+   "img": "Cafe Sabouru 20211126 02.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -1260,7 +1313,7 @@
    "coords": "https://visit-chiyoda.tokyo/app/en/spot/detail/376",
    "why": "Second-floor Jimbocho curry counter that won the first Kanda Curry Grand Prix in 2011 and still draws lunch queues.",
    "do": [
-    "Order beef curry with cheese rice and boiled potato",
+    "Order beef curry with cheese rice",
     "Choose sweet, medium or spicy roux"
    ],
    "visit": "30 min–1 hour",
@@ -1270,7 +1323,8 @@
     "https://www.timeout.com/tokyo/restaurants/bondy",
     "https://visit-chiyoda.tokyo/app/en/spot/detail/376"
    ],
-   "img": "202405111623 IMG 5725.jpg"
+   "img": "202405111623 IMG 5725.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -1283,8 +1337,8 @@
    "coords": "https://visit-chiyoda.tokyo/app/en/spot/detail/349",
    "why": "Shanghai restaurant serving since 1906, credited as the birthplace of hiyashi chuka cold ramen noodles.",
    "do": [
-    "Eat gomoku hiyashi soba arranged like Mt Fuji",
-    "Adjust the sweet sauce with vinegar or mustard"
+    "Eat gomoku hiyashi soba noodles",
+    "Adjust sweet sauce with vinegar"
    ],
    "visit": "1 hour",
    "hours": "11:30–22:00 daily",
@@ -1292,7 +1346,180 @@
     "https://www.timeout.com/tokyo/restaurants/yosuko-saikan",
     "https://visit-chiyoda.tokyo/app/en/spot/detail/349"
    ],
-   "img": "Yosuko Saikan.jpg"
+   "img": "Yosuko Saikan.jpg",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q116909154",
+   "verdict": "worth",
+   "name": "Daimaru Tokyo",
+   "local": "大丸東京店",
+   "cat": "food",
+   "lat": 35.68147222,
+   "lon": 139.76891667,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q116909154.json",
+   "why": "Department store beside Tokyo Station with food floors in the basement and at ground level, below fashion floors and upper restaurants.",
+   "do": [
+    "Browse basement and ground-floor food halls",
+    "Buy food from the basement food floor",
+    "Eat in upper-floor restaurants"
+   ],
+   "sources": [
+    "https://www.daimaru.co.jp/tokyo/floor/",
+    "https://ja.wikipedia.org/wiki/大丸東京店"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kanda Yabu Soba",
+   "local": "神田藪蕎麦",
+   "cat": "food",
+   "geocode": "神田藪蕎麦",
+   "why": "Soba shop in Kanda Awajicho dating to 1880, rebuilt after a 2013 fire and again serving seiro soba with Edo-style sides.",
+   "do": [
+    "Order seiro soba from the counter seats",
+    "Add duck soup and chilled tofu sides"
+   ],
+   "tip": "Lunch crowds are heavy; arriving after 14:00 avoids queues.",
+   "hours": "11:30–20:30, last orders 20:00; closed Wed",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/kanda-yabu-soba",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kyoeido",
+   "local": "共栄堂",
+   "cat": "food",
+   "geocode": "共栄堂",
+   "why": "Basement curry shop founded in 1924, serving Sumatra-style curry sauces simmered for hours with vegetables and meat.",
+   "do": [
+    "Order pork, beef or chicken Sumatra curry",
+    "Drink corn soup served with every curry"
+   ],
+   "tip": "Busy lunch and Saturday services turn away children under ten.",
+   "sources": [
+    "https://www.kyoueidoo.com/",
+    "https://www.timeout.com/tokyo/restaurants/kyoeido"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Maruzen Marunouchi",
+   "local": "丸善丸の内本店",
+   "cat": "neighborhood",
+   "geocode": "丸善丸の内本店",
+   "why": "Bookstore occupying four floors of Marunouchi Oazo opposite Tokyo Station, with a large foreign-language section.",
+   "do": [
+    "Browse four floors of books and foreign titles"
+   ],
+   "sources": [
+    "https://www.japan-guide.com/e/e3037.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Super Potato",
+   "local": "スーパーポテト秋葉原店",
+   "cat": "neighborhood",
+   "geocode": "スーパーポテト秋葉原店",
+   "why": "Retro game shop in Akihabara specializing in used consoles, cartridges and discs for systems from every era.",
+   "do": [
+    "Browse retro consoles from early home systems",
+    "Hunt used cartridges, discs and accessories"
+   ],
+   "hours": "11:00–20:00",
+   "sources": [
+    "https://www.japan-guide.com/e/e3003.html",
+    "https://www.superpotato.com/en/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "@home cafe",
+   "local": "あっとほぉーむカフェ",
+   "cat": "food",
+   "geocode": "あっとほぉーむカフェ本店",
+   "why": "Maid cafe in Akihabara where staff in maid dress serve food and drinks, talk with guests and play card games.",
+   "do": [
+    "Order an omelet with a ketchup drawing",
+    "Play card games with your maid server",
+    "Drink and eat cafe dishes at your table"
+   ],
+   "tip": "Main shop is in Mitsuwa Building; several other branches exist nearby.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3003.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Akihabara"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Jimbocho Theater",
+   "local": "神保町劇場",
+   "cat": "entertainment",
+   "geocode": "神保町劇場",
+   "why": "Compact 99-seat cinema and shinkigeki comedy theatre in an angular Shogakukan building, screening classic Japanese films.",
+   "do": [
+    "Watch classic samurai dramas and Showa comedies",
+    "Catch a shinkigeki comedy production",
+    "See silent films with live accompaniment"
+   ],
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/best-restaurants-cafes-shops-and-things-to-do-in-jimbocho"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Yon",
+   "local": "肆",
+   "cat": "food",
+   "geocode": "肆 神保町",
+   "why": "Four-floor Jimbocho venue combining a curry bar, art gallery and basement listening lab with regular DJ events.",
+   "do": [
+    "Eat mackerel curry at the first-floor bar",
+    "Drink craft beer with shareable dinner plates",
+    "Listen to selectors in the basement lab"
+   ],
+   "tip": "Listening room entry costs ¥500 after 17:00, ¥1,000–2,000 at events.",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/best-restaurants-cafes-shops-and-things-to-do-in-jimbocho"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Takeo Paper Showroom",
+   "local": "見本帖本店",
+   "cat": "neighborhood",
+   "geocode": "見本帖本店",
+   "why": "Paper showroom displaying 2,700 varieties alongside a second-floor gallery of rotating paper exhibitions.",
+   "do": [
+    "Browse 2,700 paper varieties on display",
+    "Compare paper samples for art and printing",
+    "See rotating exhibitions in second-floor gallery"
+   ],
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/best-restaurants-cafes-shops-and-things-to-do-in-jimbocho"
+   ],
+   "level": "some"
   }
  ]
 }

@@ -1,0 +1,772 @@
+{
+ "levels": [
+  {
+   "id": "Q602942",
+   "name": "Sunshine 60",
+   "level": "look",
+   "do": [
+    "Ride the lift to the 60th-floor observatory",
+    "Look for Mt. Fuji on a clear day",
+    "Return after dark for the city lights"
+   ]
+  },
+  {
+   "id": "Q3082256",
+   "name": "Kyū-Furukawa Teien",
+   "level": "some",
+   "do": [
+    "Tour the Western-style mansion rooms",
+    "Walk the rose terrace in May",
+    "Stroll the pond garden below the mansion"
+   ]
+  },
+  {
+   "id": "Q542366",
+   "name": "Ikebukuro",
+   "level": "rich",
+   "do": [
+    "Browse animate and the Otome Road shops",
+    "Eat a bowl of ramen near the east exit",
+    "Ride up Sunshine 60 for the night view"
+   ]
+  },
+  {
+   "id": "Q3541298",
+   "name": "Jujo",
+   "level": "rich",
+   "do": [
+    "Snack through the Jūjō Ginza shopping street",
+    "Buy croquettes and fried snacks to graze",
+    "Watch a taishu engeki show at Shinohara Engeijō"
+   ]
+  },
+  {
+   "id": "Q117148543",
+   "name": "Warner Bros Studio Tour Tokyo - The Making of Harry Potter",
+   "level": "rich",
+   "do": [
+    "Walk through recreated film sets",
+    "Pose for a green-screen broomstick photo",
+    "Examine costumes and props on display"
+   ]
+  },
+  {
+   "id": "Q1457455",
+   "name": "Zoshigaya Cemetery",
+   "level": "some",
+   "do": [
+    "Find the graves of Sōseki and Hearn",
+    "Walk the ginkgo and zelkova avenues",
+    "Pick up the cemetery map before strolling"
+   ]
+  },
+  {
+   "id": "Q6587321",
+   "name": "Kogan-ji Temple",
+   "level": "rich",
+   "do": [
+    "Wash the Arai Kannon with a small towel",
+    "Press the wet towel to an aching spot",
+    "Browse festival stalls on the 4th, 14th or 24th"
+   ]
+  },
+  {
+   "id": "Q901172",
+   "name": "Asukayama Park",
+   "level": "rich",
+   "do": [
+    "Ride the free monorail up from Ōji Station",
+    "Picnic under the cherry trees in spring",
+    "Visit the Paper and Shibusawa museums"
+   ]
+  },
+  {
+   "id": "Q11635923",
+   "name": "Akabane",
+   "level": "rich",
+   "do": [
+    "Drink in the Akabane Ichibangai alleys",
+    "Stroll north to the Arakawa riverbank",
+    "Ride the tram to Asukayama Park in Ōji"
+   ]
+  },
+  {
+   "id": "Q5364305",
+   "name": "Namja Town",
+   "level": "rich",
+   "do": [
+    "Sample gyōza at the Gyoza Stadium",
+    "Graze the dessert alley shops",
+    "Ride the small indoor attractions"
+   ]
+  },
+  {
+   "id": "Q11555197",
+   "name": "Hōmyōji",
+   "level": "some",
+   "do": [
+    "Walk the cherry-lined approach in spring",
+    "Look for the bell carved with measuring designs",
+    "Visit during the Ōeshiki festival in mid-October"
+   ]
+  },
+  {
+   "id": "Q11520109",
+   "name": "Honmyōji Temple",
+   "level": "some",
+   "do": [
+    "Find the graves of Chiba Shūsaku and others",
+    "Stroll the precinct by the Sugamo shopping street"
+   ]
+  },
+  {
+   "id": "Q11605492",
+   "name": "Paper Museum",
+   "level": "rich",
+   "do": [
+    "Try weekend papermaking and make a postcard",
+    "Trace washi from ancient times to today",
+    "See the paper industry heritage displays"
+   ]
+  },
+  {
+   "id": "Q6631678",
+   "name": "Hikarigaoka Park",
+   "level": "some",
+   "do": [
+    "Picnic under the cherry trees in spring",
+    "Walk the ginkgo avenues in autumn",
+    "Visit the bird sanctuary at weekends"
+   ]
+  },
+  {
+   "id": "Q55533542",
+   "name": "Jiyu Gakuen Myonichikan",
+   "level": "some",
+   "do": [
+    "Join the afternoon building tour",
+    "Look at the geometric hall windows",
+    "Visit the Wright mini-museum upstairs"
+   ]
+  },
+  {
+   "id": "Q11447015",
+   "name": "Myōkō-ji Temple",
+   "level": "look",
+   "do": [
+    "Look for the legendary grave of Oiwa",
+    "Walk over from Honmyōji Temple in Sugamo"
+   ]
+  },
+  {
+   "id": "Q11579601",
+   "name": "Hakusan Shrine, Nerima",
+   "level": "some",
+   "do": [
+    "Look up at the two 800-year-old zelkova trees",
+    "Walk the shrine grounds under the old trees",
+    "Watch the autumn portable-shrine festival"
+   ]
+  },
+  {
+   "id": "Q4388784",
+   "name": "Shakujii Park",
+   "level": "rich",
+   "do": [
+    "Rent a swan boat on Shakujii Pond",
+    "Walk the Sanpōji Pond woodland paths",
+    "Picnic under cherry trees in spring"
+   ]
+  },
+  {
+   "id": "Q11475353",
+   "name": "Old Iwabuchi Sluice Gates",
+   "level": "some",
+   "do": [
+    "Walk the riverside park to the red floodgate",
+    "Stroll the Arakawa riverbank after the gate"
+   ]
+  },
+  {
+   "id": "Q5158903",
+   "name": "Makino Memorial Garden",
+   "level": "some",
+   "do": [
+    "Look at Makino's tools, manuscripts and specimens",
+    "Walk the garden planting through the seasons"
+   ]
+  },
+  {
+   "id": "Q11250698",
+   "name": "Sunshine Aquarium",
+   "level": "some",
+   "do": [
+    "Watch penguins swim overhead in the sky tank",
+    "Walk through the jellyfish tunnel",
+    "See sea lions in the Aqua Ring tank"
+   ]
+  },
+  {
+   "id": "Q11533893",
+   "name": "Somei Cemetery",
+   "level": "some",
+   "do": [
+    "Find the graves of the writers buried here",
+    "Walk the grounds in cherry blossom season"
+   ]
+  },
+  {
+   "id": "Q1048740",
+   "name": "Ancient Orient Museum",
+   "level": "some",
+   "do": [
+    "Touch the ancient maps in the hands-on corner",
+    "Browse the permanent Near Eastern collections",
+    "Catch a special exhibition in season"
+   ]
+  },
+  {
+   "id": "Q11254595",
+   "name": "Shibusawa Memorial Museum",
+   "level": "some",
+   "do": [
+    "Browse displays on Shibusawa Eiichi's life",
+    "Step inside the Bankoro cottage and library",
+    "Visit with Asukayama Park and the Paper Museum"
+   ]
+  },
+  {
+   "id": "Q11573004",
+   "name": "Ōji Shrine",
+   "level": "look",
+   "do": [
+    "Pass through the shrine by Asukayama Park",
+    "Pay respects on the way to the cherry trees"
+   ]
+  },
+  {
+   "id": "Q96707302",
+   "name": "Toshima City Tokiwaso Manga Museum",
+   "level": "some",
+   "do": [
+    "Tour the recreated manga artists' rooms",
+    "Hear the rebuilt creaking staircase",
+    "See displays on the artists who lived there"
+   ]
+  },
+  {
+   "id": "Q11552247",
+   "name": "Ikebukuro Nishiguchi Park",
+   "level": "look",
+   "do": [
+    "Check the Global Ring stage programme",
+    "Meet by the ring in the west-exit plaza"
+   ]
+  },
+  {
+   "id": "Q11573006",
+   "name": "Oji Inari-jinja",
+   "level": "rich",
+   "do": [
+    "See the rows of fox statues at the shrine",
+    "Get fox face painting for the parade",
+    "Join the Kitsune-no-Gyoretsu parade at New Year"
+   ]
+  },
+  {
+   "id": "Q11369831",
+   "name": "Joren-ji Temple",
+   "level": "look",
+   "do": [
+    "Stand before the 13-metre bronze Tokyo Daibutsu",
+    "Combine with a walk in Akatsuka Park nearby"
+   ]
+  },
+  {
+   "id": "Q11400774",
+   "name": "Hokutopia",
+   "level": "look",
+   "do": [
+    "Ride to the 17th-floor observatory lobby",
+    "Look for Asukayama Park and the Tokyo Skytree"
+   ]
+  },
+  {
+   "id": "Q11396206",
+   "name": "Philatelic Museum",
+   "level": "some",
+   "do": [
+    "Make a collage from old stamps at a workshop",
+    "Browse a themed stamp exhibition",
+    "Visit the specialist stamp library"
+   ]
+  },
+  {
+   "id": "Q116842873",
+   "name": "Mejiro Garden",
+   "level": "some",
+   "do": [
+    "Stroll to the waterfall and teahouse",
+    "Sit by the central pond in seasonal planting",
+    "Visit in weeping-cherry or maple season"
+   ]
+  },
+  {
+   "id": "Q18337440",
+   "name": "Toei Animation Museum",
+   "level": "some",
+   "do": [
+    "Search the title panels for favourite series",
+    "See original drawings and production cels",
+    "Browse the museum shop for studio goods"
+   ]
+  },
+  {
+   "id": "Q3915272",
+   "name": "Zoshigaya Missionary Museum",
+   "level": "some",
+   "do": [
+    "Tour the 1907 missionary house",
+    "See the Carpenter Gothic dormers and clapboard",
+    "Combine with Kishimojindo Temple nearby"
+   ]
+  },
+  {
+   "id": "Q11271822",
+   "name": "Chihiro Art Museum Tokyo",
+   "level": "some",
+   "do": [
+    "See original picture-book artwork",
+    "Read picture books in the café",
+    "Stroll the neighbourhood Chihiro loved"
+   ]
+  },
+  {
+   "id": "Q22124501",
+   "name": "Oizumi Anime Gate",
+   "level": "look",
+   "do": [
+    "Photograph the life-size bronze characters",
+    "Start an Oizumi anime walk at the north exit"
+   ]
+  },
+  {
+   "id": "Q11263157",
+   "name": "Banknote & Postage Stamp Museum",
+   "level": "some",
+   "do": [
+    "See anti-counterfeiting technology at work",
+    "Browse permanent and special exhibitions"
+   ]
+  },
+  {
+   "id": "Q97189034",
+   "name": "Nerima Ōtori Shrine",
+   "level": "rich",
+   "do": [
+    "Graze the November festival food stalls",
+    "Browse the traditional market booths"
+   ]
+  },
+  {
+   "id": "Q11401205",
+   "name": "Kita City Asukayama Museum",
+   "level": "some",
+   "do": [
+    "Browse the ward's local-history materials",
+    "Combine with the Paper and Shibusawa museums"
+   ]
+  },
+  {
+   "id": "Q42312615",
+   "name": "Otonashi Water Park",
+   "level": "some",
+   "do": [
+    "Walk the cherry-lined waterfront in spring",
+    "Cross the picturesque bridge over the water"
+   ]
+  },
+  {
+   "id": "wv:manten",
+   "name": "Konica Minolta Planetarium Manten",
+   "level": "some",
+   "do": [
+    "Lie back for a planetarium star programme",
+    "Try a CG science show or a healing programme"
+   ]
+  },
+  {
+   "id": "n6127218288",
+   "name": "Sugamo Jizo-dori Shopping Street",
+   "level": "rich",
+   "do": [
+    "Buy lucky red underwear at Maruji",
+    "Taste shio-daifuku rice cakes",
+    "Wash the Arai Kannon at Kogan-ji Temple"
+   ]
+  },
+  {
+   "id": "w242000475",
+   "name": "Kita-ku Furusato Farmhouse Experience Center",
+   "level": "some",
+   "do": [
+    "Tour the preserved folk houses",
+    "Try a hands-on traditional activity"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Zoshigaya Kishimojindo Temple",
+   "level": "rich",
+   "do": [
+    "Walk the zelkova approach from the tram stop",
+    "See the 700-year-old ginkgo in the precinct",
+    "Eat ōsen dango at the Daikokudo shop"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Anime Tokyo Station",
+   "level": "some",
+   "do": [
+    "Search the anime database touch panels",
+    "See cels and production drawings downstairs",
+    "Catch the rotating special exhibition"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Otome Road",
+   "level": "some",
+   "do": [
+    "Browse girls' manga and dōjinshi shops",
+    "Visit the animate Ikebukuro flagship store",
+    "Hunt for cosplay and game goods"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Happy Road Oyama Shopping Street",
+   "level": "rich",
+   "do": [
+    "Graze yakitori and takoyaki stalls",
+    "Eat tonkatsu at a family counter",
+    "Browse the arcade's everyday shops"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Akabane Ichibangai Shopping Street",
+   "level": "rich",
+   "do": [
+    "Drink with locals from early afternoon",
+    "Order oden and yakitori at a standing bar",
+    "Stroll north to the Arakawa cherry trees"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Tokyo Sakura Tram (Toden Arakawa Line)",
+   "level": "rich",
+   "do": [
+    "Ride the tram through Zoshigaya and Sugamo",
+    "Hop off for Kishimojindo and Asukayama Park",
+    "Travel at street level between neighbourhoods"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Toshimaen Niwa no Yu",
+   "level": "rich",
+   "do": [
+    "Soak in the outdoor hot-spring baths",
+    "Use the swimsuit pool and sauna zone",
+    "Rest in the garden after the studio tour"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Jujo Shinohara Engeijo",
+   "level": "rich",
+   "do": [
+    "Watch taishu melodrama and dance acts",
+    "Buy a handmade onigiri at the counter"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Onigiri Bongo",
+   "level": "some",
+   "do": [
+    "Queue for a handmade onigiri meal",
+    "Try an unusual filling combination",
+    "Choose from more than 50 fillings"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Mutekiya",
+   "level": "some",
+   "do": [
+    "Join the queue for a bowl of ramen",
+    "Eat near Junkudo on the east side"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Tokiwaso-dori Showa Retro Museum",
+   "level": "some",
+   "do": [
+    "Step into the preserved Shōwa-period rooms",
+    "Browse the manga library corner",
+    "Walk Tokiwaso-dori with the manga museum"
+   ]
+  }
+ ],
+ "new": [
+  {
+   "id": null,
+   "qid": "Q11552244",
+   "verdict": "gem",
+   "name": "Ikebukuro Engeijō",
+   "local": "池袋演芸場",
+   "cat": "entertainment",
+   "lat": 35.731806,
+   "lon": 139.710111,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11552244.json",
+   "why": "One of Tokyo's four rakugo theatres for regular programmes, where storytelling, comic dialogue and magic play in a 93-seat basement hall by Ikebukuro Station.",
+   "do": [
+    "Watch rakugo storytelling on the basement stage",
+    "Stay for manzai comedy and magic acts",
+    "Sit within earshot in the 93-seat hall"
+   ],
+   "best": "Afternoon or evening programmes, changing every ten days",
+   "visit": "2-3 hours",
+   "tip": "Shows are in Japanese; the intimate hall makes expression and timing carry much of the humour.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html",
+    "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A2%8B%E6%BC%94%E8%8A%B8%E5%A0%B4"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Ōtsuka Kinen-yu",
+   "local": "大塚記念湯",
+   "cat": "entertainment",
+   "geocode": "大塚記念湯",
+   "why": "A bathhouse opened in 1926 with a space-themed ceiling, sharing its entrance with an upstairs sauna and massage room near Ōtsuka Station.",
+   "do": [
+    "Soak in the space-themed sentō baths",
+    "Detour upstairs to Sauna New Ōtsuka",
+    "Get a massage after your bath"
+   ],
+   "best": "Evenings, when the sentō opens at 14:00",
+   "visit": "1-2 hours",
+   "tip": "Entrance is shared with the sauna; tell the front desk which one you want.",
+   "hours": "Sentō 14:00-25:00; closed Fri",
+   "fee": "¥600 adults",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/otsuka-kinen-yu",
+    "https://otsukasaunakinenyu.jimdofree.com/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kitchen Nagasaki",
+   "local": "キッチン長崎",
+   "cat": "food",
+   "geocode": "キッチン長崎",
+   "why": "A neighbourhood yōshoku counter serving pork sauté, hamburg steak and spaghetti since 1963, with omurice as the regulars' order.",
+   "do": [
+    "Eat omurice with a traditional or soft omelette",
+    "Try hamburg steak from the wall menu",
+    "Sip miso soup with pickles on the side"
+   ],
+   "visit": "30-45 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/kitchen-nagasaki"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Biblio Classic",
+   "local": "ビブリオ.クラシック",
+   "cat": "food",
+   "geocode": "ビブリオ.クラシック",
+   "why": "A Zoshigaya café built around 12,000 classical LP records played through a large speaker handcrafted by the owner.",
+   "do": [
+    "Request a classical piece from the record shelves",
+    "Drink hand-drip coffee with cake",
+    "Listen on the owner's handcrafted speaker"
+   ],
+   "best": "Afternoons, closed Tuesday and Wednesday",
+   "visit": "1-2 hours",
+   "tip": "Ask the owner what to play if you are new to classical music.",
+   "hours": "13:00-22:00; closed Tue, Wed",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/biblio-classic",
+    "https://www.biblioclassic.com/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Chanoma",
+   "local": "チャノマ",
+   "cat": "food",
+   "geocode": "チャノマ",
+   "why": "A tatami café in a wooden house built in 1947, with matcha terrines on the veranda and garden planted by the original owner.",
+   "do": [
+    "Eat matcha terrine on tatami or the veranda",
+    "Drink a matcha latte in the garden house",
+    "Join a tea ceremony or miso workshop"
+   ],
+   "visit": "1 hour",
+   "tip": "Check the café Instagram for tea ceremony and miso workshop dates.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/chanoma"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ontayaki Sonomono",
+   "local": "小鹿田焼ソノモノ",
+   "cat": "food",
+   "geocode": "小鹿田焼ソノモノ",
+   "why": "Tokyo's only shop for Onta pottery from nine kilns in Hita, which becomes a sake and snack bar serving food on the pottery in the evening.",
+   "do": [
+    "Browse Onta pottery made with Edo-period techniques",
+    "Buy simple dishware in soft natural glazes",
+    "Drink sake in the evening bar on Onta ware"
+   ],
+   "best": "Evenings from 18:30, Fri to Tue, for the sake bar",
+   "visit": "1 hour",
+   "tip": "Evening opening is irregular, so check Instagram before going.",
+   "sources": [
+    "https://www.timeout.com/tokyo/shopping/ontayaki-sonomono"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tokyo Ōtsuka Norengai",
+   "local": "東京大塚のれん街",
+   "cat": "food",
+   "geocode": "東京大塚のれん街",
+   "why": "Nine small bars along lantern-lit alleys a minute from Ōtsuka Station, for standing drinks and snacks with locals.",
+   "do": [
+    "Bar-hop the nine lantern-lit shops",
+    "Order skewers and sake in a tiny bar",
+    "Sing karaoke at Tao Pai Pai upstairs"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Shops open at different times, so check each bar before ordering a round.",
+   "sources": [
+    "https://www.otsuka-norengai.com/",
+    "https://www.timeout.com/tokyo/bars-and-pubs/karaoke-bar-tao-pai-pai"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Seibu Ikebukuro Depachika",
+   "local": "西武池袋本店",
+   "cat": "food",
+   "lat": 35.729389,
+   "lon": 139.71175,
+   "coords": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E3%81%AE%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7",
+   "why": "Two basement food floors under Ikebukuro's flagship Seibu store, billed by GO TOKYO as Tokyo's largest depachika food hall.",
+   "do": [
+    "Graze two floors of prepared foods and sweets",
+    "Buy a bento or cakes to take away",
+    "Rest on the rooftop Floating Garden terrace"
+   ],
+   "visit": "1 hour",
+   "tip": "The food halls are in the basement levels directly linked to Ikebukuro Station.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/454/index.html",
+    "https://www.japan-guide.com/e/e3038.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Itabashi Fireworks Festival",
+   "local": "いたばし花火大会",
+   "cat": "entertainment",
+   "geocode": "いたばし花火大会",
+   "why": "Around 15,000 fireworks launched from both banks of the Arakawa in early August, including art shells and a sky Niagara finale with Toda.",
+   "do": [
+    "Claim a free riverbank spot well before dark",
+    "Watch art shells crafted by pyrotechnicians",
+    "Look for the sky Niagara across the launch width"
+   ],
+   "best": "Early August evenings, 19:00-20:30",
+   "visit": "2 hours",
+   "tip": "Free viewing areas move each year, so check the official map before staking a spot.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/ev046/index.html",
+    "http://itabashihanabi.jp/",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ikebukuro Halloween Cosplay Festival",
+   "local": "池袋ハロウィンコスプレフェス",
+   "cat": "entertainment",
+   "geocode": "池袋ハロウィンコスプレフェス",
+   "why": "A late-October cosplay festival taking over Ikebukuro streets with stages, a parade and hands-on cosplay corners, free to watch.",
+   "do": [
+    "Watch the cosplay parade and stage shows free",
+    "Join the stamp rally around the festival sites",
+    "Dress up with a ticket in the changing rooms"
+   ],
+   "best": "Halloween weekend, late Oct to early Nov",
+   "visit": "Half a day",
+   "tip": "Change only in the official dressing rooms; arriving in costume is not allowed.",
+   "sources": [
+    "https://tokyocheapo.com/events/ikebukuro-halloween-cosplay-festival/",
+    "https://ikebukurocosplay.jp/",
+    "https://www.timeout.com/tokyo/attractions/hareza-ikebukuro"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ike Sunpark Farmers Market",
+   "local": "イケ・サンパーク ファーマーズマーケット",
+   "cat": "food",
+   "geocode": "イケ・サンパーク",
+   "why": "A weekend farmers market in Higashi-Ikebukuro's largest park, selling seasonal vegetables and fruit brought in by the growers themselves.",
+   "do": [
+    "Buy seasonal vegetables and fruit from growers",
+    "Taste baked goods at the weekend stalls",
+    "Picnic on the lawn after the market"
+   ],
+   "best": "Weekends, when the farmers market is on",
+   "visit": "1 hour",
+   "tip": "Pair the market with the park café on the lawn terrace.",
+   "sources": [
+    "https://ikesunpark.jp/",
+    "https://www.timeout.com/tokyo/things-to-do/ike-sunpark"
+   ],
+   "level": "rich"
+  }
+ ]
+}

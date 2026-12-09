@@ -21,7 +21,8 @@
     "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa",
     "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html",
     "https://tokyocheapo.com/locations/west-tokyo/shimokitazawa-2/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11634381",
@@ -31,9 +32,9 @@
    "cat": "religious",
    "why": "Rows of white maneki-neko cats fill a corner of the grounds at the temple linked to the beckoning cat legend.",
    "do": [
+    "Buy a maneki-neko at the temple office",
     "See the shelves of offered maneki-neko figures",
-    "Stroll the grounds looking for cat carvings on the pagoda",
-    "Visit the Ii family graves in the grounds"
+    "Stroll the grounds looking for cat carvings on the pagoda"
    ],
    "visit": "1 hour",
    "tip": "Temple office sells maneki-neko figures from 8:00 to 15:00.",
@@ -43,7 +44,8 @@
     "https://gotokuji.jp/en/manekineko",
     "https://everythingtokyo.jp/setagaya-guide/",
     "https://en.wikipedia.org/wiki/Setagaya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11357338",
@@ -64,7 +66,8 @@
     "https://tokyoweekender.com/japan-life/traverse-the-twists-and-turns-of-sangenjaya-area-guide/",
     "https://sg50th.tokyo/en/sangenchaya/",
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q5046710",
@@ -86,7 +89,8 @@
     "https://www.city.setagaya.lg.jp/02072/8528.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
     "https://everythingtokyo.jp/setagaya-guide/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q2021485",
@@ -96,9 +100,9 @@
    "cat": "nature",
    "why": "The second main venue of the 1964 Tokyo Olympics, with a pagoda-like memorial tower and a free Olympic gallery.",
    "do": [
-    "See the cauldron relic by the Olympic Memorial Tower",
+    "Jog or cycle the flat 2.1 km loops",
     "Visit the free Tokyo Olympic Memorial Gallery",
-    "Jog or cycle the flat 2.1 km loops"
+    "See the cauldron relic by the Olympic Memorial Tower"
    ],
    "best": "Cherry blossom season brings crowds; weekends bring local sport",
    "visit": "2-3 hours",
@@ -107,7 +111,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/23/index.html",
     "https://everythingtokyo.jp/komazawa-olympic-park/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3788646",
@@ -128,7 +133,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/994/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q4388776",
@@ -147,7 +153,8 @@
    "tip": "About 20 minutes on foot from Yoga Station.",
    "sources": [
     "https://www.gotokyo.org/en/spot/901/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3892314",
@@ -167,7 +174,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/614/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11371454",
@@ -187,7 +195,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/western-tokyo/futako-tamagawa/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3329573",
@@ -215,7 +224,8 @@
    "fee": "Free",
    "sources": [
     "https://everythingtokyo.jp/events/setagaya-plum-festival/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11362060",
@@ -226,13 +236,14 @@
    "why": "A large park near Sangenjaya with a pool and sports grounds, plus a mini steam train and a retired locomotive for children to play on.",
    "do": [
     "Ride the mini steam train",
-    "See the retired steam locomotive",
+    "Play on the retired steam locomotive",
     "Swim in the park pool"
    ],
    "visit": "1-2 hours",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11667807",
@@ -251,7 +262,8 @@
     "https://tokyocheapo.com/place/baji-koen-equestrian-park",
     "https://japanracing.jp/en/about/jra/park.html",
     "https://www.sportsjourney.jp/routes/route-25"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q28684231",
@@ -267,7 +279,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
     "https://www.gotokyo.org/en/story/walks-and-tours/shimo-kitazawa/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q2374140",
@@ -289,7 +302,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/601/index.html",
     "https://everythingtokyo.jp/setagaya-guide/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11370077",
@@ -311,7 +325,8 @@
    "sources": [
     "https://everythingtokyo.jp/setagaya-guide/",
     "https://en.wikipedia.org/wiki/Kuhonbutsu_J%C5%8Dshin-ji"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q24859574",
@@ -329,7 +344,8 @@
    "sources": [
     "https://sg50th.tokyo/en/kamimati/",
     "https://en.wikipedia.org/wiki/Setagaya"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11645747",
@@ -353,7 +369,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/1058/index.html",
     "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11362095",
@@ -370,7 +387,8 @@
    "sources": [
     "https://www.city.setagaya.lg.jp/02075/9121.html",
     "https://www.tokyu.co.jp/area/miyanosaka/article/arti-01K49091R4PNEDGH0TMVHF6YBV"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11362100",
@@ -387,7 +405,8 @@
    "tip": "Five minutes on foot from Roka-koen Station, at the south exit.",
    "sources": [
     "https://www.gotokyo.org/en/spot/1246/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3575233",
@@ -404,7 +423,8 @@
    "sources": [
     "https://deepjapan.org/lush-green-and-wild-welcome-to-todoroki-valley",
     "https://en.wikipedia.org/wiki/Zeny%C5%8Dmitsu-ji"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11402307",
@@ -421,7 +441,8 @@
    "visit": "30 min",
    "sources": [
     "https://www.japan-experience.com/all-about-japan/tokyo/temples-shrines/kitazawahachiman"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11515494",
@@ -441,7 +462,8 @@
     "https://kyogakuin.or.jp/",
     "https://sg50th.tokyo/en/temples.html",
     "https://tokyoweekender.com/japan-life/traverse-the-twists-and-turns-of-sangenjaya-area-guide/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q38276497",
@@ -474,7 +496,8 @@
    "sources": [
     "https://sg50th.tokyo/en/kamimati/",
     "https://www.city.setagaya.lg.jp/02423/9013.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n1420786798",
@@ -495,7 +518,8 @@
    "sources": [
     "https://www.city.setagaya.lg.jp/02059/18017.html"
    ],
-   "img": "Old Main House of the Shirota Family (旧城田家住宅主屋) in Jidayubori Park's Old Farmhouse Garden (次大夫堀公園民家園) - panoramio.jpg"
+   "img": "Old Main House of the Shirota Family (旧城田家住宅主屋) in Jidayubori Park's Old Farmhouse Garden (次大夫堀公園民家園) - panoramio.jpg",
+   "level": "some"
   },
   {
    "id": "n2893822425",
@@ -517,7 +541,8 @@
     "https://www.japan-guide.com/e/e3034_005.html",
     "https://www.gotokyo.org/en/spot/27",
     "https://everythingtokyo.jp/setagaya-guide/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "wv:tamagawadaishi",
@@ -538,7 +563,8 @@
     "https://tamagawadaishi.com/pilgrim.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
    ],
-   "img": "Tamagawa daishi gyokusinin seta 2014.jpg"
+   "img": "Tamagawa daishi gyokusinin seta 2014.jpg",
+   "level": "rich"
   },
   {
    "id": "n11288138836",
@@ -561,7 +587,8 @@
    "sources": [
     "https://www.sportsjourney.jp/routes/route-25",
     "https://www.nodai.ac.jp/campus/facilities/syokutonou/museum-eng"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q104698211",
@@ -578,7 +605,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/913/index.html",
     "https://www.t-kagawa.or.jp/en"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q104708392",
@@ -609,7 +637,8 @@
    "visit": "1 hour",
    "sources": [
     "https://www.timeout.com/tokyo/museums/setagaya-art-museum-mukai-junkichi-atelier"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "n14242408101",
@@ -656,7 +685,8 @@
    "hours": "9:30-16:30, closed Mon",
    "sources": [
     "https://www.city.setagaya.lg.jp/02059/3411.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -678,7 +708,8 @@
     "https://sg50th.tokyo/en",
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
     "https://everythingtokyo.jp/setagaya-guide/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -704,7 +735,8 @@
     "https://sg50th.tokyo/en/kamimati/",
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
     "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -719,7 +751,7 @@
    "why": "The grave of Yoshida Shōin, teacher of young leaders of the Meiji Restoration, draws prayerful visitors.",
    "do": [
     "See the replica of Shōin's small school in the grounds",
-    "Walk the cafe and bakery shopping street from the station"
+    "Visit the grave of Yoshida Shōin in the grounds"
    ],
    "visit": "30 min",
    "tip": "A few minutes on foot from Shōin-jinja-mae station.",
@@ -728,7 +760,8 @@
     "https://sg50th.tokyo/en/syouinzinzya/",
     "https://sg50th.tokyo/en/temples.html"
    ],
-   "img": "Shoin shrine main building - april 30 2017.jpg"
+   "img": "Shoin shrine main building - april 30 2017.jpg",
+   "level": "look"
   },
   {
    "id": null,
@@ -751,7 +784,8 @@
    "sources": [
     "https://sg50th.tokyo/en/temples.html"
    ],
-   "img": "Setagaya hachimangu.JPG"
+   "img": "Setagaya hachimangu.JPG",
+   "level": "look"
   },
   {
    "id": null,
@@ -766,8 +800,7 @@
    "why": "An eight-metre bronze Buddha at Myōhō-ji rotates 180 degrees at 17:00 to face Setagaya-dori street.",
    "do": [
     "Watch the Buddha turn to face the street at 17:00",
-    "See the automated ossuary in the statue base",
-    "Walk the bamboo temple grounds"
+    "See the automated ossuary in the statue base"
    ],
    "best": "Around 17:00 for the rotation",
    "visit": "30 min",
@@ -775,7 +808,8 @@
    "sources": [
     "https://www.japanbyweb.com/the-great-buddha-in-setagaya/"
    ],
-   "img": "Ookura daibutsu 2404.jpg"
+   "img": "Ookura daibutsu 2404.jpg",
+   "level": "look"
   },
   {
    "id": null,
@@ -800,7 +834,8 @@
     "https://www.gotokyo.org/en/spot/707/index.html",
     "https://www.gotokyo.org/en/destinations/western-tokyo/futako-tamagawa/index.html"
    ],
-   "img": "Futako-Tamagawa Park Overview 2018.jpg"
+   "img": "Futako-Tamagawa Park Overview 2018.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -821,7 +856,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/news/luxury-onsen-ryokan-yuen-bettei-daita-is-setagayas-best-hidden-secret-121721",
     "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -842,6 +878,130 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
     "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
+   ],
+   "level": "look"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Café Trois Chambres",
+   "local": "カフェ トロワ シャンブル",
+   "cat": "food",
+   "level": "some",
+   "geocode": "カフェ トロワ シャンブル",
+   "why": "A kissaten opened in 1980, with antique cups on the shelves, counter regulars and corner tables taken by readers.",
+   "do": [
+    "Drink coffee at the counter",
+    "Eat rare or baked cheesecake",
+    "Sit with a book in a corner table"
+   ],
+   "visit": "30 min–1 hour",
+   "hours": "9:30-20:00 daily",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/cafe-trois-chambres",
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Suzunari Yokochō",
+   "local": "すずなり横丁",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "すずなり横丁",
+   "why": "A narrow alley between two theatres holds around ten small eateries and bars in rooms once used for rehearsal.",
+   "do": [
+    "Eat in a small alley eatery",
+    "Drink in a tiny bar between the theatres",
+    "Walk the alley between Theater 711 and Suzunari"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/suzunari-yokocho",
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shimokita Senrogai",
+   "local": "下北線路街",
+   "cat": "neighborhood",
+   "level": "rich",
+   "geocode": "下北線路街",
+   "why": "A 1.7 km walking strip on the former Odakyu tracks, linking reload and BONUS TRACK shops, cafés and a weekend flea market.",
+   "do": [
+    "Walk the former railway strip end to end",
+    "Browse independent shops at reload and BONUS TRACK",
+    "Eat and drink at cafés along the strip"
+   ],
+   "best": "Afternoon into evening; flea market on some weekends",
+   "visit": "2-3 hours",
+   "sources": [
+    "https://everythingtokyo.jp/shimokitazawa-guide/",
+    "https://senrogai.com/concept"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ogawa Coffee Laboratory Shimokitazawa",
+   "cat": "food",
+   "level": "some",
+   "geocode": "Ogawa Coffee Laboratory Shimokitazawa",
+   "why": "A coffee bean salon in reload where staff teach brewing with 40 tools and a small roaster lets visitors roast beans in under 20 minutes.",
+   "do": [
+    "Roast a small batch of beans yourself",
+    "Learn to brew with 40 coffee tools",
+    "Taste single-origin coffee brewed your way"
+   ],
+   "visit": "1 hour",
+   "hours": "9:00-20:00 daily",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/ogawa-coffee-laboratory-shimokitazawa"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Setagaya Public Theatre",
+   "local": "世田谷パブリックシアター",
+   "cat": "entertainment",
+   "level": "rich",
+   "geocode": "世田谷パブリックシアター",
+   "why": "New theatre and dance in Carrot Tower, with participatory workshops and backstage tours alongside ticketed performances in two halls.",
+   "do": [
+    "Watch a play or dance performance",
+    "Join a theatre workshop or lecture",
+    "Take a backstage tour of Theatre Tram"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://www.setagaya-pt.jp/",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tokyo Ramen Festa",
+   "local": "東京ラーメンフェスタ",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "駒沢オリンピック公園",
+   "why": "Ramen shops from across Japan serve smaller bowls in Komazawa Olympic Park for five days each autumn, so styles can be compared in one visit.",
+   "do": [
+    "Eat ramen from shops across Japan",
+    "Compare regional bowl styles side by side",
+    "Buy a ticketed bowl for ¥1,100"
+   ],
+   "best": "Late October to early November, for five days",
+   "visit": "1–2 hours",
+   "fee": "¥1,100 per bowl in 2026",
+   "sources": [
+    "https://everythingtokyo.jp/events/tokyo-ramen-festa/",
+    "https://ra-fes.com/"
    ]
   }
  ]

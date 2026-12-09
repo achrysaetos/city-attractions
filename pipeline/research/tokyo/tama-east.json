@@ -22,7 +22,8 @@
     "https://www.japan-guide.com/e/e3041.html",
     "https://www.ghibli-museum.jp/en/hours-and-directions/",
     "https://www.timeout.com/tokyo/things-to-do/one-day-in-kichijoji"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q287771",
@@ -43,7 +44,8 @@
     "https://www.japan-guide.com/e/e3080.html",
     "https://www.gotokyo.org/en/destinations/western-tokyo/kichijoji/index.html",
     "https://en.wikivoyage.org/wiki/Kichijoji"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q1200884",
@@ -55,7 +57,7 @@
    "do": [
     "Rent a swan boat or rowboat on the pond",
     "Walk the woodland paths around the pond",
-    "See cherry blossom or autumn colour"
+    "Picnic on the grass by the pond"
    ],
    "best": "Late March to early April for cherry blossom",
    "visit": "1–2 hours",
@@ -64,7 +66,8 @@
     "https://www.japan-guide.com/e/e3080.html",
     "https://www.gotokyo.org/en/spot/624/index.html",
     "https://en.wikivoyage.org/wiki/Mitaka"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q197720",
@@ -91,7 +94,8 @@
     "https://www.japan-guide.com/e/e3032.html",
     "https://www.tatemonoen.jp/english/raien/holiday.php",
     "https://en.wikivoyage.org/wiki/Koganei"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q982473",
@@ -117,7 +121,8 @@
     "https://en.wikipedia.org/wiki/%C5%8Ckunitama_Shrine",
     "https://en.wikivoyage.org/wiki/Fuchu_(Tokyo)",
     "https://www.gotokyo.org/en/destinations/outlying-area/chofu-fuchu-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q500736",
@@ -127,9 +132,9 @@
    "cat": "religious",
    "why": "Founded in 733, the temple grounds hold National Treasure Hakuhō-era Buddhas, with hand-made soba shops along the approach.",
    "do": [
-    "See the Hakuhō Buddhas in the Shakadō",
     "Eat hand-made soba on the approach",
-    "Stroll the grounds and sub-temples"
+    "Stroll the grounds and sub-temples",
+    "See the Hakuhō Buddhas in the Shakado"
    ],
    "visit": "1–2 hours",
    "tip": "The bronze Shaka statue stands in a separate hall behind the main hall.",
@@ -137,7 +142,8 @@
     "https://en.wikipedia.org/wiki/Jindai-ji_(Tokyo)",
     "https://en.wikivoyage.org/wiki/Chofu",
     "https://www.gotokyo.org/en/destinations/outlying-area/chofu-fuchu-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3482770",
@@ -156,7 +162,8 @@
    "tip": "The hall interior opens to lay visitors only at the November festival.",
    "sources": [
     "https://en.wikipedia.org/wiki/Sh%C5%8Dfuku-ji_(Higashimurayama)"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q7076787",
@@ -178,7 +185,8 @@
     "https://en.wikipedia.org/wiki/Tonogayato_Garden",
     "https://en.wikivoyage.org/wiki/Kokubunji",
     "https://www.tokyo-park.or.jp/park/tonogayato/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q606827",
@@ -190,7 +198,7 @@
    "do": [
     "Walk the rose garden in mid-May or mid-October",
     "See plum blossom from late January",
-    "Look inside the large greenhouse"
+    "Explore the large tropical greenhouse"
    ],
    "best": "Mid-May for roses, late January for plum",
    "visit": "1–2 hours",
@@ -201,7 +209,8 @@
     "https://www.tokyo-park.or.jp/jindai/",
     "https://en.wikivoyage.org/wiki/Chofu",
     "https://www.gotokyo.org/en/destinations/outlying-area/chofu-fuchu-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11546385",
@@ -221,8 +230,8 @@
    "cat": "nature",
    "why": "Eighty hectares of lawn and Musashino woodland hold a cherry garden of about 1,400 trees beside the Tamagawa Aqueduct.",
    "do": [
+    "Rent a bike and ride the cycling course",
     "Walk the cherry garden in spring",
-    "Birdwatch at the woodland edges",
     "Picnic on the grass plazas"
    ],
    "best": "March for cherry blossom, February for plum",
@@ -234,7 +243,8 @@
     "https://www.tokyo-park.or.jp/park/koganei/",
     "https://en.wikivoyage.org/wiki/Koganei",
     "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11559939",
@@ -261,7 +271,8 @@
    "visit": "1 hour",
    "sources": [
     "https://en.wikipedia.org/wiki/Musashi_Kokubun-ji"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q64989690",
@@ -283,7 +294,8 @@
    "sources": [
     "https://www.musashikokubunji.jp/manyou",
     "https://www.gltjp.com/en/directory/item/14119"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11405470",
@@ -299,7 +311,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Senkawa_Aqueduct",
     "https://musashino-kanko.com/pdf/areamap_musashisakai_en.pdf"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q10860225",
@@ -310,8 +323,7 @@
    "why": "A small zoo in two parts holds squirrels and marmots in the main park, with birds and pond fish in the annex.",
    "do": [
     "Visit the petting zoo with marmots and squirrels",
-    "See birds and fish by the pond in the annex",
-    "Cross between the zoo and annex on foot"
+    "See birds and fish by the pond in the annex"
    ],
    "visit": "1–2 hours",
    "tip": "The annex is a five-minute walk outside the main zoo gate.",
@@ -321,7 +333,8 @@
     "https://www.japan-guide.com/e/e3080.html",
     "https://www.tokyo-zoo.net/inokashira/visitor-info/tickets/index.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11480773",
@@ -338,7 +351,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Chofu",
     "http://fudatenjin.or.jp/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6983548",
@@ -366,7 +380,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Yabo_Tenmang%C5%AB",
     "https://www.yabotenmangu.or.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11460717",
@@ -391,7 +406,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/621/index.html",
     "https://www.tamarokuto.or.jp/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q5307955",
@@ -409,7 +425,8 @@
    "tip": "The museum stands beside a remaining national sanatorium.",
    "sources": [
     "https://en.wikipedia.org/wiki/National_Hansen%27s_Disease_Museum_(Japan)"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11546336",
@@ -432,7 +449,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/outlying-area/nishi-tokyo/index.html",
     "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/toritu/sayama/tourism.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q9010993",
@@ -471,7 +489,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Hachikokuyama",
     "https://www.gotokyo.org/en/destinations/outlying-area/nishi-tokyo/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3788904",
@@ -491,7 +510,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Ky%C5%8Ddo-no-Mori",
     "https://www.fuchu-cpf.or.jp/museum/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11591189",
@@ -528,14 +548,15 @@
    "do": [
     "See the carved inner shrine in the main hall",
     "Pray to the golden dragon for recovery or success",
-    "Visit in May for the handmade-goods market"
+    "Browse the handmade-goods market in May"
    ],
    "best": "May, for the handmade-goods market",
    "visit": "30 min",
    "sources": [
     "https://www.gotokyo.org/en/spot/504/index.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/nishi-tokyo/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q17210727",
@@ -553,7 +574,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Fuchu_(Tokyo)",
     "https://en.wikipedia.org/wiki/Tokyo_Racecourse"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11320933",
@@ -629,7 +651,8 @@
     "https://www.city.fuchu.tokyo.jp/art/",
     "https://www.city.fuchu.tokyo.jp/art/goriyou/riyo.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/chofu-fuchu-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11366789",
@@ -675,7 +698,8 @@
    "visit": "1 hour",
    "sources": [
     "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q104698221",
@@ -719,7 +743,8 @@
     "https://www.japan-guide.com/e/e3080.html",
     "https://www.gotokyo.org/en/spot/99/index.html",
     "https://en.wikivoyage.org/wiki/Kichijoji"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n13092474571",
@@ -751,7 +776,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Mitaka",
     "https://mitaka-sportsandculture.or.jp/gallery/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "n1420764126",
@@ -767,7 +793,8 @@
    "visit": "1 hour",
    "sources": [
     "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n1420764431",
@@ -786,7 +813,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/978/index.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n1420785725",
@@ -815,7 +843,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Kichijoji",
     "https://www.musashino.or.jp/museum/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n1715695986",
@@ -845,7 +874,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html",
     "https://www.rdloftsmitaka.com/architectural-tours/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "n4514786638",
@@ -891,7 +921,8 @@
     "https://en.wikivoyage.org/wiki/Kichijoji",
     "https://petitmura.com/",
     "https://www.timeout.com/tokyo/things-to-do/one-day-in-kichijoji"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "w342759221",
@@ -929,7 +960,8 @@
     "https://www.gotokyo.org/en/spot/165/index.html",
     "https://www.japan-guide.com/e/e3080.html",
     "https://ja.wikipedia.org/wiki/ハモニカ横丁"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -954,7 +986,8 @@
     "https://en.wikivoyage.org/wiki/Mitaka",
     "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html",
     "https://en.wikipedia.org/wiki/National_Astronomical_Observatory_of_Japan"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -980,7 +1013,8 @@
     "https://en.wikipedia.org/wiki/Tamagawa_Aqueduct",
     "https://en.wikivoyage.org/wiki/Mitaka",
     "https://www.tokyo-park.or.jp/park/koganei/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -996,7 +1030,7 @@
    "why": "Japan's premier racecourse, with capacity for 223,000, hosts the Japan Cup and Japanese Derby from a Fuji-view stand.",
    "do": [
     "Watch a Grade I race from the grandstand",
-    "Look for Mount Fuji from the Fuji View Stand",
+    "Place a bet on a weekend race",
     "Visit the horseracing museum by the stand"
    ],
    "best": "Weekends in Jan–Feb, May–Jun and Oct–Nov",
@@ -1006,7 +1040,8 @@
     "https://en.wikipedia.org/wiki/Tokyo_Racecourse",
     "https://en.wikivoyage.org/wiki/Fuchu_(Tokyo)",
     "https://www.gotokyo.org/en/destinations/outlying-area/chofu-fuchu-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1031,7 +1066,8 @@
     "https://www.gotokyo.org/en/spot/1040/index.html",
     "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html",
     "https://en.wikipedia.org/wiki/Musashino_Art_University"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1055,7 +1091,8 @@
     "https://www.shop-satou.com/english.html",
     "https://en.wikivoyage.org/wiki/Kichijoji",
     "https://www.japan-guide.com/e/e3080.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1078,7 +1115,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Kichijoji",
     "https://ja.wikipedia.org/wiki/いせや総本店"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1097,7 +1135,97 @@
    "tip": "The shop moved from the Jindai-ji gate in November 2024.",
    "sources": [
     "https://ja.wikipedia.org/wiki/%E8%AA%BF%E5%B8%83%E5%B8%82"
-   ]
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tsuru no Yu",
+   "local": "調布鶴の湯",
+   "cat": "entertainment",
+   "geocode": "調布鶴の湯",
+   "why": "A sentō founded in 1952 and reopened in April 2026 near Nishi-Chōfu Station, with a mist sauna, a well-water cold bath and craft beer in the lobby.",
+   "do": [
+    "Soak in the high-ceilinged public bath",
+    "Try the herbal mist sauna",
+    "Taste a flight of three craft beers"
+   ],
+   "visit": "1-2 hours",
+   "tip": "The aroma barrel sauna is for men only; the mist sauna is open to all.",
+   "hours": "6:00-25:30, cleaning 10:00-12:00; closed Tue",
+   "fee": "¥600; sauna extra",
+   "sources": [
+    "https://tsurunoyu1010.com/",
+    "https://www.city.chofu.lg.jp/040040/p023073.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hiro Workshop",
+   "local": "ヒロ ワークショップ",
+   "cat": "entertainment",
+   "geocode": "ヒロワークショップ",
+   "why": "A small Kichijōji workshop giving classes in small leather goods and brass or silver jewellery, with the owner helping visitors make a piece from scratch.",
+   "do": [
+    "Make a small leather good in a class",
+    "Craft a brass or silver jewellery piece",
+    "Stamp a name or message on a finished piece"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Reserve by phone or Facebook message, as a bracelet class needs 90 minutes.",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/hiro-workshop",
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-kichijoji"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q17211433",
+   "verdict": "worth",
+   "name": "Kichijoji Theatre",
+   "local": "吉祥寺シアター",
+   "cat": "entertainment",
+   "lat": 35.70375,
+   "lon": 139.583556,
+   "coords": "https://www.wikidata.org/wiki/Q17211433",
+   "why": "A 239-seat municipal theatre in Kichijōji specialised in contemporary theatre and dance, with a cafe that also serves lunch to non-ticket visitors.",
+   "do": [
+    "Watch a theatre or dance performance",
+    "Eat lunch at the theatre cafe",
+    "Join a dance or theatre workshop event"
+   ],
+   "tip": "Shows are in Japanese; check the programme before booking a ticket.",
+   "sources": [
+    "https://www.musashino.or.jp/k_theatre/",
+    "https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E5%AF%BA%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC",
+    "https://en.wikivoyage.org/wiki/Kichijoji"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ishii",
+   "local": "もつやき処い志井本店",
+   "cat": "food",
+   "geocode": "もつやき処い志井本店",
+   "why": "A pork-skewer izakaya three minutes from Chōfu Station on Tenjin-dōri, grilling offal cuts at a 26-seat counter and serving pork stew.",
+   "do": [
+    "Eat grilled pork skewers at the counter",
+    "Sample offal cuts such as heart and cheek",
+    "Order pork stew with the skewers"
+   ],
+   "visit": "1 hour",
+   "hours": "15:00-23:00 daily",
+   "sources": [
+    "https://shops.alwayssaisei.co.jp/detail/1490001/",
+    "https://en.wikivoyage.org/wiki/Chofu"
+   ],
+   "level": "some"
   }
  ]
 }

@@ -23,7 +23,8 @@
     "https://www.japan-guide.com/e/e3026.html",
     "https://www.gotokyo.org/en/spot/22/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1778881",
@@ -33,9 +34,9 @@
    "cat": "nature",
    "why": "One of Tokyo's oldest gardens, laid out in 1629 for the Mito Tokugawa, shrinks famous landscapes into miniature around three ponds.",
    "do": [
-    "Cross the bridges between the three ponds",
-    "See plum blossom in February and March",
-    "Walk the maple groves in late autumn"
+    "Cross the bridges over the ponds",
+    "Stroll the maple groves in late autumn",
+    "See plum blossom in February and March"
    ],
    "best": "Late November to early December for autumn colour",
    "visit": "1–2 hours",
@@ -46,7 +47,8 @@
     "https://www.japan-guide.com/e/e3034_003.html",
     "https://www.timeout.com/tokyo/things-to-do/koishikawa-korakuen",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q335612",
@@ -57,8 +59,8 @@
    "why": "Vermilion and gold Edo-period halls sit above a tunnel of red torii gates and a garden of about 3,000 azaleas in spring.",
    "do": [
     "Walk through the tunnel of red torii gates",
-    "See the azalea garden in April",
-    "Visit the carp ponds beside the halls"
+    "Pray at the shrine halls",
+    "Wander the azalea garden in April"
    ],
    "best": "April during the azalea festival",
    "visit": "30 min–1 hour",
@@ -68,7 +70,8 @@
     "https://www.timeout.com/tokyo/things-to-do/bunkyo-azalea-festival",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1534481",
@@ -78,15 +81,16 @@
    "cat": "religious",
    "why": "A Shingon temple founded by the fifth shogun for his mother, notable for surviving the wartime air raids that destroyed most historic Tokyo sites.",
    "do": [
-    "See the main hall, an Important Cultural Property",
-    "See the Gekkōden tea pavilion",
-    "Find graves of Ōkuma and Yamagata in the cemetery"
+    "Stroll the temple grounds and cemetery",
+    "See the main hall and Gekkōden pavilion",
+    "Find the graves of Ōkuma and Yamagata"
    ],
    "visit": "30 min–1 hour",
    "sources": [
     "https://en.wikipedia.org/wiki/Gokoku-ji",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1760591",
@@ -96,9 +100,8 @@
    "cat": "religious",
    "why": "A Confucius shrine covered in black lacquer, built around the shogunate's academy and still holding a bronze statue of Confucius.",
    "do": [
-    "See the black-lacquered halls and bronze statue",
-    "Enter the main hall on weekends and holidays",
-    "Walk the quiet grounds beside Hijiribashi"
+    "View the black-lacquered halls and statue",
+    "Enter the main hall on weekends"
    ],
    "visit": "30 min",
    "hours": "9:30–17:00, to 16:00 in winter",
@@ -106,7 +109,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3074.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q733748",
@@ -121,13 +125,14 @@
    "cat": "architecture",
    "why": "Kenzō Tange's 1964 cathedral, built to replace a church destroyed in the war, has a striking sculptural concrete form.",
    "do": [
-    "View the cathedral's sculptural concrete shell",
-    "Walk the grounds around the cathedral"
+    "View the sculptural concrete shell",
+    "Walk the cathedral grounds"
    ],
    "visit": "15 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q8191484",
@@ -142,8 +147,8 @@
    "cat": "nature",
    "why": "Yamagata Aritomo's hillside garden holds a thousand-year-old pagoda moved from Hiroshima, stone lanterns and a pond with a waterfall.",
    "do": [
-    "See the three-storey pagoda in the garden",
     "Walk past the pond, waterfall and spring",
+    "See the three-storey pagoda",
     "Watch the evening sea-of-clouds effect"
    ],
    "visit": "1 hour",
@@ -151,7 +156,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Chinzan-s%C5%8D_Garden",
     "https://hotel-chinzanso-tokyo.jp/garden/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1064892",
@@ -161,8 +167,8 @@
    "cat": "nature",
    "why": "A University of Tokyo garden with thousands of tree species, a Japanese landscape garden and cherry varieties that bloom without the usual crowds.",
    "do": [
-    "Walk the Japanese landscape garden and ponds",
-    "See cherry trees of many varieties in spring",
+    "Walk the Japanese garden and ponds",
+    "See many cherry varieties in spring",
     "Visit the medicinal herb garden"
    ],
    "best": "Spring for cherry blossom",
@@ -172,7 +178,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3034_004.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1036261",
@@ -190,7 +197,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/T%C5%8Dy%C5%8D_Bunko",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q48807898",
@@ -201,14 +209,15 @@
    "why": "The red gate built in 1827 for a shogun's daughter marrying into the Maeda family, on the Hongo street entrance to the University of Tokyo campus.",
    "do": [
     "Enter Hongo campus through the Red Gate",
-    "Photograph the vermilion gate from Hongo-dori"
+    "Photograph the vermilion gate"
    ],
    "visit": "10 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
     "https://www.japan-experience.com/all-about-japan/tokyo/attractions-excursions/kanda-yushima",
     "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q564646",
@@ -228,7 +237,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html",
     "https://www.japan-guide.com/e/e3039.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q496733",
@@ -239,7 +249,7 @@
    "why": "Inside Tokyo Dome, a museum traces Japanese baseball history, with a hall of fame honouring players who shaped the professional game.",
    "do": [
     "See exhibits on Japanese baseball history",
-    "Find the Hall of Fame inside the dome"
+    "Find Hall of Fame honorees inside the dome"
    ],
    "visit": "1 hour",
    "hours": "10:00–17:00, to 18:00 on game days",
@@ -247,7 +257,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3039.html",
     "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q2928236",
@@ -264,7 +275,8 @@
    "tip": "The deck is free to enter.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11381448",
@@ -274,14 +286,15 @@
    "cat": "religious",
    "why": "A Tokugawa family temple holding the grave of Ieyasu's mother, also the setting of Nagai Kafū's story 'Denzūin'.",
    "do": [
-    "Visit the grave of Ieyasu's mother Ōdai-no-kata",
+    "Visit the grave of Ieyasu's mother",
     "See the temple halls"
    ],
    "visit": "30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
     "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q564554",
@@ -291,7 +304,7 @@
    "cat": "entertainment",
    "why": "A central leisure block combining the baseball stadium, amusement rides, a natural hot-spring spa, shops and restaurants around one site.",
    "do": [
-    "Ride attractions at Tokyo Dome City Attractions",
+    "Ride attractions at Dome City Attractions",
     "Soak at Spa LaQua",
     "Watch a game or concert at Tokyo Dome"
    ],
@@ -301,7 +314,8 @@
     "https://www.japan-guide.com/e/e3039.html",
     "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3197507",
@@ -326,7 +340,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3039.html",
     "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q15524927",
@@ -337,7 +352,7 @@
    "why": "The University of Tokyo's own museum mounts special exhibitions drawn from its vast collections, just inside the Hongo campus near the Red Gate.",
    "do": [
     "See a special exhibition from university collections",
-    "Visit while walking the Hongo campus"
+    "Combine with a walk around Hongo campus"
    ],
    "visit": "1 hour",
    "tip": "The Hongo Main Museum runs special exhibitions on weekdays, so check current dates.",
@@ -345,7 +360,8 @@
     "https://www.um.u-tokyo.ac.jp/exhibition/index_present_en.html",
     "https://en.wikipedia.org/wiki/University_Museum_(University_of_Tokyo)",
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11579596",
@@ -355,15 +371,16 @@
    "cat": "religious",
    "why": "About 3,000 hydrangea plants fill the shrine grounds and neighbouring park each June, when the Fuji mound is opened to visitors.",
    "do": [
-    "See hydrangeas around the shrine and park in June",
+    "See hydrangeas around shrine and park in June",
     "Climb the Fuji mound during the festival",
-    "Join the dental-health prayer events on Sundays"
+    "Join Sunday dental-health prayer events"
    ],
    "best": "June, during the hydrangea festival",
    "visit": "30 min–1 hour",
    "sources": [
     "https://www.city.bunkyo.lg.jp/b014/p003948.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3815581",
@@ -381,8 +398,8 @@
    "cat": "religious",
    "why": "A shrine to Sugawara Michizane, god of scholarship, holds a plum festival each February and March as its many plum trees bloom.",
    "do": [
-    "See plum blossom during the February–March festival",
-    "Pray at a shrine to the god of scholarship"
+    "See plum blossom at the February festival",
+    "Pray at the shrine to the god of scholarship"
    ],
    "best": "February to March for plum blossom",
    "visit": "30 min",
@@ -391,7 +408,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3074.html",
     "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q728781",
@@ -402,7 +420,7 @@
    "why": "The Hosokawa clan museum on its former estate holds about 6,000 artworks and 88,000 documents, including eight national treasures, beside Higo Hosokawa Garden.",
    "do": [
     "See themed exhibitions from the Hosokawa collection",
-    "Combine a visit with Higo Hosokawa Garden"
+    "Pair with Higo Hosokawa Garden next door"
    ],
    "visit": "1 hour",
    "tip": "Check exhibition dates first, as the museum closes between themed exhibitions.",
@@ -410,7 +428,8 @@
    "fee": "¥1,000, varies by exhibition",
    "sources": [
     "https://www.gotokyo.org/en/spot/436/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11524667",
@@ -433,8 +452,8 @@
    "cat": "architecture",
    "why": "A 1924 Western-style residence built for Ichirō Hatoyama, with tall stained-glass windows, preserved rooms and a rose garden.",
    "do": [
-    "Tour the preserved rooms of the 1924 mansion",
-    "See the stained-glass windows",
+    "Tour the preserved rooms of the mansion",
+    "See the tall stained-glass windows",
     "Walk the rose garden in spring and autumn"
    ],
    "best": "Spring or autumn for the rose garden",
@@ -443,7 +462,8 @@
    "fee": "¥800",
    "sources": [
     "https://www.gotokyo.org/en/spot/338/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q994083",
@@ -463,7 +483,8 @@
    "sources": [
     "https://www.printing-museum.org/en/",
     "https://www.printing-museum.org/en/access/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11433961",
@@ -484,14 +505,15 @@
    "why": "A hill-and-pond stroll garden on the former Kumamoto Hosokawa mansion site, with natural springs, stone lanterns and a carp pond.",
    "do": [
     "Walk the hill-and-pond garden paths",
-    "See springs, lanterns and bamboo fences"
+    "See springs, stone lanterns and carp pond"
    ],
    "visit": "30 min",
    "hours": "9:00–17:00",
    "fee": "Free",
    "sources": [
     "https://en.wikipedia.org/wiki/Higo_Hosokawa_Garden"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3788846",
@@ -515,15 +537,15 @@
    "why": "Built in 1624 at the wish of Lady Kasuga, wet-nurse to the third Tokugawa shogun, the temple holds her grave behind a hedge of trifoliate orange trees.",
    "do": [
     "Visit the grave of Lady Kasuga",
-    "See the trifoliate orange hedge",
-    "See where Inoue Enryo founded Philosophy Hall"
+    "See the trifoliate orange hedge"
    ],
    "visit": "20 min",
    "tip": "Local legend says wishes pass through holes in Lady Kasuga's tombstone.",
    "sources": [
     "https://b-kanko.jp/spot/217",
     "https://www.japan-experience.com/all-about-japan/tokyo/attractions-excursions/kanda-yushima"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11506477",
@@ -546,8 +568,8 @@
    "cat": "museum",
    "why": "Interactive exhibits and Edo-period house displays trace how Tokyo households collected water, from wooden pipes to today's supply.",
    "do": [
-    "Wander the Edo-period house displays",
     "Try the interactive water exhibits",
+    "Wander the Edo-period house displays",
     "Join a water science presentation"
    ],
    "visit": "1 hour",
@@ -556,7 +578,8 @@
    "fee": "Free",
    "sources": [
     "https://www.gotokyo.org/en/spot/356/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11093468",
@@ -586,15 +609,15 @@
    "cat": "museum",
    "why": "Exhibits from prehistoric artifacts to postwar gadgets trace the history of Bunkyo ward in one small museum.",
    "do": [
-    "See artifacts from prehistoric to postwar Bunkyo",
-    "Pair the visit with Tokyo Dome or Korakuen Garden"
+    "See artifacts from prehistoric to postwar Bunkyo"
    ],
    "visit": "45 min",
    "tip": "Closed for restoration from late Dec 2026 to Mar 1, 2027, so check before going.",
    "hours": "10:00–17:00; closed Mon and 4th Tuesday",
    "sources": [
     "https://www.gotokyo.org/en/spot/872/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q84836242",
@@ -605,7 +628,7 @@
    "why": "Built on the site of the Sendagi house where novelist Mori Ōgai lived for 30 years, with relics and signed manuscripts from his writing and army-medical careers.",
    "do": [
     "See Ōgai relics and signed manuscripts",
-    "Walk the house site in Sendagi"
+    "Walk the Sendagi house site"
    ],
    "visit": "1 hour",
    "tip": "Opening days vary by exhibition changeover, so check dates before going.",
@@ -613,7 +636,8 @@
    "fee": "Varies by exhibition",
    "sources": [
     "https://www.gotokyo.org/en/spot/1061/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3788661",
@@ -636,8 +660,8 @@
    "cat": "museum",
    "why": "A permanent exhibition presents Inoue Enryo, founder of Toyo University and of yokai studies, through his manuscripts, belongings and collected goods.",
    "do": [
-    "Trace Inoue Enryo's life in the permanent exhibition",
-    "See handwritten notes and personal belongings"
+    "Trace Inoue Enryo's life in the exhibition",
+    "See handwritten notes and belongings"
    ],
    "visit": "30 min",
    "tip": "Open weekdays and Saturday mornings only, so plan the timing.",
@@ -646,7 +670,8 @@
    "sources": [
     "https://www.gotokyo.org/book/wp-content/uploads/2025/04/2504_bunkyo-map_low_EN.pdf",
     "https://sites.google.com/toyo.jp/iecp-museum/home"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11357080",
@@ -696,15 +721,15 @@
    "cat": "museum",
    "why": "Live and preserved insects fill a small Sendagi museum devoted to Jean-Henri Fabre, author of Fabre's Book of Insects.",
    "do": [
-    "See live insects in terrariums and aquariums",
-    "View specimen cases of butterflies and moths",
-    "Find the replica of Fabre's French village home"
+    "See live insects in terrariums",
+    "View specimen cases of butterflies and moths"
    ],
    "visit": "30 min",
    "tip": "Open weekend afternoons only, 13:00–17:00, with free admission.",
    "sources": [
     "https://whereintokyo.com/venues/25851.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n6256032285",
@@ -714,16 +739,17 @@
    "cat": "entertainment",
    "why": "A space-travel attraction in Tokyo Dome City with ten areas of hands-on exhibits, a VR ride toward the Moon and a star-filled cafe lounge.",
    "do": [
-    "Try the VR space-travel ride toward the Moon",
+    "Take the VR ride toward the Moon",
     "Explore hands-on space exhibits",
-    "Relax in the star-filled Lounge Q cafe"
+    "Relax in the star-filled cafe lounge"
    ],
    "visit": "2 hours",
    "tip": "VR has age, height and dress conditions, so check the official rules before going.",
    "sources": [
     "https://metropolisjapan.com/immersive-space-museum-space-travelium-tenq/",
     "https://www.tokyo-dome.co.jp/en/tenq/about/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "w264856191",
@@ -763,14 +789,15 @@
    "img": "Kodokan Main Entrance.jpg",
    "why": "The birthplace and headquarters of judo since 1882, where judoka from around the world train daily in a main dojo that visitors can watch from above.",
    "do": [
-    "Watch judo practice from the eighth-floor seats"
+    "Watch judo practice from eighth-floor seats"
    ],
    "visit": "1 hour",
    "tip": "Spectator seats on the eighth floor overlook the seventh-floor main dojo.",
    "sources": [
     "https://en.wikipedia.org/wiki/Kodokan_Judo_Institute",
     "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -794,7 +821,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
     "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -809,9 +837,9 @@
    "img": "Sekiguchi basyoan bunkyo tokyo 2009.JPG",
    "why": "The garden site where Matsuo Bashō lived for three years from 1677 while working on the Kanda waterworks, later rebuilt with a pond, springs and verse stones.",
    "do": [
-    "See the pond and natural springs in the garden",
-    "Read the verse stones and Bashō memorials",
-    "Walk the paths around the rebuilt hut"
+    "Walk the paths around the pond",
+    "See the pond and natural springs",
+    "Read the verse stones and memorials"
    ],
    "visit": "30 min",
    "tip": "Paths by the pond are slippery and uneven, so watch footing.",
@@ -820,7 +848,8 @@
    "sources": [
     "https://www.oto-no-ha.jp/pages/268",
     "https://ja.wikipedia.org/wiki/%E9%96%A2%E5%8F%A3%E8%8A%AD%E8%95%89%E5%BA%B5"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -835,9 +864,9 @@
    "img": "Appearance-of-Yayoi-Yumeji-Museum.jpg",
    "why": "A museum of Meiji to Shōwa illustration and magazine art, with rotating special exhibitions and a floor devoted to illustrator Kashō Takabatake.",
    "do": [
-    "See special exhibitions of magazine illustration",
+    "See exhibitions of magazine illustration",
     "See Kashō Takabatake works on the third floor",
-    "Visit the adjoining Yumeji Museum on the same ticket"
+    "Visit the adjoining Yumeji Museum"
    ],
    "visit": "1 hour",
    "tip": "One ticket covers both the Yayoi and Takehisa Yumeji museums.",
@@ -846,7 +875,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/462/index.html",
     "https://www.yayoi-yumeji-museum.jp/guide/visit.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -861,15 +891,16 @@
    "img": "Hantei6.JPG",
    "why": "A kushiage skewer restaurant refined since 1970 in a registered wooden house with tatami rooms, a steep staircase and a Meiji-era storehouse.",
    "do": [
-    "Eat courses of fried skewers of meat and vegetables",
-    "Sit in tatami rooms of the old wooden house"
+    "Eat courses of fried skewers",
+    "Sit in tatami rooms of the old house"
    ],
    "visit": "1–2 hours",
    "tip": "Lunch and dinner course meals cover different numbers of skewers.",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/hantei",
     "https://www.hantei.co.jp/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -888,7 +919,8 @@
    "tip": "Stick to the regular noodle size; portions are generous.",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/nezu-kamachiku"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -901,13 +933,86 @@
    "why": "A slope in Koishikawa lined with cherry trees forms a named blossom walk where Kasuga-dōri crosses at Koishikawa 5-chōme.",
    "do": [
     "Walk under the cherry trees in blossom season",
-    "Photograph the slope from Kasuga-dōri"
+    "Photograph the slope from Kasuga-dori"
    ],
    "best": "Late March to early April",
    "visit": "30 min",
    "sources": [
     "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E9%80%9A%E3%82%8A",
     "https://www.japan-guide.com/e/e3050.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "level": "rich",
+   "name": "Fuku no Yu",
+   "local": "ふくの湯",
+   "cat": "entertainment",
+   "geocode": "ふくの湯",
+   "why": "A Sendagi sento renovated in 2011 pairs well-water jet baths with wall paintings by two master penki-e painters, in bathing areas that swap weekly.",
+   "do": [
+    "Soak in the well-water jet bath",
+    "Try the medicinal bath",
+    "View the Mt Fuji wall paintings"
+   ],
+   "best": "Weekday afternoons or weekend mornings from 8:00",
+   "visit": "1 hour",
+   "tip": "Men's and women's areas swap weekly, so repeat visits differ.",
+   "hours": "Weekdays 11:00–24:00; Sat, Sun, holidays 8:00–24:00; closed Thu",
+   "fee": "¥600 adults",
+   "sources": [
+    "http://www.sentou-bunkyo.com/pg65.html",
+    "https://bunkyo-night.com/ja_onsen.html",
+    "https://www.city.bunkyo.lg.jp/b026/p003047/index.html",
+    "https://www.1010.or.jp/map/item/item-cnt-104"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "level": "rich",
+   "name": "Fire House",
+   "local": "ファイヤーハウス",
+   "cat": "food",
+   "geocode": "ファイヤーハウス",
+   "why": "Opened in 1996 in Hongo, this burger restaurant fills a homely room of books and retro posters with large patties, chilli and hotdogs.",
+   "do": [
+    "Eat a homestyle burger with house toppings",
+    "Try the three-patty Mad Burger",
+    "Sit among books and retro posters"
+   ],
+   "visit": "1 hour",
+   "tip": "The Mad Burger stacks three patties with chilli, cheese and a fried egg.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/fire-house",
+    "https://www.firehouse.co.jp/"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q4389857",
+   "verdict": "worth",
+   "level": "rich",
+   "name": "Korakuen Hall",
+   "local": "後楽園ホール",
+   "cat": "entertainment",
+   "lat": 35.704319,
+   "lon": 139.751939,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q4389857.json",
+   "why": "Opened in 1962 inside Tokyo Dome City, this 1,400-seat hall has been a regular stage for boxing, professional wrestling and kickboxing cards.",
+   "do": [
+    "Watch a professional boxing card",
+    "Watch a pro wrestling event",
+    "Watch kickboxing or mixed martial arts"
+   ],
+   "visit": "2–3 hours",
+   "tip": "The hall closes from April 2027 for renewal work and reopens in May 2027.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Korakuen_Hall",
+    "https://micetimes.jp/korakuen-hall-renewal",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
    ]
   }
  ]

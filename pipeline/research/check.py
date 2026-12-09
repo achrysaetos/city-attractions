@@ -14,7 +14,7 @@ BANNED = re.compile(r"\b(stunning|must-see|must see|breathtaking|hidden gem|icon
 YOU = re.compile(r"\b(you|your)\b", re.I)
 LIMITS = {"why": 200, "best": 80, "tip": 120, "hours": 80, "fee": 80, "visit": 40}
 FIELDS = {"id", "qid", "verdict", "skip", "dup", "name", "local", "cat", "why", "do", "best", "visit", "tip", "hours",
-          "fee", "sources", "lat", "lon", "coords", "geocode", "img", "note"}
+          "fee", "sources", "lat", "lon", "coords", "geocode", "img", "note", "level"}
 
 
 def norm(s):
@@ -77,6 +77,8 @@ def check(city, area):
             problems.append(f"{tag}: why speaks to the reader")
         if why and p.get("name") and norm(why).startswith(norm(p["name"])):
             problems.append(f"{tag}: why starts with the place's name")
+        if p.get("level") and p["level"] not in ("rich", "some", "look"):
+            problems.append(f"{tag}: level must be rich, some or look")
         do = p.get("do") or []
         if len(do) > 3 or any(len(d) > 60 for d in do):
             problems.append(f"{tag}: do allows up to 3 items of at most 60 characters")

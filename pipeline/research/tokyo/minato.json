@@ -22,7 +22,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3009.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q249139",
@@ -44,7 +45,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3010.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1046736",
@@ -55,7 +57,7 @@
    "why": "A 1993 suspension bridge to Odaiba with walkways looking over Tokyo Bay and the waterfront.",
    "do": [
     "Walk the pedestrian path across the bay",
-    "Watch the evening lights from Odaiba"
+    "Watch the bridge lights after sunset on foot"
    ],
    "best": "Sunset, then after dark for the lights",
    "visit": "30-45 min",
@@ -63,7 +65,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato",
     "https://www.japan-guide.com/e/e3008.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q211861",
@@ -84,7 +87,8 @@
     "https://www.japan-guide.com/e/e3008.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Odaiba",
     "https://www.japan-guide.com/e/e2164.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q743773",
@@ -104,7 +108,8 @@
    "sources": [
     "http://www.teien-art-museum.ne.jp/en/",
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1362638",
@@ -123,7 +128,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3031.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1071084",
@@ -135,7 +141,7 @@
    "do": [
     "Ride to Tokyo City View deck",
     "Visit Mori Art Museum",
-    "Walk the Keyakizaka slope"
+    "Shop and eat around the Keyakizaka slope"
    ],
    "best": "Winter evenings for Keyakizaka lights",
    "visit": "Half a day",
@@ -144,7 +150,8 @@
     "https://www.japan-guide.com/e/e3031.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
     "https://www.lonelyplanet.com/japan/tokyo/things-to-do"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q265071",
@@ -164,7 +171,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3031.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3176144",
@@ -183,7 +191,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato",
     "https://sengakuji.or.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q416131",
@@ -201,7 +210,8 @@
    "tip": "Lunch sets are far cheaper than dinner in this quarter.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1047097",
@@ -220,7 +230,8 @@
    "sources": [
     "http://www.nezu-muse.or.jp/",
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1150357",
@@ -238,7 +249,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3031.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q4410434",
@@ -249,14 +261,15 @@
    "why": "Contemporary art museum on the top floors of Mori Tower hosting large international exhibitions.",
    "do": [
     "See a special exhibition",
-    "Combine the visit with Tokyo City View"
+    "Walk between galleries and the sky deck"
    ],
    "visit": "1-2 hours",
    "tip": "Museum admission includes Tokyo City View.",
    "sources": [
     "https://www.japan-guide.com/e/e3031.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1036028",
@@ -276,7 +289,8 @@
    "sources": [
     "https://www.tokyo-park.or.jp/reien/park/index072.html",
     "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1185910",
@@ -298,7 +312,8 @@
    "visit": "1-2 hours",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q5557026",
@@ -310,13 +325,14 @@
    "do": [
     "Walk forest and pond trails",
     "Watch birds and waterfowl",
-    "Visit beside Teien Art Museum"
+    "Spot insects and waterfowl by the ponds"
    ],
    "visit": "1-2 hours",
    "tip": "Hours shorten in winter and the site closes Mondays.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1347299",
@@ -334,7 +350,8 @@
    "tip": "Lunch is the bargain meal around Shinbashi.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3342690",
@@ -353,7 +370,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Akasaka",
     "https://timeout.com/tokyo/things-to-do/101-things-to-do-in-roppongi"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1193420",
@@ -370,7 +388,8 @@
    "visit": "1-2 hours",
    "sources": [
     "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11249110",
@@ -387,7 +406,8 @@
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q793432",
@@ -410,7 +430,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Akasaka",
     "https://timeout.com/tokyo/things-to-do/101-things-to-do-in-roppongi"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q42311591",
@@ -429,7 +450,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/southern-tokyo/tokyo-tower-and-around",
     "https://www.gotokyo.org/en/spot/423/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q4832008",
@@ -449,7 +471,8 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Minato",
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
    ],
-   "img": "Azabu-Jūban ichinohashi.jpg"
+   "img": "Azabu-Jūban ichinohashi.jpg",
+   "level": "some"
   },
   {
    "id": "Q555255",
@@ -468,7 +491,8 @@
    "tip": "Public dates change with official use, so check the calendar.",
    "sources": [
     "https://www.geihinkan.go.jp/en/akasaka/about/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q49333121",
@@ -491,7 +515,8 @@
    "tip": "Basement izakaya are dark, smoky and cramped.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11310533",
@@ -509,7 +534,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Odaiba",
     "https://www.japan-guide.com/e/e3008.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q96091681",
@@ -529,7 +555,8 @@
     "https://www.gotokyo.org/en/spot/586/index.html",
     "https://www.japan-guide.com/e/e3031_hills.html",
     "https://tokyocheapo.com/place/tv-asahi/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11567255",
@@ -540,13 +567,13 @@
    "why": "Small Heian-period shrine tucked between commercial buildings a minute from Shinbashi Station.",
    "do": [
     "Visit the shrine grounds",
-    "Pray between the office blocks",
-    "Combine with SL Square"
+    "Pray between the office blocks"
    ],
    "visit": "15-30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q3575225",
@@ -568,7 +595,8 @@
    "visit": "45-60 min",
    "sources": [
     "https://www.spiral.co.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6147955",
@@ -585,7 +613,8 @@
    "visit": "30-45 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11473108",
@@ -601,7 +630,8 @@
    "visit": "30-60 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q131314431",
@@ -621,7 +651,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato",
     "https://www.japan-guide.com/e/e3058.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11660645",
@@ -638,7 +669,8 @@
    "sources": [
     "https://www.shiki.jp/theatres/0905/",
     "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11547673",
@@ -660,7 +692,8 @@
     "https://www.japan-guide.com/e/e3031_hills.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
     "https://www.timeout.com/tokyo/museums/mohri-garden"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11661908",
@@ -682,7 +715,8 @@
    "visit": "1-2 hours",
    "sources": [
     "https://www.montakanawa.jp"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q5368576",
@@ -701,7 +735,8 @@
    "tip": "Swimming is forbidden here.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q96091676",
@@ -726,7 +761,8 @@
    "visit": "15-30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q3266874",
@@ -746,7 +782,8 @@
    "fee": "150 yen",
    "sources": [
     "https://www.japan-guide.com/e/e3014.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11550512",
@@ -764,7 +801,8 @@
    "sources": [
     "https://panasonic.co.jp/ew/museum/",
     "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3329598",
@@ -822,7 +860,8 @@
    "sources": [
     "https://www.atago-jinja.com/",
     "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q10856360",
@@ -841,7 +880,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3010.html",
     "https://www.gotokyo.org/en/spot/47/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11672880",
@@ -914,7 +954,8 @@
    "hours": "Gates 6:00-17:30",
    "sources": [
     "https://www.akasakahikawa.or.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11391730",
@@ -932,7 +973,8 @@
    "visit": "1-2 hours",
    "sources": [
     "https://www.happo-en.com/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11672881",
@@ -955,7 +997,8 @@
    "sources": [
     "https://www.ntv.co.jp/shiodome/shop/tokei.html"
    ],
-   "img": "Ghibli Clock 2025.jpg"
+   "img": "Ghibli Clock 2025.jpg",
+   "level": "look"
   },
   {
    "id": "Q11655265",
@@ -981,7 +1024,8 @@
     "https://www.gotokyo.org/en/spot/842/index.html",
     "https://www.japan.travel/en/spot/1722/",
     "https://www.japan.travel/en/destinations/kanto/tokyo/tokyo-tower-and-around/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11614619",
@@ -1010,7 +1054,8 @@
    "sources": [
     "http://www.toyokawainari-tokyo.jp/english/"
    ],
-   "img": "Toyokawa Inari Betsuin.jpg"
+   "img": "Toyokawa Inari Betsuin.jpg",
+   "level": "some"
   },
   {
    "id": "Q11607153",
@@ -1053,7 +1098,8 @@
     "https://www.gotokyo.org/en/destinations/southern-tokyo/tokyo-tower-and-around",
     "http://www.shibatoshogu.com/",
     "https://www.gotokyo.org/en/spot/423/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q18700589",
@@ -1233,7 +1279,8 @@
    "visit": "15-30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q104698226",
@@ -1256,7 +1303,8 @@
    "sources": [
     "https://www.trickart.info/",
     "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "n1420787831",
@@ -1267,14 +1315,14 @@
    "why": "Sumitomo family collection of Japanese and Chinese bronzes, utensils and paintings in Roppongi.",
    "do": [
     "See bronzes and paintings",
-    "Visit the Roppongi gallery",
-    "Combine with Mori Art Museum"
+    "Visit the Roppongi gallery"
    ],
    "visit": "45-60 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
    ],
-   "img": "Sen-oku Hakuko Kan Tokyo 20240410.jpg"
+   "img": "Sen-oku Hakuko Kan Tokyo 20240410.jpg",
+   "level": "some"
   },
   {
    "id": "Q7497865",
@@ -1292,7 +1340,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
    ],
-   "img": "Old Shimbashi Station Platform.jpg"
+   "img": "Old Shimbashi Station Platform.jpg",
+   "level": "look"
   },
   {
    "id": "w151331461",
@@ -1309,7 +1358,8 @@
    "visit": "15-30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "wv:fujifilmsquare",
@@ -1326,7 +1376,8 @@
    "fee": "Free",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:fujitvbuilding",
@@ -1345,7 +1396,8 @@
     "https://www.japan-guide.com/e/e3008.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
    ],
-   "img": "FujiTV Building.JPG"
+   "img": "FujiTV Building.JPG",
+   "level": "some"
   },
   {
    "id": "Q140692564",
@@ -1374,7 +1426,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
    ],
-   "img": "JSScenterimage1.jpg"
+   "img": "JSScenterimage1.jpg",
+   "level": "rich"
   },
   {
    "id": "w1427083500",
@@ -1514,7 +1567,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3010.html",
     "https://www.gotokyo.org/en/spot/47/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "w411271985",
@@ -1544,7 +1598,8 @@
     "https://www.japan-guide.com/e/e3058.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
    ],
-   "img": "Azabudai Hills 4.jpg"
+   "img": "Azabudai Hills 4.jpg",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1569,7 +1624,8 @@
     "https://www.admt.jp/en/guide/",
     "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
    ],
-   "img": "Ad Museum Tokyo.JPG"
+   "img": "Ad Museum Tokyo.JPG",
+   "level": "some"
   },
   {
    "id": null,
@@ -1594,7 +1650,8 @@
     "http://www.sarashina-honten.com",
     "https://en.wikivoyage.org/wiki/Tokyo/Minato"
    ],
-   "img": "Azabunagasaka Sarashina1.JPG"
+   "img": "Azabunagasaka Sarashina1.JPG",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1607,7 +1664,7 @@
    "do": [
     "Try shirayaki eel with soy and wasabi",
     "Order kabayaki unaju over rice",
-    "Book a table directly"
+    "Dine in the transported kura storehouse"
    ],
    "visit": "1-2 hours",
    "tip": "Lunch sitting is short, so arrive early.",
@@ -1615,7 +1672,8 @@
     "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/nodaiwa-azabu-Iikura-honten-1194124",
     "https://www.timeout.com/tokyo/restaurants/nodaiwa"
    ],
-   "img": "Unagi restaurant by Koichi Suzuki in Tokyo.JPG"
+   "img": "Unagi restaurant by Koichi Suzuki in Tokyo.JPG",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1634,7 +1692,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/gonpachi"
    ],
-   "geocode": "権八西麻布"
+   "geocode": "権八西麻布",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1655,7 +1714,115 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Ramen_Jiro"
    ],
-   "img": "二郎三田本店.jpg"
+   "img": "二郎三田本店.jpg",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q4929580",
+   "verdict": "gem",
+   "name": "Blue Note Tokyo",
+   "local": "ブルーノート東京",
+   "cat": "entertainment",
+   "lat": 35.661111,
+   "lon": 139.716111,
+   "coords": "https://en.wikipedia.org/wiki/Blue_Note_Tokyo",
+   "img": "Blue Note (Tokyo).jpg",
+   "why": "A 300-seat jazz club in Minami-Aoyama opened in 1988, putting international acts close to tables set for dinner and drinks.",
+   "do": [
+    "Watch a live jazz set from a table",
+    "Eat dinner and drink during the show"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://bluenotejapan.jp/brands/bluenotetokyo/",
+    "https://en.wikipedia.org/wiki/Blue_Note_Tokyo"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Azabu Kuromizu Onsen Takenoyu",
+   "local": "麻布黒美水温泉竹の湯",
+   "cat": "entertainment",
+   "geocode": "麻布黒美水温泉竹の湯",
+   "why": "A neighbourhood sento in Minami-Azabu using black-brown hot-spring water, operating as a public bath since 1913.",
+   "do": [
+    "Soak in the black-brown hot-spring water",
+    "Wash and soak in the hot-spring baths"
+   ],
+   "visit": "1 hour",
+   "tip": "Baths open at 15:30 and the sento closes on Mondays and Fridays.",
+   "sources": [
+    "https://takenoyuazabu.wixsite.com/takeno-yu/a",
+    "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%BA%BB%E5%B8%83"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Tamiya Plamodel Factory Tokyo",
+   "local": "タミヤプラモデルファクトリー新橋店",
+   "cat": "entertainment",
+   "geocode": "タミヤプラモデルファクトリー新橋店",
+   "why": "Tamiya's Shinbashi flagship gathers about 6,000 model kits with building tables, a Mini 4WD course and workshop events.",
+   "do": [
+    "Build a plastic model at the making tables",
+    "Race Mini 4WD cars on the in-store course",
+    "Join a workshop or model event in Modelers Square"
+   ],
+   "visit": "1-2 hours",
+   "hours": "Mon-Fri 11:00-20:00; weekends and holidays 10:00-19:00",
+   "sources": [
+    "https://www.tamiya-plamodelfactory.co.jp/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Daigo",
+   "local": "精進料理醍醐",
+   "cat": "food",
+   "geocode": "精進料理醍醐",
+   "why": "A shōjin ryōri restaurant founded in 1950, serving seasonal vegetarian kaiseki in a sukiya-style building with garden rooms.",
+   "do": [
+    "Eat a seasonal shōjin kaiseki course",
+    "Dine in a private room facing the garden"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://www.atago-daigo.jp/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q11319358",
+   "verdict": "worth",
+   "name": "TEPIA",
+   "local": "テピア",
+   "cat": "museum",
+   "lat": 35.673056,
+   "lon": 139.717222,
+   "coords": "https://www.wikidata.org/wiki/Q11319358",
+   "why": "A hands-on technology museum in Kita-Aoyama with showcase exhibits, a creative lab and programming workshops.",
+   "do": [
+    "Try hands-on technology exhibits",
+    "Take part in a Creative Lab class",
+    "See the showcase galleries"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Visits to the exhibition hall require advance reservation.",
+   "sources": [
+    "https://www.tepia.jp/exhibition/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "some"
   }
  ]
 }

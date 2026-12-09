@@ -1,0 +1,433 @@
+{
+  "levels": [
+    {
+      "id": "Q10856007",
+      "name": "Nakano Broadway",
+      "level": "rich",
+      "do": [
+        "Browse Mandarake manga and figure shops on floors 2-3",
+        "Hunt vintage watches and retro audio gear",
+        "Eat in the alleys off Nakano Sun Mall"
+      ]
+    },
+    {
+      "id": "Q3180833",
+      "name": "Koenji",
+      "level": "rich",
+      "do": [
+        "Browse vintage clothing shops on Look and Pal streets",
+        "Eat and drink in izakaya under the tracks",
+        "Catch a live show at a small live house"
+      ]
+    },
+    {
+      "id": "Q10934922",
+      "name": "Omiya Hachimangu",
+      "level": "some",
+      "do": [
+        "Pray for safe childbirth and healthy children",
+        "Walk the cherry trees by the Zenpukuji River"
+      ]
+    },
+    {
+      "id": "Q11095134",
+      "name": "Suginami Animation Museum",
+      "level": "rich",
+      "do": [
+        "Make a short animation hands-on",
+        "Try cel painting in a workshop",
+        "Watch anime screenings"
+      ]
+    },
+    {
+      "id": "Q6630072",
+      "name": "Zenpukuji Park",
+      "level": "some",
+      "do": [
+        "Rent a rowboat or pedal boat on Kamino-ike",
+        "Walk both ponds under the cherry trees"
+      ]
+    },
+    {
+      "id": "Q11538589",
+      "name": "Baishoin Temple",
+      "level": "look",
+      "do": [
+        "View the Twelve Divine Generals statues",
+        "Walk the cherry-lined approach to the temple",
+        "Eat at food stalls during April hanami week"
+      ]
+    },
+    {
+      "id": "Q20045092",
+      "name": "Suginami Historical Museum",
+      "level": "some",
+      "do": [
+        "See the relocated late-Edo Nagayamon gate",
+        "Warm up by the irori hearth in the farmhouse",
+        "See the model of the Takaido post town"
+      ]
+    },
+    {
+      "id": "Q11367445",
+      "name": "Nakano Sun Mall",
+      "level": "some",
+      "do": [
+        "Walk the covered arcade from Nakano Station",
+        "Eat in the side alleys off the arcade",
+        "Browse food shops and cafes in the arcade"
+      ]
+    },
+    {
+      "id": "Q11446930",
+      "name": "Myōshōji Park",
+      "level": "some",
+      "do": [
+        "Walk around Myōshōji Pond and its fountain",
+        "Follow the Myōshōji River downstream"
+      ]
+    },
+    {
+      "id": "Q9087421",
+      "name": "Tetsugaku-do Park",
+      "level": "some",
+      "do": [
+        "Find the Shrine of the Four Sages",
+        "Walk the garden features in order",
+        "See the plum garden and Japanese garden"
+      ]
+    },
+    {
+      "id": "Q11417957",
+      "name": "Wadabori Park",
+      "level": "some",
+      "do": [
+        "Walk the riverside cherries in spring",
+        "Reserve a free barbecue grill",
+        "Bird-watch along the Zenpukuji River"
+      ]
+    },
+    {
+      "id": "Q20041530",
+      "name": "Tekigaiso Park",
+      "level": "some",
+      "do": [
+        "Tour the restored rooms and furnishings",
+        "Stop at the estate cafe for local sweets"
+      ]
+    },
+    {
+      "id": "Q11446948",
+      "name": "Myohoji Temple",
+      "level": "look",
+      "do": [
+        "See the cast-iron gate up close",
+        "View iris and hydrangea by the pond in June",
+        "Ring the temple bell on New Year's Eve"
+      ]
+    },
+    {
+      "id": "Q11437973",
+      "name": "Otaguro Park",
+      "level": "some",
+      "do": [
+        "Walk the pond and brook paths",
+        "See Otaguro's piano in the memorial hall",
+        "Visit during the autumn foliage illumination"
+      ]
+    },
+    {
+      "id": "Q11657218",
+      "name": "Asagaya Shinmei-gu",
+      "level": "look",
+      "do": [
+        "Visit the outdoor Noh stage",
+        "Stroll the quiet shrine grounds",
+        "Eat at festival stalls in autumn"
+      ]
+    },
+    {
+      "id": "Q11625489",
+      "name": "Sanshi-no-Mori Park",
+      "level": "some",
+      "do": [
+        "Walk the pond and waterfall",
+        "See the brick gate and old silk institute office"
+      ]
+    },
+    {
+      "id": "Q11373756",
+      "name": "Igusa Hachimangu",
+      "level": "look",
+      "do": [
+        "Walk the cherry-lined north approach",
+        "See the 1664 vermilion shrine hall"
+      ]
+    },
+    {
+      "id": "Q11630556",
+      "name": "Kansen-ji Temple",
+      "level": "look",
+      "do": [
+        "See the Imagawa clan graves",
+        "Walk the bamboo grove and koi pond",
+        "Ring the bell on New Year's Eve"
+      ]
+    },
+    {
+      "id": "wv:asannoniwa",
+      "name": "A-san no niwa",
+      "level": "some",
+      "do": [
+        "Picnic in the garden",
+        "Find the small house in the grounds"
+      ]
+    },
+    {
+      "id": "n4857120193",
+      "name": "Kadokawa Garden",
+      "level": "some",
+      "do": [
+        "Tour the poetry house rooms",
+        "Listen for the suikinkutsu water sound",
+        "Walk the garden path in autumn"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Asagaya",
+      "level": "rich",
+      "do": [
+        "Browse the Pearl Center arcade",
+        "Eat sweets and taiyaki in the arcade",
+        "Drink on Star Road north of the station"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Nishi-Ogikubo",
+      "level": "rich",
+      "do": [
+        "Browse antique shops north-west of the station",
+        "Eat and drink along Yanagi Koji at night",
+        "Find galleries and kissaten on the south side"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Ogikubo",
+      "level": "rich",
+      "do": [
+        "Eat chuka soba at Harukiya by the station",
+        "Tour Otaguro Park, Kadokawa Garden and Tekigaiso",
+        "Try animation drawing at the Animation Museum"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Koenji Hikawa Shrine",
+      "level": "some",
+      "do": [
+        "Pray for good weather with geta prayer tablets",
+        "Stroll the shrine grounds under the cherries"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Mabashi Inari Shrine",
+      "level": "look",
+      "do": [
+        "Study the dragon carvings on the stone torii",
+        "See the large bell in the zuishinmon gate"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Zenpukuji River Green Park",
+      "level": "some",
+      "do": [
+        "Walk the cherry-lined river path",
+        "Continue south into Wadabori Park",
+        "Watch birds along the Zenpukuji River"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Tensuke",
+      "level": "some",
+      "do": [
+        "Eat the Tamago Lunch tempura egg over rice",
+        "Sit at the counter"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Harukiya",
+      "level": "some",
+      "do": [
+        "Eat chuka soba",
+        "Try wontonmen or chashumen"
+      ]
+    }
+  ],
+  "new": [
+    {
+      "id": null,
+      "qid": "Q10869430",
+      "verdict": "gem",
+      "level": "rich",
+      "name": "Tokyo Koenji Awa-Odori",
+      "local": "東京高円寺阿波おどり",
+      "cat": "entertainment",
+      "lat": 35.7038,
+      "lon": 139.65,
+      "coords": "https://www.wikidata.org/wiki/Q10869430",
+      "why": "Two August evenings fill Koenji's shopping streets with some 10,000 dancers in teams performing to drums, flutes and shamisen, the largest Awa-Odori outside Tokushima.",
+      "do": [
+        "Watch dance teams parade through eight street dance areas",
+        "Walk between dance areas around Koenji Station",
+        "Eat and drink in the shopping streets during the festival"
+      ],
+      "best": "Last Saturday and Sunday in August, 17:00-20:00",
+      "visit": "2-3 hours",
+      "tip": "Do not enter the dance areas during performances",
+      "sources": [
+        "http://www.koenji-awaodori.com/language/eng.html",
+        "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%AB%98%E5%86%86%E5%AF%BA%E9%98%BF%E6%B3%A2%E3%81%8A%E3%81%A9%E3%82%8A",
+        "https://en.wikipedia.org/wiki/K%C5%8Denji_Awa_Odori"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "gem",
+      "level": "rich",
+      "name": "Asagaya Jazz Streets",
+      "local": "阿佐谷ジャズストリート",
+      "cat": "entertainment",
+      "geocode": "阿佐谷ジャズストリート",
+      "why": "For two October days since 1995, around 200 jazz acts play in some 60 venues across Asagaya, from churches and a shrine Noh stage to cafes, schools and street corners.",
+      "do": [
+        "Listen to jazz in churches, cafes and the shrine Noh stage",
+        "Watch dixie bands parade through the shopping streets",
+        "Join a gospel experience workshop and concert"
+      ],
+      "best": "Two days in late October; in 2026, October 30-31",
+      "visit": "Half a day",
+      "tip": "Most stages need a separate ticket per stage",
+      "sources": [
+        "https://asagayajazzstreets.com/ajs2026_highlights",
+        "https://ja.wikipedia.org/wiki/%E9%98%BF%E4%BD%90%E8%B0%B7%E3%82%B8%E3%83%A3%E3%82%BA%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "level": "rich",
+      "name": "Kitanaka Yoichi Night Market",
+      "local": "北中夜市",
+      "cat": "food",
+      "geocode": "高円寺北中通り",
+      "why": "On monthly Sunday evenings, food stalls and flea-market booths fill Koenji's Kitanaka-dori shopping street, with the local shops part of the evening stroll.",
+      "do": [
+        "Eat from food stalls along Kitanaka-dori",
+        "Browse flea-market booths for vintage finds",
+        "Stroll the shopping street at dusk"
+      ],
+      "best": "Third Sundays March to July, fourth Sundays September to December",
+      "visit": "1-2 hours",
+      "tip": "Held 16:00-20:00, to 20:45 in July, unless heavy rain",
+      "sources": [
+        "https://kitanaka-yoichi.com"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "gem",
+      "level": "rich",
+      "name": "Nakano Kotobukiyu Onsen",
+      "local": "中野寿湯温泉",
+      "cat": "entertainment",
+      "lat": 35.7112044,
+      "lon": 139.6670757,
+      "coords": "https://www.openstreetmap.org/way/587078976",
+      "why": "A high-ceilinged neighbourhood sento near Nakano Station uses natural onsen water and adds a sauna and cold bath, with a spacious lobby for resting after bathing.",
+      "do": [
+        "Bathe in the natural onsen water",
+        "Take the sauna and cold bath",
+        "Rest in the spacious lobby afterwards"
+      ],
+      "best": "Evenings from 16:00",
+      "visit": "1-2 hours",
+      "tip": "Closed Tuesdays; bathing runs 16:00-24:30",
+      "hours": "16:00-24:30, closed Tue",
+      "sources": [
+        "https://www.1010.or.jp/map/item/item-cnt-375",
+        "https://www.openstreetmap.org/way/587078976"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "gem",
+      "level": "some",
+      "name": "Soleil Kissaten",
+      "local": "それいゆ",
+      "cat": "food",
+      "geocode": "それいゆ",
+      "why": "Founded in 1965, this Nishi-Ogikubo kissaten still brews coffee in a roughly 50-year-old siphon apparatus, serving napolitan, morning sets and cakes from founding recipes.",
+      "do": [
+        "Drink slow water-dripped coffee at the counter",
+        "Eat napolitan or a morning toast set",
+        "Choose a cake from the showcase"
+      ],
+      "best": "Morning, for a toast morning set",
+      "visit": "1 hour",
+      "tip": "Hours vary and closing days are irregular, so check first",
+      "hours": "10:00-20:00, Sun to 17:00",
+      "sources": [
+        "https://rurubu.jp/andmore/article/24461",
+        "https://www.suginamigaku.org/2025/05/soleil.html"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "level": "some",
+      "name": "Yakitori Taisho",
+      "local": "焼鳥大将",
+      "cat": "food",
+      "geocode": "大将 高円寺",
+      "why": "A Koenji yakitori shop loved locally for 40 years grills skewers over binchotan charcoal, using a secret tare sauce replenished for 40 years.",
+      "do": [
+        "Eat binchotan-grilled yakitori skewers",
+        "Order the house tare-glazed skewers"
+      ],
+      "best": "Evenings from 15:00 on weekdays",
+      "visit": "1 hour",
+      "tip": "The main shop closes Wednesdays and opens at 15:00 on weekdays",
+      "hours": "Main shop 15:00-24:00 weekdays, 14:00-24:00 weekends, closed Wed",
+      "sources": [
+        "https://koenji-yakitori.com/",
+        "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "level": "some",
+      "name": "T-ROOMS Nishi-Ogikubo Pottery School",
+      "local": "T-ROOMS西荻陶芸教室",
+      "cat": "entertainment",
+      "geocode": "T-ROOMS西荻陶芸教室",
+      "why": "Three minutes from Nishi-Ogikubo Station, this pottery school offers one-day sessions in wheel pottery, hand-building and kintsugi in a relaxed, homelike studio.",
+      "do": [
+        "Join a one-day pottery experience",
+        "Try hand-building a piece from clay",
+        "Try a kintsugi repair session"
+      ],
+      "tip": "In a homelike studio three minutes from Nishi-Ogikubo Station",
+      "sources": [
+        "https://t-rooms.net"
+      ]
+    }
+  ]
+}

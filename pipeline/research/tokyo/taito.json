@@ -10,7 +10,7 @@
    "cat": "museum",
    "why": "Japan's oldest museum holds Buddhist sculpture, swords, screens and ukiyo-e across several halls, including the Gallery of Horyuji Treasures.",
    "do": [
-    "See Buddhist statues and swords in the Honkan",
+    "Wander the Honkan halls of sculpture and swords",
     "Visit the Gallery of Horyuji Treasures",
     "Browse Asian art in the Toyokan"
    ],
@@ -23,7 +23,8 @@
     "https://www.japan-guide.com/e/e3019.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1362629",
@@ -34,8 +35,8 @@
    "why": "European paintings from Monet to Pollock sit in Japan's only Le Corbusier building, a UNESCO World Heritage site with Rodin's Thinker outside.",
    "do": [
     "See Rodin's Thinker by the entrance",
-    "Browse Monet, Renoir and Picasso",
-    "Look at the Le Corbusier building itself"
+    "Browse Monet, Renoir and Picasso in the galleries",
+    "Walk around the Le Corbusier building"
    ],
    "best": "Weekday mornings",
    "visit": "1–2 hours",
@@ -46,7 +47,8 @@
     "https://www.japan-guide.com/e/e3019.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q74940",
@@ -57,7 +59,7 @@
    "why": "A blue whale, dinosaur models and the stuffed Hachikō fill galleries on global and Japanese natural history.",
    "do": [
     "See the life-size blue whale model",
-    "Explore dinosaur and insect halls",
+    "Explore the dinosaur and insect halls",
     "Find the stuffed body of Hachikō"
    ],
    "best": "Weekday mornings",
@@ -69,7 +71,8 @@
     "https://www.japan-guide.com/e/e3019.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
     "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q615183",
@@ -79,9 +82,9 @@
    "cat": "religious",
    "why": "Tokyo's oldest temple is approached through the Thunder Gate and Nakamise snack stalls, with incense drifting around the main hall.",
    "do": [
-    "Enter through Kaminarimon and its red lantern",
-    "Snack along Nakamise-dori",
-    "Draw an omikuji fortune at the hall"
+    "Snack along Nakamise-dōri",
+    "Draw an omikuji fortune at the main hall",
+    "Waft incense smoke over yourself at the hall"
    ],
    "best": "Early morning or after dark",
    "visit": "1–2 hours",
@@ -92,7 +95,8 @@
     "https://www.japan-guide.com/e/e3001.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Asakusa",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q1859550",
@@ -115,7 +119,8 @@
     "https://www.japan-guide.com/e/e3004.html",
     "https://www.japan-guide.com/e/e3001.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q162722",
@@ -127,7 +132,7 @@
    "do": [
     "See gorillas in Gorilla Woods",
     "Walk Tiger Forest and Elephant Forest",
-    "Cross between the east and west gardens"
+    "Walk between the east and west gardens"
    ],
    "best": "Weekday mornings",
    "visit": "Half a day",
@@ -138,7 +143,8 @@
     "https://www.japan-guide.com/e/e3019.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1358767",
@@ -155,7 +161,8 @@
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q720644",
@@ -165,9 +172,9 @@
    "cat": "neighborhood",
    "why": "Old shitamachi streets around Sensō-ji hold small temples, craft shops and eateries beyond the busiest lanes.",
    "do": [
-    "Walk the streets north of Sensō-ji",
-    "Ride a rickshaw through the district",
-    "Board a Sumida River cruise"
+    "Ride a rickshaw through the back streets",
+    "Board a Sumida River cruise at Asakusa Pier",
+    "Snack in the streets north of Sensō-ji"
    ],
    "best": "Early morning or after dark",
    "visit": "Half a day",
@@ -175,7 +182,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3004.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q746216",
@@ -185,9 +193,9 @@
    "cat": "nature",
    "why": "One of Japan's first public parks packs museums, a zoo, shrines and over 1,000 cherry trees into the former Kan'ei-ji grounds.",
    "do": [
-    "Walk the cherry-tree avenue in spring",
     "Rent a swan boat on Shinobazu Pond",
-    "Visit museums on the upper plateau"
+    "Stroll the cherry-tree avenue in spring",
+    "Walk the museum plateau and shrines"
    ],
    "best": "Late March to early April for cherry blossoms",
    "visit": "Half a day",
@@ -197,7 +205,8 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html",
     "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q576781",
@@ -213,15 +222,15 @@
    "why": "The outer gate of Sensō-ji carries a giant red lantern and guardian statues, marking the start of the Nakamise shopping street.",
    "do": [
     "Photograph the giant red lantern",
-    "Pass through by the guardian statues",
-    "Start the Nakamise walk here"
+    "Pass between the guardian statues"
    ],
    "visit": "15 min",
    "sources": [
     "https://www.japan-guide.com/e/e3004.html",
     "https://www.japan-guide.com/e/e3001.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11517304",
@@ -239,7 +248,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q5365093",
@@ -249,9 +259,9 @@
    "cat": "nature",
    "why": "A lotus pond in Ueno Park with a small Benten hall on an island in the middle and waterfowl around the edges.",
    "do": [
-    "See lotus flowers in summer",
-    "Look across to Bentendō Hall on its island",
-    "Watch waterfowl around the pond"
+    "Rent a swan boat on the pond",
+    "Stroll the pond path in lotus season",
+    "Watch waterfowl around the edges"
    ],
    "best": "Summer, when the lotus flowers bloom",
    "visit": "30 min",
@@ -259,7 +269,8 @@
     "https://www.japan-guide.com/e/e3019.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q2977163",
@@ -271,7 +282,7 @@
    "do": [
     "Browse knives, pans and tableware shops",
     "Study plastic food samples in windows",
-    "Make a wax replica at a workshop"
+    "Buy a knife or utensil to take home"
    ],
    "best": "Weekday mornings; many shops close Sunday",
    "visit": "1–2 hours",
@@ -281,7 +292,8 @@
     "https://www.japan-guide.com/e/e3020.html",
     "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%A3%E3%81%B1%E6%A9%8B%E9%81%93%E5%85%B7%E8%A1%97",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3915464",
@@ -301,7 +313,8 @@
     "https://www.japan-guide.com/e/e3019.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
     "https://www.taitogeibun.net/shitamachi/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q863180",
@@ -312,14 +325,16 @@
    "why": "Claimed as Japan's oldest amusement park, the small grounds beside Sensō-ji hold rides and game booths.",
    "do": [
     "Ride the small Ferris wheel",
-    "Try booths and children's rides"
+    "Ride the roller coaster or carousel",
+    "Play the booth games in the grounds"
    ],
    "visit": "30 min–1 hour",
    "sources": [
     "https://www.japan-guide.com/e/e3004.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Asakusa",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11629701",
@@ -346,8 +361,8 @@
    "why": "Yanaka, Nezu and Sendagi kept wooden houses, temples and small shops that survived war and earthquake largely intact.",
    "do": [
     "Wander Yanaka Ginza and its snack shops",
-    "Walk Yanaka Cemetery's cherry avenue",
-    "Stop at old kissaten coffee houses"
+    "Stop at old kissaten coffee houses",
+    "Walk Yanaka Cemetery's cherry avenue"
    ],
    "best": "Late morning on a weekday",
    "visit": "Half a day",
@@ -356,7 +371,8 @@
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://www.japan-guide.com/e/e3068.html",
     "https://ja.wikipedia.org/wiki/%E8%B0%B7%E4%B8%AD_(%E5%8F%B0%E6%9D%B1%E5%8C%BA)"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q107583845",
@@ -375,7 +391,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3004.html",
     "https://www.japan-guide.com/e/e3001.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q2378896",
@@ -398,7 +415,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes",
     "https://www.japan-guide.com/e/e3019.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q106701725",
@@ -409,7 +427,7 @@
    "why": "A 170-metre lantern-lined shopping street of about 60 family shops sells snacks, sweets and crafts.",
    "do": [
     "Eat croquettes and sweet potatoes while walking",
-    "Look for the Seven Lucky Cats statues",
+    "Browse the family shops and sweet stalls",
     "Climb Yuyake Dandan at sunset"
    ],
    "best": "Late afternoon toward sunset",
@@ -419,7 +437,8 @@
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://www.japan-guide.com/e/e3068.html",
     "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q123195608",
@@ -442,7 +461,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3019.html",
     "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q864815",
@@ -454,7 +474,7 @@
    "do": [
     "Browse stalls along the Yamanote tracks",
     "Eat street food between shops",
-    "Listen to sellers calling out prices"
+    "Buy spices and food from the market stalls"
    ],
    "best": "Late morning to early evening",
    "visit": "1 hour",
@@ -466,7 +486,8 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
     "https://www.japan-guide.com/e/e2164.html",
     "https://www.timeout.com/tokyo/things-to-do/the-biggest-tokyo-tourist-traps-ranked-and-where-you-should-go-instead"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q864387",
@@ -486,7 +507,8 @@
     "https://www.japan-guide.com/e/e3068.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q30925115",
@@ -517,12 +539,13 @@
    "why": "A museum in Ueno Park that mounts exhibitions from contemporary art by young artists to popular manga shows.",
    "do": [
     "See a temporary exhibition",
-    "Check which exhibition is showing"
+    "Stroll the Ueno Park grounds around the museum"
    ],
    "visit": "1 hour",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11668368",
@@ -543,7 +566,8 @@
    "visit": "15 min",
    "sources": [
     "https://www.japan-guide.com/e/e3068.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q15121515",
@@ -567,7 +591,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3004.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11649416",
@@ -584,7 +609,8 @@
    "visit": "2–3 hours",
    "sources": [
     "https://www.timeout.com/tokyo/theatre/suzumoto-engeijo"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11527273",
@@ -614,13 +640,15 @@
    "cat": "entertainment",
    "why": "Rakugo storytelling shows run at a traditional performing-arts theatre near Sensō-ji.",
    "do": [
-    "Listen to a rakugo storytelling show"
+    "Listen to a rakugo storytelling show",
+    "Hear a classic story such as Jugemu"
    ],
    "visit": "2–3 hours",
    "tip": "Performances are in Japanese, with no English interpretation.",
    "sources": [
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11481391",
@@ -660,12 +688,13 @@
    "cat": "museum",
    "why": "A small Yanaka museum displays a dazzling array of pre-modern Japanese clocks.",
    "do": [
-    "See Edo-period Japanese clocks"
+    "Browse the small gallery of Edo-period clocks"
    ],
    "visit": "30 min",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11521073",
@@ -696,14 +725,14 @@
    "why": "A matchmaking shrine honours Izanagi and Izanami, with beckoning-cat figures tied to Imado pottery.",
    "do": [
     "See the beckoning-cat figures in the grounds",
-    "Read the cat-origin story shown at the shrine",
     "Buy a cat charm or ema plaque"
    ],
    "visit": "30 min",
    "tip": "About a 15-minute walk north from Asakusa Station.",
    "sources": [
     "https://matcha-jp.com/en/945"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11583299",
@@ -761,13 +790,14 @@
    "cat": "historic",
    "why": "A preserved century-old liquor store in Yanaka shows how shitamachi shops once looked.",
    "do": [
-    "Look inside the preserved sake store"
+    "Look inside the preserved century-old sake store"
    ],
    "visit": "15 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Ueno",
     "https://www.taitogeibun.net/shitamachi/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "w821539905",
@@ -779,13 +809,14 @@
    "why": "A former public bathhouse with a high ceiling now shows contemporary Japanese and international artists.",
    "do": [
     "View contemporary art in the bathhouse hall",
-    "Notice the old bathhouse building itself"
+    "Explore the converted bathhouse building"
    ],
    "visit": "30 min",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:chingodoshrine",
@@ -828,7 +859,8 @@
    "visit": "30 min–1 hour",
    "sources": [
     "https://www.ganso-sample.com/en/shop/kappabashi/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q104698257",
@@ -844,7 +876,8 @@
    "visit": "30 min",
    "sources": [
     "https://www.japan-guide.com/e/e3004.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q137455763",
@@ -988,7 +1021,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3019.html",
     "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -1011,7 +1045,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes",
     "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%A2%9D%E5%A4%A9%E7%A5%9E%E7%A4%BE_(%E5%8F%B0%E6%9D%B1%E5%8C%BA)"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -1032,7 +1067,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1055,7 +1091,8 @@
     "https://www.gotokyo.org/en/spot/230/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
     "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1071,8 +1108,7 @@
    "why": "A stacked-box building by Kengo Kuma tops out with a free observation terrace over Sensō-ji and Nakamise.",
    "do": [
     "Ride to the free observation terrace",
-    "View Sensō-ji and Nakamise from above",
-    "Get tourist information downstairs"
+    "View Sensō-ji and Nakamise from above"
    ],
    "best": "Morning or evening for the temple views",
    "visit": "30 min",
@@ -1080,7 +1116,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3004.html",
     "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E6%96%87%E5%8C%96%E8%A6%B3%E5%85%89%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -1102,7 +1139,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3004.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1116,14 +1154,16 @@
    "img": "Tempura Daikokuya1.JPG",
    "why": "A tempura counter opened in 1887 draws long queues for tendon bowls of fried prawns and vegetables.",
    "do": [
-    "Order a tendon rice bowl"
+    "Order a tendon rice bowl",
+    "Eat fried prawns and vegetables at the counter"
    ],
    "visit": "1 hour",
    "tip": "Queues are longest at meal times.",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Asakusa",
     "https://www.japan-guide.com/e/e3004.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1136,15 +1176,141 @@
    "why": "A 200-year-old Asakusa institution serves loach hotpot cooked at the table in a tatami-room dining hall.",
    "do": [
     "Eat dojo loach hotpot at a tatami seat",
-    "Drink sake with the hotpot",
-    "Combine with a Sensō-ji visit"
+    "Drink sake with the hotpot"
    ],
    "best": "Evenings",
    "visit": "1–2 hours",
    "tip": "The loach hotpot is the safe first order for beginners.",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/komagata-dozeu"
-   ]
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Mizube Line Water Bus from Asakusa",
+   "local": "東京水辺ライン（浅草二天門）",
+   "cat": "entertainment",
+   "lat": 35.7131522,
+   "lon": 139.8011923,
+   "coords": "https://www.openstreetmap.org/node/8406622616",
+   "why": "Water buses leave the Nitenmon pier for Odaiba via Ryōgoku, passing under the Sumida River bridges with Skytree views near Asakusa.",
+   "do": [
+    "Board at the Nitenmon pier in Asakusa",
+    "Cruise under the Sumida bridges to Odaiba",
+    "View the Skytree from the river near Asakusa"
+   ],
+   "tip": "Check the sailing schedule on the day before going.",
+   "sources": [
+    "https://www.tokyo-park.or.jp/water/waterbus/",
+    "https://www.japan-guide.com/e/e3042.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Matsuya Asakusa Food Floor",
+   "local": "松屋浅草",
+   "cat": "food",
+   "lat": 35.711686,
+   "lon": 139.798134,
+   "coords": "https://www.openstreetmap.org/node/5763848404",
+   "why": "The food floor of the department store at Tobu Asakusa Station sells fresh food, bentō, deli dishes, bread and sweets.",
+   "do": [
+    "Browse the fresh food and deli counters",
+    "Buy a bentō or side dishes to take away",
+    "Sit for a drink at the eat-in juice bar"
+   ],
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://www.matsuya.com/asakusa/floor/",
+    "https://www.japan-guide.com/e/e3004.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q11557218",
+   "verdict": "worth",
+   "name": "Asakusa Imahan",
+   "local": "浅草今半",
+   "cat": "food",
+   "lat": 35.71397222,
+   "lon": 139.79211111,
+   "coords": "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E4%BB%8A%E5%8D%8A",
+   "why": "A sukiyaki restaurant founded in Asakusa in 1895, still serving sukiyaki-centred Japanese meals in Asakusa.",
+   "do": [
+    "Eat a sukiyaki course in Asakusa",
+    "Try shabu-shabu from the menu"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E4%BB%8A%E5%8D%8A",
+    "https://www.asakusa-imahan.co.jp/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Umezono",
+   "local": "甘味処梅園",
+   "cat": "food",
+   "geocode": "甘味処梅園",
+   "why": "A traditional sweets shop founded in 1854 serving anmitsu, oshiruko and kakigōri, with a window store for yokan and dorayaki.",
+   "do": [
+    "Eat anmitsu or oshiruko in the shop",
+    "Try kakigōri in summer",
+    "Buy yokan or dorayaki at the window store"
+   ],
+   "best": "Summer for kakigōri",
+   "visit": "30 min",
+   "sources": [
+    "https://www.japan-guide.com/e/e3004.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Himitsudo",
+   "local": "ひみつ堂",
+   "cat": "food",
+   "lat": 35.727338,
+   "lon": 139.766586,
+   "coords": "https://www.openstreetmap.org/node/5498692198",
+   "why": "A Yanaka shaved-ice shop making kakigōri on a handle-turned machine with toppings that change daily, served all year.",
+   "do": [
+    "Eat kakigōri with the day's seasonal topping",
+    "Try a winter flavour in the cold months"
+   ],
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Waguriya",
+   "local": "和栗や",
+   "cat": "food",
+   "lat": 35.7276,
+   "lon": 139.765285,
+   "coords": "https://www.openstreetmap.org/node/2589962156",
+   "why": "A Yanaka chestnut sweet shop serving mont blancs, choux pastries and wagashi made with Japanese chestnuts.",
+   "do": [
+    "Eat a chestnut mont blanc",
+    "Buy a cone of chestnut soft serve to go"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
+   ],
+   "level": "some"
   }
  ]
 }

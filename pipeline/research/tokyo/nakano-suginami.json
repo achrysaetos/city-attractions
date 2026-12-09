@@ -10,7 +10,7 @@
    "cat": "neighborhood",
    "why": "A 1966 shopping complex turned collectibles maze, with a dozen Mandarake shops for manga, figures and retro goods on floors two and three.",
    "do": [
-    "Browse manga and figure shops on floors 2-3",
+    "Browse Mandarake manga and figure shops on floors 2-3",
     "Hunt vintage watches and retro audio gear",
     "Eat in the alleys off Nakano Sun Mall"
    ],
@@ -22,7 +22,8 @@
     "https://www.gotokyo.org/en/destinations/western-tokyo/nakano/index.html",
     "https://www.japan-guide.com/e/e3069.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3180833",
@@ -32,8 +33,8 @@
    "cat": "neighborhood",
    "why": "Low-rise streets of vintage clothing shops, record stores, cheap izakaya and small live-music venues, with a temple cluster to the south.",
    "do": [
-    "Browse vintage shops on Look and Pal streets",
-    "Eat and drink under the tracks at night",
+    "Browse vintage clothing shops on Look and Pal streets",
+    "Eat and drink in izakaya under the tracks",
     "Catch a live show at a small live house"
    ],
    "best": "Afternoon shopping, then evening bars and live music",
@@ -43,7 +44,8 @@
     "https://www.gotokyo.org/en/destinations/western-tokyo/koenji/index.html",
     "https://experience-suginami.tokyo/koenji/",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11446931",
@@ -58,7 +60,7 @@
    "cat": "religious",
    "why": "A shrine founded in 1063, called the navel of Tokyo, where prayers are made for safe childbirth and children, beside a cherry-lined river park.",
    "do": [
-    "Pray for safe childbirth or children",
+    "Pray for safe childbirth and healthy children",
     "Walk the cherry trees by the Zenpukuji River"
    ],
    "best": "Late March to early April for cherry blossom festival nights",
@@ -67,7 +69,8 @@
     "https://experience-suginami.tokyo/2016/06/omiya-hachimangu-shrine/",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami",
     "https://www.gltjp.com/ja/article/item/10752"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q10856006",
@@ -88,8 +91,8 @@
    "why": "Hands-on exhibits on how Japanese animation is made, in the ward that lays claim to more animation studios than any other in Japan.",
    "do": [
     "Make a short animation hands-on",
-    "Watch old anime screenings",
-    "Try cel painting in a workshop"
+    "Try cel painting in a workshop",
+    "Watch anime screenings"
    ],
    "visit": "1-2 hours",
    "tip": "Most exhibit text is in Japanese only, so pair a visit with a Japanese-speaking companion.",
@@ -98,7 +101,8 @@
     "https://sam.or.jp/",
     "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q6630072",
@@ -109,8 +113,7 @@
    "why": "Two spring-fed ponds with rowboats and pedal boats, a small Benzaiten island, and some of Suginami's best cherry blossoms around the water.",
    "do": [
     "Rent a rowboat or pedal boat on Kamino-ike",
-    "Walk both ponds under the cherry trees",
-    "Spot ducks and egrets at the water"
+    "Walk both ponds under the cherry trees"
    ],
    "best": "Late March to early April for cherry blossoms",
    "visit": "1-2 hours",
@@ -118,7 +121,8 @@
     "https://experience-suginami.tokyo/2016/03/zenpukuji-park/",
     "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11538589",
@@ -128,16 +132,17 @@
    "cat": "religious",
    "why": "A temple known for healing illness, with colorful carvings of the Twelve Divine Generals around rare Yakushi and Kannon statues.",
    "do": [
-    "See the Twelve Divine Generals statues",
-    "Watch a fire ceremony for warding off bad luck",
-    "Walk the cherry-lined approach in early April"
+    "View the Twelve Divine Generals statues",
+    "Walk the cherry-lined approach to the temple",
+    "Eat at food stalls during April hanami week"
    ],
    "best": "Early April, when the approach cherries and food stalls arrive",
    "visit": "30 min",
    "sources": [
     "https://www.gotokyo.org/en/destinations/western-tokyo/nakano/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q20045092",
@@ -148,7 +153,7 @@
    "why": "A late-Edo gate and a 1789-1800 farmhouse sit beside exhibits tracing Suginami from prehistory to early modern times.",
    "do": [
     "See the relocated late-Edo Nagayamon gate",
-    "Warm up by the irori hearth in the old farmhouse",
+    "Warm up by the irori hearth in the farmhouse",
     "See the model of the Takaido post town"
    ],
    "visit": "1 hour",
@@ -158,7 +163,8 @@
    "sources": [
     "https://experience-suginami.tokyo/2021/01/suginami-historical-museum/",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11367445",
@@ -168,9 +174,9 @@
    "cat": "neighborhood",
    "why": "A 224-metre covered arcade from Nakano Station to Broadway, lined with food shops, cafes and side alleys of small restaurants.",
    "do": [
-    "Walk the covered arcade from the station",
+    "Walk the covered arcade from Nakano Station",
     "Eat in the side alleys off the arcade",
-    "Browse watch and camera shops nearby"
+    "Browse food shops and cafes in the arcade"
    ],
    "best": "Late morning onward, when most arcade shops open",
    "visit": "30 min",
@@ -178,7 +184,8 @@
     "https://www.gotokyo.org/en/destinations/western-tokyo/nakano/index.html",
     "https://www.japan-guide.com/e/e3069.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11521694",
@@ -194,12 +201,13 @@
    "why": "A spacious park centred on a fountain pond, the source of the cherry-lined Myōshōji River.",
    "do": [
     "Walk around Myōshōji Pond and its fountain",
-    "Follow the river downstream from the pond"
+    "Follow the Myōshōji River downstream"
    ],
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11668853",
@@ -222,7 +230,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/western-tokyo/nakano/index.html",
     "https://en.wikipedia.org/wiki/Tetsugaku-dō_Park"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11417957",
@@ -241,7 +250,8 @@
    "sources": [
     "https://experience-suginami.tokyo/2015/12/wadabori-park/",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q20041530",
@@ -252,7 +262,6 @@
    "why": "The restored 1927 villa of pre-war prime minister Fumimaro Konoe, designed by Chuta Ito, a National Historic Site opened to the public in 2024.",
    "do": [
     "Tour the restored rooms and furnishings",
-    "See the Ogikubo Conference re-enactment",
     "Stop at the estate cafe for local sweets"
    ],
    "visit": "1 hour",
@@ -261,7 +270,8 @@
    "fee": "¥300",
    "sources": [
     "https://experience-suginami.tokyo/2025/06/tekigaiso/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q104708387",
@@ -277,15 +287,16 @@
    "why": "A temple founded in 1615 with a nationally designated cast-iron gate blending Japanese and Western design, plus iris ponds in early summer.",
    "do": [
     "See the cast-iron gate up close",
-    "Ring the New Year bell on December 31",
-    "View iris and hydrangea by the pond in June"
+    "View iris and hydrangea by the pond in June",
+    "Ring the temple bell on New Year's Eve"
    ],
    "best": "June for iris, or New Year's Eve for bell-ringing",
    "visit": "30 min",
    "tip": "On New Year's Eve the gates close before reopening at 23:30 for bell-ringing.",
    "sources": [
     "https://experience-suginami.tokyo/2016/11/myohoji-temple/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q3425473",
@@ -317,7 +328,8 @@
    "sources": [
     "https://experience-suginami.tokyo/2015/09/otaguro-park/",
     "https://experience-suginami.tokyo/ogikubo/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11657218",
@@ -328,15 +340,16 @@
    "why": "A spacious, quiet shrine a short walk north of Asagaya Station, known for a rite against eight misfortunes found nowhere else in Japan.",
    "do": [
     "Visit the outdoor Noh stage",
-    "Join the cherry blossom party in late March",
-    "See festival food stalls in autumn"
+    "Stroll the quiet shrine grounds",
+    "Eat at festival stalls in autumn"
    ],
    "best": "Late March for the cherry blossom party",
    "visit": "30 min",
    "sources": [
     "https://experience-suginami.tokyo/2015/12/shinmeigu-shrine/",
     "https://www.gltjp.com/ja/article/item/10752"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q30266015",
@@ -366,16 +379,16 @@
    "cat": "nature",
    "why": "Brick gate and office survive from the government silk research institute that once stood here, around a pond and waterfall.",
    "do": [
-    "See the brick gate and office of the old silk institute",
-    "Walk the pond and 30-metre waterfall",
-    "Relax by the pond in any season"
+    "Walk the pond and waterfall",
+    "See the brick gate and old silk institute office"
    ],
    "best": "Spring for blossom, autumn for foliage",
    "visit": "30 min",
    "tip": "One minute from Higashi-Kōenji Station; 17 minutes from JR Kōenji.",
    "sources": [
     "https://experience-suginami.tokyo/2016/06/sanshinomori-park/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11373756",
@@ -392,7 +405,8 @@
    "visit": "30 min",
    "sources": [
     "https://experience-suginami.tokyo/2016/06/igusa-hachimangu-shrine/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11495806",
@@ -412,8 +426,8 @@
    "cat": "religious",
    "why": "The old Imagawa clan temple, founded in 1597, with the clan's graves, a koi pond, bamboo grove and an 80-year-old weeping cherry.",
    "do": [
-    "Visit the Imagawa clan graves",
-    "Walk the bamboo grove and pond",
+    "See the Imagawa clan graves",
+    "Walk the bamboo grove and koi pond",
     "Ring the bell on New Year's Eve"
    ],
    "best": "Spring for the weeping cherry, or New Year's Eve",
@@ -421,7 +435,8 @@
    "sources": [
     "https://suginamigaku.org/2019/02/kansenji.html",
     "https://www.city.suginami.tokyo.jp/s113/7424.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q29408066",
@@ -445,7 +460,8 @@
    "sources": [
     "https://experience-suginami.tokyo/2016/01/a-san-no-niwa/",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:saitamasapartment",
@@ -475,7 +491,8 @@
    "tip": "The second floor is not open to visitors.",
    "sources": [
     "https://experience-suginami.tokyo/2020/10/gengi-sambo-kadokawa-garden/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n4861418134",
@@ -513,7 +530,7 @@
    "img": "Asagaya nakasugidori.JPG",
    "why": "A station town of covered shopping arcades, wagashi sweet shops and jazz bars, with Tanabata decorations filling the Pearl Center each August.",
    "do": [
-    "Browse the Pearl Center arcade south",
+    "Browse the Pearl Center arcade",
     "Eat sweets and taiyaki in the arcade",
     "Drink on Star Road north of the station"
    ],
@@ -523,7 +540,8 @@
     "https://experience-suginami.tokyo/asagaya/",
     "https://experience-suginami.tokyo/2015/09/asagaya-pearl-center/",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -539,8 +557,8 @@
    "why": "An old-town station area with Tokyo's densest cluster of antique shops, plus galleries, old cafes and street bars on the south side.",
    "do": [
     "Browse antique shops north-west of the station",
-    "Find a small gallery or old cafe",
-    "Eat and drink along Yanagi Koji at night"
+    "Eat and drink along Yanagi Koji at night",
+    "Find galleries and kissaten on the south side"
    ],
    "best": "Afternoons, avoiding weekends when some antique shops shut",
    "visit": "2-3 hours",
@@ -548,7 +566,8 @@
     "https://experience-suginami.tokyo/nishi-ogikubo/",
     "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide",
     "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -572,7 +591,8 @@
     "https://experience-suginami.tokyo/ogikubo/",
     "https://experience-suginami.tokyo/2016/08/harukiya/",
     "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -587,16 +607,16 @@
    "img": "Hikawa jinja koenjiminami suginami tokyo.JPG",
    "why": "A shrine by Koenji Station holding Japan's only weather shrine, where visitors pray for fine days with geta-shaped prayer tablets.",
    "do": [
-    "Pray for good weather at Kisho Shrine",
-    "See cherry blossoms in the grounds",
-    "Find festival food stalls in summer"
+    "Pray for good weather with geta prayer tablets",
+    "Stroll the shrine grounds under the cherries"
    ],
    "best": "Late March for cherry blossoms, late August for Awa-Odori",
    "visit": "30 min",
    "sources": [
     "https://experience-suginami.tokyo/2016/11/hikawa-shrine/",
     "https://ja.wikipedia.org/wiki/氷川神社_(杉並区)"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -612,13 +632,14 @@
    "why": "A quiet shrine with one of Tokyo's three dragon-carved stone torii gates, an ascending and a descending dragon carved in its pillars.",
    "do": [
     "Study the dragon carvings on the stone torii",
-    "See the large bell hung in the zuishinmon gate"
+    "See the large bell in the zuishinmon gate"
    ],
    "visit": "30 min",
    "sources": [
     "https://experience-suginami.tokyo/2016/11/mabashi-inari-shrine/",
     "https://ja.wikipedia.org/wiki/馬橋稲荷神社"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -642,7 +663,8 @@
    "sources": [
     "https://experience-suginami.tokyo/2015/12/zenpukuji-river-park/",
     "https://ja.wikipedia.org/wiki/善福寺川緑地"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -661,7 +683,8 @@
    "tip": "Closed Mondays.",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/tensuke"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -676,12 +699,82 @@
    "why": "An Ogikubo ramen shop opened in 1949 serves quintessential Tokyo chuka soba blending chicken and fish stock with soy sauce.",
    "do": [
     "Eat chuka soba",
-    "Try wontonmen or chashumen",
-    "Find it off the Ogikubo Station north exit"
+    "Try wontonmen or chashumen"
    ],
    "visit": "30 min",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/harukiya"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "level": "rich",
+   "name": "Nakano Kotobukiyu Onsen",
+   "local": "中野寿湯温泉",
+   "cat": "entertainment",
+   "lat": 35.7112044,
+   "lon": 139.6670757,
+   "coords": "https://www.openstreetmap.org/way/587078976",
+   "why": "A high-ceilinged neighbourhood sento near Nakano Station uses natural onsen water and adds a sauna and cold bath, with a spacious lobby for resting after bathing.",
+   "do": [
+    "Bathe in the natural onsen water",
+    "Take the sauna and cold bath",
+    "Rest in the spacious lobby afterwards"
+   ],
+   "best": "Evenings from 16:00",
+   "visit": "1-2 hours",
+   "tip": "Closed Tuesdays; bathing runs 16:00-24:30",
+   "hours": "16:00-24:30, closed Tue",
+   "sources": [
+    "https://www.1010.or.jp/map/item/item-cnt-375",
+    "https://www.openstreetmap.org/way/587078976"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "level": "some",
+   "name": "Soleil Kissaten",
+   "local": "それいゆ",
+   "cat": "food",
+   "geocode": "それいゆ",
+   "why": "Founded in 1965, this Nishi-Ogikubo kissaten still brews coffee in a roughly 50-year-old siphon apparatus, serving napolitan, morning sets and cakes from founding recipes.",
+   "do": [
+    "Drink slow water-dripped coffee at the counter",
+    "Eat napolitan or a morning toast set",
+    "Choose a cake from the showcase"
+   ],
+   "best": "Morning, for a toast morning set",
+   "visit": "1 hour",
+   "tip": "Hours vary and closing days are irregular, so check first",
+   "hours": "10:00-20:00, Sun to 17:00",
+   "sources": [
+    "https://rurubu.jp/andmore/article/24461",
+    "https://www.suginamigaku.org/2025/05/soleil.html"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "level": "some",
+   "name": "Yakitori Taisho",
+   "local": "焼鳥大将",
+   "cat": "food",
+   "geocode": "大将 高円寺",
+   "why": "A Koenji yakitori shop loved locally for 40 years grills skewers over binchotan charcoal, using a secret tare sauce replenished for 40 years.",
+   "do": [
+    "Eat binchotan-grilled yakitori skewers",
+    "Order the house tare-glazed skewers"
+   ],
+   "best": "Evenings from 15:00 on weekdays",
+   "visit": "1 hour",
+   "tip": "The main shop closes Wednesdays and opens at 15:00 on weekdays",
+   "hours": "Main shop 15:00-24:00 weekdays, 14:00-24:00 weekends, closed Wed",
+   "sources": [
+    "https://koenji-yakitori.com/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
    ]
   }
  ]

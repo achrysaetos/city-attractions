@@ -15,7 +15,7 @@
    "cat": "nature",
    "why": "A reclaimed bayfront park built to restore Tokyo Bay habitat, with tidal flats, a bird sanctuary, beaches and lawns across the water from Tokyo Disney Resort.",
    "do": [
-    "Walk the trails and beaches facing Tokyo Bay",
+    "Walk trails and beaches facing Tokyo Bay",
     "Visit the Sea Bird Sanctuary marshes",
     "See sunset from the Crystal View observatory"
    ],
@@ -26,7 +26,8 @@
     "https://www.japan-guide.com/e/e3024.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/kasai/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11424081",
@@ -48,7 +49,8 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/East",
     "https://www.chikahaku.jp/en/musguide.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11534647",
@@ -59,8 +61,8 @@
    "why": "A shitamachi neighbourhood preserved around a temple approach of dango shops and river-fish restaurants, and the home town of Tora-san in the Otoko wa Tsurai yo films.",
    "do": [
     "Snack along the Taishakuten approach street",
-    "Visit Taishakuten and its wood carvings",
-    "Walk to the Edogawa riverbank and ferry"
+    "Eat river fish in the temple town",
+    "Walk to the Edogawa ferry landing"
    ],
    "best": "Late morning, when the approach shops are open",
    "visit": "Half a day",
@@ -69,7 +71,8 @@
     "https://www.japan-guide.com/e/e3047.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q10895707",
@@ -88,7 +91,8 @@
    "sources": [
     "https://www.city.arakawa.tokyo.jp/a020/foreign/en/240015.html",
     "https://en.wikipedia.org/wiki/J%C5%8Dkan-ji"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q901219",
@@ -99,8 +103,8 @@
    "why": "A 117-metre wheel over Tokyo Bay whose cabins look toward Tokyo Disneyland and, on clear days, Mt Fuji, with diamond and flower light shows after dark.",
    "do": [
     "Ride the full turn over Tokyo Bay",
-    "Look for Mt Fuji on a clear day",
-    "Ride after dark for the light show"
+    "Ride after dark for the light show",
+    "Look for Mt Fuji on a clear day"
    ],
    "best": "Clear days and after dark",
    "visit": "30 min",
@@ -110,7 +114,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3024.html",
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11608171",
@@ -121,8 +126,8 @@
    "why": "One of the Kantō region's great Shingon temples, founded by tradition in 826 and busy year-round with seasonal festivals, flower displays and stalls on the approach.",
    "do": [
     "Pray at the main hall and washing Jizō",
-    "See seasonal flowers in the grounds",
-    "Eat street snacks on the temple approach"
+    "Eat street snacks on the temple approach",
+    "See seasonal flowers in the grounds"
    ],
    "best": "The 21st of the month, a traditional festival day",
    "visit": "1 hour",
@@ -132,7 +137,8 @@
     "https://www.gotokyo.org/en/spot/615/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/East",
     "https://www.adachikanko.net/en/recommend/nishiaraidaishi_hana"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q8193312",
@@ -142,14 +148,15 @@
    "cat": "architecture",
    "why": "A 1989 martial arts hall by Kijō Rokkaku, its diamond-patterned exterior meant to evoke a human-made mountain meeting sea and sky.",
    "do": [
-    "View the diamond-patterned exterior from Higashi-Ayase Park",
-    "Pass through the hall's open passageway"
+    "View the diamond-patterned exterior from the park",
+    "Walk through the open passageway"
    ],
    "visit": "30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/East",
     "https://spopita.jp/buraristadium/article03"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q17191904",
@@ -159,15 +166,16 @@
    "cat": "entertainment",
    "why": "A small ward amusement park that reopened after renovation in 2022, with classic rides, an animal plaza and a cafe made from recycled trains.",
    "do": [
-    "Ride the renovated Ferris wheel and trains",
+    "Ride the Ferris wheel and park trains",
     "Meet animals in the Animal Plaza",
-    "Play in the indoor playground and splash zone"
+    "Play in the indoor playground and splash pad"
    ],
    "best": "On fine days with small children",
    "visit": "2–3 hours",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/nippori/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11442008",
@@ -183,8 +191,8 @@
    "why": "A bonsai garden built around a traditional house by master Kunio Kobayashi, holding over 1,000 trees in a courtyard and tokonoma alcoves.",
    "do": [
     "Walk the bonsai courtyard garden",
-    "See the old pine in front of the house",
-    "Join a hands-on bonsai workshop"
+    "Join a hands-on bonsai workshop",
+    "See prize pines in the tokonoma alcoves"
    ],
    "visit": "1–2 hours",
    "hours": "10:00–17:00, closed Mon",
@@ -192,7 +200,8 @@
     "https://en.wikipedia.org/wiki/Shunkaen_Bonsai_Museum",
     "https://www.gotokyo.org/en/workshop/sd032/index.html",
     "http://www.kunio-kobayashi.com/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3137192",
@@ -214,7 +223,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3047.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3541303",
@@ -226,14 +236,15 @@
    "do": [
     "Walk the pond and canal paths",
     "See the iris garden in June",
-    "Look for birds in the sanctuary areas"
+    "Watch for birds in the sanctuary areas"
    ],
    "best": "June, during the iris festival",
    "visit": "2–3 hours",
    "sources": [
     "https://www.gotokyo.org/en/spot/1114/index.html",
     "https://en.wikipedia.org/wiki/Mizumoto_Park"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q20043132",
@@ -244,8 +255,8 @@
    "why": "The moated, thatched house of a village head family that developed Ichinoe, kept with its woods, garden and storehouse as it stood in the Edo period.",
    "do": [
     "Walk through the thatched main house",
-    "See the moat, woods and garden",
-    "Ask the caretaker for an explanation"
+    "Tour the moat, garden and storehouse",
+    "Ask the caretaker about the house"
    ],
    "visit": "30–60 min",
    "tip": "Admission is ¥100 and the house closes on Mondays.",
@@ -254,7 +265,8 @@
    "sources": [
     "https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/nanushi-yashiki/info.html",
     "https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/nanushi-yashiki/visit.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q49509425",
@@ -279,7 +291,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3047.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11488086",
@@ -300,8 +313,8 @@
    "why": "Tokyo's last traditional hand-rowed river crossing, poled across the Edogawa by a rower as it has been since the Edo period.",
    "do": [
     "Cross the Edogawa by hand-rowed ferry",
-    "Ride back and forth for the river crossing",
-    "Walk the riverbank paths near the landing"
+    "Ride back across for the return trip",
+    "Walk the riverbank paths by the landing"
    ],
    "best": "Spring to autumn weekends, outside the winter weekday closure",
    "visit": "30 min",
@@ -312,7 +325,8 @@
     "https://www.japan-guide.com/e/e3047.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11394886",
@@ -338,7 +352,7 @@
    "why": "A free neighborhood zoo in Gyōsen Park with red pandas, penguins and prairie dogs, plus a petting corner for rabbits, guinea pigs, goats and sheep.",
    "do": [
     "See red pandas, penguins and prairie dogs",
-    "Meet rabbits and guinea pigs in the petting corner"
+    "Pet rabbits and guinea pigs in the petting corner"
    ],
    "visit": "1 hour",
    "hours": "10:00–16:30 Tue–Fri, 9:30–16:30 weekends and holidays, closed Mon",
@@ -346,7 +360,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/706/index.html",
     "https://www.gotokyo.org/en/destinations/eastern-tokyo/kasai/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3193657",
@@ -366,7 +381,7 @@
    "cat": "museum",
    "why": "A museum of the Otoko wa Tsurai yo films with stage sets and props, a model of 1950s Shibamata and exhibits on how the series was made.",
    "do": [
-    "See the film sets and props",
+    "See film sets and props from the series",
     "Find the 1950s Shibamata miniature",
     "Learn how the Tora-san films were made"
    ],
@@ -377,7 +392,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3047.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11632258",
@@ -397,9 +413,9 @@
    "cat": "nature",
    "why": "The last restored garden from Horikiri's Edo-period iris gardens, planted with about 6,000 irises of some 200 varieties and free to enter.",
    "do": [
-    "See the iris beds at peak bloom",
-    "Walk the garden bridges and paths",
-    "Have tea at the Seikan-tei teahouse"
+    "Walk the garden bridges and iris beds",
+    "Have tea at the Seikan-tei teahouse",
+    "See about 6,000 irises at peak bloom in June"
    ],
    "best": "Early to mid-June, during the iris festival",
    "visit": "1 hour",
@@ -409,7 +425,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/860/index.html",
     "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q97203464",
@@ -439,7 +456,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/380/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/kita-senju/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11486501",
@@ -465,7 +483,8 @@
    "sources": [
     "https://kikismuseum.jp/guide/",
     "https://kikismuseum.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q134972437",
@@ -476,13 +495,14 @@
    "why": "A manga museum in a police-box exterior near Kameari Station, opened in 2025 to show items and experiences from the long-running Kochikame comic.",
    "do": [
     "Explore the police-box themed floors",
-    "See items from the Kochikame manga",
+    "See original items from the Kochikame manga",
     "Walk to nearby Katori Shrine"
    ],
    "visit": "1 hour",
    "sources": [
     "https://ja.wikipedia.org/wiki/こち亀記念館"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11370961",
@@ -492,15 +512,16 @@
    "cat": "nature",
    "why": "The park named in the Kochikame manga, with bronze statues of Ryo-san by the entrance and a bench statue for photos.",
    "do": [
-    "Pose with the Double Peace Ryo-san statue",
-    "Sit beside the bench statue of Ryo-san",
+    "Pose with the Ryo-san statues at the gate",
+    "Sit on the bench beside Ryo-san",
     "See the Yoshino cherry trees in spring"
    ],
    "visit": "30 min",
    "sources": [
     "https://www.gltjp.com/en/directory/item/11183/",
     "https://www.gotokyo.org/en/spot/1228/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q97206336",
@@ -511,13 +532,14 @@
    "why": "A temple known for its Shibare Jizō, where visitors tie a rope to pray for a wish and return to untie it when the wish comes true.",
    "do": [
     "Tie a rope at the Shibare Jizō",
-    "Untie a rope for a granted wish",
+    "Untie your rope when a wish comes true",
     "Walk the quiet temple grounds"
    ],
    "visit": "30 min",
    "sources": [
     "https://ja.wikipedia.org/wiki/南蔵院_(葛飾区東水元)"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11621071",
@@ -583,7 +605,7 @@
    "img": "An overview of sekido museum of art senju tokyo 2014.jpg",
    "why": "A hexagonal copper-roofed, brick-tiled building in Senju holding world ceramics, tea utensils, Buddhist sculpture, lacquer and bronze from one collector.",
    "do": [
-    "See ceramics and tea ware from around the world",
+    "See world ceramics and tea ware",
     "Look up at the hexagonal brick building",
     "Rest in the museum tea room"
    ],
@@ -594,7 +616,8 @@
    "sources": [
     "https://sekido-museum.jp/",
     "https://sekido-museum.jp/about/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n4437654809",
@@ -629,9 +652,9 @@
    "cat": "museum",
    "why": "Fourteen themed exhibits trace director Yoji Yamada's life and work next door to the Tora-san Museum, with film-set photos and documents spanning 50 years.",
    "do": [
-    "See photos and documents from Yamada film sets",
+    "See photos and documents from film sets",
     "Watch trailers in the Shibamata Cinema corner",
-    "Enter on the combined ticket with the Tora-san Museum"
+    "Enter on the combined ticket with Tora-san Museum"
    ],
    "visit": "30 min",
    "tip": "Closed the third Tuesday of each month and for three days in December.",
@@ -641,7 +664,8 @@
     "https://www.gotokyo.org/en/spot/1243/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html",
     "https://www.japan-guide.com/e/e3047.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w236559642",
@@ -653,7 +677,7 @@
    "why": "Japan's first modern sewage pumping station, a red-brick 1922 plant whose grit chambers, vaulted sewer channels and pump hall survive as a national Important Cultural Property.",
    "do": [
     "Tour the red-brick pump hall",
-    "Descend into the old sewer channels",
+    "Descend into the vaulted sewer channels",
     "See the grit chambers and screens"
    ],
    "visit": "90 min",
@@ -663,7 +687,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/1072/index.html",
     "https://www.mlit.go.jp/sogoseisaku/region/infratourism/en/infralist/tokyo/index02.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n13591485493",
@@ -710,14 +735,15 @@
    "do": [
     "Browse fabric shops from Nippori Station",
     "Buy buttons and sewing notions",
-    "Look for traditional Japanese-motif cloth"
+    "Look for Japanese-motif cloth"
    ],
    "visit": "1–2 hours",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/nippori/index.html",
     "https://www.nippori-senigai.com/en/about/",
     "https://en.wikivoyage.org/wiki/Tokyo/East"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -734,7 +760,7 @@
    "do": [
     "Watch bluefin tuna circle the main tank",
     "See penguins above and below the water",
-    "Find Tokyo Bay and Ogasawara species"
+    "Find Tokyo Bay species in the tanks"
    ],
    "visit": "1–2 hours",
    "tip": "The aquarium closes on Wednesdays.",
@@ -743,7 +769,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/52/index.html",
     "https://www.japan-guide.com/e/e3024.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -758,8 +785,8 @@
    "coords": "https://www.wikidata.org/wiki/Q105699096",
    "why": "Tokyo's dedicated wholesale fish market in Senju, where market days open the wholesale floor and the market's own restaurants serve morning and lunch crowds.",
    "do": [
-    "Buy fish and produce on market day",
     "Eat breakfast in the market restaurants",
+    "Buy fish and produce on market day",
     "Browse dried fish and processed foods"
    ],
    "best": "The second Saturday of odd months, for Adachi Market Day",
@@ -768,7 +795,8 @@
    "sources": [
     "https://adachi-shijyo.or.jp/",
     "https://en.japantravel.com/tokyo/tokyo-s-adachi-city-ward/60179"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -784,14 +812,15 @@
    "why": "The first post town on the Nikkō road out of Edo, where Shukubamachi-dori and shotengai arcades still line up shops, izakaya and old houses near the station.",
    "do": [
     "Walk Shukubamachi-dori shotengai",
-    "Explore alleys and old merchant houses",
-    "Eat and drink in the evening shotengai"
+    "Eat and drink in the evening arcades",
+    "Explore alleys and old merchant houses"
    ],
    "best": "Evening, when the shopping streets fill with diners",
    "visit": "2–3 hours",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/kita-senju/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -807,15 +836,16 @@
    "why": "About a thousand cherry trees of some 30 varieties along two kilometres of Arakawa super-levee, planted as the embankment was rebuilt and celebrated at a spring festival.",
    "do": [
     "Walk the cherry rows on the Arakawa levee",
-    "Join the Komatsugawa Senbon Sakura festival",
-    "See the riverside flower beds"
+    "Join the spring Senbon Sakura festival",
+    "See riverside flower beds in bloom"
    ],
    "best": "Spring, during the Senbon Sakura festival",
    "visit": "1 hour",
    "sources": [
     "https://www.city.edogawa.tokyo.jp/e016/sports/kankomidokoro/edogawa100/edogawarashisa/midori_kouen/008.html",
     "https://ja.wikipedia.org/wiki/小松川千本桜"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -836,7 +866,8 @@
    "sources": [
     "https://www.city.edogawa.tokyo.jp/e016/sports/kankomidokoro/edogawa100/edogawarashisa/mizube/047.html",
     "https://ja.wikipedia.org/wiki/新川千本桜"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -856,7 +887,8 @@
    "visit": "30 min",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -871,7 +903,7 @@
    "coords": "https://www.wikidata.org/wiki/Q85872174",
    "why": "The observation room of Tower Hall Funabori, 103 metres up a ward hall tower, with a 360-degree panorama over Edogawa and its rivers.",
    "do": [
-    "Ride the observation elevator to the top floor",
+    "Ride the observation elevator to the top",
     "Look out over the Edogawa and Arakawa rivers",
     "Return after dark for the night view"
    ],
@@ -881,7 +913,8 @@
    "hours": "9:00–21:30 observation elevator",
    "sources": [
     "https://www.towerhall.jp/facility/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": null,
@@ -899,7 +932,127 @@
    "visit": "1 hour",
    "sources": [
     "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
-   ]
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Nippori Saito-yu",
+   "local": "日暮里斉藤湯",
+   "cat": "entertainment",
+   "geocode": "日暮里斉藤湯",
+   "why": "A neighbourhood sentō three minutes from Nippori Station, with soft-water baths, a high-density carbonated bath and an open-air rock bath.",
+   "do": [
+    "Soak in the high-density carbonated bath",
+    "Try the open-air rock and silk baths",
+    "Drink a beer in the lobby after bathing"
+   ],
+   "best": "Evenings after Fabric Town, closed Fridays",
+   "visit": "1 hour",
+   "tip": "Wash before entering the tubs and keep towels out of the bathwater.",
+   "hours": "14:00–23:30, closed Fri",
+   "sources": [
+    "https://saitoyu.com/",
+    "https://www.1010.or.jp/map/item/item-cnt-118"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ume-no-yu",
+   "local": "梅の湯",
+   "cat": "entertainment",
+   "geocode": "北千住梅の湯",
+   "why": "A miyazukuri sentō one minute from Kita-Senju Station, with a Mt Fuji painting over the tubs and hot well water in a kept Shōwa-era bathhouse.",
+   "do": [
+    "Bathe in the hot well-water tubs",
+    "See the Mt Fuji painting over the bath",
+    "Buy a bottled drink after bathing"
+   ],
+   "best": "Weekday evenings; closed irregularly, mainly Sundays",
+   "visit": "30–60 min",
+   "tip": "Shampoo and body soap are provided free in the washing area.",
+   "hours": "16:00–23:30, weekends and holidays to 23:00",
+   "sources": [
+    "https://www.1010.or.jp/map/item/item-cnt-196",
+    "https://www.1010.or.jp/mag-tokyosento-ad_umenoyu/",
+    "https://www.adachikanko.net/recommend/%E3%81%82%E3%81%A3%E3%81%9F%E3%81%BE%E3%82%8A%E3%81%9F%E3%81%84%E6%97%A5%E3%81%AF%E5%8D%83%E4%BD%8F"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Uchida",
+   "local": "宇ち多゛",
+   "cat": "food",
+   "geocode": "宇ち多゛",
+   "why": "A motsu-yaki counter founded in 1946 in Tateishi's Nakamise arcade, where regulars order pork offal skewers by cut, seasoning and doneness at top volume.",
+   "do": [
+    "Eat motsu skewers by cut, tare or salt",
+    "Drink umewari plum spirits at the counter",
+    "Queue early for the Saturday morning session"
+   ],
+   "best": "Weekdays from 14:00; Saturday morning session draws a queue",
+   "visit": "1 hour",
+   "tip": "No menu, no photos inside except food, and keep talking to a minimum.",
+   "hours": "Mon–Fri 14:00–19:00, Sat 10:00–12:00, closed Sun and holidays",
+   "sources": [
+    "https://rocketnews24.com/2026/08/17/2786630/",
+    "https://ja.wikipedia.org/wiki/立石_(葛飾区)"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kawachiya",
+   "local": "川千家",
+   "cat": "food",
+   "geocode": "川千家",
+   "why": "An eel and carp restaurant founded in 1779 on the Taishakuten approach in Shibamata, serving unajū and hitsumabushi beside a koi garden.",
+   "do": [
+    "Eat unajū eel glazed with the house sauce",
+    "Try carp arai sashimi and simmered carp",
+    "Walk the koi garden after the meal"
+   ],
+   "best": "Open daily except Tuesdays, 11:00–18:00",
+   "visit": "1 hour",
+   "tip": "The dining hall is entered from the temple-approach side; group rooms are upstairs.",
+   "hours": "11:00–18:00, closed Tue",
+   "sources": [
+    "https://www.gltjp.com/ja/directory/item/11181/",
+    "https://kawachiya.foodre.jp/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q11629467",
+   "verdict": "gem",
+   "name": "Nishi-Kasai Little India",
+   "local": "西葛西リトルインディア",
+   "cat": "food",
+   "lat": 35.664683,
+   "lon": 139.858992,
+   "coords": "https://www.wikidata.org/wiki/Q11629467",
+   "why": "Around Nishi-Kasai Station, home cooking from North and South India is served alongside Indian sweet shops and spice grocers in Japan's largest Indian community.",
+   "do": [
+    "Eat North Indian curry near the station",
+    "Try South Indian dosa and street snacks",
+    "Buy Indian sweets and spices to take away"
+   ],
+   "best": "Lunch and early evening around Nishi-Kasai Station",
+   "visit": "2–3 hours",
+   "tip": "Start at the station rainbow street, where Indian shops cluster in the UR housing blocks.",
+   "sources": [
+    "https://www.tokyo-np.co.jp/article/324631",
+    "https://note.ur-net.go.jp/n/nda6db7d86f80",
+    "https://ja.wikipedia.org/wiki/西葛西"
+   ],
+   "level": "rich"
   }
  ]
 }

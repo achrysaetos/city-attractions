@@ -1,0 +1,443 @@
+{
+  "levels": [
+    {
+      "id": "Q18226437",
+      "name": "Guangfulin Cultural Relics Park",
+      "level": "some",
+      "do": [
+        "Explore relics in the Archaeological Museum",
+        "Walk into the partly submerged Cultural Museum",
+        "Visit temples and folk halls around the lakeside park"
+      ]
+    },
+    {
+      "id": "Q30191",
+      "name": "Thames Town",
+      "level": "some",
+      "do": [
+        "Browse Zhongshuge bookstore in Thames Town",
+        "Walk the cobbled lanes and church square",
+        "Stroll the lakeside promenade"
+      ]
+    },
+    {
+      "id": "Q18595959",
+      "name": "Songjiang Mosque",
+      "level": "look",
+      "do": [
+        "See Ming and Yuan halls with Arabic calligraphy",
+        "Look at Chinese-style halls and the gate tower"
+      ]
+    },
+    {
+      "id": "Q5443436",
+      "name": "Fengjing Ancient Town",
+      "level": "rich",
+      "do": [
+        "Ride a canal boat through the old town",
+        "Make folk handicrafts in the lanes",
+        "Eat pork trotter and Zhuangyuan cake specialties"
+      ]
+    },
+    {
+      "id": "Q7495625",
+      "name": "Sheshan",
+      "level": "some",
+      "do": [
+        "Climb West Sheshan forest paths to the summit",
+        "Walk shaded forest trails on both hills",
+        "Watch sunset from the summit after the climb"
+      ]
+    },
+    {
+      "id": "Q855246",
+      "name": "Shanghai Happy Valley",
+      "level": "rich",
+      "do": [
+        "Ride the Diving Coaster and Fireball wooden coaster",
+        "Watch circus and stunt shows in the themed zones",
+        "Play through seven themed amusement areas"
+      ]
+    },
+    {
+      "id": "Q21817068",
+      "name": "Legoland Shanghai Resort",
+      "level": "rich",
+      "do": [
+        "Try interactive rides and shows across eight areas",
+        "Ride the Big Lego Coaster with the family",
+        "See Lego replicas of China in Miniland"
+      ]
+    },
+    {
+      "id": "Q11084700",
+      "name": "Fangta Park",
+      "level": "some",
+      "do": [
+        "Stroll the historic garden around the square pagoda",
+        "See the carved brick screen wall and old halls",
+        "Cross the old stone bridge in the garden"
+      ]
+    },
+    {
+      "id": "Q136439846",
+      "name": "Sijing Night Market",
+      "level": "rich",
+      "do": [
+        "Eat stall to stall through 100 food stalls",
+        "Try grilled skewers, duck neck and barbecue",
+        "Sip rice wine and shaved ice between stalls"
+      ]
+    },
+    {
+      "id": "Q11076639",
+      "name": "Huzhu Pagoda",
+      "level": "look",
+      "do": [
+        "Climb Tianma Hill to the leaning pagoda",
+        "Look at the ruined tower leaning 7.1 degrees"
+      ]
+    },
+    {
+      "id": "Q51844",
+      "name": "Donglin Temple",
+      "level": "some",
+      "do": [
+        "See the thousand-armed Guanyin in the main hall",
+        "Toss coins to the copper fish in the courtyard",
+        "Look at bronze doors with Buddha reliefs"
+      ]
+    },
+    {
+      "id": "Q2330137",
+      "name": "Sheshan Basilica",
+      "level": "some",
+      "do": [
+        "Climb the Stations of the Cross path uphill",
+        "Look inside the granite basilica",
+        "See the bronze Madonna on the bell tower"
+      ]
+    },
+    {
+      "id": "Q8075048",
+      "name": "Zuibai Pond Garden",
+      "level": "some",
+      "do": [
+        "Walk corridors and pavilions around the lotus pond",
+        "See peonies in spring and lotus in summer",
+        "Browse the painting museum inside the garden"
+      ]
+    },
+    {
+      "id": "wv:jinshanzuifishingvillage",
+      "name": "Jinshanzui Fishing Village",
+      "level": "rich",
+      "do": [
+        "Eat seafood-speciality dishes in the village",
+        "Drink tea in village teahouses",
+        "Visit the small fishery and folk museums"
+      ]
+    },
+    {
+      "id": "Q894641",
+      "name": "Shanghai Chenshan Botanical Garden",
+      "level": "some",
+      "do": [
+        "Walk more than 20 specialised garden areas",
+        "Climb Chenshan hill inside the botanical garden",
+        "See Victoria water lilies flower at dusk"
+      ]
+    },
+    {
+      "id": "Q20062680",
+      "name": "Xilin Chan Temple",
+      "level": "some",
+      "do": [
+        "Stroll the temple garden around Yuanying Pagoda",
+        "Touch fish in the crowded temple pond",
+        "Look up at the 46.5-metre pagoda"
+      ]
+    },
+    {
+      "id": "w394889609",
+      "name": "Bihaijinsha Beach",
+      "level": "rich",
+      "do": [
+        "Swim in the shallow beach water area",
+        "Try sailing, kayaking or windsurfing in summer",
+        "Eat at beachside restaurants in the resort"
+      ]
+    },
+    {
+      "id": "wv:citybeach",
+      "name": "Jinshan City Beach",
+      "level": "rich",
+      "do": [
+        "Walk the 1.7-kilometre silver seaside walkway",
+        "Sail or ride a water bike in summer",
+        "Swim in the floating pool off the beach"
+      ]
+    },
+    {
+      "id": "Q11062663",
+      "name": "Zhuanghang Old Street",
+      "level": "some",
+      "do": [
+        "Walk the old street along the Nanqiaotang River",
+        "Cross stone bridges over the river lanes",
+        "Eat local Zhuanghang dishes in town"
+      ]
+    },
+    {
+      "id": "r20263193",
+      "name": "Shanghai Haiwan National Forest Park",
+      "level": "rich",
+      "do": [
+        "Ride forest karts and amusement rides in the park",
+        "Cruise or try water sports on the lakes",
+        "Walk the 40,000-tree plum garden"
+      ]
+    },
+    {
+      "id": "Q10886470",
+      "name": "Sheshan Observatory",
+      "level": "look",
+      "do": [
+        "See one of China's oldest telescopes",
+        "Read museum signs on early astronomy instruments"
+      ]
+    },
+    {
+      "id": "Q11359584",
+      "name": "Shanghai Film Park",
+      "level": "some",
+      "do": [
+        "Ride the circular tram around the film sets",
+        "Walk the 1930s Nanjing Road and shikumen sets",
+        "Taste street snacks on the Nanjing Road set"
+      ]
+    },
+    {
+      "id": "wv:jinshanweiwarofresistanceheritagepark",
+      "name": "Jinshanwei War of Resistance Heritage Park",
+      "level": "some",
+      "do": [
+        "Walk monuments at the 1937 Jinshanwei landing site",
+        "Visit the war museum inside the reconstructed fort"
+      ]
+    },
+    {
+      "id": "w1377740149",
+      "name": "Shanghai Blooming Garden",
+      "level": "some",
+      "do": [
+        "Walk Flower Sea poppy fields in spring",
+        "Walk the plum garden in winter blossom",
+        "Watch birds in the wetlands"
+      ]
+    },
+    {
+      "id": "w413325154",
+      "name": "Yuehu Sculpture Park",
+      "level": "some",
+      "do": [
+        "Walk four seasonal shores around Moon Lake",
+        "Find sculptures along the lakeshore paths"
+      ]
+    },
+    {
+      "id": "w597720131",
+      "name": "Shanghai Urban Vegetable Garden",
+      "level": "rich",
+      "do": [
+        "Plant and taste vegetables hands-on",
+        "Ride the mini train through the gardens",
+        "Try off-road go-karting and playgrounds"
+      ]
+    },
+    {
+      "id": "Q10942310",
+      "name": "Fengxian Museum",
+      "level": "some",
+      "do": [
+        "Explore the History Hall from Neolithic onward",
+        "See the Haitang seawall hall by Jinhai Lake"
+      ]
+    },
+    {
+      "id": "wv:qingxioldstreet",
+      "name": "Qingxi Old Street",
+      "level": "some",
+      "do": [
+        "Walk the Ming-Qing style old street in Nanqiao",
+        "Drink tea in teahouses along the street",
+        "Eat local snacks from street shops"
+      ]
+    },
+    {
+      "id": "w571975492",
+      "name": "Jinshan Museum",
+      "level": "some",
+      "do": [
+        "See Liangzhu jade, stone and pottery artefacts",
+        "Look for Dong Qichang and Zhang Daqian works"
+      ]
+    },
+    {
+      "id": "wv:tenthousandbuddhapavilion",
+      "name": "Ten Thousand Buddha Pavilion",
+      "level": "some",
+      "do": [
+        "Walk wooden halls and towers built in timber",
+        "Ride the lift between pavilion floors",
+        "Eat vegetarian food in the temple restaurant"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Li Pagoda",
+      "level": "look",
+      "do": [
+        "Walk around the seven-storey brick pagoda",
+        "Look for Buddha carvings in the brickwork"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Guhua Park",
+      "level": "some",
+      "do": [
+        "Walk lakes, bridges and pavilions in the garden",
+        "See the Three Women Temple in the park"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Jinhai Lake",
+      "level": "some",
+      "do": [
+        "Walk parkland paths around the goldfish-shaped lake",
+        "Visit Fengxian Museum on the lakeshore"
+      ]
+    }
+  ],
+  "new": [
+    {
+      "id": null,
+      "verdict": "gem",
+      "name": "Jinshan Farmer Paintings Leisure Park",
+      "local": "金山农民画村",
+      "cat": "neighborhood",
+      "geocode": "金山农民画村",
+      "why": "Paintings are created and mounted by resident farmers in Zhonghong Village, where Jinshan peasant painting originated in Fengjing.",
+      "do": [
+        "Watch painters create and mount paintings",
+        "Browse certified original paintings for sale"
+      ],
+      "sources": [
+        "https://www.travelchinaguide.com/cityguides/shanghai/jinshan-district.htm",
+        "https://www.travelchinaguide.com/attraction/shanghai/fengjing-ancient-town.htm",
+        "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Huami Zhuanghang Scenic Area",
+      "local": "花米庄行",
+      "cat": "neighborhood",
+      "geocode": "花米庄行",
+      "why": "Rapeseed fields and farm tourism in Zhuanghang pair spring flower walks with local dishes, snacks and tea in a working farming town.",
+      "do": [
+        "Walk rapeseed fields in spring flower season",
+        "Taste local dishes and snacks in Zhuanghang",
+        "Drink tea in a teahouse by the fields"
+      ],
+      "best": "March to April for the rapeseed flower festival",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-CityTour/20250305/4a868eb7851348a18301dcabc48857e7.html",
+        "https://www.travelchinaguide.com/cityguides/shanghai/fengxian-district.htm"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Zhangze Lamb Food Street",
+      "local": "张泽羊肉非遗街区",
+      "cat": "food",
+      "geocode": "张泽羊肉非遗街区",
+      "why": "Long-established eateries on Zhennan Road in Yexie serve Zhangze lamb cooked by inherited techniques, often with traditional shaojiu spirits.",
+      "do": [
+        "Eat braised Zhangze lamb at old local eateries",
+        "Taste lamb dishes with traditional shaojiu",
+        "Browse the lamb restaurants along Zhennan Road"
+      ],
+      "tip": "Recommended names include Fengtiaoyushun Mutton Restaurant and Xinming Barrel Mutton.",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-CityTour/20261209/e8759afdddf94eb982de1b58c9f2741c.html"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Yexie Intangible Heritage Experience Hall",
+      "local": "叶榭非遗体验馆",
+      "cat": "museum",
+      "geocode": "叶榭非遗体验馆",
+      "why": "Hands-on workshops at No 141 Zhuting Road teach Yexie ruangao rice-cake making alongside weaving tools and folk traditions from the town.",
+      "do": [
+        "Make traditional ruangao rice cakes in a workshop",
+        "See weaving tools and handwoven fabrics on display",
+        "Eat handmade noodles at Laogalu next door"
+      ],
+      "sources": [
+        "https://english.shanghai.gov.cn/en-CityTour/20261209/e8759afdddf94eb982de1b58c9f2741c.html"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "qid": "Q16868448",
+      "verdict": "worth",
+      "name": "Playa Maya Water Park",
+      "local": "上海玛雅海滩水上公园",
+      "cat": "entertainment",
+      "lat": 31.096339,
+      "lon": 121.215071,
+      "coords": "https://www.wikidata.org/wiki/Q16868448",
+      "why": "More than 40 water attractions in Sheshan range from fast slides to calm play areas, with lights and performances on summer evenings.",
+      "do": [
+        "Ride water slides and drift attractions all day",
+        "Play in calm pools and slide areas",
+        "Watch evening lights and performances in summer"
+      ],
+      "best": "Summer evenings, when the park stays lit for shows",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-CityTour/20260812/e83f89099ae6432097bbfc0ddded3847.html",
+        "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%8E%9B%E9%9B%85%E6%B5%B7%E6%BB%A9%E6%B0%B4%E4%B8%8A%E5%85%AC%E5%9B%AD"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Chantilly Art Center",
+      "local": "香地艺术中心",
+      "cat": "museum",
+      "geocode": "香地艺术中心",
+      "why": "A renovated farmhouse art space in Chedun fields hosts rotating exhibitions and hands-on craft workshops along the Huangpu riverbank cycling route.",
+      "do": [
+        "Join hands-on craft workshops at the art center",
+        "Browse rotating exhibitions in a farmhouse gallery",
+        "Rest in reading nooks inside the art space"
+      ],
+      "sources": [
+        "https://english.shanghai.gov.cn/en-CityTour/20261119/f801a57f72c94dddb2bcccd33cce6bc6.html"
+      ],
+      "level": "some"
+    }
+  ]
+}

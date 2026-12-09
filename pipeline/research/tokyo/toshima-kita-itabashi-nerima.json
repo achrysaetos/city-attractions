@@ -10,7 +10,7 @@
    "cat": "view",
    "why": "A 251-metre observatory in the sky-park style, with clear-day views toward Mt. Fuji and a panorama of Shinjuku towers after dark.",
    "do": [
-    "Take the lift to the 60th floor",
+    "Ride the lift to the 60th-floor observatory",
     "Look for Mt. Fuji on a clear day",
     "Return after dark for the city lights"
    ],
@@ -23,7 +23,8 @@
     "https://www.gotokyo.org/en/spot/447/index.html",
     "https://www.japan-guide.com/e/e3038.html",
     "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q3082256",
@@ -35,7 +36,7 @@
    "do": [
     "Tour the Western-style mansion rooms",
     "Walk the rose terrace in May",
-    "Stroll the pond garden below"
+    "Stroll the pond garden below the mansion"
    ],
    "best": "May to early summer for roses",
    "visit": "1 hour",
@@ -46,7 +47,8 @@
     "https://www.tokyo-park.or.jp/park/format/index034.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
     "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q542366",
@@ -57,15 +59,16 @@
    "why": "Tokyo's busiest northern sub-centre, where department-store flagships, anime shops and cheap ramen lanes crowd around the station.",
    "do": [
     "Browse animate and the Otome Road shops",
-    "Eat a bowl of ramen on the east side",
-    "Ride up Sunshine 60 for the view"
+    "Eat a bowl of ramen near the east exit",
+    "Ride up Sunshine 60 for the night view"
    ],
    "visit": "Half a day",
    "tip": "Seibu is at the east exit and Tobu at the west exit, opposite to expectations.",
    "sources": [
     "https://www.japan-guide.com/e/e3038.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3541298",
@@ -75,14 +78,15 @@
    "cat": "neighborhood",
    "why": "A working neighbourhood shotengai with low prices, croquette stalls and the everyday bustle of a northern Tokyo shopping street.",
    "do": [
-    "Snack through Jujo Ginza shopping street",
-    "Buy croquettes and fried snacks",
-    "Watch taishu engeki at Shinohara Engeijo"
+    "Snack through the Jūjō Ginza shopping street",
+    "Buy croquettes and fried snacks to graze",
+    "Watch a taishu engeki show at Shinohara Engeijō"
    ],
    "visit": "1-2 hours",
    "sources": [
     "https://kanko.city.kita.lg.jp/en/oji-en"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q117148543",
@@ -93,8 +97,8 @@
    "why": "Walk-through film sets from the Harry Potter series on the former Toshimaen amusement park site, a 20-minute ride from Ikebukuro.",
    "do": [
     "Walk through recreated film sets",
-    "Try green-screen broomstick photos",
-    "Look at costumes and props on display"
+    "Pose for a green-screen broomstick photo",
+    "Examine costumes and props on display"
    ],
    "visit": "Half a day",
    "tip": "Tickets must be bought in advance for a set date and entry slot; they are not sold at the gate.",
@@ -102,7 +106,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3056.html",
     "https://www.wbstudiotour.jp/en/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q1956181",
@@ -117,7 +122,7 @@
    "cat": "historic",
    "why": "A 10-hectare tree-shaded cemetery holding the graves of Soseki, Hearn, Nagai Kafu and Manjiro, used by locals as a quiet stroll.",
    "do": [
-    "Find the graves of Soseki and Hearn",
+    "Find the graves of Sōseki and Hearn",
     "Walk the ginkgo and zelkova avenues",
     "Pick up the cemetery map before strolling"
    ],
@@ -128,7 +133,8 @@
     "https://ja.wikipedia.org/wiki/豊島区",
     "https://en.wikivoyage.org/wiki/Tokyo/Toshima",
     "https://www.city.toshima.lg.jp/132/miryoku/shiru/jinja/zoshigaya-reien.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6587321",
@@ -139,15 +145,16 @@
    "why": "The Sugamo temple of the Togenuki Jizo, where visitors wash the Arai Kannon statue and press the wet part to an ailing body part.",
    "do": [
     "Wash the Arai Kannon with a small towel",
-    "Press the towel to the painful spot",
-    "Join the festival mood on the 4th, 14th or 24th"
+    "Press the wet towel to an aching spot",
+    "Browse festival stalls on the 4th, 14th or 24th"
    ],
    "best": "Festival days: the 4th, 14th and 24th",
    "visit": "30 min",
    "sources": [
     "https://www.japan-guide.com/e/e3066.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/sugamo/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q901172",
@@ -157,9 +164,9 @@
    "cat": "nature",
    "why": "A hill park planted with about 650 cherry trees by Shogun Tokugawa Yoshimune, among Japan's first public parks and a classic hanami ground.",
    "do": [
+    "Ride the free monorail up from Ōji Station",
     "Picnic under the cherry trees in spring",
-    "Ride the free monorail up from Oji Station",
-    "Visit the Paper Museum and Shibusawa sites"
+    "Visit the Paper and Shibusawa museums"
    ],
    "best": "Late March to early April for cherry blossom",
    "visit": "1-2 hours",
@@ -169,7 +176,8 @@
     "https://www.gotokyo.org/en/spot/1191/index.html",
     "https://www.gotokyo.org/en/story/walks-and-tours/oji",
     "https://kanko.city.kita.lg.jp/en/oji-en"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11635923",
@@ -181,13 +189,14 @@
    "do": [
     "Drink in the Akabane Ichibangai alleys",
     "Stroll north to the Arakawa riverbank",
-    "Visit Asukayama Park and Oji by tram"
+    "Ride the tram to Asukayama Park in Ōji"
    ],
    "visit": "Half a day",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
     "https://www.gotokyo.org/en/spot/90/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q97211826",
@@ -202,7 +211,7 @@
    "cat": "entertainment",
    "why": "An indoor Showa-style townscape in Sunshine City built around gyoza from across Japan and a dedicated dessert alley.",
    "do": [
-    "Sample gyoza at the Gyoza Stadium",
+    "Sample gyōza at the Gyoza Stadium",
     "Graze the dessert alley shops",
     "Ride the small indoor attractions"
    ],
@@ -213,7 +222,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/626/index.html",
     "https://www.japan-guide.com/e/e3038.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11555197",
@@ -225,14 +235,15 @@
    "do": [
     "Walk the cherry-lined approach in spring",
     "Look for the bell carved with measuring designs",
-    "Visit during the Oeshiki festival in mid-October"
+    "Visit during the Ōeshiki festival in mid-October"
    ],
    "best": "Late March to early April for cherry blossom",
    "visit": "30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Toshima",
     "https://zoushigaya-mirai.tokyo/guide"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11520109",
@@ -242,13 +253,14 @@
    "cat": "religious",
    "why": "A temple tied to the Meireki fire, an inferno said to have broken out here and killed over 100,000 people, with graves of famous swordsmen and officials.",
    "do": [
-    "Find the graves of Chiba Shusaku and Toyama Kinshiro",
-    "Combine with the Sugamo shopping street and Kogan-ji Temple"
+    "Find the graves of Chiba Shūsaku and others",
+    "Stroll the precinct by the Sugamo shopping street"
    ],
    "visit": "30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11605492",
@@ -260,7 +272,7 @@
    "do": [
     "Try weekend papermaking and make a postcard",
     "Trace washi from ancient times to today",
-    "See the industrial heritage collection"
+    "See the paper industry heritage displays"
    ],
    "visit": "1 hour",
    "tip": "Papermaking classes run on weekends; postcard reception is early afternoon.",
@@ -268,7 +280,8 @@
     "https://kanko.city.kita.lg.jp/en/oji-en",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
     "https://papermuseum.jp/"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q6631678",
@@ -287,7 +300,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html",
     "https://www.gotokyo.org/en/spot/426/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q55533542",
@@ -309,7 +323,8 @@
     "https://www.gotokyo.org/en/spot/563/index.html",
     "https://jiyu.jp/en",
     "https://jiyu.jp/en/tour"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q52728642",
@@ -325,12 +340,13 @@
    "why": "A Sugamo temple where legend places the grave of Oiwa, the wronged heroine of Yotsuya Kaidan, a ghost story that was a direct inspiration for the Ring films.",
    "do": [
     "Look for the legendary grave of Oiwa",
-    "Walk over from Honmyoji Temple in Sugamo"
+    "Walk over from Honmyōji Temple in Sugamo"
    ],
    "visit": "20-30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11532638",
@@ -346,13 +362,15 @@
    "why": "A Nerima shrine famous for two zelkova trees about 800 years old, a designated natural monument, and a lively autumn festival carrying its portable shrine.",
    "do": [
     "Look up at the two 800-year-old zelkova trees",
+    "Walk the shrine grounds under the old trees",
     "Watch the autumn portable-shrine festival"
    ],
    "best": "Autumn festival season",
    "visit": "20-30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/North"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q28154514",
@@ -373,7 +391,7 @@
    "why": "One of Tokyo's largest urban parks, centred on Sanpoji and Shakujii ponds with woodland paths, waterfowl and spring cherry blossom.",
    "do": [
     "Rent a swan boat on Shakujii Pond",
-    "Walk the Sanpoji Pond woodland paths",
+    "Walk the Sanpōji Pond woodland paths",
     "Picnic under cherry trees in spring"
    ],
    "best": "Late March to early April for blossom",
@@ -382,7 +400,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/433/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11475353",
@@ -393,12 +412,13 @@
    "why": "A historic red floodgate on the Arakawa, replaced by larger blue gates, reached by a pleasant walk through the riverside park.",
    "do": [
     "Walk the riverside park to the red floodgate",
-    "Stroll the Arakawa riverbank after the floodgate"
+    "Stroll the Arakawa riverbank after the gate"
    ],
    "visit": "30 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/North"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q5158903",
@@ -417,7 +437,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/1210/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11250698",
@@ -427,8 +448,8 @@
    "cat": "entertainment",
    "why": "A rooftop aquarium above Ikebukuro where penguins glide overhead against the city skyline and jellyfish drift through a lit tunnel.",
    "do": [
-    "Watch penguins from below the overhead tank",
-    "Walk the jellyfish tunnel",
+    "Watch penguins swim overhead in the sky tank",
+    "Walk through the jellyfish tunnel",
     "See sea lions in the Aqua Ring tank"
    ],
    "visit": "1-2 hours",
@@ -439,7 +460,8 @@
     "https://www.gotokyo.org/en/spot/32/index.html",
     "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro",
     "https://www.timeout.com/tokyo/attractions/sunshine-aquarium"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11533893",
@@ -458,7 +480,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro",
     "https://ja.wikipedia.org/wiki/豊島区"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1048740",
@@ -468,8 +491,8 @@
    "cat": "museum",
    "why": "A Sunshine City museum of Mesopotamia and the ancient Near East, with touch-and-learn maps and rotating special exhibitions.",
    "do": [
-    "Try the touch-and-learn ancient maps",
-    "Browse permanent Near Eastern collections",
+    "Touch the ancient maps in the hands-on corner",
+    "Browse the permanent Near Eastern collections",
     "Catch a special exhibition in season"
    ],
    "visit": "1 hour",
@@ -478,7 +501,8 @@
    "fee": "¥900 adults (permanent collection)",
    "sources": [
     "https://aom-tokyo.com/english/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11254595",
@@ -488,15 +512,16 @@
    "cat": "museum",
    "why": "A museum on the site of Eiichi Shibusawa's former residence, displaying materials on his life and work, with the Bankoro cottage and Seien Bunko library open inside.",
    "do": [
-    "Browse displays on Shibusawa Eiichi's life and work",
-    "Step inside the Bankoro cottage and Seien Bunko",
+    "Browse displays on Shibusawa Eiichi's life",
+    "Step inside the Bankoro cottage and library",
     "Visit with Asukayama Park and the Paper Museum"
    ],
    "visit": "45 min-1 hour",
    "sources": [
     "https://www.gotokyo.org/en/story/walks-and-tours/oji",
     "https://www.shibusawa.or.jp/museum/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11367409",
@@ -516,14 +541,15 @@
    "cat": "religious",
    "why": "One of Tokyo's most important shrines, dating to the 1320s and enshrining Izanami and Amaterasu, on the north side of Asukayama Park.",
    "do": [
-    "Pass through the shrine on the north side of Asukayama Park",
-    "Visit on the way to Asukayama Park's cherry trees"
+    "Pass through the shrine by Asukayama Park",
+    "Pay respects on the way to the cherry trees"
    ],
    "visit": "20-30 min",
    "sources": [
     "https://www.gotokyo.org/en/story/walks-and-tours/oji",
     "https://en.wikipedia.org/wiki/%C5%8Cji_Shrine"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11271573",
@@ -563,7 +589,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro",
     "https://tokiwasomm.jp/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11552247",
@@ -573,14 +600,15 @@
    "cat": "neighborhood",
    "why": "The west-exit plaza of Ikebukuro, rebuilt with the ring-shaped Global Ring stage for open-air concerts and festivals.",
    "do": [
-    "Watch an open-air concert at Global Ring",
-    "Meet by the big ring after dark"
+    "Check the Global Ring stage programme",
+    "Meet by the ring in the west-exit plaza"
    ],
    "visit": "30 min",
    "tip": "Events run at various times; check the stage programme on arrival.",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11573006",
@@ -590,16 +618,17 @@
    "cat": "religious",
    "why": "A fox shrine in Oji known for its rows of fox statues and the New Year's Eve Kitsune-no-Gyoretsu parade in fox costume and makeup.",
    "do": [
-    "See the fox statues at the shrine",
-    "Join the fox parade on New Year's Eve",
-    "Get fox face painting for the parade"
+    "See the rows of fox statues at the shrine",
+    "Get fox face painting for the parade",
+    "Join the Kitsune-no-Gyoretsu parade at New Year"
    ],
    "best": "New Year's Eve for the fox parade",
    "visit": "20-30 min",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
     "https://kanko.city.kita.lg.jp/en/oji-en"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11608080",
@@ -634,8 +663,8 @@
    "cat": "religious",
    "why": "Home to the 13-metre bronze Tokyo Daibutsu, the third-largest Buddha statue in Japan when completed, in a quiet Akatsuka precinct.",
    "do": [
-    "Stand before the 13-metre bronze Buddha",
-    "Combine with Akatsuka Park nearby"
+    "Stand before the 13-metre bronze Tokyo Daibutsu",
+    "Combine with a walk in Akatsuka Park nearby"
    ],
    "visit": "30-45 min",
    "hours": "9:00-16:00, last entry 15:45",
@@ -643,7 +672,8 @@
     "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html",
     "https://itabashi-kanko.jp/see?tanslate_lng=en",
     "https://www.tokyo-daibutsu.com/"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11400774",
@@ -653,13 +683,14 @@
    "cat": "view",
    "why": "The 17th-floor observatory lobby of the Kita Ward civic tower, with views over Asukayama Park and toward the Tokyo Skytree.",
    "do": [
-    "Take in the view from the 17th-floor observatory lobby",
+    "Ride to the 17th-floor observatory lobby",
     "Look for Asukayama Park and the Tokyo Skytree"
    ],
    "visit": "15 min",
    "sources": [
     "https://kanko.city.kita.lg.jp/en/oji-en"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q9011001",
@@ -695,7 +726,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/347/index.html",
     "https://kitte-museum.jp/english/"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q116842873",
@@ -706,7 +738,7 @@
    "why": "A compact strolling garden by Mejiro Station with a pond, small waterfall, teahouse and floating pavilion in changing seasonal planting.",
    "do": [
     "Stroll to the waterfall and teahouse",
-    "Sit on the banks of the central pond",
+    "Sit by the central pond in seasonal planting",
     "Visit in weeping-cherry or maple season"
    ],
    "visit": "30-45 min",
@@ -714,7 +746,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/644/index.html",
     "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q18337440",
@@ -725,7 +758,7 @@
    "why": "An interactive museum on the Toei studio lot in Oizumi, with production drawings and cels from the studio's earliest works to today.",
    "do": [
     "Search the title panels for favourite series",
-    "See original drawings and production materials",
+    "See original drawings and production cels",
     "Browse the museum shop for studio goods"
    ],
    "visit": "1 hour",
@@ -735,7 +768,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/1697/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3915272",
@@ -746,7 +780,7 @@
    "why": "A 1907 Carpenter Gothic house built by an American missionary, the ward's oldest wooden Western-style building, preserved with its church office.",
    "do": [
     "Tour the 1907 missionary house",
-    "See the Carpenter Gothic dormers and clapboard walls",
+    "See the Carpenter Gothic dormers and clapboard",
     "Combine with Kishimojindo Temple nearby"
    ],
    "visit": "30 min",
@@ -757,7 +791,8 @@
     "https://www.city.toshima.lg.jp/bunka/bunka/shiryokan/kyusenkyoshikan/",
     "https://zoushigaya-mirai.tokyo/guide"
    ],
-   "img": "Zoshigaya Missionary Museum.jpg"
+   "img": "Zoshigaya Missionary Museum.jpg",
+   "level": "some"
   },
   {
    "id": "Q118233280",
@@ -773,14 +808,15 @@
    "why": "The world's first picture-book museum, devoted to Chihiro Iwasaki and illustrators from around the world, with a cafe facing the courtyard garden.",
    "do": [
     "See original picture-book artwork",
-    "Read in the picture-book cafe",
+    "Read picture books in the café",
     "Stroll the neighbourhood Chihiro loved"
    ],
    "visit": "1 hour",
    "sources": [
     "https://chihiro.jp/tokyo/",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6629664",
@@ -818,7 +854,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html",
     "https://www.sportsjourney.jp/routes/route-24"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q11263157",
@@ -837,7 +874,8 @@
    "sources": [
     "https://www.npb.go.jp/museum/",
     "https://kanko.city.kita.lg.jp/en/oji-en"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q97189034",
@@ -854,7 +892,8 @@
    "visit": "30-45 min",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/North"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11493944",
@@ -891,7 +930,8 @@
    "sources": [
     "https://www.gotokyo.org/en/story/walks-and-tours/oji",
     "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%8D%9A%E7%89%A9%E9%A4%A8"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11448881",
@@ -923,7 +963,8 @@
    "visit": "30 min",
    "sources": [
     "https://kanko.city.kita.lg.jp/en/oji-en"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q104696866",
@@ -975,7 +1016,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:stageup",
@@ -1097,7 +1139,8 @@
     "https://www.japan-guide.com/e/e3066.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/sugamo/index.html"
    ],
-   "img": "Sugamo Jizodori Shōtengai.jpg"
+   "img": "Sugamo Jizodori Shōtengai.jpg",
+   "level": "rich"
   },
   {
    "id": "n6534087850",
@@ -1128,7 +1171,8 @@
    "visit": "45 min-1 hour",
    "sources": [
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "w819446112",
@@ -1151,9 +1195,9 @@
    "coords": "https://www.openstreetmap.org/way/155570533",
    "why": "A 1664 Important Cultural Property hall for the goddess of safe childbirth, down a zelkova avenue with a 700-year-old ginkgo in the precinct.",
    "do": [
-    "Walk the zelkova approach from Kishibojinmae",
-    "See the 700-year-old ginkgo tree",
-    "Eat osen dango at the Daikokudo shop"
+    "Walk the zelkova approach from the tram stop",
+    "See the 700-year-old ginkgo in the precinct",
+    "Eat ōsen dango at the Daikokudo shop"
    ],
    "best": "Mid-October for the Oeshiki festival",
    "visit": "45 min – 1 hour",
@@ -1164,7 +1208,8 @@
     "https://www.gotokyo.org/en/spot/469/index.html",
     "https://zoushigaya-mirai.tokyo/guide"
    ],
-   "img": "Zoshigaya Kishimojindo.jpg"
+   "img": "Zoshigaya Kishimojindo.jpg",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1176,7 +1221,7 @@
    "why": "A free three-floor anime archive near Ikebukuro East Exit, with about 50,000 production items and a searchable database of 180,000 episodes.",
    "do": [
     "Search the anime database touch panels",
-    "See cels and production drawings in the basement",
+    "See cels and production drawings downstairs",
     "Catch the rotating special exhibition"
    ],
    "visit": "45 min – 1 hour",
@@ -1187,7 +1232,8 @@
     "https://www.gotokyo.org/en/spot/1856/index.html",
     "https://www.timeout.com/tokyo/things-to-do/anime-tokyo-station"
    ],
-   "img": "Anime Tokyo Station - 35mm Film.jpg"
+   "img": "Anime Tokyo Station - 35mm Film.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -1201,16 +1247,17 @@
    "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q7108976.json",
    "why": "Ikebukuro's female-otaku street north of Sunshine City, lined with doujinshi, manga and cosplay shops centred on the animate flagship.",
    "do": [
-    "Browse girls' manga and doujinshi shops",
-    "Visit the animate Ikebukuro flagship",
-    "Look for cosplay and game goods"
+    "Browse girls' manga and dōjinshi shops",
+    "Visit the animate Ikebukuro flagship store",
+    "Hunt for cosplay and game goods"
    ],
    "visit": "1 hour",
    "sources": [
     "https://www.japan-guide.com/e/e3038.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
    ],
-   "img": "Otome road in Ikebukuro, Tokyo, Japan.jpg"
+   "img": "Otome road in Ikebukuro, Tokyo, Japan.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -1226,7 +1273,7 @@
    "do": [
     "Graze yakitori and takoyaki stalls",
     "Eat tonkatsu at a family counter",
-    "Browse the arcade everyday shops"
+    "Browse the arcade's everyday shops"
    ],
    "visit": "1-2 hours",
    "tip": "Come hungry; small stalls sell cheap snacks along the whole arcade.",
@@ -1234,7 +1281,8 @@
     "https://www.gotokyo.org/en/spot/1024/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html"
    ],
-   "img": "Happy Road Oyama 01.jpg"
+   "img": "Happy Road Oyama 01.jpg",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1255,7 +1303,8 @@
     "https://www.gotokyo.org/en/spot/90/index.html",
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html"
    ],
-   "img": "赤羽一番街 - panoramio (1).jpg"
+   "img": "赤羽一番街 - panoramio (1).jpg",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1268,7 +1317,7 @@
    "why": "Tokyo's last streetcar line, rattling at neighbourhood pace through Zoshigaya, Sugamo and Oji past temples, cemeteries and shotengai.",
    "do": [
     "Ride the tram through Zoshigaya and Sugamo",
-    "Get off for Kishimojindo and Asukayama Park",
+    "Hop off for Kishimojindo and Asukayama Park",
     "Travel at street level between neighbourhoods"
    ],
    "visit": "1-2 hours",
@@ -1278,7 +1327,8 @@
     "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
     "https://kanko.city.kita.lg.jp/en/oji-en"
    ],
-   "img": "Tokyo Sakura Tram (都電荒川線).jpg"
+   "img": "Tokyo Sakura Tram (都電荒川線).jpg",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1294,7 +1344,7 @@
    "do": [
     "Soak in the outdoor hot-spring baths",
     "Use the swimsuit pool and sauna zone",
-    "Rest after the Harry Potter studio tour"
+    "Rest in the garden after the studio tour"
    ],
    "visit": "2-3 hours",
    "tip": "Bathing is for junior-high age and above; the swimsuit zone allows mixed company.",
@@ -1304,7 +1354,8 @@
     "https://www.timeout.com/tokyo/health-and-beauty/niwa-no-yu",
     "https://www.sportsjourney.jp/routes/route-24"
    ],
-   "img": "Toshimaen Niwa-no-yu.JPG"
+   "img": "Toshimaen Niwa-no-yu.JPG",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1318,7 +1369,7 @@
    "why": "Tokyo's oldest theatre for popular taishu engeki in Jujo, where troupes improvise period melodrama and dance shows for local regulars.",
    "do": [
     "Watch taishu melodrama and dance acts",
-    "Buy a hand-made onigiri at the counter"
+    "Buy a handmade onigiri at the counter"
    ],
    "visit": "2-3 hours",
    "tip": "Shows are in Japanese, but the simple stories play clearly without translation.",
@@ -1327,7 +1378,8 @@
     "https://en.wikivoyage.org/wiki/Arts_in_Japan",
     "https://recosche.com/en/events/465"
    ],
-   "img": "Shinohara Engeijo.jpg"
+   "img": "Shinohara Engeijo.jpg",
+   "level": "rich"
   },
   {
    "id": null,
@@ -1339,7 +1391,7 @@
    "geocode": "おにぎりぼんご",
    "why": "An Otsuka onigiri institution with more than 50 fillings, from ume and salmon flakes to bacon-cheese and curry beef, served as a proper meal.",
    "do": [
-    "Queue for a hand-made onigiri",
+    "Queue for a handmade onigiri meal",
     "Try an unusual filling combination",
     "Choose from more than 50 fillings"
    ],
@@ -1347,7 +1399,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"
    ],
-   "img": "Otsuka-Tokyo---2024 001.jpg"
+   "img": "Otsuka-Tokyo---2024 001.jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -1359,14 +1412,15 @@
    "why": "The Ikebukuro ramen shop with a permanent queue on the east side, in a neighbourhood where cheap bowls battle for best-in-district honours.",
    "do": [
     "Join the queue for a bowl of ramen",
-    "Eat on the east side near Junkudo bookstore"
+    "Eat near Junkudo on the east side"
    ],
    "visit": "30 min",
    "sources": [
     "https://www.gotokyo.org/en/story/walks-and-tours/ikebukuro/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
    ],
-   "img": "無敵家拉麵 (16202542752).jpg"
+   "img": "無敵家拉麵 (16202542752).jpg",
+   "level": "some"
   },
   {
    "id": null,
@@ -1377,14 +1431,213 @@
    "geocode": "トキワ荘通り昭和レトロ館",
    "why": "A Showa-era museum in a preserved postwar commercial building, with four period rooms filled with daily-life objects and a manga library.",
    "do": [
-    "Step into the preserved Showa-period rooms",
+    "Step into the preserved Shōwa-period rooms",
     "Browse the manga library corner",
     "Walk Tokiwaso-dori with the manga museum"
    ],
    "visit": "30-45 min",
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-ikebukuro"
-   ]
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q11552244",
+   "verdict": "gem",
+   "name": "Ikebukuro Engeijō",
+   "local": "池袋演芸場",
+   "cat": "entertainment",
+   "lat": 35.731806,
+   "lon": 139.710111,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11552244.json",
+   "why": "One of Tokyo's four rakugo theatres for regular programmes, where storytelling, comic dialogue and magic play in a 93-seat basement hall by Ikebukuro Station.",
+   "do": [
+    "Watch rakugo storytelling on the basement stage",
+    "Stay for manzai comedy and magic acts",
+    "Sit within earshot in the 93-seat hall"
+   ],
+   "best": "Afternoon or evening programmes, changing every ten days",
+   "visit": "2-3 hours",
+   "tip": "Shows are in Japanese; the intimate hall makes expression and timing carry much of the humour.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html",
+    "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A2%8B%E6%BC%94%E8%8A%B8%E5%A0%B4"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Ōtsuka Kinen-yu",
+   "local": "大塚記念湯",
+   "cat": "entertainment",
+   "geocode": "大塚記念湯",
+   "why": "A bathhouse opened in 1926 with a space-themed ceiling, sharing its entrance with an upstairs sauna and massage room near Ōtsuka Station.",
+   "do": [
+    "Soak in the space-themed sentō baths",
+    "Detour upstairs to Sauna New Ōtsuka",
+    "Get a massage after your bath"
+   ],
+   "best": "Evenings, when the sentō opens at 14:00",
+   "visit": "1-2 hours",
+   "tip": "Entrance is shared with the sauna; tell the front desk which one you want.",
+   "hours": "Sentō 14:00-25:00; closed Fri",
+   "fee": "¥600 adults",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/otsuka-kinen-yu",
+    "https://otsukasaunakinenyu.jimdofree.com/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kitchen Nagasaki",
+   "local": "キッチン長崎",
+   "cat": "food",
+   "geocode": "キッチン長崎",
+   "why": "A neighbourhood yōshoku counter serving pork sauté, hamburg steak and spaghetti since 1963, with omurice as the regulars' order.",
+   "do": [
+    "Eat omurice with a traditional or soft omelette",
+    "Try hamburg steak from the wall menu",
+    "Sip miso soup with pickles on the side"
+   ],
+   "visit": "30-45 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/kitchen-nagasaki"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Biblio Classic",
+   "local": "ビブリオ.クラシック",
+   "cat": "food",
+   "geocode": "ビブリオ.クラシック",
+   "why": "A Zoshigaya café built around 12,000 classical LP records played through a large speaker handcrafted by the owner.",
+   "do": [
+    "Request a classical piece from the record shelves",
+    "Drink hand-drip coffee with cake",
+    "Listen on the owner's handcrafted speaker"
+   ],
+   "best": "Afternoons, closed Tuesday and Wednesday",
+   "visit": "1-2 hours",
+   "tip": "Ask the owner what to play if you are new to classical music.",
+   "hours": "13:00-22:00; closed Tue, Wed",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/biblio-classic",
+    "https://www.biblioclassic.com/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Chanoma",
+   "local": "チャノマ",
+   "cat": "food",
+   "geocode": "チャノマ",
+   "why": "A tatami café in a wooden house built in 1947, with matcha terrines on the veranda and garden planted by the original owner.",
+   "do": [
+    "Eat matcha terrine on tatami or the veranda",
+    "Drink a matcha latte in the garden house",
+    "Join a tea ceremony or miso workshop"
+   ],
+   "visit": "1 hour",
+   "tip": "Check the café Instagram for tea ceremony and miso workshop dates.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/chanoma"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ontayaki Sonomono",
+   "local": "小鹿田焼ソノモノ",
+   "cat": "food",
+   "geocode": "小鹿田焼ソノモノ",
+   "why": "Tokyo's only shop for Onta pottery from nine kilns in Hita, which becomes a sake and snack bar serving food on the pottery in the evening.",
+   "do": [
+    "Browse Onta pottery made with Edo-period techniques",
+    "Buy simple dishware in soft natural glazes",
+    "Drink sake in the evening bar on Onta ware"
+   ],
+   "best": "Evenings from 18:30, Fri to Tue, for the sake bar",
+   "visit": "1 hour",
+   "tip": "Evening opening is irregular, so check Instagram before going.",
+   "sources": [
+    "https://www.timeout.com/tokyo/shopping/ontayaki-sonomono"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tokyo Ōtsuka Norengai",
+   "local": "東京大塚のれん街",
+   "cat": "food",
+   "geocode": "東京大塚のれん街",
+   "why": "Nine small bars along lantern-lit alleys a minute from Ōtsuka Station, for standing drinks and snacks with locals.",
+   "do": [
+    "Bar-hop the nine lantern-lit shops",
+    "Order skewers and sake in a tiny bar",
+    "Sing karaoke at Tao Pai Pai upstairs"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Shops open at different times, so check each bar before ordering a round.",
+   "sources": [
+    "https://www.otsuka-norengai.com/",
+    "https://www.timeout.com/tokyo/bars-and-pubs/karaoke-bar-tao-pai-pai"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Seibu Ikebukuro Depachika",
+   "local": "西武池袋本店",
+   "cat": "food",
+   "lat": 35.729389,
+   "lon": 139.71175,
+   "coords": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E3%81%AE%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7",
+   "why": "Two basement food floors under Ikebukuro's flagship Seibu store, billed by GO TOKYO as Tokyo's largest depachika food hall.",
+   "do": [
+    "Graze two floors of prepared foods and sweets",
+    "Buy a bento or cakes to take away",
+    "Rest on the rooftop Floating Garden terrace"
+   ],
+   "visit": "1 hour",
+   "tip": "The food halls are in the basement levels directly linked to Ikebukuro Station.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/454/index.html",
+    "https://www.japan-guide.com/e/e3038.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ike Sunpark Farmers Market",
+   "local": "イケ・サンパーク ファーマーズマーケット",
+   "cat": "food",
+   "geocode": "イケ・サンパーク",
+   "why": "A weekend farmers market in Higashi-Ikebukuro's largest park, selling seasonal vegetables and fruit brought in by the growers themselves.",
+   "do": [
+    "Buy seasonal vegetables and fruit from growers",
+    "Taste baked goods at the weekend stalls",
+    "Picnic on the lawn after the market"
+   ],
+   "best": "Weekends, when the farmers market is on",
+   "visit": "1 hour",
+   "tip": "Pair the market with the park café on the lawn terrace.",
+   "sources": [
+    "https://ikesunpark.jp/",
+    "https://www.timeout.com/tokyo/things-to-do/ike-sunpark"
+   ],
+   "level": "rich"
   }
  ]
 }

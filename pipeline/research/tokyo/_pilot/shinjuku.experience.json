@@ -1,0 +1,196 @@
+{
+  "levels": [
+    {"id": "Q111973", "name": "Tokyo Metropolitan Government Center", "level": "some", "do": ["Ride to the 45th-floor observatories", "Watch for Mount Fuji on clear days", "See the tower projection mapping at night"]},
+    {"id": "Q665216", "name": "Kabukichō", "level": "rich", "do": ["Walk the neon blocks after dark", "Eat and drink in backstreet eateries", "Play pachinko or swing at batting cages"]},
+    {"id": "Q776863", "name": "Shinjuku Gyoen", "level": "some", "do": ["Picnic on lawns under cherry trees", "Walk the Japanese, French and English gardens", "See tropical plants in the greenhouse"]},
+    {"id": "Q14862239", "name": "Japan National Stadium", "level": "some", "do": ["Walk the track and locker rooms on a tour", "See Olympic torch and podium displays"]},
+    {"id": "Q5363705", "name": "Shinjuku Golden Gai", "level": "rich", "do": ["Drink in bars seating a handful of people", "Wander the six narrow alleys after dark", "Eat late-night food between bars"]},
+    {"id": "Q430349", "name": "Nishi-Shinjuku", "level": "look", "do": ["Walk the grid of office towers", "View government towers and lights from streets"]},
+    {"id": "Q11664822", "name": "Suga Shrine", "level": "look", "do": ["Photograph the Your Name shrine stairs", "Visit the small shrine buildings"]},
+    {"id": "Q3126680", "name": "Hanazono Shrine", "level": "some", "do": ["Browse weekend flea-market stalls", "See Tori-no-Ichi stalls in November", "Rest in the precincts off Kabukichō"]},
+    {"id": "Q3275957", "name": "Kagurazaka", "level": "rich", "do": ["Walk the Kakurenbō and Hyōgo back lanes", "Eat French, Italian or kaiseki meals", "Browse slope shops, shrines and temple"]},
+    {"id": "Q3142926", "name": "Takadanobaba", "level": "rich", "do": ["Eat cheap izakaya food with students", "Try Burmese dishes near the station", "Sing karaoke in a student-priced room"]},
+    {"id": "Q10429485", "name": "Ōkubo", "level": "rich", "do": ["Eat Korean barbecue in Koreatown", "Browse Korean markets and K-pop shops", "Try halal dishes on Islam Yokocho"]},
+    {"id": "Q836198", "name": "Shinjuku", "level": "some", "do": ["Browse department-store food floors", "Cross between east and west exits"]},
+    {"id": "Q1614504", "name": "Sompo Museum of Art", "level": "some", "do": ["View Van Gogh's Sunflowers on permanent display", "Browse the rotating special exhibition"]},
+    {"id": "Q5364883", "name": "Shinjuku Central Park", "level": "some", "do": ["Rest or picnic on the central lawns", "Browse flea-market stalls on market days", "Walk to Kumano Shrine in the park"]},
+    {"id": "Q11501868", "name": "Omoide Yokochō", "level": "rich", "do": ["Eat yakitori at a counter stall", "Hop between tiny eateries in the lanes", "Drink late at counters by the tracks"]},
+    {"id": "Q11559505", "name": "Fire Museum", "level": "rich", "do": ["Wear firefighting clothes", "Climb into trucks and a helicopter", "Explore three floors of fire exhibits"]},
+    {"id": "Q11524018", "name": "Tokyo Toy Museum", "level": "rich", "do": ["Play with wooden toys in schoolrooms", "Explore small play houses", "Join hands-on toy exhibits"]},
+    {"id": "Q6631448", "name": "Meiji Shrine Outer Garden", "level": "some", "do": ["Walk the ginkgo avenue to the gallery", "See the avenue turn gold in late November", "Watch sport around the Jingū grounds"]},
+    {"id": "Q85763829", "name": "Godzilla Head", "level": "look", "do": ["Photograph the head from the street below", "Visit the Godzilla Store nearby"]},
+    {"id": "Q11463332", "name": "Ogasawara-Hakushaku-Tei", "level": "some", "do": ["Drink coffee in restored Spanish-style rooms", "Eat lunch or dinner in the mansion"]},
+    {"id": "Q65941212", "name": "Yayoi Kusama Museum", "level": "some", "do": ["Book a timed entry slot online", "View polka-dot paintings and pumpkins", "See the changing special exhibitions"]},
+    {"id": "Q28690678", "name": "Game Center Mikado", "level": "rich", "do": ["Play 1980s arcade classics", "Watch fighting-game tournaments", "Try rare racing and rhythm cabinets"]},
+    {"id": "Q10950260", "name": "Toyama Park", "level": "some", "do": ["Walk the Mount Hakone side in blossom season", "Watch yabusame archery in October", "Use the sports facilities in Ōkubo section"]},
+    {"id": "Q3951945", "name": "Waseda University Tsubouchi Memorial Theatre Museum", "level": "some", "do": ["See costumes, posters and playbills", "Browse the permanent collection rooms", "Visit the special exhibitions"]},
+    {"id": "Q4404489", "name": "Kansen-en Park", "level": "some", "do": ["Walk the pond circuit through the woods", "See azaleas and hydrangeas in flower", "Catch maples turning colour in autumn"]},
+    {"id": "Q85880820", "name": "Haruki Murakami Library", "level": "some", "do": ["Read Murakami in translation", "Listen to records from his collection", "See first editions and the replica study"]},
+    {"id": "Q11584141", "name": "Yarai Noh Theater", "level": "some", "do": ["Watch a monthly Kanze-school Noh play", "Follow the play with an English pamphlet", "See carved masks and costumes on stage"]},
+    {"id": "Q11635471", "name": "Akagi Shrine", "level": "look", "do": ["Look at the wood-and-glass shrine building", "Drink coffee at the shrine café", "Rest at the top of the Kagurazaka slope"]},
+    {"id": "Q140042196", "name": "Japan Olympic Museum", "level": "some", "do": ["Try Olympic sports in the hands-on area", "Learn about Games held in Japan"]},
+    {"id": "Q3788869", "name": "NTT InterCommunication Center", "level": "some", "do": ["Try the interactive media artworks", "Watch films in the HIVE video archive", "See free lobby chronology displays"]},
+    {"id": "Q109702546", "name": "Cross Shinjuku Vision", "level": "look", "do": ["Watch the animated cat from the east square", "Photograph the billboard after dark"]},
+    {"id": "Q11418909", "name": "Zenkoku-ji Temple", "level": "look", "do": ["Start a Kagurazaka walk at the red temple", "Make a wish for shopping luck", "Look up the slope toward Akagi Shrine"]},
+    {"id": "Q24862403", "name": "Natsume Soseki Memorial Museum", "level": "some", "do": ["Tour the recreated study where Soseki wrote", "Read about his life upstairs", "Rest in the first-floor café"]},
+    {"id": "Q140025038", "name": "Ichigaya Letterpress Factory", "level": "some", "do": ["Watch craftsmen set type and run presses", "Print a bookmark on a tabletop press", "See the restored 1926 clock-tower building"]},
+    {"id": "Q11524090", "name": "Tokyo Opera City Art Gallery", "level": "some", "do": ["See a rotating contemporary exhibition", "Browse fashion, design and architecture shows"]},
+    {"id": "Q116917907", "name": "Samurai Museum", "level": "some", "do": ["See armor, swords and matchlock guns", "Join an English guided tour", "Watch sword and calligraphy demonstrations"]},
+    {"id": "n10794948205", "name": "Natsuge Mikado", "level": "rich", "do": ["Play vintage pinball machines", "Try classic cabinets in a relaxed room", "Bring family for a nostalgia stop"]},
+    {"id": null, "name": "Shinjuku Ni-chōme", "level": "rich", "do": ["Explore tiny bar lanes after dark", "Drink in small LGBTQ+ neighbourhood bars", "Sing karaoke in a Ni-chōme bar"]},
+    {"id": null, "name": "Isetan Shinjuku", "level": "rich", "do": ["Graze the basement depachika food halls", "Eat on the restaurant floors", "Buy wrapped sweets and gifts downstairs"]},
+    {"id": null, "name": "Thermae-Yu", "level": "rich", "do": ["Soak in indoor and open-air baths", "Use the stone saunas", "Rest in the lounge café"]}
+  ],
+  "new": [
+    {
+      "id": null,
+      "verdict": "gem",
+      "name": "Zauo Shinjuku",
+      "local": "釣船茶屋ざうお",
+      "cat": "food",
+      "level": "rich",
+      "geocode": "釣船茶屋ざうお",
+      "why": "A fishing boat inside a restaurant lets diners catch fish from the tank and have the catch cooked at the table.",
+      "do": ["Fish from the boat over the tank", "Eat the catch cooked sashimi-style or grilled", "Drink with a group around the tank"],
+      "visit": "1–2 hours",
+      "tip": "Weekday lunch has no fishing; go for dinner instead",
+      "sources": [
+        "https://shinjyuku-whsr.com/shop/zauo/",
+        "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Samurai Restaurant",
+      "cat": "entertainment",
+      "level": "rich",
+      "lat": 35.694338,
+      "lon": 139.702837,
+      "coords": "https://www.openstreetmap.org/node/12629679956",
+      "why": "A two-hour Kabukichō show mixes samurai swordplay, taiko drumming, dance and live singers, with a bento or drinks included.",
+      "do": ["Watch samurai swordplay, dance and taiko acts", "Eat a bento or drink during the show", "Shake the glowstick handed out at entry"],
+      "best": "Shows run through the day and evening",
+      "visit": "2 hours",
+      "tip": "Bring photo ID and book the bento option a day ahead",
+      "fee": "Varies by showtime; includes bento or drinks",
+      "sources": [
+        "https://tokyocheapo.com/entertainment/samurai-restaurant-tokyo-tickets-what-to-expect/",
+        "https://tokyocheapo.com/place/samurai-restaurant/"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Takashimaya Shinjuku",
+      "local": "タカシマヤ新宿店",
+      "cat": "food",
+      "level": "rich",
+      "geocode": "高島屋新宿店",
+      "why": "South-exit department store with a basement depachika, three restaurant floors, plus Hands and Kinokuniya in the same complex.",
+      "do": ["Graze the basement depachika food halls", "Eat on the three restaurant floors", "Buy picnic food for Shinjuku Gyoen"],
+      "visit": "1–2 hours",
+      "tip": "Restaurant floors cost more at dinner; lunch is better value",
+      "sources": [
+        "https://www.japan-guide.com/e/e3011.html",
+        "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+        "https://tokyocheapo.com/locations/central-tokyo/shinjuku"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Tajimaya Coffee House",
+      "local": "但馬屋珈琲店",
+      "cat": "food",
+      "level": "some",
+      "lat": 35.692677,
+      "lon": 139.699733,
+      "coords": "https://www.openstreetmap.org/node/4773478164",
+      "why": "A kissaten founded in Shinjuku in 1945 serves house-roasted nel-drip coffee in a polished-wood room at the corner of Omoide Yokochō.",
+      "do": ["Drink nel-drip coffee in the wood-panel room", "Try coffee zenzai or cake with the coffee", "Look over the international cup collection"],
+      "visit": "30–60 min",
+      "sources": [
+        "https://tajimaya-coffeeten.com/",
+        "https://tajimaya-coffeeten.com/specialty",
+        "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Tempura Shinjuku Tsunahachi",
+      "local": "天ぷら新宿つな八 総本店 別館",
+      "cat": "food",
+      "level": "some",
+      "geocode": "天ぷら新宿つな八 総本店 別館",
+      "why": "A tempura house founded in 1923 fries Toyosu seafood to order at a Shinjuku counter, now in an annex while the flagship rebuilds.",
+      "do": ["Sit at the counter and watch chefs fry tempura", "Eat a lunch set served piece by piece", "Try the chef-chosen seasonal course"],
+      "visit": "1 hour",
+      "tip": "Use the annex at TRES Shinjuku 3-28-4; main store rebuilds to 2028",
+      "hours": "11:00–22:00; last order 21:00",
+      "sources": [
+        "https://www.timeout.com/tokyo/restaurants/tsunahachi",
+        "https://www.tunahachi.co.jp/store/53.html",
+        "https://www.tunahachi.co.jp/store/1.html"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Kappō Nakajima",
+      "local": "新宿割烹中嶋",
+      "cat": "food",
+      "level": "some",
+      "geocode": "割烹中島",
+      "why": "A basement kappō specializes in sardine dishes, with a lunch course from ¥6,050 and a kaiseki dinner from ¥12,100.",
+      "do": ["Eat the sardine lunch course", "Take the seasonal kaiseki dinner course"],
+      "visit": "1–2 hours",
+      "tip": "Closed Sundays, Mondays and holidays; check the calendar before booking",
+      "sources": [
+        "http://www.shinjyuku-nakajima.com/eigyou.html",
+        "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+        "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Shinjuku Batting Center",
+      "local": "新宿バッティングセンター",
+      "cat": "entertainment",
+      "level": "some",
+      "lat": 35.696647,
+      "lon": 139.704418,
+      "coords": "https://www.openstreetmap.org/node/4676390701",
+      "why": "Old-school Kabukichō batting cages, around since the 1970s, offer speeds from 70 to 130 km/h plus a cage for pitching practice.",
+      "do": ["Swing at pitches in the batting cages", "Pick a cage speed from 70 to 130 km/h", "Try the pitching practice cage"],
+      "visit": "30–60 min",
+      "tip": "Start at a slow cage speed; serious hitters take the fastest",
+      "fee": "¥300 per turn of pitches",
+      "sources": [
+        "https://tokyocheapo.com/place/shinjuku-batting-center/",
+        "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
+      ]
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Ninja Trick House",
+      "local": "新宿忍者からくり屋敷",
+      "cat": "entertainment",
+      "level": "rich",
+      "geocode": "新宿忍者からくり屋敷",
+      "why": "A guided 40-minute Kabukichō session lets visitors throw real shuriken, practice sword drawing and explore ninja weapons and traps.",
+      "do": ["Throw real iron shuriken at targets", "Practice sword drawing on the doll", "Explore ninja weapons, traps and trick rooms"],
+      "visit": "40 min",
+      "tip": "Book ahead; closed Tuesdays and Wednesdays, with stairs only to the 4th floor",
+      "hours": "10:00–16:00 last entry; closed Tue and Wed",
+      "fee": "¥4,378 adults; ¥3,850 children",
+      "sources": [
+        "https://ninja-trick-house.com/en/",
+        "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
+      ]
+    }
+  ]
+}

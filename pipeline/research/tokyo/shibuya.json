@@ -12,7 +12,7 @@
    "do": [
     "Walk the forested approach to the main hall",
     "Write a wish on an ema plaque",
-    "Watch a Shinto wedding party"
+    "Bow and pray at the main hall"
    ],
    "best": "Early morning",
    "visit": "2–3 hours",
@@ -23,7 +23,8 @@
     "https://www.japan-guide.com/e/e3002.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Harajuku",
     "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q21083961",
@@ -34,8 +35,7 @@
    "why": "Five crossings meet in front of Shibuya Station, flooding with pedestrians in every direction each time the light changes.",
    "do": [
     "Cross with the crowd from Hachiko Square",
-    "Photograph the crossing from the station walkway",
-    "Watch the screens and signs light up at night"
+    "Photograph the crossing from the station walkway"
    ],
    "best": "After dark",
    "visit": "15 min",
@@ -45,7 +45,8 @@
     "https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/index.html",
     "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shibuya",
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q746573",
@@ -56,8 +57,8 @@
    "why": "The district around Harajuku Station gave Tokyo its teen fashion and kawaii culture, mixing youth boutiques with Meiji Shrine and Yoyogi Park.",
    "do": [
     "Browse Takeshita Street and its side lanes",
-    "Walk Omotesando toward Aoyama",
-    "See Sunday groups in costume around Yoyogi Park"
+    "Eat a crepe in the back streets",
+    "Watch Sunday costume groups in Yoyogi Park"
    ],
    "best": "Sunday for street fashion; weekdays for quieter shops",
    "visit": "Half a day",
@@ -67,7 +68,8 @@
     "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html",
     "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-harajuku",
     "https://en.wikivoyage.org/wiki/Tokyo/Harajuku"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q186486",
@@ -77,7 +79,8 @@
    "cat": "historic",
    "why": "Bronze statue of the Akita who waited at the station for nearly ten years after his owner's death, now a standard meeting point.",
    "do": [
-    "Meet at the statue by the Hachiko Exit"
+    "Meet at the statue by the Hachiko Exit",
+    "Take a photo at the meeting point"
    ],
    "best": "Early morning for photos",
    "visit": "10 min",
@@ -85,7 +88,8 @@
     "https://www.japan-guide.com/e/e3007.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya",
     "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shibuya"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q1204253",
@@ -95,9 +99,9 @@
    "cat": "nature",
    "why": "Wide lawns and tree-lined paths beside Meiji Shrine fill with picnics, dancers and music groups, especially on Sundays.",
    "do": [
-    "Watch Sunday performers and groups gather",
+    "Watch Sunday performers and hobby groups",
     "Picnic on the wide lawns",
-    "Walk the ginkgo trees in autumn colour"
+    "Rent a bike and ride the park paths"
    ],
    "best": "Sunday; late November for ginkgo colour",
    "visit": "1–2 hours",
@@ -109,7 +113,8 @@
     "https://www.gotokyo.org/en/destinations/western-tokyo/yoyogi/index.html",
     "https://www.japan-guide.com/e/e2164.html",
     "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q3179287",
@@ -129,7 +134,8 @@
     "https://www.japan-guide.com/e/e3006.html",
     "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Harajuku"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1203521",
@@ -139,9 +145,9 @@
    "cat": "neighborhood",
    "why": "A calmer dining and drinking district one stop south of Shibuya, centred on the former Yebisu brewery site at Garden Place.",
    "do": [
-    "Eat and bar-hop around the station",
-    "Visit Yebisu Garden Place and its brewery taproom",
-    "Walk west toward Daikanyama"
+    "Eat and bar-hop around Ebisu Station",
+    "Taste beer at Yebisu Garden Place",
+    "Stroll the lanes west toward Daikanyama"
    ],
    "best": "Evening",
    "visit": "2–3 hours",
@@ -149,7 +155,8 @@
     "https://en.wikivoyage.org/wiki/Tokyo/Ebisu",
     "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html",
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-ebisu-restaurants-cafes-bars-and-shops"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q1205090",
@@ -159,9 +166,9 @@
    "cat": "neighborhood",
    "why": "A kilometre-long zelkova-lined approach to Meiji Shrine, lined with flagship fashion stores, cafés and restaurants.",
    "do": [
-    "Window-shop the flagship stores",
-    "Sit at a café terrace on the avenue",
-    "Walk the full avenue from Harajuku to Aoyama"
+    "Window-shop the flagship fashion stores",
+    "Sit at a café terrace under the trees",
+    "Walk the avenue toward Aoyama"
    ],
    "best": "Weekday mornings or summer evenings under the trees",
    "visit": "1–2 hours",
@@ -169,7 +176,8 @@
     "https://www.japan-guide.com/e/e3006.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Harajuku",
     "https://www.gotokyo.org/en/destinations/western-tokyo/aoyama-and-omotesando/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3329572",
@@ -188,7 +196,8 @@
    "sources": [
     "https://www.yamatane-museum.jp/english/",
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11561670",
@@ -198,15 +207,16 @@
    "cat": "architecture",
    "why": "A high-rise east of Shibuya Station combining shops and restaurants with a theatre and exhibition floors.",
    "do": [
-    "Browse the shops and restaurants in the lower floors",
-    "See a theatre performance or exhibition",
-    "Head to level eight for design and art spaces"
+    "Browse the shops and food floors",
+    "Eat in the restaurants above the station",
+    "See a theatre show or exhibition inside"
    ],
    "hours": "Shops 11:00–21:00, restaurants 11:00–23:00",
    "sources": [
     "https://www.japan-guide.com/e/e3007.html",
     "https://www.gotokyo.org/en/story/walks-and-tours/shibuya/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q1384780",
@@ -216,7 +226,8 @@
    "cat": "religious",
    "why": "A quiet shrine to Admiral Togo Heihachiro, victor at Tsushima in 1905, set behind the busy streets of Harajuku.",
    "do": [
-    "Stroll the quiet grounds behind Harajuku"
+    "Stroll the quiet grounds behind Harajuku",
+    "Pray at the shrine hall"
    ],
    "best": "Weekday mornings",
    "visit": "30 min",
@@ -225,7 +236,8 @@
     "https://www.japan-guide.com/e/e3006.html",
     "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-harajuku",
     "https://en.wikivoyage.org/wiki/Tokyo/Harajuku"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1056064",
@@ -241,7 +253,8 @@
    "sources": [
     "https://www.gotokyo.org/en/spot/135/index.html",
     "https://japanculturalexpo.bunka.go.jp/en/hotspots/1027"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q595153",
@@ -252,8 +265,8 @@
    "why": "The shopping and nightlife district around Shibuya Station, where youth fashion trends have started for decades.",
    "do": [
     "Walk Center Gai and Koen-dori after dark",
-    "Eat in the back lanes of Dogenzaka and Udagawacho",
-    "Wander Nonbei Yokocho by the tracks"
+    "Eat in the back lanes of Dogenzaka",
+    "Bar-hop the tiny bars of Nonbei Yokocho"
    ],
    "best": "Evening",
    "visit": "Half a day",
@@ -261,7 +274,8 @@
     "https://www.japan-guide.com/e/e3007.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya",
     "https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11512130",
@@ -271,14 +285,15 @@
    "cat": "historic",
    "why": "Tarō Okamoto's mural of a burning figure fleeing an atomic blast, painted for a Mexico City hotel and installed in a station passage.",
    "do": [
-    "Stand in the passage and view the 30-metre mural"
+    "Stand in the passage and view the mural"
    ],
    "visit": "15 min",
    "tip": "The mural hangs in the Shibuya Mark City linkway by the Inokashira Line entrance.",
    "sources": [
     "https://www.asunoshinwa.or.jp/introduction/",
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q5059296",
@@ -289,7 +304,8 @@
    "why": "A narrow pedestrian street from the scramble crossing, packed with youth fashion shops, music stores and game arcades.",
    "do": [
     "Walk the street at night under the signs",
-    "Browse clothing and music shops"
+    "Browse clothing and music shops",
+    "Play in a game arcade"
    ],
    "best": "Evening",
    "visit": "30 min",
@@ -297,7 +313,8 @@
     "https://www.japan-guide.com/e/e3007.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya",
     "https://www.gotokyo.org/en/story/walks-and-tours/shibuya/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1770607",
@@ -308,13 +325,14 @@
    "why": "A trend-setting seven-floor fashion complex in Harajuku aimed mainly at young women, with events and exhibitions on the top floor.",
    "do": [
     "Browse seven floors of fashion boutiques",
-    "Catch an event or exhibition on the top floor"
+    "Catch an event on the top floor"
    ],
    "hours": "11:00–20:00",
    "sources": [
     "https://www.japan-guide.com/e/e3006.html",
     "https://www.gotokyo.org/en/spot/35/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q8011176",
@@ -337,7 +355,8 @@
    "sources": [
     "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Harajuku"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q6128676",
@@ -348,13 +367,14 @@
    "why": "Rotating exhibitions on anime, manga and games, with pop-up shops and character goods, on the second floor of Shibuya MODI.",
    "do": [
     "See the current anime or game exhibition",
-    "Browse the pop-up shops and character goods"
+    "Browse pop-up shops and character goods"
    ],
    "hours": "11:00–19:00, varies by exhibition",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya",
     "https://tokyoanimecenter.jp/en/about/shibuya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q5364749",
@@ -370,7 +390,7 @@
    "why": "An Ottoman-style mosque and Turkish culture centre in Ōyama-chō, with a prayer hall, café and bookstore.",
    "do": [
     "Join the free weekend guided tour",
-    "Visit the culture centre café and bookstore"
+    "Drink coffee at the culture centre café"
    ],
    "best": "Weekends for the guided tour",
    "visit": "1 hour",
@@ -378,7 +398,8 @@
    "sources": [
     "https://www.tokyocamii.org/",
     "https://www.gotokyo.org/en/destinations/western-tokyo/yoyogi/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q685328",
@@ -389,13 +410,14 @@
    "why": "A trend-setting fashion complex for young women with more than a hundred boutiques on ten floors, long treated as an emblem of Shibuya.",
    "do": [
     "Browse the boutiques across ten floors",
-    "Look for the latest youth fashion in the shops"
+    "Shop for the latest youth fashion"
    ],
    "hours": "10:00–21:00, restaurants 11:00–21:00",
    "sources": [
     "https://www.japan-guide.com/e/e3007.html",
     "https://www.gotokyo.org/en/spot/66/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11561690",
@@ -428,7 +450,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3006.html",
     "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-harajuku"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q1138457",
@@ -439,13 +462,14 @@
    "why": "The national Noh and Kyogen theatre in Sendagaya, with monthly performances and collection exhibitions.",
    "do": [
     "Watch a Noh or Kyogen performance",
-    "See the theatre's collection exhibition"
+    "See the theatre collection exhibition"
    ],
    "best": "Check the performance calendar before visiting",
    "visit": "2–3 hours",
    "sources": [
     "https://www.ntj.jac.go.jp/nou.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q3915469",
@@ -456,13 +480,13 @@
    "why": "A Mario Botta building near Gaienmae Station shows international conceptual art from a museum opened in 1990 in Shibuya.",
    "do": [
     "See international contemporary exhibitions",
-    "Look up at the glass mezzanine works",
     "Browse the ground-floor museum shop"
    ],
    "visit": "1 hour",
    "sources": [
     "https://en.wikipedia.org/wiki/Watari_Museum_of_Contemporary_Art"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q116281743",
@@ -472,8 +496,8 @@
    "cat": "view",
    "why": "An open-air rooftop observation deck about 230 metres above Shibuya Station, with 360-degree views over the scramble crossing.",
    "do": [
-    "Take in the 360-degree view from the Sky Edge",
-    "Look down on Shibuya Crossing from above"
+    "Take in the view from the Sky Edge deck",
+    "Look down on the scramble crossing"
    ],
    "best": "Sunset or after dark",
    "visit": "30 min–1 hour",
@@ -484,7 +508,8 @@
     "https://www.japan-guide.com/e/e3007.html",
     "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shibuya",
     "https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/index.html"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q21018910",
@@ -513,13 +538,14 @@
    "why": "A quiet shrine on the site of the Shibuya family's residence, holding lion masks carved by Hidari Jingoro.",
    "do": [
     "See the Jingoro lion masks and portable shrine",
-    "Visit the spot linked to the Shibuya name"
+    "Find the stone linked to Shibuya Castle"
    ],
    "best": "Weekday mornings",
    "visit": "30 min",
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shibuya"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "Q6884419",
@@ -529,9 +555,9 @@
    "cat": "nature",
    "why": "A shopping and dining building by the Yamanote tracks with a rooftop park, skate park and bouldering wall.",
    "do": [
-    "Walk the rooftop park above the shops",
     "Eat in Shibuya Yokocho inside the building",
-    "Try the skate park or bouldering wall"
+    "Try the skate park or bouldering wall",
+    "Walk the rooftop park above the shops"
    ],
    "best": "Weekday afternoons",
    "visit": "1–2 hours",
@@ -540,7 +566,8 @@
     "https://www.japan-guide.com/e/e3007.html",
     "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shibuya",
     "https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/index.html"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": "Q11661344",
@@ -555,14 +582,15 @@
    "cat": "museum",
    "why": "A Shoto museum of Asian porcelain built around a collection of some 7,000 pieces, mainly Imari and Nabeshima ware.",
    "do": [
-    "See Imari and Nabeshima porcelain from the collection",
-    "Visit one of the themed exhibitions held four times a year"
+    "See Imari and Nabeshima porcelain pieces",
+    "Visit one of the themed exhibitions"
    ],
    "hours": "10:00–17:00, Fri and Sat to 20:00",
    "sources": [
     "https://www.gotokyo.org/en/spot/907/index.html",
     "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-823"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q7813834",
@@ -595,14 +623,15 @@
    "cat": "religious",
    "why": "A shrine founded in 1212 in a wooded precinct that also holds the remains of a Jomon-period dwelling.",
    "do": [
-    "Walk the wooded grounds from Yoyogi-Hachiman Station",
-    "See the reconstructed Jomon dwelling on the grounds"
+    "Walk the wooded grounds from the station",
+    "See the reconstructed Jomon dwelling"
    ],
    "hours": "9:00–17:00",
    "sources": [
     "https://www.gotokyo.org/en/spot/702/index.html",
     "https://www.yoyogihachimangu.or.jp/grounds.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q17215255",
@@ -618,13 +647,14 @@
    "why": "A Seiichi Shirai-designed museum in a quiet residential street, holding five special exhibitions a year around a fountain atrium.",
    "do": [
     "See a special exhibition of painting or sculpture",
-    "Look at the Shirai building and its atrium fountain"
+    "Look at the Shirai building and fountain atrium"
    ],
    "hours": "10:00–18:00, Fri to 20:00",
    "sources": [
     "https://www.gotokyo.org/en/spot/610/index.html",
     "https://shoto-museum.jp/en"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q85877886",
@@ -635,14 +665,16 @@
    "why": "A classical-music café opened in 1926, where records play through a large speaker system in a wood-panelled hall.",
    "do": [
     "Listen to classical records over coffee",
-    "Stay for the daily 15:00 or 19:00 concert"
+    "Stay for the daily concert seating",
+    "Request a record outside concert hours"
    ],
    "best": "Afternoon concert seatings",
    "visit": "1 hour",
    "tip": "Outside concert hours, records can be requested.",
    "sources": [
     "https://www.shift.jp.org/guide/tokyo/music/lion.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q11650653",
@@ -658,14 +690,15 @@
    "img": "Shibuya Koen-dori entrance 2021-09-07 (1).jpg",
    "why": "A popular shopping street running from Shibuya Station toward Yoyogi Park, named for the park at its end.",
    "do": [
-    "Walk the street from the station to Yoyogi Park",
+    "Walk the street from the station to the park",
     "Browse shops and cafés along the way"
    ],
    "best": "Weekend afternoons",
    "visit": "30 min–1 hour",
    "sources": [
     "https://www.japan-guide.com/e/e3007.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q81916990",
@@ -699,7 +732,8 @@
     "https://www.japan-guide.com/e/e3028.html",
     "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "wv:moyaistatues",
@@ -732,14 +766,15 @@
    "cat": "museum",
    "why": "A Kengo Kuma-designed museum on the shrine approach displaying personal belongings of Emperor Meiji and Empress Shoken, including their carriage.",
    "do": [
-    "See the imperial carriage and the couple's belongings",
-    "Walk the museum building along the shrine approach"
+    "See the imperial carriage and belongings",
+    "Walk the shrine approach to the museum"
    ],
    "hours": "10:00–16:30, entry to 16:00; closed Thu",
    "fee": "¥1,000",
    "sources": [
     "https://www.japan-guide.com/e/e3002.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "Q133288913",
@@ -763,7 +798,8 @@
    ],
    "sources": [
     "https://www.timeout.com/tokyo/museums/parco-museum"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n13524208446",
@@ -803,7 +839,8 @@
    "visit": "30 min",
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-daikanyama"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n252675438",
@@ -821,11 +858,12 @@
    "why": "A Hikarie museum where each exhibition takes a Japanese prefecture, or a theme such as fermentation or packaging, as its subject.",
    "do": [
     "See the current prefecture-themed exhibition",
-    "Browse the shop for craft goods from the prefectures"
+    "Browse the shop for craft goods"
    ],
    "sources": [
     "https://www.timeout.com/tokyo/things-to-do/88-things-to-do-in-tokyo-2026"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": "n5158143489",
@@ -855,13 +893,14 @@
    "cat": "historic",
    "why": "A pair of sixth- or seventh-century burial mounds tucked inside Hillside Terrace, with a small shrine on the larger mound.",
    "do": [
-    "Walk between the Hillside Terrace buildings to the mound",
-    "See the small shrine on top of the larger mound"
+    "Walk between the Hillside Terrace buildings",
+    "See the shrine on the larger mound"
    ],
    "sources": [
     "https://www.tokyo-cci.or.jp/shibuya/file/map_Shibuya_en.pdf",
     "https://foundjapan.jp/en/2005_daikanyama"
-   ]
+   ],
+   "level": "look"
   },
   {
    "id": "n6389006185",
@@ -883,7 +922,7 @@
    "do": [
     "Browse backstreet boutiques and cafés",
     "Visit Daikanyama T-Site and Hillside Terrace",
-    "Walk to Ebisu or Shibuya on foot"
+    "Walk the quiet streets toward Ebisu"
    ],
    "best": "Weekday afternoons; brunch spots fill weekends",
    "visit": "Half a day",
@@ -891,7 +930,8 @@
     "https://www.japan-guide.com/e/e3007_daikanyama.html",
     "https://www.gotokyo.org/en/destinations/western-tokyo/daikanyama/index.html",
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-daikanyama"
-   ]
+   ],
+   "level": "rich"
   },
   {
    "id": null,
@@ -916,7 +956,8 @@
     "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html",
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-ebisu-restaurants-cafes-bars-and-shops",
     "https://en.wikipedia.org/wiki/Tokyo_Photographic_Art_Museum"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -931,9 +972,9 @@
    "coords": "https://en.wikipedia.org/wiki/Yebisu_Garden_Place",
    "why": "Plazas, restaurants and shops built on the former Yebisu brewery site, linked to Ebisu Station by a moving walkway.",
    "do": [
-    "Walk the central plaza and steps",
     "Eat or drink beer in the complex",
-    "Ride the moving walkway from Ebisu Station"
+    "Walk the central plaza and steps",
+    "Ride the moving walkway from the station"
    ],
    "best": "Evening",
    "visit": "1–2 hours",
@@ -941,7 +982,8 @@
     "https://www.japan-guide.com/e/e3028.html",
     "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html",
     "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -968,7 +1010,8 @@
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-daikanyama",
     "https://www.gotokyo.org/en/destinations/western-tokyo/daikanyama/index.html",
     "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%9C%9D%E5%80%89%E5%AE%B6%E4%BD%8F%E5%AE%85"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -994,7 +1037,8 @@
     "https://www.japan-guide.com/e/e3007_daikanyama.html",
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-daikanyama",
     "https://www.gotokyo.org/en/destinations/western-tokyo/daikanyama/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1020,7 +1064,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3002.html",
     "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-harajuku"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1043,7 +1088,8 @@
    "sources": [
     "https://www.japan-guide.com/e/e3007.html",
     "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E5%8C%BA"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1058,14 +1104,15 @@
    "why": "A lantern-lit alley of tiny yakitori counters and bars by the tracks, formed in 1955 and little changed since.",
    "do": [
     "Eat yakitori in a tiny counter bar",
-    "Bar-hop the lantern-lit alley"
+    "Bar-hop the lantern-lit alley by the tracks"
    ],
    "best": "Evening",
    "visit": "1 hour",
    "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Shibuya",
     "https://www.gotokyo.org/en/story/walks-and-tours/shibuya/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1087,7 +1134,8 @@
     "https://www.gotokyo.org/en/spot/451/index.html",
     "https://www.gotokyo.org/en/destinations/southern-tokyo/ebisu/index.html",
     "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-ebisu-restaurants-cafes-bars-and-shops"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1109,7 +1157,8 @@
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/satei-hato",
     "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shibuya"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1129,7 +1178,8 @@
    "visit": "30 min–1 hour",
    "sources": [
     "https://www.gotokyo.org/en/destinations/western-tokyo/aoyama-and-omotesando/index.html"
-   ]
+   ],
+   "level": "some"
   },
   {
    "id": null,
@@ -1148,7 +1198,148 @@
    "tip": "Open only Wednesday to Saturday, and seats fill quickly.",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/tamawarai"
-   ]
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Kosugi-yu Harajuku",
+   "local": "小杉湯原宿",
+   "cat": "entertainment",
+   "geocode": "小杉湯原宿",
+   "why": "A working neighbourhood sentō from a 1933 Koenji bathhouse, in the basement of Harakado mall, with a signature milk bath and alternating hot and cold baths.",
+   "do": [
+    "Alternate between the hot bath and the cold plunge",
+    "Soak in the inherited milk bath",
+    "Rest in the bathing area between soaks"
+   ],
+   "best": "Early morning from 7:00, before the shops fill",
+   "visit": "1 hour",
+   "tip": "Closed Thursdays; last entry 22:15, towels rent from ¥100.",
+   "hours": "7:00–23:00, last entry 22:15; closed Thu",
+   "fee": "¥600",
+   "sources": [
+    "https://kosugiyu-harajuku.jp/",
+    "https://www.tokyu-plaza.com/harakado/shop/detail/000300002?tenant_cd=000300002"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q138448067",
+   "verdict": "gem",
+   "name": "Pirates of Tokyo Bay",
+   "local": "パイレーツ・オブ・東京湾",
+   "cat": "entertainment",
+   "lat": 35.647782,
+   "lon": 139.708389,
+   "coords": "https://en.wikipedia.org/wiki/Pirates_of_Tokyo_Bay",
+   "why": "A monthly bilingual improv night in an Ebisu British pub, where scenes and songs are built entirely from audience suggestions in English and Japanese.",
+   "do": [
+    "Shout out improv suggestions in English or Japanese",
+    "Eat pub food at the table during the show",
+    "Drink the first drink included with the ticket"
+   ],
+   "best": "One Sunday a month, January to November",
+   "visit": "2 hours",
+   "tip": "Book tickets online in advance; seats sell out.",
+   "fee": "¥2,500 with first drink",
+   "sources": [
+    "https://www.piratesoftokyobay.com/shows",
+    "https://en.wikipedia.org/wiki/Pirates_of_Tokyo_Bay",
+    "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Murugi",
+   "local": "ムルギー",
+   "cat": "food",
+   "geocode": "ムルギー",
+   "why": "A Dogenzaka curry counter since 1951, serving a Burma-inspired chicken curry over a tall mound of rice with milk poured over to mimic snow.",
+   "do": [
+    "Eat the signature curry over the mountain rice mound",
+    "Add a boiled egg to the Murugi curry"
+   ],
+   "best": "Weekday lunch before the queue builds",
+   "visit": "30 min",
+   "tip": "Closed Fridays and holidays; expect a queue at lunch.",
+   "hours": "Lunch 11:30–15:00, dinner 17:00–21:00; closed Fri",
+   "sources": [
+    "https://murugi.co.jp/feature",
+    "https://en.z-mile.com/series/shibuya-deep-dive2-murugi-curry",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tokyu Foodshow Shibuya",
+   "local": "東急フードショー",
+   "cat": "food",
+   "geocode": "東急フードショー",
+   "why": "The basement depachika under Shibuya Mark City, a station food hall of ready-made dishes, sweets and counters in one of Tokyo's busiest stations.",
+   "do": [
+    "Browse the basement food counters under the station",
+    "Buy ready-made dishes and sweets to take away",
+    "Graze the free samples at the counters"
+   ],
+   "best": "Lunchtime for grazing the counters",
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shibuya"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Buri",
+   "local": "立喰酒場ぶり",
+   "cat": "food",
+   "geocode": "立喰酒場ぶり",
+   "why": "A tiny standing-only bar in Ebisu where the wall behind the counter is one-cup sake from breweries across Japan, sold by the cup or frozen into slush.",
+   "do": [
+    "Taste one-cup sake from breweries across Japan",
+    "Try a cup frozen into slush at the counter"
+   ],
+   "best": "From 17:00 on weekday evenings",
+   "visit": "30 min–1 hour",
+   "tip": "Standing only and walk-in only; cups run ¥500–1,200.",
+   "hours": "Daily 17:00–01:00",
+   "sources": [
+    "https://drinkingjapan.com/tokyo-sake-bars",
+    "https://tokyounseen.com/spots/buri-stand-bar-restaurant-shibuya/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Sakuratei",
+   "local": "さくら亭",
+   "cat": "food",
+   "geocode": "さくら亭",
+   "why": "A mural-covered okonomiyaki room in a converted Harajuku sharehouse, run by the Design Festa Gallery team, serving an unlimited okonomiyaki lunch since the 1990s.",
+   "do": [
+    "Pick one topping from eighteen for the lunch set",
+    "Eat surrounded by murals from Design Festa exhibitors",
+    "Try the signature Sakura Yaki okonomiyaki set"
+   ],
+   "best": "Lunch for the 90-minute all-you-can-eat set",
+   "visit": "1–2 hours",
+   "hours": "11:00–23:00 daily",
+   "sources": [
+    "https://www.sakuratei.co.jp/",
+    "https://tokyocheapo.com/restaurant/sakuratei",
+    "https://en.wikivoyage.org/wiki/Tokyo/Harajuku"
+   ],
+   "level": "some"
   }
  ]
 }

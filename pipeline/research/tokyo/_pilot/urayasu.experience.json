@@ -1,0 +1,222 @@
+{
+  "levels": [
+    {
+      "id": "Q843997",
+      "name": "Tokyo Disneyland",
+      "level": "rich",
+      "do": [
+        "Ride attractions across the seven themed lands",
+        "Watch a parade through the lands",
+        "Meet Disney characters in Toontown"
+      ]
+    },
+    {
+      "id": "Q1202341",
+      "name": "Tokyo DisneySea",
+      "level": "rich",
+      "do": [
+        "Ride a gondola in Mediterranean Harbor",
+        "Enter Fantasy Springs with a park pass",
+        "Watch the harbour water show"
+      ]
+    },
+    {
+      "id": "Q11558212",
+      "name": "Urayasu City Folk Museum",
+      "level": "some",
+      "do": [
+        "Walk the recreated 1952 fishing-town streets",
+        "Enter relocated houses and shops",
+        "Make a wood craft in the workshop space"
+      ]
+    },
+    {
+      "id": "Q11511029",
+      "name": "Former Udagawa Family Residence",
+      "level": "look",
+      "do": [
+        "Step from shopfront into living quarters",
+        "Look through the old merchant house rooms"
+      ]
+    },
+    {
+      "id": "Q11511023",
+      "name": "Former Otsuka Family Residence",
+      "level": "look",
+      "do": [
+        "Walk through the thatched farmhouse rooms",
+        "Find the attic used during floods"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Seiryu Shrine",
+      "level": "some",
+      "do": [
+        "Climb the small Fuji mound in the grounds",
+        "Look for dragons carved on the main hall",
+        "Collect a seasonal goshuin stamp"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Spa & Hotel Maihama Eurasia",
+      "level": "rich",
+      "do": [
+        "Soak in open-air natural hot spring baths",
+        "Try saunas and bedrock baths in the spa",
+        "Eat at a restaurant after bathing"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Former Clinic",
+      "level": "look",
+      "do": [
+        "Look into the waiting room and pharmacy",
+        "Compare the Western front with Japanese rooms"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Satsumaya",
+      "level": "some",
+      "do": [
+        "Buy a grilled hamaguri clam skewer",
+        "Try the ginger asari shigure"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Urayasu Motomachi",
+      "level": "rich",
+      "do": [
+        "Walk Flower Street and the Sakasegawa banks",
+        "Stop at preserved houses, shrine and clinic",
+        "Board a yakatabune from a boat inn"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Urayasu Shared Yakatabune Boats",
+      "level": "rich",
+      "do": [
+        "Book a shared boat for two or more",
+        "Eat tempura fried in the boat kitchen",
+        "Watch the bay lights from the deck"
+      ]
+    }
+  ],
+  "new": [
+    {
+      "id": null,
+      "verdict": "gem",
+      "name": "Iwataya Fishing Boats",
+      "local": "船宿岩田屋",
+      "cat": "entertainment",
+      "why": "Boat inn operating for over a century on the Old Edogawa, running beginner-friendly fishing trips for seasonal Tokyo Bay fish with rods and tackle for hire.",
+      "do": [
+        "Fish for seasonal Tokyo Bay species",
+        "Rent a rod and tackle at the inn",
+        "Sail from the Old Edogawa pier"
+      ],
+      "best": "Year-round, with the target fish changing by season",
+      "tip": "Beginners are welcome and rental rods are available, so no gear is needed.",
+      "geocode": "船宿岩田屋",
+      "sources": [
+        "https://www.urayasu-kankou.jp/index/1986/",
+        "https://iwataya-funayado.jp/fishing/",
+        "https://www.urayasu-kankou.jp/yakatabune-fishing"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Urayasu Marina",
+      "local": "浦安マリーナ",
+      "cat": "entertainment",
+      "why": "Small-boat cruises from the Chidori marina into Tokyo Bay, for two to four passengers, with views back toward Maihama and across the bay.",
+      "do": [
+        "Board a small cruise from the marina",
+        "Sail the water off Maihama in Tokyo Bay",
+        "See Odaiba and Tokyo Gate Bridge from the water"
+      ],
+      "best": "Daytime departures at 10:30 and 13:30, by booking",
+      "tip": "Solo passengers are accepted, but sailing days are confirmed on request.",
+      "lat": 35.6286762,
+      "lon": 139.8975657,
+      "coords": "https://www.openstreetmap.org/way/1244580259",
+      "sources": [
+        "https://www.urayasu-kankou.jp/experience/1220/",
+        "https://www.urayasu-kankou.jp/index/1993/"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "TOMISUI Shellfish Restaurant",
+      "local": "貝料理 TOMISUI",
+      "cat": "food",
+      "why": "Side-lane restaurant popular with locals for shellfish set meals, including scallops, with plain rice or asari clam rice as a choice.",
+      "do": [
+        "Order a scallop or shellfish set meal",
+        "Choose asari clam rice over plain rice",
+        "Try the large fried horse mackerel"
+      ],
+      "visit": "1 hour",
+      "tip": "Closed Sundays and Mondays, so plan a weekday or Saturday visit.",
+      "hours": "11:30–14:30 and 17:30–23:00; closed Sun, Mon",
+      "geocode": "貝料理 TOMISUI",
+      "sources": [
+        "https://www.urayasu-kankou.jp/gourmet-shopping/249/"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Yoshitsune Sushi",
+      "local": "廻鮮寿司吉恒",
+      "cat": "food",
+      "why": "Sushi shop run by a Toyosu Market wholesaler, serving hand-formed nigiri with fish bought at market that morning.",
+      "do": [
+        "Sit at the counter for hand-formed nigiri",
+        "Try the overflowing uni nigiri",
+        "Eat seasonal shellfish supplied from Toyosu"
+      ],
+      "best": "Weekday lunch sets run 11:00–15:00",
+      "visit": "1 hour",
+      "tip": "The popular overflowing uni can sell out, so go early for it.",
+      "hours": "11:00–22:00 (last order 21:30), open daily",
+      "geocode": "廻鮮寿司吉恒",
+      "sources": [
+        "https://www.urayasu-kankou.jp/gourmet-shopping/243/",
+        "https://www.urayasu-kankou.jp/gourmet-story/2042/"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Nekozane Coffee",
+      "local": "猫実珈琲店",
+      "cat": "food",
+      "why": "Cafe near Urayasu Station with home-roasted coffee, handmade sweets and a bookshelf guests can read from while they drink.",
+      "do": [
+        "Drink home-roasted coffee with a sweet",
+        "Browse and read the in-store bookshelf",
+        "Rest off the street while walking Motomachi"
+      ],
+      "visit": "30 min to 1 hour",
+      "tip": "Closed Sundays, Mondays and public holidays.",
+      "hours": "11:00–18:00; closed Sun, Mon and holidays",
+      "geocode": "猫実珈琲店",
+      "sources": [
+        "https://www.urayasu-kankou.jp/gourmet-shopping/3019/"
+      ],
+      "level": "some"
+    }
+  ]
+}
