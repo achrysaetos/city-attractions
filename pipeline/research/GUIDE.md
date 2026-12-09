@@ -37,6 +37,10 @@ Ask: would a well-informed friend who lives here tell a visitor to go?
 
 When you are unsure between two verdicts, choose the lower one. A famous name does not raise the verdict. Page views do not matter.
 
+`gem` is about being less known, not about being second best. A famous place that is not essential is `worth`, however good it is: a major national museum that most guides mention but few call a top sight is `worth`. A place that nearly every guide recommends and that crowds of visitors go to, such as a market street, is `essential` even if it is not grand. Count how many independent guides feature a place, and let that count decide between `essential` and `worth`.
+
+A place belongs to the area it stands in. Do not add places outside your area; the neighbouring area's research covers them.
+
 ## Kinds of place to cover
 
 Landmarks and views. Temples, shrines, churches and mosques. Museums and galleries, including small and specialist ones. Gardens, parks and nature, including hikes, rivers and waterfronts. Historic sites, old houses and lanes (hutong-style lanes, lilong and shikumen, Edo-era streets). Architecture. Neighbourhoods to wander, pinned at their heart. Food. Markets, food streets, yokochō, depachika food halls and old eateries that are destinations in their own right. Experiences, such as public baths and onsen, river ferries and heritage trams, theatres with a traditional art form, teamLab-style installations, theme parks, zoos and aquariums. Seasonal places, such as the best cherry-blossom, plum, iris and autumn-leaf spots.
@@ -93,4 +97,4 @@ The traveller loves food and places where people gather: markets, food streets, 
 
 ### Tools
 
-Fetch pages with your web tools. The Wikipedia and Wikidata APIs are fine to use freely. If you use OpenStreetMap Nominatim, send at most one request every two seconds with a descriptive User-Agent.
+Fetch pages with your web tools. The Wikipedia and Wikidata APIs are fine to use freely: a Wikidata item's coordinates are claim P625 (`https://www.wikidata.org/wiki/Special:EntityData/Q123.json`). For OpenStreetMap lookups use Photon, `https://photon.komoot.io/api/?q=<name>&lat=<lat>&lon=<lon>&limit=5`, which returns the OSM element and its coordinates. Do not use Nominatim: many research runs share one network address and Nominatim blocks it.
