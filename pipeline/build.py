@@ -852,25 +852,6 @@ GONE = re.compile(r"closed|demolish|no longer|nothing (of it )?(left|stands)|not
                   r"never built|moved to|relocat|no sightseeing|ride inside|umbrella|unesco listing|not a place|^a person|sunk in", re.I)
 
 
-# What a visit lets you do moves the score (experience/GUIDE.md): a place to eat, bathe, ride, make or take part in
-# rises; one you only look at sinks; one with nothing to do at all is dropped.
-EXPERIENCE_SHIFT = {"rich": 0.04, "some": 0, "look": -0.06}
-
-
-def experiences(slug):
-    """Hand-checked judgments of what a visitor can do at each place (experience/<city>.json)."""
-    path = ROOT / "experience" / f"{slug}.json"
-    return json.loads(path.read_text()) if path.exists() else {}
-
-
-def experience_level(entry, cat):
-    return entry["level"] if entry else "rich" if cat == "food" else None
-
-
-def experience_adjust(score, level):
-    return round(min(1, max(0, score + EXPERIENCE_SHIFT.get(level, 0))), 4)
-
-
 def skipped(slug):
     """IDs the hand-checked editorial overlay found closed, gone or shut to visitors (editorial/GUIDE.md, `skip`)."""
     path = ROOT / "editorial" / f"{slug}.json"
@@ -895,7 +876,6 @@ def build(slug, city):
 
     places = fold_parts(places)
     gone = closures(slug)
-    judged = experiences(slug)
     city_entity = fetch_entities([city["wikidata"]], cities.label_langs(city)).get(city["wikidata"], {"labels": {}})
     city_names = {norm(city["name"])} | {norm(v) for v in city_entity["labels"].values()}
     out, kept = [], []
@@ -915,13 +895,8 @@ def build(slug, city):
             cat, name = r.get("cat") or cat, r.get("name") or name
             if "lat" in r:
                 p.coords["research"] = (r["lat"], r["lon"])
-            exp, level = None, None
         else:
             if not worth_visiting(p, cat):
-                continue
-            exp = judged.get(pid)
-            level = experience_level(exp, cat) if judged else None  # a city without an overlay keeps its scores
-            if level == "none":
                 continue
         lat, lon = p.coord()
         wiki = p.entity["wiki"].get("en") if p.entity else None
@@ -931,15 +906,13 @@ def build(slug, city):
             "name": name,
             "lat": round(lat, 6), "lon": round(lon, 6),
             "cat": cat,
-            "score": experience_adjust(score(p), level),
+            "score": score(p),
             "views": p.views,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
             "aka": aliases(p, name, city_names) + [d for d in (p.food or {}).get("dishes", [])][:10],
             "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage), ("food", p.food),
                                     ("research", p.research)) if ok],
             "_listed": bool(p.voyage),
-            **({"level": level} if level else {}),
-            **({"do": exp["do"]} if exp and exp.get("do") else {}),
         })
 
     distinguish_from_areas(kept, out)
