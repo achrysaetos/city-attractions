@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from build import norm  # noqa: E402
 
 HERE = Path(__file__).parent
-EVENT = re.compile(r"festival|matsuri|fireworks|art night|bon (odori|dance)|halloween|jazz streets|awa-odori|"
+EVENT = re.compile(r"festival|festa\b|matsuri(?!-yu)|fireworks|art night|bon (odori|dance)|halloween|jazz streets|awa-odori|"
                    r"open-base|friendship festival|hozuki-ichi|祭|花火|盆踊り", re.I)
 MAJOR = ("japan-guide.com", "timeout.com", "lonelyplanet.com", "gotokyo.org", "wikivoyage.org", "smartshanghai.com",
          "guide.michelin.com", "culinarybackstreets.com", "travelchinaguide.com", "meet-in-shanghai.net",

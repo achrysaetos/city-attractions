@@ -37,7 +37,7 @@ class Research:
 def load(slug):
     entries = []
     for path in sorted((ROOT / slug).glob("*.json")):
-        entries += json.loads(path.read_text())["places"]
+        entries += [{**e, "area": path.stem} for e in json.loads(path.read_text())["places"]]
     return Research(entries)
 
 

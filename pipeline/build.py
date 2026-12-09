@@ -1,4 +1,4 @@
-import json, math, re, sys, unicodedata
+import functools, importlib.util, json, math, re, sys, unicodedata
 from pathlib import Path
 
 import categories, details, food, gcj, official, research
@@ -261,6 +261,35 @@ def geocode(queries, city):
             return float(hits[0]["lat"]), float(hits[0]["lon"])
 
 
+GEOCODE_SLACK_KM = 1.5
+
+
+@functools.cache
+def _areas():
+    spec = importlib.util.spec_from_file_location("research_areas", ROOT / "research" / "areas.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@functools.cache
+def _zones(slug):
+    return {a["slug"]: a for a in _areas().load_areas(slug)}
+
+
+def in_area(point, area, city):
+    """A point found by name lies in, or within GEOCODE_SLACK_KM of, the district whose research added it. A name
+    lookup can land on a namesake: a Kodaira condominium for a Nishi-Ogikubo kissaten, a Yokohama branch for a
+    Shibuya food hall."""
+    a = _zones(city["slug"]).get(area)
+    if a is None:
+        return True
+    if _areas().inside(point[0], point[1], a["polys"]):
+        return True
+    ring_points = [(y, x) for poly in a["polys"] for ring in poly for x, y in ring]
+    return min(km(point, q) for q in ring_points) <= GEOCODE_SLACK_KM
+
+
 def attach_research(places, added, city):
     """Add the places the research found that the candidates lack. An added entry is an existing place when it
     shares its Wikidata id, or a name within 250 m (two areas may add the same place on their border)."""
@@ -271,7 +300,12 @@ def attach_research(places, added, city):
     for e in added:
         ent = entities.get(e.get("qid"))
         point = ((e["lat"], e["lon"]) if "lat" in e else gcj.gcj_to_wgs(*e["gcj"]) if e.get("gcj")
-                 else (ent and ent["coord"]) or geocode((e.get("geocode"), e.get("local"), e.get("name")), city))
+                 else (ent and ent["coord"]))
+        if not point:
+            point = geocode((e.get("geocode"), e.get("local"), e.get("name")), city)
+            if point and not in_area(point, e.get("area"), city):
+                print(f"  research: {e['name']} looked up to {point}, outside {e.get('area')}; not placed", file=sys.stderr)
+                point = None
         if not point:
             print(f"  research: no coordinates for {e['name']}", file=sys.stderr)
             continue
@@ -868,7 +902,7 @@ def build(slug, city):
     places, _ = gather(city, slug)
     places += attach_food(places, food.load(slug), city)
     verdicts = research.load(slug)
-    added, owner = attach_research(places, verdicts.added, city)
+    added, owner = attach_research(places, verdicts.added, {**city, "slug": slug})
     places += added
     pairs = []
     for p in places:
