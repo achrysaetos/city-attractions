@@ -23,11 +23,6 @@
    "level": "some"
   },
   {
-   "id": "Q10868085",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Free museum inside the monumental General Post Office on North Suzhou Road with a rooftop garden — worthwhile at the Bund north/Suzhou Creek, niche otherwise."
-  },
-  {
    "id": "Q11078482",
    "verdict": "worth",
    "name": "Shanghai Jewish Refugees Museum",
@@ -74,11 +69,6 @@
     "https://www.shyp.gov.cn/shypq/myyp/20251204/495643.html"
    ],
    "level": "rich"
-  },
-  {
-   "id": "Q23804",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: An iconic 1934 Bund-front hotel to admire on a Bund walk, but there is no visitor interior."
   },
   {
    "id": "Q27826648",
@@ -624,6 +614,47 @@
     "https://www.smartshanghai.com/listings/nightlife/rooftop-bar/"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q10868085",
+   "verdict": "gem",
+   "name": "Shanghai Postal Museum",
+   "local": "上海邮政博物馆",
+   "cat": "museum",
+   "why": "A 1924 classical post office on Suzhou Creek pairs a grand marble hall with stamps, vehicles and postal history.",
+   "do": [
+    "Post a card from the working post office",
+    "Browse the stamp and postal vehicle displays",
+    "Admire the marble hall and clock tower"
+   ],
+   "best": "Wednesday, Thursday, Saturday or Sunday",
+   "visit": "1 hour",
+   "tip": "Enter from Beisuzhou Road Wed-Sat and Tiantong Road on Sundays",
+   "hours": "Wed, Thu, Sat, Sun 9:00-17:00",
+   "fee": "Free",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-MuseumsGalleries/20241203/6209dcae678c4c1382372f79209be2ac.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q23804",
+   "verdict": "worth",
+   "name": "Broadway Mansions",
+   "local": "百老汇大厦",
+   "cat": "architecture",
+   "img": "Shanghai Mansion.JPG",
+   "why": "A 1934 protected landmark on Beisuzhou Road, once a venue for state guests, anchors the Waibaidu Bridge corner of the North Bund.",
+   "do": [
+    "Look up at the tower from Waibaidu Bridge",
+    "Walk north from Astor House along Beisuzhou Road"
+   ],
+   "visit": "15-30 min exterior",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html"
+   ],
+   "level": "look"
   }
  ]
 }

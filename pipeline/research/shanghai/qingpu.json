@@ -65,11 +65,6 @@
    "skip": "judged not worth a detour: Vast Qingpu lakeside camp and training park aimed at school and group trips, with little for an independent traveller."
   },
   {
-   "id": "Q11078914",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Historic stone-arch bridge in Zhujiajiao — worth crossing during a Zhujiajiao visit, meaningless as a standalone destination across the city."
-  },
-  {
    "id": "Q61965427",
    "verdict": "skip",
    "skip": "judged not worth it: The West Bund hangar museum moved to Panlong Tiandi in Qingpu in May 2023 — there is no Yuz Museum at these West Bund coordinates any more."
@@ -171,11 +166,6 @@
    "id": "n11934664874",
    "verdict": "skip",
    "skip": "judged not worth it: Memorial hall to former leader Chen Yun in his Liantang hometown in Qingpu — a biography/pilgrimage site with little for a general traveller."
-  },
-  {
-   "id": "wv:qingdynastypostoffice",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small old-post-office exhibit in the historic Zhujiajiao/Fangsheng Bridge area — fine during a water-town visit, not worth a trip alone."
   },
   {
    "id": "wv:thetowngodtemple",
@@ -314,6 +304,50 @@
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20261009/990fd12831dd4fd5a91dbd9c6e34d40c.html",
     "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11078914",
+   "verdict": "worth",
+   "name": "Fangsheng Bridge",
+   "local": "放生桥",
+   "cat": "historic",
+   "why": "A 70-metre five-arch stone bridge built by a monk in 1571, with eight dragons carved around a pearl on its central arch.",
+   "do": [
+    "Cross the five arches over the Dianpu River",
+    "Watch boats pass beneath the bridge",
+    "Stay at sunset as lanterns light the river"
+   ],
+   "best": "At sunset, when lanterns light the river",
+   "visit": "30 min",
+   "tip": "The bridge has no railings at the top, so keep to the centre crossing.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
+    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
+    "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "wv:qingdynastypostoffice",
+   "verdict": "worth",
+   "name": "Qing Dynasty Post Office",
+   "local": "大清邮局",
+   "cat": "museum",
+   "why": "A 1903 post office said to be China's best-preserved Qing post office, with old Shanghai postcards, bamboo letters and bronze mailboxes still used outside.",
+   "do": [
+    "Make a postcard with a vintage postmark",
+    "See old Shanghai postcards and bamboo letters",
+    "Post a letter in the bronze mailboxes outside"
+   ],
+   "visit": "30 min",
+   "tip": "The interior is small, so combine it with the canalside walk nearby.",
+   "fee": "Free",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
+    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
+    "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html"
    ],
    "level": "some"
   }

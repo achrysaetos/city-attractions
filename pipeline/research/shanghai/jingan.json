@@ -55,11 +55,6 @@
    "skip": "judged not worth a detour: Pleasant central sculpture park to cross on foot, but not a destination in itself."
   },
   {
-   "id": "Q23161",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A storybook Gothic-Tudor villa on Shanxi South Road that is now a hotel, best admired from the street on a French Concession walk."
-  },
-  {
    "id": "Q1312291",
    "verdict": "worth",
    "name": "Shanghai Natural History Museum",
@@ -599,6 +594,25 @@
     "https://www.smartshanghai.com/listings/nightlife/speakeasy/"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q23161",
+   "verdict": "worth",
+   "name": "Moller Villa",
+   "local": "马勒住宅",
+   "cat": "architecture",
+   "why": "1936 mansion for Swedish shipping magnate Eric Moller, with brown-tiled Gothic and Tudor gables, spires and a lawn behind stone lions.",
+   "do": [
+    "View the spired villa from South Shaanxi Road",
+    "Look for stone lions at the front gate"
+   ],
+   "visit": "15 min",
+   "tip": "The villa now houses a hotel, so viewing is from outside.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moller_Villa",
+    "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
+   ],
+   "level": "look"
   }
  ]
 }

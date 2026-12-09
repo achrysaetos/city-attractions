@@ -94,11 +94,6 @@
    "skip": "judged not worth a detour: Pleasant Hongqiao development-zone park for locals; nothing a traveller needs to cross the city for."
   },
   {
-   "id": "Q841670",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A big, pleasant Changning park in the old Jessfield Park grounds, nice if nearby but not worth crossing the city for."
-  },
-  {
    "id": "Q10867695",
    "verdict": "skip",
    "skip": "look-only sight that 2 of the major guides feature"
@@ -599,6 +594,29 @@
     "https://english.shanghai.gov.cn/en-CityTour/20240625/6ade9f55107f4292a915b798da64a59f.html"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q841670",
+   "verdict": "worth",
+   "name": "Zhongshan Park",
+   "local": "上海中山公园",
+   "cat": "nature",
+   "why": "Laid out in 1914 as Jessfield Park, the lawns and plane trees draw morning dancers, board-game players and picnic groups.",
+   "do": [
+    "Watch morning dance and fan exercise groups",
+    "Rent a pedal boat on the pond",
+    "Picnic on the open lawns under plane trees"
+   ],
+   "best": "A sunny afternoon",
+   "visit": "1–2 hours",
+   "tip": "Go early to see morning exercise groups under the plane trees.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Changning",
+    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/89072/Your-guide-to-a-perfect-day-out-around-Zhongshan-Park.html",
+    "https://www.shanghai.gov.cn/nw17239/20251028/a5667881b89441a2ba86f67e8dec1c87.html",
+    "https://lepetitjournal.com/shanghai/mon-shanghai-que-trouver-changning-394449"
+   ],
+   "level": "rich"
   }
  ]
 }

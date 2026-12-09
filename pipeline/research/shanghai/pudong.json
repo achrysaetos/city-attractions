@@ -360,11 +360,6 @@
    "skip": "ordinary road bridge"
   },
   {
-   "id": "Q10867792",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Campy light-show cable car under the Huangpu, fun kitsch if you are already on the Bund but overpriced as a trip."
-  },
-  {
    "id": "w490617201",
    "verdict": "skip",
    "dup": "Q865312"
@@ -890,6 +885,24 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q10867792",
+   "verdict": "worth",
+   "name": "Bund Sightseeing Tunnel",
+   "local": "上海外滩观光隧道",
+   "cat": "entertainment",
+   "why": "Five-minute automated pod ride under the Huangpu River between the Bund and Lujiazui, through a tunnel lit with coloured lights.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.timeoutshanghai.com/features/Around_Town-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html"
+   ],
+   "do": [
+    "Ride the pod from the Bund to Pudong",
+    "Cross under the Huangpu River by tunnel"
+   ],
+   "visit": "15 min",
+   "level": "look"
   }
  ]
 }

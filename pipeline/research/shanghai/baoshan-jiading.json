@@ -3,11 +3,6 @@
  "area": "baoshan-jiading",
  "places": [
   {
-   "id": "Q5622827",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: One of Shanghai's five classic Jiangnan gardens in Nanxiang — lovely if already in Nanxiang/Jiading, but not worth a dedicated cross-city trip."
-  },
-  {
    "id": "Q171358",
    "verdict": "skip",
    "skip": "judged not worth a detour: F1/WEC circuit in Jiading — exciting only on race weekends or a track experience day; most days it is grandstands far from town."
@@ -38,11 +33,6 @@
    "id": "Q7267962",
    "verdict": "skip",
    "skip": "judged not worth a detour: One of Shanghai's four classic gardens, in Jiading; pair it with Huilongtan on a Jiading day trip."
-  },
-  {
-   "id": "Q16868453",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Family park in Baoshan famous for cherry blossom season, but a long trip out of season."
   },
   {
    "id": "Q10867978",
@@ -87,11 +77,6 @@
    "id": "Q10923985",
    "verdict": "skip",
    "skip": "judged not worth a detour: Well-preserved Confucius temple in Jiading old town, a minor sight unless you are exploring Jiading."
-  },
-  {
-   "id": "Q7488401",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Big car museum far out in Anting auto city; petrolheads only, a long haul for everyone else."
   },
   {
    "id": "Q17370498",
@@ -374,6 +359,76 @@
     "https://www.smartshanghai.com/articles/dining/shanghai-night-markets-smartshanghai-s-2026-guide"
    ],
    "level": "rich"
+  },
+  {
+   "id": "Q5622827",
+   "verdict": "worth",
+   "name": "Guyi Garden",
+   "local": "古猗园",
+   "cat": "nature",
+   "why": "One of Shanghai's five classical gardens, with bamboo groves, zigzag bridges and a restaurant linked to the invention of xiaolongbao.",
+   "do": [
+    "Walk the zigzag Jiuqu Bridge over Yuanyang Lake",
+    "Eat xiaolongbao at the garden restaurant",
+    "Visit during the Chinese New Year lantern festival"
+   ],
+   "best": "Chinese New Year lantern festival season",
+   "visit": "1–2 hours",
+   "hours": "Daily 6:00–18:00",
+   "fee": "¥12",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
+    "https://www.smartshanghai.com/venue/15207/guyi_garden_huyi_gonglu"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q16868453",
+   "verdict": "worth",
+   "name": "Gucun Park",
+   "local": "顾村公园",
+   "cat": "nature",
+   "why": "Home of the Shanghai Cherry Blossom Festival, with large cherry plantings across a 430-hectare forest park.",
+   "do": [
+    "Walk Cherry Blossom Island at peak bloom in spring",
+    "Ride boats and picnic on the park lawns",
+    "Visit the dinosaur park and children's carnival"
+   ],
+   "best": "Late March to mid-April for cherry blossom",
+   "visit": "Half a day",
+   "tip": "Gate 2 sits beside Gucun Park Station on Lines 7 and 15.",
+   "hours": "Daily 6:00–18:00",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-Parks/20240319/a809632bf77141e7bd8e60768f18a0a5.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
+    "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q7488401",
+   "verdict": "worth",
+   "name": "Shanghai Auto Museum",
+   "local": "上海汽车博物馆",
+   "cat": "museum",
+   "why": "China's first specialist car museum, with over 130 vintage cars from more than 50 brands in Anting's auto city.",
+   "do": [
+    "See vintage cars from early automobiles to concept models",
+    "Walk the history and collection pavilions",
+    "Book a guided tour in advance"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "tip": "Closed Mondays; last entry is 30 minutes before closing.",
+   "hours": "Tue–Sun 9:30–16:30; closed Mon",
+   "fee": "¥60 adults; ¥40 children",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html"
+   ],
+   "level": "some"
   }
  ]
 }

@@ -93,29 +93,14 @@
    "skip": "judged not worth a detour: Xuhui park known for its rockery and locals practising tai chi and dancing — a pleasant neighbourhood breather, not a visitor sight."
   },
   {
-   "id": "Q11124219",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Iconic wedge-shaped apartment block worth a two-minute photo on a Wukang Road walk, not a trip."
-  },
-  {
    "id": "Q760271",
    "verdict": "skip",
    "skip": "road junction and shopping malls"
   },
   {
-   "id": "Q4165412",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Soong Ching-ling's small Huaihai Road house and garden are charming on a street stroll, but niche otherwise."
-  },
-  {
    "id": "Q6802124",
    "verdict": "skip",
    "skip": "judged not worth a detour: A pleasant park by Xujiahui Cathedral and the malls, fine for a sit-down nearby but nothing to cross town for."
-  },
-  {
-   "id": "Q19825547",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Quiet park around Xu Guangqi's tomb north of Xujiahui; a pleasant detour, not a destination."
   },
   {
    "id": "Q616272",
@@ -173,16 +158,6 @@
    "id": "Q19854145",
    "verdict": "skip",
    "dup": "Q41912"
-  },
-  {
-   "id": "Q25052411",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Interactive film-history museum that film buffs and kids may enjoy, but the mostly Chinese-language exhibits are not worth a special trip."
-  },
-  {
-   "id": "Q41770",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Solemn martyrs' cemetery and memorial museum; meaningful but niche and largely Chinese-language exhibits."
   },
   {
    "id": "Q10867774",
@@ -851,6 +826,111 @@
     "https://www.smartshanghai.com/venue/1964/Yongfoo_Elite_shanghai",
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
    ]
+  },
+  {
+   "id": "Q11124219",
+   "verdict": "worth",
+   "name": "Wukang Mansion",
+   "local": "武康大楼",
+   "cat": "architecture",
+   "why": "Flatiron-shaped 1924 apartment block in French Renaissance style at the foot of Wukang Road, designed by László Hudec.",
+   "do": [
+    "Photograph the pointed corner from across Huaihai Road",
+    "Read the building plaque at the corner",
+    "Walk north up Wukang Road from here"
+   ],
+   "best": "Weekday mornings",
+   "visit": "30 min",
+   "tip": "Residents live inside and the building is not open to visitors.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q4165412",
+   "verdict": "worth",
+   "name": "Soong Ching-ling's Former Residence",
+   "local": "上海宋庆龄故居",
+   "cat": "historic",
+   "why": "Garden villa where Sun Yat-sen's widow Soong Ching-ling lived from 1948 to 1963, kept with her possessions, photographs and state cars.",
+   "do": [
+    "See the kept living rooms and personal effects",
+    "Look at the garage with state cars",
+    "Walk the garden grounds"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1 hour",
+   "tip": "Last entry is 30 minutes before the 17:00 close on open days.",
+   "hours": "Tue-Sun 9:00-17:00",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q19825547",
+   "verdict": "worth",
+   "name": "Guangqi Park and Memorial Hall",
+   "local": "徐光启墓",
+   "cat": "historic",
+   "why": "Ming scholar-official Xu Guangqi, namesake of Xujiahui, rests here under a Christian cross at the end of a traditional spirit way.",
+   "do": [
+    "Walk the spirit way lined with stone animals",
+    "See the cross marking the tomb",
+    "Visit the memorial hall in the park corner"
+   ],
+   "best": "Weekday mornings",
+   "visit": "30 min",
+   "tip": "The memorial hall sits in the south-west corner of the park.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q25052411",
+   "verdict": "worth",
+   "name": "Shanghai Film Museum",
+   "local": "上海电影博物馆",
+   "cat": "museum",
+   "why": "A century of Shanghai cinema in a converted film studio, with more than 70 interactive installations and thousands of exhibits.",
+   "do": [
+    "Try the interactive film exhibits",
+    "See historic cameras and studio equipment",
+    "Catch a screening in the art cinema"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "tip": "Allow time for hands-on installations across four exhibition floors.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q41770",
+   "verdict": "worth",
+   "name": "Longhua Martyrs' Cemetery",
+   "local": "龙华烈士陵园",
+   "cat": "historic",
+   "why": "Memorial garden on the old temple orchard where Communists were executed in 1927, with steles, sculpture and peach trees.",
+   "do": [
+    "Walk the memorial garden and steles",
+    "See the socialist realist sculpture",
+    "Visit in peach-blossom season in spring"
+   ],
+   "best": "Spring, for peach blossom",
+   "visit": "1 hour",
+   "tip": "Entry is free and the grounds adjoin Longhua Temple.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://english.shanghai.gov.cn/en-HeritageZones/20240621/1045b154b8f34b64977155a8d9b67582.html"
+   ],
+   "level": "look"
   }
  ]
 }

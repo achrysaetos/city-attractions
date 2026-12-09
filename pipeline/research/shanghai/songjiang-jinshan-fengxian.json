@@ -3,11 +3,6 @@
  "area": "songjiang-jinshan-fengxian",
  "places": [
   {
-   "id": "Q18226437",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Huge redeveloped heritage park in Songjiang, interesting only as part of a Songjiang day trip."
-  },
-  {
    "id": "Q30191",
    "verdict": "skip",
    "skip": "judged not worth it: Fake English market town in Songjiang, mostly gated housing and wedding-photo backdrops with empty shops — a curiosity not worth the 30 km trip."
@@ -60,11 +55,6 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
    ],
    "level": "some"
-  },
-  {
-   "id": "Q855246",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Big older amusement park in Songjiang, worth it for theme-park families but not over Disneyland."
   },
   {
    "id": "Q21817068",
@@ -547,6 +537,47 @@
     "https://english.shanghai.gov.cn/en-CityTour/20261119/f801a57f72c94dddb2bcccd33cce6bc6.html"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q18226437",
+   "verdict": "gem",
+   "name": "Guangfulin Cultural Relics Park",
+   "local": "广富林遗址",
+   "cat": "historic",
+   "why": "A 5,000-year-old settlement site, presented in lakeside museums that rise partly out of the water and in halls shaped like buried pottery.",
+   "do": [
+    "Explore relics in the Archaeological Museum",
+    "Walk into the partly submerged Cultural Museum",
+    "Visit temples and folk halls around the lakeside park"
+   ],
+   "visit": "Half a day",
+   "tip": "Allow half a day; the site and lakeside halls cover a large area.",
+   "hours": "9:00–17:00, entry to 16:30",
+   "sources": [
+    "https://www.lonelyplanet.com/points-of-interest/guangfulini-ancient-relics-park/1626611",
+    "https://english.shanghai.gov.cn/en-Parks/20240531/4574dec641a74faea2bba41381471b50.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q855246",
+   "verdict": "worth",
+   "name": "Shanghai Happy Valley",
+   "local": "上海欢乐谷",
+   "cat": "entertainment",
+   "why": "A large Songjiang theme park with seven themed areas, more than 100 attractions and major roller coasters including a diving coaster.",
+   "do": [
+    "Ride the Diving Coaster and Fireball wooden coaster",
+    "Watch circus and stunt shows in the themed zones",
+    "Play through seven themed amusement areas"
+   ],
+   "visit": "Half a day",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Happy_Valley_Shanghai",
+    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+   ],
+   "level": "rich"
   }
  ]
 }
