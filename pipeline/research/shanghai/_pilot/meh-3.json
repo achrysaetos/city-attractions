@@ -1,0 +1,373 @@
+[
+  {
+    "id": "Q4165412",
+    "name": "Soong Ching-ling's Former Residence",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession#See"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/soong-qinglings-former-residence/369539"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Shanghai_walks/35550/The-leafy-Former-French-Concession-stroll.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "w1395127231",
+    "name": "Xinzhuang Plum Garden",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q41770",
+    "name": "Longhua Martyrs' Cemetery",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession#See"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/martyrs-cemetary-memorial/369509"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/longhua-martyrs-cemetery"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "r20263193",
+    "name": "Shanghai Haiwan National Forest Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Fengxian#Do"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3581457",
+    "name": "Dongjiadu Cathedral",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City#See"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/dongjiadu-cathedral/369489"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/churches.htm"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q25052411",
+    "name": "Shanghai Film Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession#See"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/shanghai-film-museum/1540452"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Around_Town/7519/Shanghais-best-museums.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11084700",
+    "name": "Fangta Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang#See"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/songjiang-district.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q841670",
+    "name": "Zhongshan Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Changning#See"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/zhongshan-park/369579"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/changning-district.htm"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:sixintangyuan",
+    "name": "Si Xin Tangyuan",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q51844",
+    "name": "Donglin Temple",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jinshan#See"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q19840123",
+    "name": "Fuyou Road Mosque",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu#See"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/mosques/"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q15951155",
+    "name": "National Anthem Gallery",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Yangpu#See"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q598603",
+    "name": "The Stage Observation Deck",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q6395154",
+    "name": "Oriental Land",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:shanghaiceramicscienceandartmuseum",
+    "name": "Shanghai Ceramic Science and Art Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11124219",
+    "name": "Wukang Mansion",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession#See"},
+      {"name": "China Highlights", "url": "https://www.chinahighlights.com/shanghai/attraction/french-concession.htm"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/wukang-road.htm"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Shanghai_walks/35550/The-leafy-Former-French-Concession-stroll.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q30991",
+    "name": "Great World",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q85883055",
+    "name": "Cheng Shifa Art Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang#See"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3179183",
+    "name": "Jinjiang Action Park",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/3"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10886470",
+    "name": "Sheshan Observatory",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q3481394",
+    "name": "Shanghai Exhibition Centre",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jing'an#Do"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/shanghai-exhibition-centre/369593"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/venue/2125/Shanghai_Exhibition_Centre_shanghai"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "w597720131",
+    "name": "Shanghai Urban Vegetable Garden",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w1236232686",
+    "name": "Qibao Catholic Church",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/catholic-church/1242264"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/churches.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:auralounge",
+    "name": "AURA Lounge",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w404719083",
+    "name": "Xiahai Temple",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/xiahai-buddhist-monastery/1412999"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/venue/7713/xiahai_temple_kunming_lu"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q18226437",
+    "name": "Guangfulin Cultural Relics Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang#See"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/guangfulini-ancient-relics-park/1626611"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/guangfulin-relics-park"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:jinhuaroadsnackstalls",
+    "name": "Jinhua Road Snack Stalls",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q13714801",
+    "name": "Dongping National Forest Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Chongming#See"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:antingoldstreet",
+    "name": "Anting Old Street",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading#See"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:yingdongvillage",
+    "name": "Yingdong Village",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q41857",
+    "name": "Zhenru Temple",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Putuo#See"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "n11562464585",
+    "name": "Jiading Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading#See"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "w1208662450",
+    "name": "WorldSkills Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q17370521",
+    "name": "1927 Lu Xun and Uchiyama Bookstore",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q287380",
+    "name": "Changxing Island",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q1088040",
+    "name": "Huangpu Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu#See"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/3"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q7267962",
+    "name": "Qiuxia Garden",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading#See"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10927926",
+    "name": "Holy Trinity Church",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu#See"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/holy-trinity-church/1537808"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/venue/13918/holy_trinity_church_sheng_sanyi_tang"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:qinhuangdaoroadcruiseterminal",
+    "name": "Qinhuangdao Road Cruise Terminal",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "n11539204826",
+    "name": "Sanlin Old Street",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q10926155",
+    "name": "Cathay Theatre",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w632584665",
+    "name": "Hanxiang Water Expo Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w413325154",
+    "name": "Yuehu Sculpture Park",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/shanghai-sculpture-park/1628376"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "w745536122",
+    "name": "Shanghai Powerlong Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q18595959",
+    "name": "Songjiang Mosque",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang#See"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/mosques/"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/venue/3754/Songjiang_Mosque_shanghai"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:nanxiangxiaolongbaoexperiencecenter",
+    "name": "Nanxiang Xiaolongbao Experience Center",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:jiangnansanminculturalvillage",
+    "name": "Jiangnan Sanmin Cultural Village",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:victorycinema",
+    "name": "Victory Cinema",
+    "publishers": [],
+    "keep": false
+  }
+]

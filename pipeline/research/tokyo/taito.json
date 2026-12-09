@@ -475,11 +475,6 @@
    "skip": "ordinary bridge"
   },
   {
-   "id": "Q17218754",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A quiet Yanaka temple by the cemetery that fits a neighbourhood stroll, with little to draw you there alone."
-  },
-  {
    "id": "Q15121515",
    "verdict": "skip",
    "skip": "working mosque, not a visitor sight"
@@ -1096,20 +1091,8 @@
   },
   {
    "id": "Q11360245",
-   "verdict": "worth",
-   "name": "Ueno Royal Museum",
-   "local": "上野の森美術館",
-   "cat": "museum",
-   "why": "A museum in Ueno Park that mounts exhibitions from contemporary art by young artists to popular manga shows.",
-   "do": [
-    "See a temporary exhibition",
-    "Stroll the Ueno Park grounds around the museum"
-   ],
-   "visit": "1 hour",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q3915464",
@@ -1190,6 +1173,50 @@
     "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q17218754",
+   "verdict": "worth",
+   "name": "Tennō-ji",
+   "local": "天王寺",
+   "cat": "religious",
+   "why": "A temple once linked to Yanaka Cemetery, with peaceful grounds and a large seated bronze Buddha.",
+   "do": [
+    "See the large bronze Buddha statue",
+    "Walk the peaceful temple grounds"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://www.japan-guide.com/e/e3068.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": null,
+   "qid": "Q99541117",
+   "verdict": "worth",
+   "name": "Kiyomizu Kannondō",
+   "local": "清水観音堂",
+   "cat": "religious",
+   "lat": 35.7127287,
+   "lon": 139.7735302,
+   "coords": "https://www.openstreetmap.org/way/138585452",
+   "img": "Kiyomizu Kannondo - Ueno Park, Tokyo - DSC08008.JPG",
+   "why": "Built in 1631 on the model of Kyoto's Kiyomizudera, the hall's wooden balcony overlooks Shinobazu Pond.",
+   "do": [
+    "Stand on the wooden balcony over the pond",
+    "See the Kosodate Kannon image"
+   ],
+   "best": "Cherry-blossom season in the park",
+   "visit": "15 min",
+   "tip": "Admission is free.",
+   "hours": "9:00–17:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3019.html",
+    "https://www.timeout.com/tokyo/things-to-do/ueno-park-things-to-do-museums-attractions-restaurants-cafes"
+   ],
+   "level": "look"
   }
  ]
 }

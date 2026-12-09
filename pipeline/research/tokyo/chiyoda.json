@@ -158,11 +158,6 @@
    "level": "some"
   },
   {
-   "id": "Q5369428",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A historic Imperial Palace gate you view from the moat for two minutes on a palace walk, not a destination in itself."
-  },
-  {
    "id": "Q1689258",
    "verdict": "gem",
    "name": "Kanda-Jinbōchō",
@@ -1133,24 +1128,8 @@
   },
   {
    "id": "Q3788883",
-   "verdict": "worth",
-   "name": "National Showa Memorial Museum",
-   "local": "昭和館",
-   "cat": "museum",
-   "why": "Everyday life in wartime and postwar Japan told through clothes, letters and newsreels, with an English audio guide.",
-   "do": [
-    "See wartime clothes, letters and goods",
-    "Watch newsreels in film room"
-   ],
-   "visit": "1 hour",
-   "hours": "10:00–17:30; closed Mon",
-   "fee": "¥400",
-   "sources": [
-    "https://www.lonelyplanet.com/points-of-interest/national-showa-memorial-museum/1308435",
-    "https://www.japan.travel/en/spot/1720/",
-    "https://www.gotokyo.org/en/spot/646/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q2855971",
@@ -1252,6 +1231,24 @@
    "tip": "English tours need advance email booking and a passport; security checks apply.",
    "fee": "Free",
    "level": "some"
+  },
+  {
+   "id": "Q5369428",
+   "verdict": "worth",
+   "name": "Sakurada Gate",
+   "local": "桜田門",
+   "cat": "historic",
+   "why": "Largest surviving gate of Edo Castle, a double gate around a square courtyard where chief minister Ii Naosuke was assassinated in 1860.",
+   "do": [
+    "View double gate across the moat",
+    "Walk Kokyo Gaien paths around gate"
+   ],
+   "visit": "15–30 min",
+   "sources": [
+    "https://www.japan.travel/en/spot/662/",
+    "https://www.env.go.jp/garden/kokyogaien/english/sakurada-mon_gate.html"
+   ],
+   "level": "look"
   }
  ]
 }

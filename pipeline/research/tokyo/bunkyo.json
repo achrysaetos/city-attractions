@@ -179,11 +179,6 @@
    "level": "rich"
   },
   {
-   "id": "Q2928236",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A city hall with a free 25th-floor observation deck, a decent view if you are at Tokyo Dome but not a place to send a traveller."
-  },
-  {
    "id": "Q564554",
    "verdict": "worth",
    "name": "Tokyo Dome City",
@@ -612,21 +607,8 @@
   },
   {
    "id": "Q11381448",
-   "verdict": "worth",
-   "name": "Denzū-in",
-   "local": "伝通院",
-   "cat": "religious",
-   "why": "A Tokugawa family temple holding the grave of Ieyasu's mother, also the setting of Nagai Kafū's story 'Denzūin'.",
-   "do": [
-    "Visit the grave of Ieyasu's mother",
-    "See the temple halls"
-   ],
-   "visit": "30 min",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo",
-    "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q496733",
@@ -664,6 +646,24 @@
    "fee": "Free; ¥200 for main hall on weekends",
    "sources": [
     "https://www.japan-guide.com/e/e3074.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q2928236",
+   "verdict": "worth",
+   "name": "Bunkyo Civic Center",
+   "local": "文京区役所",
+   "cat": "view",
+   "why": "A free observation deck on the 25th floor of the ward office looks across much of central Tokyo.",
+   "do": [
+    "Ride to the free 25th-floor observation deck",
+    "Look across central Tokyo from the deck"
+   ],
+   "visit": "30 min",
+   "tip": "The deck is free to enter.",
+   "sources": [
     "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
    ],
    "level": "look"

@@ -651,11 +651,6 @@
    "skip": "Fire station office"
   },
   {
-   "id": "Q76843738",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Giant whimsical clock in Shiodome; a fun photo if passing, not a destination."
-  },
-  {
    "id": "Q11655265",
    "verdict": "skip",
    "skip": "Private residence"
@@ -1325,23 +1320,8 @@
   },
   {
    "id": "Q3342690",
-   "verdict": "worth",
-   "name": "Nogi's house and shrine",
-   "local": "乃木神社",
-   "cat": "religious",
-   "why": "Shrine and former house of General Nogi Maresuke, who died in 1912 after Emperor Meiji.",
-   "do": [
-    "Tour the former house",
-    "Descend to the shrine below",
-    "Visit the fourth-Sunday antiques market"
-   ],
-   "visit": "30-60 min",
-   "tip": "House and shrine sit at different levels.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka",
-    "https://timeout.com/tokyo/things-to-do/101-things-to-do-in-roppongi"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q11473108",
@@ -1436,21 +1416,8 @@
   },
   {
    "id": "Q904037",
-   "verdict": "worth",
-   "name": "Spiral",
-   "local": "スパイラル",
-   "cat": "architecture",
-   "why": "Cultural complex in Minami-Aoyama with exhibitions, a craft shop and a cafe.",
-   "do": [
-    "See an exhibition or event",
-    "Browse Spiral Market crafts",
-    "Eat at Spiral Cafe"
-   ],
-   "visit": "45-60 min",
-   "sources": [
-    "https://www.spiral.co.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q11249110",
@@ -1549,6 +1516,25 @@
     "https://www.timeout.com/tokyo/museums/mohri-garden"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q76843738",
+   "verdict": "worth",
+   "name": "Ni-Tele Really Big Clock",
+   "local": "日テレ大時計",
+   "cat": "architecture",
+   "why": "Hayao Miyazaki-designed giant clock on the Nippon Television tower in Shiodome.",
+   "do": [
+    "Look up at the Miyazaki clock",
+    "Photograph the tower base",
+    "Combine with Shiodome malls"
+   ],
+   "visit": "15-30 min",
+   "sources": [
+    "https://www.ntv.co.jp/shiodome/shop/tokei.html"
+   ],
+   "img": "Ghibli Clock 2025.jpg",
+   "level": "look"
   }
  ]
 }

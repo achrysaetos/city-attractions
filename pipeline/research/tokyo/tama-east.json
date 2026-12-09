@@ -754,25 +754,8 @@
   },
   {
    "id": "Q10860225",
-   "verdict": "worth",
-   "name": "Inokashira Park Zoo",
-   "local": "井の頭自然文化園",
-   "cat": "entertainment",
-   "why": "A small zoo in two parts holds squirrels and marmots in the main park, with birds and pond fish in the annex.",
-   "do": [
-    "Visit the petting zoo with marmots and squirrels",
-    "See birds and fish by the pond in the annex"
-   ],
-   "visit": "1–2 hours",
-   "tip": "The annex is a five-minute walk outside the main zoo gate.",
-   "hours": "9:30–17:00, entry to 16:00; closed Mon",
-   "fee": "¥400",
-   "sources": [
-    "https://www.japan-guide.com/e/e3080.html",
-    "https://www.tokyo-zoo.net/inokashira/visitor-info/tickets/index.html",
-    "https://www.gotokyo.org/en/destinations/outlying-area/mitaka-musashino-and-around/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   }
  ]
 }

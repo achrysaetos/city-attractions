@@ -903,68 +903,18 @@
   },
   {
    "id": "Q3503320",
-   "verdict": "worth",
-   "name": "Suitengū",
-   "local": "水天宮",
-   "cat": "religious",
-   "why": "Dog-day queues of expectant families give this safe-childbirth shrine a local life unlike ordinary sightseeing shrines.",
-   "do": [
-    "Rub zodiac sign on Kodakara Inu statue",
-    "Buy cotton belly-band amulet at counter",
-    "See kappa holding baby kappa statue"
-   ],
-   "best": "A weekday that is not a dog day",
-   "visit": "30 min",
-   "tip": "Give praying families space and avoid photography during prayers.",
-   "hours": "Gates 7:00–18:00; amulet counter 8:00–18:00",
-   "sources": [
-    "https://everythingtokyo.jp/suitengu-shrine/",
-    "https://www.suitengu.or.jp/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "n3258793182",
-   "verdict": "worth",
-   "name": "Ginza Graphic Gallery",
-   "local": "ギンザ・グラフィック・ギャラリー",
-   "cat": "museum",
-   "img": "Ginza Graphic Gallery, Tokyo - Apr 19, 2006.jpg",
-   "why": "Free rotating graphic-design exhibitions and a browsable design library fill the DNP gallery near Ginza Station.",
-   "do": [
-    "See rotating poster design exhibitions",
-    "Browse design annuals in gallery library"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "Exhibitions change regularly and the gallery closes between shows.",
-   "hours": "Mon–Sat 11:00–19:00; closed Sun",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/186/index.html",
-    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q865607",
-   "verdict": "worth",
-   "name": "Currency Museum of the Bank of Japan",
-   "local": "貨幣博物館",
-   "cat": "museum",
-   "why": "Coins and notes from Japan's first currency to modern yen fill a free Bank of Japan museum across from the bank's historic head office.",
-   "do": [
-    "Trace coins and notes from ancient to modern",
-    "Listen with English audio guide on phone"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "Entry stops at 16:00; the museum closes on Mondays except holidays.",
-   "hours": "9:30–16:30, entry to 16:00; closed Mon",
-   "fee": "Free",
-   "sources": [
-    "https://www.japan-guide.com/e/e3033.html",
-    "https://www.imes.boj.or.jp/cm/english/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q100930819",
@@ -986,24 +936,8 @@
   },
   {
    "id": "n3258775394",
-   "verdict": "worth",
-   "name": "Shiseido Gallery",
-   "local": "資生堂ギャラリー",
-   "cat": "museum",
-   "img": "Tokyo Ginza Shiseido Building.jpg",
-   "why": "Japan's oldest operating art gallery, opened in 1919, runs free contemporary exhibitions in a red Ricardo Bofill building in Ginza.",
-   "do": [
-    "See free contemporary art exhibitions",
-    "Notice red Ricardo Bofill building exterior"
-   ],
-   "visit": "30 min–1 hour",
-   "tip": "Opening hours change between exhibitions, so check the schedule first.",
-   "fee": "Free",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/125/index.html",
-    "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"
-   ],
-   "level": "look"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q28685888",

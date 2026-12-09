@@ -1036,44 +1036,13 @@
   },
   {
    "id": "Q11605492",
-   "verdict": "worth",
-   "name": "Paper Museum",
-   "local": "紙の博物館",
-   "cat": "museum",
-   "why": "The museum of Japan's first Western-style paper industry, with washi displays and weekend hands-on papermaking in the birthplace of the trade.",
-   "do": [
-    "Try weekend papermaking and make a postcard",
-    "Trace washi from ancient times to today",
-    "See the paper industry heritage displays"
-   ],
-   "visit": "1 hour",
-   "tip": "Papermaking classes run on weekends; postcard reception is early afternoon.",
-   "sources": [
-    "https://kanko.city.kita.lg.jp/en/oji-en",
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/akabane/index.html",
-    "https://papermuseum.jp/"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q6631678",
-   "verdict": "worth",
-   "name": "Hikarigaoka Park",
-   "local": "光が丘公園",
-   "cat": "nature",
-   "why": "A sprawling park on a former military airfield, with about 1,000 cherry trees, ginkgo avenues and a bird sanctuary among 17,000 trees.",
-   "do": [
-    "Picnic under the cherry trees in spring",
-    "Walk the ginkgo avenues in autumn",
-    "Visit the bird sanctuary at weekends"
-   ],
-   "best": "Early April for cherry blossom; late autumn for ginkgo",
-   "visit": "1-2 hours",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html",
-    "https://www.gotokyo.org/en/spot/426/index.html"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q602942",
@@ -1124,24 +1093,8 @@
   },
   {
    "id": "Q4388784",
-   "verdict": "worth",
-   "name": "Shakujii Park",
-   "local": "石神井公園",
-   "cat": "nature",
-   "why": "One of Tokyo's largest urban parks, centred on Sanpoji and Shakujii ponds with woodland paths, waterfowl and spring cherry blossom.",
-   "do": [
-    "Rent a swan boat on Shakujii Pond",
-    "Walk the Sanpōji Pond woodland paths",
-    "Picnic under cherry trees in spring"
-   ],
-   "best": "Late March to early April for blossom",
-   "visit": "2-3 hours",
-   "tip": "No fixed opening hours; ponds and castle ruins are spread across a large site.",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/433/index.html",
-    "https://www.gotokyo.org/en/destinations/northern-tokyo/nerima/index.html"
-   ],
-   "level": "rich"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q96707302",

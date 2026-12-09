@@ -874,22 +874,8 @@
   },
   {
    "id": "Q11254393",
-   "verdict": "worth",
-   "name": "Shinagawa Aquarium",
-   "local": "しながわ水族館",
-   "cat": "entertainment",
-   "why": "A long tank tunnel and sea-creature exhibits fill a compact aquarium by the bay in Shinagawa Ward.",
-   "do": [
-    "Walk through the long tank tunnel",
-    "Explore the sea-creature exhibits"
-   ],
-   "best": "Weekday mornings",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   }
  ]
 }

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "Q20062680",
+    "name": "Xilin Chan Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Songjiang&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "r13494088",
+    "name": "Shanghai Haipai Art Museum",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Haipai"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q56051945",
+    "name": "Liu Haisu Art Museum",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/SearchResult.aspx?search=Liu+Haisu"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Liu+Haisu"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "n14282990434",
+    "name": "Shanghai Symphony Music Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q63170470",
+    "name": "Yuanjin Temple",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/3"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q5622827",
+    "name": "Guyi Garden",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Jiading&action=raw"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/jiading-district.htm"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Around_Town-Around_Town/14039/The-best-things-to-do-in-Shanghais-suburbs-North.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "n4719781191",
+    "name": "Xinchang Ancient Town",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q16858547",
+    "name": "World Expo Museum",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/SearchResult.aspx?search=World+Expo+Museum"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=World+Expo+Museum"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q15880080",
+    "name": "Luodian Old Town",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11139200",
+    "name": "Chenxiang Ge Temple",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Old_City&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:tanyuan",
+    "name": "Tanyuan Garden",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Jiading&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10934825",
+    "name": "Daning Tulip Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Zhabei&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q41712",
+    "name": "Sun Yat-sen's Former Residence",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/French_Concession&action=raw"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/residence-sun-yat-sen.htm"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Sun+Yat-sen"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q171358",
+    "name": "Shanghai International Circuit",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Jiading&action=raw"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/international-circuit.htm"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q23161",
+    "name": "Moller Villa",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Hotels-Boutique_hotels/1360/Hengshan-Moller-Villa.html"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/jing-an-district.htm"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Moller"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10868085",
+    "name": "Shanghai Postal Museum",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Hongkou&action=raw"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Around_Town/7519/Shanghais-best-museums.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q135935828",
+    "name": "Dunhuang Contemporary Art Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q25103981",
+    "name": "Shanghai Aerospace Enthusiasts Center",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Minhang&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1626937",
+    "name": "K11 Sky Garden",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/French_Concession&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "n4366077883",
+    "name": "Dong Tai Xiang",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:timepassage",
+    "name": "Time Passage",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:qingxioldstreet",
+    "name": "Qingxi Old Street",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Fengxian&action=raw"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q131469234",
+    "name": "Green Hill",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q110107611",
+    "name": "Shanghai Baoshan International Folk Art Expo Center",
+    "publishers": [
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q7488401",
+    "name": "Shanghai Auto Museum",
+    "publishers": [
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/automotive-museum.htm"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Jiading&action=raw"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Around_Town/7519/Shanghais-best-museums.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Auto+Museum"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "w236803059",
+    "name": "Shanghai Auto Expo Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:jinshanweiwarofresistanceheritagepark",
+    "name": "Jinshanwei War of Resistance Heritage Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Jinshan&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q23812",
+    "name": "Park Hotel Shanghai",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Park+Hotel"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q19849924",
+    "name": "Caoyang Xincun",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q6202198",
+    "name": "Jing'an Park",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/3"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Jing'an&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:sugarbluemusicclub",
+    "name": "Sugar Blue Music Club",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Sugar+Blue"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:juqiantiquemarket",
+    "name": "Ju Qi Antique Market",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "r13745975",
+    "name": "Xisha National Wetland Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11062663",
+    "name": "Zhuanghang Old Street",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Fengxian&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w424580488",
+    "name": "Yanping Road",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:captainsbar",
+    "name": "Captain's Bar",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Huangpu&action=raw"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Bars_/27076/The-best-rooftop-bars-in-Shanghai.html"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10933595",
+    "name": "Grand Cinema",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Grand+Cinema"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w449072575",
+    "name": "Huoshan Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q23890",
+    "name": "Paramount Ballroom",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/3"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/SearchResult.aspx?search=Paramount"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Paramount"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q5209879",
+    "name": "Old City Wall (Dajing Pavilion)",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Old_City&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q97189415",
+    "name": "Malu Grape Theme Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q770930",
+    "name": "László Hudec Memorial Hall",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/w/index.php?title=Shanghai/Changning&action=raw"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q23804",
+    "name": "Broadway Mansions",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q114588714",
+    "name": "Wanping Theatre",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/listings/?search=Wanping"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3271039",
+    "name": "Huaihai Road",
+    "publishers": [
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/huaihai-road.htm"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10868014",
+    "name": "Shanghai Textile Museum",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/3"
+      }
+    ],
+    "keep": false
+  }
+]

@@ -70,11 +70,6 @@
    "level": "rich"
   },
   {
-   "id": "Q5046710",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Sangenjaya tower housing shops and Setagaya Public Theatre with a top-floor observation deck, a minor view stop when nearby."
-  },
-  {
    "id": "Q2021485",
    "verdict": "skip",
    "skip": "judged not worth a detour: Large 1964 Olympic sports park with lawns and dog runs that locals use but visitors need not seek out"
@@ -434,24 +429,8 @@
   },
   {
    "id": "Q11610224",
-   "verdict": "worth",
-   "name": "Hanegi Park",
-   "local": "羽根木公園",
-   "cat": "nature",
-   "why": "About 670 plum trees bloom from mid-December to early March, with a festival each February since 1978.",
-   "do": [
-    "Walk the plum grove in February",
-    "Join weekend tea service and mochi pounding at the festival",
-    "Buy plum sweets at festival stalls"
-   ],
-   "best": "February plum festival, mainly on weekends",
-   "visit": "1-2 hours",
-   "tip": "Five minutes on foot from Umegaoka Station.",
-   "fee": "Free",
-   "sources": [
-    "https://everythingtokyo.jp/events/setagaya-plum-festival/"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q11362060",
@@ -473,24 +452,8 @@
   },
   {
    "id": "Q3892314",
-   "verdict": "worth",
-   "name": "Setagaya Art Museum",
-   "local": "世田谷美術館",
-   "cat": "museum",
-   "why": "A collection of more than 18,000 works by local and international artists sits inside Kinuta Park.",
-   "do": [
-    "See collection and special exhibitions",
-    "Attend a concert, screening or workshop"
-   ],
-   "visit": "1-2 hours",
-   "tip": "Three annex galleries sit in other Setagaya neighbourhoods.",
-   "hours": "10:00-18:00, closed Mon",
-   "fee": "Varies by exhibition",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/614/index.html",
-    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
-   ],
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q4388776",
@@ -511,6 +474,29 @@
     "https://www.gotokyo.org/en/spot/901/index.html"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q5046710",
+   "verdict": "worth",
+   "name": "Carrot Tower",
+   "local": "キャロットタワー",
+   "cat": "view",
+   "why": "A free 26th-floor lobby 124 metres up looks west over low-rise Tokyo toward Mt Fuji on clear days.",
+   "do": [
+    "Look west to Mt Fuji on a clear day",
+    "View Tokyo Tower and the city centre at night"
+   ],
+   "best": "Clear days for Mt Fuji; evenings for the east view",
+   "visit": "30 min",
+   "tip": "Take the direct elevator from the second floor.",
+   "hours": "9:30-22:00, closed Dec 29-31, Jan 1 and 2nd Wed",
+   "fee": "Free",
+   "sources": [
+    "https://www.city.setagaya.lg.jp/02072/8528.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ],
+   "level": "look"
   }
  ]
 }

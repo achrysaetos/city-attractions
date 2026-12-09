@@ -1004,24 +1004,8 @@
   },
   {
    "id": "Q6631448",
-   "verdict": "worth",
-   "cat": "nature",
-   "why": "The ginkgo avenue toward the Meiji Memorial Picture Gallery turns gold in late November, around sports grounds and lawns.",
-   "do": [
-    "Walk the ginkgo avenue to the gallery",
-    "See the avenue turn gold in late November",
-    "Watch sport around the Jingū grounds"
-   ],
-   "best": "Late November to early December for the ginkgos",
-   "visit": "1 hour",
-   "tip": "Start at Aoyama-dori and walk north toward the gallery.",
-   "sources": [
-    "https://www.gotokyo.org/en/spot/92/index.html",
-    "https://tokyocheapo.com/place/jingu-gaien-icho-namiki-avenue/"
-   ],
-   "name": "Meiji Shrine Outer Garden",
-   "local": "明治神宮外苑",
-   "level": "some"
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
   },
   {
    "id": "Q11418909",
