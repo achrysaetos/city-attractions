@@ -1,0 +1,3308 @@
+[
+  {
+    "name": "Graze Tsukiji Outer Market",
+    "local": "築地場外市場",
+    "kind": "market",
+    "where": "Tsukiji",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide",
+      "GO TOKYO",
+      "Rough Guides",
+      "Tokyo Cheapo",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/index.html",
+      "https://www.roughguides.com/japan/tokyo/",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Toyosu Market: tuna auction & sushi breakfast",
+    "local": "豊洲市場",
+    "kind": "market",
+    "where": "Toyosu",
+    "publishers": [
+      "Japan Guide",
+      "GO TOKYO",
+      "Tokyo Cheapo",
+      "Time Out Tokyo",
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/index.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/food-drink",
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Sushi breakfast at a market counter",
+    "local": "市場寿司",
+    "kind": "eat",
+    "where": "Tsukiji & Toyosu markets",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e3075.html"
+    ]
+  },
+  {
+    "name": "Wander Ameya-yokochō market street",
+    "local": "アメヤ横丁",
+    "kind": "market",
+    "where": "Ueno",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "MATCHA"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://matcha-jp.com/en/list?region=113"
+    ]
+  },
+  {
+    "name": "Browse Kappabashi kitchenware town",
+    "local": "合羽橋道具街",
+    "kind": "market",
+    "where": "Asakusa, Taito",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "Condé Nast Traveler",
+      "VELTRA"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Graze Nakamise-dōri snacks to Sensō-ji",
+    "local": "仲見世通り",
+    "kind": "eat",
+    "where": "Asakusa, Sensō-ji approach",
+    "publishers": [
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Stroll & snack Yanaka Ginza",
+    "local": "谷中銀座",
+    "kind": "eat",
+    "where": "Yanaka",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Time Out Tokyo",
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/food-drink",
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Eat monjayaki in Tsukishima",
+    "local": "月島もんじゃ",
+    "kind": "eat",
+    "where": "Tsukishima",
+    "publishers": [
+      "Japan Guide",
+      "GO TOKYO",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/index.html",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Eat at Tokyo Ramen Street",
+    "local": "東京ラーメンストリート",
+    "kind": "eat",
+    "where": "Tokyo Station (Marunouchi)",
+    "publishers": [
+      "GO TOKYO",
+      "Retty"
+    ],
+    "urls": [
+      "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/index.html",
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Browse Jinbōchō book town",
+    "local": "神保町ブックタウン",
+    "kind": "walk",
+    "where": "Jimbochō",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/things-to-do"
+    ]
+  },
+  {
+    "name": "Shibamata Taishakuten & old street snacks",
+    "local": "柴又帝釈天",
+    "kind": "walk",
+    "where": "Shibamata, Katsushika",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/food-drink"
+    ]
+  },
+  {
+    "name": "Bar-hop Omoide Yokochō",
+    "local": "思い出横丁",
+    "kind": "drink",
+    "where": "Shinjuku (Nishi-Shinjuku)",
+    "publishers": [
+      "GO TOKYO",
+      "Tokyo Cheapo",
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/index.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan"
+    ]
+  },
+  {
+    "name": "Drink in Golden Gai",
+    "local": "ゴールデン街",
+    "kind": "drink",
+    "where": "Shinjuku (Kabukichō)",
+    "publishers": [
+      "Lonely Planet",
+      "GO TOKYO",
+      "Rough Guides",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/japan/tokyo",
+      "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/index.html",
+      "https://www.roughguides.com/japan/tokyo/",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Eat & drink in Harmonica Yokochō",
+    "local": "ハーモニカ横丁",
+    "kind": "drink",
+    "where": "Kichijōji",
+    "publishers": [
+      "Lonely Planet",
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo"
+    ]
+  },
+  {
+    "name": "Drink crawl Ebisu Yokochō",
+    "local": "恵比寿横丁",
+    "kind": "drink",
+    "where": "Ebisu",
+    "publishers": [
+      "GO TOKYO",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.gotokyo.org/en/see-and-do/drinking-and-dining/index.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Drink in Sanchoku Yokochō (Yūrakuchō)",
+    "local": "さん直横丁",
+    "kind": "drink",
+    "where": "Yūrakuchō",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Drink in Nomiya Yokochō, Kita-Senju",
+    "local": null,
+    "kind": "drink",
+    "where": "Kita-Senju",
+    "publishers": [
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Eat at Toranomon Yokochō",
+    "local": null,
+    "kind": "eat",
+    "where": "Toranomon",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/food-drink"
+    ]
+  },
+  {
+    "name": "Drink in Suzunari Yokochō",
+    "local": "すずなり横丁",
+    "kind": "drink",
+    "where": "Shimokitazawa",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
+    ]
+  },
+  {
+    "name": "Evening bars at Tokyo Confidential bar",
+    "local": "Tokyo Confidential",
+    "kind": "drink",
+    "where": "Tokyo",
+    "publishers": [
+      "Time Out Tokyo",
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo",
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo"
+    ]
+  },
+  {
+    "name": "Cocktails at The SG Club",
+    "local": "The SG Club",
+    "kind": "drink",
+    "where": "Shibuya (Dōgenzaka)",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo"
+    ]
+  },
+  {
+    "name": "Cocktails at The Bellwood",
+    "local": "The Bellwood",
+    "kind": "drink",
+    "where": "Ginza",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo"
+    ]
+  },
+  {
+    "name": "Cocktails at Gen Yamamoto",
+    "local": "Gen Yamamoto",
+    "kind": "drink",
+    "where": "Ginza",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo"
+    ]
+  },
+  {
+    "name": "Drinks at Bar Trench",
+    "local": "Bar Trench",
+    "kind": "drink",
+    "where": "Ebisu",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo"
+    ]
+  },
+  {
+    "name": "Whisky at Zoetrope",
+    "local": "Zoetrope",
+    "kind": "drink",
+    "where": "Shinjuku",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo"
+    ]
+  },
+  {
+    "name": "Craft beer at Mikkeller Tokyo",
+    "local": "Mikkeller Tokyo",
+    "kind": "drink",
+    "where": "Shibuya",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo"
+    ]
+  },
+  {
+    "name": "Old Imperial Bar",
+    "local": "旧インペリアルバー",
+    "kind": "drink",
+    "where": "Hibiya (Imperial Hotel)",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo"
+    ]
+  },
+  {
+    "name": "Cocktails at Bar Benfiddich",
+    "local": "Bar Benfiddich",
+    "kind": "drink",
+    "where": "Ginza",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/bars-and-pubs/best-bars-in-tokyo"
+    ]
+  },
+  {
+    "name": "Bondy European curry, Jimbochō",
+    "local": "欧風カレー ボンディ 神保町本店",
+    "kind": "eat",
+    "where": "Jimbochō",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Brooklyn Parlor Shinjuku",
+    "local": "Brooklyn Parlor SHINJUKU",
+    "kind": "eat",
+    "where": "Shinjuku",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Meat Yazawa hamburg steak, Gotanda",
+    "local": "ミート矢澤 五反田本店",
+    "kind": "eat",
+    "where": "Gotanda",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Brewpub at T.Y. Harbor",
+    "local": "T.Y. HARBOR",
+    "kind": "drink",
+    "where": "Tennōzu Isle (canal warehouse)",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Mediterranean terrace CICADA",
+    "local": "CICADA",
+    "kind": "eat",
+    "where": "Omotesandō",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Fuunji ramen",
+    "local": "風雲児",
+    "kind": "eat",
+    "where": "Shinjuku",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Rooftop Mexican at Hacienda del Cielo",
+    "local": "アシエンダ デル シエロ",
+    "kind": "eat",
+    "where": "Shibuya (sky terrace)",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Fluffy omurice at YOU, Higashi-Ginza",
+    "local": "YOU",
+    "kind": "eat",
+    "where": "Higashi-Ginza",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Sanuki udon at Maruka",
+    "local": "うどん 丸香",
+    "kind": "eat",
+    "where": "Jimbochō",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Pancakes & brunch at Ivy Place",
+    "local": "IVY PLACE",
+    "kind": "eat",
+    "where": "Daikanyama",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "French toast at Café Aaliya",
+    "local": "カフェ アリヤ",
+    "kind": "eat",
+    "where": "Shinjuku",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Tsukemen at Rokurisha (Ramen Street)",
+    "local": "六厘舎 東京ラーメンストリート",
+    "kind": "eat",
+    "where": "Tokyo Station",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Old-school noodles at Kiraku, Shibuya",
+    "local": "中華麺店 喜楽",
+    "kind": "eat",
+    "where": "Shibuya",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Shrimp tsukemen at Gonokami Seisakusho",
+    "local": "つけ麺 五ノ神製作所",
+    "kind": "eat",
+    "where": "Shinjuku",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Menchi-katsu & standing drinks at Niku no Oyama, Ueno",
+    "local": "肉の大山 上野店",
+    "kind": "eat",
+    "where": "Ueno",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Rich miso ramen at Hanada, Ikebukuro",
+    "local": "麺処 花田",
+    "kind": "eat",
+    "where": "Ikebukuro",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Jumbo gyoza at Kailaku, Ikebukuro",
+    "local": "開楽 本店",
+    "kind": "eat",
+    "where": "Ikebukuro",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Thai food at Bantai, Shinjuku",
+    "local": "タイ国料理 バンタイ",
+    "kind": "eat",
+    "where": "Shinjuku",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Indian curry at Gurgaon, Ginza",
+    "local": "GURGAON",
+    "kind": "eat",
+    "where": "Ginza",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Big-portion ramen at Manrai, Shinjuku",
+    "local": "らぁめん 満来",
+    "kind": "eat",
+    "where": "Nishi-Shinjuku",
+    "publishers": [
+      "Retty"
+    ],
+    "urls": [
+      "https://retty.me/area/PRE13/"
+    ]
+  },
+  {
+    "name": "Michelin tasting menu at Florilège",
+    "local": "フロリレージュ",
+    "kind": "eat",
+    "where": "Aoyama",
+    "publishers": [
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Unagi at Nodaiwa Azabu Iikura",
+    "local": "野田岩 麻布飯倉本店",
+    "kind": "eat",
+    "where": "Azabudai",
+    "publishers": [
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Kaiseki dinner with geisha in Asakusa",
+    "local": "懐石料理と芸者",
+    "kind": "eat",
+    "where": "Asakusa",
+    "publishers": [
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Dine at Vampire Café",
+    "local": "ヴァンパイアカフェ",
+    "kind": "eat",
+    "where": "Ginza",
+    "publishers": [
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan"
+    ]
+  },
+  {
+    "name": "Ainu food at Harukor",
+    "local": "ハルコル",
+    "kind": "eat",
+    "where": "Asakusa",
+    "publishers": [
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan"
+    ]
+  },
+  {
+    "name": "Retro gaming café 8bit Cafe",
+    "local": null,
+    "kind": "drink",
+    "where": "Tokyo",
+    "publishers": [
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan/places"
+    ]
+  },
+  {
+    "name": "Desserts at Alice on Wednesday",
+    "local": "Alice on Wednesday",
+    "kind": "eat",
+    "where": "Harajuku",
+    "publishers": [
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan/places"
+    ]
+  },
+  {
+    "name": "Onigiri at Onigiri Bongo",
+    "local": "おにぎり ぼんご",
+    "kind": "eat",
+    "where": "Ōtsuka, Ikebukuro",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/restaurants/best-cheap-eats-in-tokyo"
+    ]
+  },
+  {
+    "name": "Tempura lunch at Tempura Abe, Ginza",
+    "local": "天ぷら 阿部",
+    "kind": "eat",
+    "where": "Ginza",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/restaurants/best-cheap-eats-in-tokyo"
+    ]
+  },
+  {
+    "name": "Standing sushi at Uogashi Yamaharu",
+    "local": "魚がし寿司 やまはる",
+    "kind": "eat",
+    "where": "Toyosu Market",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/restaurants/best-cheap-eats-in-tokyo"
+    ]
+  },
+  {
+    "name": "Ramen at Ramen Ginza Onodera",
+    "local": "らーめん 銀座おのでら",
+    "kind": "eat",
+    "where": "Ginza",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/restaurants/best-cheap-eats-in-tokyo"
+    ]
+  },
+  {
+    "name": "Kakigōri at Azuki to Kouri",
+    "local": "Azuki to Kouri",
+    "kind": "eat",
+    "where": "Ginza",
+    "publishers": [
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo"
+    ]
+  },
+  {
+    "name": "Coffee at Torahebi Coffee Stand",
+    "local": "Torahebi Coffee Stand",
+    "kind": "drink",
+    "where": "Kuramae",
+    "publishers": [
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo"
+    ]
+  },
+  {
+    "name": "Ekiben picnic: buy & eat a station lunch box",
+    "local": "駅弁",
+    "kind": "eat",
+    "where": "Tokyo stations (Shinkansen & picnics)",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Matcha café hopping",
+    "local": "抹茶カフェ",
+    "kind": "drink",
+    "where": "Tokyo",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/food-drink"
+    ]
+  },
+  {
+    "name": "Soak at Spa LaQua",
+    "local": "スパ ラクーア",
+    "kind": "bathe",
+    "where": "Tokyo Dome City, Kōrakuen",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e3078.html",
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/24-hour-onsen-bathhouses/"
+    ]
+  },
+  {
+    "name": "Soak at Niwa no Yu (Toshimaen)",
+    "local": "庭の湯",
+    "kind": "bathe",
+    "where": "Toshimaen, Nerima",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e3078.html"
+    ]
+  },
+  {
+    "name": "Old-school sentō at Ōshiage Daikoku-yu",
+    "local": "大黒湯",
+    "kind": "bathe",
+    "where": "Ōshiage, Sumida (near Skytree)",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e3078.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Wood-fired sentō at Atami-yu, Kagurazaka",
+    "local": "熱海湯",
+    "kind": "bathe",
+    "where": "Kagurazaka",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e3078.html"
+    ]
+  },
+  {
+    "name": "Sentō at Shimizu-yu, Minami-Aoyama",
+    "local": "清水湯",
+    "kind": "bathe",
+    "where": "Minami-Aoyama",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e3078.html"
+    ]
+  },
+  {
+    "name": "Sentō at Kosugiyu Harajuku",
+    "local": null,
+    "kind": "bathe",
+    "where": "Harajuku",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Toyosu Senkyaku Banrai / Tokyo Toyosu Manyo Club onsen",
+    "local": "豊洲 千客万来・万葉倶楽部",
+    "kind": "bathe",
+    "where": "Toyosu",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/24-hour-onsen-bathhouses/"
+    ]
+  },
+  {
+    "name": "All-night soak at Thermae-Yu, Kabukichō",
+    "local": "テルメー湯",
+    "kind": "bathe",
+    "where": "Kabukichō, Shinjuku",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/24-hour-onsen-bathhouses/"
+    ]
+  },
+  {
+    "name": "Airport onsen at Izumi Tenku no Yu",
+    "local": "泉天空の湯",
+    "kind": "bathe",
+    "where": "Haneda Airport Terminal 3",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/24-hour-onsen-bathhouses/"
+    ]
+  },
+  {
+    "name": "Soak at Ryogoku Yuya Edo-yu",
+    "local": "両国湯屋 江戸遊",
+    "kind": "bathe",
+    "where": "Ryōgoku",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/24-hour-onsen-bathhouses/"
+    ]
+  },
+  {
+    "name": "Raku Spa 1010 Kanda",
+    "local": "らくスパ1010",
+    "kind": "bathe",
+    "where": "Kanda",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/24-hour-onsen-bathhouses/"
+    ]
+  },
+  {
+    "name": "Sauna & Hotel Karumaru, Ikebukuro",
+    "local": "サウナ＆ホテル カルマル",
+    "kind": "bathe",
+    "where": "Ikebukuro",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/24-hour-onsen-bathhouses/"
+    ]
+  },
+  {
+    "name": "Tea ceremony experience",
+    "local": "茶道体験",
+    "kind": "take-part",
+    "where": "Tokyo",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Japan Guide",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan-guide.com/e/e2096.html",
+      "https://www.japan.travel/en/guide/tea-ceremony/"
+    ]
+  },
+  {
+    "name": "Sakurai Tea Experience",
+    "local": "櫻井日本茶体験",
+    "kind": "take-part",
+    "where": "Kuramae",
+    "publishers": [
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo"
+    ]
+  },
+  {
+    "name": "Zazen & temple-stay (shukubō) experience",
+    "local": "坐禅・宿坊体験",
+    "kind": "take-part",
+    "where": "Tokyo temples & mountain temples",
+    "publishers": [
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan.travel/en/guide/cultural-experiences/"
+    ]
+  },
+  {
+    "name": "Ikebana flower arranging",
+    "local": "生け花",
+    "kind": "take-part",
+    "where": "Tokyo",
+    "publishers": [
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan.travel/en/guide/cultural-experiences/"
+    ]
+  },
+  {
+    "name": "Rent a kimono/yukata & stroll Asakusa",
+    "local": "着物・浴衣レンタル",
+    "kind": "take-part",
+    "where": "Asakusa",
+    "publishers": [
+      "Tokyo Cheapo",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan.travel/en/guide/cultural-experiences/"
+    ]
+  },
+  {
+    "name": "Japanese home-cooking class",
+    "local": null,
+    "kind": "take-part",
+    "where": "Tokyo",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Make wagashi (Japanese sweets)",
+    "local": "和菓子作り",
+    "kind": "take-part",
+    "where": "Tokyo",
+    "publishers": [
+      "Tokyo Cheapo",
+      "VELTRA"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Sushi-making class",
+    "local": "寿司作り体験",
+    "kind": "take-part",
+    "where": "Tokyo (incl. Asakusa studios)",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e3075.html"
+    ]
+  },
+  {
+    "name": "Kintsugi pottery-repair workshop",
+    "local": "金継ぎワークショップ",
+    "kind": "take-part",
+    "where": "Tokyo (Kuge Crafts Studio)",
+    "publishers": [
+      "VELTRA"
+    ],
+    "urls": [
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Edo kiriko glass-cutting experience",
+    "local": "江戸切子体験",
+    "kind": "take-part",
+    "where": "Asakusa",
+    "publishers": [
+      "VELTRA",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Plastic food-sample making",
+    "local": "食品サンプル作り",
+    "kind": "take-part",
+    "where": "Tokyo (Asakusa/Kappabashi studios)",
+    "publishers": [
+      "VELTRA"
+    ],
+    "urls": [
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Taiko drumming experience",
+    "local": "太鼓体験",
+    "kind": "take-part",
+    "where": "Tokyo",
+    "publishers": [
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan.travel/en/guide/cultural-experiences/"
+    ]
+  },
+  {
+    "name": "Owl café visit",
+    "local": "フクロウカフェ",
+    "kind": "take-part",
+    "where": "Harajuku",
+    "publishers": [
+      "VELTRA"
+    ],
+    "urls": [
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Purikura photo-sticker booth",
+    "local": "プリクラ",
+    "kind": "play",
+    "where": "Harajuku & arcades citywide",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Factory tour at Kewpie Mayo Terrace",
+    "local": "キユーピーマヨテラス",
+    "kind": "take-part",
+    "where": "Sengawa, Chōfu",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Strawberry picking",
+    "local": "いちご狩り",
+    "kind": "take-part",
+    "where": "Strawberry farms in Tokyo suburbs",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Kabuki one-act seats at Kabukiza",
+    "local": "歌舞伎座",
+    "kind": "watch",
+    "where": "Ginza",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2090.html",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Live sumo tournament at Ryōgoku Kokugikan",
+    "local": "大相撲・両国国技館",
+    "kind": "watch",
+    "where": "Ryōgoku",
+    "publishers": [
+      "Lonely Planet",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Morning sumo practice (asa-geiko)",
+    "local": "朝稽古",
+    "kind": "watch",
+    "where": "Ryōgoku stables",
+    "publishers": [
+      "Tokyo Cheapo",
+      "VELTRA"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Sumo show with chanko-nabe dinner",
+    "local": "相撲ショー",
+    "kind": "watch",
+    "where": "Ginza",
+    "publishers": [
+      "VELTRA"
+    ],
+    "urls": [
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Noh & kyōgen at a Tokyo theatre",
+    "local": "能・狂言",
+    "kind": "watch",
+    "where": "Shibuya (Cerulean Tower Noh Theatre) & National Theatre",
+    "publishers": [
+      "JNTO (Japan.travel)",
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan.travel/en/guide/theater/",
+      "https://www.japan-guide.com/e/e3060.html"
+    ]
+  },
+  {
+    "name": "Bunraku puppet theatre",
+    "local": "文楽",
+    "kind": "watch",
+    "where": "Tokyo (National Theatre)",
+    "publishers": [
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan.travel/en/guide/theater/"
+    ]
+  },
+  {
+    "name": "Samurai Restaurant show",
+    "local": "サムライレストラン",
+    "kind": "watch",
+    "where": "Kabukichō, Shinjuku",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Ninja + Kabuki Tokyo show (Warp Shinjuku)",
+    "local": "忍者プラス歌舞伎東京",
+    "kind": "watch",
+    "where": "Kabukichō, Shinjuku",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Samurai sushi dining show",
+    "local": "侍寿司ショー",
+    "kind": "watch",
+    "where": "Asakusa",
+    "publishers": [
+      "VELTRA"
+    ],
+    "urls": [
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Catch a live gig / live-house show",
+    "local": "ライブハウス",
+    "kind": "watch",
+    "where": "Tokyo live houses",
+    "publishers": [
+      "Time Out Tokyo",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Street performers in Yoyogi & Inokashira parks",
+    "local": "路上パフォーマンス",
+    "kind": "watch",
+    "where": "Yoyogi Park, Inokashira Park & Shinjuku Station",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Baseball game at Jingū Stadium",
+    "local": "明治神宮野球場",
+    "kind": "watch",
+    "where": "Jingū, Shinjuku",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Watch Sunday rockabilly dancers at Yoyogi",
+    "local": "ロカビリーダンサー",
+    "kind": "watch",
+    "where": "Yoyogi Park (Harajuku entrance)",
+    "publishers": [
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Sumida River ferry / Tokyo Water Bus",
+    "local": "東京水辺ライン・水上バス",
+    "kind": "ride",
+    "where": "Sumida River: Asakusa to Hamarikyū/Odaiba",
+    "publishers": [
+      "Japan Guide",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Yakatabune dinner cruise",
+    "local": "屋形船",
+    "kind": "ride",
+    "where": "Tokyo Bay (Asakusa/Shinagawa boarding)",
+    "publishers": [
+      "VELTRA",
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo",
+      "https://www.cntraveler.com/destinations/tokyo"
+    ]
+  },
+  {
+    "name": "Tokyo Bay night cruise",
+    "local": null,
+    "kind": "ride",
+    "where": "Tokyo Bay",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "SKY Duck amphibious bus tour",
+    "local": "SKY Duck",
+    "kind": "ride",
+    "where": "Tokyo (splashdown bus tour)",
+    "publishers": [
+      "VELTRA"
+    ],
+    "urls": [
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo"
+    ]
+  },
+  {
+    "name": "Ride the Yurikamome & Rainbow Bridge",
+    "local": "ゆりかもめ",
+    "kind": "ride",
+    "where": "Shimbashi–Toyosu via Odaiba",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Ride the Toden Arakawa tram",
+    "local": "都電荒川線",
+    "kind": "ride",
+    "where": "Waseda–Minowa (Arakawa line)",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Ride the Yamanote Line full loop",
+    "local": "山手線",
+    "kind": "ride",
+    "where": "Central Tokyo loop stations",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Ride the Asukayama Park monorail",
+    "local": "あすか山公園モノレール",
+    "kind": "ride",
+    "where": "Ōji to Asukayama Park",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Open-top Sky Hop sightseeing bus",
+    "local": null,
+    "kind": "ride",
+    "where": "Tokyo sightseeing loop",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Rickshaw ride in Asakusa",
+    "local": "人力車",
+    "kind": "ride",
+    "where": "Asakusa",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Street go-kart tour",
+    "local": "ストリートカート",
+    "kind": "ride",
+    "where": "Tokyo streets (Shinjuku/Akihabara routes)",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Sensō-ji Temple visit in Asakusa",
+    "local": "浅草寺",
+    "kind": "see-and-do",
+    "where": "Asakusa",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "Condé Nast Traveler",
+      "VELTRA",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+      "https://www.veltra.com/en/p_sqt5m030sxzd-tokyo",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Meiji Jingū forest approach",
+    "local": "明治神宮",
+    "kind": "see-and-do",
+    "where": "Harajuku/Yoyogi (Shibuya Ward)",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Stroll Shinjuku Gyoen",
+    "local": "新宿御苑",
+    "kind": "walk",
+    "where": "Shinjuku",
+    "publishers": [
+      "Japan Guide",
+      "Condé Nast Traveler",
+      "Tokyo Cheapo",
+      "GO TOKYO"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.gotokyo.org/en/see-and-do/index.html"
+    ]
+  },
+  {
+    "name": "Hanami picnic & people-watching in Yoyogi Park",
+    "local": "代々木公園",
+    "kind": "gather",
+    "where": "Yoyogi, Shibuya Ward",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide",
+      "Condé Nast Traveler",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Hamarikyū Gardens & teahouse",
+    "local": "浜離宮恩賜庭園",
+    "kind": "walk",
+    "where": "Shiodome (Chūō Ward)",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "GO TOKYO"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.gotokyo.org/en/see-and-do/index.html"
+    ]
+  },
+  {
+    "name": "Find calm in Rikugi-en",
+    "local": "六義園",
+    "kind": "walk",
+    "where": "Komagome, Bunkyō",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Koishikawa Korakuen garden",
+    "local": "小石川後楽園",
+    "kind": "walk",
+    "where": "Kōrakuen (next to Tokyo Dome)",
+    "publishers": [
+      "Japan Guide",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Stroll Imperial Palace & East Gardens",
+    "local": "皇居東御苑",
+    "kind": "walk",
+    "where": "Imperial Palace, Chiyoda",
+    "publishers": [
+      "Japan Guide",
+      "Rough Guides",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.roughguides.com/japan/tokyo/",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Ueno Park & Shinobazu Pond (swan boats)",
+    "local": "上野公園・不忍池",
+    "kind": "walk",
+    "where": "Ueno",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Hibiya Park stroll",
+    "local": "日比谷公園",
+    "kind": "walk",
+    "where": "Hibiya",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Institute for Nature Study reserve",
+    "local": "自然教育園",
+    "kind": "walk",
+    "where": "Shirokanedai, Meguro",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Todoroki Valley stream walk",
+    "local": "等々力渓谷",
+    "kind": "walk",
+    "where": "Todoroki, Setagaya",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Hike Mt Takao",
+    "local": "高尾山",
+    "kind": "walk",
+    "where": "Mt Takao, Hachiōji (western Tokyo)",
+    "publishers": [
+      "Rough Guides",
+      "Tokyo Cheapo",
+      "Japan Guide",
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.roughguides.com/japan/tokyo/",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-tokyo-today"
+    ]
+  },
+  {
+    "name": "Hike Mt Mitake",
+    "local": "御嶽山",
+    "kind": "walk",
+    "where": "Mt Mitake, Ōme",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Raft, swim, hike & soak in Okutama",
+    "local": "奥多摩",
+    "kind": "walk",
+    "where": "Okutama (western Tokyo)",
+    "publishers": [
+      "Tokyo Cheapo",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Kiyosumi Garden",
+    "local": "清澄庭園",
+    "kind": "walk",
+    "where": "Kiyosumi, Kōtō",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Kyū Shiba Rikyū garden",
+    "local": "旧芝離宮恩賜庭園",
+    "kind": "walk",
+    "where": "Hamamatsuchō",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Shōwa Memorial Park",
+    "local": "昭和記念公園",
+    "kind": "walk",
+    "where": "Tachikawa",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Kasai Rinkai Park by Tokyo Bay",
+    "local": "葛西臨海公園",
+    "kind": "walk",
+    "where": "Kasai, Edogawa",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Inokashira Park stroll",
+    "local": "井の頭公園",
+    "kind": "walk",
+    "where": "Kichijōji",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Koishikawa Botanical Garden",
+    "local": "小石川植物園",
+    "kind": "walk",
+    "where": "Hakusan, Bunkyō",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Yanaka old-town backstreet walk",
+    "local": "谷根千（谷中・根津・千駄木）",
+    "kind": "walk",
+    "where": "Yanaka/Nezu/Sendagi",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Kagurazaka sloping-street stroll",
+    "local": "神楽坂",
+    "kind": "walk",
+    "where": "Kagurazaka",
+    "publishers": [
+      "Japan Guide",
+      "MATCHA"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://matcha-jp.com/en/list?region=113"
+    ]
+  },
+  {
+    "name": "Shimokitazawa vintage-shop & café crawl",
+    "local": "下北沢",
+    "kind": "walk",
+    "where": "Shimokitazawa",
+    "publishers": [
+      "Time Out Tokyo",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Harajuku & Omote-sandō street-fashion stroll",
+    "local": "原宿・表参道",
+    "kind": "walk",
+    "where": "Harajuku/Omotesandō",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "Time Out Tokyo",
+      "JNTO (Japan.travel)",
+      "MATCHA"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-harajuku",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/",
+      "https://matcha-jp.com/en/list?region=113"
+    ]
+  },
+  {
+    "name": "Ginza stroll (ginbura window-shopping)",
+    "local": "銀座",
+    "kind": "walk",
+    "where": "Ginza",
+    "publishers": [
+      "Japan Guide",
+      "Rough Guides",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.roughguides.com/japan/tokyo/",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Nakameguro neighbourhood day",
+    "local": "中目黒",
+    "kind": "walk",
+    "where": "Nakameguro",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do"
+    ]
+  },
+  {
+    "name": "Kichijōji neighbourhood day",
+    "local": "吉祥寺",
+    "kind": "walk",
+    "where": "Kichijōji",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do"
+    ]
+  },
+  {
+    "name": "Daikanyama & Ebisu wander",
+    "local": "代官山・恵比寿",
+    "kind": "walk",
+    "where": "Daikanyama/Ebisu",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Kuramae creative riverside neighbourhood",
+    "local": "蔵前",
+    "kind": "walk",
+    "where": "Kuramae (Sumida River)",
+    "publishers": [
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo"
+    ]
+  },
+  {
+    "name": "Explore futuristic Odaiba",
+    "local": "お台場",
+    "kind": "walk",
+    "where": "Odaiba (Tokyo Bay island)",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Nihonbashi historic stroll",
+    "local": "日本橋",
+    "kind": "walk",
+    "where": "Nihonbashi",
+    "publishers": [
+      "Japan Guide",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Sugamo shopping street",
+    "local": "巣鴨",
+    "kind": "walk",
+    "where": "Sugamo, Toshima",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Draw omikuji fortune at Sensō-ji",
+    "local": "おみくじ",
+    "kind": "ritual",
+    "where": "Sensō-ji, Asakusa",
+    "publishers": [
+      "Lonely Planet",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Hatsumōde New Year shrine visit",
+    "local": "初詣",
+    "kind": "ritual",
+    "where": "Sensō-ji & Meiji Jingū",
+    "publishers": [
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Ring the New Year bell (joya no kane)",
+    "local": "除夜の鐘",
+    "kind": "ritual",
+    "where": "Tokyo temples (13 listed)",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/"
+    ]
+  },
+  {
+    "name": "Climb Atago Shrine's luck stairs",
+    "local": "愛宕神社",
+    "kind": "ritual",
+    "where": "Atago, Minato",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Hie Shrine escalator & torii tunnel",
+    "local": "日枝神社",
+    "kind": "ritual",
+    "where": "Akasaka",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Nezu Shrine azalea festival",
+    "local": "根津神社つつじ祭り",
+    "kind": "ritual",
+    "where": "Nezu",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Gotoku-ji beckoning-cat temple",
+    "local": "豪徳寺",
+    "kind": "ritual",
+    "where": "Gotoku-ji, Setagaya",
+    "publishers": [
+      "Atlas Obscura",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Sengaku-ji & the 47 Rōnin graves",
+    "local": "泉岳寺",
+    "kind": "ritual",
+    "where": "Sengakuji, Minato",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan/places"
+    ]
+  },
+  {
+    "name": "Kanda Myōjin Shrine",
+    "local": "神田明神",
+    "kind": "see-and-do",
+    "where": "Kanda",
+    "publishers": [
+      "Rough Guides"
+    ],
+    "urls": [
+      "https://www.roughguides.com/japan/tokyo/"
+    ]
+  },
+  {
+    "name": "Yasukuni Shrine",
+    "local": "靖国神社",
+    "kind": "see-and-do",
+    "where": "Kudanshita, Chiyoda",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Ueno Tōshō-gū golden shrine",
+    "local": "上野東照宮",
+    "kind": "ritual",
+    "where": "Ueno Park",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Zōjō-ji Temple with Tokyo Tower view",
+    "local": "増上寺",
+    "kind": "see-and-do",
+    "where": "Shiba, Minato",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Japan Guide",
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Kappa-dera (Sōgen-ji) cucumber temple",
+    "local": "崇源寺（かっぱ寺）",
+    "kind": "see-and-do",
+    "where": "Asakusa (Kappadéra)",
+    "publishers": [
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan/places"
+    ]
+  },
+  {
+    "name": "Akihabara Electric Town arcades & anime shops",
+    "local": "秋葉原電気街",
+    "kind": "play",
+    "where": "Akihabara",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide",
+      "Rough Guides",
+      "Tokyo Cheapo",
+      "MATCHA",
+      "Atlas Obscura",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.roughguides.com/japan/tokyo/",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://matcha-jp.com/en/list?region=113",
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Nakano Broadway anime & manga hunting",
+    "local": "中野ブロードウェイ",
+    "kind": "market",
+    "where": "Nakano",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "MATCHA"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://matcha-jp.com/en/list?region=113"
+    ]
+  },
+  {
+    "name": "Vintage arcade games at Game Center Mikado",
+    "local": "ゲームセンターミカド",
+    "kind": "play",
+    "where": "Takadanobaba",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Daytime karaoke",
+    "local": "カラオケ",
+    "kind": "play",
+    "where": "Tokyo karaoke boxes (Shibuya/Shinjuku)",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Spocha indoor sports centre",
+    "local": "スポッチャ",
+    "kind": "play",
+    "where": "Tokyo",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Rides at Tokyo Dome City",
+    "local": "東京ドームシティ",
+    "kind": "play",
+    "where": "Kōrakuen",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Nostalgic rides at Hanayashiki",
+    "local": "浅草花屋敷",
+    "kind": "play",
+    "where": "Asakusa",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "VR rides at Joypolis, Odaiba",
+    "local": "東京ジョイポリス",
+    "kind": "play",
+    "where": "Odaiba",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/things-to-do/best-indoor-theme-parks-and-amusement-parks-in-tokyo"
+    ]
+  },
+  {
+    "name": "Hello Kitty world at Sanrio Puroland",
+    "local": "サンリオピューロランド",
+    "kind": "play",
+    "where": "Tama (western Tokyo)",
+    "publishers": [
+      "Atlas Obscura",
+      "Tokyo Cheapo",
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/things-to-do/best-indoor-theme-parks-and-amusement-parks-in-tokyo"
+    ]
+  },
+  {
+    "name": "Tokyo Disneyland",
+    "local": "東京ディズニーランド",
+    "kind": "play",
+    "where": "Urayasu, Chiba (Tokyo Disney Resort)",
+    "publishers": [
+      "Japan Guide",
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Tokyo DisneySea",
+    "local": "東京ディズニーシー",
+    "kind": "play",
+    "where": "Urayasu, Chiba (Tokyo Disney Resort)",
+    "publishers": [
+      "Japan Guide",
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Warner Bros. Studio Tour Tokyo (Harry Potter)",
+    "local": "ワーナー ブラザース スタジオツアー東京",
+    "kind": "play",
+    "where": "Toshimaen, Nerima",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Japan Guide",
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/best-events-in-august/"
+    ]
+  },
+  {
+    "name": "KidZania Tokyo role-play",
+    "local": "キッザニア東京",
+    "kind": "play",
+    "where": "Toyosu (LaLaport)",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-indoor-theme-parks-and-amusement-parks-in-tokyo"
+    ]
+  },
+  {
+    "name": "LEGOLAND Discovery Center Tokyo",
+    "local": "レゴランド・ディスカバリー・センター東京",
+    "kind": "play",
+    "where": "Odaiba",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-indoor-theme-parks-and-amusement-parks-in-tokyo"
+    ]
+  },
+  {
+    "name": "Food & games at Namjatown",
+    "local": "ナムジャタウン",
+    "kind": "play",
+    "where": "Ikebukuro (Sunshine City)",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-indoor-theme-parks-and-amusement-parks-in-tokyo"
+    ]
+  },
+  {
+    "name": "RED° TOKYO TOWER amusement",
+    "local": "RED° TOKYO TOWER",
+    "kind": "play",
+    "where": "Tokyo Tower, Minato",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-indoor-theme-parks-and-amusement-parks-in-tokyo"
+    ]
+  },
+  {
+    "name": "Mission games at The Tokyo Matrix",
+    "local": null,
+    "kind": "play",
+    "where": "Tokyo",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-indoor-theme-parks-and-amusement-parks-in-tokyo"
+    ]
+  },
+  {
+    "name": "Kabukichō Tower games, cinema & food hall",
+    "local": "東急歌舞伎町タワー",
+    "kind": "play",
+    "where": "Kabukichō, Shinjuku",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Miniature worlds at Small Worlds Tokyo",
+    "local": "スモールワールズ東京",
+    "kind": "play",
+    "where": "Ariake, Kōtō",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Unko Museum",
+    "local": "うんこミュージアム TOKYO",
+    "kind": "play",
+    "where": "Odaiba",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Toys at Hakuhinkan Toy Park",
+    "local": "博品館TOYPARK",
+    "kind": "play",
+    "where": "Ginza",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Souvenir raid at Don Quijote",
+    "local": "ドン・キホーテ",
+    "kind": "market",
+    "where": "Tokyo (Shibuya flagship area)",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Pokémon Center, Café & manhole-cover hunt",
+    "local": "ポケモンセンター・ポケモンカフェ",
+    "kind": "play",
+    "where": "Nihonbashi (Tokyo DX) & citywide",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Unicorn Gundam & Gundam Base Tokyo",
+    "local": "ユニコーンガンダム・ガンダムベース東京",
+    "kind": "play",
+    "where": "Odaiba (DiverCity Tokyo)",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan/places"
+    ]
+  },
+  {
+    "name": "Godzilla Head & Godzilla statue hunt",
+    "local": "ゴジラヘッド",
+    "kind": "see-and-do",
+    "where": "Kabukichō, Shinjuku (+Hibiya statue)",
+    "publishers": [
+      "Atlas Obscura",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Giant Ghibli Clock at NTV Tower",
+    "local": "巨大ジブリ時計",
+    "kind": "see-and-do",
+    "where": "Shiodome (Nippon TV Tower)",
+    "publishers": [
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan"
+    ]
+  },
+  {
+    "name": "Pigment art-materials experience",
+    "local": "Pigment Tokyo",
+    "kind": "see-and-do",
+    "where": "Tennōzu Isle, Shinagawa",
+    "publishers": [
+      "Atlas Obscura"
+    ],
+    "urls": [
+      "https://www.atlasobscura.com/things-to-do/tokyo-japan/places"
+    ]
+  },
+  {
+    "name": "Hunt the Tokyo Toilet Project loos",
+    "local": "東京トイレプロジェクト",
+    "kind": "see-and-do",
+    "where": "Shibuya & citywide",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "3D cat billboard, Shinjuku",
+    "local": "3D猫ビルボード",
+    "kind": "see-and-do",
+    "where": "Shinjuku Station East Exit",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Maman spider sculpture, Roppongi Hills",
+    "local": "ママン",
+    "kind": "see-and-do",
+    "where": "Roppongi Hills",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Ice-skating in Tokyo",
+    "local": "スケートリンク",
+    "kind": "play",
+    "where": "Tokyo winter rinks",
+    "publishers": [
+      "Tokyo Cheapo",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "teamLab Borderless digital art",
+    "local": "チームラボボーダレス",
+    "kind": "see-and-do",
+    "where": "Azabudai Hills, Minato",
+    "publishers": [
+      "Lonely Planet",
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "teamLab Planets digital art",
+    "local": "チームラボプラネッツ",
+    "kind": "see-and-do",
+    "where": "Toyosu",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Ghibli Museum, Mitaka",
+    "local": "三鷹の森ジブリ美術館",
+    "kind": "see-and-do",
+    "where": "Mitaka (Inokashira Park)",
+    "publishers": [
+      "Lonely Planet",
+      "Tokyo Cheapo",
+      "Japan Guide",
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.cntraveler.com/destinations/tokyo"
+    ]
+  },
+  {
+    "name": "Yayoi Kusama Museum",
+    "local": "草間彌生美術館",
+    "kind": "see-and-do",
+    "where": "Waseda area, Shinjuku Ward",
+    "publishers": [
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo"
+    ]
+  },
+  {
+    "name": "National Art Center, Tokyo",
+    "local": "国立新美術館",
+    "kind": "see-and-do",
+    "where": "Roppongi",
+    "publishers": [
+      "Tokyo Cheapo",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Tokyo National Museum",
+    "local": "東京国立博物館",
+    "kind": "see-and-do",
+    "where": "Ueno Park",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Edo-Tokyo Museum",
+    "local": "江戸東京博物館",
+    "kind": "see-and-do",
+    "where": "Ryōgoku",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Edo-Tokyo Open Air Architectural Museum",
+    "local": "江戸東京たてもの園",
+    "kind": "see-and-do",
+    "where": "Koganei Park",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Sumida Hokusai Museum",
+    "local": "すみだ北斎美術館",
+    "kind": "see-and-do",
+    "where": "Ryōgoku, Sumida",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Mori Art Museum",
+    "local": "森美術館",
+    "kind": "see-and-do",
+    "where": "Roppongi Hills",
+    "publishers": [
+      "Condé Nast Traveler",
+      "GO TOKYO"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/destinations/tokyo",
+      "https://www.gotokyo.org/en/see-and-do/nightlife/index.html"
+    ]
+  },
+  {
+    "name": "Tokyo Metropolitan Teien Art Museum",
+    "local": "東京都庭園美術館",
+    "kind": "see-and-do",
+    "where": "Shirokanedai",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.cntraveler.com/destinations/tokyo"
+    ]
+  },
+  {
+    "name": "National Museum of Nature and Science",
+    "local": "国立科学博物館",
+    "kind": "see-and-do",
+    "where": "Ueno Park",
+    "publishers": [
+      "Tokyo Cheapo",
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.cntraveler.com/destinations/tokyo"
+    ]
+  },
+  {
+    "name": "National Museum of Modern Art, Tokyo",
+    "local": "東京国立近代美術館",
+    "kind": "see-and-do",
+    "where": "Kitanomaru Park",
+    "publishers": [
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/destinations/tokyo"
+    ]
+  },
+  {
+    "name": "Ōta Memorial Museum of Art (ukiyo-e)",
+    "local": "太田記念美術館",
+    "kind": "see-and-do",
+    "where": "Jingūmae, Harajuku",
+    "publishers": [
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/destinations/tokyo"
+    ]
+  },
+  {
+    "name": "Tokyo Station Gallery",
+    "local": "東京ステーションギャラリー",
+    "kind": "see-and-do",
+    "where": "Tokyo Station (Marunouchi)",
+    "publishers": [
+      "Condé Nast Traveler"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/destinations/tokyo"
+    ]
+  },
+  {
+    "name": "Meguro Parasitological Museum",
+    "local": "目黒寄生虫館",
+    "kind": "see-and-do",
+    "where": "Meguro",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Miraikan science museum",
+    "local": "日本科学未来館",
+    "kind": "see-and-do",
+    "where": "Odaiba",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Suginami Animation Museum",
+    "local": "杉並アニメーションミュージアム",
+    "kind": "see-and-do",
+    "where": "Ogikubo, Suginami",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Tokiwaso Manga Museum",
+    "local": "ときわ荘マンガミュージアム",
+    "kind": "see-and-do",
+    "where": "Shiina-machi, Toshima",
+    "publishers": [
+      "MATCHA"
+    ],
+    "urls": [
+      "https://matcha-jp.com/en/list?region=113"
+    ]
+  },
+  {
+    "name": "Tobacco and Salt Museum",
+    "local": "たばこと塩の博物館",
+    "kind": "see-and-do",
+    "where": "Ryōgoku, Sumida",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Fire Museum",
+    "local": "消防博物館",
+    "kind": "see-and-do",
+    "where": "Yotsuya",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Sumida Aquarium",
+    "local": "すみだ水族館",
+    "kind": "see-and-do",
+    "where": "Tokyo Skytree Town, Oshiage",
+    "publishers": [
+      "Japan Guide",
+      "GO TOKYO"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.gotokyo.org/en/see-and-do/nightlife/index.html"
+    ]
+  },
+  {
+    "name": "State Guest House (Akasaka Palace) tour",
+    "local": "迎賓館赤坂離宮",
+    "kind": "see-and-do",
+    "where": "Akasaka",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Tokyo Solamachi shopping at Skytree base",
+    "local": "東京ソラマチ",
+    "kind": "market",
+    "where": "Oshiage (Skytree base)",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Azabudai Hills complex",
+    "local": "麻布台ヒルズ",
+    "kind": "see-and-do",
+    "where": "Azabudai",
+    "publishers": [
+      "Condé Nast Traveler",
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "JAXA Chōfu Aerospace Center",
+    "local": "調布航空宇宙センター",
+    "kind": "see-and-do",
+    "where": "Chōfu",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Murakami Haruki Library, Waseda",
+    "local": "早稲田国際文学館（村上春樹ライブラリー）",
+    "kind": "see-and-do",
+    "where": "Waseda",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Diesel Art Gallery",
+    "local": "DIESEL ART GALLERY",
+    "kind": "see-and-do",
+    "where": "Shibuya (Parco)",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Design Festa Gallery",
+    "local": "デザインフェスタギャラリー",
+    "kind": "see-and-do",
+    "where": "Harajuku",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "TOTO Showroom toilets tech",
+    "local": "TOTOショールーム",
+    "kind": "see-and-do",
+    "where": "Minami-Aoyama",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Anime pilgrimage to real-life locations",
+    "local": "アニメ聖地巡礼",
+    "kind": "walk",
+    "where": "Tokyo (Shinkai & Evangelion sites)",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Shibuya Sky rooftop",
+    "local": "渋谷スカイ",
+    "kind": "see-and-do",
+    "where": "Shibuya Scramble Square",
+    "publishers": [
+      "Time Out Tokyo",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Tokyo Skytree Tembo Deck",
+    "local": "東京スカイツリー展望デッキ",
+    "kind": "see-and-do",
+    "where": "Oshiage, Sumida",
+    "publishers": [
+      "Japan Guide",
+      "Condé Nast Traveler",
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+      "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline"
+    ]
+  },
+  {
+    "name": "Tokyo Tower Main Deck",
+    "local": "東京タワー",
+    "kind": "see-and-do",
+    "where": "Shiba, Minato",
+    "publishers": [
+      "Japan Guide",
+      "Time Out Tokyo",
+      "GO TOKYO"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline",
+      "https://www.gotokyo.org/en/see-and-do/nightlife/index.html"
+    ]
+  },
+  {
+    "name": "Tokyo City View, Roppongi Hills",
+    "local": "東京シティビュー",
+    "kind": "see-and-do",
+    "where": "Roppongi Hills Mori Tower",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline"
+    ]
+  },
+  {
+    "name": "Sunshine 60 Tembo Park, Ikebukuro",
+    "local": "サンシャイン60展望台",
+    "kind": "see-and-do",
+    "where": "Ikebukuro",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline"
+    ]
+  },
+  {
+    "name": "Fuji TV Hachitama observatory, Odaiba",
+    "local": "フジテレビ展望台はちたま",
+    "kind": "see-and-do",
+    "where": "Odaiba (Fuji TV Building)",
+    "publishers": [
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline"
+    ]
+  },
+  {
+    "name": "Tokyo Metropolitan Government Building observatories",
+    "local": "東京都庁展望台",
+    "kind": "see-and-do",
+    "where": "Nishi-Shinjuku",
+    "publishers": [
+      "Japan Guide",
+      "Tokyo Cheapo",
+      "Time Out Tokyo"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline"
+    ]
+  },
+  {
+    "name": "Bunkyō Civic Center observation lounge",
+    "local": "文京シビックセンター展望ロビー",
+    "kind": "see-and-do",
+    "where": "Korakuen, Bunkyō",
+    "publishers": [
+      "Time Out Tokyo",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Asakusa Culture Tourist Information Center deck",
+    "local": "浅草文化観光センター展望テラス",
+    "kind": "see-and-do",
+    "where": "Asakusa",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Train-spotting at Hijiri-bashi Bridge",
+    "local": "聖橋",
+    "kind": "see-and-do",
+    "where": "Ochanomizu",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Shibuya Scramble Crossing experience",
+    "local": "渋谷スクランブル交差点",
+    "kind": "gather",
+    "where": "Shibuya Station (Hachikō exit)",
+    "publishers": [
+      "Lonely Planet",
+      "Condé Nast Traveler",
+      "Tokyo Cheapo",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo",
+      "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Second-hand clothes in Kōenji",
+    "local": "高円寺古着",
+    "kind": "market",
+    "where": "Kōenji",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Flea & antique markets",
+    "local": "骨董市・フリーマーケット",
+    "kind": "market",
+    "where": "Tokyo (city antique markets)",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Tori-no-Ichi lucky-rake fairs",
+    "local": "酉の市",
+    "kind": "market",
+    "where": "Asakusa & Tokyo shrines",
+    "publishers": [
+      "Tokyo Cheapo",
+      "MATCHA"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/",
+      "https://matcha-jp.com/en/list?region=113"
+    ]
+  },
+  {
+    "name": "Christmas markets in Tokyo",
+    "local": "クリスマスマーケット",
+    "kind": "market",
+    "where": "Tokyo (Roppongi, Skytree, city squares)",
+    "publishers": [
+      "Time Out Tokyo",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo",
+      "https://tokyocheapo.com/entertainment/"
+    ]
+  },
+  {
+    "name": "Farmers Market @ UNU, Aoyama",
+    "local": "ファーマーズマーケット＠UNU",
+    "kind": "market",
+    "where": "Aoyama (UN University)",
+    "publishers": [
+      "Lonely Planet"
+    ],
+    "urls": [
+      "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+    ]
+  },
+  {
+    "name": "Stationery mecca Itoya, Ginza",
+    "local": "銀座・伊東屋",
+    "kind": "market",
+    "where": "Ginza",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Summer matsuri neighbourhood festivals",
+    "local": "夏祭り",
+    "kind": "gather",
+    "where": "Tokyo shrine neighbourhoods",
+    "publishers": [
+      "Tokyo Cheapo",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan.travel/en/guide/cultural-experiences/"
+    ]
+  },
+  {
+    "name": "Sumida River Fireworks Festival",
+    "local": "隅田川花火大会",
+    "kind": "gather",
+    "where": "Sumida River (Asakusa)",
+    "publishers": [
+      "Tokyo Cheapo",
+      "JNTO (Japan.travel)"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/",
+      "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    ]
+  },
+  {
+    "name": "Summer fireworks displays (Edogawa, Itabashi, Jingū Gaien)",
+    "local": "花火大会",
+    "kind": "gather",
+    "where": "Tokyo rivers (Edogawa / Itabashi / Jingū Gaien)",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/best-events-in-august/"
+    ]
+  },
+  {
+    "name": "Bon Odori dancing at Ikegami Mitama Festival",
+    "local": "盆踊り",
+    "kind": "gather",
+    "where": "Ikegami, Ōta (summer)",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/best-events-in-august/"
+    ]
+  },
+  {
+    "name": "Asagaya Tanabata Matsuri",
+    "local": "阿佐ヶ谷七夕まつり",
+    "kind": "gather",
+    "where": "Asagaya",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/best-events-in-august/"
+    ]
+  },
+  {
+    "name": "Hachiōji Matsuri",
+    "local": "八王子まつり",
+    "kind": "gather",
+    "where": "Hachiōji",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/best-events-in-august/"
+    ]
+  },
+  {
+    "name": "Fukagawa Hachiman Festival",
+    "local": "深川八幡祭り",
+    "kind": "gather",
+    "where": "Fukagawa, Kōtō",
+    "publishers": [
+      "Tokyo Weekender"
+    ],
+    "urls": [
+      "https://www.tokyoweekender.com/things-to-do-in-tokyo/best-events-in-august/"
+    ]
+  },
+  {
+    "name": "Sanja Matsuri, Asakusa",
+    "local": "三社祭",
+    "kind": "gather",
+    "where": "Asakusa (Sensō-ji)",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Kanda Matsuri",
+    "local": "神田祭",
+    "kind": "gather",
+    "where": "Kanda (Kanda Myōjin)",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Sannō Matsuri",
+    "local": "山王祭",
+    "kind": "gather",
+    "where": "Akasaka (Hie Shrine)",
+    "publishers": [
+      "Japan Guide"
+    ],
+    "urls": [
+      "https://www.japan-guide.com/e/e2164.html"
+    ]
+  },
+  {
+    "name": "Fertility festivals",
+    "local": "豊饒祭",
+    "kind": "gather",
+    "where": "Tokyo-area shrines",
+    "publishers": [
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://tokyocheapo.com/entertainment/101-free-and-cheap-things-to-do-in-tokyo/"
+    ]
+  },
+  {
+    "name": "Tokyo winter illuminations walk",
+    "local": "イルミネーション",
+    "kind": "walk",
+    "where": "Tokyo (Marunouchi, Roppongi, Yebisu, Solamachi)",
+    "publishers": [
+      "Time Out Tokyo",
+      "Tokyo Cheapo"
+    ],
+    "urls": [
+      "https://www.timeout.com/tokyo/things-to-do/things-to-do-in-tokyo-today",
+      "https://tokyocheapo.com/entertainment/"
+    ]
+  }
+]
