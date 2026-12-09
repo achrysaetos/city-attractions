@@ -205,7 +205,7 @@
      "tip": "Entrance is inside Changfeng Park near Gate 4.",
      "hours": "Daily 9:00–17:30",
      "sources": ["https://www.shpt.gov.cn/zhengwu/kpgz-kwzdgz/2024/105/158387.html", "https://www.shanghai.gov.cn/nw17239/20260928/b7e4fcd79c274fb7b95a88f2cfe662df.html", "https://www.smartshanghai.com/venue/11417/changfeng_aquarium"]},
-    {"id": null, "qid": "Q19849924", "verdict": "worth", "name": "Caoyang Xincun", "local": "曹杨新村", "cat": "neighborhood",
+    {"id": null, "qid": "Q19849924", "verdict": "gem", "name": "Caoyang Xincun", "local": "曹杨新村", "cat": "neighborhood",
      "lat": 31.2346, "lon": 121.403, "coords": "https://zh.wikipedia.org/wiki/%E6%9B%B9%E6%9D%A8%E6%96%B0%E6%9D%91",
      "why": "Shanghai's first workers' new village, begun in 1951, with red-roofed houses planned around schools and everyday facilities.",
      "do": ["Walk the lanes of Caoyang First Village", "Look for red-tile roofs and green lattice windows"],

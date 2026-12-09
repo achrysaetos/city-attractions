@@ -47,7 +47,7 @@
   },
   {
    "id": "Q289901",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "City God Temple",
    "local": "上海城隍庙",
    "cat": "religious",
@@ -55,7 +55,9 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
     "http://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/105485/Golden-Week-15-things-to-do-and-places-to-see-with-visitors.html",
-    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html"
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
+    "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm",
+    "https://www.smartshanghai.com/venue/636/God_Temple_of_Shanghai_shanghai"
    ],
    "do": [
     "Burn incense at the main halls",
@@ -275,7 +277,7 @@
   },
   {
    "id": "Q1078123",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "People's Square",
    "local": "人民广场",
    "cat": "nature",
@@ -283,7 +285,8 @@
    "sources": [
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
     "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091",
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.travelchinaguide.com/attraction/shanghai/"
    ],
    "do": [
     "Cross the open square between museums",
@@ -301,24 +304,8 @@
   },
   {
    "id": "Q10867684",
-   "verdict": "worth",
-   "name": "People's Park",
-   "local": "人民公园",
-   "cat": "nature",
-   "why": "Tree-shaded north half of People's Square holds lawns and paths, and the weekend marriage market corner.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-    "https://en.wikipedia.org/wiki/Shanghai_Marriage_Market",
-    "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091"
-   ],
-   "do": [
-    "Walk the leafy paths",
-    "Sit on lawns between museums",
-    "Look for the marriage market notices"
-   ],
-   "best": "Weekend afternoons",
-   "visit": "30–60 min",
-   "tip": "Entry into the park is free."
+   "verdict": "skip",
+   "dup": "Q1078123"
   },
   {
    "id": "Q7083702",
@@ -342,7 +329,7 @@
   },
   {
    "id": "Q7800264",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "Tianzifang",
    "local": "田子坊",
    "cat": "neighborhood",
@@ -351,7 +338,8 @@
     "https://www.lonelyplanet.com/articles/guide-to-shanghai",
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
     "http://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/105485/Golden-Week-15-things-to-do-and-places-to-see-with-visitors.html",
-    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html"
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/"
    ],
    "do": [
     "Get lost in the shikumen lanes",
@@ -405,14 +393,16 @@
   },
   {
    "id": "Q713922",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "Shanghai Urban Planning Exhibition Center",
    "local": "上海城市规划展示馆",
    "cat": "museum",
    "why": "Large-scale models and exhibits trace Shanghai's growth and future plans, centred on a room-sized model of the downtown.",
    "sources": [
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
-    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/",
+    "https://www.timeoutshanghai.com/features/Around_Town-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html"
    ],
    "do": [
     "Study the room-sized downtown model",
@@ -482,7 +472,7 @@
   },
   {
    "id": "Q7236419",
-   "verdict": "gem",
+   "verdict": "essential",
    "name": "Power Station of Art",
    "local": "上海当代艺术博物馆",
    "cat": "museum",
@@ -490,7 +480,8 @@
    "sources": [
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
     "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
-    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
+    "https://www.travelchinaguide.com/attraction/shanghai/"
    ],
    "do": [
     "See industrial relics beside new artworks",
@@ -612,24 +603,8 @@
   },
   {
    "id": "Q6127052",
-   "verdict": "worth",
-   "name": "Yu Garden Bazaar",
-   "local": "豫园商城",
-   "cat": "neighborhood",
-   "why": "Bazaar streets around Yuyuan Garden and City God Temple, crowded with souvenir shops, snack stalls and teahouses.",
-   "sources": [
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
-    "http://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/105485/Golden-Week-15-things-to-do-and-places-to-see-with-visitors.html",
-    "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
-   ],
-   "do": [
-    "Stroll Old Street at night",
-    "Buy tea and snacks from bazaar stalls",
-    "Watch crowds on the zigzag bridge"
-   ],
-   "best": "After dark",
-   "visit": "1 hour",
-   "tip": "Narrow lanes fill quickly; evenings are lively but crowded."
+   "verdict": "skip",
+   "dup": "Q7083702"
   },
   {
    "id": "Q6964451",
@@ -675,11 +650,20 @@
   },
   {
    "id": "Q3581457",
-   "verdict": "skip",
-   "skip": "closed for restoration since 2017",
+   "verdict": "worth",
+   "name": "Dongjiadu Cathedral",
+   "local": "董家渡圣方济各沙勿略堂",
+   "cat": "religious",
+   "why": "Neo-Baroque cathedral built in 1853 outside the old city wall, restored with its original appearance preserved in the renewed Dongjiadu area.",
    "sources": [
+    "https://www.citynewsservice.cn/articles/shanghaidaily/in-focus/dongjiadu-takes-vibrant-green-approach-to-historical-preservation-4m3rqa3m",
     "https://en.wikipedia.org/wiki/St._Francis_Xavier_Church_(Shanghai)"
-   ]
+   ],
+   "do": [
+    "View the restored cathedral facade from Dongjiadu Road",
+    "See the Neo-Baroque facade built in 1853"
+   ],
+   "visit": "30 min"
   },
   {
    "id": "Q27967278",
@@ -981,7 +965,8 @@
    "why": "Pan-fried bun specialist founded in 1932, champion of sesame-bottomed buns served with curry beef vermicelli soup.",
    "sources": [
     "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
-    "https://zh.wikipedia.org/wiki/%E9%9B%B2%E5%8D%97%E5%8D%97%E8%B7%AF"
+    "https://zh.wikipedia.org/wiki/%E9%9B%B2%E5%8D%97%E5%8D%97%E8%B7%AF",
+    "https://news.qq.com/rain/a/20260109A066R000"
    ],
    "do": [
     "Order pan-fried pork buns",
@@ -1053,8 +1038,19 @@
   },
   {
    "id": "n13649867901",
-   "verdict": "skip",
-   "skip": "ordinary noodle shop, no guide listing"
+   "verdict": "worth",
+   "name": "Lao Di Fang Mian Guan",
+   "local": "老地方面馆",
+   "cat": "food",
+   "why": "Busy noodle shop famed for freshly pulled noodles tossed with pickled mustard greens at lunchtime.",
+   "sources": [
+    "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
+   ],
+   "do": [
+    "Order noodles tossed with pickled mustard greens",
+    "Go outside the lunchtime rush"
+   ],
+   "visit": "30 min"
   },
   {
    "id": "n13850348701",
@@ -1079,8 +1075,20 @@
   },
   {
    "id": "n4543454589",
-   "verdict": "skip",
-   "skip": "ordinary noodle shop, no guide listing"
+   "verdict": "worth",
+   "name": "Jiajia Tangbao",
+   "local": "佳家汤包",
+   "cat": "food",
+   "why": "Soup-dumpling shop dating to 1986 on Huanghe Road near People's Square, listed in the city's 2026 xiaolongbao guide.",
+   "sources": [
+    "https://localshanghai.com/where-to-eat-xiaolongbao-shanghai"
+   ],
+   "do": [
+    "Order a basket of soup dumplings",
+    "Compare fillings and piece counts on the menu"
+   ],
+   "visit": "30 min",
+   "hours": "7:30–20:30"
   },
   {
    "id": "n4674500189",
@@ -1100,8 +1108,19 @@
   },
   {
    "id": "n4684987289",
-   "verdict": "skip",
-   "skip": "ordinary restaurant, no guide listing"
+   "verdict": "worth",
+   "name": "Zhen Laodafang",
+   "local": "真老大房",
+   "cat": "food",
+   "why": "Old snack shop famed for meat mooncakes, with juicy filling inside flaky baked pastry.",
+   "sources": [
+    "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
+   ],
+   "do": [
+    "Eat a golden-baked meat mooncake",
+    "Buy meat mooncakes from the counter"
+   ],
+   "visit": "30 min"
   },
   {
    "id": "n5042024840",
@@ -1137,13 +1156,35 @@
   },
   {
    "id": "n5901636685",
-   "verdict": "skip",
-   "skip": "ordinary restaurant, no guide listing"
+   "verdict": "worth",
+   "name": "Shen Dacheng",
+   "local": "沈大成",
+   "cat": "food",
+   "why": "Nanjing East Road snack shop selling double-fill buns, strip cakes and sugar-free sesame tangyuan, on the city's tangyuan lists.",
+   "sources": [
+    "https://view.inews.qq.com/a/20250206A0530J00"
+   ],
+   "do": [
+    "Buy double-fill buns and strip cakes",
+    "Try the sugar-free sesame tangyuan"
+   ],
+   "visit": "30 min"
   },
   {
    "id": "n6307549585",
-   "verdict": "skip",
-   "skip": "ordinary noodle shop, no guide listing"
+   "verdict": "worth",
+   "name": "A Niang Mian Guan",
+   "local": "阿娘面馆",
+   "cat": "food",
+   "why": "Small Ningbo noodle shop famed for yellow croaker noodles in a rich broth over noodles.",
+   "sources": [
+    "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
+   ],
+   "do": [
+    "Order yellow croaker noodles",
+    "Try the rich salty broth with the noodles"
+   ],
+   "visit": "30 min"
   },
   {
    "id": "w389701812",
@@ -1279,8 +1320,20 @@
   },
   {
    "id": "Q10906894",
-   "verdict": "skip",
-   "skip": "mainly in Jing'an"
+   "verdict": "worth",
+   "name": "West Nanjing Road",
+   "local": "南京西路",
+   "cat": "neighborhood",
+   "why": "Continuation of Nanjing Road west from People's Park to Jing'an Temple, a broad upmarket shopping street along the park's north side.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Walk west from People's Park toward Jing'an Temple",
+    "Browse upmarket stores along the street"
+   ],
+   "visit": "1 hour"
   },
   {
    "id": "Q17498488",
@@ -1825,6 +1878,41 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
    ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ningbo Tangyuan Shop",
+   "local": "宁波汤团店",
+   "cat": "food",
+   "why": "Yuyuan-area tangyuan shop at Yuchun Road selling Ningbo tangtuan and crab-and-pork tangtuan on the city's tangyuan lists.",
+   "sources": [
+    "https://view.inews.qq.com/a/20250206A0530J00"
+   ],
+   "do": [
+    "Order Ningbo tangtuan in sweet broth",
+    "Try the crab-and-pork tangtuan"
+   ],
+   "visit": "30 min",
+   "geocode": "宁波汤团店"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "South Bund Fabric Market",
+   "local": "陆家浜路布料市场",
+   "cat": "neighborhood",
+   "why": "Hundreds of fabric shops near the South Bund sell cloth for bespoke suits and dresses, with tailors on site for custom orders.",
+   "sources": [
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/",
+    "https://www.smartshanghai.com/listings/travelsightseeing/"
+   ],
+   "do": [
+    "Browse hundreds of fabric shops",
+    "Order a bespoke garment from a tailor"
+   ],
+   "visit": "1–2 hours",
+   "geocode": "陆家浜路布料市场"
   }
  ]
 }

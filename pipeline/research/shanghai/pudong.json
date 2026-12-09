@@ -44,7 +44,7 @@
   },
   {
    "id": "Q80852",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "Shanghai World Financial Center",
    "local": "上海环球金融中心",
    "cat": "view",
@@ -56,7 +56,9 @@
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-    "https://www.timeoutshanghai.com/photo/47217/The-ultimate-Shanghai-bucket-list-for-families.html"
+    "https://www.timeoutshanghai.com/photo/47217/The-ultimate-Shanghai-bucket-list-for-families.html",
+    "https://www.timeoutshanghai.com/features/Around_Town-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/"
    ],
    "visit": "1 hour"
   },
@@ -100,7 +102,7 @@
   },
   {
    "id": "Q865312",
-   "verdict": "worth",
+   "verdict": "essential",
    "name": "Shanghai Disneyland",
    "local": "上海迪士尼乐园",
    "cat": "entertainment",
@@ -113,7 +115,9 @@
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
     "https://en.wikivoyage.org/wiki/Shanghai/Nanhui",
-    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.travelchinaguide.com/attraction/shanghai/"
    ],
    "visit": "Full day",
    "tip": "Head for the Zootopia land early in the day."
@@ -168,7 +172,7 @@
   },
   {
    "id": "Q5099572",
-   "verdict": "gem",
+   "verdict": "essential",
    "name": "China Art Museum Shanghai",
    "local": "中华艺术宫",
    "cat": "museum",
@@ -180,7 +184,9 @@
    ],
    "sources": [
     "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
-    "https://english.shanghai.gov.cn/en-CityTour/20250527/0ed4212054564179be6a914ba23c32b1.html"
+    "https://english.shanghai.gov.cn/en-CityTour/20250527/0ed4212054564179be6a914ba23c32b1.html",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/"
    ],
    "visit": "2 hours"
   },
@@ -363,8 +369,20 @@
   },
   {
    "id": "Q10867792",
-   "verdict": "skip",
-   "skip": "overpriced tourist tunnel"
+   "verdict": "worth",
+   "name": "Bund Sightseeing Tunnel",
+   "local": "上海外滩观光隧道",
+   "cat": "entertainment",
+   "why": "Five-minute automated pod ride under the Huangpu River between the Bund and Lujiazui, through a tunnel lit with coloured lights.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.timeoutshanghai.com/features/Around_Town-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html"
+   ],
+   "do": [
+    "Ride the pod from the Bund to Pudong",
+    "Cross under the Huangpu River by tunnel"
+   ],
+   "visit": "15 min"
   },
   {
    "id": "w490617201",
@@ -678,8 +696,19 @@
   },
   {
    "id": "n1489398730",
-   "verdict": "skip",
-   "skip": "small private museum"
+   "verdict": "worth",
+   "name": "Aurora Art Museum",
+   "local": "震旦美术馆",
+   "cat": "museum",
+   "why": "Lujiazui museum of historic Chinese treasures, from porcelain and Buddhist sculpture to a burial suit made of tiny jade panels.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "See porcelain and Buddhist sculpture displays",
+    "Find the jade-panel burial suit in the collection"
+   ],
+   "visit": "1–2 hours"
   },
   {
    "id": "n5235626021",
@@ -851,25 +880,38 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Huangpu River Ferry",
-   "local": "东昌路渡口",
-   "cat": "entertainment",
-   "why": "The crossing from Dongchang Road Pier to Fuxing East Road passes the Pearl Tower, with river views of both banks.",
-   "do": [
-    "Cross the Huangpu by ferry",
-    "Watch the Pearl Tower from mid-river",
-    "Ride at night when both banks are lit"
-   ],
+   "name": "Chuansha Ancient Town",
+   "local": "川沙古镇",
+   "cat": "neighborhood",
+   "why": "Walled Pudong town of around 400 years with Ming city walls and the historic Zhongshi Street and Liuzao Port areas, a quieter side of Pudong near Disney.",
    "sources": [
-    "https://www.timeoutshanghai.com/photo/47217/The-ultimate-Shanghai-bucket-list-for-families.html",
-    "https://en.wikivoyage.org/wiki/Shanghai/Pudong"
+    "https://english.pudong.gov.cn/2026-10/13/c_1218808.htm"
    ],
-   "lat": 31.2319107,
-   "lon": 121.4986053,
-   "coords": "https://www.openstreetmap.org/node/530695728",
-   "best": "At night for lit banks",
-   "visit": "15 min",
-   "tip": "Use the ferry instead of the Bund Sightseeing Tunnel for the crossing."
+   "do": [
+    "Climb the Ming city wall",
+    "Walk Zhongshi Street and Liuzao Port",
+    "Visit the Gothic Chuansha Catholic Church on Zhongshi Street"
+   ],
+   "visit": "Half a day",
+   "geocode": "川沙古镇"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Zhoupu Night Market",
+   "local": "周浦夜市",
+   "cat": "food",
+   "why": "Long-running suburban night market in Pudong with more than 200 stalls selling cooked food and general goods, popular with local residents.",
+   "sources": [
+    "https://www.nomadotravel.app/en/guides/shanghai-food-street-guide"
+   ],
+   "do": [
+    "Eat at cooked-food stalls in the evening",
+    "Browse produce and general-goods stalls"
+   ],
+   "best": "19:30–21:30 for peak crowds and stall selection",
+   "visit": "1–2 hours",
+   "geocode": "周浦夜市"
   }
  ]
 }

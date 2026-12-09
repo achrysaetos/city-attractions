@@ -2,7 +2,7 @@
   "city": "shanghai",
   "area": "xuhui",
   "places": [
-    {"id": "Q41912", "verdict": "essential", "name": "Longhua Temple", "local": "龙华寺", "cat": "religious",
+    {"id": "Q41912", "verdict": "worth", "name": "Longhua Temple", "local": "龙华寺", "cat": "religious",
      "why": "Shanghai's largest ancient temple complex keeps a Song-dynasty Chan layout along a central axis, with the 10th-century pagoda at its front.",
      "do": ["Walk the five halls along the central axis", "See the Maitreya and Four Heavenly Kings halls", "Visit during the third-month temple fair"],
      "best": "Third lunar month, for the temple fair and peach blossom", "visit": "1–2 hours",
@@ -126,13 +126,13 @@
      "best": "Morning to early afternoon", "visit": "30–45 min",
      "tip": "Prices are by weight; the second floor is the place to eat.",
      "sources": ["https://www.meet-in-shanghai.net/cn/guide/hundreds-of-flavors-under-the-plane-tree-feel-the-trend-and-fireworks-coexist-287120/", "https://www.smartshanghai.com/venue/25690/wuzhong_market"]},
-    {"id": "n4694442089", "verdict": "gem", "name": "Old Jesse", "local": "老吉士酒家", "cat": "food",
+    {"id": "n4694442089", "verdict": "worth", "name": "Old Jesse", "local": "老吉士酒家", "cat": "food",
      "why": "The original 1990 Shanghainese dining room for red-braised pork, river shrimp in aged vinegar and scallion fish head, still worth crossing town for.",
      "do": ["Order hongshao rou braised pork", "Try river shrimp with aged vinegar", "Book ahead for dinner service"],
      "best": "Weekday lunch", "visit": "1 hour",
      "tip": "Reservations are essential and seats are tight.",
      "hours": "Daily 11:00-14:30, 17:00-21:30",
-     "sources": ["https://www.smartshanghai.com/venue/4669/Jesse_(Tianping_Lu)_shanghai"]},
+     "sources": ["https://www.smartshanghai.com/venue/4669/Jesse_(Tianping_Lu)_shanghai", "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"]},
     {"id": "Q11178507", "verdict": "skip", "skip": "minor tomb shrine"},
     {"id": "Q16135971", "verdict": "skip", "skip": "closed for renovation",
      "sources": ["https://www.shhk.gov.cn/xwzx/002014/20260924/3f7b905c-2934-443f-985b-e3a30cf61af8.html", "https://www.shanghai.gov.cn/nw4411/20251015/ad7440eec94e43baa4fc849759dffb68.html"]},
@@ -250,6 +250,16 @@
      "do": ["Order crab roe over rice", "Try smoked fish and hong shao rou", "Listen to the live stage while dining"],
      "best": "Lunch or early dinner", "visit": "1 hour",
      "tip": "The 1930s room and stage are part of the evening experience.",
-     "sources": ["https://www.smartshanghai.com/venue/19171/ren_he_guan_zhaojiabang_lu"]}
+     "sources": ["https://www.smartshanghai.com/venue/19171/ren_he_guan_zhaojiabang_lu"]},
+    {"id": null, "verdict": "worth", "name": "Guangming Village Restaurant", "local": "光明邨大酒家", "cat": "food",
+     "why": "Huaihai Road restaurant on the city's tangyuan lists for crab-and-pork tangyuan and fresh pork mooncakes.",
+     "do": ["Order crab-and-pork tangyuan", "Buy fresh pork mooncakes"], "visit": "1 hour",
+     "geocode": "光明邨大酒家",
+     "sources": ["https://view.inews.qq.com/a/20250206A0530J00"]},
+    {"id": null, "verdict": "worth", "name": "Jinjiang Action Park", "local": "锦江乐园", "cat": "entertainment",
+     "why": "Amusement park in the southern French Concession area with a large Ferris wheel giving views over much of the city.",
+     "do": ["Ride the large Ferris wheel", "Walk the amusement park grounds"], "visit": "2–3 hours",
+     "geocode": "锦江乐园",
+     "sources": ["https://en.wikivoyage.org/wiki/Shanghai"]}
   ]
 }

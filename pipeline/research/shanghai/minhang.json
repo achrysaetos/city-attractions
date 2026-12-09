@@ -10,7 +10,7 @@
      "hours": "Lanes open 24 hours; halls daytime",
      "sources": ["https://www.meet-in-shanghai.net/en/minhang-district/qibao-ancient-town-746455/", "https://english.shanghai.gov.cn/en-ScenicSpots/20240530/2a3ea7022ec04e7e8430b97f08984199.html", "https://www.lonelyplanet.com/points-of-interest/qibao/1242268", "https://en.wikivoyage.org/wiki/Shanghai/Minhang", "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html"]},
     {"id": "w690428910", "verdict": "skip", "dup": "Q1875153"},
-    {"id": "Q22100477", "verdict": "gem", "name": "Shanghai Metro Museum", "local": "上海地铁博物馆", "cat": "museum",
+    {"id": "Q22100477", "verdict": "worth", "name": "Shanghai Metro Museum", "local": "上海地铁博物馆", "cat": "museum",
      "why": "China's first metro museum, with train simulators, dioramas of Line 1 and Line 4, and a walk-through mock-up tunnel.",
      "do": ["Drive a metro simulator", "Walk the mock-up subway tunnel", "Ride the 5D cinema"],
      "visit": "1-2 hours",
@@ -36,7 +36,7 @@
      "hours": "7:30-17:30, last entry 17:00",
      "sources": ["https://en.wikipedia.org/wiki/Qibao_Temple", "https://english.shanghai.gov.cn/en-CityTour/20261207/7a6743bbc93541088c270c7ca890f4a0.html", "https://www.meet-in-shanghai.net/en/minhang-district/qibao-ancient-town-746455/"]},
     {"id": "Q53236264", "verdict": "skip", "skip": "Park grounds; its museums are pinned separately"},
-    {"id": "Q105062173", "verdict": "gem", "name": "Pujiang Country Park", "local": "浦江郊野公园", "cat": "nature",
+    {"id": "Q105062173", "verdict": "worth", "name": "Pujiang Country Park", "local": "浦江郊野公园", "cat": "nature",
      "why": "Shanghai's most visited country park: 15 square kilometres of forest, wetlands, farmland and riverside trails closest to the centre.",
      "do": ["Cycle or walk the riverside promenade", "Birdwatch in the wetlands in autumn", "Visit the Miracle Garden flower displays"],
      "best": "Autumn and winter for bird watching; spring for peach blossom", "visit": "Half a day",
@@ -84,6 +84,16 @@
      "why": "Korean supermarkets, barbecue restaurants and shops along Hongquan Road, serving the large Korean community in Hongqiao.",
      "do": ["Eat Korean barbecue on Hongquan Road", "Browse Korean supermarkets and grocery shops", "Walk Hongquan Road and Jinhui Nan Road"],
      "visit": "1-2 hours",
-     "sources": ["https://en.wikipedia.org/wiki/Koreatown,_Shanghai", "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%9F%A9%E5%9B%BD%E8%A1%97"]}
+     "sources": ["https://en.wikipedia.org/wiki/Koreatown,_Shanghai", "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%9F%A9%E5%9B%BD%E8%A1%97"]},
+    {"id": null, "qid": "Q109365345", "verdict": "worth", "name": "Qibao Catholic Church", "local": "七宝天主堂", "cat": "religious",
+     "why": "Catholic church dating to 1866 on South Street in Qibao old town, rebuilt after its bell tower was destroyed in 1949 and listed as district heritage in 2000.",
+     "do": ["View the 1866 church building on South Street", "Continue into the Qibao old streets nearby"], "visit": "30 min",
+     "geocode": "七宝天主堂",
+     "sources": ["https://zh.wikipedia.org/wiki/%E4%B8%83%E5%AE%9D%E5%9C%A3%E6%AF%8D%E5%8D%87%E5%A4%A9%E5%A0%82"]},
+    {"id": null, "verdict": "worth", "name": "Jinjiang Night Market", "local": "锦江夜市", "cat": "food",
+     "why": "Evening market near Jinjiang Action Park on Hongmei Road with cooked-food stalls, more compact than the suburban circuit markets.",
+     "do": ["Eat at cooked-food stalls in the evening", "Browse market stalls by Hongmei Road"], "visit": "1 hour",
+     "geocode": "锦江夜市",
+     "sources": ["https://www.nomadotravel.app/en/guides/shanghai-food-street-guide"]}
   ]
 }
