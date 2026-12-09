@@ -1,0 +1,618 @@
+[
+ {
+  "id": "Q48997325",
+  "name": "Prada Rong Zhai",
+  "local": "荣宅",
+  "cat": "museum",
+  "lat": 31.22858,
+  "lon": 121.45126
+ },
+ {
+  "id": "Q97186694",
+  "name": "Lu Bo Lang",
+  "local": "绿波廊",
+  "cat": "food",
+  "lat": 31.228419,
+  "lon": 121.487544
+ },
+ {
+  "id": "w1271909276",
+  "name": "START Museum",
+  "local": "星美术馆",
+  "cat": "museum",
+  "lat": 31.189708,
+  "lon": 121.46571
+ },
+ {
+  "id": "Q97182726",
+  "name": "Lu Yanshao Art Museum",
+  "local": "陆俨少艺术院",
+  "cat": "museum",
+  "lat": 31.387778,
+  "lon": 121.24891
+ },
+ {
+  "id": "wv:pudongmuslimmarket",
+  "name": "Pudong Muslim Market",
+  "local": "浦东穆斯林市场",
+  "cat": "food",
+  "lat": 31.235806,
+  "lon": 121.533111
+ },
+ {
+  "id": "Q97189415",
+  "name": "Malu Grape Theme Park",
+  "local": "马陆葡萄主题公园",
+  "cat": "entertainment",
+  "lat": 31.383094,
+  "lon": 121.31098
+ },
+ {
+  "id": "wv:captainsbar",
+  "name": "Captain's Bar",
+  "local": "船长酒吧",
+  "cat": "food",
+  "lat": 31.237301,
+  "lon": 121.484966
+ },
+ {
+  "id": "wv:northbundandshikumenhouses",
+  "name": "North Bund",
+  "local": "北外滩",
+  "cat": "view",
+  "lat": 31.252,
+  "lon": 121.4939
+ },
+ {
+  "id": "Q80813",
+  "name": "Jinmao Tower",
+  "local": "金茂大厦",
+  "cat": "view",
+  "lat": 31.23725,
+  "lon": 121.50142
+ },
+ {
+  "id": "Q2859205",
+  "name": "Shanghai Ocean Aquarium",
+  "local": "上海海洋水族馆",
+  "cat": "entertainment",
+  "lat": 31.242646,
+  "lon": 121.497282
+ },
+ {
+  "id": "Q109346936",
+  "name": "Shanghai Urban History and Development Museum",
+  "local": "上海城市历史发展陈列馆",
+  "cat": "museum",
+  "lat": 31.241586,
+  "lon": 121.495362
+ },
+ {
+  "id": "wv:orientalfishermanswharf",
+  "name": "Oriental Fisherman's Wharf",
+  "local": "东方渔人码头",
+  "cat": "food",
+  "lat": 31.254156,
+  "lon": 121.527887
+ },
+ {
+  "id": "Q10868112",
+  "name": "Former Residence of Lu Xun",
+  "local": "鲁迅故居",
+  "cat": "historic",
+  "lat": 31.268231,
+  "lon": 121.479929
+ },
+ {
+  "id": "Q10868005",
+  "name": "Maglev Museum",
+  "local": "上海磁浮交通科技馆",
+  "cat": "museum",
+  "lat": 31.20464,
+  "lon": 121.55359
+ },
+ {
+  "id": "Q23890",
+  "name": "Paramount Ballroom",
+  "local": "百乐门",
+  "cat": "architecture",
+  "lat": 31.22543,
+  "lon": 121.43966
+ },
+ {
+  "id": "Q97185539",
+  "name": "Da Hu Chun",
+  "local": "大壶春",
+  "cat": "food",
+  "lat": 31.236703,
+  "lon": 121.484773
+ },
+ {
+  "id": "Q16858547",
+  "name": "World Expo Museum",
+  "local": "上海世博会博物馆",
+  "cat": "museum",
+  "lat": 31.196392,
+  "lon": 121.477577
+ },
+ {
+  "id": "w1016550190",
+  "name": "Ruihua Orchard",
+  "local": "光明瑞华果园",
+  "cat": "nature",
+  "lat": 31.817478,
+  "lon": 121.328021
+ },
+ {
+  "id": "n7368316885",
+  "name": "Huami Zhuanghang Scenic Area",
+  "local": "花米庄行",
+  "cat": "neighborhood",
+  "lat": 30.887348,
+  "lon": 121.388666
+ },
+ {
+  "id": "wv:timepassage",
+  "name": "Time Passage",
+  "local": "昨天今天明天",
+  "cat": "entertainment",
+  "lat": 31.213788,
+  "lon": 121.431599
+ },
+ {
+  "id": "Q141748850",
+  "name": "Guhua Park",
+  "local": "古华公园",
+  "cat": "nature",
+  "lat": 30.92038,
+  "lon": 121.460516
+ },
+ {
+  "id": "Q110107611",
+  "name": "Shanghai Baoshan International Folk Art Expo Center",
+  "local": "上海宝山国际民间艺术博览馆",
+  "cat": "museum",
+  "lat": 31.346443,
+  "lon": 121.384273
+ },
+ {
+  "id": "Q17164219",
+  "name": "Lao Ban Zhai",
+  "local": "老半斋",
+  "cat": "food",
+  "lat": 31.234812,
+  "lon": 121.474811
+ },
+ {
+  "id": "Q41857",
+  "name": "Zhenru Temple",
+  "local": "真如寺",
+  "cat": "religious",
+  "lat": 31.251709,
+  "lon": 121.396484
+ },
+ {
+  "id": "Q1088040",
+  "name": "Huangpu Park",
+  "local": "黄浦公园",
+  "cat": "nature",
+  "lat": 31.243702,
+  "lon": 121.486433
+ },
+ {
+  "id": "w394889609",
+  "name": "Bihaijinsha Beach",
+  "local": "碧海金沙",
+  "cat": "nature",
+  "lat": 30.820752,
+  "lon": 121.55382
+ },
+ {
+  "id": "n4366077883",
+  "name": "Dong Tai Xiang",
+  "local": "东泰祥",
+  "cat": "food",
+  "lat": 31.228133,
+  "lon": 121.465694
+ },
+ {
+  "id": "wv:cloud9grandhyattshanghai",
+  "name": "Cloud 9 (Grand Hyatt Shanghai)",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 31.237222,
+  "lon": 121.501389
+ },
+ {
+  "id": "wv:fuxingroad",
+  "name": "Fuxing Road",
+  "local": "复兴路",
+  "cat": "neighborhood",
+  "lat": 31.2142,
+  "lon": 121.4516
+ },
+ {
+  "id": "Q124459165",
+  "name": "Baoshan Temple",
+  "local": "宝山寺",
+  "cat": "religious",
+  "lat": 31.417,
+  "lon": 121.3428
+ },
+ {
+  "id": "Q19851614",
+  "name": "Shanghai Haichang Ocean Park",
+  "local": "上海海昌海洋公园",
+  "cat": "entertainment",
+  "lat": 30.91584,
+  "lon": 121.900901
+ },
+ {
+  "id": "Q16928559",
+  "name": "Han Tianheng Art Museum",
+  "local": "韩天衡美术馆",
+  "cat": "museum",
+  "lat": 31.381661,
+  "lon": 121.251979
+ },
+ {
+  "id": "Q5622827",
+  "name": "Guyi Garden",
+  "local": "古猗园",
+  "cat": "nature",
+  "lat": 31.29383,
+  "lon": 121.312336
+ },
+ {
+  "id": "n11934664874",
+  "name": "Chen Yun Memorial Hall",
+  "local": "陈云纪念馆",
+  "cat": "museum",
+  "lat": 31.009493,
+  "lon": 121.038821
+ },
+ {
+  "id": "Q16924994",
+  "name": "Rockbund Art Museum",
+  "local": "上海外滩美术馆",
+  "cat": "museum",
+  "lat": 31.243175,
+  "lon": 121.48302
+ },
+ {
+  "id": "Q15880080",
+  "name": "Luodian Old Town",
+  "local": "罗店古镇",
+  "cat": "neighborhood",
+  "lat": 31.41715,
+  "lon": 121.34238
+ },
+ {
+  "id": "Q11076639",
+  "name": "Huzhu Pagoda",
+  "local": "护珠塔",
+  "cat": "historic",
+  "lat": 31.076174,
+  "lon": 121.145844
+ },
+ {
+  "id": "Q631946",
+  "name": "Xiaotaoyuan Mosque",
+  "local": "小桃园清真寺",
+  "cat": "religious",
+  "lat": 31.222652,
+  "lon": 121.485062
+ },
+ {
+  "id": "wv:tianshanteacity",
+  "name": "Tianshan Tea City",
+  "local": "天山茶城",
+  "cat": "food",
+  "lat": 31.214783,
+  "lon": 121.40709
+ },
+ {
+  "id": "w189577232",
+  "name": "Modern Art Museum Shanghai",
+  "local": "艺仓美术馆",
+  "cat": "museum",
+  "lat": 31.21982,
+  "lon": 121.50755
+ },
+ {
+  "id": "Q59601035",
+  "name": "Former Residence of Liu Haisu",
+  "local": "刘海粟旧居",
+  "cat": "historic",
+  "lat": 31.217578,
+  "lon": 121.466932
+ },
+ {
+  "id": "Q30991",
+  "name": "Great World",
+  "local": "上海大世界",
+  "cat": "entertainment",
+  "lat": 31.2302,
+  "lon": 121.4748
+ },
+ {
+  "id": "Q13694174",
+  "name": "Liantang Ancient Town",
+  "local": "练塘古镇",
+  "cat": "neighborhood",
+  "lat": 31.01069,
+  "lon": 121.0393
+ },
+ {
+  "id": "Q5443436",
+  "name": "Fengjing Ancient Town",
+  "local": "枫泾镇",
+  "cat": "neighborhood",
+  "lat": 30.88938,
+  "lon": 121.011417
+ },
+ {
+  "id": "Q2330137",
+  "name": "Sheshan Basilica",
+  "local": "佘山进教之佑圣母大殿",
+  "cat": "religious",
+  "lat": 31.096312,
+  "lon": 121.187946
+ },
+ {
+  "id": "wv:qingxioldstreet",
+  "name": "Qingxi Old Street",
+  "local": "青溪老街",
+  "cat": "neighborhood",
+  "lat": 30.9125,
+  "lon": 121.4742
+ },
+ {
+  "id": "wv:chinaindustrialdesignmuseum",
+  "name": "China Industrial Design Museum",
+  "local": "中国工业设计博物馆",
+  "cat": "museum",
+  "lat": 31.342231,
+  "lon": 121.492313
+ },
+ {
+  "id": "Q97193090",
+  "name": "Yangpu Riverside",
+  "local": "杨浦滨江公共空间",
+  "cat": "nature",
+  "lat": 31.255396,
+  "lon": 121.533146
+ },
+ {
+  "id": "Q11078914",
+  "name": "Fangsheng Bridge",
+  "local": "放生桥",
+  "cat": "historic",
+  "lat": 31.113576,
+  "lon": 121.051449
+ },
+ {
+  "id": "w496387121",
+  "name": "Shanghai Songze Site Museum",
+  "local": "青浦区崧泽遗址博物馆",
+  "cat": "museum",
+  "lat": 31.14886,
+  "lon": 121.159501
+ },
+ {
+  "id": "w745536122",
+  "name": "Shanghai Powerlong Museum",
+  "local": "宝龙美术馆",
+  "cat": "museum",
+  "lat": 31.160309,
+  "lon": 121.353359
+ },
+ {
+  "id": "Q15917322",
+  "name": "Changle Road",
+  "local": "长乐路",
+  "cat": "neighborhood",
+  "lat": 31.216802,
+  "lon": 121.437375
+ },
+ {
+  "id": "Q19849924",
+  "name": "Caoyang Xincun",
+  "local": "曹杨新村",
+  "cat": "neighborhood",
+  "lat": 31.2346,
+  "lon": 121.403
+ },
+ {
+  "id": "Q135935828",
+  "name": "Dunhuang Contemporary Art Museum",
+  "local": "敦煌当代美术馆",
+  "cat": "museum",
+  "lat": 31.274285,
+  "lon": 121.529049
+ },
+ {
+  "id": "w632584665",
+  "name": "Hanxiang Water Expo Park",
+  "local": "韩湘水博园",
+  "cat": "nature",
+  "lat": 30.986046,
+  "lon": 121.324482
+ },
+ {
+  "id": "Q61965427",
+  "name": "Yuz Museum Shanghai",
+  "local": "余德耀美术馆",
+  "cat": "museum",
+  "lat": 31.191371,
+  "lon": 121.272973
+ },
+ {
+  "id": "Q97346932",
+  "name": "China Securities Museum",
+  "local": "中国证券博物馆",
+  "cat": "museum",
+  "lat": 31.246136,
+  "lon": 121.486401
+ },
+ {
+  "id": "Q10868085",
+  "name": "Shanghai Postal Museum",
+  "local": "上海邮政博物馆",
+  "cat": "museum",
+  "lat": 31.246475,
+  "lon": 121.480503
+ },
+ {
+  "id": "Q136439846",
+  "name": "Sijing Night Market",
+  "local": "泗泾夜市",
+  "cat": "food",
+  "lat": 31.119401,
+  "lon": 121.254666
+ },
+ {
+  "id": "w765939973",
+  "name": "Columbia Circle",
+  "local": "上生·新所",
+  "cat": "neighborhood",
+  "lat": 31.21034,
+  "lon": 121.423384
+ },
+ {
+  "id": "Q23825",
+  "name": "Oriental Art Center",
+  "local": "上海东方艺术中心",
+  "cat": "entertainment",
+  "lat": 31.224883,
+  "lon": 121.536972
+ },
+ {
+  "id": "Q3517674",
+  "name": "Baiyun Guan Temple",
+  "local": "海上白云观",
+  "cat": "religious",
+  "lat": 31.226948,
+  "lon": 121.479286
+ },
+ {
+  "id": "Q30191",
+  "name": "Thames Town",
+  "local": "泰晤士小镇",
+  "cat": "neighborhood",
+  "lat": 31.03492,
+  "lon": 121.190997
+ },
+ {
+  "id": "Q5099572",
+  "name": "China Art Museum Shanghai",
+  "local": "中华艺术宫",
+  "cat": "museum",
+  "lat": 31.186484,
+  "lon": 121.489926
+ },
+ {
+  "id": "w236803059",
+  "name": "Shanghai Auto Expo Park",
+  "local": "上海汽车博览公园",
+  "cat": "entertainment",
+  "lat": 31.281872,
+  "lon": 121.171051
+ },
+ {
+  "id": "Q17370521",
+  "name": "1927 Lu Xun and Uchiyama Bookstore",
+  "local": "上海内山书店",
+  "cat": "historic",
+  "lat": 31.266708,
+  "lon": 121.479218
+ },
+ {
+  "id": "Q11073613",
+  "name": "Yuyuan Road",
+  "local": "愚园路",
+  "cat": "neighborhood",
+  "lat": 31.22317,
+  "lon": 121.431954
+ },
+ {
+  "id": "wv:qingdynastypostoffice",
+  "name": "Qing Dynasty Post Office",
+  "local": "大清邮局",
+  "cat": "museum",
+  "lat": 31.109028,
+  "lon": 121.049042
+ },
+ {
+  "id": "Q7495625",
+  "name": "Sheshan",
+  "local": "佘山",
+  "cat": "nature",
+  "lat": 31.093,
+  "lon": 121.193
+ },
+ {
+  "id": "Q2324031",
+  "name": "Propaganda Poster Art Centre",
+  "local": "上海宣传画艺术中心",
+  "cat": "museum",
+  "lat": 31.217345,
+  "lon": 121.429352
+ },
+ {
+  "id": "Q66737968",
+  "name": "Jinhai Lake",
+  "local": "金海湖",
+  "cat": "nature",
+  "lat": 30.9337,
+  "lon": 121.4948
+ },
+ {
+  "id": "wv:coashanghai",
+  "name": "COA Shanghai",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 31.216814,
+  "lon": 121.460472
+ },
+ {
+  "id": "Q866006",
+  "name": "Nanxiang Old Town",
+  "local": "南翔镇",
+  "cat": "neighborhood",
+  "lat": 31.293282,
+  "lon": 121.303723
+ },
+ {
+  "id": "n5901636685",
+  "name": "Shen Dacheng",
+  "local": "沈大成",
+  "cat": "food",
+  "lat": 31.237636,
+  "lon": 121.473851
+ },
+ {
+  "id": "Q17023426",
+  "name": "Wusong Paotaiwan National Wetland Park",
+  "local": "吴淞炮台湾湿地森林公园",
+  "cat": "nature",
+  "lat": 31.399104,
+  "lon": 121.504521
+ },
+ {
+  "id": "Q171358",
+  "name": "Shanghai International Circuit",
+  "local": "上海国际赛车场",
+  "cat": "entertainment",
+  "lat": 31.340449,
+  "lon": 121.220785
+ },
+ {
+  "id": "Q11111537",
+  "name": "Guilin Park",
+  "local": "桂林公园",
+  "cat": "nature",
+  "lat": 31.167313,
+  "lon": 121.413203
+ }
+]

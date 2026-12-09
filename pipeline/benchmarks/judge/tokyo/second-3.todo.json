@@ -1,0 +1,555 @@
+[
+ {
+  "id": null,
+  "name": "Seiryu Shrine",
+  "local": "清瀧神社",
+  "cat": "religious",
+  "area": "urayasu"
+ },
+ {
+  "id": "Q48753510",
+  "name": "Takao 599 Museum",
+  "local": "高尾599ミュージアム",
+  "cat": "museum",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q11362100",
+  "name": "Setagaya Literary Museum",
+  "local": "世田谷文学館",
+  "cat": "museum",
+  "area": "setagaya"
+ },
+ {
+  "id": "w242000475",
+  "name": "Kita-ku Furusato Farmhouse Experience Center",
+  "local": "北区ふるさと農業体験館",
+  "cat": "historic",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": null,
+  "name": "Hossawa Falls",
+  "local": "払沢の滝",
+  "cat": "nature",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q3951945",
+  "name": "Waseda University Tsubouchi Memorial Theatre Museum",
+  "local": "早稲田大学坪内博士記念演劇博物館",
+  "cat": "museum",
+  "area": "shinjuku"
+ },
+ {
+  "id": null,
+  "name": "Kichijoji Theatre",
+  "local": "吉祥寺シアター",
+  "cat": "entertainment",
+  "area": "tama-east"
+ },
+ {
+  "id": "n6256032285",
+  "name": "Space Travelium TeNQ",
+  "local": "スペーストラベリウムテンキュー",
+  "cat": "entertainment",
+  "area": "bunkyo"
+ },
+ {
+  "id": null,
+  "name": "Tamagawa Aqueduct",
+  "local": "玉川上水",
+  "cat": "historic",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q11310533",
+  "name": "Joypolis",
+  "local": "ジョイポリス",
+  "cat": "entertainment",
+  "area": "minato"
+ },
+ {
+  "id": "Q11486046",
+  "name": "Fuchū Art Museum",
+  "local": "府中市美術館",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q10860225",
+  "name": "Inokashira Park Zoo",
+  "local": "井の頭自然文化園",
+  "cat": "entertainment",
+  "area": "tama-east"
+ },
+ {
+  "id": "n1420764431",
+  "name": "Fureai Sewerage Museum",
+  "local": "ふれあい下水道館",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "n3258775394",
+  "name": "Shiseido Gallery",
+  "local": "資生堂ギャラリー",
+  "cat": "museum",
+  "area": "chuo"
+ },
+ {
+  "id": "Q11463332",
+  "name": "Ogasawara-Hakushaku-Tei",
+  "local": "小笠原伯爵邸",
+  "cat": "historic",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q11446930",
+  "name": "Myōshōji Park",
+  "local": "妙正寺公園",
+  "cat": "nature",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": "Q20041530",
+  "name": "Tekigaiso Park",
+  "local": "荻外荘公園",
+  "cat": "historic",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": "Q3126680",
+  "name": "Hanazono Shrine",
+  "local": "花園神社",
+  "cat": "religious",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q901172",
+  "name": "Asukayama Park",
+  "local": "飛鳥山公園",
+  "cat": "nature",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": null,
+  "name": "Yūen Bettei Daita",
+  "local": "温泉旅館 由縁別邸 代田",
+  "cat": "entertainment",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q85880820",
+  "name": "Haruki Murakami Library",
+  "local": "早稲田大学国際文学館",
+  "cat": "museum",
+  "area": "shinjuku"
+ },
+ {
+  "id": null,
+  "name": "Shinkawa Senbon Sakura",
+  "local": "新川千本桜",
+  "cat": "nature",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q136463408",
+  "name": "MoN Takanawa",
+  "local": "モン タカナワ:ザ ミュージアム オブ ナラティブス",
+  "cat": "museum",
+  "area": "minato"
+ },
+ {
+  "id": "w28144706",
+  "name": "Former Marquis Maeda Mansion",
+  "local": "旧前田家本邸洋館",
+  "cat": "architecture",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "wv:kuhonbutsurivergreenstreet",
+  "name": "Kuhonbutsu River Green Street",
+  "local": "グリーンストリート・九品仏川緑道",
+  "cat": "neighborhood",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q11573006",
+  "name": "Oji Inari-jinja",
+  "local": "王子稲荷神社",
+  "cat": "religious",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "wv:fujifilmsquare",
+  "name": "Fujifilm Square",
+  "local": null,
+  "cat": "museum",
+  "area": "minato"
+ },
+ {
+  "id": "Q127692420",
+  "name": "Meiji Jingu Museum",
+  "local": "明治神宮ミュージアム",
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": "Q2855971",
+  "name": "Yūshūkan",
+  "local": "遊就館",
+  "cat": "museum",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q11559505",
+  "name": "Fire Museum",
+  "local": "消防博物館",
+  "cat": "museum",
+  "area": "shinjuku"
+ },
+ {
+  "id": null,
+  "name": "Snoopy Museum Tokyo",
+  "local": "スヌーピーミュージアム",
+  "cat": "museum",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q1770607",
+  "name": "Laforet Harajuku",
+  "local": "ラフォーレ原宿",
+  "cat": "architecture",
+  "area": "shibuya"
+ },
+ {
+  "id": "Q11381869",
+  "name": "Sumiyoshi Shrine",
+  "local": "住吉神社",
+  "cat": "religious",
+  "area": "chuo"
+ },
+ {
+  "id": "Q11235312",
+  "name": "NHK Museum of Broadcasting",
+  "local": "NHK放送博物館",
+  "cat": "museum",
+  "area": "minato"
+ },
+ {
+  "id": "Q141901858",
+  "name": "Hinohara Toy Museum Tokyo",
+  "local": "檜原森のおもちゃ美術館",
+  "cat": "museum",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q11525002",
+  "name": "Tokyo Port Wild Bird Park",
+  "local": "東京港野鳥公園",
+  "cat": "nature",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q11538589",
+  "name": "Baishoin Temple",
+  "local": "梅照院",
+  "cat": "religious",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": "Q11511031",
+  "name": "Kyū Yasuda Garden",
+  "local": "旧安田庭園",
+  "cat": "nature",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "wv:fujitvbuilding",
+  "name": "Fuji TV Building",
+  "local": null,
+  "cat": "architecture",
+  "area": "minato"
+ },
+ {
+  "id": "Q3142926",
+  "name": "Takadanobaba",
+  "local": "高田馬場",
+  "cat": "neighborhood",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q11430721",
+  "name": "Tamarokuto Science Center",
+  "local": "多摩六都科学館",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q3788646",
+  "name": "Machiko Hasegawa Museum",
+  "local": "長谷川町子美術館",
+  "cat": "museum",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q11667807",
+  "name": "Tokyo Equestrian Park",
+  "local": "馬事公苑",
+  "cat": "nature",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q3815450",
+  "name": "Meguro Museum of Art",
+  "local": "目黒区美術館",
+  "cat": "museum",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "n2376715147",
+  "name": "Art Front Gallery",
+  "local": "アート・フロント・ギャラリー",
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": null,
+  "name": "Ume-no-yu",
+  "local": "梅の湯",
+  "cat": "entertainment",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q4388784",
+  "name": "Shakujii Park",
+  "local": "石神井公園",
+  "cat": "nature",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": null,
+  "name": "Happy Road Oyama Shopping Street",
+  "local": "ハッピーロード大山商店街",
+  "cat": "food",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q28684231",
+  "name": "Shimokitazawa Tollywood",
+  "local": "下北沢トリウッド",
+  "cat": "entertainment",
+  "area": "setagaya"
+ },
+ {
+  "id": null,
+  "name": "TEPIA",
+  "local": "テピア",
+  "cat": "museum",
+  "area": "minato"
+ },
+ {
+  "id": "Q3915272",
+  "name": "Zoshigaya Missionary Museum",
+  "local": "雑司が谷旧宣教師館",
+  "cat": "architecture",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11662011",
+  "name": "Ome Railway Park",
+  "local": "青梅鉄道公園",
+  "cat": "entertainment",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q11269143",
+  "name": "Shokeikan",
+  "local": "しょうけい館",
+  "cat": "museum",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q11418909",
+  "name": "Zenkoku-ji Temple",
+  "local": "善國寺",
+  "cat": "religious",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q116842873",
+  "name": "Mejiro Garden",
+  "local": "目白庭園",
+  "cat": "nature",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q6587259",
+  "name": "Shiofune Kannon Temple",
+  "local": "塩船観音寺",
+  "cat": "religious",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q904037",
+  "name": "Spiral",
+  "local": "スパイラル",
+  "cat": "architecture",
+  "area": "minato"
+ },
+ {
+  "id": null,
+  "name": "Sekiguchi Basho-an",
+  "local": "関口芭蕉庵",
+  "cat": "historic",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q11374577",
+  "name": "Keio Rail-Land",
+  "local": "京王れーるランド",
+  "cat": "museum",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q17225229",
+  "name": "Postal Museum Japan",
+  "local": "郵政博物館",
+  "cat": "museum",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "n12308555809",
+  "name": "Ibasen Ukiyo-e Museum",
+  "local": "伊場仙浮世絵ミュージアム",
+  "cat": "museum",
+  "area": "chuo"
+ },
+ {
+  "id": "Q20045092",
+  "name": "Suginami Historical Museum",
+  "local": "杉並区立郷土博物館",
+  "cat": "museum",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": "n2965564826",
+  "name": "Sekido Museum of Art",
+  "local": "石洞美術館",
+  "cat": "museum",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q15524927",
+  "name": "The University Museum, The University of Tokyo",
+  "local": "東京大学総合研究博物館",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q5046710",
+  "name": "Carrot Tower",
+  "local": "キャロットタワー",
+  "cat": "view",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q864957",
+  "name": "Tokyo Metropolitan Art Museum",
+  "local": "東京都美術館",
+  "cat": "museum",
+  "area": "taito"
+ },
+ {
+  "id": "Q3135503",
+  "name": "Hikawa Shrine",
+  "local": "氷川神社 (赤坂)",
+  "cat": "religious",
+  "area": "minato"
+ },
+ {
+  "id": "Q11480773",
+  "name": "Fudaten Shrine",
+  "local": "布多天神社",
+  "cat": "religious",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q11582043",
+  "name": "Sumo Museum",
+  "local": "相撲博物館",
+  "cat": "museum",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "Q11546338",
+  "name": "Musashi Kokubun-ji Remains",
+  "local": "武蔵国分寺跡",
+  "cat": "historic",
+  "area": "tama-east"
+ },
+ {
+  "id": null,
+  "name": "Senzokuike Park",
+  "local": "洗足池公園",
+  "cat": "nature",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q11525339",
+  "name": "Tokyo Waterworks Historical Museum",
+  "local": "東京都水道歴史館",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": null,
+  "name": "Setagaya Public Theatre",
+  "local": "世田谷パブリックシアター",
+  "cat": "entertainment",
+  "area": "setagaya"
+ },
+ {
+  "id": null,
+  "name": "Kitchen Nagasaki",
+  "local": "キッチン長崎",
+  "cat": "food",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "n1420764126",
+  "name": "Tamashin Museum of History and Art",
+  "local": "たましん歴史・美術館",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q42311591",
+  "name": "Shiba Park",
+  "local": "芝公園",
+  "cat": "nature",
+  "area": "minato"
+ },
+ {
+  "id": "Q100930819",
+  "name": "Nihonbashi Bridge",
+  "local": "日本橋",
+  "cat": "historic",
+  "area": "chuo"
+ },
+ {
+  "id": "Q11372569",
+  "name": "Gohyakurakanji",
+  "local": "五百羅漢寺",
+  "cat": "religious",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q5369428",
+  "name": "Sakurada Gate",
+  "local": "桜田門",
+  "cat": "historic",
+  "area": "chiyoda"
+ }
+]

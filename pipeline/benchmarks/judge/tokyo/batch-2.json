@@ -1,0 +1,961 @@
+[
+  {
+    "id": "Q4404495",
+    "name": "Chinzan-sō Garden",
+    "verdict": "yes",
+    "reason": "Beautiful historic hotel garden with waterfall, pond and pagoda, especially good for autumn leaves and fireflies and easy to add near Kagurazaka or Waseda.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinzan-s%C5%8D_Garden"
+    ]
+  },
+  {
+    "id": "Q653433",
+    "name": "Tokyo National Museum",
+    "verdict": "yes",
+    "reason": "Japan's flagship museum for Japanese art and archaeology in Ueno Park, a genuinely must-see collection even though looking is the visit.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.tnm.jp/?lang=en"
+    ]
+  },
+  {
+    "id": "Q5368597",
+    "name": "Tokyo Summerland",
+    "verdict": "yes",
+    "reason": "Big pool and rides complex in Akiruno that makes a great summer day trip, though outdoor pools are seasonal and it is far west.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.summerland.co.jp/"
+    ]
+  },
+  {
+    "id": "Q97189958",
+    "name": "Azabudai Hills",
+    "verdict": "yes",
+    "reason": "New central complex with a food market, restaurants, green central plaza and teamLab Borderless, worth a deliberate stop.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.azabudai-hills.com/en/"
+    ]
+  },
+  {
+    "id": "Q11561694",
+    "name": "Shoto Museum of Art",
+    "verdict": "meh",
+    "reason": "Small Shibuya municipal museum whose changing exhibitions are niche, fine if a show appeals and you are nearby.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%B8%8B%E8%B0%B7%E5%8C%BA%E7%AB%8B%E6%9D%BE%E6%BF%A4%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "wv:tamagawadaitumulus",
+    "name": "Tamagawadai Tumulus",
+    "verdict": "meh",
+    "reason": "Pleasant Den-en-chofu park with ancient burial mounds, sakura, hydrangeas and a Tama River view, but a local park rather than a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%91%A9%E5%B7%9D%E5%8F%B0%E5%85%AC%E5%9C%92"
+    ]
+  },
+  {
+    "id": "wv:matsuyaasakusafoodfloor",
+    "name": "Matsuya Asakusa Food Floor",
+    "verdict": "yes",
+    "reason": "B1 depachika and sweets floors at Asakusa Station with bento, tsukudani, tea and local treats, perfect while sightseeing at Senso-ji.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.matsuya.com/asakusa/floor/b1f/"
+    ]
+  },
+  {
+    "id": "Q11437973",
+    "name": "Otaguro Park",
+    "verdict": "meh",
+    "reason": "Lovely small former-residence garden in Ogikubo that is especially pretty in autumn, but a residential detour few travellers will be near.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E9%BB%92%E5%85%AC%E5%9C%92"
+    ]
+  },
+  {
+    "id": "n11334772769",
+    "name": "Seikado Bunko Art Museum",
+    "verdict": "yes",
+    "reason": "Marunouchi museum holding seven National Treasures including the Yohen Tenmoku tea bowl, in the landmark Meiji Seimei Kan since 2022.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.seikado.or.jp/english"
+    ]
+  },
+  {
+    "id": "wv:anabluehangartour",
+    "name": "ANA Blue Hangar Tour",
+    "verdict": "yes",
+    "reason": "Free 75-minute Haneda hangar tour seeing aircraft and mechanics up close; hard to book, so reserve exactly 30 days ahead.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.anahd.co.jp/group/tour/ana-blue-hangar/overview"
+    ]
+  },
+  {
+    "id": "Q1537312",
+    "name": "Ikegami Honmon-ji",
+    "verdict": "yes",
+    "reason": "Major Nichiren temple approached by 96 steps with a five-storey pagoda and historic grounds, a meaningful sight plus a good walk.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%9C%AC%E9%96%80%E5%AF%BA"
+    ]
+  },
+  {
+    "id": "Q3090689",
+    "name": "Fukagawa",
+    "verdict": "yes",
+    "reason": "Shitamachi canal district around Monzen-Nakacho with the Fukagawa Edo Museum area, soba shops and festival streets to walk and eat through.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fukagawa,_Tokyo"
+    ]
+  },
+  {
+    "id": "Q3541298",
+    "name": "Jujo",
+    "verdict": "yes",
+    "reason": "Old shitamachi shopping street at Jujo with cheap eats, izakayas and everyday local life, a rewarding wander north of Ikebukuro.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%9D%A1"
+    ]
+  },
+  {
+    "id": "Q11629467",
+    "name": "Nishi-Kasai Little India",
+    "verdict": "yes",
+    "reason": "Tokyo's real Little India in Nishi-Kasai, worth the trip for north and south Indian and Nepali restaurants and shops among resident families.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edogawa,_Tokyo"
+    ]
+  },
+  {
+    "id": "Q1187503",
+    "name": "Jiyūgaoka",
+    "verdict": "yes",
+    "reason": "Desirable neighbourhood of small boutiques, zakka shops, cafes and sweets around the station and La Vita canal, made for strolling and snacking.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jiy%C5%ABgaoka"
+    ]
+  },
+  {
+    "id": "Q1233913",
+    "name": "Tokyo Fuji Art Museum",
+    "verdict": "no",
+    "reason": "Large but generic art museum far out in Hachioji; only a specific exhibition would justify the trip for this traveller.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%AF%8C%E5%A3%AB%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "Q901172",
+    "name": "Asukayama Park",
+    "verdict": "meh",
+    "reason": "Pleasant hill park in Oji with cherry blossoms, a small museum and tram views, nice if nearby but not a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asukayama_Park"
+    ]
+  },
+  {
+    "id": "Q1046736",
+    "name": "Rainbow Bridge",
+    "verdict": "yes",
+    "reason": "Walk the free 1.7 km Rainbow Promenade across Tokyo Bay between Shibaura and Odaiba in 20 to 30 minutes, checking seasonal hours and the monthly closure day.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.kouwan.metro.tokyo.lg.jp/kanko/road/rainbowbridge"
+    ]
+  },
+  {
+    "id": "Q11546271",
+    "name": "Buaiso",
+    "verdict": "no",
+    "reason": "Kunio Maekawa and Shirasu family house-museum in Machida is for architecture and literature devotees, not worth this traveller's far detour.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%AD%A6%E7%9B%B8%E8%8D%98"
+    ]
+  },
+  {
+    "id": "Q116909154",
+    "name": "Daimaru Tokyo",
+    "verdict": "yes",
+    "reason": "Department-store depachika at Tokyo Station for grazing, sweets and edible gifts, clearly worth it whenever passing through the station.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.daimaru.co.jp/tokyo/"
+    ]
+  },
+  {
+    "id": "Q21019118",
+    "name": "Taimeiken",
+    "verdict": "yes",
+    "reason": "Classic Nihonbashi yoshoku house famous for Tampopo-style omurice and borscht, open at its Muromachi site.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "http://www.taimeiken.co.jp/"
+    ]
+  },
+  {
+    "id": "Q11487473",
+    "name": "Yayoi Museum",
+    "verdict": "meh",
+    "reason": "Small Yayoi illustration museum (including Takehisa Yumeji) in Yanesen, worth it mainly if the current show or artist interests you.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%BC%A5%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "wv:azabukuromizuonsentakenoyu",
+    "name": "Azabu Kuromizu Onsen Takenoyu",
+    "verdict": "yes",
+    "reason": "Small neighbourhood sento in Minami-Azabu with famous black onsen water, an easy real bathing experience in central Tokyo.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%BA%BB%E5%B8%83"
+    ]
+  },
+  {
+    "id": "Q1689258",
+    "name": "Kanda-Jinbōchō",
+    "verdict": "yes",
+    "reason": "Tokyo's book town of used-book shops and old curry restaurants near universities, a perfect browse-and-eat neighbourhood.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA"
+    ]
+  },
+  {
+    "id": "Q97613610",
+    "name": "teamLab Planets TOKYO",
+    "verdict": "yes",
+    "reason": "Walk-through-water immersive art museum in Toyosu that you experience with your whole body; book a timed ticket well ahead.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.teamlab.art/e/planets/"
+    ]
+  },
+  {
+    "id": "wv:heiwajimaonsen",
+    "name": "Heiwajima Onsen",
+    "verdict": "yes",
+    "reason": "Large natural-onsen spa complex in Ota with outdoor baths, sauna and restaurants, an easy bathing break near Omori and Haneda.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89%E5%B9%B3%E5%92%8C%E5%B3%B6"
+    ]
+  },
+  {
+    "id": "Q20043077",
+    "name": "Ikegami Baien",
+    "verdict": "meh",
+    "reason": "Plum garden below Ikegami Honmon-ji that pays off only during late-January to February blossom season.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%A2%85%E5%9C%92"
+    ]
+  },
+  {
+    "id": "Q418096",
+    "name": "Akihabara",
+    "verdict": "yes",
+    "reason": "Electric Town's electronics, games, anime and otaku shops plus arcades and maid cafes make it an unmistakable Tokyo neighbourhood to explore.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akihabara"
+    ]
+  },
+  {
+    "id": "wv:tsurutsuruonsen",
+    "name": "Tsuru-Tsuru Onsen",
+    "verdict": "yes",
+    "reason": "Famous silky-smooth-water onsen with a restaurant in Hinode, worth a west-Tokyo bathing day trip.",
+    "closed": false,
+    "wrong_place": true,
+    "sources": [
+      "https://www.tsurutsuru-onsen.com/",
+      "https://nominatim.openstreetmap.org/search?q=%E7%94%9F%E7%89%99%E9%9D%92%E6%98%A5%E3%81%AE%E6%B9%AF&format=json&limit=3&countrycodes=jp"
+    ]
+  },
+  {
+    "id": "Q11468823",
+    "name": "Yamamoto-tei",
+    "verdict": "meh",
+    "reason": "1920s villa and garden in Shibamata serving matcha and sweets, a lovely add-on to the Shibamata temple visit rather than a destination alone.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%BA%AD"
+    ]
+  },
+  {
+    "id": "Q11559505",
+    "name": "Fire Museum",
+    "verdict": "meh",
+    "reason": "Free small Tokyo Fire Department museum in Yotsuya with firefighting history and exhibits, niche but fine if nearby.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%B6%88%E9%98%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "Q11259433",
+    "name": "Yebisu Garden Place",
+    "verdict": "yes",
+    "reason": "Open plaza complex in Ebisu with restaurants, bars, the Yebisu Beer Museum and seasonal illuminations, clearly worth it when in the area.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yebisu_Garden_Place"
+    ]
+  },
+  {
+    "id": "Q3180833",
+    "name": "Koenji",
+    "verdict": "yes",
+    "reason": "West-of-Shinjuku centre for vintage clothing and records, small bars and live houses, with a strong underground local scene.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/K%C5%8Denji"
+    ]
+  },
+  {
+    "id": "Q11421255",
+    "name": "National Astronomical Observatory of Japan, Mitaka Campus",
+    "verdict": "meh",
+    "reason": "Free public campus with historic telescopes and weekend solar observation in Mitaka, interesting mainly if you are already around Kichijoji.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.nao.ac.jp/en/campuses/mitaka/visitor-information.html"
+    ]
+  },
+  {
+    "id": "Q11250698",
+    "name": "Sunshine Aquarium",
+    "verdict": "yes",
+    "reason": "Rooftop aquarium atop Sunshine City in Ikebukuro with penguins, seals and shows, an easy and lively experience stop.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.sunshinecity.co.jp/en/aquarium/"
+    ]
+  },
+  {
+    "id": "Q11324609",
+    "name": "Nippori Fabric Town",
+    "verdict": "meh",
+    "reason": "Dense textile wholesale and retail street that is heaven for sewists, but just fabric shops for everyone else passing through Nippori.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9A%AE%E9%87%8C%E7%B9%8A%E7%B6%AD%E8%A1%97"
+    ]
+  },
+  {
+    "id": "Q1150357",
+    "name": "Tokyo Midtown",
+    "verdict": "meh",
+    "reason": "Upscale Roppongi mall and office complex with Hinokicho Park greenery, convenient if nearby but generic as a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tokyo_Midtown"
+    ]
+  },
+  {
+    "id": "Q55533542",
+    "name": "Jiyu Gakuen Myonichikan",
+    "verdict": "meh",
+    "reason": "Frank Lloyd Wright and Arata Endo school building in Ikebukuro with limited public opening days, a looking-only treat for architecture fans nearby.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E5%AD%A6%E5%9C%92%E6%98%8E%E6%97%A5%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "Q3571318",
+    "name": "Yabo Tenmangū",
+    "verdict": "meh",
+    "reason": "Shrine in Kunitachi whose plum blossom and food stalls in January and February are the payoff; otherwise a far-west detour.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E8%B0%B7%E4%BF%9D%E5%A4%A9%E6%BA%80%E5%AE%AE"
+    ]
+  },
+  {
+    "id": "Q708550",
+    "name": "Ueno Tōshō-gū",
+    "verdict": "yes",
+    "reason": "Golden Edo-period Toshogu shrine in Ueno Park with stone lanterns and a seasonal peony garden, a meaningful stop on a park walk.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ueno_T%C5%8Dsh%C5%8D-g%C5%AB"
+    ]
+  },
+  {
+    "id": "Q4388784",
+    "name": "Shakujii Park",
+    "verdict": "meh",
+    "reason": "Large Nerima park with ponds and castle ruins, pleasant for a neighbourhood stroll or birdwatching but not a traveller destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shakujii_Park"
+    ]
+  },
+  {
+    "id": "wv:seibuikebukurodepachika",
+    "name": "Seibu Ikebukuro Depachika",
+    "verdict": "yes",
+    "reason": "Huge B1 and B2 food floors at Seibu Ikebukuro for sweets, ready-made dishes and gifts, clearly worth it in Ikebukuro.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.sogo-seibu.jp/ikebukuro/"
+    ]
+  },
+  {
+    "id": "wv:tokyomizubecruisingline",
+    "name": "Tokyo Mizube Cruising Line",
+    "verdict": "yes",
+    "reason": "City water bus riding the Sumida River between Asakusa or Ryogoku and Odaiba (the mapped point is the Kasai Rinkai Park pier), a scenic trip under the bridges.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "http://www.tokyo-park.or.jp/water/waterbus/assets/261002_new_tokyosanpo_en.pdf"
+    ]
+  },
+  {
+    "id": "Q1781878",
+    "name": "Mount Kumotori",
+    "verdict": "yes",
+    "reason": "Tokyo's highest peak at 2,017 m with Fuji views and a mountain hut, a serious but rewarding hike on the Tokyo border.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mount_Kumotori"
+    ]
+  },
+  {
+    "id": "Q1362629",
+    "name": "National Museum of Western Art",
+    "verdict": "yes",
+    "reason": "Japan's leading Western art museum in Ueno, with the Matsukata collection from medieval to modern masters and Rodin sculptures outside.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.nmwa.go.jp/en/"
+    ]
+  },
+  {
+    "id": "Q1347299",
+    "name": "Shinbashi",
+    "verdict": "yes",
+    "reason": "Salaryman drinking district of yakitori alleys and izakayas under the tracks near the first Tokyo railway terminus, made for eating and drinking with locals.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shinbashi"
+    ]
+  },
+  {
+    "id": "Q1614504",
+    "name": "Sompo Museum of Art",
+    "verdict": "yes",
+    "reason": "Small Shinjuku museum whose permanent Van Gogh Sunflowers alone justify the detour, plus rotating exhibitions.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.sompo-museum.org/"
+    ]
+  },
+  {
+    "id": "Q3162465",
+    "name": "Higo Hosokawa Garden",
+    "verdict": "meh",
+    "reason": "Small free hill-and-pond garden by the Kanda River in Waseda, a pleasant 20-minute stop near Shin-Edogawa rather than a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Higo_Hosokawa_Garden"
+    ]
+  },
+  {
+    "id": "wv:yuenbetteidaita",
+    "name": "Yūen Bettei Daita",
+    "verdict": "meh",
+    "reason": "Hakone-sourced onsen ryokan in Setagaya whose day use is only via pre-booked meal, spa or workshop plans, so a deliberate splurge not a drop-in bath.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.uds-hotels.com/en/yuenbettei/daita/qa"
+    ]
+  },
+  {
+    "id": "Q901219",
+    "name": "Diamond and Flower Ferris Wheel",
+    "verdict": "yes",
+    "reason": "117-metre wheel at Kasai Rinkai Park with a 17-minute ride over Tokyo Bay, pairing well with the aquarium and park.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.gltjp.com/en/directory/item/13909"
+    ]
+  },
+  {
+    "id": "Q3275957",
+    "name": "Kagurazaka",
+    "verdict": "yes",
+    "reason": "Stone-paved lanes of cafes, bakeries and restaurants with old geisha-house history, ideal for an evening walk and meal.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kagurazaka"
+    ]
+  },
+  {
+    "id": "wv:ginzaitoya",
+    "name": "Ginza Itoya",
+    "verdict": "yes",
+    "reason": "Iconic Ginza stationery flagship where browsing floor after floor of pens, paper and craft goods is itself the experience.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%B1%8B"
+    ]
+  },
+  {
+    "id": "Q3788869",
+    "name": "NTT InterCommunication Center",
+    "verdict": "meh",
+    "reason": "Media-art centre in Tokyo Opera City with a free archive space, interesting if an exhibition appeals but niche for most travellers.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.ntticc.or.jp/en/about"
+    ]
+  },
+  {
+    "id": "Q139250219",
+    "name": "Tokyo Trick Art Museum",
+    "verdict": "yes",
+    "reason": "Interactive trick-art photo museum in DECKS Odaiba, silly participatory fun when you are already spending time in Odaiba.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.trickart.info/english"
+    ]
+  },
+  {
+    "id": "Q84836242",
+    "name": "Mori Ōgai Memorial Museum",
+    "verdict": "meh",
+    "reason": "Museum on the writer Mori Ogai's former home site in Sendagi with manuscripts, a cafe and garden, a niche add-on to a Yanaka stroll.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA%E7%AB%8B%E6%A3%AE%E9%B7%97%E5%A4%96%E8%A8%98%E5%BF%B5%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "Q10429485",
+    "name": "Ōkubo",
+    "verdict": "yes",
+    "reason": "Shin-Okubo Koreatown of Korean barbecue restaurants, cafes and shops, a lively eating neighbourhood next to Shinjuku.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C5%8Ckubo,_Tokyo"
+    ]
+  },
+  {
+    "id": "Q6147955",
+    "name": "Daiba Park",
+    "verdict": "meh",
+    "reason": "Small park preserving a Shinagawa battery site in Odaiba with Rainbow Bridge views, a 15-minute stop rather than a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%8F%B0%E5%A0%B4%E5%85%AC%E5%9C%92"
+    ]
+  },
+  {
+    "id": "Q1213729",
+    "name": "Polar Science Museum",
+    "verdict": "meh",
+    "reason": "Free Antarctic and Arctic science museum in Tachikawa, closed Sundays and Mondays, a niche far-west museum for the already interested.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.nipr.ac.jp/science-museum/"
+    ]
+  },
+  {
+    "id": "wv:nonbeiyokocho",
+    "name": "Nonbei Yokochō",
+    "verdict": "yes",
+    "reason": "Tiny postwar alley of small bars and eateries by the Shibuya tracks, made for drinking shoulder-to-shoulder with locals.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shibuya"
+    ]
+  },
+  {
+    "id": "r7707880",
+    "name": "Forest of Tokyo Citizen",
+    "verdict": "yes",
+    "reason": "Forested Hinohara park below Mount Mito with hiking trails and day facilities, a worthwhile green base for a west-Tokyo hiking day.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%AA%9C%E5%8E%9F%E9%83%BD%E6%B0%91%E3%81%AE%E6%A3%AE"
+    ]
+  },
+  {
+    "id": "Q11505009",
+    "name": "Nippara Limestone Cave",
+    "verdict": "yes",
+    "reason": "1,270-metre limestone cave in Okutama with a walkable show-cave trail underground, a dramatic payoff on an Okutama day trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%8E%9F%E9%8D%BE%E4%B9%B3%E6%B4%9E"
+    ]
+  },
+  {
+    "id": "Q500681",
+    "name": "Imperial Palace",
+    "verdict": "yes",
+    "reason": "Walk the East Gardens and moats on the Edo Castle site; the palace buildings are restricted, but the grounds are a highly recommended, meaningful visit.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tokyo_Imperial_Palace"
+    ]
+  },
+  {
+    "id": "Q595153",
+    "name": "Shibuya",
+    "verdict": "yes",
+    "reason": "Scramble Crossing, shopping, bars and youth culture around Japan's busiest stations make Shibuya an essential neighbourhood experience.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shibuya"
+    ]
+  },
+  {
+    "id": "Q10872144",
+    "name": "Mount Kagenobu",
+    "verdict": "yes",
+    "reason": "727-metre peak on the Okutakao trail west of Mount Takao, with summit teahouses and views rewarding the hike.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%99%AF%E4%BF%A1%E5%B1%B1"
+    ]
+  },
+  {
+    "id": "Q1567084",
+    "name": "Hachikokuyama",
+    "verdict": "meh",
+    "reason": "Woody green park in Higashimurayama associated with Totoro's forest, a pleasant residential walk but a detour for most travellers.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9B%BD%E5%B1%B1%E7%B7%91%E5%9C%B0"
+    ]
+  },
+  {
+    "id": "Q11235312",
+    "name": "NHK Museum of Broadcasting",
+    "verdict": "meh",
+    "reason": "Free museum of Japanese broadcasting history in Atago with old televisions and NHK archives, niche and closed on Mondays.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/NHK%E6%94%BE%E9%80%81%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "Q3915464",
+    "name": "Shitamachi Museum",
+    "verdict": "meh",
+    "reason": "Small folk-life museum on Shinobazu Pond in Ueno Park, reopened in March 2025 after renovation; a nice Ueno add-on, not a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%94%BA%E9%A2%A8%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "Q10871785",
+    "name": "Mount Mitō",
+    "verdict": "yes",
+    "reason": "1,536-metre Hinohara peak reached by forest trails from the Citizen's Forest, a serious day hike with broad views.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%A0%AD%E5%B1%B1"
+    ]
+  },
+  {
+    "id": "Q11269143",
+    "name": "Shokeikan",
+    "verdict": "meh",
+    "reason": "Small free museum in Kudanshita preserving testimony of wounded servicemen and their families, sobering and niche rather than a must-send.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shokeikan.go.jp/english"
+    ]
+  },
+  {
+    "id": "Q16944532",
+    "name": "Former Asakura House",
+    "verdict": "meh",
+    "reason": "Taisho-era house and garden preserved in Daikanyama as a museum and event space, a quiet looking-only stop if you are nearby.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%9C%9D%E5%80%89%E5%AE%B6%E4%BD%8F%E5%AE%85"
+    ]
+  },
+  {
+    "id": "Q615183",
+    "name": "Sensō-ji",
+    "verdict": "yes",
+    "reason": "Tokyo's oldest and most significant temple, approached through Nakamise shopping street, a highly recommended and meaningful visit.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sens%C5%8D-ji"
+    ]
+  },
+  {
+    "id": "Q11675195",
+    "name": "Hatonosu Gorge",
+    "verdict": "yes",
+    "reason": "Tama River gorge in Okutama with riverside paths, fishing spots and bridge views, a rewarding nature walk on an Okutama day trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E9%B3%A9%E3%83%8E%E5%B7%A3%E6%B8%93%E8%B0%B7"
+    ]
+  },
+  {
+    "id": "wv:mutekiya",
+    "name": "Mutekiya",
+    "verdict": "yes",
+    "reason": "Famous Ikebukuro tonkotsu ramen shop with a queue culture of its own, a destination meal for ramen lovers.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.mutekiya.com/"
+    ]
+  },
+  {
+    "id": "Q1649688",
+    "name": "Museum of Contemporary Art Tokyo",
+    "verdict": "yes",
+    "reason": "One of Japan's largest contemporary art museums in Kiba Park, pairing a big postwar-to-present collection with major special exhibitions.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art_Tokyo"
+    ]
+  },
+  {
+    "id": "Q11511019",
+    "name": "Former Tama Seiseki Memorial Hall",
+    "verdict": "no",
+    "reason": "Tiny 1930 memorial and exhibition hall in Sakuragaoka Park in far Tama City, an obscure looking-only stop not worth a traveller detour.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%A4%9A%E6%91%A9%E8%81%96%E8%B9%9F%E8%A8%98%E5%BF%B5%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "Q1359125",
+    "name": "Tokyo Big Sight",
+    "verdict": "no",
+    "reason": "Japan's largest convention centre with no general visitor attraction without an exhibition ticket, and it closes fully for renovation in January to February 2027.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.bigsight.jp/english/visitor/",
+      "https://www.bigsight.jp/visitor/news/2026/qtifrp000000003e.html"
+    ]
+  },
+  {
+    "id": "Q11573006",
+    "name": "Oji Inari-jinja",
+    "verdict": "meh",
+    "reason": "Small fox shrine in Oji known for the kitsunebi folklore, a quiet residential visit to pair with Asukayama Park.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E7%8E%8B%E5%AD%90%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE"
+    ]
+  },
+  {
+    "id": "Q11635013",
+    "name": "Shiseido Parlour",
+    "verdict": "yes",
+    "reason": "Historic Ginza salon and restaurant for parfaits, omurice and Western-style sweets, an institution worth eating at.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shiseido.co.jp/parlour/"
+    ]
+  },
+  {
+    "id": "wv:fujifilmsquare",
+    "name": "Fujifilm Square",
+    "verdict": "meh",
+    "reason": "Free photography gallery and salon inside Tokyo Midtown in Roppongi, a pleasant exhibition-dependent drop-in rather than a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "http://fujifilmsquare.jp/en/guide/access.html"
+    ]
+  },
+  {
+    "id": "Q1710283",
+    "name": "Tokyo Mosque",
+    "verdict": "meh",
+    "reason": "Japan's largest mosque in Ottoman style with a Turkish culture centre in Yoyogi-Uehara, a short visit if nearby rather than a traveller destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tokyo_Mosque"
+    ]
+  },
+  {
+    "id": "wv:satsumaya",
+    "name": "Satsumaya",
+    "verdict": "no",
+    "reason": "Small take-home grilled-clam and tsukudani shop in residential Urayasu with nothing to eat or do on site, not worth an eastward detour.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.urayasu-shoutenkai.jp/nekozane1/satsumaya"
+    ]
+  },
+  {
+    "id": "Q115265693",
+    "name": "Tokyo Station Gallery",
+    "verdict": "meh",
+    "reason": "Gallery inside Tokyo Station's Marunouchi building that is only as good as its current exhibition, best as a drop-in when passing through.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC"
+    ]
+  },
+  {
+    "id": "wv:tsukishimamonjastreet",
+    "name": "Tsukishima Monja Street",
+    "verdict": "yes",
+    "reason": "Monja Street in Tsukishima packs more than 70 monjayaki shops where you cook the batter yourself, a hands-on eating street.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B3%B6"
+    ]
+  },
+  {
+    "id": "Q11357338",
+    "name": "Sangenjaya",
+    "verdict": "yes",
+    "reason": "Locals' neighbourhood of bars, cafes and vintage shops near Shimokitazawa, good for an evening out away from the centre.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sangenjaya"
+    ]
+  },
+  {
+    "id": "Q115468284",
+    "name": "Ningyocho Imahan",
+    "verdict": "yes",
+    "reason": "Historic Ningyocho sukiyaki and shabu-shabu institution for a special-occasion meat meal, book ahead.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.imahan.co.jp/"
+    ]
+  },
+  {
+    "id": "Q24865791",
+    "name": "Sarashina Honten",
+    "verdict": "yes",
+    "reason": "Azabu soba institution founded in 1950 with roots tracing to 1789, serving fine hand-made soba near Azabujuban.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E9%BA%BB%E5%B8%83%E6%B0%B8%E5%9D%82%E6%9B%B4%E7%A7%91%E6%9C%AC%E5%BA%97"
+    ]
+  },
+  {
+    "id": "Q11550512",
+    "name": "Panasonic Shiodome Museum of Art",
+    "verdict": "meh",
+    "reason": "Shiodome museum with a permanent Rouault gallery and architecture and design shows, niche and closed Wednesdays and in summer, so go only if a show appeals.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://panasonic.co.jp/ew/museum/en"
+    ]
+  }
+]

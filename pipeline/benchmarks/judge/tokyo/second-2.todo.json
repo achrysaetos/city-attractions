@@ -1,0 +1,555 @@
+[
+ {
+  "id": "Q1213729",
+  "name": "Polar Science Museum",
+  "local": "南極・北極科学館",
+  "cat": "museum",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q97189034",
+  "name": "Nerima Ōtori Shrine",
+  "local": "練馬大鳥神社",
+  "cat": "religious",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11370953",
+  "name": "Kameido Tenjin Shrine",
+  "local": "亀戸天神社",
+  "cat": "religious",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "Q6631493",
+  "name": "Nagaike Park",
+  "local": "長池公園",
+  "cat": "nature",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q24876140",
+  "name": "GinzaNovo",
+  "local": "東急プラザ銀座",
+  "cat": "view",
+  "area": "chuo"
+ },
+ {
+  "id": "Q11555197",
+  "name": "Hōmyōji",
+  "local": "法明寺",
+  "cat": "religious",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q2913480",
+  "name": "Manseibashi",
+  "local": "万世橋",
+  "cat": "architecture",
+  "area": "chiyoda"
+ },
+ {
+  "id": null,
+  "name": "Takeo Paper Showroom",
+  "local": "見本帖本店",
+  "cat": "neighborhood",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q5158903",
+  "name": "Makino Memorial Garden",
+  "local": "牧野記念庭園",
+  "cat": "nature",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11263157",
+  "name": "Banknote & Postage Stamp Museum",
+  "local": "お札と切手の博物館",
+  "cat": "museum",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11360245",
+  "name": "Ueno Royal Museum",
+  "local": "上野の森美術館",
+  "cat": "museum",
+  "area": "taito"
+ },
+ {
+  "id": "Q11332362",
+  "name": "FARET Tachikawa",
+  "local": "ファーレ立川",
+  "cat": "neighborhood",
+  "area": "tama-south-west"
+ },
+ {
+  "id": null,
+  "name": "Adachi Market",
+  "local": "足立市場",
+  "cat": "food",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q242803",
+  "name": "Yasukuni Shrine",
+  "local": "靖国神社",
+  "cat": "religious",
+  "area": "chiyoda"
+ },
+ {
+  "id": "n13524208445",
+  "name": "Parco Museum Tokyo",
+  "local": "パルコ ミュージアム トーキョー",
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": null,
+  "name": "Ryōgoku",
+  "local": "両国",
+  "cat": "neighborhood",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "w362351417",
+  "name": "Konica Minolta Planetarium Tenku",
+  "local": "プラネタリウム天空",
+  "cat": "entertainment",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "Q994083",
+  "name": "Printing Museum, Tokyo",
+  "local": "印刷博物館",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q3120746",
+  "name": "Ochanomizu",
+  "local": "御茶ノ水",
+  "cat": "neighborhood",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q6631424",
+  "name": "Mogusaen Garden",
+  "local": "京王百草園",
+  "cat": "nature",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "n1420785102",
+  "name": "Food and Agriculture Museum",
+  "local": "東京農業大学「食と農」の博物館",
+  "cat": "museum",
+  "area": "setagaya"
+ },
+ {
+  "id": null,
+  "name": "Yayoi Museum",
+  "local": "弥生美術館",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q17218754",
+  "name": "Tennō-ji",
+  "local": "天王寺",
+  "cat": "religious",
+  "area": "taito"
+ },
+ {
+  "id": "Q11551063",
+  "name": "Edogawa Ward Natural Zoo",
+  "local": "江戸川区自然動物園",
+  "cat": "entertainment",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q3335477",
+  "name": "Namiyoke Inari Shrine",
+  "local": "波除稲荷神社",
+  "cat": "religious",
+  "area": "chuo"
+ },
+ {
+  "id": "Q11561683",
+  "name": "Shibuya Kōen-dōri",
+  "local": "渋谷公園通り",
+  "cat": "neighborhood",
+  "area": "shibuya"
+ },
+ {
+  "id": null,
+  "name": "Nezu Kamachiku",
+  "local": "根津かまちく",
+  "cat": "food",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q1075966",
+  "name": "Kitanomaru Park",
+  "local": "北の丸公園",
+  "cat": "nature",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q3815458",
+  "name": "Mitsubishi Ichigokan Museum",
+  "local": "三菱一号館美術館",
+  "cat": "museum",
+  "area": "chiyoda"
+ },
+ {
+  "id": null,
+  "name": "University of Tokyo Hongo Campus",
+  "local": "東京大学本郷地区キャンパス",
+  "cat": "historic",
+  "area": "bunkyo"
+ },
+ {
+  "id": "n13320217114",
+  "name": "Tokyo Origami Museum",
+  "local": "東京おりがみミュージアム",
+  "cat": "museum",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "Q14862239",
+  "name": "Japan National Stadium",
+  "local": "国立競技場",
+  "cat": "entertainment",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q17191904",
+  "name": "Arakawa Amusement Park",
+  "local": "あらかわ遊園",
+  "cat": "entertainment",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q63788026",
+  "name": "Suwa Shrine, Tachikawa",
+  "local": "諏訪神社",
+  "cat": "religious",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q11418419",
+  "name": "Shinagawa Shrine",
+  "local": "品川神社",
+  "cat": "religious",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q38266999",
+  "name": "Archi-Depot Museum",
+  "local": "建築倉庫ミュージアム",
+  "cat": "museum",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q11561694",
+  "name": "Shoto Museum of Art",
+  "local": "渋谷区立松濤美術館",
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": "Q6128676",
+  "name": "Tokyo Anime Center",
+  "local": "東京アニメセンター",
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": "Q11533893",
+  "name": "Somei Cemetery",
+  "local": "染井霊園",
+  "cat": "historic",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11445650",
+  "name": "Okutama Mizu-to-Midori-no-Fureaikan",
+  "local": "奥多摩水と緑のふれあい館",
+  "cat": "museum",
+  "area": "tama-west"
+ },
+ {
+  "id": null,
+  "name": "Koenji Hikawa Shrine",
+  "local": "高円寺氷川神社",
+  "cat": "religious",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": "Q5368576",
+  "name": "Odaiba Marine Park",
+  "local": "お台場海浜公園",
+  "cat": "nature",
+  "area": "minato"
+ },
+ {
+  "id": "w1149013608",
+  "name": "Petit Mura",
+  "local": "吉祥寺プティット村",
+  "cat": "entertainment",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q11610196",
+  "name": "Hinotonton Zoo (Hamura Zoo)",
+  "local": "羽村市動物公園",
+  "cat": "entertainment",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q11625161",
+  "name": "Roka Kōshun-en",
+  "local": "蘆花恒春園",
+  "cat": "nature",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q10856362",
+  "name": "Daimyo Clock Museum",
+  "local": "大名時計博物館",
+  "cat": "museum",
+  "area": "taito"
+ },
+ {
+  "id": "Q11524090",
+  "name": "Tokyo Opera City Art Gallery",
+  "local": "東京オペラシティアートギャラリー",
+  "cat": "museum",
+  "area": "shinjuku"
+ },
+ {
+  "id": null,
+  "name": "Tokiwaso-dori Showa Retro Museum",
+  "local": "トキワ荘通り昭和レトロ館",
+  "cat": "museum",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11426038",
+  "name": "Jonanjima Seaside Park",
+  "local": "城南島海浜公園",
+  "cat": "nature",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q11362060",
+  "name": "Setagaya Park",
+  "local": "世田谷公園",
+  "cat": "nature",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q3342690",
+  "name": "Nogi's house and shrine",
+  "local": "乃木神社",
+  "cat": "religious",
+  "area": "minato"
+ },
+ {
+  "id": "Q11496415",
+  "name": "Toguri Museum of Art",
+  "local": "戸栗美術館",
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": "n5966262803",
+  "name": "Fabre Insect Museum",
+  "local": "ファーブル昆虫館 「虫の詩人の館」",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q11517304",
+  "name": "Asakura Museum of Sculpture",
+  "local": "朝倉彫塑館",
+  "cat": "museum",
+  "area": "taito"
+ },
+ {
+  "id": "Q3788869",
+  "name": "NTT InterCommunication Center",
+  "local": "NTTインターコミュニケーション・センター",
+  "cat": "museum",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q1036261",
+  "name": "Tōyō Bunko",
+  "local": "東洋文庫",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q142351770",
+  "name": "Showa Neon Takamura Kanban Museum",
+  "local": "昭和ネオン高村看板ミュージアム",
+  "cat": "museum",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": null,
+  "name": "Yama no Furusato-mura",
+  "local": "東京都立奥多摩湖畔公園 山のふるさと村",
+  "cat": "nature",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q11424081",
+  "name": "Tokyo Metro Museum",
+  "local": "地下鉄博物館",
+  "cat": "museum",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": null,
+  "name": "Kodokan Judo Institute",
+  "local": "講道館",
+  "cat": "entertainment",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q864387",
+  "name": "Yanaka Cemetery",
+  "local": "谷中霊園",
+  "cat": "historic",
+  "area": "taito"
+ },
+ {
+  "id": "Q1760591",
+  "name": "Yushima Seido",
+  "local": "湯島聖堂",
+  "cat": "religious",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q96707302",
+  "name": "Toshima City Tokiwaso Manga Museum",
+  "local": "豊島区立トキワ荘マンガミュージアム",
+  "cat": "museum",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11473108",
+  "name": "Taro Okamoto Memorial Museum",
+  "local": "岡本太郎記念館",
+  "cat": "museum",
+  "area": "minato"
+ },
+ {
+  "id": null,
+  "name": "Futakotamagawa Park",
+  "local": "二子玉川公園",
+  "cat": "nature",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q1384780",
+  "name": "Tōgō Jinja",
+  "local": "東郷神社",
+  "cat": "religious",
+  "area": "shibuya"
+ },
+ {
+  "id": null,
+  "name": "Ueno Sakuragi Atari",
+  "local": "上野桜木あたり",
+  "cat": "historic",
+  "area": "taito"
+ },
+ {
+  "id": "Q11533314",
+  "name": "Rinshi-no-mori Park",
+  "local": "林試の森公園",
+  "cat": "nature",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": null,
+  "name": "Shinagawa-juku",
+  "local": "品川宿",
+  "cat": "historic",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": null,
+  "name": "Starbucks Reserve Roastery Tokyo",
+  "local": "スターバックス リザーブ ロースタリー 東京",
+  "cat": "food",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q17228804",
+  "name": "Museum of Life in the Shōwa Era",
+  "local": "昭和のくらし博物館",
+  "cat": "museum",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q11633647",
+  "name": "Toyokawa Inari Betsu-in Temple",
+  "local": "豊川稲荷東京別院",
+  "cat": "religious",
+  "area": "minato"
+ },
+ {
+  "id": "wv:tamagawariver",
+  "name": "Tamagawa River",
+  "local": "多摩川",
+  "cat": "nature",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q1534481",
+  "name": "Gokoku-ji",
+  "local": "護国寺",
+  "cat": "religious",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q21019310",
+  "name": "JCII Camera Museum",
+  "local": "日本カメラ博物館",
+  "cat": "museum",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q9087421",
+  "name": "Tetsugaku-do Park",
+  "local": "哲学堂公園",
+  "cat": "nature",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": "Q123309852",
+  "name": "Kiki's Museum of Literature",
+  "local": "江戸川区角野栄子児童文学館",
+  "cat": "museum",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": null,
+  "name": "Ōme Plum Park",
+  "local": "青梅市梅の公園",
+  "cat": "nature",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q11565113",
+  "name": "Takiyama Castle",
+  "local": "滝山城",
+  "cat": "historic",
+  "area": "tama-south-west"
+ }
+]

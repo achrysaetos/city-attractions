@@ -1,0 +1,626 @@
+[
+ {
+  "id": "Q25052411",
+  "name": "Shanghai Film Museum",
+  "local": "上海电影博物馆",
+  "cat": "museum",
+  "lat": 31.188091,
+  "lon": 121.433655
+ },
+ {
+  "id": "wv:jazzatlincolncentershanghai",
+  "name": "Jazz at Lincoln Center Shanghai",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 31.240099,
+  "lon": 121.482411
+ },
+ {
+  "id": "Q7488430",
+  "name": "West Bund Riverside",
+  "local": "徐汇滨江",
+  "cat": "neighborhood",
+  "lat": 31.154802,
+  "lon": 121.452374
+ },
+ {
+  "id": "Q129567044",
+  "name": "Shanghai Mint Museum",
+  "local": "上海造币博物馆",
+  "cat": "museum",
+  "lat": 31.250953,
+  "lon": 121.432243
+ },
+ {
+  "id": "Q967601",
+  "name": "Jade Buddha Temple",
+  "local": "玉佛禅寺",
+  "cat": "religious",
+  "lat": 31.243592,
+  "lon": 121.439848
+ },
+ {
+  "id": "wv:jboroski",
+  "name": "J. Boroski",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 31.220723,
+  "lon": 121.446864
+ },
+ {
+  "id": "n4719781191",
+  "name": "Xinchang Ancient Town",
+  "local": "新场古镇",
+  "cat": "neighborhood",
+  "lat": 31.026976,
+  "lon": 121.64233
+ },
+ {
+  "id": "wv:yingdongvillage",
+  "name": "Yingdong Village",
+  "local": "瀛东村",
+  "cat": "neighborhood",
+  "lat": 31.467179,
+  "lon": 121.840525
+ },
+ {
+  "id": "wv:xiaotaoyuandoujiangyoutiaofuxinglu",
+  "name": "Xiao Taoyuan Doujiang & Youtiao (Fuxing Lu)",
+  "local": "小桃园豆浆油条 (复兴中路店)",
+  "cat": "food",
+  "lat": 31.214441,
+  "lon": 121.45283
+ },
+ {
+  "id": "w413325154",
+  "name": "Yuehu Sculpture Park",
+  "local": "月湖雕塑公园",
+  "cat": "nature",
+  "lat": 31.102994,
+  "lon": 121.201664
+ },
+ {
+  "id": "n7994171678",
+  "name": "Shanghai Jiushi Art Museum",
+  "local": "上海久事美术馆",
+  "cat": "museum",
+  "lat": 31.235556,
+  "lon": 121.486806
+ },
+ {
+  "id": "Q198220",
+  "name": "Zhujiajiao Ancient Town",
+  "local": "朱家角古镇",
+  "cat": "neighborhood",
+  "lat": 31.113457,
+  "lon": 121.050611
+ },
+ {
+  "id": "Q15918631",
+  "name": "Majestic Theatre",
+  "local": "美琪大戏院",
+  "cat": "entertainment",
+  "lat": 31.231347,
+  "lon": 121.451428
+ },
+ {
+  "id": "Q25112750",
+  "name": "Jing'an Sculpture Park",
+  "local": "静安雕塑公园",
+  "cat": "nature",
+  "lat": 31.2364,
+  "lon": 121.4583
+ },
+ {
+  "id": "n14282990434",
+  "name": "Shanghai Symphony Music Museum",
+  "local": "上海交响音乐博物馆",
+  "cat": "museum",
+  "lat": 31.213452,
+  "lon": 121.445726
+ },
+ {
+  "id": "Q19840123",
+  "name": "Fuyou Road Mosque",
+  "local": "福佑路清真寺",
+  "cat": "religious",
+  "lat": 31.2278,
+  "lon": 121.489
+ },
+ {
+  "id": "Q18226437",
+  "name": "Guangfulin Cultural Relics Park",
+  "local": "广富林遗址",
+  "cat": "historic",
+  "lat": 31.063559,
+  "lon": 121.190513
+ },
+ {
+  "id": "Q713922",
+  "name": "Shanghai Urban Planning Exhibition Center",
+  "local": "上海城市规划展示馆",
+  "cat": "museum",
+  "lat": 31.233371,
+  "lon": 121.470882
+ },
+ {
+  "id": "wv:cookinshanghai",
+  "name": "Cook in Shanghai",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 31.204794,
+  "lon": 121.458282
+ },
+ {
+  "id": "Q11081640",
+  "name": "Xinhua Road",
+  "local": "新华路",
+  "cat": "neighborhood",
+  "lat": 31.206872,
+  "lon": 121.405758
+ },
+ {
+  "id": "Q6964451",
+  "name": "Nanxiang Steamed Bun Restaurant",
+  "local": "南翔馒头店",
+  "cat": "food",
+  "lat": 31.228534,
+  "lon": 121.487102
+ },
+ {
+  "id": "Q18712414",
+  "name": "Long Museum",
+  "local": "龙美术馆（浦东馆）",
+  "cat": "museum",
+  "lat": 31.218126,
+  "lon": 121.569722
+ },
+ {
+  "id": "Q28416029",
+  "name": "Qushui Garden",
+  "local": "曲水园",
+  "cat": "nature",
+  "lat": 31.148584,
+  "lon": 121.11391
+ },
+ {
+  "id": "Q15912151",
+  "name": "Shanghai Museum of Arts and Crafts",
+  "local": "上海工艺美术博物馆",
+  "cat": "museum",
+  "lat": 31.212216,
+  "lon": 121.4499
+ },
+ {
+  "id": "n4415804093",
+  "name": "Lianyi Loquat Eco-Park",
+  "local": "联怡枇杷乐园",
+  "cat": "food",
+  "lat": 31.128269,
+  "lon": 121.118892
+ },
+ {
+  "id": "Q11062663",
+  "name": "Zhuanghang Old Street",
+  "local": "庄行老街",
+  "cat": "neighborhood",
+  "lat": 30.90348,
+  "lon": 121.39299
+ },
+ {
+  "id": "wv:dongtairoadantiquemarket",
+  "name": "Dongtai Road Antique Market",
+  "local": "东台路古玩市场",
+  "cat": "neighborhood",
+  "lat": 31.2233,
+  "lon": 121.476
+ },
+ {
+  "id": "wv:qianxiaojucreativefarm",
+  "name": "Qian Xiaoju Creative Farm",
+  "local": "前小桔创意农场",
+  "cat": "entertainment",
+  "lat": 31.409129,
+  "lon": 121.693846
+ },
+ {
+  "id": "Q5209879",
+  "name": "Old City Wall (Dajing Pavilion)",
+  "local": "大境阁",
+  "cat": "historic",
+  "lat": 31.226606,
+  "lon": 121.478884
+ },
+ {
+  "id": "n11562459314",
+  "name": "Zhouqiao Old Street",
+  "local": "州桥老街",
+  "cat": "neighborhood",
+  "lat": 31.38635,
+  "lon": 121.246345
+ },
+ {
+  "id": "Q13714801",
+  "name": "Dongping National Forest Park",
+  "local": "东平国家森林公园",
+  "cat": "nature",
+  "lat": 31.6768,
+  "lon": 121.4815
+ },
+ {
+  "id": "n4684987289",
+  "name": "Zhen Laodafang",
+  "local": "真老大房",
+  "cat": "food",
+  "lat": 31.237865,
+  "lon": 121.475643
+ },
+ {
+  "id": "w67020913",
+  "name": "Zhujiajiao North Street",
+  "local": "朱家角北大街",
+  "cat": "neighborhood",
+  "lat": 31.111858,
+  "lon": 121.05051
+ },
+ {
+  "id": "Q10923985",
+  "name": "Jiading Confucius Temple",
+  "local": "嘉定孔庙",
+  "cat": "religious",
+  "lat": 31.383425,
+  "lon": 121.24852
+ },
+ {
+  "id": "wv:nanxiangxiaolongbaoexperiencecenter",
+  "name": "Nanxiang Xiaolongbao Experience Center",
+  "local": "南翔小笼馒头文化体验馆",
+  "cat": "food",
+  "lat": 31.293163,
+  "lon": 121.305368
+ },
+ {
+  "id": "wv:antingoldstreet",
+  "name": "Anting Old Street",
+  "local": "安亭老街",
+  "cat": "neighborhood",
+  "lat": 31.29735,
+  "lon": 121.15057
+ },
+ {
+  "id": "Q124607531",
+  "name": "Shanghai Wood Culture Museum",
+  "local": "上海木文化博物馆",
+  "cat": "museum",
+  "lat": 31.311768,
+  "lon": 121.40756
+ },
+ {
+  "id": "n11539204826",
+  "name": "Sanlin Old Street",
+  "local": "三林老街",
+  "cat": "neighborhood",
+  "lat": 31.140848,
+  "lon": 121.500202
+ },
+ {
+  "id": "Q11058035",
+  "name": "Julu Road",
+  "local": "巨鹿路",
+  "cat": "neighborhood",
+  "lat": 31.222365,
+  "lon": 121.447829
+ },
+ {
+  "id": "n5042024840",
+  "name": "De Xing Guan",
+  "local": "德兴馆",
+  "cat": "food",
+  "lat": 31.234087,
+  "lon": 121.477776
+ },
+ {
+  "id": "Q10906894",
+  "name": "West Nanjing Road",
+  "local": "南京西路",
+  "cat": "neighborhood",
+  "lat": 31.232791,
+  "lon": 121.462439
+ },
+ {
+  "id": "Q3372973",
+  "name": "Gaoqiao Old Town",
+  "local": "高桥老街",
+  "cat": "neighborhood",
+  "lat": 31.34519,
+  "lon": 121.57114
+ },
+ {
+  "id": "Q855246",
+  "name": "Shanghai Happy Valley",
+  "local": "上海欢乐谷",
+  "cat": "entertainment",
+  "lat": 31.09854,
+  "lon": 121.210301
+ },
+ {
+  "id": "Q1626937",
+  "name": "K11 Sky Garden",
+  "local": "香港新世界大厦",
+  "cat": "view",
+  "lat": 31.225488,
+  "lon": 121.468964
+ },
+ {
+  "id": "Q85873949",
+  "name": "Museum for Oriental Musical Instruments",
+  "local": "东方乐器博物馆",
+  "cat": "museum",
+  "lat": 31.205361,
+  "lon": 121.439878
+ },
+ {
+  "id": "Q18547",
+  "name": "Shanghai Tower",
+  "local": "上海中心大厦",
+  "cat": "view",
+  "lat": 31.235619,
+  "lon": 121.501267
+ },
+ {
+  "id": "Q10867765",
+  "name": "Zhou Enlai's Former Residence",
+  "local": "上海周公馆",
+  "cat": "historic",
+  "lat": 31.214186,
+  "lon": 121.468536
+ },
+ {
+  "id": "Q51844",
+  "name": "Donglin Temple",
+  "local": "东林寺",
+  "cat": "religious",
+  "lat": 30.896626,
+  "lon": 121.161312
+ },
+ {
+  "id": "wv:senatorsaloon",
+  "name": "Senator Saloon",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 31.214893,
+  "lon": 121.442473
+ },
+ {
+  "id": "wv:qingpumuseum",
+  "name": "Qingpu Museum",
+  "local": "青浦博物馆",
+  "cat": "museum",
+  "lat": 31.153816,
+  "lon": 121.13038
+ },
+ {
+  "id": "Q23812",
+  "name": "Park Hotel Shanghai",
+  "local": "国际饭店",
+  "cat": "historic",
+  "lat": 31.235596,
+  "lon": 121.466995
+ },
+ {
+  "id": "wv:rooftheshanghaiedition",
+  "name": "Roof (The Shanghai EDITION)",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 31.239612,
+  "lon": 121.481407
+ },
+ {
+  "id": "Q114588714",
+  "name": "Wanping Theatre",
+  "local": "宛平剧院",
+  "cat": "entertainment",
+  "lat": 31.186878,
+  "lon": 121.447124
+ },
+ {
+  "id": "wv:jinshanweiwarofresistanceheritagepark",
+  "name": "Jinshanwei War of Resistance Heritage Park",
+  "local": "金山卫抗战遗址纪念园",
+  "cat": "historic",
+  "lat": 30.720946,
+  "lon": 121.317831
+ },
+ {
+  "id": "wv:juqiantiquemarket",
+  "name": "Ju Qi Antique Market",
+  "local": "聚奇古玩市场",
+  "cat": "neighborhood",
+  "lat": 31.269937,
+  "lon": 121.415786
+ },
+ {
+  "id": "Q10925316",
+  "name": "Sihang Warehouse",
+  "local": "四行仓库",
+  "cat": "museum",
+  "lat": 31.242215,
+  "lon": 121.466626
+ },
+ {
+  "id": "Q11124219",
+  "name": "Wukang Mansion",
+  "local": "武康大楼",
+  "cat": "architecture",
+  "lat": 31.206273,
+  "lon": 121.433701
+ },
+ {
+  "id": "Q134613489",
+  "name": "Zhujiajiao Town God Temple",
+  "local": "朱家角城隍庙",
+  "cat": "religious",
+  "lat": 31.110541,
+  "lon": 121.04925
+ },
+ {
+  "id": "n4543454589",
+  "name": "Jiajia Tangbao",
+  "local": "佳家汤包",
+  "cat": "food",
+  "lat": 31.236418,
+  "lon": 121.466313
+ },
+ {
+  "id": "Q3182046",
+  "name": "Shanghai Zoo",
+  "local": "上海动物园",
+  "cat": "entertainment",
+  "lat": 31.195155,
+  "lon": 121.358864
+ },
+ {
+  "id": "Q1312291",
+  "name": "Shanghai Natural History Museum",
+  "local": "上海自然博物馆",
+  "cat": "museum",
+  "lat": 31.236882,
+  "lon": 121.458012
+ },
+ {
+  "id": "n13362389702",
+  "name": "Lai Lai Xiaolongbao",
+  "local": "莱莱小笼",
+  "cat": "food",
+  "lat": 31.236257,
+  "lon": 121.476989
+ },
+ {
+  "id": "w571975492",
+  "name": "Jinshan Museum",
+  "local": "金山博物馆",
+  "cat": "museum",
+  "lat": 30.746979,
+  "lon": 121.344369
+ },
+ {
+  "id": "wv:jiangnansanminculturalvillage",
+  "name": "Jiangnan Sanmin Cultural Village",
+  "local": "江南三民文化村",
+  "cat": "neighborhood",
+  "lat": 31.69559,
+  "lon": 121.48763
+ },
+ {
+  "id": "wv:creamclub",
+  "name": "Cream Club",
+  "local": "奶油俱乐部",
+  "cat": "entertainment",
+  "lat": 31.224103,
+  "lon": 121.506112
+ },
+ {
+  "id": "Q1078123",
+  "name": "People's Square",
+  "local": "人民广场",
+  "cat": "nature",
+  "lat": 31.231472,
+  "lon": 121.470131
+ },
+ {
+  "id": "Q63170470",
+  "name": "Yuanjin Temple",
+  "local": "圆津禅院",
+  "cat": "religious",
+  "lat": 31.113169,
+  "lon": 121.049233
+ },
+ {
+  "id": "w413843901",
+  "name": "Xincheng Park",
+  "local": "崇明新城公园",
+  "cat": "nature",
+  "lat": 31.622635,
+  "lon": 121.41937
+ },
+ {
+  "id": "w449072575",
+  "name": "Huoshan Park",
+  "local": "霍山公园",
+  "cat": "historic",
+  "lat": 31.255476,
+  "lon": 121.506702
+ },
+ {
+  "id": "n12802472267",
+  "name": "Shanghai Greenhouse",
+  "local": "上海温室花园",
+  "cat": "nature",
+  "lat": 31.18026,
+  "lon": 121.470403
+ },
+ {
+  "id": "Q16868453",
+  "name": "Gucun Park",
+  "local": "顾村公园",
+  "cat": "nature",
+  "lat": 31.343584,
+  "lon": 121.372048
+ },
+ {
+  "id": "wv:goldencityavenue",
+  "name": "Golden City Avenue",
+  "local": "黄金城道",
+  "cat": "neighborhood",
+  "lat": 31.20056,
+  "lon": 121.39944
+ },
+ {
+  "id": "w413345691",
+  "name": "Yingzhou Park",
+  "local": "瀛洲公园",
+  "cat": "nature",
+  "lat": 31.618781,
+  "lon": 121.397152
+ },
+ {
+  "id": "wv:dentree",
+  "name": "Dentree",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 31.224767,
+  "lon": 121.430529
+ },
+ {
+  "id": "Q10867792",
+  "name": "Bund Sightseeing Tunnel",
+  "local": "上海外滩观光隧道",
+  "cat": "entertainment",
+  "lat": 31.241036,
+  "lon": 121.489144
+ },
+ {
+  "id": "wv:shanghaimeifanyachtclub",
+  "name": "Shanghai Meifan Yacht Club",
+  "local": "上海美帆游艇俱乐部",
+  "cat": "entertainment",
+  "lat": 31.07066,
+  "lon": 120.909651
+ },
+ {
+  "id": "Q23128",
+  "name": "Three on the Bund",
+  "local": "有利大楼",
+  "cat": "food",
+  "lat": 31.236076,
+  "lon": 121.48631
+ },
+ {
+  "id": "Q3271039",
+  "name": "Huaihai Road",
+  "local": "淮海路",
+  "cat": "neighborhood",
+  "lat": 31.217778,
+  "lon": 121.461111
+ }
+]

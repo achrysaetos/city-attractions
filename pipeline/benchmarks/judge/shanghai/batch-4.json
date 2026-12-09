@@ -1,0 +1,877 @@
+[
+  {
+    "id": "Q25052411",
+    "name": "Shanghai Film Museum",
+    "verdict": "meh",
+    "reason": "Interactive film-history museum that film buffs and kids may enjoy, but the mostly Chinese-language exhibits are not worth a special trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/9684/shanghai_film_museum",
+      "https://en.wikipedia.org/wiki/Shanghai_Film_Museum"
+    ]
+  },
+  {
+    "id": "wv:jazzatlincolncentershanghai",
+    "name": "Jazz at Lincoln Center Shanghai",
+    "verdict": "yes",
+    "reason": "Live jazz in an intimate Nanjing East Road club with regular concerts by visiting bands.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/event/sugar-blue-journey-to-the-roots-2026-11-28"
+    ]
+  },
+  {
+    "id": "Q7488430",
+    "name": "West Bund Riverside",
+    "verdict": "yes",
+    "reason": "Long Huangpu riverwalk with skyline views, cyclists and West Bund art museums along the way.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%BE%90%E6%B1%87%E6%BB%A8%E6%B1%9F%E5%9C%B0%E5%8C%BA"
+    ]
+  },
+  {
+    "id": "Q129567044",
+    "name": "Shanghai Mint Museum",
+    "verdict": "no",
+    "reason": "Niche coin-making museum inside the mint that most travellers have no reason to seek out.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%80%A0%E5%B8%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+    ]
+  },
+  {
+    "id": "Q967601",
+    "name": "Jade Buddha Temple",
+    "verdict": "yes",
+    "reason": "Active temple with famous jade Buddhas, incense rituals and a vegetarian restaurant in the middle of the city.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jade_Buddha_Temple"
+    ]
+  },
+  {
+    "id": "wv:jboroski",
+    "name": "J. Boroski",
+    "verdict": "yes",
+    "reason": "Expensive invitation-style speakeasy for serious cocktails near Julu Road.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/19853/j.boroski_fumin_lu"
+    ]
+  },
+  {
+    "id": "n4719781191",
+    "name": "Xinchang Ancient Town",
+    "verdict": "meh",
+    "reason": "Pleasant lived-in water town in south Pudong, but a long detour unless you are already that side.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9C%BA%E9%95%87_(%E4%B8%8A%E6%B5%B7%E5%B8%82)",
+      "https://www.openstreetmap.org/node/4719781191"
+    ]
+  },
+  {
+    "id": "wv:yingdongvillage",
+    "name": "Yingdong Village",
+    "verdict": "meh",
+    "reason": "Eco-village homestays and crabbing on Chongming's east tip, lovely only if you are already touring Chongming.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://baike.baidu.com/item/%E7%80%9B%E4%B8%9C%E6%9D%91"
+    ]
+  },
+  {
+    "id": "wv:xiaotaoyuandoujiangyoutiaofuxinglu",
+    "name": "Xiao Taoyuan Doujiang & Youtiao (Fuxing Lu)",
+    "verdict": "yes",
+    "reason": "Beloved local breakfast stop for fresh soy milk, youtiao and scallion pancakes.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/34703/xiao_taoyuan_fuxing_lu"
+    ]
+  },
+  {
+    "id": "w413325154",
+    "name": "Yuehu Sculpture Park",
+    "verdict": "meh",
+    "reason": "Big lakeside sculpture park in Songjiang, nice but not worth a special trip from central Shanghai.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E6%9C%88%E6%B9%96%E9%9B%95%E5%A1%91%E5%85%AC%E5%9B%AD",
+      "https://www.openstreetmap.org/way/413325154"
+    ]
+  },
+  {
+    "id": "n7994171678",
+    "name": "Shanghai Jiushi Art Museum",
+    "verdict": "yes",
+    "reason": "Reopened in 2026 at 1 The Bund with contemporary shows and interactive programmes in a Bund landmark building.",
+    "closed": true,
+    "wrong_place": false,
+    "sources": [
+      "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260407/9e1a5cea6de54cc1834dec0de1c04b51.html"
+    ]
+  },
+  {
+    "id": "Q198220",
+    "name": "Zhujiajiao Ancient Town",
+    "verdict": "yes",
+    "reason": "Classic canal water town for walking bridges, eating local snacks and taking a boat ride.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zhujiajiao"
+    ]
+  },
+  {
+    "id": "Q15918631",
+    "name": "Majestic Theatre",
+    "verdict": "yes",
+    "reason": "Ornate 1941 art-deco theatre whose atmosphere is half the pleasure of a musical or opera night.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/1154/Majestic_Theatre_shanghai",
+      "https://zh.wikipedia.org/wiki/%E7%BE%8E%E7%90%AA%E5%A4%A7%E6%88%8F%E9%99%A2"
+    ]
+  },
+  {
+    "id": "Q25112750",
+    "name": "Jing'an Sculpture Park",
+    "verdict": "meh",
+    "reason": "Pleasant central sculpture park to cross on foot, but not a destination in itself.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jing%27an_Sculpture_Park"
+    ]
+  },
+  {
+    "id": "n14282990434",
+    "name": "Shanghai Symphony Music Museum",
+    "verdict": "meh",
+    "reason": "Small pre-concert display of instruments and scores, so go to a concert at the hall instead.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%93%8D%E9%9F%B3%E4%B9%90%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "https://www.openstreetmap.org/node/14282990434"
+    ]
+  },
+  {
+    "id": "Q19840123",
+    "name": "Fuyou Road Mosque",
+    "verdict": "meh",
+    "reason": "Historic mosque worth a look from the street in the old city, but it is an active place of worship rather than a visitor attraction.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fuyou_Road_Mosque"
+    ]
+  },
+  {
+    "id": "Q18226437",
+    "name": "Guangfulin Cultural Relics Park",
+    "verdict": "meh",
+    "reason": "Huge redeveloped heritage park in Songjiang, interesting only as part of a Songjiang day trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%AF%8C%E6%9E%97%E9%81%97%E5%9D%80"
+    ]
+  },
+  {
+    "id": "Q713922",
+    "name": "Shanghai Urban Planning Exhibition Center",
+    "verdict": "meh",
+    "reason": "The giant city model is interesting, but the rest is static Chinese-language panels that make it a Peoples Square time-filler rather than a trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.supec.org.cn/about.html?header=news"
+    ]
+  },
+  {
+    "id": "wv:cookinshanghai",
+    "name": "Cook in Shanghai",
+    "verdict": "yes",
+    "reason": "Hands-on home-style Chinese cooking classes, often starting with a wet-market visit.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.cookinshanghai.com/"
+    ]
+  },
+  {
+    "id": "Q11081640",
+    "name": "Xinhua Road",
+    "verdict": "meh",
+    "reason": "Leafy cafe-and-restaurant street near Jiaotong University, pleasant to stroll if you are in Changning.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/16611/moose_xinhua_lu"
+    ]
+  },
+  {
+    "id": "Q6964451",
+    "name": "Nanxiang Steamed Bun Restaurant",
+    "verdict": "meh",
+    "reason": "Historic Yuyuan bun shop, but long tourist queues and thick-skinned dumplings mean eating xiaolongbao elsewhere is better.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/articles/dining/revisited-tourist-trap-dumplings-in-yu-garden",
+      "https://zh.wikipedia.org/wiki/%E5%8D%97%E7%BF%94%E9%A6%92%E5%A4%B4%E5%BA%97"
+    ]
+  },
+  {
+    "id": "Q18712414",
+    "name": "Long Museum",
+    "verdict": "yes",
+    "reason": "Major private collection of Chinese art in a striking purpose-built museum near Century Park.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/8792/long_museum"
+    ]
+  },
+  {
+    "id": "Q28416029",
+    "name": "Qushui Garden",
+    "verdict": "meh",
+    "reason": "Peaceful classical garden in Qingpu, worth it only combined with a Qingpu or Zhujiajiao outing.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%9B%B2%E6%B0%B4%E5%9B%AD"
+    ]
+  },
+  {
+    "id": "Q15912151",
+    "name": "Shanghai Museum of Arts and Crafts",
+    "verdict": "meh",
+    "reason": "Small crafts displays inside a lovely old French Club villa, a nice add-on to a Xuhui wander.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "n4415804093",
+    "name": "Lianyi Loquat Eco-Park",
+    "verdict": "no",
+    "reason": "Seasonal loquat-picking farm and hostel in far Qingpu, not a traveller destination out of season.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.openstreetmap.org/node/4415804093"
+    ]
+  },
+  {
+    "id": "Q11062663",
+    "name": "Zhuanghang Old Street",
+    "verdict": "meh",
+    "reason": "Long Ming-era old street in far-south Fengxian, fine only if you are already in Zhuanghang.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%BA%84%E8%A1%8C%E9%95%87"
+    ]
+  },
+  {
+    "id": "wv:dongtairoadantiquemarket",
+    "name": "Dongtai Road Antique Market",
+    "verdict": "no",
+    "reason": "The Dongtai Lu antique market has been paved over and now exists only in old guidebooks.",
+    "closed": true,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/articles/offbeat/dust-deals-decades-a-shanghai-flea-market-triptych"
+    ]
+  },
+  {
+    "id": "wv:qianxiaojucreativefarm",
+    "name": "Qian Xiaoju Creative Farm",
+    "verdict": "no",
+    "reason": "Obscure Chongming tangerine farm day trip, far from anywhere most Shanghai travellers go.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chongming_Island"
+    ]
+  },
+  {
+    "id": "Q5209879",
+    "name": "Old City Wall (Dajing Pavilion)",
+    "verdict": "meh",
+    "reason": "Tiny temple on a surviving stretch of old city wall, a fifteen-minute detour near Yu Garden.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%A2%83%E9%98%81"
+    ]
+  },
+  {
+    "id": "n11562459314",
+    "name": "Zhouqiao Old Street",
+    "verdict": "meh",
+    "reason": "Old street at Jiading's centre by the Confucius Temple, worth a stroll only if visiting Jiading.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%B7%9E%E6%A1%A5%E8%80%81%E8%A1%97",
+      "https://www.openstreetmap.org/node/11562459314"
+    ]
+  },
+  {
+    "id": "Q13714801",
+    "name": "Dongping National Forest Park",
+    "verdict": "meh",
+    "reason": "Shanghai's biggest forest park on Chongming, a long excursion unless you are already on the island.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dongping_National_Forest_Park"
+    ]
+  },
+  {
+    "id": "n4684987289",
+    "name": "Zhen Laodafang",
+    "verdict": "meh",
+    "reason": "Old-brand Nanjing Road shop for baked snacks and dried meats, a passing snack stop rather than a destination meal.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.openstreetmap.org/node/4684987289"
+    ]
+  },
+  {
+    "id": "w67020913",
+    "name": "Zhujiajiao North Street",
+    "verdict": "yes",
+    "reason": "Zhujiajiao's main old street of canalside shops and snacks, the heart of a visit to the town.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.openstreetmap.org/way/67020913",
+      "https://en.wikipedia.org/wiki/Zhujiajiao"
+    ]
+  },
+  {
+    "id": "Q10923985",
+    "name": "Jiading Confucius Temple",
+    "verdict": "meh",
+    "reason": "Well-preserved Confucius temple in Jiading old town, a minor sight unless you are exploring Jiading.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%98%89%E5%AE%9A%E5%AD%94%E5%BA%99"
+    ]
+  },
+  {
+    "id": "wv:nanxiangxiaolongbaoexperiencecenter",
+    "name": "Nanxiang Xiaolongbao Experience Center",
+    "verdict": "meh",
+    "reason": "Fun hands-on dumpling-making workshop, but only worth booking as part of a Nanxiang old-town trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%8D%97%E7%BF%94%E9%95%87",
+      "https://zh.wikipedia.org/wiki/%E5%8D%97%E7%BF%94%E9%A6%92%E5%A4%B4%E5%BA%97"
+    ]
+  },
+  {
+    "id": "wv:antingoldstreet",
+    "name": "Anting Old Street",
+    "verdict": "meh",
+    "reason": "Rebuilt old street in Anting's auto town, a minor stop on a Jiading trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%BA%AD%E8%80%81%E8%A1%97"
+    ]
+  },
+  {
+    "id": "Q124607531",
+    "name": "Shanghai Wood Culture Museum",
+    "verdict": "meh",
+    "reason": "Large wood-and-furniture museum in Baoshan, niche and far from a traveller's usual route.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E6%9C%A8%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "n11539204826",
+    "name": "Sanlin Old Street",
+    "verdict": "meh",
+    "reason": "Old street in Pudong's Sanlin town, a local wander rather than a sightseeing trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.openstreetmap.org/node/11539204826",
+      "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%9E%97%E9%95%87"
+    ]
+  },
+  {
+    "id": "Q11058035",
+    "name": "Julu Road",
+    "verdict": "yes",
+    "reason": "Trendy bars, cafes and boutiques on a plane-tree street that make a great evening wander in Jingan.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%B7%A8%E9%B9%BF%E8%B7%AF"
+    ]
+  },
+  {
+    "id": "n5042024840",
+    "name": "De Xing Guan",
+    "verdict": "yes",
+    "reason": "Heritage noodle house dating to 1878 near the Bund, famous for braised pork leg and smoked-fish noodles.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/14219/de_xing_guan_guangdong_lu",
+      "https://www.openstreetmap.org/node/5042024840"
+    ]
+  },
+  {
+    "id": "Q10906894",
+    "name": "West Nanjing Road",
+    "verdict": "meh",
+    "reason": "Luxury shopping boulevard you will pass through, not a destination for experiences.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nanjing_Road"
+    ]
+  },
+  {
+    "id": "Q3372973",
+    "name": "Gaoqiao Old Town",
+    "verdict": "meh",
+    "reason": "Historic old town in Pudong with a preserved street, only worth it if you are already in Gaoqiao.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaoqiao,_Shanghai"
+    ]
+  },
+  {
+    "id": "Q855246",
+    "name": "Shanghai Happy Valley",
+    "verdict": "meh",
+    "reason": "Big older amusement park in Songjiang, worth it for theme-park families but not over Disneyland.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Happy_Valley_Shanghai"
+    ]
+  },
+  {
+    "id": "Q1626937",
+    "name": "K11 Sky Garden",
+    "verdict": "meh",
+    "reason": "Mall rooftop terrace with a city view at K11, nice if shopping at Xintiandi but not a trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/K11_(Shanghai)"
+    ]
+  },
+  {
+    "id": "Q85873949",
+    "name": "Museum for Oriental Musical Instruments",
+    "verdict": "meh",
+    "reason": "Tiny conservatory instrument museum that is free but weekday-only and booking via WeChat makes it a hassle.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/15612/the_museum_of_oriental_musical_instruments_gaoan_lu"
+    ]
+  },
+  {
+    "id": "Q18547",
+    "name": "Shanghai Tower",
+    "verdict": "yes",
+    "reason": "Observation deck of China's tallest building, and the view alone justifies the trip on a clear day.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shanghai_Tower"
+    ]
+  },
+  {
+    "id": "Q10867765",
+    "name": "Zhou Enlai's Former Residence",
+    "verdict": "meh",
+    "reason": "Small free memorial house in the former French Concession, a minor add-on to a Sinan Road walk.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Former_Residence_of_Zhou_Enlai_(Shanghai)"
+    ]
+  },
+  {
+    "id": "Q51844",
+    "name": "Donglin Temple",
+    "verdict": "meh",
+    "reason": "Active Guanyin pilgrimage temple in far Jinshan, mainly for Buddhist devotees or a Jinshan outing.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donglin_Temple_(Shanghai)"
+    ]
+  },
+  {
+    "id": "wv:senatorsaloon",
+    "name": "Senator Saloon",
+    "verdict": "yes",
+    "reason": "Long-running bourbon cocktail bar in a cosy wooden lounge on Wuyuan Road.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/7340/Senator_Saloon"
+    ]
+  },
+  {
+    "id": "wv:qingpumuseum",
+    "name": "Qingpu Museum",
+    "verdict": "meh",
+    "reason": "General local history museum in Qingpu town, minor unless you are exploring Qingpu.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%B5%A6%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "Q23812",
+    "name": "Park Hotel Shanghai",
+    "verdict": "meh",
+    "reason": "Landmark 1934 art-deco hotel at People's Square to admire from outside, with no visitor experience inside.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Park_Hotel_Shanghai"
+    ]
+  },
+  {
+    "id": "wv:rooftheshanghaiedition",
+    "name": "Roof (The Shanghai EDITION)",
+    "verdict": "yes",
+    "reason": "Rooftop cocktails with a Pudong skyline view above the Bund, and the top lounge needs booking ahead.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/15596/roof_the_shanghai_edition_nanjing_dong_lu"
+    ]
+  },
+  {
+    "id": "Q114588714",
+    "name": "Wanping Theatre",
+    "verdict": "meh",
+    "reason": "Rebuilt opera house staging Peking opera and huju, a niche night unless you love Chinese opera.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/4260/Wanping_Theater_shanghai"
+    ]
+  },
+  {
+    "id": "wv:jinshanweiwarofresistanceheritagepark",
+    "name": "Jinshanwei War of Resistance Heritage Park",
+    "verdict": "meh",
+    "reason": "Sobering war memorial park at Jinshanwei, meaningful but a long way south for a general traveller.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E9%87%91%E5%B1%B1%E5%8D%AB%E5%9F%8E%E7%99%BB%E9%99%86%E5%9C%B0%E7%82%B9"
+    ]
+  },
+  {
+    "id": "wv:juqiantiquemarket",
+    "name": "Ju Qi Antique Market",
+    "verdict": "meh",
+    "reason": "Indoor antique-and-jade flea market in Putuo that antique hunters love, but a detour for everyone else.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/articles/shanghai-life/searching-for-tomb-raiders-at-the-ju-qi-antique-market"
+    ]
+  },
+  {
+    "id": "Q10925316",
+    "name": "Sihang Warehouse",
+    "verdict": "yes",
+    "reason": "Moving memorial museum in the bullet-scarred warehouse of the 1937 defence, by Suzhou Creek.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%9B%9B%E8%A1%8C%E4%BB%93%E5%BA%93",
+      "https://en.wikipedia.org/wiki/Sihang_Warehouse"
+    ]
+  },
+  {
+    "id": "Q11124219",
+    "name": "Wukang Mansion",
+    "verdict": "meh",
+    "reason": "Iconic wedge-shaped apartment block worth a two-minute photo on a Wukang Road walk, not a trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wukang_Mansion"
+    ]
+  },
+  {
+    "id": "Q134613489",
+    "name": "Zhujiajiao Town God Temple",
+    "verdict": "meh",
+    "reason": "Small town-god temple on Zhujiajiao's main street, worth popping into while exploring the town.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E8%A7%92%E5%9F%8E%E9%9A%8D%E5%BA%99"
+    ]
+  },
+  {
+    "id": "n4543454589",
+    "name": "Jiajia Tangbao",
+    "verdict": "yes",
+    "reason": "Famous thin-skinned soup dumplings near People's Square that locals queue for at breakfast.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/19007/jia_jia_tangbao_liyuan_lu",
+      "https://www.openstreetmap.org/node/4543454589"
+    ]
+  },
+  {
+    "id": "Q3182046",
+    "name": "Shanghai Zoo",
+    "verdict": "meh",
+    "reason": "Large zoo with pandas, but cramped enclosures make it a family day out rather than a Shanghai must-do.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/2401/Shanghai_Zoo_shanghai"
+    ]
+  },
+  {
+    "id": "Q1312291",
+    "name": "Shanghai Natural History Museum",
+    "verdict": "yes",
+    "reason": "Outstanding interactive natural history museum in Jing'an Sculpture Park, great for all ages.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shanghai_Natural_History_Museum"
+    ]
+  },
+  {
+    "id": "n13362389702",
+    "name": "Lai Lai Xiaolongbao",
+    "verdict": "yes",
+    "reason": "Michelin-listed crab-meat xiaolongbao specialist on Tianjin Road with queues of locals.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/articles/dining/lai-lai-crab-dumplings-eat-it",
+      "https://www.openstreetmap.org/node/13362389702"
+    ]
+  },
+  {
+    "id": "w571975492",
+    "name": "Jinshan Museum",
+    "verdict": "meh",
+    "reason": "Small district museum in Zhujing, Jinshan, only if you are already exploring Jinshan.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "https://www.openstreetmap.org/way/571975492"
+    ]
+  },
+  {
+    "id": "wv:jiangnansanminculturalvillage",
+    "name": "Jiangnan Sanmin Cultural Village",
+    "verdict": "meh",
+    "reason": "Folk-culture village of Jiangnan crafts and textiles on Chongming, a museum-like day trip only if already on the island.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://baike.baidu.com/item/%E6%B1%9F%E5%8D%97%E4%B8%89%E6%B0%91%E6%96%87%E5%8C%96%E6%9D%91"
+    ]
+  },
+  {
+    "id": "wv:creamclub",
+    "name": "Cream Club",
+    "verdict": "yes",
+    "reason": "Raw underground live-music venue with a big patio in Pudong, a refreshing alternative to Puxi clubs.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/33364/cream_club"
+    ]
+  },
+  {
+    "id": "Q1078123",
+    "name": "People's Square",
+    "verdict": "meh",
+    "reason": "Central transport hub surrounded by museums that you will cross, but the square itself is no experience.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/People%27s_Square_(Shanghai)"
+    ]
+  },
+  {
+    "id": "Q63170470",
+    "name": "Yuanjin Temple",
+    "verdict": "meh",
+    "reason": "Small Guanyin temple in Zhujiajiao, a quiet pause while exploring the water town.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuanjin_Temple",
+      "https://zh.wikipedia.org/wiki/%E5%9C%86%E6%B4%A5%E7%A6%85%E9%99%A2"
+    ]
+  },
+  {
+    "id": "w413843901",
+    "name": "Xincheng Park",
+    "verdict": "no",
+    "reason": "Ordinary new-town park in Chongming's county seat, with nothing to draw a Shanghai traveller there.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.openstreetmap.org/way/413843901"
+    ]
+  },
+  {
+    "id": "w449072575",
+    "name": "Huoshan Park",
+    "verdict": "meh",
+    "reason": "Small Hongkou neighbourhood park, a green pause if you are already in the area rather than a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.openstreetmap.org/way/449072575"
+    ]
+  },
+  {
+    "id": "n12802472267",
+    "name": "Shanghai Greenhouse",
+    "verdict": "yes",
+    "reason": "Huge new botanical greenhouses in Expo Culture Park that sell out, so book ahead.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/32516/expo_cultural_park_greenhouse_garden",
+      "https://www.openstreetmap.org/node/12802472267"
+    ]
+  },
+  {
+    "id": "Q16868453",
+    "name": "Gucun Park",
+    "verdict": "meh",
+    "reason": "Family park in Baoshan famous for cherry blossom season, but a long trip out of season.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/12180/gucun_park"
+    ]
+  },
+  {
+    "id": "wv:goldencityavenue",
+    "name": "Golden City Avenue",
+    "verdict": "yes",
+    "reason": "Gubei pedestrian dining street with around two hundred shops and many international restaurants.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E5%9F%8E%E9%81%93"
+    ]
+  },
+  {
+    "id": "w413345691",
+    "name": "Yingzhou Park",
+    "verdict": "no",
+    "reason": "Ordinary riverside park in Chongming's county seat with no sights to draw a traveller across the island.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.openstreetmap.org/way/413345691"
+    ]
+  },
+  {
+    "id": "wv:dentree",
+    "name": "Dentree",
+    "verdict": "yes",
+    "reason": "Classy molecular cocktail bar by the Hope and Sesame team in a converted lane house.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/28211/dentree"
+    ]
+  },
+  {
+    "id": "Q10867792",
+    "name": "Bund Sightseeing Tunnel",
+    "verdict": "meh",
+    "reason": "Campy light-show cable car under the Huangpu, fun kitsch if you are already on the Bund but overpriced as a trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bund_Sightseeing_Tunnel"
+    ]
+  },
+  {
+    "id": "wv:shanghaimeifanyachtclub",
+    "name": "Shanghai Meifan Yacht Club",
+    "verdict": "no",
+    "reason": "Private-style yacht club on Dianshan Lake in far-west Qingpu, not a public sightseeing trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dianshan_Lake"
+    ]
+  },
+  {
+    "id": "Q23128",
+    "name": "Three on the Bund",
+    "verdict": "yes",
+    "reason": "Bund landmark building packed with destination restaurants and bars with river views.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/8592/three_on_the_bund"
+    ]
+  },
+  {
+    "id": "Q3271039",
+    "name": "Huaihai Road",
+    "verdict": "meh",
+    "reason": "Upscale local shopping street for a stroll and cafes, but not an experience in itself.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Huaihai_Road"
+    ]
+  }
+]
