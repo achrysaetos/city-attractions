@@ -1,0 +1,50 @@
+{
+  "levels": [],
+  "new": [
+    {
+      "id": null,
+      "verdict": "gem",
+      "name": "Heyday",
+      "cat": "entertainment",
+      "geocode": "Heyday",
+      "why": "Small Tai'an Road room modelled on 1920s and 1930s Shanghai jazz clubs, with local singers backed by a house band seven nights a week.",
+      "do": [
+        "Hear local jazz singers with the house band",
+        "Try a cocktail named for old Shanghai",
+        "Reserve a table on weekends"
+      ],
+      "best": "Nights from 21:00 on weekdays, 21:30 on weekends",
+      "visit": "2 hours",
+      "tip": "Reservations are recommended as the room fills and has no standing space.",
+      "sources": [
+        "https://www.smartshanghai.com/venue/11890/heyday",
+        "https://www.smartshanghai.com/listings/nightlife/jazz/"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "qid": "Q114588714",
+      "verdict": "gem",
+      "name": "Wanping Theatre",
+      "local": "宛平剧院",
+      "cat": "entertainment",
+      "geocode": "宛平剧院",
+      "why": "Rebuilt traditional-opera house in Xuhui staging Peking, Yue and Kunqu opera, with pingtan programmes and participatory workshops aimed at visitors.",
+      "do": [
+        "Book an opera night in the 996-seat hall",
+        "Join a make-up and costume photography session",
+        "Look out for Kunqu and pingtan programmes"
+      ],
+      "best": "On a scheduled opera or pingtan night",
+      "visit": "2-3 hours",
+      "tip": "Tourist programmes include opera make-up and costume photography; book ahead.",
+      "sources": [
+        "https://www.meet-in-shanghai.net/en/news/theaters-announce-cultural-events-to-promote-chinese-arts-215274",
+        "https://zh.wikipedia.org/wiki/%E5%AE%9B%E5%B9%B3%E5%89%A7%E9%99%A2",
+        "https://www.smartshanghai.com/event/yang-liping-s-pingtan-impression-island-of-myth-sea"
+      ],
+      "level": "rich"
+    }
+  ]
+}

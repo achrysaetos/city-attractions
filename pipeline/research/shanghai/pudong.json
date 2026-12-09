@@ -1131,6 +1131,29 @@
    ],
    "geocode": "上元路夜市",
    "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Cloud 9 (Grand Hyatt Shanghai)",
+   "cat": "entertainment",
+   "lat": 31.237222,
+   "lon": 121.501389,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q80813.json",
+   "why": "Hotel bar on the 87th floor of the Jin Mao Tower, with west-facing tables looking across the river to the Bund and the Puxi lights.",
+   "do": [
+    "Request a west-facing table for the Bund view",
+    "Drink as the Puxi lights come on",
+    "Watch the World Financial Center windows close by"
+   ],
+   "best": "After dark, when the Puxi side lights up",
+   "visit": "1-2 hours",
+   "tip": "Ask for a table facing west; the river view is the point of the room.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/50/Cloud_9_shanghai",
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong"
+   ],
+   "level": "some"
   }
  ]
 }

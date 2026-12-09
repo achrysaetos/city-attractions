@@ -2184,6 +2184,90 @@
     "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
    ],
    "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Speak Low",
+   "cat": "entertainment",
+   "geocode": "Speak Low",
+   "why": "Japanese-style speakeasy behind a bartending-supplies shop, spread over four floors with separate concepts and a place on World's 50 Best Bars lists.",
+   "do": [
+    "Find the hidden door in the equipment shop",
+    "Work through the four floors of concepts",
+    "Book ahead for a weekend seat"
+   ],
+   "best": "Evenings; weekends need a reservation",
+   "visit": "2 hours",
+   "tip": "Reserve ahead at weekends, when seats are hard to get without one.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/11327/speak_low",
+    "https://www.smartshanghai.com/listings/nightlife/speakeasy/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "COA Shanghai",
+   "cat": "entertainment",
+   "geocode": "COA",
+   "why": "Hong Kong bar transplant in a four-storey lane house near Fuxing Park, singled out for mezcal and tequila cocktails with knowledgeable staff.",
+   "do": [
+    "Taste mezcal and tequila cocktails upstairs",
+    "Order Mexican food with your drinks",
+    "Ask staff to build a tasting flight"
+   ],
+   "best": "Evenings; expect a wait at peak hours",
+   "visit": "2 hours",
+   "tip": "Summer 2026 updates still call it one of the hottest cocktail bars in town.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/32392/coa",
+    "https://www.smartshanghai.com/listings/nightlife/cocktails/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Jazz at Lincoln Center Shanghai",
+   "cat": "entertainment",
+   "geocode": "Jazz at Lincoln Center Shanghai",
+   "why": "Dark, intimate jazz lounge run with New York's Jazz at Lincoln Center, hosting rotating residencies of two to three weeks from visiting players.",
+   "do": [
+    "Catch the early or late residency set",
+    "Sit at the counter facing the stage",
+    "Order food and drinks between sets"
+   ],
+   "best": "Evenings, for the 19:30 or 21:30 set",
+   "visit": "2 hours",
+   "hours": "Two shows nightly at 19:30 and 21:30",
+   "tip": "Counter and mezzanine seats overlook the stage tables; book for weekends.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/14822/jazz_at_the_lincoln_center_shanghai",
+    "https://www.smartshanghai.com/listings/nightlife/jazz/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Roof (The Shanghai EDITION)",
+   "cat": "entertainment",
+   "geocode": "上海艾迪逊酒店",
+   "why": "Seasonal rooftop bar on Nanjing East Road with an open-air lounge enclosed by trellis and ivy, facing the Pudong skyline across the river.",
+   "do": [
+    "Book the top lounge tier ahead",
+    "Take tapas on the open-air terrace",
+    "Watch the Pudong lights from the upper level"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Seasonal and small at the top; reserve ahead as the best seats go first.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/15596/roof_the_shanghai_edition_nanjing_dong_lu",
+    "https://www.smartshanghai.com/listings/nightlife/rooftop-bar/"
+   ],
+   "level": "some"
   }
  ]
 }

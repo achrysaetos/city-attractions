@@ -956,6 +956,28 @@
     "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html"
    ],
    "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai University Night Market",
+   "local": "上海大学夜市",
+   "cat": "food",
+   "geocode": "上海大学夜市",
+   "why": "Two-part night market by the west gate of Shanghai University in Baoshan, from crayfish-and-beer plaza tables to a turf lot of food stalls.",
+   "do": [
+    "Eat crayfish with cold beer in the plaza",
+    "Try Thai papaya salad and doner kebab stalls",
+    "Go between 18:30 and 21:30 at peak"
+   ],
+   "best": "Between 18:30 and 21:30, the nightly peak",
+   "visit": "1-2 hours",
+   "tip": "Pair it with a Gucun Park day; it sits a metro ride and a walk north.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/34647/shanghai_university_night_market",
+    "https://www.smartshanghai.com/articles/dining/shanghai-night-markets-smartshanghai-s-2026-guide"
+   ],
+   "level": "rich"
   }
  ]
 }

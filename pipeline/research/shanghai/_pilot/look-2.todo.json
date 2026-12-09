@@ -1,0 +1,140 @@
+[
+ {
+  "area": "jingan",
+  "id": "Q56271471",
+  "name": "Song Jiaoren's Tomb",
+  "local": "宋教仁墓"
+ },
+ {
+  "area": "jingan",
+  "id": "Q15921548",
+  "name": "Changde Apartment",
+  "local": "常德公寓"
+ },
+ {
+  "area": "jingan",
+  "id": "Q21017031",
+  "name": "Green House (Wu Tongwen House)",
+  "local": "吴同文住宅"
+ },
+ {
+  "area": "jingan",
+  "id": "Q11151766",
+  "name": "Bubbling Well Lane",
+  "local": "涌泉坊"
+ },
+ {
+  "area": "jingan",
+  "id": "wv:formerresidenceofchairmanmaotsetung",
+  "name": "Former Residence of Mao Zedong (1920)",
+  "local": "1920年毛泽东寓所旧址"
+ },
+ {
+  "area": "jingan",
+  "id": "n12452294170",
+  "name": "Fuxin Flour Mill No. 1",
+  "local": "福新面粉一厂旧址"
+ },
+ {
+  "area": "minhang",
+  "id": null,
+  "name": "Qibao Catholic Church",
+  "local": "七宝天主堂"
+ },
+ {
+  "area": "pudong",
+  "id": "Q15121188",
+  "name": "Dishui Lake",
+  "local": "滴水湖"
+ },
+ {
+  "area": "pudong",
+  "id": "Q10867792",
+  "name": "Bund Sightseeing Tunnel",
+  "local": "上海外滩观光隧道"
+ },
+ {
+  "area": "qingpu",
+  "id": "Q11078914",
+  "name": "Fangsheng Bridge",
+  "local": "放生桥"
+ },
+ {
+  "area": "songjiang-jinshan-fengxian",
+  "id": "Q18595959",
+  "name": "Songjiang Mosque",
+  "local": "松江清真寺"
+ },
+ {
+  "area": "songjiang-jinshan-fengxian",
+  "id": "Q10886470",
+  "name": "Sheshan Observatory",
+  "local": "佘山天文台"
+ },
+ {
+  "area": "songjiang-jinshan-fengxian",
+  "id": null,
+  "name": "Li Pagoda",
+  "local": "李塔"
+ },
+ {
+  "area": "xuhui",
+  "id": "Q11124219",
+  "name": "Wukang Mansion",
+  "local": "武康大楼"
+ },
+ {
+  "area": "xuhui",
+  "id": "Q19825547",
+  "name": "Guangqi Park and Memorial Hall",
+  "local": "徐光启墓"
+ },
+ {
+  "area": "xuhui",
+  "id": "Q41770",
+  "name": "Longhua Martyrs' Cemetery",
+  "local": "龙华烈士陵园"
+ },
+ {
+  "area": "xuhui",
+  "id": "Q10867774",
+  "name": "Community Church",
+  "local": "上海国际礼拜堂"
+ },
+ {
+  "area": "xuhui",
+  "id": "Q5006985",
+  "name": "C. Y. Tung Maritime Museum",
+  "local": "董浩云航运博物馆"
+ },
+ {
+  "area": "xuhui",
+  "id": "wv:formersiteofpathe",
+  "name": "Former Site of Pathe",
+  "local": null
+ },
+ {
+  "area": "xuhui",
+  "id": "n4470004600",
+  "name": "Zhang Leping Former Residence",
+  "local": "张乐平故居"
+ },
+ {
+  "area": "xuhui",
+  "id": null,
+  "name": "Xuhui Art Museum",
+  "local": "徐汇艺术馆"
+ },
+ {
+  "area": "xuhui",
+  "id": null,
+  "name": "Ke Ling's Former Residence",
+  "local": "柯灵故居"
+ },
+ {
+  "area": "xuhui",
+  "id": null,
+  "name": "Xia Yan's Former Residence",
+  "local": "夏衍旧居"
+ }
+]
