@@ -70,8 +70,6 @@ def from_osm(tags):
     for key, value, cat in OSM_RULES:
         if key in tags and (value is None or tags[key] == value):
             return cat
-    if tags.get("tourism") == "attraction":
-        return None
     return None
 
 
