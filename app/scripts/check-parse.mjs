@@ -1,7 +1,8 @@
 // Boundary parsing must never crash boot or a whole city: a malformed hash and an out-of-range
 // numeric HTML entity each used to throw. Run: node --experimental-strip-types scripts/check-parse.mjs
 import { parseRoute, initialRoute } from "../src/route.ts";
-import { parseCityData } from "../src/places.ts";
+import { applyDetails, parseCityData } from "../src/places.ts";
+import { splitCity } from "../src/cityFiles.ts";
 import { cityList } from "../src/domain.ts";
 
 const cities = cityList();
@@ -48,6 +49,21 @@ check("a numeric entity above U+10FFFF does not throw and does not lose the plac
 check("ordinary entities still decode", () => {
   const { places } = parseCityData("tokyo", { places: [row({ name: "Tom &amp; Jerry &#8212; Live" })] });
   eq(places[0].name, "Tom & Jerry — Live", "decoded name");
+});
+
+check("the pins file carries aka, so search is complete at first paint", () => {
+  const { pins } = splitCity({ places: [row({ aka: ["Kannon Hall"], tip: "card only" })] });
+  eq(JSON.stringify(pins.places[0].aka), JSON.stringify(["Kannon Hall"]), "aka in pins");
+  eq("tip" in pins.places[0], false, "card-only fields stay out of pins");
+});
+
+check("details merge parses the base rows once: untouched places keep identity", () => {
+  const base = parseCityData("tokyo", { places: [row({}), row({ id: "QY", name: "Other Place" })] });
+  const merged = applyDetails(base, { QX: { tip: "Arrive before the crowds." } });
+  eq(merged.places[0].tip, "Arrive before the crowds.", "detail field applied");
+  eq(merged.places[1] === base.places[1], true, "place without details is the same object");
+  eq(merged.places[0].name, base.places[0].name, "base fields are not re-parsed");
+  eq(merged.byId.get("QX") === merged.places[0], true, "byId follows the merge");
 });
 
 process.exitCode = failed ? 1 : 0;

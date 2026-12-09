@@ -53,6 +53,26 @@ test("a malformed hash does not crash boot", async ({ page }) => {
   expect(errors).toEqual([]);
 });
 
+test("search by alias works before the details load, and details do not rebuild the index", async ({ page }) => {
+  let release = () => {};
+  const held = new Promise<void>((ok) => (release = ok));
+  await page.route("**/data/tokyo.details.json", async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.goto("/#/tokyo");
+  const box = page.getByRole("combobox", { name: "Search places" });
+  await box.fill("kannon");
+  // "Kannon Hall" is an aka of Sensō-ji: only findable if the pins file carries aliases.
+  await expect(page.getByRole("option").filter({ hasText: "Sensō-ji" }).first(), "alias search at first paint").toBeVisible({ timeout: 15_000 });
+  await page.evaluate(() => ((window as unknown as { __idx: unknown }).__idx = window.__wander.state.searchIndex.value));
+  release();
+  await page.waitForFunction(() => !!window.__wander.state.data.value?.byId.get("Q183536")?.hours, null, { timeout: 20_000 });
+  expect(await page.evaluate(() => window.__wander.state.searchIndex.value === (window as unknown as { __idx: unknown }).__idx), "search index identity across the details load").toBe(true);
+  await box.fill("kannon");
+  await expect(page.getByRole("option").filter({ hasText: "Sensō-ji" }).first()).toBeVisible();
+});
+
 test.describe("map credits on an iPhone-sized screen in dark mode", () => {
   test.use({ ...iPhone, colorScheme: "dark" });
 

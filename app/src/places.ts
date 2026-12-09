@@ -15,10 +15,20 @@ export type CityData = {
 export async function loadCityData(slug: CitySlug, signal?: AbortSignal): Promise<{ data: CityData; details: () => Promise<CityData> }> {
   const pins = await getJson<{ places: Row[] }>(pinsPath(slug), signal);
   const data = parseCityData(slug, pins);
-  const merge = (more: Record<string, Row>) => parseCityData(slug, { places: pins.places.map((r) => ({ ...r, ...more[r.id as string] })) });
-  const fetchDetails = () => getJson<Record<string, Row>>(detailsPath(slug), signal).then(merge);
+  const fetchDetails = () => getJson<Record<string, Row>>(detailsPath(slug), signal).then((more) => applyDetails(data, more));
   const details = () => fetchDetails().catch(() => new Promise<void>((ok) => addEventListener("online", () => ok(), { once: true })).then(fetchDetails));
   return { data, details };
+}
+
+/** Merges the details file into already-parsed places. Base fields are parsed once, from the pins
+ *  file; this parses only the detail fields, and a place with no details keeps its object identity,
+ *  so nothing downstream (the search index) sees a new array of new objects. */
+export function applyDetails(data: CityData, more: Record<string, unknown>): CityData {
+  const places = data.places.map((p) => {
+    const r = more[p.id];
+    return r && typeof r === "object" && !Array.isArray(r) ? { ...p, ...details(r as Row) } : p;
+  });
+  return { slug: data.slug, places, byId: new Map(places.map((p) => [p.id, p])) };
 }
 
 async function getJson<T>(url: string, signal?: AbortSignal): Promise<T> {

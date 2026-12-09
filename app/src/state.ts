@@ -71,7 +71,17 @@ export const data = computed<CityData | null>(() => {
   return l.status === "ready" && l.data.slug === _route.value.city ? l.data : null;
 });
 
-export const searchIndex = computed<SearchIndex | null>(() => (data.value ? buildIndex(data.value.places, [city.value.slug, city.value.name]) : null));
+/** Built once per city from the pins file. The details load replaces `data` but must not rebuild
+ *  the index: its entries hold the pins-file places, and search rows read only base fields
+ *  (name, local, cat, tier, rank) from them. Opening a result goes through `selected`, which
+ *  reads the current, merged data. */
+let cachedIndex: { readonly slug: CitySlug; readonly index: SearchIndex } | null = null;
+export const searchIndex = computed<SearchIndex | null>(() => {
+  const d = data.value;
+  if (!d) return null;
+  if (cachedIndex?.slug !== d.slug) cachedIndex = { slug: d.slug, index: buildIndex(d.places, [city.value.slug, city.value.name]) };
+  return cachedIndex.index;
+});
 
 export const selected = computed<Place | null>(() => {
   const id = _route.value.placeId;
