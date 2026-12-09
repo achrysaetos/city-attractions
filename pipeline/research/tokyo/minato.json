@@ -1217,23 +1217,8 @@
   },
   {
    "id": "Q126417093",
-   "verdict": "worth",
-   "name": "Tokyo City View",
-   "local": "東京シティビュー",
-   "cat": "view",
-   "why": "250-metre observation deck in Mori Tower with 360-degree views over central Tokyo.",
-   "do": [
-    "Circle the observation deck",
-    "Look over central Tokyo",
-    "Combine with Mori Art Museum"
-   ],
-   "visit": "45-60 min",
-   "tip": "Deck admission is included with Mori Art Museum tickets.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
-    "https://www.japan-guide.com/e/e3031.html",
-    "https://timeout.com/tokyo/things-to-do/101-things-to-do-in-roppongi"
-   ]
+   "verdict": "skip",
+   "dup": "Q4410434"
   },
   {
    "id": "Q106060693",

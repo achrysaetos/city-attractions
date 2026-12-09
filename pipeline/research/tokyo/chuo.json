@@ -1,333 +1,1151 @@
 {
-  "city": "tokyo",
-  "area": "chuo",
-  "places": [
-    {"id": "Q1033333", "verdict": "essential", "name": "Hama-rikyū Gardens", "local": "浜離宮恩賜庭園", "cat": "nature",
-     "why": "Tidal seawater ponds and a teahouse on an island sit in a 17th-century shogun garden, now ringed by Shiodome towers.",
-     "do": ["Drink green tea and sweets at the island teahouse", "Walk the seawater pond as tides change the level", "See plum, cherry and maple colour in season"],
-     "best": "Late November to early December for maple colour", "visit": "1–2 hours",
-     "tip": "Entry is until 16:30 and the garden closes at 17:00.",
-     "hours": "9:00–17:00, entry to 16:30; closed Dec 29–Jan 1", "fee": "¥300",
-     "sources": ["https://www.japan-guide.com/e/e3025.html", "https://en.wikivoyage.org/wiki/Tokyo/Chuo", "https://www.gotokyo.org/en/destinations/central-tokyo/tsukiji/index.html"]},
-    {"id": "Q746052", "verdict": "essential", "name": "Ginza", "local": "銀座", "cat": "neighborhood",
-     "why": "Tokyo's premier upmarket shopping and dining district spreads from the Ginza 4-chome crossing, with Chuo-dori closed to traffic on weekend afternoons.",
-     "do": ["Walk car-free Chuo-dori on weekend afternoons", "Browse department stores and flagship boutiques", "Watch a single act at Kabukiza in Higashi-Ginza"],
-     "best": "Weekend afternoons for the pedestrian zone", "visit": "Half a day",
-     "tip": "Weekend road closure runs noon to 18:00, to 17:00 October to March.",
-     "sources": ["https://www.japan-guide.com/e/e3005.html", "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html", "https://en.wikivoyage.org/wiki/Tokyo/Ginza"]},
-    {"id": "Q943255", "verdict": "worth", "name": "Tsukiji Hongwan-ji", "local": "築地本願寺", "cat": "religious",
-     "why": "South Asian stone carving, lotus motifs and minarets give this 1930s Jodo Shinshu temple a form unlike other Tokyo temples.",
-     "do": ["See the lotus stained glass and pipe organ inside", "Visit on a Saturday evening for the English service", "Try the on-site cafe after the market"],
-     "best": "Morning prayers, or Saturday evening", "visit": "30 min–1 hour",
-     "tip": "Free monthly lunchtime concerts are listed on the temple website.",
-     "hours": "6:00–16:00; varies by facility", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/12/index.html", "https://en.wikivoyage.org/wiki/Tokyo/Chuo", "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"]},
-    {"id": "Q859471", "verdict": "essential", "name": "Tsukiji Outer Market", "local": "築地場外市場", "cat": "food",
-     "why": "Market lanes beside the former wholesale site sell fresh fish, produce, knives and tableware, with sushi counters opening through the morning.",
-     "do": ["Eat sushi for breakfast at a market counter", "Browse knives, seaweed and seafood stalls", "Watch a whole tuna being filleted"],
-     "best": "Early morning, before shops close in early afternoon", "visit": "2–3 hours",
-     "tip": "Most shops close Sundays, holidays and some Wednesdays.",
-     "hours": "Typically 5:00–14:00; varies by shop",
-     "sources": ["https://www.japan-guide.com/e/e3021.html", "https://en.wikivoyage.org/wiki/Tokyo/Chuo", "https://www.gotokyo.org/en/destinations/central-tokyo/tsukiji/index.html"]},
-    {"id": "Q1141952", "verdict": "worth", "name": "Nihonbashi", "local": "日本橋", "cat": "neighborhood",
-     "why": "Edo merchant streets around the 1911 stone bridge keep old shops, shrines and small museums near the river landing for boat trips.",
-     "do": ["Cross Nihonbashi Bridge, kilometre zero for roads", "Ride a river boat from near the bridge", "Browse craft and food shops off Chuo-dori"],
-     "visit": "2–3 hours",
-     "tip": "Boats from Nihonbashi run to the Sumida River, an old goods route.",
-     "sources": ["https://www.japan-guide.com/e/e3033.html", "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html", "https://en.wikivoyage.org/wiki/Tokyo/Chuo"]},
-    {"id": "Q100930819", "verdict": "worth", "name": "Nihonbashi Bridge", "local": "日本橋", "cat": "historic",
-     "why": "1911 stone bridge marking kilometre zero for roads from Tokyo, one of the few historic bridges remaining in the city.",
-     "do": ["Cross Nihonbashi Bridge on foot", "Find the kilometre-zero marker on the bridge"],
-     "visit": "15 min",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Chuo", "https://www.japan-guide.com/e/e3033.html"]},
-    {"id": "Q1249041", "verdict": "skip", "skip": "station-side office and mall district"},
-    {"id": "Q864700", "verdict": "gem", "name": "Mitsui Memorial Museum", "local": "三井記念美術館", "cat": "museum",
-     "why": "Tea ceremony utensils, Noh costumes, swords and paintings from the Mitsui family fill galleries inside the historic Mitsui Main Building.",
-     "do": ["See tea ceremony utensils and Noh costumes", "Ride the lift from the tower atrium to floor 7", "Look for a reconstructed teahouse in exhibitions"],
-     "visit": "1–2 hours",
-     "tip": "There is no permanent exhibition, so check the current show first.",
-     "hours": "10:00–17:00, entry to 16:30; closed Mon", "fee": "¥1,200–¥1,500 by exhibition",
-     "sources": ["https://www.japan-guide.com/e/e3033.html", "https://www.mitsui-museum.jp/english/english.html", "https://en.wikivoyage.org/wiki/Tokyo/Chuo"]},
-    {"id": "Q3082575", "verdict": "worth", "name": "Kabukiza Theater", "local": "歌舞伎座", "cat": "entertainment",
-     "why": "Single acts of one to two hours make Japan's classic kabuki theatre feasible for a first visit, with same-day seats sold at the door.",
-     "do": ["Buy a same-day ticket for a single act", "Watch kabuki from fourth-floor single-act seats", "Eat a bento bought near the theatre first"],
-     "best": "A performance day; shows run almost every day", "visit": "1–2 hours for a single act",
-     "tip": "Full-programme tickets need advance booking; single acts are sold on the day.",
-     "sources": ["https://www.japan-guide.com/e/e3005.html", "https://en.wikivoyage.org/wiki/Tokyo/Ginza", "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html"]},
-    {"id": "Q1795217", "verdict": "skip", "skip": "office district streets"},
-    {"id": "Q11284141", "verdict": "skip", "dup": "Q11284141"},
-    {"id": "Q11603476", "verdict": "worth", "name": "Old Cathedral of St. Joseph", "local": "築地教会", "cat": "religious",
-     "why": "A neoclassical facade with six Doric columns marks Tokyo's first Catholic church, rebuilt in 1927 after the Great Kanto earthquake.",
-     "do": ["Look at the Greek-temple style columned facade", "Stand on the Tsukiji foreign settlement site", "Combine with Hongwan-ji and the outer market"],
-     "visit": "30 min",
-     "sources": ["https://en.wikipedia.org/wiki/Old_Cathedral_of_St._Joseph,_Tokyo"]},
-    {"id": "Q4844361", "verdict": "skip", "skip": "ordinary bridge"},
-    {"id": "Q3080489", "verdict": "skip", "skip": "ordinary bridge"},
-    {"id": "Q107488785", "verdict": "skip", "dup": "Q913808"},
-    {"id": "Q913808", "verdict": "worth", "name": "Artizon Museum", "local": "アーティゾン美術館", "cat": "museum",
-     "why": "Timed-entry exhibitions from the Ishibashi Foundation collection fill galleries above Museum Tower Kyobashi, five minutes from Tokyo Station.",
-     "do": ["Book a timed entry slot online before visiting", "See a rotating collection or special exhibition", "Visit the museum cafe and shop"],
-     "visit": "1–2 hours",
-     "tip": "Tickets are reservation-based with a specified date and time.",
-     "hours": "10:00–18:00, Fri to 20:00; closed Mon",
-     "sources": ["https://www.artizon.museum/en/user-guide", "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"]},
-    {"id": "Q11549876", "verdict": "skip", "skip": "ordinary bridge"},
-    {"id": "Q28685888", "verdict": "worth", "name": "Ginza Six", "local": "銀座シックス", "cat": "view",
-     "why": "Rooftop garden, a large art bookshop, a basement Noh theatre and food floors sit in Ginza's largest shopping complex.",
-     "do": ["Rest in the rooftop garden", "Browse the Tsutaya art publications bookshop", "Look for the basement Noh theatre"],
-     "visit": "1 hour",
-     "sources": ["https://www.japan-guide.com/e/e3005.html", "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html", "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"]},
-    {"id": "Q51371009", "verdict": "worth", "name": "National Film Archive of Japan", "local": "国立映画アーカイブ", "cat": "museum",
-     "why": "Daily classic film screenings in two small cinemas come with a gallery on Japanese cinema history and a specialist library.",
-     "do": ["Watch a classic film in the OZU theatre", "See a film-history exhibition in the 7F gallery", "Browse the specialist film library"],
-     "visit": "1–2 hours",
-     "tip": "Screenings and gallery shows change often; the archive closes between programmes.",
-     "hours": "Gallery 11:00–18:30; closed Mon", "fee": "Films ¥520; gallery ¥250",
-     "sources": ["https://www.nfaj.go.jp/english/visit/goriyou/"]},
-    {"id": "Q3503320", "verdict": "worth", "name": "Suitengū", "local": "水天宮", "cat": "religious",
-     "why": "Dog-day queues of expectant families give this safe-childbirth shrine a local life unlike ordinary sightseeing shrines.",
-     "do": ["Rub the zodiac sign on the Kodakara Inu dog statue", "See the kappa statue holding baby kappa", "Buy a cotton belly-band amulet at the counter"],
-     "best": "A weekday that is not a dog day", "visit": "30 min",
-     "tip": "Give praying families space and avoid photography during prayers.",
-     "hours": "Gates 7:00–18:00; amulet counter 8:00–18:00",
-     "sources": ["https://everythingtokyo.jp/suitengu-shrine/", "https://www.suitengu.or.jp/"]},
-    {"id": "Q11481526", "verdict": "skip", "skip": "ordinary bridge"},
-    {"id": "Q865607", "verdict": "worth", "name": "Currency Museum of the Bank of Japan", "local": "貨幣博物館", "cat": "museum",
-     "why": "Coins and notes from Japan's first currency to modern yen fill a free Bank of Japan museum across from the bank's historic head office.",
-     "do": ["Trace Japanese currency from ancient coins onward", "Use the English audio guide on a phone", "Visit free next to Mitsukoshimae Station"],
-     "visit": "30 min–1 hour",
-     "tip": "Entry stops at 16:00; the museum closes on Mondays except holidays.",
-     "hours": "9:30–16:30, entry to 16:00; closed Mon", "fee": "Free",
-     "sources": ["https://www.japan-guide.com/e/e3033.html", "https://www.imes.boj.or.jp/cm/english/"]},
-    {"id": "Q106852453", "verdict": "worth", "name": "Koami Shrine", "local": "小網神社", "cat": "religious",
-     "why": "A money-washing well for wealth luck stands beside one of Nihonbashi's last prewar wooden shrine halls, built in 1929.",
-     "do": ["Wash coins at the Tokyo Zeni-arai Benten well", "Look up at the rising and falling dragon carvings", "Walk the Nihonbashi Seven Lucky Gods route"],
-     "best": "Early weekday morning, before queues form", "visit": "30 min",
-     "tip": "Keep washed money in a wallet as seed money, and expect queues on lucky days.",
-     "hours": "Grounds open all day; counter 9:00–17:00",
-     "sources": ["https://everythingtokyo.jp/koami-shrine/", "https://www.koamijinja.or.jp/precinct/"]},
-    {"id": "Q63928990", "verdict": "skip", "dup": "Q746052"},
-    {"id": "Q11408792", "verdict": "skip", "skip": "ordinary bridge"},
-    {"id": "Q24876140", "verdict": "worth", "name": "GinzaNovo", "local": "東急プラザ銀座", "cat": "view",
-     "why": "Open rooftop terrace with landscaped seating and city views above Ginza shopping floors, especially popular at sunset.",
-     "do": ["Watch the sunset from the rooftop terrace", "Buy a drink for rooftop access", "Browse shopping and dining floors"],
-     "visit": "30 min",
-     "tip": "Rooftop access requires one drink per person.",
-     "sources": ["https://www.japan-guide.com/e/e3005.html", "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"]},
-    {"id": "Q11088946", "verdict": "skip", "skip": "ordinary road"},
-    {"id": "Q3335477", "verdict": "worth", "name": "Namiyoke Inari Shrine", "local": "波除稲荷神社", "cat": "religious",
-     "why": "The shrine guarding Tsukiji's reclaimed shore since 1659 keeps a giant lion head where visitors place wish sticks.",
-     "do": ["Place a wish stick in the lion's mouth box", "Visit during the June Tsukiji Lion Festival", "Combine with the outer market lanes"],
-     "visit": "30 min",
-     "tip": "The main lion festival is held each June.",
-     "sources": ["https://www.timeout.com/tokyo/attractions/namiyoke-inari-shrine", "https://www.namiyoke.or.jp/", "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"]},
-    {"id": "Q63148045", "verdict": "worth", "name": "Takarada Ebisu Shrine", "local": "宝田恵比寿神社", "cat": "religious",
-     "why": "Quiet Ebisu shrine hidden among houses and a parking lot in Nihonbashi, once counted among the Nihonbashi Seven Lucky Gods.",
-     "do": ["Stop for a quick prayer with local worshippers", "Visit for the Bettara-ichi festival on 19-20 October"],
-     "visit": "15 min",
-     "sources": ["https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi", "https://ja.wikipedia.org/wiki/%E5%AE%9D%E7%94%B0%E6%81%B5%E6%AF%94%E5%AF%BF%E7%A5%9E%E7%A4%BE"]},
-    {"id": "Q111948753", "verdict": "skip", "skip": "ordinary road"},
-    {"id": "Q11651343", "verdict": "skip", "skip": "minor local shrine"},
-    {"id": "Q85877420", "verdict": "skip", "skip": "ordinary community square"},
-    {"id": "Q11540893", "verdict": "skip", "skip": "minor local shrine"},
-    {"id": "Q118114706", "verdict": "worth", "name": "Fukutoku Shrine", "local": "福徳神社", "cat": "religious",
-     "why": "Tiny shrine founded in the 9th century and moved four times during redevelopment, now settled beside Coredo Muromachi among Nihonbashi towers.",
-     "do": ["Pray at the shrine among the Nihonbashi towers", "See the Yakuso Shrine on the same grounds"],
-     "visit": "15 min",
-     "sources": ["https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi", "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%BE%B3%E7%A5%9E%E7%A4%BE"]},
-    {"id": "Q106852580", "verdict": "skip", "skip": "minor local shrine"},
-    {"id": "Q11381869", "verdict": "worth", "name": "Sumiyoshi Shrine", "local": "住吉神社", "cat": "religious",
-     "why": "Old lanes around this maritime guardian shrine preserve shitamachi atmosphere in otherwise rebuilt Tsukishima and Tsukuda.",
-     "do": ["Pray at the shrine anchoring Tsukudajima lanes", "Walk old back alleys of Tsukuda and Tsukishima", "Head to Monja Street after the visit"],
-     "visit": "30 min",
-     "sources": ["https://www.japan-guide.com/e/e3015.html", "https://www.sumiyoshijinja.or.jp/"]},
-    {"id": "Q42311550", "verdict": "skip", "skip": "ordinary neighbourhood park"},
-    {"id": "Q139728288", "verdict": "skip", "skip": "company building"},
-    {"id": "Q116921556", "verdict": "worth", "name": "Art Aquarium Museum", "local": "アートアクアリウム美術館 GINZA", "cat": "museum",
-     "why": "Goldfish displays in Ginza Mitsukoshi present living fish as art installations in tanks styled with lanterns and seasonal flowers.",
-     "do": ["See goldfish in styled tanks", "Walk the seasonal displays"],
-     "visit": "1 hour",
-     "tip": "The Ginza exhibition ends in Mitsukoshi on 6 January 2027.",
-     "sources": ["https://artaquarium.jp/news/detail/202610028346/", "https://www.timeout.com/tokyo/things-to-do/the-biggest-tokyo-tourist-traps-ranked-and-where-you-should-go-instead"]},
-    {"id": "Q17224188", "verdict": "skip", "skip": "company museum; closes May 2027",
-     "sources": ["https://kusuri-museum.com/"]},
-    {"id": "wv:ginzablossom", "verdict": "skip", "skip": "rental event hall"},
-    {"id": "wv:sanaibuilding", "verdict": "skip", "skip": "closed until 2027 rebuilding",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Ginza"]},
-    {"id": "n2018990111", "verdict": "worth", "name": "Nichido Art Gallery", "local": "日動画廊", "cat": "museum",
-     "why": "Well-known side-street gallery near Ginza Station exit B9, frequented by collectors from Europe and the United States.",
-     "do": ["Browse paintings, photography and graphic design shows"],
-     "visit": "30 min",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Ginza"]},
-    {"id": "n2019045933", "verdict": "skip", "skip": "small commercial gallery"},
-    {"id": "Q139495827", "verdict": "worth", "name": "Ramen Cooking Tokyo", "local": "ラーメンクッキングトーキョー", "cat": "entertainment",
-     "why": "English-only small-group class in Tsukishima where visitors prepare ramen and sushi over three hours, with three sake pairings.",
-     "do": ["Prepare ramen and sushi in a small-group class", "Taste three sake pairings with the dishes"],
-     "visit": "3 hours",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Chuo"]},
-    {"id": "Q109160363", "verdict": "skip", "skip": "small bridge museum"},
-    {"id": "Q109166065", "verdict": "skip", "skip": "small local museum"},
-    {"id": "Q116971619", "verdict": "worth", "name": "Kabukiza Gallery", "local": "歌舞伎座ギャラリー", "cat": "museum",
-     "why": "Fifth-floor gallery in Kabukiza Tower displaying kabuki costumes and exhibitions on kabuki history with ukiyo-e.",
-     "do": ["See kabuki costume displays on the fifth floor", "Browse exhibitions on kabuki history and beauty"],
-     "visit": "30 min-1 hour",
-     "sources": ["https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping", "https://www.shochiku.co.jp/play/theater/kabukiza/ginza-kabukiza/gallery/"]},
-    {"id": "Q139822774", "verdict": "skip", "skip": "small ward history museum"},
-    {"id": "n10163996662", "verdict": "skip", "skip": "small local museum"},
-    {"id": "n11234854575", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n11234854582", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n11513601556", "verdict": "skip", "skip": "company showroom cafe"},
-    {"id": "n12199965389", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n12308555809", "verdict": "worth", "name": "Ibasen Ukiyo-e Museum", "local": "伊場仙浮世絵ミュージアム", "cat": "museum",
-     "img": "Ibasen-1.jpg", "why": "Seasonal ukiyo-e shows and surviving Edo woodblocks fill a free gallery in the fan shop that published Kuniyoshi and Hiroshige prints.",
-     "do": ["See seasonal ukiyo-e shows changed four times a year", "Look at woodblocks that survived war and earthquake", "Browse Edo fans and uchiwa in the shop"],
-     "visit": "30 min",
-     "tip": "Gallery hours follow the shop: Monday to Saturday, closed Sundays.",
-     "hours": "Mon–Sat 10:00–18:00; closed Sun", "fee": "Free",
-     "sources": ["https://umamibites.com/sightseeing/ibasen-ukiyoe-japanese-art-museum-tokyo", "https://www.ibasen.co.jp/pages/gallery"]},
-    {"id": "n12767832234", "verdict": "skip", "skip": "temporary exhibitions only"},
-    {"id": "n1327305154", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n1420766180", "verdict": "skip", "skip": "small local museum"},
-    {"id": "n1420767886", "verdict": "worth", "name": "Kite Museum", "local": "凧の博物館", "cat": "museum",
-     "img": "Taimeiken 200306e.jpg", "why": "Over 100 collected kites crowd a small museum room, from giant samurai woodblock designs to dried-leaf kites from overseas.",
-     "do": ["Spot the giant samurai-print kite", "See kites from Japan and other Asian countries", "Pair the visit with Taimeiken in Nihonbashi"],
-     "visit": "30 min",
-     "tip": "Exhibit explanations are sparse; the display is a private collection on show.",
-     "sources": ["https://www.timeout.com/tokyo/museums/kite-museum", "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html"]},
-    {"id": "n14245163949", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n14257718301", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n2283943982", "verdict": "skip", "skip": "appointment-only company museum",
-     "sources": ["https://www.iris1946-en.com/museum/"]},
-    {"id": "n3258775394", "verdict": "worth", "name": "Shiseido Gallery", "local": "資生堂ギャラリー", "cat": "museum",
-     "img": "Tokyo Ginza Shiseido Building.jpg", "why": "Japan's oldest operating art gallery, opened in 1919, runs free contemporary exhibitions in a red Ricardo Bofill building in Ginza.",
-     "do": ["See free contemporary solo and group exhibitions", "Notice the tall red Bofill-designed building", "Look for retrospectives and fashion-related shows"],
-     "visit": "30 min–1 hour",
-     "tip": "Opening hours change between exhibitions, so check the schedule first.",
-     "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/125/index.html", "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"]},
-    {"id": "n3258793182", "verdict": "worth", "name": "Ginza Graphic Gallery", "local": "ギンザ・グラフィック・ギャラリー", "cat": "museum",
-     "img": "Ginza Graphic Gallery, Tokyo - Apr 19, 2006.jpg", "why": "Free rotating graphic-design exhibitions and a browsable design library fill the DNP gallery near Ginza Station.",
-     "do": ["See bold poster and graphic-design exhibitions", "Browse annuals and catalogues in the library", "Check English exhibition information online"],
-     "visit": "30 min–1 hour",
-     "tip": "Exhibitions change regularly and the gallery closes between shows.",
-     "hours": "Mon–Sat 11:00–19:00; closed Sun", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/186/index.html", "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html"]},
-    {"id": "n4041178521", "verdict": "skip", "skip": "small corporate gallery"},
-    {"id": "n4999493525", "verdict": "skip", "skip": "minor rooftop garden"},
-    {"id": "n5161860624", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n5161860625", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n5412443691", "verdict": "worth", "name": "Caretta Shiodome Observation Deck", "local": "46階展望スペース", "cat": "view",
-     "img": "View of Ginza from Caretta Shiodome Sep 29, 2019.jpg", "why": "The 46th-floor restaurants and bars of Caretta Shiodome look out over Tokyo Bay and the Shiodome skyline.",
-     "do": ["Look out over Tokyo Bay from the 46th floor", "Combine with the Ad Museum in the same building"],
-     "visit": "30 min",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Shiodome", "https://www.gotokyo.org/en/destinations/central-tokyo/shiodome-and-shimbashi/index.html"]},
-    {"id": "n5872601797", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n7638821147", "verdict": "skip", "skip": "small private gallery"},
-    {"id": "n8540191217", "verdict": "skip", "skip": "industry association centre"},
-    {"id": "n9194884405", "verdict": "skip", "skip": "small company museum, Wed and Sat only",
-     "sources": ["https://machinagi.com/ishikawajima-museum-tsukuda/"]},
-    {"id": "n9210529918", "verdict": "worth", "name": "Seiko Museum Ginza", "local": "セイコーミュージアム銀座", "cat": "museum",
-     "why": "Six floors trace timekeeping from sundials to Seiko watches inside the clock-tower building at Ginza 4-chome.",
-     "do": ["Walk floors from early timepieces to Grand Seiko", "See the history of clocks beyond Seiko itself", "Book the free timed entry in advance"],
-     "visit": "1–2 hours",
-     "tip": "Admission is free but advance reservation is required.",
-     "hours": "10:30–18:00; closed Mon", "fee": "Free",
-     "sources": ["https://www.japan-guide.com/e/e3005.html", "https://museum.seiko.co.jp/en/"]},
-    {"id": "w229426242", "verdict": "worth", "name": "Musée Hamaguchi Yōzō: Yamasa Collection", "local": "ミュゼ浜口陽三・ヤマサコレクション", "cat": "museum",
-     "why": "Colour mezzotints by the Yamasa heir who pioneered the technique in Paris hang in a converted soy-sauce warehouse.",
-     "do": ["See rotating Hamaguchi and Minami Keiko exhibitions", "Join a copperplate engraving class or event", "Rest in the museum cafe"],
-     "visit": "30 min–1 hour",
-     "tip": "Works are not permanently on display and the museum closes between exhibitions.",
-     "hours": "Tue–Fri 11:00–17:00; weekends 10:00–17:00", "fee": "¥600",
-     "sources": ["https://www.gotokyo.org/en/spot/998/index.html", "https://www.yamasa.com/musee/"]},
-    {"id": "w819161140", "verdict": "skip", "skip": "small local museum"},
-    {"id": "w160074497", "verdict": "worth", "name": "Ginza Lion Nanachome Building", "local": "銀座ライオン七丁目ビル", "cat": "historic",
-     "img": "Ginza lion building 2014.jpg", "why": "Japan's oldest beer hall, opened in 1934, keeps its German-style interior of brick, barley pillars and foam-shaped lights intact.",
-     "do": ["Drink draught beer under the foam pendant lights", "Look at the glass mosaic mural behind the bar", "Eat German beer-hall dishes at long tables"],
-     "visit": "30 min–1 hour",
-     "tip": "The first-floor beer hall is the draw; other floors hold restaurants.",
-     "sources": ["https://www.timeout.com/tokyo/news/ginza-lion-building-is-the-oldest-beer-hall-in-japan-and-its-now-heritage-listed-120221", "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"]},
-    {"id": null, "verdict": "gem", "name": "Tsukishima Monja Street", "local": "月島もんじゃストリート", "cat": "food",
-     "lat": 35.662699, "lon": 139.780291, "coords": "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
-     "img": "Tsukishima Monja Street (Nakadori Street), Tokyo; January 2017 (01).jpg", "why": "Around 80 monjayaki counters crowd Nishinaka-dori, where diners cook the runny Tokyo pancake on tabletop griddles.",
-     "do": ["Cook your own monjayaki on the table griddle", "Stroll Nishinaka-dori at early evening", "Buy tsukudani in nearby Tsukudajima lanes"],
-     "best": "Early evening, when the street closes to traffic", "visit": "1–2 hours",
-     "tip": "Protect clothing from grill smells; plastic bags are provided at counters.",
-     "sources": ["https://www.japan-guide.com/e/e3015.html", "https://www.timeout.com/tokyo/restaurants/tsukishima-monja-street", "https://en.wikivoyage.org/wiki/Tokyo/Chuo"]},
-    {"id": null, "qid": "Q11508322", "verdict": "worth", "name": "Ningyocho", "local": "人形町", "cat": "neighborhood",
-     "lat": 35.685525, "lon": 139.783011, "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11508322.json",
-     "img": "Nihonbashi Ningyocho-1.jpg", "why": "Old shitamachi lanes south of Nihonbashi hold sweet shops, doll makers and restaurants around Amazake Yokocho.",
-     "do": ["Walk Amazake Yokocho from Ningyocho to Meiji-za", "Snack along the old shopping street lanes", "Visit Suitengu and Koami shrines nearby"],
-     "visit": "Half a day",
-     "sources": ["https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo", "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi"]},
-    {"id": null, "qid": "Q217475", "verdict": "worth", "name": "Tokyo Stock Exchange", "local": "東京証券取引所", "cat": "museum",
-     "lat": 35.682583, "lon": 139.778889, "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q217475.json",
-     "img": "Tokyo Stock Exchange.JPG", "why": "A free visitors gallery looks over the TSE Arrows trading floor, with exhibits on the history of Japan's securities market.",
-     "do": ["Watch trading from the visitors gallery above", "Use the free English smartphone audio guide", "Join a guided tour for the stock trading game"],
-     "visit": "30 min–1 hour",
-     "tip": "Self-guided visits need no booking, but large luggage is refused at entry.",
-     "hours": "Mon–Fri 9:00–16:30, entry to 16:00", "fee": "Free",
-     "sources": ["https://www.japan-guide.com/e/e3033.html", "https://www.jpx.co.jp/english/corporate/learning/tour/arrows/index.html", "https://en.wikivoyage.org/wiki/Tokyo/Chuo"]},
-    {"id": null, "qid": "Q80507676", "verdict": "worth", "name": "Ginza Sony Park", "local": "銀座ソニーパーク", "cat": "nature",
-     "lat": 35.672083, "lon": 139.763167, "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q80507676.json",
-     "img": "Ginza Sony Park.jpg", "why": "A low-rise urban park on the old Sony Building site links basement concourses to a rooftop deck by staggered promenade floors.",
-     "do": ["Walk the vertical promenade from basement to roof", "Rest on wooden decks and the rooftop floor", "See rotating exhibitions and pop-up events"],
-     "visit": "30 min–1 hour",
-     "tip": "Basement levels connect directly to Ginza Station concourses.",
-     "sources": ["https://www.ginzasonypark.com/e/about/", "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html", "https://lonelyplanet.com/destinations/japan/tokyo/ginza-tsukiji"]},
-    {"id": null, "verdict": "gem", "name": "Konparu-yu", "local": "金春湯", "cat": "entertainment",
-     "lat": 35.668611, "lon": 139.761329, "coords": "http://konparuyu.com/guide1.html",
-     "why": "A Ginza bathhouse opened in 1863 where bathers soak facing Kutani tile carp, seasonal flowers and birds.",
-     "do": ["Soak in the warm and 42-degree baths", "View the Kutani tile mural from the tub", "Check for flowers floated in the baths"],
-     "best": "Afternoon or evening; closed Sundays and holidays", "visit": "30 min–1 hour",
-     "tip": "Reception ends 45 minutes before closing.",
-     "hours": "14:00–22:00, Sat 14:00–20:00; closed Sun and holidays", "fee": "¥600",
-     "sources": ["https://www.timeout.com/tokyo/health-and-beauty/konparu-yu", "http://konparuyu.com/guide1.html"]},
-    {"id": null, "qid": "Q4410410", "verdict": "worth", "name": "Meiji-za", "local": "明治座", "cat": "entertainment",
-     "lat": 35.687967, "lon": 139.78688, "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q4410410.json",
-     "img": "Meijiza20111225.jpg", "why": "Tokyo's oldest theatre, now in a modern office building, stages period and contemporary plays behind a teamLab digital curtain.",
-     "do": ["See the teamLab digital front curtain before the show", "Watch a period or contemporary play", "Arrive via Hamacho and walk Amazake Yokocho"],
-     "visit": "2–3 hours",
-     "sources": ["https://www.timeout.com/tokyo/theatre/meiji-za", "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"]},
-    {"id": null, "qid": "Q4410425", "verdict": "worth", "name": "Shinbashi Enbujo Theater", "local": "新橋演舞場", "cat": "entertainment",
-     "lat": 35.666913, "lon": 139.767007, "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q4410425.json",
-     "img": "Shinbashi Enbujo Theatre 2010 05a.JPG", "why": "A 1925 Higashi-Ginza theatre built for Shinbashi geisha still hosts kabuki, Shinpa plays and the May Azuma Odori dance.",
-     "do": ["Watch kabuki or Shinpa in the 1,400-seat hall", "See Shinbashi geisha dance the Azuma Odori in May", "Eat a theatre bento during intermission"],
-     "best": "May for the four-day Azuma Odori", "visit": "2–3 hours",
-     "sources": ["https://www.gltjp.com/en/directory/item/14116/", "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"]},
-    {"id": null, "qid": "Q11572349", "verdict": "worth", "name": "Tamahide", "local": "玉ひで", "cat": "food",
-     "lat": 35.684967, "lon": 139.782925, "coords": "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
-     "img": "Tamahide established 1760 (3767875820).jpg", "why": "A chicken-and-egg rice bowl place trading since 1760 draws queues for its lunchtime oyakodon in Ningyocho.",
-     "do": ["Order oyakodon at lunchtime only", "Join the queue before the lunch rush", "Walk Ningyocho lanes after eating"],
-     "visit": "1 hour",
-     "tip": "Oyakodon is lunchtime only and queues can reach two hours.",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Chuo", "https://www.timeout.com/tokyo/restaurants/tamahide"]},
-    {"id": null, "qid": "Q11567697", "verdict": "worth", "name": "Rengatei", "local": "煉瓦亭", "cat": "food",
-     "lat": 35.672711, "lon": 139.766017, "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11567697.json",
-     "img": "Ginza Restaurant Renga tei (01).jpg", "why": "Ginza's 1895 Western-style restaurant is credited with pork cutlets, omu-rice and hayashi rice, classics of yoshoku cooking.",
-     "do": ["Order the original pork cutlet plate", "Try omu-rice and hayashi rice classics", "Go for lunch or dinner Monday to Saturday"],
-     "visit": "1 hour",
-     "tip": "Closed Sundays; lunch ends at 15:00 and dinner starts at 17:30.",
-     "hours": "Lunch 11:15–15:00, dinner 17:30–21:00; closed Sun",
-     "sources": ["https://www.ginza.jp/en/shop/page/34", "https://en.wikivoyage.org/wiki/Tokyo/Ginza"]},
-    {"id": null, "qid": "Q21019118", "verdict": "worth", "name": "Taimeiken", "local": "たいめいけん", "cat": "food",
-     "lat": 35.684444, "lon": 139.775167, "coords": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%84%E3%82%81%E3%81%84%E3%81%91%E3%82%93",
-     "img": "Taimeiken nihonbashi tokyo 2014.jpg", "why": "A pioneering Western-style restaurant from 1931 serves the film-inspired tampopo omurice, mild curry and borsch sides.",
-     "do": ["Order tampopo omurice with soft omelette top", "Try mild curry with coleslaw or borsch", "Eat on the ground floor or upstairs dining rooms"],
-     "visit": "1 hour",
-     "sources": ["https://www.timeout.com/tokyo/restaurants/taimeiken", "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi"]},
-    {"id": null, "qid": "Q115468284", "verdict": "worth", "name": "Ningyocho Imahan", "local": "人形町今半", "cat": "food",
-     "img": "Ningyocho imahan head store 2014.jpg", "why": "Sukiyaki and shabu-shabu house in Ningyocho, from a beef hotpot firm founded in 1895 and opened on this street in 1952.",
-     "do": ["Eat sukiyaki or shabu-shabu at the main store", "Book at least three days ahead online", "Remove shoes on entry, as staff direct"],
-     "visit": "1–2 hours",
-     "tip": "Reservation only, with online prepayment at least three days ahead.",
-     "hours": "Mon–Fri 11:00–15:00 and 17:00–22:00; weekends from 11:00",
-     "sources": ["https://imahan-tokyo.com/official/story/", "https://imahan-tokyo.com/official/honten/", "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"]},
-    {"id": null, "qid": "Q11635013", "verdict": "worth", "name": "Shiseido Parlour", "local": "資生堂パーラー", "cat": "food",
-     "lat": 35.668556, "lon": 139.761893, "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11635013.json",
-     "img": "Shiseido Parlour 2019.jpg", "why": "Japan's first soda fountain of 1902 grew into a Ginza cafe-restaurant famed for strawberry parfait and a 1931 meat croquette.",
-     "do": ["Order the crown-style strawberry parfait", "Try the meat croquette invented in 1931", "Sit in the Salon de Cafe at the founding site"],
-     "visit": "30 min–1 hour",
-     "sources": ["https://parlour.shiseido.co.jp/en/history/", "https://en.wikivoyage.org/wiki/Tokyo/Ginza"]}
-  ]
+ "city": "tokyo",
+ "area": "chuo",
+ "places": [
+  {
+   "id": "Q1033333",
+   "verdict": "essential",
+   "name": "Hama-rikyū Gardens",
+   "local": "浜離宮恩賜庭園",
+   "cat": "nature",
+   "why": "Tidal seawater ponds and a teahouse on an island sit in a 17th-century shogun garden, now ringed by Shiodome towers.",
+   "do": [
+    "Drink green tea and sweets at the island teahouse",
+    "Walk the seawater pond as tides change the level",
+    "See plum, cherry and maple colour in season"
+   ],
+   "best": "Late November to early December for maple colour",
+   "visit": "1–2 hours",
+   "tip": "Entry is until 16:30 and the garden closes at 17:00.",
+   "hours": "9:00–17:00, entry to 16:30; closed Dec 29–Jan 1",
+   "fee": "¥300",
+   "sources": [
+    "https://www.japan-guide.com/e/e3025.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/tsukiji/index.html"
+   ]
+  },
+  {
+   "id": "Q746052",
+   "verdict": "essential",
+   "name": "Ginza",
+   "local": "銀座",
+   "cat": "neighborhood",
+   "why": "Tokyo's premier upmarket shopping and dining district spreads from the Ginza 4-chome crossing, with Chuo-dori closed to traffic on weekend afternoons.",
+   "do": [
+    "Walk car-free Chuo-dori on weekend afternoons",
+    "Browse department stores and flagship boutiques",
+    "Watch a single act at Kabukiza in Higashi-Ginza"
+   ],
+   "best": "Weekend afternoons for the pedestrian zone",
+   "visit": "Half a day",
+   "tip": "Weekend road closure runs noon to 18:00, to 17:00 October to March.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3005.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Ginza"
+   ]
+  },
+  {
+   "id": "Q943255",
+   "verdict": "worth",
+   "name": "Tsukiji Hongwan-ji",
+   "local": "築地本願寺",
+   "cat": "religious",
+   "why": "South Asian stone carving, lotus motifs and minarets give this 1930s Jodo Shinshu temple a form unlike other Tokyo temples.",
+   "do": [
+    "See the lotus stained glass and pipe organ inside",
+    "Visit on a Saturday evening for the English service",
+    "Try the on-site cafe after the market"
+   ],
+   "best": "Morning prayers, or Saturday evening",
+   "visit": "30 min–1 hour",
+   "tip": "Free monthly lunchtime concerts are listed on the temple website.",
+   "hours": "6:00–16:00; varies by facility",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/12/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+    "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"
+   ]
+  },
+  {
+   "id": "Q859471",
+   "verdict": "essential",
+   "name": "Tsukiji Outer Market",
+   "local": "築地場外市場",
+   "cat": "food",
+   "why": "Market lanes beside the former wholesale site sell fresh fish, produce, knives and tableware, with sushi counters opening through the morning.",
+   "do": [
+    "Eat sushi for breakfast at a market counter",
+    "Browse knives, seaweed and seafood stalls",
+    "Watch a whole tuna being filleted"
+   ],
+   "best": "Early morning, before shops close in early afternoon",
+   "visit": "2–3 hours",
+   "tip": "Most shops close Sundays, holidays and some Wednesdays.",
+   "hours": "Typically 5:00–14:00; varies by shop",
+   "sources": [
+    "https://www.japan-guide.com/e/e3021.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/tsukiji/index.html"
+   ]
+  },
+  {
+   "id": "Q1141952",
+   "verdict": "worth",
+   "name": "Nihonbashi",
+   "local": "日本橋",
+   "cat": "neighborhood",
+   "why": "Edo merchant streets around the 1911 stone bridge keep old shops, shrines and small museums near the river landing for boat trips.",
+   "do": [
+    "Cross Nihonbashi Bridge, kilometre zero for roads",
+    "Ride a river boat from near the bridge",
+    "Browse craft and food shops off Chuo-dori"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Boats from Nihonbashi run to the Sumida River, an old goods route.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3033.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   ]
+  },
+  {
+   "id": "Q100930819",
+   "verdict": "worth",
+   "name": "Nihonbashi Bridge",
+   "local": "日本橋",
+   "cat": "historic",
+   "why": "1911 stone bridge marking kilometre zero for roads from Tokyo, one of the few historic bridges remaining in the city.",
+   "do": [
+    "Cross Nihonbashi Bridge on foot",
+    "Find the kilometre-zero marker on the bridge"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+    "https://www.japan-guide.com/e/e3033.html"
+   ]
+  },
+  {
+   "id": "Q1249041",
+   "verdict": "skip",
+   "skip": "station-side office and mall district"
+  },
+  {
+   "id": "Q864700",
+   "verdict": "gem",
+   "name": "Mitsui Memorial Museum",
+   "local": "三井記念美術館",
+   "cat": "museum",
+   "why": "Tea ceremony utensils, Noh costumes, swords and paintings from the Mitsui family fill galleries inside the historic Mitsui Main Building.",
+   "do": [
+    "See tea ceremony utensils and Noh costumes",
+    "Ride the lift from the tower atrium to floor 7",
+    "Look for a reconstructed teahouse in exhibitions"
+   ],
+   "visit": "1–2 hours",
+   "tip": "There is no permanent exhibition, so check the current show first.",
+   "hours": "10:00–17:00, entry to 16:30; closed Mon",
+   "fee": "¥1,200–¥1,500 by exhibition",
+   "sources": [
+    "https://www.japan-guide.com/e/e3033.html",
+    "https://www.mitsui-museum.jp/english/english.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   ]
+  },
+  {
+   "id": "Q3082575",
+   "verdict": "worth",
+   "name": "Kabukiza Theater",
+   "local": "歌舞伎座",
+   "cat": "entertainment",
+   "why": "Single acts of one to two hours make Japan's classic kabuki theatre feasible for a first visit, with same-day seats sold at the door.",
+   "do": [
+    "Buy a same-day ticket for a single act",
+    "Watch kabuki from fourth-floor single-act seats",
+    "Eat a bento bought near the theatre first"
+   ],
+   "best": "A performance day; shows run almost every day",
+   "visit": "1–2 hours for a single act",
+   "tip": "Full-programme tickets need advance booking; single acts are sold on the day.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3005.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Ginza",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html"
+   ]
+  },
+  {
+   "id": "Q1795217",
+   "verdict": "skip",
+   "skip": "office district streets"
+  },
+  {
+   "id": "Q11284141",
+   "verdict": "skip",
+   "dup": "Q11284141"
+  },
+  {
+   "id": "Q11603476",
+   "verdict": "worth",
+   "name": "Old Cathedral of St. Joseph",
+   "local": "築地教会",
+   "cat": "religious",
+   "why": "A neoclassical facade with six Doric columns marks Tokyo's first Catholic church, rebuilt in 1927 after the Great Kanto earthquake.",
+   "do": [
+    "Look at the Greek-temple style columned facade",
+    "Stand on the Tsukiji foreign settlement site",
+    "Combine with Hongwan-ji and the outer market"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Cathedral_of_St._Joseph,_Tokyo"
+   ]
+  },
+  {
+   "id": "Q4844361",
+   "verdict": "skip",
+   "skip": "ordinary bridge"
+  },
+  {
+   "id": "Q3080489",
+   "verdict": "skip",
+   "skip": "ordinary bridge"
+  },
+  {
+   "id": "Q107488785",
+   "verdict": "skip",
+   "dup": "Q913808"
+  },
+  {
+   "id": "Q913808",
+   "verdict": "worth",
+   "name": "Artizon Museum",
+   "local": "アーティゾン美術館",
+   "cat": "museum",
+   "why": "Timed-entry exhibitions from the Ishibashi Foundation collection fill galleries above Museum Tower Kyobashi, five minutes from Tokyo Station.",
+   "do": [
+    "Book a timed entry slot online before visiting",
+    "See a rotating collection or special exhibition",
+    "Visit the museum cafe and shop"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Tickets are reservation-based with a specified date and time.",
+   "hours": "10:00–18:00, Fri to 20:00; closed Mon",
+   "sources": [
+    "https://www.artizon.museum/en/user-guide",
+    "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
+   ]
+  },
+  {
+   "id": "Q11549876",
+   "verdict": "skip",
+   "skip": "ordinary bridge"
+  },
+  {
+   "id": "Q28685888",
+   "verdict": "worth",
+   "name": "Ginza Six",
+   "local": "銀座シックス",
+   "cat": "view",
+   "why": "Rooftop garden, a large art bookshop, a basement Noh theatre and food floors sit in Ginza's largest shopping complex.",
+   "do": [
+    "Rest in the rooftop garden",
+    "Browse the Tsutaya art publications bookshop",
+    "Look for the basement Noh theatre"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.japan-guide.com/e/e3005.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"
+   ]
+  },
+  {
+   "id": "Q51371009",
+   "verdict": "worth",
+   "name": "National Film Archive of Japan",
+   "local": "国立映画アーカイブ",
+   "cat": "museum",
+   "why": "Daily classic film screenings in two small cinemas come with a gallery on Japanese cinema history and a specialist library.",
+   "do": [
+    "Watch a classic film in the OZU theatre",
+    "See a film-history exhibition in the 7F gallery",
+    "Browse the specialist film library"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Screenings and gallery shows change often; the archive closes between programmes.",
+   "hours": "Gallery 11:00–18:30; closed Mon",
+   "fee": "Films ¥520; gallery ¥250",
+   "sources": [
+    "https://www.nfaj.go.jp/english/visit/goriyou/"
+   ]
+  },
+  {
+   "id": "Q3503320",
+   "verdict": "worth",
+   "name": "Suitengū",
+   "local": "水天宮",
+   "cat": "religious",
+   "why": "Dog-day queues of expectant families give this safe-childbirth shrine a local life unlike ordinary sightseeing shrines.",
+   "do": [
+    "Rub the zodiac sign on the Kodakara Inu dog statue",
+    "See the kappa statue holding baby kappa",
+    "Buy a cotton belly-band amulet at the counter"
+   ],
+   "best": "A weekday that is not a dog day",
+   "visit": "30 min",
+   "tip": "Give praying families space and avoid photography during prayers.",
+   "hours": "Gates 7:00–18:00; amulet counter 8:00–18:00",
+   "sources": [
+    "https://everythingtokyo.jp/suitengu-shrine/",
+    "https://www.suitengu.or.jp/"
+   ]
+  },
+  {
+   "id": "Q11481526",
+   "verdict": "skip",
+   "skip": "ordinary bridge"
+  },
+  {
+   "id": "Q865607",
+   "verdict": "worth",
+   "name": "Currency Museum of the Bank of Japan",
+   "local": "貨幣博物館",
+   "cat": "museum",
+   "why": "Coins and notes from Japan's first currency to modern yen fill a free Bank of Japan museum across from the bank's historic head office.",
+   "do": [
+    "Trace Japanese currency from ancient coins onward",
+    "Use the English audio guide on a phone",
+    "Visit free next to Mitsukoshimae Station"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Entry stops at 16:00; the museum closes on Mondays except holidays.",
+   "hours": "9:30–16:30, entry to 16:00; closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3033.html",
+    "https://www.imes.boj.or.jp/cm/english/"
+   ]
+  },
+  {
+   "id": "Q106852453",
+   "verdict": "worth",
+   "name": "Koami Shrine",
+   "local": "小網神社",
+   "cat": "religious",
+   "why": "A money-washing well for wealth luck stands beside one of Nihonbashi's last prewar wooden shrine halls, built in 1929.",
+   "do": [
+    "Wash coins at the Tokyo Zeni-arai Benten well",
+    "Look up at the rising and falling dragon carvings",
+    "Walk the Nihonbashi Seven Lucky Gods route"
+   ],
+   "best": "Early weekday morning, before queues form",
+   "visit": "30 min",
+   "tip": "Keep washed money in a wallet as seed money, and expect queues on lucky days.",
+   "hours": "Grounds open all day; counter 9:00–17:00",
+   "sources": [
+    "https://everythingtokyo.jp/koami-shrine/",
+    "https://www.koamijinja.or.jp/precinct/"
+   ]
+  },
+  {
+   "id": "Q63928990",
+   "verdict": "skip",
+   "dup": "Q746052"
+  },
+  {
+   "id": "Q11408792",
+   "verdict": "skip",
+   "skip": "ordinary bridge"
+  },
+  {
+   "id": "Q24876140",
+   "verdict": "worth",
+   "name": "GinzaNovo",
+   "local": "東急プラザ銀座",
+   "cat": "view",
+   "why": "Open rooftop terrace with landscaped seating and city views above Ginza shopping floors, especially popular at sunset.",
+   "do": [
+    "Watch the sunset from the rooftop terrace",
+    "Buy a drink for rooftop access",
+    "Browse shopping and dining floors"
+   ],
+   "visit": "30 min",
+   "tip": "Rooftop access requires one drink per person.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3005.html",
+    "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"
+   ]
+  },
+  {
+   "id": "Q11088946",
+   "verdict": "skip",
+   "skip": "ordinary road"
+  },
+  {
+   "id": "Q3335477",
+   "verdict": "worth",
+   "name": "Namiyoke Inari Shrine",
+   "local": "波除稲荷神社",
+   "cat": "religious",
+   "why": "The shrine guarding Tsukiji's reclaimed shore since 1659 keeps a giant lion head where visitors place wish sticks.",
+   "do": [
+    "Place a wish stick in the lion's mouth box",
+    "Visit during the June Tsukiji Lion Festival",
+    "Combine with the outer market lanes"
+   ],
+   "visit": "30 min",
+   "tip": "The main lion festival is held each June.",
+   "sources": [
+    "https://www.timeout.com/tokyo/attractions/namiyoke-inari-shrine",
+    "https://www.namiyoke.or.jp/",
+    "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"
+   ]
+  },
+  {
+   "id": "Q63148045",
+   "verdict": "worth",
+   "name": "Takarada Ebisu Shrine",
+   "local": "宝田恵比寿神社",
+   "cat": "religious",
+   "why": "Quiet Ebisu shrine hidden among houses and a parking lot in Nihonbashi, once counted among the Nihonbashi Seven Lucky Gods.",
+   "do": [
+    "Stop for a quick prayer with local worshippers",
+    "Visit for the Bettara-ichi festival on 19-20 October"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi",
+    "https://ja.wikipedia.org/wiki/%E5%AE%9D%E7%94%B0%E6%81%B5%E6%AF%94%E5%AF%BF%E7%A5%9E%E7%A4%BE"
+   ]
+  },
+  {
+   "id": "Q111948753",
+   "verdict": "skip",
+   "skip": "ordinary road"
+  },
+  {
+   "id": "Q11651343",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q85877420",
+   "verdict": "skip",
+   "skip": "ordinary community square"
+  },
+  {
+   "id": "Q11540893",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q118114706",
+   "verdict": "worth",
+   "name": "Fukutoku Shrine",
+   "local": "福徳神社",
+   "cat": "religious",
+   "why": "Tiny shrine founded in the 9th century and moved four times during redevelopment, now settled beside Coredo Muromachi among Nihonbashi towers.",
+   "do": [
+    "Pray at the shrine among the Nihonbashi towers",
+    "See the Yakuso Shrine on the same grounds"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi",
+    "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%BE%B3%E7%A5%9E%E7%A4%BE"
+   ]
+  },
+  {
+   "id": "Q106852580",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11381869",
+   "verdict": "worth",
+   "name": "Sumiyoshi Shrine",
+   "local": "住吉神社",
+   "cat": "religious",
+   "why": "Old lanes around this maritime guardian shrine preserve shitamachi atmosphere in otherwise rebuilt Tsukishima and Tsukuda.",
+   "do": [
+    "Pray at the shrine anchoring Tsukudajima lanes",
+    "Walk old back alleys of Tsukuda and Tsukishima",
+    "Head to Monja Street after the visit"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.japan-guide.com/e/e3015.html",
+    "https://www.sumiyoshijinja.or.jp/"
+   ]
+  },
+  {
+   "id": "Q42311550",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q139728288",
+   "verdict": "skip",
+   "skip": "company building"
+  },
+  {
+   "id": "Q116921556",
+   "verdict": "worth",
+   "name": "Art Aquarium Museum",
+   "local": "アートアクアリウム美術館 GINZA",
+   "cat": "museum",
+   "why": "Goldfish displays in Ginza Mitsukoshi present living fish as art installations in tanks styled with lanterns and seasonal flowers.",
+   "do": [
+    "See goldfish in styled tanks",
+    "Walk the seasonal displays"
+   ],
+   "visit": "1 hour",
+   "tip": "The Ginza exhibition ends in Mitsukoshi on 6 January 2027.",
+   "sources": [
+    "https://artaquarium.jp/news/detail/202610028346/",
+    "https://www.timeout.com/tokyo/things-to-do/the-biggest-tokyo-tourist-traps-ranked-and-where-you-should-go-instead"
+   ]
+  },
+  {
+   "id": "Q17224188",
+   "verdict": "skip",
+   "skip": "company museum; closes May 2027",
+   "sources": [
+    "https://kusuri-museum.com/"
+   ]
+  },
+  {
+   "id": "wv:ginzablossom",
+   "verdict": "skip",
+   "skip": "rental event hall"
+  },
+  {
+   "id": "wv:sanaibuilding",
+   "verdict": "skip",
+   "skip": "closed until 2027 rebuilding",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Ginza"
+   ]
+  },
+  {
+   "id": "n2018990111",
+   "verdict": "worth",
+   "name": "Nichido Art Gallery",
+   "local": "日動画廊",
+   "cat": "museum",
+   "why": "Well-known side-street gallery near Ginza Station exit B9, frequented by collectors from Europe and the United States.",
+   "do": [
+    "Browse paintings, photography and graphic design shows"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Ginza"
+   ]
+  },
+  {
+   "id": "n2019045933",
+   "verdict": "skip",
+   "skip": "small commercial gallery"
+  },
+  {
+   "id": "Q139495827",
+   "verdict": "worth",
+   "name": "Ramen Cooking Tokyo",
+   "local": "ラーメンクッキングトーキョー",
+   "cat": "entertainment",
+   "why": "English-only small-group class in Tsukishima where visitors prepare ramen and sushi over three hours, with three sake pairings.",
+   "do": [
+    "Prepare ramen and sushi in a small-group class",
+    "Taste three sake pairings with the dishes"
+   ],
+   "visit": "3 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   ]
+  },
+  {
+   "id": "Q109160363",
+   "verdict": "skip",
+   "skip": "small bridge museum"
+  },
+  {
+   "id": "Q109166065",
+   "verdict": "skip",
+   "skip": "small local museum"
+  },
+  {
+   "id": "Q116971619",
+   "verdict": "skip",
+   "dup": "Q3082575"
+  },
+  {
+   "id": "Q139822774",
+   "verdict": "skip",
+   "skip": "small ward history museum"
+  },
+  {
+   "id": "n10163996662",
+   "verdict": "skip",
+   "skip": "small local museum"
+  },
+  {
+   "id": "n11234854575",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n11234854582",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n11513601556",
+   "verdict": "skip",
+   "skip": "company showroom cafe"
+  },
+  {
+   "id": "n12199965389",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n12308555809",
+   "verdict": "worth",
+   "name": "Ibasen Ukiyo-e Museum",
+   "local": "伊場仙浮世絵ミュージアム",
+   "cat": "museum",
+   "img": "Ibasen-1.jpg",
+   "why": "Seasonal ukiyo-e shows and surviving Edo woodblocks fill a free gallery in the fan shop that published Kuniyoshi and Hiroshige prints.",
+   "do": [
+    "See seasonal ukiyo-e shows changed four times a year",
+    "Look at woodblocks that survived war and earthquake",
+    "Browse Edo fans and uchiwa in the shop"
+   ],
+   "visit": "30 min",
+   "tip": "Gallery hours follow the shop: Monday to Saturday, closed Sundays.",
+   "hours": "Mon–Sat 10:00–18:00; closed Sun",
+   "fee": "Free",
+   "sources": [
+    "https://umamibites.com/sightseeing/ibasen-ukiyoe-japanese-art-museum-tokyo",
+    "https://www.ibasen.co.jp/pages/gallery"
+   ]
+  },
+  {
+   "id": "n12767832234",
+   "verdict": "skip",
+   "skip": "temporary exhibitions only"
+  },
+  {
+   "id": "n1327305154",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n1420766180",
+   "verdict": "skip",
+   "skip": "small local museum"
+  },
+  {
+   "id": "n1420767886",
+   "verdict": "worth",
+   "name": "Kite Museum",
+   "local": "凧の博物館",
+   "cat": "museum",
+   "img": "Taimeiken 200306e.jpg",
+   "why": "Over 100 collected kites crowd a small museum room, from giant samurai woodblock designs to dried-leaf kites from overseas.",
+   "do": [
+    "Spot the giant samurai-print kite",
+    "See kites from Japan and other Asian countries",
+    "Pair the visit with Taimeiken in Nihonbashi"
+   ],
+   "visit": "30 min",
+   "tip": "Exhibit explanations are sparse; the display is a private collection on show.",
+   "sources": [
+    "https://www.timeout.com/tokyo/museums/kite-museum",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html"
+   ]
+  },
+  {
+   "id": "n14245163949",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n14257718301",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n2283943982",
+   "verdict": "skip",
+   "skip": "appointment-only company museum",
+   "sources": [
+    "https://www.iris1946-en.com/museum/"
+   ]
+  },
+  {
+   "id": "n3258775394",
+   "verdict": "worth",
+   "name": "Shiseido Gallery",
+   "local": "資生堂ギャラリー",
+   "cat": "museum",
+   "img": "Tokyo Ginza Shiseido Building.jpg",
+   "why": "Japan's oldest operating art gallery, opened in 1919, runs free contemporary exhibitions in a red Ricardo Bofill building in Ginza.",
+   "do": [
+    "See free contemporary solo and group exhibitions",
+    "Notice the tall red Bofill-designed building",
+    "Look for retrospectives and fashion-related shows"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Opening hours change between exhibitions, so check the schedule first.",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/125/index.html",
+    "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"
+   ]
+  },
+  {
+   "id": "n3258793182",
+   "verdict": "worth",
+   "name": "Ginza Graphic Gallery",
+   "local": "ギンザ・グラフィック・ギャラリー",
+   "cat": "museum",
+   "img": "Ginza Graphic Gallery, Tokyo - Apr 19, 2006.jpg",
+   "why": "Free rotating graphic-design exhibitions and a browsable design library fill the DNP gallery near Ginza Station.",
+   "do": [
+    "See bold poster and graphic-design exhibitions",
+    "Browse annuals and catalogues in the library",
+    "Check English exhibition information online"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Exhibitions change regularly and the gallery closes between shows.",
+   "hours": "Mon–Sat 11:00–19:00; closed Sun",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/186/index.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html"
+   ]
+  },
+  {
+   "id": "n4041178521",
+   "verdict": "skip",
+   "skip": "small corporate gallery"
+  },
+  {
+   "id": "n4999493525",
+   "verdict": "skip",
+   "skip": "minor rooftop garden"
+  },
+  {
+   "id": "n5161860624",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n5161860625",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n5412443691",
+   "verdict": "worth",
+   "name": "Caretta Shiodome Observation Deck",
+   "local": "46階展望スペース",
+   "cat": "view",
+   "img": "View of Ginza from Caretta Shiodome Sep 29, 2019.jpg",
+   "why": "The 46th-floor restaurants and bars of Caretta Shiodome look out over Tokyo Bay and the Shiodome skyline.",
+   "do": [
+    "Look out over Tokyo Bay from the 46th floor",
+    "Combine with the Ad Museum in the same building"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shiodome",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/shiodome-and-shimbashi/index.html"
+   ]
+  },
+  {
+   "id": "n5872601797",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n7638821147",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n8540191217",
+   "verdict": "skip",
+   "skip": "industry association centre"
+  },
+  {
+   "id": "n9194884405",
+   "verdict": "skip",
+   "skip": "small company museum, Wed and Sat only",
+   "sources": [
+    "https://machinagi.com/ishikawajima-museum-tsukuda/"
+   ]
+  },
+  {
+   "id": "n9210529918",
+   "verdict": "worth",
+   "name": "Seiko Museum Ginza",
+   "local": "セイコーミュージアム銀座",
+   "cat": "museum",
+   "why": "Six floors trace timekeeping from sundials to Seiko watches inside the clock-tower building at Ginza 4-chome.",
+   "do": [
+    "Walk floors from early timepieces to Grand Seiko",
+    "See the history of clocks beyond Seiko itself",
+    "Book the free timed entry in advance"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Admission is free but advance reservation is required.",
+   "hours": "10:30–18:00; closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3005.html",
+    "https://museum.seiko.co.jp/en/"
+   ]
+  },
+  {
+   "id": "w229426242",
+   "verdict": "worth",
+   "name": "Musée Hamaguchi Yōzō: Yamasa Collection",
+   "local": "ミュゼ浜口陽三・ヤマサコレクション",
+   "cat": "museum",
+   "why": "Colour mezzotints by the Yamasa heir who pioneered the technique in Paris hang in a converted soy-sauce warehouse.",
+   "do": [
+    "See rotating Hamaguchi and Minami Keiko exhibitions",
+    "Join a copperplate engraving class or event",
+    "Rest in the museum cafe"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Works are not permanently on display and the museum closes between exhibitions.",
+   "hours": "Tue–Fri 11:00–17:00; weekends 10:00–17:00",
+   "fee": "¥600",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/998/index.html",
+    "https://www.yamasa.com/musee/"
+   ]
+  },
+  {
+   "id": "w819161140",
+   "verdict": "skip",
+   "skip": "small local museum"
+  },
+  {
+   "id": "w160074497",
+   "verdict": "worth",
+   "name": "Ginza Lion Nanachome Building",
+   "local": "銀座ライオン七丁目ビル",
+   "cat": "historic",
+   "img": "Ginza lion building 2014.jpg",
+   "why": "Japan's oldest beer hall, opened in 1934, keeps its German-style interior of brick, barley pillars and foam-shaped lights intact.",
+   "do": [
+    "Drink draught beer under the foam pendant lights",
+    "Look at the glass mosaic mural behind the bar",
+    "Eat German beer-hall dishes at long tables"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "The first-floor beer hall is the draw; other floors hold restaurants.",
+   "sources": [
+    "https://www.timeout.com/tokyo/news/ginza-lion-building-is-the-oldest-beer-hall-in-japan-and-its-now-heritage-listed-120221",
+    "https://timeout.com/tokyo/things-to-do/best-things-to-do-in-ginza-besides-shopping"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Tsukishima Monja Street",
+   "local": "月島もんじゃストリート",
+   "cat": "food",
+   "lat": 35.662699,
+   "lon": 139.780291,
+   "coords": "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+   "img": "Tsukishima Monja Street (Nakadori Street), Tokyo; January 2017 (01).jpg",
+   "why": "Around 80 monjayaki counters crowd Nishinaka-dori, where diners cook the runny Tokyo pancake on tabletop griddles.",
+   "do": [
+    "Cook your own monjayaki on the table griddle",
+    "Stroll Nishinaka-dori at early evening",
+    "Buy tsukudani in nearby Tsukudajima lanes"
+   ],
+   "best": "Early evening, when the street closes to traffic",
+   "visit": "1–2 hours",
+   "tip": "Protect clothing from grill smells; plastic bags are provided at counters.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3015.html",
+    "https://www.timeout.com/tokyo/restaurants/tsukishima-monja-street",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q11508322",
+   "verdict": "worth",
+   "name": "Ningyocho",
+   "local": "人形町",
+   "cat": "neighborhood",
+   "lat": 35.685525,
+   "lon": 139.783011,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11508322.json",
+   "img": "Nihonbashi Ningyocho-1.jpg",
+   "why": "Old shitamachi lanes south of Nihonbashi hold sweet shops, doll makers and restaurants around Amazake Yokocho.",
+   "do": [
+    "Walk Amazake Yokocho from Ningyocho to Meiji-za",
+    "Snack along the old shopping street lanes",
+    "Visit Suitengu and Koami shrines nearby"
+   ],
+   "visit": "Half a day",
+   "sources": [
+    "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo",
+    "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q217475",
+   "verdict": "worth",
+   "name": "Tokyo Stock Exchange",
+   "local": "東京証券取引所",
+   "cat": "museum",
+   "lat": 35.682583,
+   "lon": 139.778889,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q217475.json",
+   "img": "Tokyo Stock Exchange.JPG",
+   "why": "A free visitors gallery looks over the TSE Arrows trading floor, with exhibits on the history of Japan's securities market.",
+   "do": [
+    "Watch trading from the visitors gallery above",
+    "Use the free English smartphone audio guide",
+    "Join a guided tour for the stock trading game"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Self-guided visits need no booking, but large luggage is refused at entry.",
+   "hours": "Mon–Fri 9:00–16:30, entry to 16:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3033.html",
+    "https://www.jpx.co.jp/english/corporate/learning/tour/arrows/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q80507676",
+   "verdict": "worth",
+   "name": "Ginza Sony Park",
+   "local": "銀座ソニーパーク",
+   "cat": "nature",
+   "lat": 35.672083,
+   "lon": 139.763167,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q80507676.json",
+   "img": "Ginza Sony Park.jpg",
+   "why": "A low-rise urban park on the old Sony Building site links basement concourses to a rooftop deck by staggered promenade floors.",
+   "do": [
+    "Walk the vertical promenade from basement to roof",
+    "Rest on wooden decks and the rooftop floor",
+    "See rotating exhibitions and pop-up events"
+   ],
+   "visit": "30 min–1 hour",
+   "tip": "Basement levels connect directly to Ginza Station concourses.",
+   "sources": [
+    "https://www.ginzasonypark.com/e/about/",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+    "https://lonelyplanet.com/destinations/japan/tokyo/ginza-tsukiji"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Konparu-yu",
+   "local": "金春湯",
+   "cat": "entertainment",
+   "lat": 35.668611,
+   "lon": 139.761329,
+   "coords": "http://konparuyu.com/guide1.html",
+   "why": "A Ginza bathhouse opened in 1863 where bathers soak facing Kutani tile carp, seasonal flowers and birds.",
+   "do": [
+    "Soak in the warm and 42-degree baths",
+    "View the Kutani tile mural from the tub",
+    "Check for flowers floated in the baths"
+   ],
+   "best": "Afternoon or evening; closed Sundays and holidays",
+   "visit": "30 min–1 hour",
+   "tip": "Reception ends 45 minutes before closing.",
+   "hours": "14:00–22:00, Sat 14:00–20:00; closed Sun and holidays",
+   "fee": "¥600",
+   "sources": [
+    "https://www.timeout.com/tokyo/health-and-beauty/konparu-yu",
+    "http://konparuyu.com/guide1.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q4410410",
+   "verdict": "worth",
+   "name": "Meiji-za",
+   "local": "明治座",
+   "cat": "entertainment",
+   "lat": 35.687967,
+   "lon": 139.78688,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q4410410.json",
+   "img": "Meijiza20111225.jpg",
+   "why": "Tokyo's oldest theatre, now in a modern office building, stages period and contemporary plays behind a teamLab digital curtain.",
+   "do": [
+    "See the teamLab digital front curtain before the show",
+    "Watch a period or contemporary play",
+    "Arrive via Hamacho and walk Amazake Yokocho"
+   ],
+   "visit": "2–3 hours",
+   "sources": [
+    "https://www.timeout.com/tokyo/theatre/meiji-za",
+    "https://timeout.com/tokyo/things-to-do/50-things-to-do-in-chuo"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q4410425",
+   "verdict": "worth",
+   "name": "Shinbashi Enbujo Theater",
+   "local": "新橋演舞場",
+   "cat": "entertainment",
+   "lat": 35.666913,
+   "lon": 139.767007,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q4410425.json",
+   "img": "Shinbashi Enbujo Theatre 2010 05a.JPG",
+   "why": "A 1925 Higashi-Ginza theatre built for Shinbashi geisha still hosts kabuki, Shinpa plays and the May Azuma Odori dance.",
+   "do": [
+    "Watch kabuki or Shinpa in the 1,400-seat hall",
+    "See Shinbashi geisha dance the Azuma Odori in May",
+    "Eat a theatre bento during intermission"
+   ],
+   "best": "May for the four-day Azuma Odori",
+   "visit": "2–3 hours",
+   "sources": [
+    "https://www.gltjp.com/en/directory/item/14116/",
+    "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q11572349",
+   "verdict": "worth",
+   "name": "Tamahide",
+   "local": "玉ひで",
+   "cat": "food",
+   "lat": 35.684967,
+   "lon": 139.782925,
+   "coords": "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+   "img": "Tamahide established 1760 (3767875820).jpg",
+   "why": "A chicken-and-egg rice bowl place trading since 1760 draws queues for its lunchtime oyakodon in Ningyocho.",
+   "do": [
+    "Order oyakodon at lunchtime only",
+    "Join the queue before the lunch rush",
+    "Walk Ningyocho lanes after eating"
+   ],
+   "visit": "1 hour",
+   "tip": "Oyakodon is lunchtime only and queues can reach two hours.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Chuo",
+    "https://www.timeout.com/tokyo/restaurants/tamahide"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q11567697",
+   "verdict": "worth",
+   "name": "Rengatei",
+   "local": "煉瓦亭",
+   "cat": "food",
+   "lat": 35.672711,
+   "lon": 139.766017,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11567697.json",
+   "img": "Ginza Restaurant Renga tei (01).jpg",
+   "why": "Ginza's 1895 Western-style restaurant is credited with pork cutlets, omu-rice and hayashi rice, classics of yoshoku cooking.",
+   "do": [
+    "Order the original pork cutlet plate",
+    "Try omu-rice and hayashi rice classics",
+    "Go for lunch or dinner Monday to Saturday"
+   ],
+   "visit": "1 hour",
+   "tip": "Closed Sundays; lunch ends at 15:00 and dinner starts at 17:30.",
+   "hours": "Lunch 11:15–15:00, dinner 17:30–21:00; closed Sun",
+   "sources": [
+    "https://www.ginza.jp/en/shop/page/34",
+    "https://en.wikivoyage.org/wiki/Tokyo/Ginza"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q21019118",
+   "verdict": "worth",
+   "name": "Taimeiken",
+   "local": "たいめいけん",
+   "cat": "food",
+   "lat": 35.684444,
+   "lon": 139.775167,
+   "coords": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%84%E3%82%81%E3%81%84%E3%81%91%E3%82%93",
+   "img": "Taimeiken nihonbashi tokyo 2014.jpg",
+   "why": "A pioneering Western-style restaurant from 1931 serves the film-inspired tampopo omurice, mild curry and borsch sides.",
+   "do": [
+    "Order tampopo omurice with soft omelette top",
+    "Try mild curry with coleslaw or borsch",
+    "Eat on the ground floor or upstairs dining rooms"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/taimeiken",
+    "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-nihonbashi"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q115468284",
+   "verdict": "worth",
+   "name": "Ningyocho Imahan",
+   "local": "人形町今半",
+   "cat": "food",
+   "img": "Ningyocho imahan head store 2014.jpg",
+   "why": "Sukiyaki and shabu-shabu house in Ningyocho, from a beef hotpot firm founded in 1895 and opened on this street in 1952.",
+   "do": [
+    "Eat sukiyaki or shabu-shabu at the main store",
+    "Book at least three days ahead online",
+    "Remove shoes on entry, as staff direct"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Reservation only, with online prepayment at least three days ahead.",
+   "hours": "Mon–Fri 11:00–15:00 and 17:00–22:00; weekends from 11:00",
+   "sources": [
+    "https://imahan-tokyo.com/official/story/",
+    "https://imahan-tokyo.com/official/honten/",
+    "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q11635013",
+   "verdict": "worth",
+   "name": "Shiseido Parlour",
+   "local": "資生堂パーラー",
+   "cat": "food",
+   "lat": 35.668556,
+   "lon": 139.761893,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11635013.json",
+   "img": "Shiseido Parlour 2019.jpg",
+   "why": "Japan's first soda fountain of 1902 grew into a Ginza cafe-restaurant famed for strawberry parfait and a 1931 meat croquette.",
+   "do": [
+    "Order the crown-style strawberry parfait",
+    "Try the meat croquette invented in 1931",
+    "Sit in the Salon de Cafe at the founding site"
+   ],
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://parlour.shiseido.co.jp/en/history/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Ginza"
+   ]
+  }
+ ]
 }

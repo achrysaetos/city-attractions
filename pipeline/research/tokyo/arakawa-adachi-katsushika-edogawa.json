@@ -1,259 +1,905 @@
 {
-  "city": "tokyo",
-  "area": "arakawa-adachi-katsushika-edogawa",
-  "places": [
-    {"id": "Q7413191", "verdict": "skip", "skip": "Former day-labourer district with no visitor sights"},
-    {"id": "Q1038727", "verdict": "gem", "name": "Kasai Rinkai Park", "local": "葛西臨海公園", "cat": "nature",
-     "why": "A reclaimed bayfront park built to restore Tokyo Bay habitat, with tidal flats, a bird sanctuary, beaches and lawns across the water from Tokyo Disney Resort.",
-     "do": ["Walk the trails and beaches facing Tokyo Bay", "Visit the Sea Bird Sanctuary marshes", "See sunset from the Crystal View observatory"],
-     "best": "Clear afternoons, when Mt Fuji can appear over the bay", "visit": "Half a day",
-     "tip": "Entry to the park is free; the aquarium and Ferris wheel charge separately.",
-     "sources": ["https://www.japan-guide.com/e/e3024.html", "https://www.gotokyo.org/en/destinations/eastern-tokyo/kasai/index.html", "https://en.wikivoyage.org/wiki/Tokyo/East"]},
-    {"id": "Q11424081", "verdict": "worth", "name": "Tokyo Metro Museum", "local": "地下鉄博物館", "cat": "museum",
-     "why": "Full-size old subway cars, a metro panorama and driving simulators show how Tokyo's underground railways grew, in a hall beneath Kasai Station.",
-     "do": ["Board full-size historic subway cars", "Try a train-driving simulator", "Watch the Metro Panorama demonstration"],
-     "best": "Tue–Sun, closed Mondays", "visit": "1 hour",
-     "tip": "Last admission is 16:30 and simulators finish at 16:40.",
-     "hours": "10:00–17:00, closed Mon", "fee": "Adult ¥220, child ¥100",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/East", "https://www.chikahaku.jp/en/musguide.html"]},
-    {"id": "Q11534647", "verdict": "worth", "name": "Shibamata", "local": "柴又", "cat": "neighborhood",
-     "why": "A shitamachi neighbourhood preserved around a temple approach of dango shops and river-fish restaurants, and the home town of Tora-san in the Otoko wa Tsurai yo films.",
-     "do": ["Snack along the Taishakuten approach street", "Visit Taishakuten and its wood carvings", "Walk to the Edogawa riverbank and ferry"],
-     "best": "Late morning, when the approach shops are open", "visit": "Half a day",
-     "tip": "All sights are within walking distance of Shibamata Station.",
-     "sources": ["https://www.japan-guide.com/e/e3047.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html", "https://en.wikivoyage.org/wiki/Tokyo/East"]},
-    {"id": "Q10895707", "verdict": "worth", "name": "Jōkan-ji", "local": "浄閑寺", "cat": "religious",
-     "why": "The cemetery of the Shin-Yoshihara pleasure quarter, where courtesans who died without family were buried and a memorial tower still stands.",
-     "do": ["See the Shin-Yoshihara memorial tower", "Find the Nagai Kafū poem monument", "Walk quietly through the temple cemetery"],
-     "visit": "20 min",
-     "tip": "This is an active temple and burial ground, so keep visits quiet and brief.",
-     "sources": ["https://www.city.arakawa.tokyo.jp/a020/foreign/en/240015.html", "https://en.wikipedia.org/wiki/J%C5%8Dkan-ji"]},
-    {"id": "Q901219", "verdict": "worth", "name": "Diamond and Flower Ferris Wheel", "local": "ダイヤと花の大観覧車", "cat": "entertainment",
-     "why": "A 117-metre wheel over Tokyo Bay whose cabins look toward Tokyo Disneyland and, on clear days, Mt Fuji, with diamond and flower light shows after dark.",
-     "do": ["Ride the full turn over Tokyo Bay", "Look for Mt Fuji on a clear day", "Ride after dark for the light show"],
-     "best": "Clear days and after dark", "visit": "30 min",
-     "tip": "Check for Wednesday closures, which vary by month.",
-     "hours": "10:00–19:00, to 20:00 weekends and holidays", "fee": "¥800",
-     "sources": ["https://www.japan-guide.com/e/e3024.html", "https://en.wikivoyage.org/wiki/Tokyo/East"]},
-    {"id": "Q11608171", "verdict": "worth", "name": "Nishiarai Daishi", "local": "總持寺", "cat": "religious",
-     "why": "One of the Kantō region's great Shingon temples, founded by tradition in 826 and busy year-round with seasonal festivals, flower displays and stalls on the approach.",
-     "do": ["Pray at the main hall and washing Jizō", "See seasonal flowers in the grounds", "Eat street snacks on the temple approach"],
-     "best": "The 21st of the month, a traditional festival day", "visit": "1 hour",
-     "tip": "Grounds hours are 9:00–16:30.",
-     "hours": "9:00–16:30",
-     "sources": ["https://www.gotokyo.org/en/spot/615/index.html", "https://en.wikivoyage.org/wiki/Tokyo/East", "https://www.adachikanko.net/en/recommend/nishiaraidaishi_hana"]},
-    {"id": "Q8193312", "verdict": "worth", "name": "Tokyo Budokan", "local": "東京武道館", "cat": "architecture",
-     "why": "A 1989 martial arts hall by Kijō Rokkaku, its diamond-patterned exterior meant to evoke a human-made mountain meeting sea and sky.",
-     "do": ["View the diamond-patterned exterior from Higashi-Ayase Park", "Pass through the hall's open passageway"],
-     "visit": "30 min",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/East", "https://spopita.jp/buraristadium/article03"]},
-    {"id": "Q17191904", "verdict": "worth", "name": "Arakawa Amusement Park", "local": "あらかわ遊園", "cat": "entertainment",
-     "why": "A small ward amusement park that reopened after renovation in 2022, with classic rides, an animal plaza and a cafe made from recycled trains.",
-     "do": ["Ride the renovated Ferris wheel and trains", "Meet animals in the Animal Plaza", "Play in the indoor playground and splash zone"],
-     "best": "On fine days with small children", "visit": "2–3 hours",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/nippori/index.html"]},
-    {"id": "Q11442008", "verdict": "skip", "skip": "Minor local shrine away from visitor routes"},
-    {"id": "Q29570077", "verdict": "gem", "name": "Shunkaen Bonsai Museum", "local": "春花園BONSAI美術館", "cat": "museum",
-     "why": "A bonsai garden built around a traditional house by master Kunio Kobayashi, holding over 1,000 trees in a courtyard and tokonoma alcoves.",
-     "do": ["Walk the bonsai courtyard garden", "See the old pine in front of the house", "Join a hands-on bonsai workshop"],
-     "visit": "1–2 hours",
-     "hours": "10:00–17:00, closed Mon",
-     "sources": ["https://en.wikipedia.org/wiki/Shunkaen_Bonsai_Museum", "https://www.gotokyo.org/en/workshop/sd032/index.html", "http://www.kunio-kobayashi.com/"]},
-    {"id": "Q3137192", "verdict": "worth", "name": "Shibamata Taishakuten", "local": "柴又帝釈天", "cat": "religious",
-     "why": "A Nichiren temple covered in unpainted wood carvings of Buddhist stories, with a paid inner hall, covered garden walkway and a 500-year-old dragon-shaped pine.",
-     "do": ["See the unpainted wood-carving gallery", "Walk the covered garden corridor", "Pray before the dragon-shaped pine"],
-     "best": "Morning, before the carving gallery closes at 16:00", "visit": "30–60 min",
-     "tip": "Temple grounds are free; the carving gallery and garden charge ¥400.",
-     "hours": "Gallery and garden 9:00–16:00", "fee": "Grounds free; gallery and garden ¥400",
-     "sources": ["https://www.japan-guide.com/e/e3047.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"]},
-    {"id": "Q3541303", "verdict": "worth", "name": "Mizumoto Park", "local": "水元公園", "cat": "nature",
-     "why": "The largest park in Tokyo's 23 wards, a waterside park of ponds, poplar avenues and canals whose iris garden fills with blooms each June.",
-     "do": ["Walk the pond and canal paths", "See the iris garden in June", "Look for birds in the sanctuary areas"],
-     "best": "June, during the iris festival", "visit": "2–3 hours",
-     "sources": ["https://www.gotokyo.org/en/spot/1114/index.html", "https://en.wikipedia.org/wiki/Mizumoto_Park"]},
-    {"id": "Q20043132", "verdict": "worth", "name": "Ichinoe Nanushi Yashiki", "local": "一之江名主屋敷", "cat": "historic",
-     "why": "The moated, thatched house of a village head family that developed Ichinoe, kept with its woods, garden and storehouse as it stood in the Edo period.",
-     "do": ["Walk through the thatched main house", "See the moat, woods and garden", "Ask the caretaker for an explanation"],
-     "visit": "30–60 min",
-     "tip": "Admission is ¥100 and the house closes on Mondays.",
-     "hours": "10:00–16:00, closed Mon", "fee": "¥100",
-     "sources": ["https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/nanushi-yashiki/info.html", "https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/nanushi-yashiki/visit.html"]},
-    {"id": "Q49509425", "verdict": "skip", "dup": "Q1038727"},
-    {"id": "Q11468823", "verdict": "worth", "name": "Yamamoto-tei", "local": "山本亭", "cat": "historic",
-     "why": "A 1920s merchant house mixing Japanese and Western rooms, set behind Taishakuten with a garden intended to be viewed over tea and sweets.",
-     "do": ["Take tea and sweets facing the garden", "See rooms mixing Japanese and Western styles"],
-     "visit": "20 min",
-     "tip": "Tea and sweets cost an additional fee.",
-     "hours": "9:00–17:00", "fee": "¥100; ¥550 with Tora-san Museum",
-     "sources": ["https://www.japan-guide.com/e/e3047.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"]},
-    {"id": "Q11488086", "verdict": "skip", "skip": "Single pine tree at a local temple"},
-    {"id": "Q42311898", "verdict": "skip", "skip": "Ordinary neighbourhood park"},
-    {"id": "Q99556555", "verdict": "gem", "name": "Yagiri no Watashi", "local": "矢切の渡し", "cat": "entertainment",
-     "why": "Tokyo's last traditional hand-rowed river crossing, poled across the Edogawa by a rower as it has been since the Edo period.",
-     "do": ["Cross the Edogawa by hand-rowed ferry", "Ride back and forth for the river crossing", "Walk the riverbank paths near the landing"],
-     "best": "Spring to autumn weekends, outside the winter weekday closure", "visit": "30 min",
-     "tip": "Boats may not run in bad weather or high water.",
-     "hours": "10:00–16:00", "fee": "¥300 one way",
-     "sources": ["https://www.japan-guide.com/e/e3047.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html", "https://en.wikivoyage.org/wiki/Tokyo/East"]},
-    {"id": "Q11394886", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q109927163", "verdict": "skip", "skip": "Minor local shrine"},
-    {"id": "Q42313037", "verdict": "skip", "skip": "Ordinary neighbourhood park"},
-    {"id": "Q11551063", "verdict": "worth", "name": "Edogawa Ward Natural Zoo", "local": "江戸川区自然動物園", "cat": "entertainment",
-     "why": "A free neighborhood zoo in Gyōsen Park with red pandas, penguins and prairie dogs, plus a petting corner for rabbits, guinea pigs, goats and sheep.",
-     "do": ["See red pandas, penguins and prairie dogs", "Meet rabbits and guinea pigs in the petting corner"],
-     "visit": "1 hour",
-     "hours": "10:00–16:30 Tue–Fri, 9:30–16:30 weekends and holidays, closed Mon", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/706/index.html", "https://www.gotokyo.org/en/destinations/eastern-tokyo/kasai/index.html"]},
-    {"id": "Q3193657", "verdict": "skip", "skip": "Minor local shrine"},
-    {"id": "Q6629688", "verdict": "skip", "skip": "Sports grounds and lawns"},
-    {"id": "Q21018928", "verdict": "worth", "name": "Katsushika Shibamata Tora-san Museum", "local": "葛飾柴又寅さん記念館", "cat": "museum",
-     "why": "A museum of the Otoko wa Tsurai yo films with stage sets and props, a model of 1950s Shibamata and exhibits on how the series was made.",
-     "do": ["See the film sets and props", "Find the 1950s Shibamata miniature", "Learn how the Tora-san films were made"],
-     "visit": "30–45 min",
-     "tip": "One ticket also covers the Yamada Yoji Museum next door.",
-     "hours": "9:00–17:00", "fee": "¥500 for both museums",
-     "sources": ["https://www.japan-guide.com/e/e3047.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"]},
-    {"id": "Q11632258", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q11596881", "verdict": "skip", "skip": "Minor local shrine"},
-    {"id": "Q11427321", "verdict": "gem", "name": "Horikiri Iris Garden", "local": "堀切菖蒲園", "cat": "nature",
-     "why": "The last restored garden from Horikiri's Edo-period iris gardens, planted with about 6,000 irises of some 200 varieties and free to enter.",
-     "do": ["See the iris beds at peak bloom", "Walk the garden bridges and paths", "Have tea at the Seikan-tei teahouse"],
-     "best": "Early to mid-June, during the iris festival", "visit": "1 hour",
-     "tip": "Entry is free and the garden closes only for New Year holidays.",
-     "hours": "9:00–17:00", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/860/index.html", "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html"]},
-    {"id": "Q97203464", "verdict": "skip", "skip": "Minor local shrine"},
-    {"id": "Q11618513", "verdict": "skip", "skip": "Working lock gate with no visitor facility"},
-    {"id": "Q11636941", "verdict": "worth", "name": "Adachi Park of Living Things", "local": "足立区生物園", "cat": "entertainment",
-     "why": "A part-park, part-petting-zoo with a butterfly greenhouse, guinea pig petting area and a large tank of tropical fish, begun as a firefly-raising facility.",
-     "do": ["Walk the butterfly greenhouse", "Pet guinea pigs in the petting area", "See fireflies at the early-summer festival"],
-     "visit": "1–2 hours",
-     "hours": "9:30–17:00 (16:30 in some seasons), closed Mon", "fee": "¥300",
-     "sources": ["https://www.gotokyo.org/en/spot/380/index.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/kita-senju/index.html"]},
-    {"id": "Q11486501", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q123309852", "verdict": "worth", "name": "Kiki's Museum of Literature", "local": "江戸川区角野栄子児童文学館", "cat": "museum",
-     "why": "A children's literature museum in a white Kengo Kuma building by Kasai Rinkai Park, with a Koriko town set, a four-screen theatre and a browsable library.",
-     "do": ["Step into the Koriko town set", "Watch the Black Cat Theatre screens", "Browse picture books in the library"],
-     "visit": "30–60 min",
-     "tip": "Entry is by timed reservation, up to two months ahead.",
-     "hours": "9:30–17:30, closed Tue", "fee": "Adult ¥700, child ¥300",
-     "sources": ["https://kikismuseum.jp/guide/", "https://kikismuseum.jp/"]},
-    {"id": "Q134972437", "verdict": "worth", "name": "Kochikame Museum", "local": "こち亀記念館", "cat": "museum",
-     "why": "A manga museum in a police-box exterior near Kameari Station, opened in 2025 to show items and experiences from the long-running Kochikame comic.",
-     "do": ["Explore the police-box themed floors", "See items from the Kochikame manga", "Walk to nearby Katori Shrine"],
-     "visit": "1 hour",
-     "sources": ["https://ja.wikipedia.org/wiki/こち亀記念館"]},
-    {"id": "Q11370961", "verdict": "worth", "name": "Kameari Park", "local": "亀有公園", "cat": "nature",
-     "why": "The park named in the Kochikame manga, with bronze statues of Ryo-san by the entrance and a bench statue for photos.",
-     "do": ["Pose with the Double Peace Ryo-san statue", "Sit beside the bench statue of Ryo-san", "See the Yoshino cherry trees in spring"],
-     "visit": "30 min",
-     "sources": ["https://www.gltjp.com/en/directory/item/11183/", "https://www.gotokyo.org/en/spot/1228/index.html"]},
-    {"id": "Q97206336", "verdict": "worth", "name": "Nanzōin Temple", "local": "南蔵院", "cat": "religious",
-     "why": "A temple known for its Shibare Jizō, where visitors tie a rope to pray for a wish and return to untie it when the wish comes true.",
-     "do": ["Tie a rope at the Shibare Jizō", "Untie a rope for a granted wish", "Walk the quiet temple grounds"],
-     "visit": "30 min",
-     "sources": ["https://ja.wikipedia.org/wiki/南蔵院_(葛飾区東水元)"]},
-    {"id": "Q11621071", "verdict": "skip", "skip": "Small ward museum, narrow interest"},
-    {"id": "Q11636983", "verdict": "skip", "skip": "Small ward museum"},
-    {"id": "w1058263149", "verdict": "skip", "skip": "Minor neighbourhood green space"},
-    {"id": "Q38277897", "verdict": "skip", "skip": "Small ward literature museum"},
-    {"id": "Q104698248", "verdict": "skip", "skip": "Small ward museum"},
-    {"id": "Q97706262", "verdict": "skip", "skip": "Small ward exhibition hall"},
-    {"id": "Q117424691", "verdict": "skip", "skip": "Small ward museum room"},
-    {"id": "Q109328756", "verdict": "skip", "skip": "Minor historic storehouse"},
-    {"id": "n13165487701", "verdict": "skip", "skip": "Small local viewing deck"},
-    {"id": "n1883764885", "verdict": "skip", "skip": "Small toy museum inside Haikara Yokocho"},
-    {"id": "n2245660356", "verdict": "skip", "skip": "Small river station with little for visitors"},
-    {"id": "n2965564826", "verdict": "worth", "name": "Sekido Museum of Art", "local": "石洞美術館", "cat": "museum", "img": "An overview of sekido museum of art senju tokyo 2014.jpg",
-     "why": "A hexagonal copper-roofed, brick-tiled building in Senju holding world ceramics, tea utensils, Buddhist sculpture, lacquer and bronze from one collector.",
-     "do": ["See ceramics and tea ware from around the world", "Look up at the hexagonal brick building", "Rest in the museum tea room"],
-     "visit": "1 hour",
-     "tip": "The museum closes for exhibition changes, so check dates before going.",
-     "hours": "10:00–17:00", "fee": "Adult ¥500, student ¥300",
-     "sources": ["https://sekido-museum.jp/", "https://sekido-museum.jp/about/"]},
-    {"id": "n4437654809", "verdict": "skip", "skip": "Small local display with no visitor museum"},
-    {"id": "n5199753933", "verdict": "skip", "skip": "Small private art museum"},
-    {"id": "n6358083142", "verdict": "skip", "skip": "Rakugo master's house museum, occasional events"},
-    {"id": "n6627388142", "verdict": "skip", "skip": "Small specialist museum"},
-    {"id": "n9311649428", "verdict": "skip", "skip": "Neighbourhood cafe, not a destination"},
-    {"id": "w177976247", "verdict": "worth", "name": "Yoji Yamada Museum", "local": "山田洋次ミュージアム", "cat": "museum",
-     "why": "Fourteen themed exhibits trace director Yoji Yamada's life and work next door to the Tora-san Museum, with film-set photos and documents spanning 50 years.",
-     "do": ["See photos and documents from Yamada film sets", "Watch trailers in the Shibamata Cinema corner", "Enter on the combined ticket with the Tora-san Museum"],
-     "visit": "30 min",
-     "tip": "Closed the third Tuesday of each month and for three days in December.",
-     "hours": "9:00–17:00", "fee": "¥500 (combined ticket)",
-     "sources": ["https://www.gotokyo.org/en/spot/1243/index.html", "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html", "https://www.japan-guide.com/e/e3047.html"]},
-    {"id": "w236559642", "verdict": "worth", "name": "Former Mikawashima Sewage Pumping Station", "local": "旧三河島汚水処分場喞筒場施設", "cat": "architecture", "img": "Kyu Mikawajima Osui Shobunjo Pump-jo Shisetsu.jpg",
-     "why": "Japan's first modern sewage pumping station, a red-brick 1922 plant whose grit chambers, vaulted sewer channels and pump hall survive as a national Important Cultural Property.",
-     "do": ["Tour the red-brick pump hall", "Descend into the old sewer channels", "See the grit chambers and screens"],
-     "visit": "90 min",
-     "tip": "Tours require a reservation in advance.",
-     "hours": "9:00–16:00, closed Tue and Fri", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/1072/index.html", "https://www.mlit.go.jp/sogoseisaku/region/infratourism/en/infralist/tokyo/index02.html"]},
-    {"id": "n13591485493", "verdict": "skip", "skip": "Minor gate near Jōkan-ji"},
-    {"id": "n13620097701", "verdict": "skip", "skip": "Ordinary neighbourhood greenway"},
-    {"id": "n13685941201", "verdict": "skip", "skip": "Ordinary neighbourhood greenway"},
-    {"id": "n2329499317", "verdict": "skip", "skip": "Minor historic storehouse in Senju"},
-    {"id": "n2329499494", "verdict": "skip", "skip": "Single inscribed stone at a local shrine"},
-    {"id": "n2332635667", "verdict": "skip", "skip": "Minor war memorial monument"},
-    {"id": null, "qid": "Q11324609", "verdict": "gem", "name": "Nippori Fabric Town", "local": "日暮里繊維街", "cat": "neighborhood", "img": "Nippori Fabric Street @ Tokyo (10621441695).jpg",
-     "lat": 35.728461, "lon": 139.774782, "coords": "https://www.wikidata.org/wiki/Q11324609",
-     "why": "About 90 fabric and sewing shops along a kilometre of street near Nippori Station, selling kimono cloth, buttons and notions to makers and hobbyists since the Taishō era.",
-     "do": ["Browse fabric shops from Nippori Station", "Buy buttons and sewing notions", "Look for traditional Japanese-motif cloth"],
-     "visit": "1–2 hours",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/nippori/index.html", "https://www.nippori-senigai.com/en/about/", "https://en.wikivoyage.org/wiki/Tokyo/East"]},
-    {"id": null, "qid": "Q4925165", "verdict": "worth", "name": "Tokyo Sea Life Park", "local": "葛西臨海水族園", "cat": "entertainment",
-     "lat": 35.64066, "lon": 139.862049, "coords": "https://www.openstreetmap.org/way/191044572",
-     "img": "Tokyo Sea Life Park Kasai-1.jpg",
-     "why": "An aquarium under a glass dome in Kasai Rinkai Park, centred on a 2,200-ton tank of Pacific bluefin tuna and one of Japan's largest penguin exhibits.",
-     "do": ["Watch bluefin tuna circle the main tank", "See penguins above and below the water", "Find Tokyo Bay and Ogasawara species"],
-     "visit": "1–2 hours",
-     "tip": "The aquarium closes on Wednesdays.",
-     "hours": "9:30–17:00, closed Wed", "fee": "¥700",
-     "sources": ["https://www.gotokyo.org/en/spot/52/index.html", "https://www.japan-guide.com/e/e3024.html"]},
-    {"id": null, "qid": "Q105699096", "verdict": "worth", "name": "Adachi Market", "local": "足立市場", "cat": "food", "img": "Adachi wholesale market tokyo 2014.jpg",
-     "lat": 35.740167, "lon": 139.800111, "coords": "https://www.wikidata.org/wiki/Q105699096",
-     "why": "Tokyo's dedicated wholesale fish market in Senju, where market days open the wholesale floor and the market's own restaurants serve morning and lunch crowds.",
-     "do": ["Buy fish and produce on market day", "Eat breakfast in the market restaurants", "Browse dried fish and processed foods"],
-     "best": "The second Saturday of odd months, for Adachi Market Day", "visit": "1–2 hours",
-     "tip": "Adachi Market Day is the second Saturday of odd months, in January on the third.",
-     "sources": ["https://adachi-shijyo.or.jp/", "https://en.japantravel.com/tokyo/tokyo-s-adachi-city-ward/60179"]},
-    {"id": null, "qid": "Q11405341", "verdict": "worth", "name": "Kita-Senju", "local": "北千住", "cat": "neighborhood", "img": "170824 Kita-Senju Tokyo Japan01s3.jpg",
-     "lat": 35.751678, "lon": 139.802139, "coords": "https://www.wikidata.org/wiki/Q11405341",
-     "why": "The first post town on the Nikkō road out of Edo, where Shukubamachi-dori and shotengai arcades still line up shops, izakaya and old houses near the station.",
-     "do": ["Walk Shukubamachi-dori shotengai", "Explore alleys and old merchant houses", "Eat and drink in the evening shotengai"],
-     "best": "Evening, when the shopping streets fill with diners", "visit": "2–3 hours",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/kita-senju/index.html"]},
-    {"id": null, "qid": "Q133567169", "verdict": "worth", "name": "Komatsugawa Senbon Sakura", "local": "小松川千本桜", "cat": "nature", "img": "Komatsugawa senbon zakura 2009.01.JPG",
-     "lat": 35.696017, "lon": 139.851207, "coords": "https://ja.wikipedia.org/wiki/小松川千本桜",
-     "why": "About a thousand cherry trees of some 30 varieties along two kilometres of Arakawa super-levee, planted as the embankment was rebuilt and celebrated at a spring festival.",
-     "do": ["Walk the cherry rows on the Arakawa levee", "Join the Komatsugawa Senbon Sakura festival", "See the riverside flower beds"],
-     "best": "Spring, during the Senbon Sakura festival", "visit": "1 hour",
-     "sources": ["https://www.city.edogawa.tokyo.jp/e016/sports/kankomidokoro/edogawa100/edogawarashisa/midori_kouen/008.html", "https://ja.wikipedia.org/wiki/小松川千本桜"]},
-    {"id": null, "qid": "Q142096273", "verdict": "worth", "name": "Shinkawa Senbon Sakura", "local": "新川千本桜", "cat": "nature", "img": "Shinkawa Edogawa City.jpg",
-     "why": "Some 718 cherry trees along three kilometres of the old Shinkawa salt canal, with a fire lookout, earthen walls and pleasure boats in blossom season.",
-     "do": ["Walk the canal banks under the cherries", "See the replica fire lookout and clay walls", "Take a blossom-season pleasure boat"],
-     "best": "Spring, when the canal banks are in bloom", "visit": "1 hour",
-     "sources": ["https://www.city.edogawa.tokyo.jp/e016/sports/kankomidokoro/edogawa100/edogawarashisa/mizube/047.html", "https://ja.wikipedia.org/wiki/新川千本桜"]},
-    {"id": null, "verdict": "worth", "name": "Shibamata Haikara Yokocho", "local": "柴又ハイカラ横丁", "cat": "neighborhood",
-     "lat": 35.757482, "lon": 139.875907, "coords": "https://www.openstreetmap.org/node/1883764885",
-     "why": "A retro side alley off Shibamata's approach with pinball machines, sideshow games, old sweets and Shōwa-era toys and snacks.",
-     "do": ["Play retro pinball and sideshow games", "Buy sweets and snacks from earlier decades", "Browse baseball and singer memorabilia"],
-     "visit": "30 min",
-     "sources": ["https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"]},
-    {"id": null, "qid": "Q85872174", "verdict": "worth", "name": "Tower Hall Funabori Observation Deck", "local": "タワーホール船堀展望室", "cat": "view", "img": "View from the Funabori Tower,Tokyo,Japan.jpg",
-     "lat": 35.684389, "lon": 139.864861, "coords": "https://www.wikidata.org/wiki/Q85872174",
-     "why": "The observation room of Tower Hall Funabori, 103 metres up a ward hall tower, with a 360-degree panorama over Edogawa and its rivers.",
-     "do": ["Ride the observation elevator to the top floor", "Look out over the Edogawa and Arakawa rivers", "Return after dark for the night view"],
-     "best": "Clear days, and evenings before 21:30", "visit": "30 min",
-     "tip": "The observation elevator runs from 9:00 to 21:30, weather permitting.",
-     "hours": "9:00–21:30 observation elevator",
-     "sources": ["https://www.towerhall.jp/facility/"]},
-    {"id": null, "verdict": "gem", "name": "Nomiya Yokochō", "local": "飲み屋横丁", "cat": "food",
-     "geocode": "北千住飲み屋横丁",
-     "why": "A less touristy yokocho in Kita-Senju packs traditional bars into a claustrophobic alley of small drinking shops.",
-     "do": ["Bar-hop the tiny traditional bars", "Eat skewers in the alley"],
-     "best": "Evenings", "visit": "1 hour",
-     "sources": ["https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"]}
-  ]
+ "city": "tokyo",
+ "area": "arakawa-adachi-katsushika-edogawa",
+ "places": [
+  {
+   "id": "Q7413191",
+   "verdict": "skip",
+   "skip": "Former day-labourer district with no visitor sights"
+  },
+  {
+   "id": "Q1038727",
+   "verdict": "gem",
+   "name": "Kasai Rinkai Park",
+   "local": "葛西臨海公園",
+   "cat": "nature",
+   "why": "A reclaimed bayfront park built to restore Tokyo Bay habitat, with tidal flats, a bird sanctuary, beaches and lawns across the water from Tokyo Disney Resort.",
+   "do": [
+    "Walk the trails and beaches facing Tokyo Bay",
+    "Visit the Sea Bird Sanctuary marshes",
+    "See sunset from the Crystal View observatory"
+   ],
+   "best": "Clear afternoons, when Mt Fuji can appear over the bay",
+   "visit": "Half a day",
+   "tip": "Entry to the park is free; the aquarium and Ferris wheel charge separately.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3024.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/kasai/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ]
+  },
+  {
+   "id": "Q11424081",
+   "verdict": "worth",
+   "name": "Tokyo Metro Museum",
+   "local": "地下鉄博物館",
+   "cat": "museum",
+   "why": "Full-size old subway cars, a metro panorama and driving simulators show how Tokyo's underground railways grew, in a hall beneath Kasai Station.",
+   "do": [
+    "Board full-size historic subway cars",
+    "Try a train-driving simulator",
+    "Watch the Metro Panorama demonstration"
+   ],
+   "best": "Tue–Sun, closed Mondays",
+   "visit": "1 hour",
+   "tip": "Last admission is 16:30 and simulators finish at 16:40.",
+   "hours": "10:00–17:00, closed Mon",
+   "fee": "Adult ¥220, child ¥100",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/East",
+    "https://www.chikahaku.jp/en/musguide.html"
+   ]
+  },
+  {
+   "id": "Q11534647",
+   "verdict": "worth",
+   "name": "Shibamata",
+   "local": "柴又",
+   "cat": "neighborhood",
+   "why": "A shitamachi neighbourhood preserved around a temple approach of dango shops and river-fish restaurants, and the home town of Tora-san in the Otoko wa Tsurai yo films.",
+   "do": [
+    "Snack along the Taishakuten approach street",
+    "Visit Taishakuten and its wood carvings",
+    "Walk to the Edogawa riverbank and ferry"
+   ],
+   "best": "Late morning, when the approach shops are open",
+   "visit": "Half a day",
+   "tip": "All sights are within walking distance of Shibamata Station.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3047.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ]
+  },
+  {
+   "id": "Q10895707",
+   "verdict": "worth",
+   "name": "Jōkan-ji",
+   "local": "浄閑寺",
+   "cat": "religious",
+   "why": "The cemetery of the Shin-Yoshihara pleasure quarter, where courtesans who died without family were buried and a memorial tower still stands.",
+   "do": [
+    "See the Shin-Yoshihara memorial tower",
+    "Find the Nagai Kafū poem monument",
+    "Walk quietly through the temple cemetery"
+   ],
+   "visit": "20 min",
+   "tip": "This is an active temple and burial ground, so keep visits quiet and brief.",
+   "sources": [
+    "https://www.city.arakawa.tokyo.jp/a020/foreign/en/240015.html",
+    "https://en.wikipedia.org/wiki/J%C5%8Dkan-ji"
+   ]
+  },
+  {
+   "id": "Q901219",
+   "verdict": "worth",
+   "name": "Diamond and Flower Ferris Wheel",
+   "local": "ダイヤと花の大観覧車",
+   "cat": "entertainment",
+   "why": "A 117-metre wheel over Tokyo Bay whose cabins look toward Tokyo Disneyland and, on clear days, Mt Fuji, with diamond and flower light shows after dark.",
+   "do": [
+    "Ride the full turn over Tokyo Bay",
+    "Look for Mt Fuji on a clear day",
+    "Ride after dark for the light show"
+   ],
+   "best": "Clear days and after dark",
+   "visit": "30 min",
+   "tip": "Check for Wednesday closures, which vary by month.",
+   "hours": "10:00–19:00, to 20:00 weekends and holidays",
+   "fee": "¥800",
+   "sources": [
+    "https://www.japan-guide.com/e/e3024.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ]
+  },
+  {
+   "id": "Q11608171",
+   "verdict": "worth",
+   "name": "Nishiarai Daishi",
+   "local": "總持寺",
+   "cat": "religious",
+   "why": "One of the Kantō region's great Shingon temples, founded by tradition in 826 and busy year-round with seasonal festivals, flower displays and stalls on the approach.",
+   "do": [
+    "Pray at the main hall and washing Jizō",
+    "See seasonal flowers in the grounds",
+    "Eat street snacks on the temple approach"
+   ],
+   "best": "The 21st of the month, a traditional festival day",
+   "visit": "1 hour",
+   "tip": "Grounds hours are 9:00–16:30.",
+   "hours": "9:00–16:30",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/615/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East",
+    "https://www.adachikanko.net/en/recommend/nishiaraidaishi_hana"
+   ]
+  },
+  {
+   "id": "Q8193312",
+   "verdict": "worth",
+   "name": "Tokyo Budokan",
+   "local": "東京武道館",
+   "cat": "architecture",
+   "why": "A 1989 martial arts hall by Kijō Rokkaku, its diamond-patterned exterior meant to evoke a human-made mountain meeting sea and sky.",
+   "do": [
+    "View the diamond-patterned exterior from Higashi-Ayase Park",
+    "Pass through the hall's open passageway"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/East",
+    "https://spopita.jp/buraristadium/article03"
+   ]
+  },
+  {
+   "id": "Q17191904",
+   "verdict": "worth",
+   "name": "Arakawa Amusement Park",
+   "local": "あらかわ遊園",
+   "cat": "entertainment",
+   "why": "A small ward amusement park that reopened after renovation in 2022, with classic rides, an animal plaza and a cafe made from recycled trains.",
+   "do": [
+    "Ride the renovated Ferris wheel and trains",
+    "Meet animals in the Animal Plaza",
+    "Play in the indoor playground and splash zone"
+   ],
+   "best": "On fine days with small children",
+   "visit": "2–3 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/nippori/index.html"
+   ]
+  },
+  {
+   "id": "Q11442008",
+   "verdict": "skip",
+   "skip": "Minor local shrine away from visitor routes"
+  },
+  {
+   "id": "Q29570077",
+   "verdict": "gem",
+   "name": "Shunkaen Bonsai Museum",
+   "local": "春花園BONSAI美術館",
+   "cat": "museum",
+   "why": "A bonsai garden built around a traditional house by master Kunio Kobayashi, holding over 1,000 trees in a courtyard and tokonoma alcoves.",
+   "do": [
+    "Walk the bonsai courtyard garden",
+    "See the old pine in front of the house",
+    "Join a hands-on bonsai workshop"
+   ],
+   "visit": "1–2 hours",
+   "hours": "10:00–17:00, closed Mon",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shunkaen_Bonsai_Museum",
+    "https://www.gotokyo.org/en/workshop/sd032/index.html",
+    "http://www.kunio-kobayashi.com/"
+   ]
+  },
+  {
+   "id": "Q3137192",
+   "verdict": "worth",
+   "name": "Shibamata Taishakuten",
+   "local": "柴又帝釈天",
+   "cat": "religious",
+   "why": "A Nichiren temple covered in unpainted wood carvings of Buddhist stories, with a paid inner hall, covered garden walkway and a 500-year-old dragon-shaped pine.",
+   "do": [
+    "See the unpainted wood-carving gallery",
+    "Walk the covered garden corridor",
+    "Pray before the dragon-shaped pine"
+   ],
+   "best": "Morning, before the carving gallery closes at 16:00",
+   "visit": "30–60 min",
+   "tip": "Temple grounds are free; the carving gallery and garden charge ¥400.",
+   "hours": "Gallery and garden 9:00–16:00",
+   "fee": "Grounds free; gallery and garden ¥400",
+   "sources": [
+    "https://www.japan-guide.com/e/e3047.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
+   ]
+  },
+  {
+   "id": "Q3541303",
+   "verdict": "worth",
+   "name": "Mizumoto Park",
+   "local": "水元公園",
+   "cat": "nature",
+   "why": "The largest park in Tokyo's 23 wards, a waterside park of ponds, poplar avenues and canals whose iris garden fills with blooms each June.",
+   "do": [
+    "Walk the pond and canal paths",
+    "See the iris garden in June",
+    "Look for birds in the sanctuary areas"
+   ],
+   "best": "June, during the iris festival",
+   "visit": "2–3 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1114/index.html",
+    "https://en.wikipedia.org/wiki/Mizumoto_Park"
+   ]
+  },
+  {
+   "id": "Q20043132",
+   "verdict": "worth",
+   "name": "Ichinoe Nanushi Yashiki",
+   "local": "一之江名主屋敷",
+   "cat": "historic",
+   "why": "The moated, thatched house of a village head family that developed Ichinoe, kept with its woods, garden and storehouse as it stood in the Edo period.",
+   "do": [
+    "Walk through the thatched main house",
+    "See the moat, woods and garden",
+    "Ask the caretaker for an explanation"
+   ],
+   "visit": "30–60 min",
+   "tip": "Admission is ¥100 and the house closes on Mondays.",
+   "hours": "10:00–16:00, closed Mon",
+   "fee": "¥100",
+   "sources": [
+    "https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/nanushi-yashiki/info.html",
+    "https://www.city.edogawa.tokyo.jp/e_bunkazai/bunkazai/nanushi-yashiki/visit.html"
+   ]
+  },
+  {
+   "id": "Q49509425",
+   "verdict": "skip",
+   "dup": "Q1038727"
+  },
+  {
+   "id": "Q11468823",
+   "verdict": "worth",
+   "name": "Yamamoto-tei",
+   "local": "山本亭",
+   "cat": "historic",
+   "why": "A 1920s merchant house mixing Japanese and Western rooms, set behind Taishakuten with a garden intended to be viewed over tea and sweets.",
+   "do": [
+    "Take tea and sweets facing the garden",
+    "See rooms mixing Japanese and Western styles"
+   ],
+   "visit": "20 min",
+   "tip": "Tea and sweets cost an additional fee.",
+   "hours": "9:00–17:00",
+   "fee": "¥100; ¥550 with Tora-san Museum",
+   "sources": [
+    "https://www.japan-guide.com/e/e3047.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
+   ]
+  },
+  {
+   "id": "Q11488086",
+   "verdict": "skip",
+   "skip": "Single pine tree at a local temple"
+  },
+  {
+   "id": "Q42311898",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q99556555",
+   "verdict": "gem",
+   "name": "Yagiri no Watashi",
+   "local": "矢切の渡し",
+   "cat": "entertainment",
+   "why": "Tokyo's last traditional hand-rowed river crossing, poled across the Edogawa by a rower as it has been since the Edo period.",
+   "do": [
+    "Cross the Edogawa by hand-rowed ferry",
+    "Ride back and forth for the river crossing",
+    "Walk the riverbank paths near the landing"
+   ],
+   "best": "Spring to autumn weekends, outside the winter weekday closure",
+   "visit": "30 min",
+   "tip": "Boats may not run in bad weather or high water.",
+   "hours": "10:00–16:00",
+   "fee": "¥300 one way",
+   "sources": [
+    "https://www.japan-guide.com/e/e3047.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ]
+  },
+  {
+   "id": "Q11394886",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q109927163",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q42313037",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11551063",
+   "verdict": "worth",
+   "name": "Edogawa Ward Natural Zoo",
+   "local": "江戸川区自然動物園",
+   "cat": "entertainment",
+   "why": "A free neighborhood zoo in Gyōsen Park with red pandas, penguins and prairie dogs, plus a petting corner for rabbits, guinea pigs, goats and sheep.",
+   "do": [
+    "See red pandas, penguins and prairie dogs",
+    "Meet rabbits and guinea pigs in the petting corner"
+   ],
+   "visit": "1 hour",
+   "hours": "10:00–16:30 Tue–Fri, 9:30–16:30 weekends and holidays, closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/706/index.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/kasai/index.html"
+   ]
+  },
+  {
+   "id": "Q3193657",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q6629688",
+   "verdict": "skip",
+   "skip": "Sports grounds and lawns"
+  },
+  {
+   "id": "Q21018928",
+   "verdict": "worth",
+   "name": "Katsushika Shibamata Tora-san Museum",
+   "local": "葛飾柴又寅さん記念館",
+   "cat": "museum",
+   "why": "A museum of the Otoko wa Tsurai yo films with stage sets and props, a model of 1950s Shibamata and exhibits on how the series was made.",
+   "do": [
+    "See the film sets and props",
+    "Find the 1950s Shibamata miniature",
+    "Learn how the Tora-san films were made"
+   ],
+   "visit": "30–45 min",
+   "tip": "One ticket also covers the Yamada Yoji Museum next door.",
+   "hours": "9:00–17:00",
+   "fee": "¥500 for both museums",
+   "sources": [
+    "https://www.japan-guide.com/e/e3047.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
+   ]
+  },
+  {
+   "id": "Q11632258",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11596881",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q11427321",
+   "verdict": "gem",
+   "name": "Horikiri Iris Garden",
+   "local": "堀切菖蒲園",
+   "cat": "nature",
+   "why": "The last restored garden from Horikiri's Edo-period iris gardens, planted with about 6,000 irises of some 200 varieties and free to enter.",
+   "do": [
+    "See the iris beds at peak bloom",
+    "Walk the garden bridges and paths",
+    "Have tea at the Seikan-tei teahouse"
+   ],
+   "best": "Early to mid-June, during the iris festival",
+   "visit": "1 hour",
+   "tip": "Entry is free and the garden closes only for New Year holidays.",
+   "hours": "9:00–17:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/860/index.html",
+    "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html"
+   ]
+  },
+  {
+   "id": "Q97203464",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q11618513",
+   "verdict": "skip",
+   "skip": "Working lock gate with no visitor facility"
+  },
+  {
+   "id": "Q11636941",
+   "verdict": "worth",
+   "name": "Adachi Park of Living Things",
+   "local": "足立区生物園",
+   "cat": "entertainment",
+   "why": "A part-park, part-petting-zoo with a butterfly greenhouse, guinea pig petting area and a large tank of tropical fish, begun as a firefly-raising facility.",
+   "do": [
+    "Walk the butterfly greenhouse",
+    "Pet guinea pigs in the petting area",
+    "See fireflies at the early-summer festival"
+   ],
+   "visit": "1–2 hours",
+   "hours": "9:30–17:00 (16:30 in some seasons), closed Mon",
+   "fee": "¥300",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/380/index.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/kita-senju/index.html"
+   ]
+  },
+  {
+   "id": "Q11486501",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q123309852",
+   "verdict": "worth",
+   "name": "Kiki's Museum of Literature",
+   "local": "江戸川区角野栄子児童文学館",
+   "cat": "museum",
+   "why": "A children's literature museum in a white Kengo Kuma building by Kasai Rinkai Park, with a Koriko town set, a four-screen theatre and a browsable library.",
+   "do": [
+    "Step into the Koriko town set",
+    "Watch the Black Cat Theatre screens",
+    "Browse picture books in the library"
+   ],
+   "visit": "30–60 min",
+   "tip": "Entry is by timed reservation, up to two months ahead.",
+   "hours": "9:30–17:30, closed Tue",
+   "fee": "Adult ¥700, child ¥300",
+   "sources": [
+    "https://kikismuseum.jp/guide/",
+    "https://kikismuseum.jp/"
+   ]
+  },
+  {
+   "id": "Q134972437",
+   "verdict": "worth",
+   "name": "Kochikame Museum",
+   "local": "こち亀記念館",
+   "cat": "museum",
+   "why": "A manga museum in a police-box exterior near Kameari Station, opened in 2025 to show items and experiences from the long-running Kochikame comic.",
+   "do": [
+    "Explore the police-box themed floors",
+    "See items from the Kochikame manga",
+    "Walk to nearby Katori Shrine"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/こち亀記念館"
+   ]
+  },
+  {
+   "id": "Q11370961",
+   "verdict": "worth",
+   "name": "Kameari Park",
+   "local": "亀有公園",
+   "cat": "nature",
+   "why": "The park named in the Kochikame manga, with bronze statues of Ryo-san by the entrance and a bench statue for photos.",
+   "do": [
+    "Pose with the Double Peace Ryo-san statue",
+    "Sit beside the bench statue of Ryo-san",
+    "See the Yoshino cherry trees in spring"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.gltjp.com/en/directory/item/11183/",
+    "https://www.gotokyo.org/en/spot/1228/index.html"
+   ]
+  },
+  {
+   "id": "Q97206336",
+   "verdict": "worth",
+   "name": "Nanzōin Temple",
+   "local": "南蔵院",
+   "cat": "religious",
+   "why": "A temple known for its Shibare Jizō, where visitors tie a rope to pray for a wish and return to untie it when the wish comes true.",
+   "do": [
+    "Tie a rope at the Shibare Jizō",
+    "Untie a rope for a granted wish",
+    "Walk the quiet temple grounds"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/南蔵院_(葛飾区東水元)"
+   ]
+  },
+  {
+   "id": "Q11621071",
+   "verdict": "skip",
+   "skip": "Small ward museum, narrow interest"
+  },
+  {
+   "id": "Q11636983",
+   "verdict": "skip",
+   "skip": "Small ward museum"
+  },
+  {
+   "id": "w1058263149",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood green space"
+  },
+  {
+   "id": "Q38277897",
+   "verdict": "skip",
+   "skip": "Small ward literature museum"
+  },
+  {
+   "id": "Q104698248",
+   "verdict": "skip",
+   "skip": "Small ward museum"
+  },
+  {
+   "id": "Q97706262",
+   "verdict": "skip",
+   "skip": "Small ward exhibition hall"
+  },
+  {
+   "id": "Q117424691",
+   "verdict": "skip",
+   "skip": "Small ward museum room"
+  },
+  {
+   "id": "Q109328756",
+   "verdict": "skip",
+   "skip": "Minor historic storehouse"
+  },
+  {
+   "id": "n13165487701",
+   "verdict": "skip",
+   "skip": "Small local viewing deck"
+  },
+  {
+   "id": "n1883764885",
+   "verdict": "skip",
+   "skip": "Small toy museum inside Haikara Yokocho"
+  },
+  {
+   "id": "n2245660356",
+   "verdict": "skip",
+   "skip": "Small river station with little for visitors"
+  },
+  {
+   "id": "n2965564826",
+   "verdict": "worth",
+   "name": "Sekido Museum of Art",
+   "local": "石洞美術館",
+   "cat": "museum",
+   "img": "An overview of sekido museum of art senju tokyo 2014.jpg",
+   "why": "A hexagonal copper-roofed, brick-tiled building in Senju holding world ceramics, tea utensils, Buddhist sculpture, lacquer and bronze from one collector.",
+   "do": [
+    "See ceramics and tea ware from around the world",
+    "Look up at the hexagonal brick building",
+    "Rest in the museum tea room"
+   ],
+   "visit": "1 hour",
+   "tip": "The museum closes for exhibition changes, so check dates before going.",
+   "hours": "10:00–17:00",
+   "fee": "Adult ¥500, student ¥300",
+   "sources": [
+    "https://sekido-museum.jp/",
+    "https://sekido-museum.jp/about/"
+   ]
+  },
+  {
+   "id": "n4437654809",
+   "verdict": "skip",
+   "skip": "Small local display with no visitor museum"
+  },
+  {
+   "id": "n5199753933",
+   "verdict": "skip",
+   "skip": "Small private art museum"
+  },
+  {
+   "id": "n6358083142",
+   "verdict": "skip",
+   "skip": "Rakugo master's house museum, occasional events"
+  },
+  {
+   "id": "n6627388142",
+   "verdict": "skip",
+   "skip": "Small specialist museum"
+  },
+  {
+   "id": "n9311649428",
+   "verdict": "skip",
+   "skip": "Neighbourhood cafe, not a destination"
+  },
+  {
+   "id": "w177976247",
+   "verdict": "worth",
+   "name": "Yoji Yamada Museum",
+   "local": "山田洋次ミュージアム",
+   "cat": "museum",
+   "why": "Fourteen themed exhibits trace director Yoji Yamada's life and work next door to the Tora-san Museum, with film-set photos and documents spanning 50 years.",
+   "do": [
+    "See photos and documents from Yamada film sets",
+    "Watch trailers in the Shibamata Cinema corner",
+    "Enter on the combined ticket with the Tora-san Museum"
+   ],
+   "visit": "30 min",
+   "tip": "Closed the third Tuesday of each month and for three days in December.",
+   "hours": "9:00–17:00",
+   "fee": "¥500 (combined ticket)",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1243/index.html",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html",
+    "https://www.japan-guide.com/e/e3047.html"
+   ]
+  },
+  {
+   "id": "w236559642",
+   "verdict": "worth",
+   "name": "Former Mikawashima Sewage Pumping Station",
+   "local": "旧三河島汚水処分場喞筒場施設",
+   "cat": "architecture",
+   "img": "Kyu Mikawajima Osui Shobunjo Pump-jo Shisetsu.jpg",
+   "why": "Japan's first modern sewage pumping station, a red-brick 1922 plant whose grit chambers, vaulted sewer channels and pump hall survive as a national Important Cultural Property.",
+   "do": [
+    "Tour the red-brick pump hall",
+    "Descend into the old sewer channels",
+    "See the grit chambers and screens"
+   ],
+   "visit": "90 min",
+   "tip": "Tours require a reservation in advance.",
+   "hours": "9:00–16:00, closed Tue and Fri",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1072/index.html",
+    "https://www.mlit.go.jp/sogoseisaku/region/infratourism/en/infralist/tokyo/index02.html"
+   ]
+  },
+  {
+   "id": "n13591485493",
+   "verdict": "skip",
+   "skip": "Minor gate near Jōkan-ji"
+  },
+  {
+   "id": "n13620097701",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood greenway"
+  },
+  {
+   "id": "n13685941201",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood greenway"
+  },
+  {
+   "id": "n2329499317",
+   "verdict": "skip",
+   "skip": "Minor historic storehouse in Senju"
+  },
+  {
+   "id": "n2329499494",
+   "verdict": "skip",
+   "skip": "Single inscribed stone at a local shrine"
+  },
+  {
+   "id": "n2332635667",
+   "verdict": "skip",
+   "skip": "Minor war memorial monument"
+  },
+  {
+   "id": null,
+   "qid": "Q11324609",
+   "verdict": "gem",
+   "name": "Nippori Fabric Town",
+   "local": "日暮里繊維街",
+   "cat": "neighborhood",
+   "img": "Nippori Fabric Street @ Tokyo (10621441695).jpg",
+   "lat": 35.728461,
+   "lon": 139.774782,
+   "coords": "https://www.wikidata.org/wiki/Q11324609",
+   "why": "About 90 fabric and sewing shops along a kilometre of street near Nippori Station, selling kimono cloth, buttons and notions to makers and hobbyists since the Taishō era.",
+   "do": [
+    "Browse fabric shops from Nippori Station",
+    "Buy buttons and sewing notions",
+    "Look for traditional Japanese-motif cloth"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/nippori/index.html",
+    "https://www.nippori-senigai.com/en/about/",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q4925165",
+   "verdict": "worth",
+   "name": "Tokyo Sea Life Park",
+   "local": "葛西臨海水族園",
+   "cat": "entertainment",
+   "lat": 35.64066,
+   "lon": 139.862049,
+   "coords": "https://www.openstreetmap.org/way/191044572",
+   "img": "Tokyo Sea Life Park Kasai-1.jpg",
+   "why": "An aquarium under a glass dome in Kasai Rinkai Park, centred on a 2,200-ton tank of Pacific bluefin tuna and one of Japan's largest penguin exhibits.",
+   "do": [
+    "Watch bluefin tuna circle the main tank",
+    "See penguins above and below the water",
+    "Find Tokyo Bay and Ogasawara species"
+   ],
+   "visit": "1–2 hours",
+   "tip": "The aquarium closes on Wednesdays.",
+   "hours": "9:30–17:00, closed Wed",
+   "fee": "¥700",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/52/index.html",
+    "https://www.japan-guide.com/e/e3024.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q105699096",
+   "verdict": "worth",
+   "name": "Adachi Market",
+   "local": "足立市場",
+   "cat": "food",
+   "img": "Adachi wholesale market tokyo 2014.jpg",
+   "lat": 35.740167,
+   "lon": 139.800111,
+   "coords": "https://www.wikidata.org/wiki/Q105699096",
+   "why": "Tokyo's dedicated wholesale fish market in Senju, where market days open the wholesale floor and the market's own restaurants serve morning and lunch crowds.",
+   "do": [
+    "Buy fish and produce on market day",
+    "Eat breakfast in the market restaurants",
+    "Browse dried fish and processed foods"
+   ],
+   "best": "The second Saturday of odd months, for Adachi Market Day",
+   "visit": "1–2 hours",
+   "tip": "Adachi Market Day is the second Saturday of odd months, in January on the third.",
+   "sources": [
+    "https://adachi-shijyo.or.jp/",
+    "https://en.japantravel.com/tokyo/tokyo-s-adachi-city-ward/60179"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q11405341",
+   "verdict": "worth",
+   "name": "Kita-Senju",
+   "local": "北千住",
+   "cat": "neighborhood",
+   "img": "170824 Kita-Senju Tokyo Japan01s3.jpg",
+   "lat": 35.751678,
+   "lon": 139.802139,
+   "coords": "https://www.wikidata.org/wiki/Q11405341",
+   "why": "The first post town on the Nikkō road out of Edo, where Shukubamachi-dori and shotengai arcades still line up shops, izakaya and old houses near the station.",
+   "do": [
+    "Walk Shukubamachi-dori shotengai",
+    "Explore alleys and old merchant houses",
+    "Eat and drink in the evening shotengai"
+   ],
+   "best": "Evening, when the shopping streets fill with diners",
+   "visit": "2–3 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/kita-senju/index.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q133567169",
+   "verdict": "worth",
+   "name": "Komatsugawa Senbon Sakura",
+   "local": "小松川千本桜",
+   "cat": "nature",
+   "img": "Komatsugawa senbon zakura 2009.01.JPG",
+   "lat": 35.696017,
+   "lon": 139.851207,
+   "coords": "https://ja.wikipedia.org/wiki/小松川千本桜",
+   "why": "About a thousand cherry trees of some 30 varieties along two kilometres of Arakawa super-levee, planted as the embankment was rebuilt and celebrated at a spring festival.",
+   "do": [
+    "Walk the cherry rows on the Arakawa levee",
+    "Join the Komatsugawa Senbon Sakura festival",
+    "See the riverside flower beds"
+   ],
+   "best": "Spring, during the Senbon Sakura festival",
+   "visit": "1 hour",
+   "sources": [
+    "https://www.city.edogawa.tokyo.jp/e016/sports/kankomidokoro/edogawa100/edogawarashisa/midori_kouen/008.html",
+    "https://ja.wikipedia.org/wiki/小松川千本桜"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q142096273",
+   "verdict": "worth",
+   "name": "Shinkawa Senbon Sakura",
+   "local": "新川千本桜",
+   "cat": "nature",
+   "img": "Shinkawa Edogawa City.jpg",
+   "why": "Some 718 cherry trees along three kilometres of the old Shinkawa salt canal, with a fire lookout, earthen walls and pleasure boats in blossom season.",
+   "do": [
+    "Walk the canal banks under the cherries",
+    "See the replica fire lookout and clay walls",
+    "Take a blossom-season pleasure boat"
+   ],
+   "best": "Spring, when the canal banks are in bloom",
+   "visit": "1 hour",
+   "sources": [
+    "https://www.city.edogawa.tokyo.jp/e016/sports/kankomidokoro/edogawa100/edogawarashisa/mizube/047.html",
+    "https://ja.wikipedia.org/wiki/新川千本桜"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shibamata Haikara Yokocho",
+   "local": "柴又ハイカラ横丁",
+   "cat": "neighborhood",
+   "lat": 35.757482,
+   "lon": 139.875907,
+   "coords": "https://www.openstreetmap.org/node/1883764885",
+   "why": "A retro side alley off Shibamata's approach with pinball machines, sideshow games, old sweets and Shōwa-era toys and snacks.",
+   "do": [
+    "Play retro pinball and sideshow games",
+    "Buy sweets and snacks from earlier decades",
+    "Browse baseball and singer memorabilia"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q85872174",
+   "verdict": "worth",
+   "name": "Tower Hall Funabori Observation Deck",
+   "local": "タワーホール船堀展望室",
+   "cat": "view",
+   "img": "View from the Funabori Tower,Tokyo,Japan.jpg",
+   "lat": 35.684389,
+   "lon": 139.864861,
+   "coords": "https://www.wikidata.org/wiki/Q85872174",
+   "why": "The observation room of Tower Hall Funabori, 103 metres up a ward hall tower, with a 360-degree panorama over Edogawa and its rivers.",
+   "do": [
+    "Ride the observation elevator to the top floor",
+    "Look out over the Edogawa and Arakawa rivers",
+    "Return after dark for the night view"
+   ],
+   "best": "Clear days, and evenings before 21:30",
+   "visit": "30 min",
+   "tip": "The observation elevator runs from 9:00 to 21:30, weather permitting.",
+   "hours": "9:00–21:30 observation elevator",
+   "sources": [
+    "https://www.towerhall.jp/facility/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Nomiya Yokochō",
+   "local": "飲み屋横丁",
+   "cat": "food",
+   "geocode": "北千住飲み屋横丁",
+   "why": "A less touristy yokocho in Kita-Senju packs traditional bars into a claustrophobic alley of small drinking shops.",
+   "do": [
+    "Bar-hop the tiny traditional bars",
+    "Eat skewers in the alley"
+   ],
+   "best": "Evenings",
+   "visit": "1 hour",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/best-things-to-do-tokyo"
+   ]
+  }
+ ]
 }

@@ -616,19 +616,8 @@
   },
   {
    "id": "w708724974",
-   "verdict": "worth",
-   "name": "Nanxiang Twin Pagoda",
-   "local": "南翔寺双塔",
-   "cat": "historic",
-   "why": "Two 11-metre, seven-storey brick pagodas left from Nanxiang Temple after a Qing-dynasty fire, built to imitate wooden towers in Tang and Song style.",
-   "do": [
-    "View the twin pagodas in the square by Yunxiang Temple"
-   ],
-   "best": "Weekday mornings",
-   "visit": "30 min",
-   "sources": [
-    "https://english.shanghai.gov.cn/en-ScenicSpots/20240318/d27e0a0fd8a647f38e8da351b13cfeec.html"
-   ]
+   "verdict": "skip",
+   "dup": "Q866006"
   },
   {
    "id": null,

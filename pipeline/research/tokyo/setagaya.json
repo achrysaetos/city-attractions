@@ -1,239 +1,848 @@
 {
-  "city": "tokyo",
-  "area": "setagaya",
-  "places": [
-    {"id": "Q735384", "verdict": "essential", "name": "Shimokitazawa", "local": "下北沢", "cat": "neighborhood",
-     "why": "Vintage clothing, record shops and small theatres fill narrow streets a few minutes from Shibuya and Shinjuku.",
-     "do": ["Browse vintage shops along Ichibangai shopping street", "Eat soup curry, a local specialty", "Catch live music or a small theatre show in the evening"],
-     "best": "Afternoon and evening; many shops open late morning", "visit": "Half a day",
-     "tip": "Odakyu and Keio Inokashira lines use separate station entrances.",
-     "sources": ["https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa", "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html", "https://tokyocheapo.com/locations/west-tokyo/shimokitazawa-2/"]},
-    {"id": "Q11634381", "verdict": "gem", "name": "Gōtoku-ji Temple", "local": "豪徳寺", "cat": "religious",
-     "why": "Rows of white maneki-neko cats fill a corner of the grounds at the temple linked to the beckoning cat legend.",
-     "do": ["See the shelves of offered maneki-neko figures", "Stroll the grounds looking for cat carvings on the pagoda", "Visit the Ii family graves in the grounds"],
-     "visit": "1 hour", "tip": "Temple office sells maneki-neko figures from 8:00 to 15:00.",
-     "hours": "Daily 6:00-17:00", "fee": "Free",
-     "sources": ["https://gotokuji.jp/en/manekineko", "https://everythingtokyo.jp/setagaya-guide/", "https://en.wikipedia.org/wiki/Setagaya"]},
-    {"id": "Q11357338", "verdict": "worth", "name": "Sangenjaya", "local": "三軒茶屋", "cat": "neighborhood",
-     "why": "A laid-back local hub of coffee shops, bakeries and tiny bars in narrow lanes near the Setagaya Line terminus.",
-     "do": ["Drink in the Triangle lanes of tiny bars in the evening", "Ride the two-car Setagaya Line tram from Carrot Tower foot", "Browse coffee shops and bakeries around the station"],
-     "best": "Evening, when the Triangle lanes fill up", "visit": "2-3 hours",
-     "tip": "Setagaya Line platform sits at the foot of Carrot Tower.",
-     "sources": ["https://tokyoweekender.com/japan-life/traverse-the-twists-and-turns-of-sangenjaya-area-guide/", "https://sg50th.tokyo/en/sangenchaya/", "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"]},
-    {"id": "Q5046710", "verdict": "worth", "name": "Carrot Tower", "local": "キャロットタワー", "cat": "view",
-     "why": "A free 26th-floor lobby 124 metres up looks west over low-rise Tokyo toward Mt Fuji on clear days.",
-     "do": ["Look west to Mt Fuji on a clear day", "View Tokyo Tower and the city centre at night"],
-     "best": "Clear days for Mt Fuji; evenings for the east view", "visit": "30 min",
-     "tip": "Take the direct elevator from the second floor.",
-     "hours": "9:30-22:00, closed Dec 29-31, Jan 1 and 2nd Wed", "fee": "Free",
-     "sources": ["https://www.city.setagaya.lg.jp/02072/8528.html", "https://en.wikivoyage.org/wiki/Tokyo/Setagaya", "https://everythingtokyo.jp/setagaya-guide/"]},
-    {"id": "Q2021485", "verdict": "worth", "name": "Komazawa Olympic Park", "local": "駒沢オリンピック公園", "cat": "nature",
-     "why": "The second main venue of the 1964 Tokyo Olympics, with a pagoda-like memorial tower and a free Olympic gallery.",
-     "do": ["See the cauldron relic by the Olympic Memorial Tower", "Visit the free Tokyo Olympic Memorial Gallery", "Jog or cycle the flat 2.1 km loops"],
-     "best": "Cherry blossom season brings crowds; weekends bring local sport", "visit": "2-3 hours",
-     "tip": "Gallery hours vary; check before a dedicated trip.",
-     "fee": "Free (sports facilities paid)",
-     "sources": ["https://www.gotokyo.org/en/spot/23/index.html", "https://everythingtokyo.jp/komazawa-olympic-park/"]},
-    {"id": "Q3788646", "verdict": "worth", "name": "Machiko Hasegawa Museum", "local": "長谷川町子美術館", "cat": "museum",
-     "why": "Original art and exhibits on Machiko Hasegawa, the cartoonist behind the long-running Sazae-san manga.",
-     "do": ["See original drawings, clay dolls and paintings", "Visit the Memorial Museum across the street", "Browse the museum shop and cafe"],
-     "visit": "1-2 hours", "tip": "Closed Mondays and between exhibitions.",
-     "hours": "10:00-17:30, closed Mon and between exhibitions", "fee": "¥900 general admission",
-     "sources": ["https://www.gotokyo.org/en/spot/994/index.html", "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"]},
-    {"id": "Q4388776", "verdict": "worth", "name": "Kinuta Park", "local": "砧公園", "cat": "nature",
-     "why": "About 840 cherry trees ring wide lawns that fill with families for picnics in blossom season.",
-     "do": ["Picnic with families under the cherry trees", "Look for birds at the bird sanctuary", "Cycle or use the children's play areas"],
-     "best": "Cherry blossom season", "visit": "2-3 hours",
-     "tip": "About 20 minutes on foot from Yoga Station.",
-     "sources": ["https://www.gotokyo.org/en/spot/901/index.html"]},
-    {"id": "Q3892314", "verdict": "worth", "name": "Setagaya Art Museum", "local": "世田谷美術館", "cat": "museum",
-     "why": "A collection of more than 18,000 works by local and international artists sits inside Kinuta Park.",
-     "do": ["See collection and special exhibitions", "Attend a concert, screening or workshop"],
-     "visit": "1-2 hours", "tip": "Three annex galleries sit in other Setagaya neighbourhoods.",
-     "hours": "10:00-18:00, closed Mon", "fee": "Varies by exhibition",
-     "sources": ["https://www.gotokyo.org/en/spot/614/index.html", "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"]},
-    {"id": "Q11371454", "verdict": "worth", "name": "Futako-Tamagawa", "local": "二子玉川", "cat": "neighborhood",
-     "why": "Modern shopping centres beside a grassy Tama River bank used for picnics and a large fireworks festival.",
-     "do": ["Picnic on the Tama River grassy banks", "Browse Futako Tamagawa Rise and Takashimaya shops", "Watch the Tama River fireworks festival in season"],
-     "best": "Fireworks festival days draw huge crowds to the riverbank", "visit": "Half a day",
-     "tip": "Futakotamagawa Park is a nine-minute walk from the station.",
-     "sources": ["https://www.gotokyo.org/en/destinations/western-tokyo/futako-tamagawa/index.html", "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"]},
-    {"id": "Q3329573", "verdict": "skip", "skip": "Museum gallery moved to Marunouchi in 2022",
-     "sources": ["https://en.wikipedia.org/wiki/Seikad%C5%8D_Bunko_Art_Museum"]},
-    {"id": "Q11610224", "verdict": "worth", "name": "Hanegi Park", "local": "羽根木公園", "cat": "nature",
-     "why": "About 670 plum trees bloom from mid-December to early March, with a festival each February since 1978.",
-     "do": ["Walk the plum grove in February", "Join weekend tea service and mochi pounding at the festival", "Buy plum sweets at festival stalls"],
-     "best": "February plum festival, mainly on weekends", "visit": "1-2 hours",
-     "tip": "Five minutes on foot from Umegaoka Station.", "fee": "Free",
-     "sources": ["https://everythingtokyo.jp/events/setagaya-plum-festival/"]},
-    {"id": "Q11362060", "verdict": "worth", "name": "Setagaya Park", "local": "世田谷公園", "cat": "nature",
-     "why": "A large park near Sangenjaya with a pool and sports grounds, plus a mini steam train and a retired locomotive for children to play on.",
-     "do": ["Ride the mini steam train", "See the retired steam locomotive", "Swim in the park pool"],
-     "visit": "1-2 hours",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Setagaya"]},
-    {"id": "Q11667807", "verdict": "worth", "name": "Tokyo Equestrian Park", "local": "馬事公苑", "cat": "nature",
-     "why": "A public park of 18 hectares, open all year, that hosted Olympic equestrian events in 1964 and 2020 and remains a centre for equestrian events in Japan.",
-     "do": ["Walk the park grounds", "See the stables and competition fields", "Watch an equestrian event when one is scheduled"],
-     "visit": "1-2 hours",
-     "sources": ["https://tokyocheapo.com/place/baji-koen-equestrian-park", "https://japanracing.jp/en/about/jra/park.html", "https://www.sportsjourney.jp/routes/route-25"]},
-    {"id": "Q28684231", "verdict": "worth", "name": "Shimokitazawa Tollywood", "local": "下北沢トリウッド", "cat": "entertainment",
-     "why": "A 46-seat cinema near Shimokitazawa Station showing independent short films, mostly Japanese, including animation by up-and-coming film makers.",
-     "do": ["Watch a programme of short films", "Catch animation by up-and-coming film makers"],
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Setagaya", "https://www.gotokyo.org/en/story/walks-and-tours/shimo-kitazawa/index.html"]},
-    {"id": "Q2374140", "verdict": "worth", "name": "Gotoh Museum", "local": "五島美術館", "cat": "museum",
-     "why": "Rotating exhibitions of East Asian art and crafts, from tea tools and ceramics to swords and calligraphy.",
-     "do": ["See the Tale of Genji handscroll in early May", "Browse tea ceremony tools, ceramics and weaponry", "Walk the garden sloping toward the Tama River"],
-     "best": "First week of May for the Genji scroll showing", "visit": "1-2 hours",
-     "tip": "Closed Mondays and between exhibitions; check dates first.",
-     "hours": "10:00-17:00, closed Mon and between exhibitions", "fee": "¥1,100 general admission",
-     "sources": ["https://www.gotokyo.org/en/spot/601/index.html", "https://everythingtokyo.jp/setagaya-guide/"]},
-    {"id": "Q11370077", "verdict": "gem", "name": "Kuhonbutsu Jōshin-ji", "local": "九品仏浄真寺", "cat": "religious",
-     "why": "Nine golden Amida statues in three halls face the main hall across a large, quiet temple ground.",
-     "do": ["See the nine Amida statues in the three Buddha halls", "Walk the grounds under the old trees", "Come for the maples in late November"],
-     "best": "Late November for autumn maples", "visit": "1 hour",
-     "tip": "About 15 minutes on foot from Jiyugaoka Station.",
-     "hours": "Gate hours 6:00-16:30", "fee": "Free",
-     "sources": ["https://everythingtokyo.jp/setagaya-guide/", "https://en.wikipedia.org/wiki/Kuhonbutsu_J%C5%8Dshin-ji"]},
-    {"id": "Q24859574", "verdict": "worth", "name": "Setagaya Daikanyashiki", "local": "世田谷代官屋敷", "cat": "historic",
-     "why": "The thatched residence of the Edo-period magistrates who ran the area survives on Boro-ichi street.",
-     "do": ["Walk the thatched main house and gatehouse", "Continue along Boro-ichi street to Kamimachi station"],
-     "visit": "30 min", "tip": "Stalls fill Boro-ichi street for four market days a year.",
-     "sources": ["https://sg50th.tokyo/en/kamimati/", "https://en.wikipedia.org/wiki/Setagaya"]},
-    {"id": "Q11645747", "verdict": "skip", "skip": "Ancient burial mound with little to see"},
-    {"id": "Q11625161", "verdict": "worth", "name": "Roka Kōshun-en", "local": "蘆花恒春園", "cat": "nature",
-     "why": "Bamboo thickets and cherry and ginkgo trees surround the former home of novelist Tokutomi Roka.",
-     "do": ["See the cultural heritage former residence of Tokutomi Roka", "Stroll bamboo thickets and wooded paths"],
-     "visit": "1 hour", "tip": "About 15 minutes on foot from Roka-kōen Station.", "fee": "Free",
-     "sources": ["https://www.gotokyo.org/en/spot/1058/index.html", "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA"]},
-    {"id": "Q11362095", "verdict": "worth", "name": "Setagaya Castle Park", "local": "世田谷城址公園", "cat": "historic",
-     "why": "Earthworks and dry moats from the Kira clan castle survive in a wooded hill park, the ward's only designated historic park.",
-     "do": ["Walk the castle earthworks and dry moats", "Climb the wooded hill in the park"],
-     "visit": "30 min",
-     "sources": ["https://www.city.setagaya.lg.jp/02075/9121.html", "https://www.tokyu.co.jp/area/miyanosaka/article/arti-01K49091R4PNEDGH0TMVHF6YBV"]},
-    {"id": "Q11362100", "verdict": "worth", "name": "Setagaya Literary Museum", "local": "世田谷文学館", "cat": "museum",
-     "why": "More than 100,000 handwritten manuscripts, letters and other literary materials are held here, with changing exhibitions on display.",
-     "do": ["See handwritten manuscripts and letters", "Visit a temporary exhibition"],
-     "visit": "1 hour", "tip": "Five minutes on foot from Roka-koen Station, at the south exit.",
-     "sources": ["https://www.gotokyo.org/en/spot/1246/index.html"]},
-    {"id": "Q3575233", "verdict": "worth", "name": "Zenyōmitsu-ji", "local": "善養密寺", "cat": "religious",
-     "why": "Stone statues and a collection of Gandhara art from India, Central Asia and China are the draw at this temple near Todoroki Valley.",
-     "do": ["See the stone statues in the grounds", "Look for the unusual guardian dogs"],
-     "visit": "30 min",
-     "sources": ["https://deepjapan.org/lush-green-and-wild-welcome-to-todoroki-valley", "https://en.wikipedia.org/wiki/Zeny%C5%8Dmitsu-ji"]},
-    {"id": "Q11402307", "verdict": "worth", "name": "Kitazawa Hachimangū", "local": "北沢八幡宮", "cat": "religious",
-     "why": "The main shrine of Shimokitazawa, with numerous small shrines on its grounds and a large festival with portable shrines each September.",
-     "do": ["See the small shrines around the grounds", "Join the September festival crowds"],
-     "best": "September, for the annual festival", "visit": "30 min",
-     "sources": ["https://www.japan-experience.com/all-about-japan/tokyo/temples-shrines/kitazawahachiman"]},
-    {"id": "Q11515494", "verdict": "worth", "name": "Saishō-ji (Me-ao Fudō)", "local": "目青不動尊（最勝寺）", "cat": "religious",
-     "why": "The blue-eyed Fudō image is one of Edo's Five Coloured Fudō, in a green temple a few minutes from Sangenjaya station.",
-     "do": ["Pray before the bronze standing Fudō figure", "Rest in the quiet green grounds"],
-     "visit": "30 min", "tip": "The main image is a hidden Buddha and is not shown.",
-     "hours": "Gate 6:00-17:00",
-     "sources": ["https://kyogakuin.or.jp/", "https://sg50th.tokyo/en/temples.html", "https://tokyoweekender.com/japan-life/traverse-the-twists-and-turns-of-sangenjaya-area-guide/"]},
-    {"id": "Q38276497", "verdict": "skip", "skip": "Minor local temple"},
-    {"id": "Q11445954", "verdict": "skip", "dup": "Q11370077"},
-    {"id": "w326480266", "verdict": "skip", "skip": "Ordinary riverside park"},
-    {"id": "Q104708389", "verdict": "worth", "name": "Setagaya Local History Museum", "local": "世田谷区立郷土資料館", "cat": "museum",
-     "why": "Tokyo's first public regional museum, opened in 1964, stands in the Daikanyashiki grounds and tells the story of Setagaya since its free-market days.",
-     "do": ["See displays on the history and folk life of Setagaya", "Walk next door to the Daikanyashiki house"],
-     "visit": "1 hour", "fee": "Free",
-     "sources": ["https://sg50th.tokyo/en/kamimati/", "https://www.city.setagaya.lg.jp/02423/9013.html"]},
-    {"id": "n1420786798", "verdict": "worth", "name": "Jidayuhori Park Folk House Garden", "local": "次大夫堀公園民家園", "cat": "historic",
-     "why": "A rebuilt Edo-to-Showa farm village with a headman's house, folk homes, fields and a fire-lit hearth.",
-     "do": ["Walk the headman's house and folk homes", "See irori hearths and old farm tools on display", "Watch traditional craft demonstrations"],
-     "visit": "1-2 hours", "tip": "Bus from Seijogakuen-mae Station stops two minutes away.",
-     "hours": "9:30-16:30, closed Mon", "fee": "Free",
-     "sources": ["https://www.city.setagaya.lg.jp/02059/18017.html"], "img": "Old Main House of the Shirota Family (旧城田家住宅主屋) in Jidayubori Park's Old Farmhouse Garden (次大夫堀公園民家園) - panoramio.jpg"},
-    {"id": "n2893822425", "verdict": "gem", "name": "Todoroki Valley", "local": "等々力渓谷", "cat": "nature",
-     "why": "A one-kilometre wooded valley path follows a small river through the middle of Setagaya.",
-     "do": ["Walk the riverside trail through the wooded valley", "See Todoroki Fudō temple at the far end", "See bridges and old tomb remains along the trail"],
-     "best": "Spring and autumn foliage along the valley", "visit": "1 hour",
-     "tip": "Some trail sections are unlit, so avoid entering after dark.", "fee": "Free",
-     "sources": ["https://www.japan-guide.com/e/e3034_005.html", "https://www.gotokyo.org/en/spot/27", "https://everythingtokyo.jp/setagaya-guide/"]},
-    {"id": "wv:tamagawadaishi", "verdict": "gem", "name": "Tamagawa Daishi", "local": "玉川大師", "cat": "religious",
-     "why": "A 100-metre underground pilgrimage tunnel in total darkness holds 88 Shikoku and 33 Kannon statues.",
-     "do": ["Feel along the unlit tunnel by hand", "Visit the chambers of 88 and 33 statues underground"],
-     "visit": "1 hour", "tip": "No lights, noise or shoes allowed in the tunnel.",
-     "hours": "9:00-16:30 (last entry 16:00)", "fee": "¥1,000; junior high and below ¥500",
-     "sources": ["https://tamagawadaishi.com/pilgrim.html", "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"], "img": "Tamagawa daishi gyokusinin seta 2014.jpg"},
-    {"id": "n11288138836", "verdict": "skip", "dup": "Q5046710"},
-    {"id": "n1420785102", "verdict": "worth", "name": "Food and Agriculture Museum", "local": "東京農業大学「食と農」の博物館", "cat": "museum",
-     "why": "A university museum designed by Kengo Kuma, with taxidermied chickens, sake brewing materials and a recreated old farmhouse by the Equestrian Park.",
-     "do": ["See the taxidermied chicken specimens", "Browse sake vessels and brewing tools", "See the recreated old farmhouse"],
-     "visit": "1 hour",
-     "sources": ["https://www.sportsjourney.jp/routes/route-25", "https://www.nodai.ac.jp/campus/facilities/syokutonou/museum-eng"]},
-    {"id": "Q104698211", "verdict": "worth", "name": "Kagawa Archives & Resource Center", "local": "賀川豊彦記念松沢資料館", "cat": "museum",
-     "why": "Diaries, manuscripts and letters from the work of Toyohiko Kagawa, a Christian evangelist and activist in labor and cooperative movements, are on show near Kami-Kitazawa Station.",
-     "do": ["See Kagawa's diaries, manuscripts and letters", "Learn about his work in labor and cooperative movements"],
-     "visit": "1 hour",
-     "sources": ["https://www.gotokyo.org/en/spot/913/index.html", "https://www.t-kagawa.or.jp/en"]},
-    {"id": "Q104708392", "verdict": "skip", "skip": "University museum of narrow interest"},
-    {"id": "Q140211319", "verdict": "skip", "skip": "Small private museum of narrow interest"},
-    {"id": "n10289191196", "verdict": "skip", "skip": "Corporate museum showroom"},
-    {"id": "n1056757093", "verdict": "worth", "name": "Mukai Junkichi Annex", "local": "向井潤吉アトリエ館", "cat": "museum",
-     "why": "Painter Junkichi Mukai's studio-home, with elements brought from rural Iwate, preserves his paintings of thatched-roof folk houses in residential Setagaya.",
-     "do": ["See the preserved wooden atelier", "Look at paintings of thatched-roof folk houses"],
-     "visit": "1 hour",
-     "sources": ["https://www.timeout.com/tokyo/museums/setagaya-art-museum-mukai-junkichi-atelier"]},
-    {"id": "n14242408101", "verdict": "skip", "skip": "Small commercial gallery"},
-    {"id": "n651573302", "verdict": "skip", "dup": "Q3892314"},
-    {"id": "n811208933", "verdict": "skip", "skip": "Community farm plots"},
-    {"id": "w1226766294", "verdict": "worth", "name": "Machiko Hasegawa Memorial Hall", "local": "長谷川町子記念館", "cat": "museum",
-     "why": "Opened in 2020 across the street from the art museum, this hall introduces Machiko Hasegawa's works, including Sazae-san, and her life.",
-     "do": ["See exhibitions on Machiko's works and life", "Visit the shop and cafe in the hall"],
-     "visit": "1 hour",
-     "sources": ["https://www.gotokyo.org/en/spot/1831/index.html"]},
-    {"id": "w1465670217", "verdict": "skip", "dup": "Q11634381"},
-    {"id": "w328326184", "verdict": "skip", "dup": "Q11625161"},
-    {"id": "w683582215", "verdict": "worth", "name": "Former Yamada Residence", "local": "旧山田家住宅", "cat": "historic",
-     "why": "Built around 1937, this Western-style house in Seijo Mitsuike Ryokuchi mixes Japanese rooms inside its Western exterior.",
-     "do": ["Walk through the house rooms", "See the mix of Western and Japanese rooms"],
-     "visit": "30 min", "hours": "9:30-16:30, closed Mon",
-     "sources": ["https://www.city.setagaya.lg.jp/02059/3411.html"]},
-    {"id": null, "qid": "Q339069", "verdict": "worth", "name": "Tokyu Setagaya Line", "local": "世田谷線", "cat": "entertainment",
-     "why": "Two-car trams run five kilometres between Sangenjaya and Shimo-takaido past houses and shopping streets.",
-     "do": ["Ride the full line end to end in under twenty minutes", "Hop off for Gōtoku-ji, Boro-ichi market and Shōin Shrine", "Watch trams wait at signals crossing Kan-nana road"],
-     "visit": "30 min", "tip": "A one-day pass makes hopping off easy.", "img": "Tokyu-EC300-3.jpg",
-     "sources": ["https://sg50th.tokyo/en", "https://en.wikivoyage.org/wiki/Tokyo/Setagaya", "https://everythingtokyo.jp/setagaya-guide/"]},
-    {"id": null, "qid": "Q11338823", "verdict": "worth", "name": "Setagaya Boro-ichi", "local": "世田谷ボロ市", "cat": "food", "lat": 35.641672, "lon": 139.648031, "coords": "https://www.openstreetmap.org/way/291824549",
-     "why": "Antique and second-hand stalls line Boro-ichi street for four days a year at a market dating to 1578.",
-     "do": ["Browse antiques, textiles and plants at hundreds of stalls", "Queue for daikan-mochi rice cakes", "Eat amazake, yakisoba and oden at food stalls"],
-     "best": "15-16 Dec and 15-16 Jan, 9:00-20:00", "visit": "1-2 hours",
-     "tip": "Go in the morning and bring cash.", "img": "2012 Setagaya Boro-Ichi 02.JPG",
-     "sources": ["https://sg50th.tokyo/en/kamimati/", "https://en.wikivoyage.org/wiki/Tokyo/Setagaya", "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA"]},
-    {"id": null, "qid": "Q132473111", "verdict": "worth", "name": "Shōin Shrine", "local": "松陰神社", "cat": "religious", "lat": 35.647233, "lon": 139.656089, "coords": "https://en.wikipedia.org/wiki/Sh%C5%8Din_shrine",
-     "why": "The grave of Yoshida Shōin, teacher of young leaders of the Meiji Restoration, draws prayerful visitors.",
-     "do": ["See the replica of Shōin's small school in the grounds", "Walk the cafe and bakery shopping street from the station"],
-     "visit": "30 min", "tip": "A few minutes on foot from Shōin-jinja-mae station.", "fee": "Free",
-     "sources": ["https://sg50th.tokyo/en/syouinzinzya/", "https://sg50th.tokyo/en/temples.html"], "img": "Shoin shrine main building - april 30 2017.jpg"},
-    {"id": null, "qid": "Q11362061", "verdict": "worth", "name": "Setagaya Hachimangū", "local": "世田谷八幡宮", "cat": "religious", "lat": 35.648889, "lon": 139.644444, "coords": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE",
-     "why": "A shrine beside Miyanosaka station with its own sumo ring, once counted among Edo's three great sumo venues.",
-     "do": ["See the sumo ring in the shrine grounds", "Climb the stone steps beside Miyanosaka station"],
-     "best": "September, when sumo bouts are held at the autumn festival", "visit": "30 min",
-     "tip": "Combine with Gōtoku-ji, five minutes on foot away.",
-     "sources": ["https://sg50th.tokyo/en/temples.html"], "img": "Setagaya hachimangu.JPG"},
-    {"id": null, "qid": "Q11261248", "verdict": "worth", "name": "Ōkura Daibutsu (Myōhō-ji)", "local": "大蔵大仏（妙法寺）", "cat": "religious", "lat": 35.631917, "lon": 139.606722, "coords": "https://www.wikidata.org/wiki/Q11261248",
-     "why": "An eight-metre bronze Buddha at Myōhō-ji rotates 180 degrees at 17:00 to face Setagaya-dori street.",
-     "do": ["Watch the Buddha turn to face the street at 17:00", "See the automated ossuary in the statue base", "Walk the bamboo temple grounds"],
-     "best": "Around 17:00 for the rotation", "visit": "30 min",
-     "tip": "Statue faces the main hall by day and the street by night.",
-     "sources": ["https://www.japanbyweb.com/the-great-buddha-in-setagaya/"], "img": "Ookura daibutsu 2404.jpg"},
-    {"id": null, "qid": "Q17212884", "verdict": "worth", "name": "Futakotamagawa Park", "local": "二子玉川公園", "cat": "nature", "lat": 35.60825, "lon": 139.632278, "coords": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%AD%90%E7%8E%89%E5%B7%9D%E5%85%AC%E5%9C%92",
-     "why": "A riverside park with the Kishin-en Japanese garden and a Meiji-period former Shimizu family residence.",
-     "do": ["Stroll the Kishin-en Japanese garden", "Picnic on the grassy riverbank", "Look for Mt Fuji and the Tanzawa mountains on clear days"],
-     "best": "Clear days for the mountain lookout", "visit": "1-2 hours",
-     "tip": "Former Shimizu residence opens Sundays, holidays and second Mondays.",
-     "sources": ["https://www.gotokyo.org/en/spot/707/index.html", "https://www.gotokyo.org/en/destinations/western-tokyo/futako-tamagawa/index.html"], "img": "Futako-Tamagawa Park Overview 2018.jpg"},
-    {"id": null, "verdict": "worth", "name": "Yūen Bettei Daita", "local": "温泉旅館 由縁別邸 代田", "cat": "entertainment", "lat": 35.658417, "lon": 139.662229, "coords": "https://www.openstreetmap.org/way/914881702",
-     "why": "A day-use onsen ryokan near Shimokitazawa with indoor and outdoor baths fed by Hakone spring water.",
-     "do": ["Soak in the indoor and outdoor onsen baths", "Use a daytime onsen and tea house package"],
-     "visit": "Half a day", "tip": "Daytime packages suit visitors not staying overnight.",
-     "sources": ["https://www.timeout.com/tokyo/news/luxury-onsen-ryokan-yuen-bettei-daita-is-setagayas-best-hidden-secret-121721", "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"]},
-    {"id": null, "verdict": "worth", "name": "Shiro-Hige Cream Puff Factory", "local": "白髭のシュークリーム工房", "cat": "food", "lat": 35.658979, "lon": 139.662781, "coords": "https://www.openstreetmap.org/node/14134678701",
-     "why": "Cream puffs shaped like Totoro, in seasonal flavours from strawberry to chocolate.",
-     "do": ["Buy a Totoro-shaped cream puff", "Try a seasonal flavour"],
-     "visit": "30 min", "tip": "Three minutes from Setagaya-Daita Station.",
-     "sources": ["https://en.wikivoyage.org/wiki/Tokyo/Setagaya", "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"]}
-  ]
+ "city": "tokyo",
+ "area": "setagaya",
+ "places": [
+  {
+   "id": "Q735384",
+   "verdict": "essential",
+   "name": "Shimokitazawa",
+   "local": "下北沢",
+   "cat": "neighborhood",
+   "why": "Vintage clothing, record shops and small theatres fill narrow streets a few minutes from Shibuya and Shinjuku.",
+   "do": [
+    "Browse vintage shops along Ichibangai shopping street",
+    "Eat soup curry, a local specialty",
+    "Catch live music or a small theatre show in the evening"
+   ],
+   "best": "Afternoon and evening; many shops open late morning",
+   "visit": "Half a day",
+   "tip": "Odakyu and Keio Inokashira lines use separate station entrances.",
+   "sources": [
+    "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html",
+    "https://tokyocheapo.com/locations/west-tokyo/shimokitazawa-2/"
+   ]
+  },
+  {
+   "id": "Q11634381",
+   "verdict": "gem",
+   "name": "Gōtoku-ji Temple",
+   "local": "豪徳寺",
+   "cat": "religious",
+   "why": "Rows of white maneki-neko cats fill a corner of the grounds at the temple linked to the beckoning cat legend.",
+   "do": [
+    "See the shelves of offered maneki-neko figures",
+    "Stroll the grounds looking for cat carvings on the pagoda",
+    "Visit the Ii family graves in the grounds"
+   ],
+   "visit": "1 hour",
+   "tip": "Temple office sells maneki-neko figures from 8:00 to 15:00.",
+   "hours": "Daily 6:00-17:00",
+   "fee": "Free",
+   "sources": [
+    "https://gotokuji.jp/en/manekineko",
+    "https://everythingtokyo.jp/setagaya-guide/",
+    "https://en.wikipedia.org/wiki/Setagaya"
+   ]
+  },
+  {
+   "id": "Q11357338",
+   "verdict": "worth",
+   "name": "Sangenjaya",
+   "local": "三軒茶屋",
+   "cat": "neighborhood",
+   "why": "A laid-back local hub of coffee shops, bakeries and tiny bars in narrow lanes near the Setagaya Line terminus.",
+   "do": [
+    "Drink in the Triangle lanes of tiny bars in the evening",
+    "Ride the two-car Setagaya Line tram from Carrot Tower foot",
+    "Browse coffee shops and bakeries around the station"
+   ],
+   "best": "Evening, when the Triangle lanes fill up",
+   "visit": "2-3 hours",
+   "tip": "Setagaya Line platform sits at the foot of Carrot Tower.",
+   "sources": [
+    "https://tokyoweekender.com/japan-life/traverse-the-twists-and-turns-of-sangenjaya-area-guide/",
+    "https://sg50th.tokyo/en/sangenchaya/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ]
+  },
+  {
+   "id": "Q5046710",
+   "verdict": "worth",
+   "name": "Carrot Tower",
+   "local": "キャロットタワー",
+   "cat": "view",
+   "why": "A free 26th-floor lobby 124 metres up looks west over low-rise Tokyo toward Mt Fuji on clear days.",
+   "do": [
+    "Look west to Mt Fuji on a clear day",
+    "View Tokyo Tower and the city centre at night"
+   ],
+   "best": "Clear days for Mt Fuji; evenings for the east view",
+   "visit": "30 min",
+   "tip": "Take the direct elevator from the second floor.",
+   "hours": "9:30-22:00, closed Dec 29-31, Jan 1 and 2nd Wed",
+   "fee": "Free",
+   "sources": [
+    "https://www.city.setagaya.lg.jp/02072/8528.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ]
+  },
+  {
+   "id": "Q2021485",
+   "verdict": "worth",
+   "name": "Komazawa Olympic Park",
+   "local": "駒沢オリンピック公園",
+   "cat": "nature",
+   "why": "The second main venue of the 1964 Tokyo Olympics, with a pagoda-like memorial tower and a free Olympic gallery.",
+   "do": [
+    "See the cauldron relic by the Olympic Memorial Tower",
+    "Visit the free Tokyo Olympic Memorial Gallery",
+    "Jog or cycle the flat 2.1 km loops"
+   ],
+   "best": "Cherry blossom season brings crowds; weekends bring local sport",
+   "visit": "2-3 hours",
+   "tip": "Gallery hours vary; check before a dedicated trip.",
+   "fee": "Free (sports facilities paid)",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/23/index.html",
+    "https://everythingtokyo.jp/komazawa-olympic-park/"
+   ]
+  },
+  {
+   "id": "Q3788646",
+   "verdict": "worth",
+   "name": "Machiko Hasegawa Museum",
+   "local": "長谷川町子美術館",
+   "cat": "museum",
+   "why": "Original art and exhibits on Machiko Hasegawa, the cartoonist behind the long-running Sazae-san manga.",
+   "do": [
+    "See original drawings, clay dolls and paintings",
+    "Visit the Memorial Museum across the street",
+    "Browse the museum shop and cafe"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Closed Mondays and between exhibitions.",
+   "hours": "10:00-17:30, closed Mon and between exhibitions",
+   "fee": "¥900 general admission",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/994/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ]
+  },
+  {
+   "id": "Q4388776",
+   "verdict": "worth",
+   "name": "Kinuta Park",
+   "local": "砧公園",
+   "cat": "nature",
+   "why": "About 840 cherry trees ring wide lawns that fill with families for picnics in blossom season.",
+   "do": [
+    "Picnic with families under the cherry trees",
+    "Look for birds at the bird sanctuary",
+    "Cycle or use the children's play areas"
+   ],
+   "best": "Cherry blossom season",
+   "visit": "2-3 hours",
+   "tip": "About 20 minutes on foot from Yoga Station.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/901/index.html"
+   ]
+  },
+  {
+   "id": "Q3892314",
+   "verdict": "worth",
+   "name": "Setagaya Art Museum",
+   "local": "世田谷美術館",
+   "cat": "museum",
+   "why": "A collection of more than 18,000 works by local and international artists sits inside Kinuta Park.",
+   "do": [
+    "See collection and special exhibitions",
+    "Attend a concert, screening or workshop"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Three annex galleries sit in other Setagaya neighbourhoods.",
+   "hours": "10:00-18:00, closed Mon",
+   "fee": "Varies by exhibition",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/614/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ]
+  },
+  {
+   "id": "Q11371454",
+   "verdict": "worth",
+   "name": "Futako-Tamagawa",
+   "local": "二子玉川",
+   "cat": "neighborhood",
+   "why": "Modern shopping centres beside a grassy Tama River bank used for picnics and a large fireworks festival.",
+   "do": [
+    "Picnic on the Tama River grassy banks",
+    "Browse Futako Tamagawa Rise and Takashimaya shops",
+    "Watch the Tama River fireworks festival in season"
+   ],
+   "best": "Fireworks festival days draw huge crowds to the riverbank",
+   "visit": "Half a day",
+   "tip": "Futakotamagawa Park is a nine-minute walk from the station.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/western-tokyo/futako-tamagawa/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ]
+  },
+  {
+   "id": "Q3329573",
+   "verdict": "skip",
+   "skip": "Museum gallery moved to Marunouchi in 2022",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seikad%C5%8D_Bunko_Art_Museum"
+   ]
+  },
+  {
+   "id": "Q11610224",
+   "verdict": "worth",
+   "name": "Hanegi Park",
+   "local": "羽根木公園",
+   "cat": "nature",
+   "why": "About 670 plum trees bloom from mid-December to early March, with a festival each February since 1978.",
+   "do": [
+    "Walk the plum grove in February",
+    "Join weekend tea service and mochi pounding at the festival",
+    "Buy plum sweets at festival stalls"
+   ],
+   "best": "February plum festival, mainly on weekends",
+   "visit": "1-2 hours",
+   "tip": "Five minutes on foot from Umegaoka Station.",
+   "fee": "Free",
+   "sources": [
+    "https://everythingtokyo.jp/events/setagaya-plum-festival/"
+   ]
+  },
+  {
+   "id": "Q11362060",
+   "verdict": "worth",
+   "name": "Setagaya Park",
+   "local": "世田谷公園",
+   "cat": "nature",
+   "why": "A large park near Sangenjaya with a pool and sports grounds, plus a mini steam train and a retired locomotive for children to play on.",
+   "do": [
+    "Ride the mini steam train",
+    "See the retired steam locomotive",
+    "Swim in the park pool"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ]
+  },
+  {
+   "id": "Q11667807",
+   "verdict": "worth",
+   "name": "Tokyo Equestrian Park",
+   "local": "馬事公苑",
+   "cat": "nature",
+   "why": "A public park of 18 hectares, open all year, that hosted Olympic equestrian events in 1964 and 2020 and remains a centre for equestrian events in Japan.",
+   "do": [
+    "Walk the park grounds",
+    "See the stables and competition fields",
+    "Watch an equestrian event when one is scheduled"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://tokyocheapo.com/place/baji-koen-equestrian-park",
+    "https://japanracing.jp/en/about/jra/park.html",
+    "https://www.sportsjourney.jp/routes/route-25"
+   ]
+  },
+  {
+   "id": "Q28684231",
+   "verdict": "worth",
+   "name": "Shimokitazawa Tollywood",
+   "local": "下北沢トリウッド",
+   "cat": "entertainment",
+   "why": "A 46-seat cinema near Shimokitazawa Station showing independent short films, mostly Japanese, including animation by up-and-coming film makers.",
+   "do": [
+    "Watch a programme of short films",
+    "Catch animation by up-and-coming film makers"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://www.gotokyo.org/en/story/walks-and-tours/shimo-kitazawa/index.html"
+   ]
+  },
+  {
+   "id": "Q2374140",
+   "verdict": "worth",
+   "name": "Gotoh Museum",
+   "local": "五島美術館",
+   "cat": "museum",
+   "why": "Rotating exhibitions of East Asian art and crafts, from tea tools and ceramics to swords and calligraphy.",
+   "do": [
+    "See the Tale of Genji handscroll in early May",
+    "Browse tea ceremony tools, ceramics and weaponry",
+    "Walk the garden sloping toward the Tama River"
+   ],
+   "best": "First week of May for the Genji scroll showing",
+   "visit": "1-2 hours",
+   "tip": "Closed Mondays and between exhibitions; check dates first.",
+   "hours": "10:00-17:00, closed Mon and between exhibitions",
+   "fee": "¥1,100 general admission",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/601/index.html",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ]
+  },
+  {
+   "id": "Q11370077",
+   "verdict": "gem",
+   "name": "Kuhonbutsu Jōshin-ji",
+   "local": "九品仏浄真寺",
+   "cat": "religious",
+   "why": "Nine golden Amida statues in three halls face the main hall across a large, quiet temple ground.",
+   "do": [
+    "See the nine Amida statues in the three Buddha halls",
+    "Walk the grounds under the old trees",
+    "Come for the maples in late November"
+   ],
+   "best": "Late November for autumn maples",
+   "visit": "1 hour",
+   "tip": "About 15 minutes on foot from Jiyugaoka Station.",
+   "hours": "Gate hours 6:00-16:30",
+   "fee": "Free",
+   "sources": [
+    "https://everythingtokyo.jp/setagaya-guide/",
+    "https://en.wikipedia.org/wiki/Kuhonbutsu_J%C5%8Dshin-ji"
+   ]
+  },
+  {
+   "id": "Q24859574",
+   "verdict": "worth",
+   "name": "Setagaya Daikanyashiki",
+   "local": "世田谷代官屋敷",
+   "cat": "historic",
+   "why": "The thatched residence of the Edo-period magistrates who ran the area survives on Boro-ichi street.",
+   "do": [
+    "Walk the thatched main house and gatehouse",
+    "Continue along Boro-ichi street to Kamimachi station"
+   ],
+   "visit": "30 min",
+   "tip": "Stalls fill Boro-ichi street for four market days a year.",
+   "sources": [
+    "https://sg50th.tokyo/en/kamimati/",
+    "https://en.wikipedia.org/wiki/Setagaya"
+   ]
+  },
+  {
+   "id": "Q11645747",
+   "verdict": "skip",
+   "skip": "Ancient burial mound with little to see"
+  },
+  {
+   "id": "Q11625161",
+   "verdict": "worth",
+   "name": "Roka Kōshun-en",
+   "local": "蘆花恒春園",
+   "cat": "nature",
+   "why": "Bamboo thickets and cherry and ginkgo trees surround the former home of novelist Tokutomi Roka.",
+   "do": [
+    "See the cultural heritage former residence of Tokutomi Roka",
+    "Stroll bamboo thickets and wooded paths"
+   ],
+   "visit": "1 hour",
+   "tip": "About 15 minutes on foot from Roka-kōen Station.",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1058/index.html",
+    "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA"
+   ]
+  },
+  {
+   "id": "Q11362095",
+   "verdict": "worth",
+   "name": "Setagaya Castle Park",
+   "local": "世田谷城址公園",
+   "cat": "historic",
+   "why": "Earthworks and dry moats from the Kira clan castle survive in a wooded hill park, the ward's only designated historic park.",
+   "do": [
+    "Walk the castle earthworks and dry moats",
+    "Climb the wooded hill in the park"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.city.setagaya.lg.jp/02075/9121.html",
+    "https://www.tokyu.co.jp/area/miyanosaka/article/arti-01K49091R4PNEDGH0TMVHF6YBV"
+   ]
+  },
+  {
+   "id": "Q11362100",
+   "verdict": "worth",
+   "name": "Setagaya Literary Museum",
+   "local": "世田谷文学館",
+   "cat": "museum",
+   "why": "More than 100,000 handwritten manuscripts, letters and other literary materials are held here, with changing exhibitions on display.",
+   "do": [
+    "See handwritten manuscripts and letters",
+    "Visit a temporary exhibition"
+   ],
+   "visit": "1 hour",
+   "tip": "Five minutes on foot from Roka-koen Station, at the south exit.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1246/index.html"
+   ]
+  },
+  {
+   "id": "Q3575233",
+   "verdict": "worth",
+   "name": "Zenyōmitsu-ji",
+   "local": "善養密寺",
+   "cat": "religious",
+   "why": "Stone statues and a collection of Gandhara art from India, Central Asia and China are the draw at this temple near Todoroki Valley.",
+   "do": [
+    "See the stone statues in the grounds",
+    "Look for the unusual guardian dogs"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://deepjapan.org/lush-green-and-wild-welcome-to-todoroki-valley",
+    "https://en.wikipedia.org/wiki/Zeny%C5%8Dmitsu-ji"
+   ]
+  },
+  {
+   "id": "Q11402307",
+   "verdict": "worth",
+   "name": "Kitazawa Hachimangū",
+   "local": "北沢八幡宮",
+   "cat": "religious",
+   "why": "The main shrine of Shimokitazawa, with numerous small shrines on its grounds and a large festival with portable shrines each September.",
+   "do": [
+    "See the small shrines around the grounds",
+    "Join the September festival crowds"
+   ],
+   "best": "September, for the annual festival",
+   "visit": "30 min",
+   "sources": [
+    "https://www.japan-experience.com/all-about-japan/tokyo/temples-shrines/kitazawahachiman"
+   ]
+  },
+  {
+   "id": "Q11515494",
+   "verdict": "worth",
+   "name": "Saishō-ji (Me-ao Fudō)",
+   "local": "目青不動尊（最勝寺）",
+   "cat": "religious",
+   "why": "The blue-eyed Fudō image is one of Edo's Five Coloured Fudō, in a green temple a few minutes from Sangenjaya station.",
+   "do": [
+    "Pray before the bronze standing Fudō figure",
+    "Rest in the quiet green grounds"
+   ],
+   "visit": "30 min",
+   "tip": "The main image is a hidden Buddha and is not shown.",
+   "hours": "Gate 6:00-17:00",
+   "sources": [
+    "https://kyogakuin.or.jp/",
+    "https://sg50th.tokyo/en/temples.html",
+    "https://tokyoweekender.com/japan-life/traverse-the-twists-and-turns-of-sangenjaya-area-guide/"
+   ]
+  },
+  {
+   "id": "Q38276497",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11445954",
+   "verdict": "skip",
+   "dup": "Q11370077"
+  },
+  {
+   "id": "w326480266",
+   "verdict": "skip",
+   "skip": "Ordinary riverside park"
+  },
+  {
+   "id": "Q104708389",
+   "verdict": "worth",
+   "name": "Setagaya Local History Museum",
+   "local": "世田谷区立郷土資料館",
+   "cat": "museum",
+   "why": "Tokyo's first public regional museum, opened in 1964, stands in the Daikanyashiki grounds and tells the story of Setagaya since its free-market days.",
+   "do": [
+    "See displays on the history and folk life of Setagaya",
+    "Walk next door to the Daikanyashiki house"
+   ],
+   "visit": "1 hour",
+   "fee": "Free",
+   "sources": [
+    "https://sg50th.tokyo/en/kamimati/",
+    "https://www.city.setagaya.lg.jp/02423/9013.html"
+   ]
+  },
+  {
+   "id": "n1420786798",
+   "verdict": "worth",
+   "name": "Jidayuhori Park Folk House Garden",
+   "local": "次大夫堀公園民家園",
+   "cat": "historic",
+   "why": "A rebuilt Edo-to-Showa farm village with a headman's house, folk homes, fields and a fire-lit hearth.",
+   "do": [
+    "Walk the headman's house and folk homes",
+    "See irori hearths and old farm tools on display",
+    "Watch traditional craft demonstrations"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Bus from Seijogakuen-mae Station stops two minutes away.",
+   "hours": "9:30-16:30, closed Mon",
+   "fee": "Free",
+   "sources": [
+    "https://www.city.setagaya.lg.jp/02059/18017.html"
+   ],
+   "img": "Old Main House of the Shirota Family (旧城田家住宅主屋) in Jidayubori Park's Old Farmhouse Garden (次大夫堀公園民家園) - panoramio.jpg"
+  },
+  {
+   "id": "n2893822425",
+   "verdict": "gem",
+   "name": "Todoroki Valley",
+   "local": "等々力渓谷",
+   "cat": "nature",
+   "why": "A one-kilometre wooded valley path follows a small river through the middle of Setagaya.",
+   "do": [
+    "Walk the riverside trail through the wooded valley",
+    "See Todoroki Fudō temple at the far end",
+    "See bridges and old tomb remains along the trail"
+   ],
+   "best": "Spring and autumn foliage along the valley",
+   "visit": "1 hour",
+   "tip": "Some trail sections are unlit, so avoid entering after dark.",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3034_005.html",
+    "https://www.gotokyo.org/en/spot/27",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ]
+  },
+  {
+   "id": "wv:tamagawadaishi",
+   "verdict": "gem",
+   "name": "Tamagawa Daishi",
+   "local": "玉川大師",
+   "cat": "religious",
+   "why": "A 100-metre underground pilgrimage tunnel in total darkness holds 88 Shikoku and 33 Kannon statues.",
+   "do": [
+    "Feel along the unlit tunnel by hand",
+    "Visit the chambers of 88 and 33 statues underground"
+   ],
+   "visit": "1 hour",
+   "tip": "No lights, noise or shoes allowed in the tunnel.",
+   "hours": "9:00-16:30 (last entry 16:00)",
+   "fee": "¥1,000; junior high and below ¥500",
+   "sources": [
+    "https://tamagawadaishi.com/pilgrim.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ],
+   "img": "Tamagawa daishi gyokusinin seta 2014.jpg"
+  },
+  {
+   "id": "n11288138836",
+   "verdict": "skip",
+   "dup": "Q5046710"
+  },
+  {
+   "id": "n1420785102",
+   "verdict": "worth",
+   "name": "Food and Agriculture Museum",
+   "local": "東京農業大学「食と農」の博物館",
+   "cat": "museum",
+   "why": "A university museum designed by Kengo Kuma, with taxidermied chickens, sake brewing materials and a recreated old farmhouse by the Equestrian Park.",
+   "do": [
+    "See the taxidermied chicken specimens",
+    "Browse sake vessels and brewing tools",
+    "See the recreated old farmhouse"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.sportsjourney.jp/routes/route-25",
+    "https://www.nodai.ac.jp/campus/facilities/syokutonou/museum-eng"
+   ]
+  },
+  {
+   "id": "Q104698211",
+   "verdict": "worth",
+   "name": "Kagawa Archives & Resource Center",
+   "local": "賀川豊彦記念松沢資料館",
+   "cat": "museum",
+   "why": "Diaries, manuscripts and letters from the work of Toyohiko Kagawa, a Christian evangelist and activist in labor and cooperative movements, are on show near Kami-Kitazawa Station.",
+   "do": [
+    "See Kagawa's diaries, manuscripts and letters",
+    "Learn about his work in labor and cooperative movements"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/913/index.html",
+    "https://www.t-kagawa.or.jp/en"
+   ]
+  },
+  {
+   "id": "Q104708392",
+   "verdict": "skip",
+   "skip": "University museum of narrow interest"
+  },
+  {
+   "id": "Q140211319",
+   "verdict": "skip",
+   "skip": "Small private museum of narrow interest"
+  },
+  {
+   "id": "n10289191196",
+   "verdict": "skip",
+   "skip": "Corporate museum showroom"
+  },
+  {
+   "id": "n1056757093",
+   "verdict": "worth",
+   "name": "Mukai Junkichi Annex",
+   "local": "向井潤吉アトリエ館",
+   "cat": "museum",
+   "why": "Painter Junkichi Mukai's studio-home, with elements brought from rural Iwate, preserves his paintings of thatched-roof folk houses in residential Setagaya.",
+   "do": [
+    "See the preserved wooden atelier",
+    "Look at paintings of thatched-roof folk houses"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/museums/setagaya-art-museum-mukai-junkichi-atelier"
+   ]
+  },
+  {
+   "id": "n14242408101",
+   "verdict": "skip",
+   "skip": "Small commercial gallery"
+  },
+  {
+   "id": "n651573302",
+   "verdict": "skip",
+   "dup": "Q3892314"
+  },
+  {
+   "id": "n811208933",
+   "verdict": "skip",
+   "skip": "Community farm plots"
+  },
+  {
+   "id": "w1226766294",
+   "verdict": "skip",
+   "dup": "Q3788646"
+  },
+  {
+   "id": "w1465670217",
+   "verdict": "skip",
+   "dup": "Q11634381"
+  },
+  {
+   "id": "w328326184",
+   "verdict": "skip",
+   "dup": "Q11625161"
+  },
+  {
+   "id": "w683582215",
+   "verdict": "worth",
+   "name": "Former Yamada Residence",
+   "local": "旧山田家住宅",
+   "cat": "historic",
+   "why": "Built around 1937, this Western-style house in Seijo Mitsuike Ryokuchi mixes Japanese rooms inside its Western exterior.",
+   "do": [
+    "Walk through the house rooms",
+    "See the mix of Western and Japanese rooms"
+   ],
+   "visit": "30 min",
+   "hours": "9:30-16:30, closed Mon",
+   "sources": [
+    "https://www.city.setagaya.lg.jp/02059/3411.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q339069",
+   "verdict": "worth",
+   "name": "Tokyu Setagaya Line",
+   "local": "世田谷線",
+   "cat": "entertainment",
+   "why": "Two-car trams run five kilometres between Sangenjaya and Shimo-takaido past houses and shopping streets.",
+   "do": [
+    "Ride the full line end to end in under twenty minutes",
+    "Hop off for Gōtoku-ji, Boro-ichi market and Shōin Shrine",
+    "Watch trams wait at signals crossing Kan-nana road"
+   ],
+   "visit": "30 min",
+   "tip": "A one-day pass makes hopping off easy.",
+   "img": "Tokyu-EC300-3.jpg",
+   "sources": [
+    "https://sg50th.tokyo/en",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q11338823",
+   "verdict": "worth",
+   "name": "Setagaya Boro-ichi",
+   "local": "世田谷ボロ市",
+   "cat": "food",
+   "lat": 35.641672,
+   "lon": 139.648031,
+   "coords": "https://www.openstreetmap.org/way/291824549",
+   "why": "Antique and second-hand stalls line Boro-ichi street for four days a year at a market dating to 1578.",
+   "do": [
+    "Browse antiques, textiles and plants at hundreds of stalls",
+    "Queue for daikan-mochi rice cakes",
+    "Eat amazake, yakisoba and oden at food stalls"
+   ],
+   "best": "15-16 Dec and 15-16 Jan, 9:00-20:00",
+   "visit": "1-2 hours",
+   "tip": "Go in the morning and bring cash.",
+   "img": "2012 Setagaya Boro-Ichi 02.JPG",
+   "sources": [
+    "https://sg50th.tokyo/en/kamimati/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q132473111",
+   "verdict": "worth",
+   "name": "Shōin Shrine",
+   "local": "松陰神社",
+   "cat": "religious",
+   "lat": 35.647233,
+   "lon": 139.656089,
+   "coords": "https://en.wikipedia.org/wiki/Sh%C5%8Din_shrine",
+   "why": "The grave of Yoshida Shōin, teacher of young leaders of the Meiji Restoration, draws prayerful visitors.",
+   "do": [
+    "See the replica of Shōin's small school in the grounds",
+    "Walk the cafe and bakery shopping street from the station"
+   ],
+   "visit": "30 min",
+   "tip": "A few minutes on foot from Shōin-jinja-mae station.",
+   "fee": "Free",
+   "sources": [
+    "https://sg50th.tokyo/en/syouinzinzya/",
+    "https://sg50th.tokyo/en/temples.html"
+   ],
+   "img": "Shoin shrine main building - april 30 2017.jpg"
+  },
+  {
+   "id": null,
+   "qid": "Q11362061",
+   "verdict": "worth",
+   "name": "Setagaya Hachimangū",
+   "local": "世田谷八幡宮",
+   "cat": "religious",
+   "lat": 35.648889,
+   "lon": 139.644444,
+   "coords": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE",
+   "why": "A shrine beside Miyanosaka station with its own sumo ring, once counted among Edo's three great sumo venues.",
+   "do": [
+    "See the sumo ring in the shrine grounds",
+    "Climb the stone steps beside Miyanosaka station"
+   ],
+   "best": "September, when sumo bouts are held at the autumn festival",
+   "visit": "30 min",
+   "tip": "Combine with Gōtoku-ji, five minutes on foot away.",
+   "sources": [
+    "https://sg50th.tokyo/en/temples.html"
+   ],
+   "img": "Setagaya hachimangu.JPG"
+  },
+  {
+   "id": null,
+   "qid": "Q11261248",
+   "verdict": "worth",
+   "name": "Ōkura Daibutsu (Myōhō-ji)",
+   "local": "大蔵大仏（妙法寺）",
+   "cat": "religious",
+   "lat": 35.631917,
+   "lon": 139.606722,
+   "coords": "https://www.wikidata.org/wiki/Q11261248",
+   "why": "An eight-metre bronze Buddha at Myōhō-ji rotates 180 degrees at 17:00 to face Setagaya-dori street.",
+   "do": [
+    "Watch the Buddha turn to face the street at 17:00",
+    "See the automated ossuary in the statue base",
+    "Walk the bamboo temple grounds"
+   ],
+   "best": "Around 17:00 for the rotation",
+   "visit": "30 min",
+   "tip": "Statue faces the main hall by day and the street by night.",
+   "sources": [
+    "https://www.japanbyweb.com/the-great-buddha-in-setagaya/"
+   ],
+   "img": "Ookura daibutsu 2404.jpg"
+  },
+  {
+   "id": null,
+   "qid": "Q17212884",
+   "verdict": "worth",
+   "name": "Futakotamagawa Park",
+   "local": "二子玉川公園",
+   "cat": "nature",
+   "lat": 35.60825,
+   "lon": 139.632278,
+   "coords": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%AD%90%E7%8E%89%E5%B7%9D%E5%85%AC%E5%9C%92",
+   "why": "A riverside park with the Kishin-en Japanese garden and a Meiji-period former Shimizu family residence.",
+   "do": [
+    "Stroll the Kishin-en Japanese garden",
+    "Picnic on the grassy riverbank",
+    "Look for Mt Fuji and the Tanzawa mountains on clear days"
+   ],
+   "best": "Clear days for the mountain lookout",
+   "visit": "1-2 hours",
+   "tip": "Former Shimizu residence opens Sundays, holidays and second Mondays.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/707/index.html",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/futako-tamagawa/index.html"
+   ],
+   "img": "Futako-Tamagawa Park Overview 2018.jpg"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yūen Bettei Daita",
+   "local": "温泉旅館 由縁別邸 代田",
+   "cat": "entertainment",
+   "lat": 35.658417,
+   "lon": 139.662229,
+   "coords": "https://www.openstreetmap.org/way/914881702",
+   "why": "A day-use onsen ryokan near Shimokitazawa with indoor and outdoor baths fed by Hakone spring water.",
+   "do": [
+    "Soak in the indoor and outdoor onsen baths",
+    "Use a daytime onsen and tea house package"
+   ],
+   "visit": "Half a day",
+   "tip": "Daytime packages suit visitors not staying overnight.",
+   "sources": [
+    "https://www.timeout.com/tokyo/news/luxury-onsen-ryokan-yuen-bettei-daita-is-setagayas-best-hidden-secret-121721",
+    "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shiro-Hige Cream Puff Factory",
+   "local": "白髭のシュークリーム工房",
+   "cat": "food",
+   "lat": 35.658979,
+   "lon": 139.662781,
+   "coords": "https://www.openstreetmap.org/node/14134678701",
+   "why": "Cream puffs shaped like Totoro, in seasonal flavours from strawberry to chocolate.",
+   "do": [
+    "Buy a Totoro-shaped cream puff",
+    "Try a seasonal flavour"
+   ],
+   "visit": "30 min",
+   "tip": "Three minutes from Setagaya-Daita Station.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
+   ]
+  }
+ ]
 }

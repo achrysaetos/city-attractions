@@ -1706,19 +1706,8 @@
   },
   {
    "id": "wv:jiuquqiaobridge",
-   "verdict": "worth",
-   "name": "Jiuquqiao Bridge",
-   "local": "九曲桥",
-   "cat": "architecture",
-   "why": "Zigzag bridge over the goldfish pond by City God Temple, leading to the Mid-Lake Pavilion Teahouse in the Yuyuan bazaar.",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
-   ],
-   "do": [
-    "Cross the zigzag bridge to the teahouse",
-    "Photograph the pond and pavilions from the turns"
-   ],
-   "visit": "15 min"
+   "verdict": "skip",
+   "dup": "w228035340"
   },
   {
    "id": "wv:huangpuriverferry",

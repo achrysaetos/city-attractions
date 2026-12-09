@@ -90,21 +90,8 @@
   },
   {
    "id": "Q1201889",
-   "verdict": "worth",
-   "cat": "entertainment",
-   "why": "A tower complex holding the New National Theatre, concert halls and two galleries, one devoted to media art.",
-   "do": [
-    "See a performance at the New National Theatre",
-    "Visit the media art gallery",
-    "Try the restaurants below the tower"
-   ],
-   "visit": "2–3 hours",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
-    "https://www.ntticc.or.jp/en/about/visit/"
-   ],
-   "name": "Tokyo Opera City",
-   "local": "東京オペラシティ"
+   "verdict": "skip",
+   "dup": "Q11524090"
   },
   {
    "id": "Q5363705",
@@ -878,22 +865,8 @@
   },
   {
    "id": "wv:shinjukusanchomeandrelatedredlightdistrictstotheeastofthestation",
-   "verdict": "worth",
-   "name": "Shinjuku-sanchōme",
-   "local": "新宿三丁目",
-   "cat": "neighborhood",
-   "why": "Izakaya streets east of the station draw office workers after work, beside Isetan and Marui department stores.",
-   "do": [
-    "Drink with office workers in the izakaya lanes",
-    "Browse Isetan and Marui department stores",
-    "Walk the billboard streets east of the station"
-   ],
-   "best": "Evenings, when the izakaya fill up",
-   "visit": "1–2 hours",
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
-    "https://tokyocheapo.com/locations/central-tokyo/shinjuku"
-   ]
+   "verdict": "skip",
+   "dup": "Q836198"
   },
   {
    "id": "n13915543276",
