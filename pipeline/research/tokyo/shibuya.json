@@ -1202,33 +1202,6 @@
   },
   {
    "id": null,
-   "qid": "Q138448067",
-   "verdict": "gem",
-   "name": "Pirates of Tokyo Bay",
-   "local": "パイレーツ・オブ・東京湾",
-   "cat": "entertainment",
-   "lat": 35.647782,
-   "lon": 139.708389,
-   "coords": "https://en.wikipedia.org/wiki/Pirates_of_Tokyo_Bay",
-   "why": "A monthly bilingual improv night in an Ebisu British pub, where scenes and songs are built entirely from audience suggestions in English and Japanese.",
-   "do": [
-    "Shout out improv suggestions in English or Japanese",
-    "Eat pub food at the table during the show",
-    "Drink the first drink included with the ticket"
-   ],
-   "best": "One Sunday a month, January to November",
-   "visit": "2 hours",
-   "tip": "Book tickets online in advance; seats sell out.",
-   "fee": "¥2,500 with first drink",
-   "sources": [
-    "https://www.piratesoftokyobay.com/shows",
-    "https://en.wikipedia.org/wiki/Pirates_of_Tokyo_Bay",
-    "https://en.wikivoyage.org/wiki/Tokyo/Ebisu"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
    "verdict": "gem",
    "name": "Murugi",
    "local": "ムルギー",
