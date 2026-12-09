@@ -30,5 +30,15 @@ class AddedPlace(unittest.TestCase):
         self.assertEqual(build.display_name(p, "ja"), "Nonbei Yokochō")
 
 
+class Gcj(unittest.TestCase):
+    def test_gcj_coordinates_convert_back_to_wgs84(self):
+        import gcj
+        from build import km
+        pearl = (31.2397, 121.4998)
+        shifted = gcj.wgs_to_gcj(*pearl)
+        self.assertGreater(km(pearl, shifted), 0.3)  # the offset is real: hundreds of metres
+        self.assertLess(km(pearl, gcj.gcj_to_wgs(*shifted)), 0.002)
+
+
 if __name__ == "__main__":
     unittest.main()

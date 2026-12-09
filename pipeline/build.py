@@ -1,7 +1,7 @@
 import json, math, re, sys, unicodedata
 from pathlib import Path
 
-import categories, details, food, official, research
+import categories, details, food, gcj, official, research
 import cities
 from area import city_area
 from http_cache import fetch_json
@@ -270,7 +270,8 @@ def attach_research(places, added, city):
     pool, out, owner = list(places), [], {}
     for e in added:
         ent = entities.get(e.get("qid"))
-        point = (e["lat"], e["lon"]) if "lat" in e else (ent and ent["coord"]) or geocode((e.get("geocode"), e.get("local"), e.get("name")), city)
+        point = ((e["lat"], e["lon"]) if "lat" in e else gcj.gcj_to_wgs(*e["gcj"]) if e.get("gcj")
+                 else (ent and ent["coord"]) or geocode((e.get("geocode"), e.get("local"), e.get("name")), city))
         if not point:
             print(f"  research: no coordinates for {e['name']}", file=sys.stderr)
             continue
