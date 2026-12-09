@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent / "research"
 TIER = {"essential": "icon", "gem": "gem", "worth": "spot"}
 ORDER = {"essential": 0, "gem": 1, "worth": 2}
+DEPTH = {"rich": 0, "some": 1, "look": 2}
 TEXT = ("why", "do", "best", "visit", "tip", "hours", "fee")
 
 

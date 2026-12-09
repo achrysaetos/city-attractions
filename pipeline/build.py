@@ -948,7 +948,9 @@ def build(slug, city):
         if unused:
             print(f"  research: {len(unused)} judged ids are no longer candidates: {', '.join(unused[:20])}", file=sys.stderr)
         tier = {x["id"]: p.research["verdict"] for x, (p, _) in zip(out, kept)}
-        out.sort(key=lambda x: (research.ORDER[tier[x["id"]]], -x["score"], x["id"]))
+        # Within a tier, places with more to do win the collision for map space over places only to look at.
+        depth = {x["id"]: research.DEPTH.get(p.research.get("level"), 1) for x, (p, _) in zip(out, kept)}
+        out.sort(key=lambda x: (research.ORDER[tier[x["id"]]], depth[x["id"]], -x["score"], x["id"]))
     else:
         lift_food(out, kept)
         out.sort(key=lambda x: (-x["score"], x["id"]))

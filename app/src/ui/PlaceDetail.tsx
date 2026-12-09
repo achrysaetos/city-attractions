@@ -123,6 +123,24 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
           </p>
         )}
 
+        {place.do && place.do.length > 0 && (
+          <section class="things-to-do" aria-labelledby={`${titleId}-do`}>
+            <h3 id={`${titleId}-do`}>Things to do</h3>
+            <ul>
+              {place.do.map((d) => (
+                <li key={d}>{d}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {place.eat && (
+          <section class="eat" aria-labelledby={`${titleId}-eat`}>
+            <h3 id={`${titleId}-eat`}>What to eat</h3>
+            <p>{place.eat}</p>
+          </section>
+        )}
+
         <Photo key={place.id} place={place} credit={credit} />
 
         <div class="actions">
@@ -154,24 +172,6 @@ export function PlaceDetail({ place, facts = [], credit }: { place: Place; facts
               </div>
             ))}
           </dl>
-        )}
-
-        {place.eat && (
-          <section class="eat" aria-labelledby={`${titleId}-eat`}>
-            <h3 id={`${titleId}-eat`}>What to eat</h3>
-            <p>{place.eat}</p>
-          </section>
-        )}
-
-        {place.do && place.do.length > 0 && (
-          <section class="things-to-do" aria-labelledby={`${titleId}-do`}>
-            <h3 id={`${titleId}-do`}>Things to do</h3>
-            <ul>
-              {place.do.map((d) => (
-                <li key={d}>{d}</li>
-              ))}
-            </ul>
-          </section>
         )}
 
         {recommends.length > 0 && (

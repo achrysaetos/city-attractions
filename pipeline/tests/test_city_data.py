@@ -63,9 +63,9 @@ class CityData(unittest.TestCase):
         for slug, doc in self.each_city():
             places = doc["places"]
             self.assertEqual([p["rank"] for p in places], list(range(1, len(places) + 1)))
-            # A researched city ranks must-sees, then gems, then the rest, each by score; an unresearched
-            # city ranks by score alone.
-            key = (lambda p: (TIER_ORDER[p["tier"]], -p["score"], p["id"])) if researched(slug) \
+            # A researched city ranks must-sees, then gems, then the rest (within a tier, by what there is to do,
+            # which the file does not carry); an unresearched city ranks by score alone.
+            key = (lambda p: (TIER_ORDER[p["tier"]],)) if researched(slug) \
                 else (lambda p: (-p["score"], p["id"]))
             self.assertEqual(places, sorted(places, key=key))
 
