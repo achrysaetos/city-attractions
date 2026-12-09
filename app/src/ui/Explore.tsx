@@ -22,13 +22,16 @@ export function Explore({ hidden }: { hidden: boolean }) {
 
   const more = useRef<HTMLDivElement>(null);
   // Scrolling near the end loads the next page, as a native list would; the button stays for keyboards.
+  // The sentinel exists only while items remain unshown, so observing keys on that (and visibility),
+  // not on every render: paging more in reuses the same sentinel node and observer.
+  const showMore = items.length > limit;
   useEffect(() => {
     const el = more.current;
-    if (!el) return;
+    if (!el || hidden || !showMore) return;
     const io = new IntersectionObserver((e) => e[0]?.isIntersecting && setLimit((n) => n + PAGE), { root: el.closest(".sheet-scroll"), rootMargin: "0px 0px 400px 0px" });
     io.observe(el);
     return () => io.disconnect();
-  });
+  }, [hidden, showMore]);
 
   useSignalEffect(() => {
     void S.viewport.value;

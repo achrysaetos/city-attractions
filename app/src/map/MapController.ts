@@ -124,8 +124,19 @@ export class MapController {
     else if (S.route.peek().placeId) S.closePlace();
   };
 
+  private hoverRaf = 0;
+  private hoverPoint: { x: number; y: number } | null = null;
+
+  /** queryRenderedFeatures per mousemove is wasteful; at most one probe per animation frame, at the
+   *  latest point seen. */
   private onHover = (e: MapMouseEvent): void => {
-    this.map.getCanvas().style.cursor = this.pinAt(e.point.x, e.point.y, 16) ? "pointer" : "";
+    this.hoverPoint = { x: e.point.x, y: e.point.y };
+    if (this.hoverRaf) return;
+    this.hoverRaf = requestAnimationFrame(() => {
+      this.hoverRaf = 0;
+      const p = this.hoverPoint;
+      if (p) this.map.getCanvas().style.cursor = this.pinAt(p.x, p.y, 16) ? "pointer" : "";
+    });
   };
 
   private pinAt(x: number, y: number, box = TAP_BOX): PlaceId | null {

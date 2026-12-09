@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import preact from "@preact/preset-vite";
 import { defineConfig, type Plugin } from "vite";
 import { detailsPath, pinsPath, splitCity } from "./src/cityFiles.ts";
@@ -46,6 +47,23 @@ function splitCityData(): Plugin {
   };
 }
 
+/** Vite copies public/ verbatim, including the unsplit data/<city>.json the app never fetches
+ *  (it fetches the generated .pins/.details files). Drop the unsplit copies from dist;
+ *  scripts/check-budget.mjs fails the build's checks if they come back. Dev is unaffected. */
+function dropUnsplitCityData(): Plugin {
+  let outDir = "";
+  return {
+    name: "drop-unsplit-city-data",
+    apply: "build",
+    configResolved(config) {
+      outDir = config.build.outDir;
+    },
+    closeBundle() {
+      for (const slug of citySlugs()) rmSync(join(outDir, "data", `${slug}.json`), { force: true });
+    },
+  };
+}
+
 /** Writes sw.js with this build's app shell to precache, versioned by the shell's file names. */
 function serviceWorker(): Plugin {
   return {
@@ -77,7 +95,7 @@ function installable(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [preact(), preloadMap(), splitCityData(), serviceWorker(), installable()],
+  plugins: [preact(), preloadMap(), splitCityData(), dropUnsplitCityData(), serviceWorker(), installable()],
   build: {
     rollupOptions: {
       output: { manualChunks: { maplibre: ["maplibre-gl"] } },
