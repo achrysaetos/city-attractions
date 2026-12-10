@@ -288,7 +288,7 @@
    "do": [
     "Browse books in the Tsutaya in the old clubhouse",
     "Eat or drink in the historic pool courtyards",
-    "Tour Sun Ke Villa and the restored pool"
+    "See Sun Ke Villa on a booked exhibition visit"
    ],
    "best": "Evening, when the pool area is lit",
    "visit": "2–3 hours",
@@ -464,7 +464,11 @@
     "https://www.smartshanghai.com/venue/34718/fahua_tangbao"
    ],
    "level": "some",
-   "geocode": "法华汤包"
+   "gcj": [
+    31.204754,
+    121.42556
+   ],
+   "coords": "https://www.smartshanghai.com/venue/34718/fahua_tangbao"
   },
   {
    "id": null,

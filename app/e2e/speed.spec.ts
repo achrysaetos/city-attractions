@@ -55,7 +55,13 @@ test("opening and closing a place never lays out the city's pins again", async (
     let n = 0;
     const count = (e: { sourceId?: string; tile?: unknown }) => e.sourceId === "places" && e.tile && n++;
     m.on("sourcedataloading", count);
-    const ids = S.data.value!.places.slice(0, 3).map((p) => p.id);
+    const c = m.getCanvas();
+    const onScreen = (p: { lon: number; lat: number }) => {
+      const { x, y } = m.project([p.lon, p.lat]);
+      return x > 60 && x < c.clientWidth - 60 && y > 60 && y < c.clientHeight / 2;
+    };
+    const ids = S.data.value!.places.filter(onScreen).slice(0, 3).map((p) => p.id);
+    if (ids.length < 3) throw new Error("fewer than three places on screen");
     for (const id of ids) {
       S.openPlace(id, "list");
       await new Promise((r) => setTimeout(r, 500));

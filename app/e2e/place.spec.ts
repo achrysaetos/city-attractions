@@ -47,11 +47,11 @@ test("the card leads with why, then the photo, then Directions and Share", async
 });
 
 test("a place shows its listed hours as plain text, with no open-now status or filter", async ({ page }) => {
-  expect(TOWER.hours).toBe("Daily 9:00–23:00");
+  expect(TOWER.hours).toBe("9:00-23:00, entry until 22:30");
   await page.goto(`/#/tokyo/${TOWER.id}`);
   const dialog = page.getByRole("dialog", { name: "Tokyo Tower" });
   await expect(dialog).toBeVisible({ timeout: 30_000 });
-  await expect(dialog).toContainText("Daily 9:00–23:00");
+  await expect(dialog).toContainText("9:00-23:00, entry until 22:30");
   await expect(page.locator(".open-status")).toHaveCount(0);
   await expect(page.getByRole("button", { name: "Open now" })).toHaveCount(0);
 });

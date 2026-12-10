@@ -796,32 +796,6 @@
   },
   {
    "id": null,
-   "verdict": "gem",
-   "name": "Cream Club",
-   "local": "奶油俱乐部",
-   "cat": "entertainment",
-   "why": "Underground live-music room near the Pudong riverside walkway, with gigs, DJs and a back patio of food stalls and craft beer.",
-   "do": [
-    "Watch a rock, electronic or DJ set up close",
-    "Eat street food or pizza on the back patio",
-    "Play pool and drink West Coast IPAs at the bar"
-   ],
-   "best": "Evenings, when gigs and DJ nights are on",
-   "visit": "2-3 hours",
-   "tip": "Check the live music listings first, as the room is event-led on most nights.",
-   "sources": [
-    "https://www.smartshanghai.com/venue/33364/cream_club",
-    "https://www.smartshanghai.com/listings/nightlife/live-music-venues/"
-   ],
-   "gcj": [
-    31.222063,
-    121.510521
-   ],
-   "coords": "https://www.smartshanghai.com/venue/33364/cream_club",
-   "level": "rich"
-  },
-  {
-   "id": null,
    "qid": "Q85873917",
    "verdict": "worth",
    "name": "Shanghai Grand Opera House",

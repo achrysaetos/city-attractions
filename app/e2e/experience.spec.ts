@@ -322,7 +322,6 @@ test("the legacy #shanghai link loads Shanghai", async ({ page }) => {
 test("pins never pile up over central Tokyo from zoom 10 to 17 and must-sees are never dropped", async ({ page }) => {
   test.setTimeout(120_000);
   await openApp(page, "#/tokyo");
-  const mustSees = CITY.tokyo.places.filter((p) => p.tier === "icon");
   for (let zoom = 10; zoom <= 17; zoom++) {
     await jump(page, CENTRAL_TOKYO, zoom);
     const pins = await rendered(page);
@@ -331,15 +330,19 @@ test("pins never pile up over central Tokyo from zoom 10 to 17 and must-sees are
       const c = window.__wander.map.getCanvas();
       return { w: c.clientWidth, h: c.clientHeight };
     });
-    const projected = await page.evaluate((pts) => window.__probe.project(pts), mustSees.map((p) => [p.lon, p.lat] as [number, number]));
-    const missing = mustSees.filter((p, i) => {
+    const projected = await page.evaluate((pts) => window.__probe.project(pts), CITY.tokyo.places.map((p) => [p.lon, p.lat] as [number, number]));
+    const inView = CITY.tokyo.places.filter((_, i) => {
       const pt = projected[i]!;
-      return pt.x > 4 && pt.x < size.w - 4 && pt.y > 4 && pt.y < size.h - 4 && !ids.has(p.id);
+      return pt.x > 4 && pt.x < size.w - 4 && pt.y > 4 && pt.y < size.h - 4;
     });
+    const missing = inView.filter((p) => p.tier === "icon" && !ids.has(p.id));
     expect.soft(missing.map((p) => p.name), `must-sees in view are rendered at z${zoom}`).toEqual([]);
     const regular = pins.filter((p) => place(p.id)?.tier !== "icon");
     expect.soft(overlaps(regular), `no overlapping pins at z${zoom}`).toEqual([]);
-    if (zoom === 15) expect.soft(pins.length, "at least 20 pins at z15").toBeGreaterThanOrEqual(20);
+    if (zoom >= 15) {
+      const drawn = inView.filter((p) => ids.has(p.id)).length;
+      expect.soft(drawn, `most of the ${inView.length} places in view are drawn at z${zoom}`).toBeGreaterThanOrEqual(Math.ceil(inView.length * 0.75));
+    }
   }
 });
 
