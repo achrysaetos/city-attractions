@@ -94,6 +94,7 @@ node scripts/make-icons.mjs       # regenerate the PNG icons from public/icons/i
 - `judgments/<city>.json` holds a verdict (`yes`, `meh`, `no`) on whether each place in the built top few hundred is worth visiting.
 - `experiences/<city>.json` lists what publishers recommend *doing* in the city, and `experiences.py` reports how many of them a pin covers.
 - `judge/<city>/` holds the blind judge's verdict on every pin, the evidence behind each cut.
+- `judge/facts.json` is a spot check of the hours, fees and claims on 50 place cards against current sources. Its wrong and outdated findings are fixed in the research files.
 
 `evaluate.py` scores a built city file against them. It reports recall of must-sees (three or more publishers agree), notable places, gems and neighbourhoods; how many must-sees rank in the top 100; precision at 100 and 300 from the judgments; category accuracy; misplaced pins; closed places still listed; duplicates; and how often Must-see and Hidden gem tiers are right. `quality` averages them. Run `python3 evaluate.py --json tokyo shanghai` before and after any change to the rules, and keep the change only if quality rises.
 
