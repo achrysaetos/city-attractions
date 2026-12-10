@@ -1,8 +1,8 @@
 # Wander
 
-A map of every attraction worth visiting in a city, from famous landmarks to hidden gems. Open the app, pick a city, and every pin on the map is a place someone who knows the city would tell you to see.
+A map of every place worth your time in a city, from famous landmarks to hidden gems, with experiences first: eating, bathing, taking part, live performance, markets and the places locals gather. Open the app, pick a city, and every pin is a place a knowledgeable local would send you to.
 
-Tokyo, Shanghai and Kyoto are built. Adding a city is one command and a pipeline run.
+Tokyo and Shanghai are curated from sourced research and checked by a blind judge. Kyoto is built from open data alone, the path any new city takes until it is researched.
 
 <p align="center">
   <img src="docs/screenshots/map.jpg" width="19%" alt="Shanghai map with must-see pins in red and hidden gems in gold">
@@ -11,13 +11,13 @@ Tokyo, Shanghai and Kyoto are built. Adding a city is one command and a pipeline
   <img src="docs/screenshots/dark.jpg" width="19%" alt="The Shanghai map in dark mode">
 </p>
 
-The app does one thing: open a city, see a pin on every place genuinely worth visiting, tap a pin to learn why it is worth it and how to get there. The map codes pins by value (must-see, hidden gem, worth a look, one glyph pin per tier), the sheet at peek shows the places in view with a one-line summary, and a place card leads with the why, then a photo, Directions and Share, the practical facts (listed hours as text, fee, nearest station, time to allow, best time, tip), who recommends the place, and nearby places. Food has its own filter chip, and the app follows the phone's dark mode. Regenerate these with `node app/scripts/make-readme-screenshots.mjs` against a running preview build.
+The app does one thing: open a city, see a pin on every place genuinely worth visiting, tap a pin to learn why it is worth it and how to get there. The map codes pins by value (must-see, hidden gem, worth a look, one glyph pin per tier), the sheet at peek shows the places in view with a one-line summary, and a place card leads with the why and the things to do there, then a photo, Directions and Share, the practical facts (listed hours as text, fee, nearest station, time to allow, best time, tip), who recommends the place, and nearby places. Food has its own filter chip, and the app follows the phone's dark mode. Regenerate these with `node app/scripts/make-readme-screenshots.mjs` against a running preview build.
 
 ## How it works
 
 The project has two parts.
 
-- `pipeline/` is an offline Python build (standard library only). It pulls open data, merges and scores it, and writes one JSON file per city to `app/public/data/`.
+- `pipeline/` is an offline Python build (standard library only). It pulls open data to find candidates and locate them, applies the city's research verdicts, and writes one JSON file per city to `app/public/data/`.
 - `app/` is a static, mobile-first web app built with MapLibre, Preact signals and Vite. It reads the city file and shows it on the map. It calls no API of its own at runtime.
 
 ### Data sources
@@ -31,7 +31,19 @@ All sources are open and free to redistribute.
 | Wikipedia pageviews | Popularity over the last 12 months, in English and the local language |
 | Wikivoyage | Editorial curation. "See" and "Do" listings, plus places named in the guide's prose, and the one-line description shown on each place |
 
-### Curation
+### Curation in a researched city
+
+In Tokyo and Shanghai the research files in `pipeline/research/<city>/` decide what is on the map. Each district file gives every candidate a verdict (`essential`, `gem`, `worth` or `skip`) with sources, card text and the things to do there, and adds places the open data missed. `pipeline/research/GUIDE.md` is the contract and `research/check.py` enforces it.
+
+1. Open data (below) finds the candidates. `research/areas.py` splits them by district.
+2. One research run per district judges every candidate and adds what is missing. A city-wide pass makes `essential` mean the same everywhere: places most major guides feature as a top sight.
+3. The experience lens rates what there is to do at each place (`rich`, `some`, `look`). A place where looking is the whole visit stays only when three or more major guides recommend it (`research/apply_look.py`).
+4. A blind judge rates every pin from the traveller's side, without seeing the verdicts: would a local send them there? Places judged `no`, closed, or `meh` are cut, unless three or more editorial guides recommend them; directory and search pages do not count (`research/apply_judge.py`, `research/backing.py`, `research/publishers.py`).
+5. The build places each kept place. Coordinates come from OSM, Wikidata or a GCJ-02 point read from a Chinese map and converted (`pipeline/gcj.py`). A place found by name lookup must fall inside the district that proposed it, or it stays off the map. Within a tier, places with more to do win the competition for map space.
+
+The verdicts and the judge's reasons are in the repository, so every pin, and every cut, can be traced to its sources.
+
+### Candidates and unresearched cities
 
 1. Gather candidates from all four sources, keyed by Wikidata ID where one exists. Streets that Wikipedia covers but Wikidata cannot place are located by name in OSM.
 2. Keep only coordinates inside the city's boundary (the OSM administrative relation when `cities.json` names one, else the bounding box).
@@ -40,11 +52,11 @@ All sources are open and free to redistribute.
 5. Apply the class policy in `categories.py`. Some classes never appear (people, events, organisations). Wards, towns and business districts need a Wikivoyage listing. Offices, malls, hotels and stadiums need a listing, a heritage designation or an OSM tourism tag. Streets, halls and stations need one of those or a mention in the guide's prose; addresses and metro-station names do not count as mentions.
 6. Drop places that a cited source says are closed, demolished or moved (`pipeline/curation/<city>.json`, below).
 7. Score each place on popularity, notability, editorial coverage and heritage, then rank it.
-8. Assign a tier. The 25 most viewed places are **Must-see**. A place that Wikivoyage lists, with under 10,000 yearly page views and outside the top 60, is a **Hidden gem**. Everything else is **Worth a look**.
+8. In a city without research, assign a tier. The 25 most viewed places are **Must-see**. A place that Wikivoyage lists, with under 10,000 yearly page views and outside the top 60, is a **Hidden gem**. Everything else is **Worth a look**.
 
 ### Closures
 
-`pipeline/curation/<city>.json` maps a place ID to `{"status", "note", "source"}`. Status is `closed`, `demolished` or `relocated`, and `source` is the news article or official notice that says so. Entries without a source are ignored. A temporary refurbishment that ends within a few months is not a closure. Refresh the file by checking each listed museum, venue and attraction against recent news.
+Research checks closures against sources dated 2024 or later, and in a researched city a place research keeps outranks the closure list. `pipeline/curation/<city>.json` maps a place ID to `{"status", "note", "source"}`. Status is `closed`, `demolished` or `relocated`, and `source` is the news article or official notice that says so. Entries without a source are ignored. A temporary refurbishment that ends within a few months is not a closure. Refresh the file by checking each listed museum, venue and attraction against recent news.
 
 The map shows more places as you zoom in. Must-see places are always visible. Other pins compete for space by rank, with hidden gems weighted ahead of worth-a-look places, so every screen shows the best places that fit without overlapping. Every pin carries its category glyph; there is no undifferentiated dot level.
 
@@ -80,6 +92,8 @@ node scripts/make-icons.mjs       # regenerate the PNG icons from public/icons/i
 - `sources/<city>.json` is research from 40+ travel publishers (guidebooks, tourism boards, travel magazines, local blogs): which places each one calls a must-see, a hidden gem or a neighbourhood to wander, and which once-famous places have closed.
 - `resolve.py` turns that research into `<city>.json`, with a ground-truth location and size for each entry from OSM.
 - `judgments/<city>.json` holds a verdict (`yes`, `meh`, `no`) on whether each place in the built top few hundred is worth visiting.
+- `experiences/<city>.json` lists what publishers recommend *doing* in the city, and `experiences.py` reports how many of them a pin covers.
+- `judge/<city>/` holds the blind judge's verdict on every pin, the evidence behind each cut.
 
 `evaluate.py` scores a built city file against them. It reports recall of must-sees (three or more publishers agree), notable places, gems and neighbourhoods; how many must-sees rank in the top 100; precision at 100 and 300 from the judgments; category accuracy; misplaced pins; closed places still listed; duplicates; and how often Must-see and Hidden gem tiers are right. `quality` averages them. Run `python3 evaluate.py --json tokyo shanghai` before and after any change to the rules, and keep the change only if quality rises.
 
@@ -109,6 +123,8 @@ python3 add_city.py Kyoto        # English Wikivoyage title, or a Wikidata ID su
 python3 build.py kyoto
 python3 evaluate.py kyoto
 ```
+
+That gives the open-data map. To curate it, add the city's districts to `research/areas.json`, run `python3 research/areas.py <city>` to write each district's candidates, give one research agent per district `research/GUIDE.md`, and check each file with `python3 research/check.py <city>`. Then run the experience lens, the look-only count and the blind judge as for Tokyo and Shanghai, and rebuild.
 
 `add_city.py` looks the city up on Wikidata and writes its entry to `pipeline/cities.json`: the centre, the bounding box of its OpenStreetMap boundary, the local Wikipedia language, the Wikivoyage page and the directions app (Amap in mainland China, Google Maps elsewhere). Check the bounding box. An administrative boundary can take in a lot of countryside. `extra_langs` adds more Wikidata label languages for name matching (Tokyo uses Chinese labels, Shanghai Japanese).
 

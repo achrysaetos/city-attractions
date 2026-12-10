@@ -61,7 +61,7 @@ One element. On phones it is a bottom sheet with detents peek, half and full, dr
 
 At peek the sheet shows a title and one summary line: how many places are in view, split by tier. Nothing else.
 
-Content is either `Explore` (places in view, ranked, with distance once location is known, and "zoom in for more") or `PlaceDetail`. `PlaceDetail` mounts with `key={id}`: focus moves to its heading on mount and returns to the opener on unmount. It is a non-modal `role="dialog"` named by the place. Escape closes it. Its order is fixed: name, tier and category; the `why` line; the photo; Directions and Share; the facts (hours as plain listed text, fee, nearest station, time to allow, best time, tip, then heritage/since/website when present); what to eat and things to do; "Recommended by" publisher links when the place carries `sources`; nearby places.
+Content is either `Explore` (places in view, ranked, with distance once location is known, and "zoom in for more") or `PlaceDetail`. `PlaceDetail` mounts with `key={id}`: focus moves to its heading on mount and returns to the opener on unmount. It is a non-modal `role="dialog"` named by the place. Escape closes it. Its order is fixed, experiences first: name, tier and category; the `why` line; things to do and what to eat; the photo; Directions and Share; the facts (hours as plain listed text, fee, nearest station, time to allow, best time, tip, then heritage/since/website when present); "Recommended by" publisher links when the place carries `sources`; nearby places.
 
 ## Deliberately not in the app
 
