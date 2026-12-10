@@ -906,30 +906,6 @@
   },
   {
    "id": null,
-   "verdict": "worth",
-   "name": "Shizenjin Mura",
-   "local": "自然人村",
-   "cat": "entertainment",
-   "why": "Riverside camp village in the Akigawa Valley with a private barrel sauna cooled in the stream, barbecue sites and a festival stage.",
-   "do": [
-    "Warm up in the barrel sauna, then plunge into the stream",
-    "Catch trout by hand at the village stream",
-    "Barbecue by the stream with friends"
-   ],
-   "best": "June, for the Ajisai Music Festival at the village stage",
-   "visit": "Half day",
-   "tip": "Book the sauna and barbecue sites ahead; cars stop at the car park and gear moves by cart.",
-   "sources": [
-    "https://shizenjin-mura.com/",
-    "https://global.tama.metro.tokyo.lg.jp/articles/hidden-power-spots-akiruno-hinode/"
-   ],
-   "level": "rich",
-   "lat": 35.740638,
-   "lon": 139.2186902,
-   "coords": "https://shizenjin-mura.com/"
-  },
-  {
-   "id": null,
    "qid": "Q11595081",
    "verdict": "worth",
    "name": "Seoto-no-Yu",
@@ -975,50 +951,6 @@
    "lat": 35.8087926,
    "lon": 139.0963217,
    "coords": "https://www.timeout.com/tokyo/bars-and-pubs/beer-cafe-vertere"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Osteria Alberi",
-   "local": "オステリア アルベリ",
-   "cat": "food",
-   "why": "Small Italian restaurant near Musashi-Itsukaichi Station cooking handmade pasta and Akigawa beef with ingredients from the valley.",
-   "do": [
-    "Eat handmade pasta made with valley ingredients",
-    "Try Akigawa beef on the evening menu",
-    "Lunch on pasta sets with salad and a drink"
-   ],
-   "tip": "The restaurant closes on Mondays and some Tuesdays, so reserve before travelling.",
-   "sources": [
-    "https://global.tama.metro.tokyo.lg.jp/articles/hidden-power-spots-akiruno-hinode/",
-    "https://www.hotpepper.jp/strJ003559069/"
-   ],
-   "level": "some",
-   "lat": 35.7266374,
-   "lon": 139.2119255,
-   "coords": "https://www.hotpepper.jp/strJ003559069/"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Cafe Seseragi",
-   "local": "カフェせせらぎ",
-   "cat": "food",
-   "why": "Riverside cafe inside Hinohara Village Hall, pouring hand-dripped coffee by a master who ran Ginza cafes for 35 years.",
-   "do": [
-    "Drink hand-dripped coffee by the stream window",
-    "Eat handmade cheesecake or seasonal sweets",
-    "Browse handmade Hinohara crafts in the cafe shop"
-   ],
-   "tip": "It is a one-minute walk from the Honshuku Yakubamae bus stop.",
-   "sources": [
-    "https://hinohara-kankou.jp/spot/cafeseseragi/",
-    "https://global.tama.metro.tokyo.lg.jp/articles/family-adventures-in-hinohara/"
-   ],
-   "level": "some",
-   "lat": 35.726773,
-   "lon": 139.149147,
-   "coords": "https://hinohara-kankou.jp/spot/cafeseseragi/"
   }
  ]
 }

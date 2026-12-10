@@ -898,29 +898,6 @@
   },
   {
    "id": null,
-   "verdict": "worth",
-   "name": "Ryogoku Monten Hall",
-   "local": "両国門天ホール",
-   "cat": "entertainment",
-   "level": "some",
-   "why": "50-seat community hall in Ryogoku hosting concerts, storytelling, goze song and theatre in a flexible small room.",
-   "do": [
-    "Watch a concert in the 50-seat hall",
-    "Listen to storytelling or traditional song events",
-    "Check the hall schedule for public performances"
-   ],
-   "tip": "Tickets and programmes vary by event; book through the event listing.",
-   "sources": [
-    "http://www.monten.jp/index.html",
-    "http://www.monten.jp/schedule/",
-    "https://www.timeout.com/tokyo/art/ryogoku-monten-hall"
-   ],
-   "lat": 35.6931336,
-   "lon": 139.7902256,
-   "coords": "https://www.timeout.com/tokyo/art/ryogoku-monten-hall"
-  },
-  {
-   "id": null,
    "verdict": "gem",
    "name": "Koffee Mameya Kakeru",
    "local": "コーヒーマメヤカケル",

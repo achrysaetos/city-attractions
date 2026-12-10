@@ -203,30 +203,6 @@
     "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E5%B8%82"
    ],
    "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "gem",
-   "name": "Iwataya Fishing Boats",
-   "local": "船宿岩田屋",
-   "cat": "entertainment",
-   "why": "Boat inn operating for over a century on the Old Edogawa, running beginner-friendly fishing trips for seasonal Tokyo Bay fish with rods and tackle for hire.",
-   "do": [
-    "Fish for seasonal Tokyo Bay species",
-    "Rent a rod and tackle at the inn",
-    "Sail from the Old Edogawa pier"
-   ],
-   "best": "Year-round, with the target fish changing by season",
-   "tip": "Beginners are welcome and rental rods are available, so no gear is needed.",
-   "sources": [
-    "https://www.urayasu-kankou.jp/index/1986/",
-    "https://iwataya-funayado.jp/fishing/",
-    "https://www.urayasu-kankou.jp/yakatabune-fishing"
-   ],
-   "level": "rich",
-   "lat": 35.6648129,
-   "lon": 139.8876489,
-   "coords": "https://www.urayasu-kankou.jp/index/1986/"
   }
  ]
 }

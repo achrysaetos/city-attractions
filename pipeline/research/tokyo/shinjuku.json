@@ -918,31 +918,6 @@
    ]
   },
   {
-   "id": null,
-   "verdict": "worth",
-   "name": "Ninja Trick House",
-   "local": "新宿忍者からくり屋敷",
-   "cat": "entertainment",
-   "level": "rich",
-   "why": "A guided 40-minute Kabukichō session lets visitors throw real shuriken, practice sword drawing and explore ninja weapons and traps.",
-   "do": [
-    "Throw real iron shuriken at targets",
-    "Practice sword drawing on the doll",
-    "Explore ninja weapons, traps and trick rooms"
-   ],
-   "visit": "40 min",
-   "tip": "Book ahead; closed Tuesdays and Wednesdays, with stairs only to the 4th floor",
-   "hours": "10:00–16:00 last entry; closed Tue and Wed",
-   "fee": "¥4,378 adults; ¥3,850 children",
-   "sources": [
-    "https://ninja-trick-house.com/en/",
-    "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
-   ],
-   "lat": 35.6964882,
-   "lon": 139.7035901,
-   "coords": "https://ninja-trick-house.com/en/access/"
-  },
-  {
    "id": "Q11524018",
    "verdict": "worth",
    "cat": "museum",

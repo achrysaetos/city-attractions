@@ -851,28 +851,6 @@
    "level": "rich"
   },
   {
-   "id": null,
-   "verdict": "worth",
-   "name": "Edo Koji",
-   "local": "江戸小路",
-   "cat": "food",
-   "why": "A replica Edo-period street inside Haneda Airport Terminal 3 lines up souvenir shops and restaurants beyond the Haneda Nihonbashi Bridge.",
-   "do": [
-    "Browse souvenir shops on the Edo-period street",
-    "Eat in the replica street restaurants",
-    "Write a wish on an ema tablet at Festival Plaza"
-   ],
-   "visit": "1 hour",
-   "tip": "Allow time before a flight, as the street is inside Terminal 3.",
-   "sources": [
-    "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html"
-   ],
-   "level": "rich",
-   "lat": 35.5457315,
-   "lon": 139.7685951,
-   "coords": "https://www.openstreetmap.org/node/6348017141"
-  },
-  {
    "id": "Q11254393",
    "verdict": "skip",
    "skip": "2 editorial guides recommend it, fewer than three"

@@ -687,28 +687,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Kitaro Chaya",
-   "local": "鬼太郎茶屋",
-   "cat": "museum",
-   "why": "A GeGeGe no Kitarō goods shop and cafe with a yokai gallery moved in 2024 from the Jindai-ji gate to Tenjin-dōri in Chōfu.",
-   "do": [
-    "Browse GeGeGe no Kitarō goods",
-    "See the yokai gallery",
-    "Walk Tenjin-dōri shopping street"
-   ],
-   "visit": "30 min",
-   "tip": "The shop moved from the Jindai-ji gate in November 2024.",
-   "sources": [
-    "https://ja.wikipedia.org/wiki/%E8%AA%BF%E5%B8%83%E5%B8%82"
-   ],
-   "level": "some",
-   "lat": 35.6540407,
-   "lon": 139.5447697,
-   "coords": "https://www.openstreetmap.org/node/12358472978"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Hiro Workshop",
    "local": "ヒロ ワークショップ",
    "cat": "entertainment",
@@ -728,29 +706,6 @@
    "lat": 35.7044245,
    "lon": 139.5757868,
    "coords": "https://www.timeout.com/tokyo/things-to-do/hiro-workshop"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Ishii",
-   "local": "もつやき処い志井本店",
-   "cat": "food",
-   "why": "A pork-skewer izakaya three minutes from Chōfu Station on Tenjin-dōri, grilling offal cuts at a 26-seat counter and serving pork stew.",
-   "do": [
-    "Eat grilled pork skewers at the counter",
-    "Sample offal cuts such as heart and cheek",
-    "Order pork stew with the skewers"
-   ],
-   "visit": "1 hour",
-   "hours": "15:00-23:00 daily",
-   "sources": [
-    "https://shops.alwayssaisei.co.jp/detail/1490001/",
-    "https://en.wikivoyage.org/wiki/Chofu"
-   ],
-   "level": "some",
-   "lat": 35.65359925,
-   "lon": 139.545099,
-   "coords": "https://shops.alwayssaisei.co.jp/detail/1490001/"
   },
   {
    "id": "Q10860225",

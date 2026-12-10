@@ -898,31 +898,6 @@
   },
   {
    "id": null,
-   "verdict": "gem",
-   "name": "Biblio Classic",
-   "local": "ビブリオ.クラシック",
-   "cat": "food",
-   "why": "A Zoshigaya café built around 12,000 classical LP records played through a large speaker handcrafted by the owner.",
-   "do": [
-    "Request a classical piece from the record shelves",
-    "Drink hand-drip coffee with cake",
-    "Listen on the owner's handcrafted speaker"
-   ],
-   "best": "Afternoons, closed Tuesday and Wednesday",
-   "visit": "1-2 hours",
-   "tip": "Ask the owner what to play if you are new to classical music.",
-   "hours": "13:00-22:00; closed Tue, Wed",
-   "sources": [
-    "https://www.timeout.com/tokyo/restaurants/biblio-classic",
-    "https://www.biblioclassic.com/"
-   ],
-   "level": "rich",
-   "lat": 35.7209177,
-   "lon": 139.7129878,
-   "coords": "https://www.timeout.com/tokyo/restaurants/biblio-classic"
-  },
-  {
-   "id": null,
    "verdict": "worth",
    "name": "Chanoma",
    "local": "チャノマ",
@@ -942,29 +917,6 @@
    "lat": 35.732377,
    "lon": 139.704049,
    "coords": "https://www.timeout.com/tokyo/restaurants/chanoma"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
-   "name": "Ontayaki Sonomono",
-   "local": "小鹿田焼ソノモノ",
-   "cat": "food",
-   "why": "Tokyo's only shop for Onta pottery from nine kilns in Hita, which becomes a sake and snack bar serving food on the pottery in the evening.",
-   "do": [
-    "Browse Onta pottery made with Edo-period techniques",
-    "Buy simple dishware in soft natural glazes",
-    "Drink sake in the evening bar on Onta ware"
-   ],
-   "best": "Evenings from 18:30, Fri to Tue, for the sake bar",
-   "visit": "1 hour",
-   "tip": "Evening opening is irregular, so check Instagram before going.",
-   "sources": [
-    "https://www.timeout.com/tokyo/shopping/ontayaki-sonomono"
-   ],
-   "level": "rich",
-   "lat": 35.7307088,
-   "lon": 139.6839852,
-   "coords": "https://www.timeout.com/tokyo/shopping/ontayaki-sonomono"
   },
   {
    "id": null,
