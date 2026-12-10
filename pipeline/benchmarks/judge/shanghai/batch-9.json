@@ -1,0 +1,280 @@
+[
+  {
+    "id": "wv:jinshanfarmerpaintingsleisurepark",
+    "name": "Jinshan Farmer Paintings Leisure Park",
+    "verdict": "yes",
+    "reason": "Fengjing folk-painting village where you can paint, tie-dye and graze a market, with active 2026 art-season workshops.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://shanghai.gov.cn/nw15343/20260427/8a50e17e91fc4e2ab53f3d812395f75c.html",
+      "http://sh.bendibao.com/tour/203253.html"
+    ]
+  },
+  {
+    "id": "wv:yaoyaomuttonrestaurant",
+    "name": "Yaoyao Mutton Restaurant",
+    "verdict": "yes",
+    "reason": "Three-generation Dachang shop for heritage white-cut mutton and mutton-soup noodles, with a queue from the small hours.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.jfdaily.com/sgh/detail?id=4034093",
+      "http://sh.people.com.cn/n2/2024/0719/c134768-40917605.html"
+    ]
+  },
+  {
+    "id": "Q136339151",
+    "name": "Royal Workshop of Chinese Brush and Ink",
+    "verdict": "yes",
+    "reason": "Hands-on national-heritage brush- and ink-making workshops at a 4A Yangpu attraction opened in 2023.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://shine.cn/news/metro/2303197451",
+      "https://www.meet-in-shanghai.net/cn/yangpu-district/pen-and-ink-palace-fang-405929/"
+    ]
+  },
+  {
+    "id": "wv:fantasybubble",
+    "name": "Fantasy Bubble",
+    "verdict": "yes",
+    "reason": "Make your own soap in the old Shanghai soap factory, drink coffee there and walk the Yangpu riverside.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shyp.gov.cn/shypq/myyp/20250314/476077.html",
+      "https://www.jfdaily.com/sgh/detail?id=1711508"
+    ]
+  },
+  {
+    "id": "wv:hemuwaterstreet",
+    "name": "Hemu Water Street",
+    "verdict": "yes",
+    "reason": "Canal-side village street of cafés, restaurants and guesthouses in Qingpu where young Shanghai goes to eat and chill at night.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://news.qq.com/rain/a/20241015A01YGP00",
+      "http://ent.people.com.cn/n1/2023/1112/c1012-40116212.html"
+    ]
+  },
+  {
+    "id": "wv:jinjiangnightmarket",
+    "name": "Jinjiang Night Market",
+    "verdict": "no",
+    "reason": "The night market paused in November 2024 and the whole Jinjiang Paradise site closed in January 2025 for redevelopment.",
+    "closed": true,
+    "wrong_place": false,
+    "sources": [
+      "https://news.qq.com/rain/a/20250122A04IEC00",
+      "https://3g.163.com/money/article/JMR9BB4J0519D3V1.html"
+    ]
+  },
+  {
+    "id": "wv:maikejiangculturalandcreativepark",
+    "name": "Maikejiang Cultural and Creative Park",
+    "verdict": "yes",
+    "reason": "Hands-on craft village in Qibao with pottery, woodwork, silver and paper workshops in a converted factory.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=ba5beafe94914f0497f56e3525d9a11f",
+      "https://www.meet-in-shanghai.net/cn/tourist-attraction/shanghai-michael-cultural-and-creative-park-123026/"
+    ]
+  },
+  {
+    "id": "wv:reeb1987creativepark",
+    "name": "Reeb 1987 Creative Park",
+    "verdict": "yes",
+    "reason": "Drink craft beer in the old Libo brewery taproom and wander its chimney-square creative park near Lianhua Road.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.cscec.com/xwzx_new/zqydt_new/202510/3907426.html",
+      "https://export.shobserver.com/baijiahao/html/951808.html"
+    ]
+  },
+  {
+    "id": "wv:shanghaiuniversitynightmarket",
+    "name": "Shanghai University Night Market",
+    "verdict": "yes",
+    "reason": "Student night market on Jufengyuan Road with dozens of cheap barbecue, seafood and snack stalls by Shanghai University's west gate.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.smartshanghai.com/venue/34647/shanghai_university_night_market",
+      "https://news.qq.com/rain/a/20240724A059KY00"
+    ]
+  },
+  {
+    "id": "wv:yongfooelite",
+    "name": "Yongfoo Élite",
+    "verdict": "yes",
+    "reason": "Bookable Michelin-listed Shanghainese splurge (¥500+ a head) in a 1930 consulate villa garden on Yongfu Road.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/yongfoo-elite",
+      "https://yongfooelite.com/?page_id=214"
+    ]
+  },
+  {
+    "id": "wv:zhangzelambfoodstreet",
+    "name": "Zhangze Lamb Food Street",
+    "verdict": "yes",
+    "reason": "Yexie's old lamb street for wood-barrel Zhangze lamb, the local 'old three' of stewed mutton, white-cut lamb and lamb soup.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.songjiang.gov.cn/xwzx/001001/20250708/e39ff356-c4a4-4ecd-b80c-65db45d5702b.html",
+      "https://paper.xinmin.cn/html/xmwb/2025-02-11/16/203879.html"
+    ]
+  },
+  {
+    "id": "wv:zhoupunightmarket",
+    "name": "Zhoupu Night Market",
+    "verdict": "yes",
+    "reason": "Old-school Pudong night market ('Little Shanghai' walk) with 100+ snack, game and goods stalls.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "http://sh.news.cn/20241028/afe6b0c1dd3944d6bb5aebb9bc5337e0/c.html",
+      "http://sh.people.com.cn/n2/2025/0627/c134768-41274296.html"
+    ]
+  },
+  {
+    "id": "Q10896379",
+    "name": "Kaisiling",
+    "verdict": "yes",
+    "reason": "The original 1928 Kaisiling flagship still sells its famous chestnut cake downstairs with a café upstairs on Nanjing West Road.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.jingan.gov.cn/rmtzx/003001/20240117/da4f639c-fd94-48e3-ac96-fe68ff1203f3.html",
+      "https://view.inews.qq.com/a/20251123A01YHT00"
+    ]
+  },
+  {
+    "id": "wv:artmculturalandcreativeindustrypark",
+    "name": "Art-M Cultural and Creative Industry Park",
+    "verdict": "yes",
+    "reason": "Big hands-on craft park in a converted Liantang factory with pottery, wood, leather and baking workshops you can actually join.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://finance.sina.cn/2023-08-02/detail-imzevkst8786054.d.html",
+      "https://news.qq.com/rain/a/20230823A01CWO00"
+    ]
+  },
+  {
+    "id": "wv:fashannunnery",
+    "name": "Fashan Nunnery",
+    "verdict": "meh",
+    "reason": "A tiny working neighbourhood nunnery for local worshippers, not a sight to send a traveller across town for.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "http://www.tcmap.com.cn/landscape/61/fashan.html",
+      "https://map.360.cn/shenghuo/detail?pguid=8391f56a2c2a4ca5&src=pc_shenbian"
+    ]
+  },
+  {
+    "id": "wv:hexingarden",
+    "name": "Hexin Garden",
+    "verdict": "meh",
+    "reason": "A pleasant small private garden-museum in Zhujiajiao, but a minor look-around beside the old town itself.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.zhujiajiao.com/cn/scenic/spot/59_14_864.html",
+      "https://gs.ctrip.com/html5/you/sight/shanghai2/2037986.html"
+    ]
+  },
+  {
+    "id": "wv:linlongfang",
+    "name": "Lin Long Fang",
+    "verdict": "yes",
+    "reason": "Thin-skinned juicy xiaolongbao at the Changning Xuanhua Road branch locals seek out (the famous Jianguo East original has closed).",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://rachelgouk.com/listings/lin-long-fang-zhapu-lu/",
+      "https://plus.rurubu.jp/article/933063804"
+    ]
+  },
+  {
+    "id": "wv:lvyangcunrestaurant",
+    "name": "Lvyangcun Restaurant",
+    "verdict": "no",
+    "reason": "The Jing'an flagship at Jiangning/Fengxian Roads paused for renovation from 21 September 2026, so use a branch instead.",
+    "closed": true,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shobserver.cn/sgh/detail?id=4048597",
+      "https://www.jfdaily.com/sgh/detail?id=4048597"
+    ]
+  },
+  {
+    "id": "wv:ningbotangyuanshop",
+    "name": "Ningbo Tangyuan Shop",
+    "verdict": "yes",
+    "reason": "Hand-made Ningbo tangyuan in Yu Garden, where the shop moved in January 2024 to Yuchun Road and the pin now sits.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "http://sh.people.com.cn/n2/2024/0119/c138654-40719173.html",
+      "http://sh.people.com.cn/n2/2024/0223/c176737-40754724.html"
+    ]
+  },
+  {
+    "id": "wv:shanghaiprintingtypefacemuseum",
+    "name": "Shanghai Printing Typeface Museum",
+    "verdict": "yes",
+    "reason": "Free little museum at the birthplace of China's standard Song/Hei/Kai/Fang printing fonts, an easy Jing'an add-on.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.meet-in-shanghai.net/cn/museums/shanghai-printing-font-exhibition-hall-248946/",
+      "https://shca.whst.com.cn/605532033452.html"
+    ]
+  },
+  {
+    "id": "wv:shanyilou",
+    "name": "Shanyi Lou",
+    "verdict": "yes",
+    "reason": "Chongming's beloved handmade rice-cake shop in Chengqiao, with festival queues for cakes, mooncakes and zongzi.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shcm.gov.cn/xwzx/002013/20251022/26bc8678-e4a7-40a6-bf23-09bb11030ff7.html",
+      "https://www.shcm.gov.cn/xwzx/002003/20241125/a3e4cf0e-07d4-4c4d-8163-6147d2750b9b.html"
+    ]
+  },
+  {
+    "id": "wv:yexieintangibleheritageexperiencehall",
+    "name": "Yexie Intangible Heritage Experience Hall",
+    "verdict": "meh",
+    "reason": "A tiny 170 m² village heritage hall; a charming hands-on add-on to Zhangze lamb street, not a destination itself.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.songjiang.gov.cn/shsj_yexie/xwzx/001001/20211125/18f70627-b7f5-46aa-ba75-b3b34b2800d3.html",
+      "https://www.songjiang.gov.cn/shsj_yexie/xwzx/001001/20210709/0eab8209-e457-4817-af57-4110fba475ba.html"
+    ]
+  },
+  {
+    "id": "wv:fahuatangbao",
+    "name": "Fahua Tangbao",
+    "verdict": "yes",
+    "reason": "Handmade tangbao locals have eaten weekly for 20+ years, but the pin is over 1 km from the Fahuazhen Road shop.",
+    "closed": false,
+    "wrong_place": true,
+    "sources": [
+      "https://www.shcn.gov.cn/col7343/20241008/1269208.html",
+      "https://static.zhoudaosh.com/files/cnews/2022/20220312/2937ADF5C4F790927FA7166E7FD81B76E909F939718ECB485B5DCFEE255136B6/1.html",
+      "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=2&q=503%20Fahuazhen%20Road%20Changning%20Shanghai",
+      "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=31.217088&lon=121.434216&zoom=18"
+    ]
+  }
+]

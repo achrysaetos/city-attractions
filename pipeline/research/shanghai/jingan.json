@@ -503,32 +503,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Lvyangcun Restaurant",
-   "local": "绿杨邨酒家",
-   "cat": "food",
-   "gcj": [
-    31.2294572,
-    121.4555441
-   ],
-   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/15371328.html",
-   "why": "Yangzhou restaurant founded in 1936 in the Jing'an Temple area, blending Yangzhou dishes with Sichuan flavours.",
-   "do": [
-    "Eat chicken steamed in Huadiao wine",
-    "Try crab roe lion's head meatballs",
-    "Order mushroom vegetable buns"
-   ],
-   "visit": "1 hour",
-   "tip": "Find it at 282 Fengxian Road in Jing'an District.",
-   "sources": [
-    "https://www.meet-in-shanghai.net/en/guide/the-culinary-roots-of-the-jingan-temple-area-are-deep-and-delectable-764421/",
-    "https://hillsshanghai.com/blogs/explore-shanghai/where-to-eat-2",
-    "https://www.micselect.com/en/restaurants/lvyangcunjiujia"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Shanghai Printing Typeface Museum",
    "local": "上海印刷字体博物馆",
    "cat": "museum",

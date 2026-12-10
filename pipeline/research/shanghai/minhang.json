@@ -212,28 +212,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Jinjiang Night Market",
-   "local": "锦江夜市",
-   "cat": "food",
-   "why": "Evening market near Jinjiang Action Park on Hongmei Road with cooked-food stalls, more compact than the suburban circuit markets.",
-   "do": [
-    "Eat at cooked-food stalls in the evening",
-    "Browse market stalls by Hongmei Road"
-   ],
-   "visit": "1 hour",
-   "gcj": [
-    31.139699,
-    121.408824
-   ],
-   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/748.html",
-   "sources": [
-    "https://www.nomadotravel.app/en/guides/shanghai-food-street-guide"
-   ],
-   "level": "rich"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Maikejiang Cultural and Creative Park",
    "local": "麦可将文创园",
    "cat": "entertainment",

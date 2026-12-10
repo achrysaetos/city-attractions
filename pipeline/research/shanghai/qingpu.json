@@ -262,30 +262,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Hexin Garden",
-   "local": "和心园",
-   "cat": "nature",
-   "gcj": [
-    31.112869,
-    121.053552
-   ],
-   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/2037986.html",
-   "why": "A quiet garden beside Kezhi Garden filled with Ming and Qing antiques, stone tablets and rocks, including a twin pagoda reassembled from Sichuan.",
-   "do": [
-    "Browse Ming and Qing antiques in the garden",
-    "See the reassembled twin pagoda in the central garden",
-    "Hear Kunqu opera when a performance is scheduled"
-   ],
-   "tip": "Choose the town combo ticket that includes Hexin Garden as well as Kezhi Garden",
-   "sources": [
-    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
-    "https://www.smartshanghai.com/articles/travelsightseeing/outbound-the-hermits-guide-to-zhujiajiao"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Art-M Cultural and Creative Industry Park",
    "local": "阿特麦文化创意产业园",
    "cat": "entertainment",

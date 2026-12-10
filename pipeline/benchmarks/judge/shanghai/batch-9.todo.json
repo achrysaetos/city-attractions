@@ -1,0 +1,186 @@
+[
+ {
+  "id": "wv:jinshanfarmerpaintingsleisurepark",
+  "name": "Jinshan Farmer Paintings Leisure Park",
+  "local": "金山农民画村",
+  "cat": "neighborhood",
+  "lat": 30.923719,
+  "lon": 121.01132
+ },
+ {
+  "id": "wv:yaoyaomuttonrestaurant",
+  "name": "Yaoyao Mutton Restaurant",
+  "local": "尧尧羊肉馆",
+  "cat": "food",
+  "lat": 31.30403,
+  "lon": 121.410071
+ },
+ {
+  "id": "Q136339151",
+  "name": "Royal Workshop of Chinese Brush and Ink",
+  "local": "笔墨宫坊",
+  "cat": "entertainment",
+  "lat": 31.305995,
+  "lon": 121.547127
+ },
+ {
+  "id": "wv:fantasybubble",
+  "name": "Fantasy Bubble",
+  "local": "皂梦空间",
+  "cat": "entertainment",
+  "lat": 31.265703,
+  "lon": 121.547157
+ },
+ {
+  "id": "wv:hemuwaterstreet",
+  "name": "Hemu Water Street",
+  "local": "和睦水街",
+  "cat": "neighborhood",
+  "lat": 31.161626,
+  "lon": 121.233695
+ },
+ {
+  "id": "wv:jinjiangnightmarket",
+  "name": "Jinjiang Night Market",
+  "local": "锦江夜市",
+  "cat": "food",
+  "lat": 31.141579,
+  "lon": 121.40418
+ },
+ {
+  "id": "wv:maikejiangculturalandcreativepark",
+  "name": "Maikejiang Cultural and Creative Park",
+  "local": "麦可将文创园",
+  "cat": "entertainment",
+  "lat": 31.145989,
+  "lon": 121.342645
+ },
+ {
+  "id": "wv:reeb1987creativepark",
+  "name": "Reeb 1987 Creative Park",
+  "local": "力波1987创意园",
+  "cat": "entertainment",
+  "lat": 31.135553,
+  "lon": 121.406173
+ },
+ {
+  "id": "wv:shanghaiuniversitynightmarket",
+  "name": "Shanghai University Night Market",
+  "local": "上海大学夜市",
+  "cat": "food",
+  "lat": 31.31681,
+  "lon": 121.380629
+ },
+ {
+  "id": "wv:yongfooelite",
+  "name": "Yongfoo Élite",
+  "local": "雍福会",
+  "cat": "food",
+  "lat": 31.211273,
+  "lon": 121.438386
+ },
+ {
+  "id": "wv:zhangzelambfoodstreet",
+  "name": "Zhangze Lamb Food Street",
+  "local": "张泽羊肉非遗街区",
+  "cat": "food",
+  "lat": 30.929212,
+  "lon": 121.273109
+ },
+ {
+  "id": "wv:zhoupunightmarket",
+  "name": "Zhoupu Night Market",
+  "local": "周浦夜市",
+  "cat": "food",
+  "lat": 31.118982,
+  "lon": 121.572553
+ },
+ {
+  "id": "Q10896379",
+  "name": "Kaisiling",
+  "local": "凯司令",
+  "cat": "food",
+  "lat": 31.230734,
+  "lon": 121.453423
+ },
+ {
+  "id": "wv:artmculturalandcreativeindustrypark",
+  "name": "Art-M Cultural and Creative Industry Park",
+  "local": "阿特麦文化创意产业园",
+  "cat": "entertainment",
+  "lat": 30.979933,
+  "lon": 121.027565
+ },
+ {
+  "id": "wv:fashannunnery",
+  "name": "Fashan Nunnery",
+  "local": "法善寺",
+  "cat": "religious",
+  "lat": 31.287568,
+  "lon": 121.510846
+ },
+ {
+  "id": "wv:hexingarden",
+  "name": "Hexin Garden",
+  "local": "和心园",
+  "cat": "nature",
+  "lat": 31.114821,
+  "lon": 121.049016
+ },
+ {
+  "id": "wv:linlongfang",
+  "name": "Lin Long Fang",
+  "local": "麟笼坊",
+  "cat": "food",
+  "lat": 31.219557,
+  "lon": 121.425395
+ },
+ {
+  "id": "wv:lvyangcunrestaurant",
+  "name": "Lvyangcun Restaurant",
+  "local": "绿杨邨酒家",
+  "cat": "food",
+  "lat": 31.231344,
+  "lon": 121.450955
+ },
+ {
+  "id": "wv:ningbotangyuanshop",
+  "name": "Ningbo Tangyuan Shop",
+  "local": "宁波汤团店",
+  "cat": "food",
+  "lat": 31.22888,
+  "lon": 121.486929
+ },
+ {
+  "id": "wv:shanghaiprintingtypefacemuseum",
+  "name": "Shanghai Printing Typeface Museum",
+  "local": "上海印刷字体博物馆",
+  "cat": "museum",
+  "lat": 31.232404,
+  "lon": 121.453027
+ },
+ {
+  "id": "wv:shanyilou",
+  "name": "Shanyi Lou",
+  "local": "善意楼",
+  "cat": "food",
+  "lat": 31.628362,
+  "lon": 121.390541
+ },
+ {
+  "id": "wv:yexieintangibleheritageexperiencehall",
+  "name": "Yexie Intangible Heritage Experience Hall",
+  "local": "叶榭非遗体验馆",
+  "cat": "museum",
+  "lat": 30.931807,
+  "lon": 121.270621
+ },
+ {
+  "id": "wv:fahuatangbao",
+  "name": "Fahua Tangbao",
+  "local": "法华汤包",
+  "cat": "food",
+  "lat": 31.217088,
+  "lon": 121.434216
+ }
+]

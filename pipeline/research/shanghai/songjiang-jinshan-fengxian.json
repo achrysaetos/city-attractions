@@ -477,28 +477,6 @@
   },
   {
    "id": null,
-   "verdict": "worth",
-   "name": "Yexie Intangible Heritage Experience Hall",
-   "local": "叶榭非遗体验馆",
-   "cat": "museum",
-   "gcj": [
-    30.929628,
-    121.275033
-   ],
-   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/150320991.html",
-   "why": "Hands-on workshops at No 141 Zhuting Road teach Yexie ruangao rice-cake making alongside weaving tools and folk traditions from the town.",
-   "do": [
-    "Make traditional ruangao rice cakes in a workshop",
-    "See weaving tools and handwoven fabrics on display",
-    "Eat handmade noodles at Laogalu next door"
-   ],
-   "sources": [
-    "https://english.shanghai.gov.cn/en-CityTour/20261209/e8759afdddf94eb982de1b58c9f2741c.html"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
    "qid": "Q16868448",
    "verdict": "worth",
    "name": "Playa Maya Water Park",

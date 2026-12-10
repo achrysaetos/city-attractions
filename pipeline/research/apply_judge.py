@@ -1,12 +1,13 @@
 """Apply the blind judge (benchmarks/judge/<city>/batch-*.json) to the research files.
 
-python3 research/apply_judge.py <city> [--cut-only] [--keep "Name" ...]
+python3 research/apply_judge.py <city> [--cut-only] [--batch N] [--keep "Name" ...]
 
 A place judged `no` or `meh`, or flagged closed, becomes a skip carrying the judge's reason, unless named after --keep.
 `meh` means a local would not send the traveller there, which is not worth a place on the map. A place
 flagged wrong_place loses its coordinates and lookup name so it is not pinned until it is located again; the list is
 written to research/<city>/_pilot/relocate.json. --cut-only applies the cuts and leaves locations alone, for a rerun
-after places were relocated.
+after places were relocated. --batch N applies only batch-N.json, so a later batch does not undo restores made on
+publisher counts.
 """
 import json, sys
 from pathlib import Path
@@ -15,9 +16,9 @@ HERE = Path(__file__).parent
 JUDGE = HERE.parent / "benchmarks" / "judge"
 
 
-def main(city, keep, cut_only=False):
+def main(city, keep, cut_only=False, batch=None):
     verdicts = {}
-    for path in sorted((JUDGE / city).glob("batch-*.json")):
+    for path in sorted((JUDGE / city).glob(f"batch-{batch or '*'}.json")):
         if path.name.endswith(".todo.json"):
             continue
         for x in json.loads(path.read_text()):
@@ -50,4 +51,5 @@ def main(city, keep, cut_only=False):
 if __name__ == "__main__":
     args = sys.argv[1:]
     keep = args[args.index("--keep") + 1:] if "--keep" in args else []
-    main(args[0], set(keep), "--cut-only" in args)
+    batch = args[args.index("--batch") + 1] if "--batch" in args else None
+    main(args[0], set(keep), "--cut-only" in args, batch)

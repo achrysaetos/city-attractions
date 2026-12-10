@@ -512,29 +512,6 @@
   {
    "id": null,
    "verdict": "worth",
-   "name": "Fashan Nunnery",
-   "local": "法善寺",
-   "cat": "religious",
-   "why": "Yangpu's only nunnery, a large temple complex founded over a century ago with a vegetarian restaurant serving dishes on the first and fifteenth of the lunar month.",
-   "do": [
-    "Walk the Mahavira and chanting halls",
-    "Eat vegetarian dishes on lunar 1st or 15th"
-   ],
-   "best": "First or fifteenth day of the lunar month for vegetarian dishes",
-   "visit": "1 hour",
-   "gcj": [
-    31.285542,
-    121.515243
-   ],
-   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/1468077.html",
-   "sources": [
-    "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"
-   ],
-   "level": "some"
-  },
-  {
-   "id": null,
-   "verdict": "worth",
    "name": "Fantasy Bubble",
    "local": "皂梦空间",
    "cat": "entertainment",

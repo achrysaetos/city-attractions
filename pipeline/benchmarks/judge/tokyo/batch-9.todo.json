@@ -1,0 +1,290 @@
+[
+ {
+  "id": "wv:biblioclassic",
+  "name": "Biblio Classic",
+  "local": "ビブリオ.クラシック",
+  "cat": "food",
+  "lat": 35.720918,
+  "lon": 139.712988
+ },
+ {
+  "id": "wv:iwatayafishingboats",
+  "name": "Iwataya Fishing Boats",
+  "local": "船宿岩田屋",
+  "cat": "entertainment",
+  "lat": 35.664813,
+  "lon": 139.887649
+ },
+ {
+  "id": "wv:nomiyayokocho",
+  "name": "Nomiya Yokochō",
+  "local": "飲み屋横丁",
+  "cat": "food",
+  "lat": 35.748852,
+  "lon": 139.804099
+ },
+ {
+  "id": "wv:bigsmileraftingokutama",
+  "name": "Big Smile Rafting Okutama",
+  "local": "ビックスマイル東京奥多摩",
+  "cat": "entertainment",
+  "lat": 35.799186,
+  "lon": 139.178759
+ },
+ {
+  "id": "wv:kanotointernationaltroutfishingground",
+  "name": "Kanoto International Trout Fishing Ground",
+  "local": "檜原村神戸国際マス釣場",
+  "cat": "entertainment",
+  "lat": 35.745832,
+  "lon": 139.122881
+ },
+ {
+  "id": "wv:ninjatrickhouse",
+  "name": "Ninja Trick House",
+  "local": "新宿忍者からくり屋敷",
+  "cat": "entertainment",
+  "lat": 35.696488,
+  "lon": 139.70359
+ },
+ {
+  "id": "wv:ontayakisonomono",
+  "name": "Ontayaki Sonomono",
+  "local": "小鹿田焼ソノモノ",
+  "cat": "food",
+  "lat": 35.730709,
+  "lon": 139.683985
+ },
+ {
+  "id": "wv:ryogokuedonoren",
+  "name": "Ryogoku Edo Noren",
+  "local": "両国 江戸NOREN",
+  "cat": "food",
+  "lat": 35.696185,
+  "lon": 139.792429
+ },
+ {
+  "id": "wv:shizenjinmura",
+  "name": "Shizenjin Mura",
+  "local": "自然人村",
+  "cat": "entertainment",
+  "lat": 35.740638,
+  "lon": 139.21869
+ },
+ {
+  "id": "wv:sobakaisekimuan",
+  "name": "Soba Kaiseki Muan",
+  "local": "蕎麦懐石 無庵",
+  "cat": "food",
+  "lat": 35.699585,
+  "lon": 139.410811
+ },
+ {
+  "id": "wv:tokyootsukanorengai",
+  "name": "Tokyo Ōtsuka Norengai",
+  "local": "東京大塚のれん街",
+  "cat": "food",
+  "lat": 35.733008,
+  "lon": 139.729602
+ },
+ {
+  "id": "wv:cafeseseragi",
+  "name": "Cafe Seseragi",
+  "local": "カフェせせらぎ",
+  "cat": "food",
+  "lat": 35.726773,
+  "lon": 139.149147
+ },
+ {
+  "id": "wv:cafetroischambres",
+  "name": "Café Trois Chambres",
+  "local": "カフェ トロワ シャンブル",
+  "cat": "food",
+  "lat": 35.659247,
+  "lon": 139.667347
+ },
+ {
+  "id": "wv:hiroworkshop",
+  "name": "Hiro Workshop",
+  "local": "ヒロ ワークショップ",
+  "cat": "entertainment",
+  "lat": 35.704425,
+  "lon": 139.575787
+ },
+ {
+  "id": "wv:ogawacoffeelaboratoryshimokitazawa",
+  "name": "Ogawa Coffee Laboratory Shimokitazawa",
+  "local": null,
+  "cat": "food",
+  "lat": 35.66325,
+  "lon": 139.669759
+ },
+ {
+  "id": "wv:osteriaalberi",
+  "name": "Osteria Alberi",
+  "local": "オステリア アルベリ",
+  "cat": "food",
+  "lat": 35.726637,
+  "lon": 139.211926
+ },
+ {
+  "id": "wv:ryogokumontenhall",
+  "name": "Ryogoku Monten Hall",
+  "local": "両国門天ホール",
+  "cat": "entertainment",
+  "lat": 35.693134,
+  "lon": 139.790226
+ },
+ {
+  "id": "wv:shitamachininjokirakiratachibanashotengai",
+  "name": "Shitamachi Ninjo Kirakira Tachibana Shotengai",
+  "local": "下町人情きらきら橘商店街",
+  "cat": "neighborhood",
+  "lat": 35.714307,
+  "lon": 139.823703
+ },
+ {
+  "id": "wv:vertereokutamataproom",
+  "name": "VERTERE Okutama Taproom",
+  "local": "ビアカフェバーテレ",
+  "cat": "food",
+  "lat": 35.808793,
+  "lon": 139.096322
+ },
+ {
+  "id": "wv:daigo",
+  "name": "Daigo",
+  "local": "精進料理醍醐",
+  "cat": "food",
+  "lat": 35.663506,
+  "lon": 139.74896
+ },
+ {
+  "id": "wv:yon",
+  "name": "Yon",
+  "local": "肆",
+  "cat": "food",
+  "lat": 35.695808,
+  "lon": 139.758668
+ },
+ {
+  "id": "wv:murugi",
+  "name": "Murugi",
+  "local": "ムルギー",
+  "cat": "food",
+  "lat": 35.658972,
+  "lon": 139.696565
+ },
+ {
+  "id": "wv:soleilkissaten",
+  "name": "Soleil Kissaten",
+  "local": "それいゆ",
+  "cat": "food",
+  "lat": 35.703443,
+  "lon": 139.601226
+ },
+ {
+  "id": "wv:tamawarai",
+  "name": "Tamawarai",
+  "local": "玉笑",
+  "cat": "food",
+  "lat": 35.664441,
+  "lon": 139.704676
+ },
+ {
+  "id": "wv:chanoma",
+  "name": "Chanoma",
+  "local": "チャノマ",
+  "cat": "food",
+  "lat": 35.732377,
+  "lon": 139.704049
+ },
+ {
+  "id": "wv:edokoji",
+  "name": "Edo Koji",
+  "local": "江戸小路",
+  "cat": "food",
+  "lat": 35.545732,
+  "lon": 139.768595
+ },
+ {
+  "id": "wv:tonki",
+  "name": "Tonki",
+  "local": "とんかつ とんき 目黒本店",
+  "cat": "food",
+  "lat": 35.633628,
+  "lon": 139.714239
+ },
+ {
+  "id": "wv:tsurutsuruonsen",
+  "name": "Tsuru-Tsuru Onsen",
+  "local": "つるつる温泉",
+  "cat": "entertainment",
+  "lat": 35.779519,
+  "lon": 139.19209
+ },
+ {
+  "id": "wv:buri",
+  "name": "Buri",
+  "local": "立喰酒場ぶり",
+  "cat": "food",
+  "lat": 35.647996,
+  "lon": 139.707823
+ },
+ {
+  "id": "wv:ishii",
+  "name": "Ishii",
+  "local": "もつやき処い志井本店",
+  "cat": "food",
+  "lat": 35.653599,
+  "lon": 139.545099
+ },
+ {
+  "id": "wv:kapponakajima",
+  "name": "Kappō Nakajima",
+  "local": "新宿割烹中嶋",
+  "cat": "food",
+  "lat": 35.690215,
+  "lon": 139.703962
+ },
+ {
+  "id": "wv:kitarochaya",
+  "name": "Kitaro Chaya",
+  "local": "鬼太郎茶屋",
+  "cat": "museum",
+  "lat": 35.654041,
+  "lon": 139.54477
+ },
+ {
+  "id": "wv:tamagawaya",
+  "name": "Tamagawaya",
+  "local": "玉川屋",
+  "cat": "food",
+  "lat": 35.801648,
+  "lon": 139.184381
+ },
+ {
+  "id": "wv:tempurashinjukutsunahachi",
+  "name": "Tempura Shinjuku Tsunahachi",
+  "local": "天ぷら新宿つな八 総本店 別館",
+  "cat": "food",
+  "lat": 35.690813,
+  "lon": 139.702045
+ },
+ {
+  "id": "wv:tokyufoodshowshibuya",
+  "name": "Tokyu Foodshow Shibuya",
+  "local": "東急フードショー",
+  "cat": "food",
+  "lat": 35.658278,
+  "lon": 139.698694
+ },
+ {
+  "id": "wv:umezono",
+  "name": "Umezono",
+  "local": "甘味処梅園",
+  "cat": "food",
+  "lat": 35.712384,
+  "lon": 139.796335
+ }
+]
