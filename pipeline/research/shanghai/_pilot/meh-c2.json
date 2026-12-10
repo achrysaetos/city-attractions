@@ -1,0 +1,344 @@
+[
+ {
+  "id": "n5053277922",
+  "name": "Shanghai Liuli Art Museum",
+  "publishers": [
+   {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/museums.htm"},
+   {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/liuli-china-museum/1414357"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q116985598",
+  "name": "Tian'an 1000 Trees",
+  "publishers": [
+   {"name": "China Highlights", "url": "https://www.chinahighlights.com/shanghai/top-things-to-do.htm"},
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/shopping/more-than-1000-trees-at-1000-trees"},
+   {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Shanghai_walks/105536/The-ultimate-guide-to-spring-blossoms-in-2024.html"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "w1208662450",
+  "name": "WorldSkills Museum",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240827/573feb93aa6e448f88411f23cacb0583.html"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "n6508667285",
+  "name": "Apo Tea House",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "Q11081640",
+  "name": "Xinhua Road",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-HeritageZones/20240801/8b3ad12855234edf9700f984674a3997.html"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "wv:meilanlake",
+  "name": "Meilan Lake",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "w404719083",
+  "name": "Xiahai Temple",
+  "publishers": [
+   {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/xiahai-buddhist-monastery/1412999"},
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/travel/nine-temples-of-shanghai"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "w1395127231",
+  "name": "Xinzhuang Plum Garden",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "Q11076639",
+  "name": "Huzhu Pagoda",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "wv:changfengoceanworld",
+  "name": "Changfeng Ocean World",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Putuo"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q287380",
+  "name": "Changxing Island",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "Q41712",
+  "name": "Sun Yat-sen's Former Residence",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"},
+   {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/sun-yatsens-former-residence/369545"},
+   {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/residence-sun-yat-sen.htm"},
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240717/c12d1b709741429ebcada33563c3623f.html"},
+   {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/70396/The-best-things-to-do-on-Nanchang-Lu.html"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "Q15912151",
+  "name": "Shanghai Museum of Arts and Crafts",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"},
+   {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/shanghai-arts-crafts-museum/1412137"},
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240730/9a296c977b41481a8410642d36aaa9c3.html"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "wv:timepassage",
+  "name": "Time Passage",
+  "publishers": [
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/music/the-shanghai-jazz-guide"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q7488495",
+  "name": "Shanghai Railway Museum",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "n11539204826",
+  "name": "Sanlin Old Street",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "r13494088",
+  "name": "Shanghai Haipai Art Museum",
+  "publishers": [
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/wire/arts/far-out-minhang-becoming-cultural-destination-with-two-new-museums"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "n11562459314",
+  "name": "Zhouqiao Old Street",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240307/e4943031059d46beb01777251c6950d1.html"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q10867798",
+  "name": "Grand View Garden",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Qingpu"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q22100477",
+  "name": "Shanghai Metro Museum",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Minhang"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q770930",
+  "name": "László Hudec Memorial Hall",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Changning"},
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/shanghai-life/historic-homes-worth-visiting"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "n11562464585",
+  "name": "Jiading Museum",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"},
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240108/6fc5de8e639044edbab5dd7c1ec308b3.html"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "wv:formerresidenceofchairmanmaotsetung",
+  "name": "Former Residence of Mao Zedong (1920)",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"},
+   {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/former-residence-of-mao-zedong/1115572"},
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/travelsightseeing/inside-chairman-maos-1924-shanghai-residence"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "Q23825",
+  "name": "Oriental Art Center",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong"},
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-Theaters/20231207/37bb1a0d63ca4dffa199ebaa06c66ff1.html"},
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/arts/the-collection-where-to-watch-classical-music-in-shanghai"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "Q25112759",
+  "name": "New Town Central Park",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Changning"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q13694174",
+  "name": "Liantang Ancient Town",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "n1489398730",
+  "name": "Aurora Art Museum",
+  "publishers": [
+   {"name": "China Highlights", "url": "https://www.chinahighlights.com/shanghai/top-things-to-do.htm"},
+   {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/aurora-museum/1539215"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "w412904907",
+  "name": "Mingzhu Lake Park",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240207/88d56c8a059548fc9fb74c2214a6203c.html"},
+   {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"},
+   {"name": "Meet in Shanghai", "url": "https://www.meet-in-shanghai.net/en/tourist-attraction/chongming-xisha-mingzhu-lake-scenic-area-825334/"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "Q171358",
+  "name": "Shanghai International Circuit",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"},
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240604/982f7320d1b542469c6ae795016f8933.html"},
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/sports-and-recreation/back-on-track-get-ready-for-f1-china-grand-prix-2024"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "Q6202198",
+  "name": "Jing'an Park",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"},
+   {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/jingan-park/1537629"},
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-Parks/20261027/9dd5a80bbcfb4c3c9d55093d0d5ddacc.html"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "r13745975",
+  "name": "Xisha National Wetland Park",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-Parks/20231229/55881eddd0e146f2b9b809e9cc85b274.html"},
+   {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"},
+   {"name": "Meet in Shanghai", "url": "https://www.meet-in-shanghai.net/en/tourist-attraction/chongming-xisha-mingzhu-lake-scenic-area-825334/"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "Q56051945",
+  "name": "Liu Haisu Art Museum",
+  "publishers": [
+   {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/liu-haisu-art-museum/369497"},
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20231220/b89f0a4f93884909b8d02384661c4efc.html"},
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/shanghai-life/yan-an-xi-lu-station-got-a-makeover-and-the-neighborhood-is-looking-better-for-it"}
+  ],
+  "keep": true
+ },
+ {
+  "id": "Q10933595",
+  "name": "Grand Cinema",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "Q114588714",
+  "name": "Wanping Theatre",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "Q19849924",
+  "name": "Caoyang Xincun",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "w1377740149",
+  "name": "Shanghai Blooming Garden",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-Parks/20240531/bd1a080709da4795b0b4b03da4d2301b.html"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "n8926588426",
+  "name": "Shanghai China Printing Museum",
+  "publishers": [],
+  "keep": false
+ },
+ {
+  "id": "wv:pudongmuslimmarket",
+  "name": "Pudong Muslim Market",
+  "publishers": [
+   {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/articles/dining/industry-nights-untours-jamie-barys"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "wv:jiangnansanminculturalvillage",
+  "name": "Jiangnan Sanmin Cultural Village",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240403/9acfede63f804949bea2bb5f170606c7.html"},
+   {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q18595959",
+  "name": "Songjiang Mosque",
+  "publishers": [
+   {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q3372973",
+  "name": "Gaoqiao Old Town",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-HeritageZones/20250303/4e24e10e2ae1422596d4eb190cf3f938.html"}
+  ],
+  "keep": false
+ },
+ {
+  "id": "Q10906894",
+  "name": "West Nanjing Road",
+  "publishers": [
+   {"name": "english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-HeritageZones/20240718/50bde9feae754a8d878ba48ccb6f273a.html"}
+  ],
+  "keep": false
+ }
+]

@@ -1,0 +1,859 @@
+{
+ "city": "tokyo",
+ "area": "shinagawa-meguro-ota",
+ "places": [
+  {
+   "id": "Q1537312",
+   "verdict": "worth",
+   "name": "Ikegami Honmon-ji",
+   "local": "池上本門寺",
+   "cat": "religious",
+   "why": "A broad Nichiren temple on a hill where Nichiren is said to have died, with a five-storey pagoda from 1608 that survived the war.",
+   "do": [
+    "Climb the stone steps to the main hall",
+    "Walk the temple grounds around the pagoda",
+    "Visit during the O-Eshiki lantern festival"
+   ],
+   "best": "Early morning, with few crowds",
+   "visit": "1 hour",
+   "tip": "An elevator in the neighbouring Ikegami Kaikan reaches the grounds level.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Ota",
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/haneda-airport-and-around/index.html",
+    "https://en.japantravel.com/tokyo/guide-to-tokyu-ikegami-line-locations/58022"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q3789149",
+   "verdict": "gem",
+   "name": "Japan Folk Crafts Museum",
+   "local": "日本民藝館",
+   "cat": "museum",
+   "why": "Handmade everyday crafts from across Japan fill a traditional house founded in 1936 for the mingei folk-craft movement.",
+   "do": [
+    "Browse mingei pottery, textiles and woodwork",
+    "See the traditional building in Komaba Park"
+   ],
+   "best": "Weekday afternoons",
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1187503",
+   "verdict": "worth",
+   "name": "Jiyūgaoka",
+   "local": "自由が丘",
+   "cat": "neighborhood",
+   "why": "Boutiques, patisseries and cafes fill narrow lanes south of Shibuya, with a small Venice-style canal development at La Vita.",
+   "do": [
+    "Wander the lanes off the station",
+    "Eat cakes in the patisseries",
+    "Browse boutiques and cafes"
+   ],
+   "best": "Weekday afternoons",
+   "visit": "2–3 hours",
+   "tip": "Green Street south of the station is lined with cherry trees, cafes and benches.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/jiyugaoka/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q2613265",
+   "verdict": "skip",
+   "skip": "upscale residential district"
+  },
+  {
+   "id": "Q532302",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Gritty local station neighbourhood of gyoza shops, izakaya and sento, fun to wander if nearby but not a sight to send a traveller to."
+  },
+  {
+   "id": "Q3091005",
+   "verdict": "skip",
+   "skip": "business district, not a sight"
+  },
+  {
+   "id": "Q862884",
+   "verdict": "skip",
+   "dup": "Q862884"
+  },
+  {
+   "id": "Q11581651",
+   "verdict": "gem",
+   "name": "Meguro Parasitological Museum",
+   "local": "目黒寄生虫館",
+   "cat": "museum",
+   "why": "Two floors of preserved parasites include an 8.8-metre tapeworm shown beside a string cut to the same length.",
+   "do": [
+    "Measure the tapeworm against its matching string",
+    "Read specimen labels on two floors"
+   ],
+   "best": "Weekday mornings",
+   "visit": "30 min–1 hour",
+   "tip": "Admission is free, with donations welcome at the desk.",
+   "fee": "Free",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q6147936",
+   "verdict": "skip",
+   "skip": "ordinary station district"
+  },
+  {
+   "id": "Q11668321",
+   "verdict": "skip",
+   "skip": "residential district by the university"
+  },
+  {
+   "id": "Q3087698",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11372569",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Meguro temple housing more than five hundred Rakan statues that is atmospheric if nearby but not a destination"
+  },
+  {
+   "id": "Q11426038",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Bayfront park under Haneda flight paths with BBQ and camping areas, fun for a planned cookout but awkward to reach without a car."
+  },
+  {
+   "id": "Q3541528",
+   "verdict": "skip",
+   "skip": "ordinary residential district"
+  },
+  {
+   "id": "Q22119884",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q3815450",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Municipal art museum in Meguro Park; exhibition-dependent and rarely a destination."
+  },
+  {
+   "id": "Q6630204",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large Odaiba waterfront park with lawns, promenades and Rainbow Bridge views, a pleasant break when already in Odaiba."
+  },
+  {
+   "id": "Q11441990",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11568958",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q16944532",
+   "verdict": "skip",
+   "dup": "Q16944532"
+  },
+  {
+   "id": "Q11436418",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q11648348",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q11418382",
+   "verdict": "skip",
+   "skip": "ward history museum, narrow interest"
+  },
+  {
+   "id": "Q24874167",
+   "verdict": "skip",
+   "skip": "university museum, narrow interest"
+  },
+  {
+   "id": "Q11394854",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q5926916",
+   "verdict": "skip",
+   "skip": "university medicinal garden, narrow interest"
+  },
+  {
+   "id": "Q6587237",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Meguro Fudo is a lively local temple with a small waterfall, worth a stop in Meguro but not a detour across Tokyo."
+  },
+  {
+   "id": "Q11597221",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A photogenic torii-tunnel shrine by Haneda that is a quick stop near the airport, not a trip in itself."
+  },
+  {
+   "id": "Q11371013",
+   "verdict": "skip",
+   "skip": "small burial mound"
+  },
+  {
+   "id": "Q3891462",
+   "verdict": "skip",
+   "skip": "airline company museum, narrow interest"
+  },
+  {
+   "id": "Q11668323",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11533314",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Shady former forestry-research forest for a quiet Meguro walk but one of many pleasant local parks"
+  },
+  {
+   "id": "Q11525002",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Peaceful birdwatching hides on reclaimed land in Ota, rewarding for birders but an obscure detour for everyone else."
+  },
+  {
+   "id": "Q1954709",
+   "verdict": "skip",
+   "skip": "specialist literary museum"
+  },
+  {
+   "id": "Q11452676",
+   "verdict": "skip",
+   "skip": "small burial mound"
+  },
+  {
+   "id": "Q11418419",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Hilltop shrine with a climbable mini Mount Fuji mound that is a pleasant Shinagawa stop but not a destination"
+  },
+  {
+   "id": "Q11527865",
+   "verdict": "skip",
+   "skip": "minor Zen temple"
+  },
+  {
+   "id": "Q11555786",
+   "verdict": "skip",
+   "skip": "ordinary residential district"
+  },
+  {
+   "id": "Q11581649",
+   "verdict": "worth",
+   "name": "Meguro Sky Garden",
+   "local": "目黒天空庭園",
+   "cat": "nature",
+   "why": "A roof garden park caps the stacked-loop Ohashi expressway junction, with planted terraces 15 to 35 metres above the street.",
+   "do": [
+    "Walk the loop of planted terraces",
+    "Look for Mt Fuji from the viewing deck"
+   ],
+   "best": "Clear mornings for the view",
+   "visit": "30 min–1 hour",
+   "hours": "7:00–21:00",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C5%8Chashi_Junction",
+    "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q17228804",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Meticulously preserved Showa-era home in Ota open weekends that fascinates nostalgia buffs but is a niche detour"
+  },
+  {
+   "id": "Q11558954",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q63138385",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11437923",
+   "verdict": "skip",
+   "skip": "wholesale market, limited visitor access"
+  },
+  {
+   "id": "Q11432120",
+   "verdict": "skip",
+   "skip": "ordinary seaside park"
+  },
+  {
+   "id": "Q11294370",
+   "verdict": "skip",
+   "skip": "working local church"
+  },
+  {
+   "id": "Q11432123",
+   "verdict": "skip",
+   "skip": "sports ground, event use only"
+  },
+  {
+   "id": "Q11629662",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A hilltop neighbourhood park in Aobadai with cherry trees and a view, a pleasant add-on to a Daikanyama stroll."
+  },
+  {
+   "id": "Q11359993",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small neighborhood shrine in Shinagawa; only worth a stop if passing."
+  },
+  {
+   "id": "Q11286180",
+   "verdict": "skip",
+   "skip": "ordinary sports park"
+  },
+  {
+   "id": "Q104708388",
+   "verdict": "skip",
+   "skip": "ward folk museum, narrow interest"
+  },
+  {
+   "id": "Q11430753",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11418401",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q11618312",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11275095",
+   "verdict": "skip",
+   "skip": "small neighbourhood garden"
+  },
+  {
+   "id": "Q20748918",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A free little museum of seaweed farming in Ota, interesting if you are already near Haneda or Heiwajima but not a trip in itself."
+  },
+  {
+   "id": "Q85773424",
+   "verdict": "skip",
+   "skip": "working mosque, not a visitor sight"
+  },
+  {
+   "id": "Q11407276",
+   "verdict": "skip",
+   "skip": "ordinary residential district"
+  },
+  {
+   "id": "Q11369635",
+   "verdict": "skip",
+   "skip": "small private art museum"
+  },
+  {
+   "id": "Q11366213",
+   "verdict": "skip",
+   "skip": "ordinary residential district"
+  },
+  {
+   "id": "Q112192996",
+   "verdict": "skip",
+   "skip": "small memorial museum"
+  },
+  {
+   "id": "Q25470397",
+   "verdict": "skip",
+   "skip": "working mosque, not a visitor sight"
+  },
+  {
+   "id": "Q136707259",
+   "verdict": "skip",
+   "skip": "tiny private museum"
+  },
+  {
+   "id": "Q133272975",
+   "verdict": "skip",
+   "skip": "small exhibition room in a park"
+  },
+  {
+   "id": "Q38266999",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The reopened Tennozu warehouse of architectural models fascinates design fans, but it is a look-mostly niche for general travellers."
+  },
+  {
+   "id": "Q139973974",
+   "verdict": "worth",
+   "name": "JAL Sky Museum",
+   "local": "JALスカイミュージアム",
+   "cat": "entertainment",
+   "img": "JAL SKY MUSEUM20251204b.jpg",
+   "why": "A two-hour reserved tour mixes a uniform try-on and museum exhibits with a walk into a working Haneda maintenance hangar.",
+   "do": [
+    "Try on a pilot or flight attendant uniform",
+    "Tour the JAL maintenance hangar"
+   ],
+   "best": "Book a month ahead, as tours run on set days",
+   "visit": "2 hours",
+   "tip": "Tours run in Japanese and entry is allowed only at the reserved time.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Ota"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q142351770",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free weekday-only company museum of old signs in Shinagawa; a niche detour."
+  },
+  {
+   "id": "wv:anabluehangartour",
+   "verdict": "worth",
+   "name": "ANA Blue Hangar Tour",
+   "cat": "entertainment",
+   "img": "ANA Maintainance Facilities at Haneda Airport 01.JPG",
+   "why": "A reserved 90-minute visit covers a safety video, business-class seat tryouts and a guided walk through an ANA hangar.",
+   "do": [
+    "Try the business and premium economy seats",
+    "Walk the ANA maintenance hangar"
+   ],
+   "best": "Book a month ahead, as tours run on set days",
+   "visit": "1–2 hours",
+   "tip": "Reservations open a month ahead and tours run in Japanese.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Ota"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "wv:tamagawadaitumulus",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Pleasant Den-en-chofu park with ancient burial mounds, sakura, hydrangeas and a Tama River view, but a local park rather than a destination."
+  },
+  {
+   "id": "n4773491042",
+   "verdict": "worth",
+   "name": "Meguro River",
+   "local": "目黒川",
+   "cat": "nature",
+   "img": "Meguro River 01 - Mar 31, 2019.jpg",
+   "why": "About 800 cherry trees arch over the concrete canal at Nakameguro, lit at night during the spring blossom season.",
+   "do": [
+    "Walk the tree tunnel in blossom season",
+    "Picnic along the riverside promenade"
+   ],
+   "best": "Early April, at night for the illuminations",
+   "visit": "1–2 hours",
+   "tip": "The Gotanda stretch of the river is a quieter blossom alternative.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3050.html",
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/nakameguro/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Meguro",
+    "https://en.wikivoyage.org/wiki/Tokyo/Gotanda"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "n7249343082",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "w82592236",
+   "verdict": "skip",
+   "dup": "n7249343082"
+  },
+  {
+   "id": "wv:kamataonsen",
+   "verdict": "worth",
+   "name": "Kamata Onsen",
+   "local": "蒲田温泉",
+   "cat": "entertainment",
+   "why": "A neighbourhood bathhouse soaks bathers in naturally black hot-spring water drawn from deep underground in Ota.",
+   "do": [
+    "Soak in the black hot-spring baths",
+    "Try the electric and cold-water baths"
+   ],
+   "best": "Evenings after a day near Haneda",
+   "visit": "1–2 hours",
+   "tip": "The building is closed for restoration from October 2026 to April 2027.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1236/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Ota"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "wv:kuhonbutsurivergreenstreet",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Pleasant residential greenway in Jiyugaoka, but no real destination at the end."
+  },
+  {
+   "id": "wv:oihorseracecourse",
+   "verdict": "worth",
+   "name": "Ōi Horse Race Course",
+   "local": "大井競馬場",
+   "cat": "entertainment",
+   "img": "Tokyo City Keiba at Oi racecourse (32617632778).jpg",
+   "why": "Night races under lights and a large weekend flea market share a bayside racecourse in Shinagawa.",
+   "do": [
+    "Attend a night race under the lights",
+    "Browse the weekend flea market"
+   ],
+   "best": "Evenings from March to December for night races",
+   "visit": "2–3 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinagawa"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "wv:tamagawariver",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A point on the river near Futako-Tamagawa where locals walk and barbecue, pleasant if nearby but too vague to be a destination itself."
+  },
+  {
+   "id": "Q97371284",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: House museum of the Bakumatsu statesman in Magome; a niche history stop."
+  },
+  {
+   "id": "Q104698204",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "n13881422535",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Contemporary Nihonga museum in Meguro; fine for art fans, not a general trip."
+  },
+  {
+   "id": "n1420782231",
+   "verdict": "skip",
+   "skip": "school costume museum, narrow interest"
+  },
+  {
+   "id": "n1420785523",
+   "verdict": "skip",
+   "skip": "school art museum"
+  },
+  {
+   "id": "n1420787748",
+   "verdict": "skip",
+   "dup": "Q1537312"
+  },
+  {
+   "id": "n1975902790",
+   "verdict": "skip",
+   "skip": "small private museum"
+  },
+  {
+   "id": "n2062686720",
+   "verdict": "skip",
+   "skip": "small memorial museum"
+  },
+  {
+   "id": "n3385879693",
+   "verdict": "skip",
+   "skip": "small memorial museum"
+  },
+  {
+   "id": "n7251287087",
+   "verdict": "skip",
+   "dup": "n7249343082"
+  },
+  {
+   "id": "w28144706",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Well-preserved Western mansion and garden in Komaba Park, an interesting look-around if nearby but with limited opening."
+  },
+  {
+   "id": "w331361982",
+   "verdict": "skip",
+   "skip": "small memorial museum"
+  },
+  {
+   "id": "w692432465",
+   "verdict": "skip",
+   "skip": "small temple-attached museum"
+  },
+  {
+   "id": null,
+   "qid": "Q986230",
+   "verdict": "worth",
+   "name": "Nakameguro",
+   "local": "中目黒",
+   "cat": "neighborhood",
+   "lat": 35.639153,
+   "lon": 139.702764,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q986230.json",
+   "img": "Nakameguro at hanami season 4.jpg",
+   "why": "Cafes, vintage shops and bars under the tracks line a cherry-blossom river in a calm residential district near Daikanyama.",
+   "do": [
+    "Stroll the Meguro River promenade",
+    "Browse the shops under the train tracks",
+    "Stop for coffee by the river"
+   ],
+   "best": "Late March to early April for blossom",
+   "visit": "Half a day",
+   "tip": "Nakameguro Koukashita runs for 700 metres under the tracks by the station.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/nakameguro/index.html",
+    "https://timeout.com/tokyo/things-to-do/one-day-in-nakameguro"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q11496629",
+   "verdict": "gem",
+   "name": "Togoshi Ginza",
+   "local": "戸越銀座",
+   "cat": "food",
+   "lat": 35.615222,
+   "lon": 139.717056,
+   "coords": "https://ja.wikipedia.org/wiki/%E6%88%B8%E8%B6%8A%E9%8A%80%E5%BA%A7",
+   "img": "Togoshi-ginza street.JPG",
+   "why": "Around 400 shops over 1.3 kilometres sell croquettes, yakitori and dango on Tokyo's longest shopping street.",
+   "do": [
+    "Eat along the snack stalls",
+    "Try the potato and oden croquettes",
+    "Browse the family-run food shops"
+   ],
+   "best": "Late morning to early evening",
+   "visit": "1–2 hours",
+   "tip": "Croquettes are the street speciality, ahead of the yakitori and dango stalls.",
+   "sources": [
+    "https://timeout.com/tokyo/shopping/togoshi-ginza",
+    "https://www.gotokyo.org/en/spot/174/index.html",
+    "https://ja.wikipedia.org/wiki/%E6%88%B8%E8%B6%8A%E9%8A%80%E5%BA%A7"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Musashi-Koyama Palm",
+   "local": "武蔵小山商店街パルム",
+   "cat": "food",
+   "lat": 35.6203,
+   "lon": 139.7047,
+   "coords": "https://en.wikipedia.org/wiki/Musashi-koyama_Station",
+   "img": "Musashi-koyama Palm -01.jpg",
+   "why": "An 800-metre covered arcade from 1956 packs produce, fashion and cheap eateries into a locals' shopping street.",
+   "do": [
+    "Walk the covered arcade from the station",
+    "Hunt for bargains among the produce stalls"
+   ],
+   "best": "Rainy days, as the arcade stays dry",
+   "visit": "1 hour",
+   "tip": "Each shop keeps its own hours, so check before a special trip.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/704/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Hyakudan Kaidan",
+   "local": "百段階段",
+   "cat": "architecture",
+   "lat": 35.632225,
+   "lon": 139.712843,
+   "coords": "https://megurogajoen.co.jp/hyakudan-kaidan/detail_en",
+   "img": "Hyakudan Kaidan 004.jpg",
+   "why": "Seven banquet rooms from 1935 link along a 99-step stair corridor, painted and inlaid by early Showa craftsmen.",
+   "do": [
+    "Walk the 99-step stair corridor",
+    "Study the painted ceilings and kumiko screens"
+   ],
+   "best": "During the special public viewings",
+   "visit": "1 hour",
+   "tip": "Tickets are sold only through the official online system, never at the door.",
+   "hours": "11:00–17:00; closed Wed",
+   "fee": "¥1,800",
+   "sources": [
+    "https://megurogajoen.co.jp/hyakudan-kaidan/detail_en",
+    "https://megurogajoen.co.jp/hyakudan-kaidan/info_en"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tonki",
+   "local": "とんかつ とんき 目黒本店",
+   "cat": "food",
+   "why": "A tonkatsu counter opened in 1939 still fries loin and fillet cutlets in view of diners around the central kitchen.",
+   "do": [
+    "Choose loin or fillet tonkatsu set",
+    "Sit at the ground-floor counter",
+    "Add tonjiru pork soup"
+   ],
+   "visit": "1 hour",
+   "tip": "English menus are available on request.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/tonki"
+   ],
+   "level": "rich",
+   "lat": 35.633628,
+   "lon": 139.714239,
+   "coords": "https://www.timeout.com/tokyo/restaurants/tonki"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Nihao Honten",
+   "local": "你好本店",
+   "cat": "food",
+   "geocode": "你好本店",
+   "why": "Handmade gyoza with wrappers and fillings made in-house draw crowds to this Kamata Chinese restaurant founded in 1983.",
+   "do": [
+    "Eat grilled handmade gyoza",
+    "Try boiled gyoza with the other wrapper",
+    "Order fried rice in three sizes"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/nihao"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Heiwajima Onsen",
+   "local": "天然温泉平和島",
+   "cat": "entertainment",
+   "lat": 35.5851959,
+   "lon": 139.7399585,
+   "coords": "https://www.openstreetmap.org/node/2440397986",
+   "why": "A large natural hot-spring bathhouse in Heiwajima has many bath types, hot-stone saunas and carbonate baths under one roof near Haneda.",
+   "do": [
+    "Soak in the natural hot-spring baths",
+    "Try hot-stone sauna and carbonate baths",
+    "Compare the different bath types on site"
+   ],
+   "best": "Open 24 hours, handy near Haneda Airport",
+   "visit": "2–3 hours",
+   "sources": [
+    "https://tokyocheapo.com/place/heiwajima-onsen/",
+    "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%83%E3%82%B0%E3%83%95%E3%82%A1%E3%83%B3%E5%B9%B3%E5%92%8C%E5%B3%B6"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Pigment Tokyo",
+   "local": "PIGMENT TOKYO",
+   "cat": "entertainment",
+   "geocode": "PIGMENT TOKYO",
+   "why": "A Tennozu art-materials laboratory stocks about 4,500 pigment colours, ink sticks and brushes, and runs monthly hands-on workshops.",
+   "do": [
+    "Browse about 4,500 pigment colours",
+    "Join a monthly hands-on workshop",
+    "Ask staff artists about materials"
+   ],
+   "best": "During a booked workshop session",
+   "visit": "1–2 hours",
+   "tip": "Workshop places are released monthly, so reserve before going.",
+   "sources": [
+    "https://pigment.tokyo/pages/about",
+    "https://pigment.tokyo/collections/workshop",
+    "https://www.timeout.com/tokyo/shopping/pigment-tokyo"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "T.Y. Harbor",
+   "local": "T.Y.HARBOR",
+   "cat": "food",
+   "geocode": "T.Y.HARBOR",
+   "why": "Craft beer and American food are served at a Tennozu Isle brewery restaurant with a separate river lounge bar.",
+   "do": [
+    "Drink craft beer at the brewery restaurant",
+    "Eat American food and burgers in Tennozu Isle",
+    "Have a drink at the River Lounge bar"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%B4%B2%E3%82%A2%E3%82%A4%E3%83%AB",
+    "https://tabelog.com/en/tokyo/rstLst/?sw=T.Y.HARBOR"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kosoan",
+   "local": "古桑庵",
+   "cat": "food",
+   "geocode": "古桑庵",
+   "why": "A converted house tea room in Jiyugaoka serves matcha and Japanese sweets on tatami mats facing a small landscaped garden.",
+   "do": [
+    "Sip matcha with an azuki-bean sweet",
+    "Eat anmitsu or seasonal wagashi",
+    "Look out at the inner garden from tatami seats"
+   ],
+   "visit": "1 hour",
+   "tip": "Check closing days before going, as the tea room closes on Wednesdays and some Thursdays.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/kosoan",
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/jiyugaoka/index.html",
+    "http://kosoan.co.jp"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shinagawa Yakatabune Cruises",
+   "local": "屋形船",
+   "cat": "entertainment",
+   "lat": 35.6226528,
+   "lon": 139.750472,
+   "coords": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%B4%B2%E3%82%A2%E3%82%A4%E3%83%AB",
+   "why": "Pleasure-boat evenings from the Shinagawa waterfront serve Japanese food and drinks on board with karaoke and city lights after dark.",
+   "do": [
+    "Book an evening yakatabune cruise",
+    "Eat and drink on board while cruising",
+    "Sing karaoke and watch the city lights"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Book ahead, as scheduled cruises usually run in the evening outside peak seasons.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/southern-tokyo/shinagawa-and-tennozu/index.html",
+    "https://www.gotokyo.org/en/see-and-do/nature/waterfront/yakatabune-boat-cruises.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11254393",
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
+  }
+ ]
+}

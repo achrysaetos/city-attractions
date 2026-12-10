@@ -1,0 +1,436 @@
+[
+  {
+    "id": "wv:biblioclassic",
+    "name": "Biblio Classic",
+    "verdict": "meh",
+    "reason": "A classical-record kissaten that's a treat for music lovers, but afternoon-only listening in residential Zoshigaya is a niche detour for most travellers.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.biblioclassic.com/",
+      "https://tabelog.com/tokyo/A1305/A130502/13255876/"
+    ]
+  },
+  {
+    "id": "wv:iwatayafishingboats",
+    "name": "Iwataya Fishing Boats",
+    "verdict": "meh",
+    "reason": "A century-old Urayasu boat house worth booking for a Tokyo Bay fishing or yakatabune trip, but it's a phone-booked departure point in Chiba, not a drop-in attraction.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://iwataya-funayado.jp/",
+      "https://iwataya-funayado.jp/fishing/",
+      "https://www.urayasu-kankou.jp/index/1986/"
+    ]
+  },
+  {
+    "id": "wv:nomiyayokocho",
+    "name": "Nomiya Yokochō",
+    "verdict": "yes",
+    "reason": "Kita-Senju's lantern-lit drinking alleys are cheap, local and great fun for an izakaya bar crawl.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tokyocheapo.com/food-and-drink/nomiya-yokocho-kitasenju/",
+      "https://matcha-jp.com/en/21895"
+    ]
+  },
+  {
+    "id": "wv:bigsmileraftingokutama",
+    "name": "Big Smile Rafting Okutama",
+    "verdict": "yes",
+    "reason": "Easy-to-book half-day rafting on the Tama River near Mitake, with English-friendly guides and all gear included.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.gekiryu.com/en/okutama/",
+      "https://www.gekiryu.com/okutama/"
+    ]
+  },
+  {
+    "id": "wv:kanotointernationaltroutfishingground",
+    "name": "Kanoto International Trout Fishing Ground",
+    "verdict": "yes",
+    "reason": "Catch rainbow trout in a clear Hinohara stream and have it salt-grilled for lunch — a hands-on day out in the mountains.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://kanototuriba.com/",
+      "https://www.gotokyo.org/en/spot/805/index.html"
+    ]
+  },
+  {
+    "id": "wv:ninjatrickhouse",
+    "name": "Ninja Trick House",
+    "verdict": "meh",
+    "reason": "A fun 40-minute shuriken-and-swordplay novelty in Shinjuku, but pricey and touristy unless rain or kids make it appealing.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://ninja-trick-house.com/en/",
+      "https://www.gotokyo.org/en/spot/145/index.html"
+    ]
+  },
+  {
+    "id": "wv:ontayakisonomono",
+    "name": "Ontayaki Sonomono",
+    "verdict": "meh",
+    "reason": "Tokyo's only Ontayaki pottery specialist doubles as an izakaya on Friday–Monday nights, but it is a niche shop in Higashi-Nagasaki rather than a destination meal.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.ontayakisonomono.com/",
+      "https://grutto-plus.com/area/fukutoshin/531/"
+    ]
+  },
+  {
+    "id": "wv:ryogokuedonoren",
+    "name": "Ryogoku Edo Noren",
+    "verdict": "yes",
+    "reason": "Eat chanko, yakitori, soba and seafood in Edo-style stalls around a full-size sumo ring inside the old Ryogoku station building.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://jrtk.jp/edonoren/",
+      "https://www.tokyoweekender.com/tw-collabs/edo-noren-tokyos-most-unique-food-hall-with-its-own-sumo-ring/"
+    ]
+  },
+  {
+    "id": "wv:shizenjinmura",
+    "name": "Shizenjin Mura",
+    "verdict": "meh",
+    "reason": "A bookable wilderness resort for camping, BBQ and private sauna near Musashi-Itsukaichi, but it needs planning and transport rather than being a drop-in sight.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://shizenjin-mura.com/",
+      "https://shizenjin-mura.com/access/"
+    ]
+  },
+  {
+    "id": "wv:sobakaisekimuan",
+    "name": "Soba Kaiseki Muan",
+    "verdict": "yes",
+    "reason": "A Tabelog-100 soba kaiseki house in Tachikawa dating from 1989 — book ahead and bring Japanese ability, as staff serve only in Japanese.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.muan-tokyo.com/",
+      "https://tabelog.com/en/tokyo/A1329/A132901/13005984/"
+    ]
+  },
+  {
+    "id": "wv:tokyootsukanorengai",
+    "name": "Tokyo Ōtsuka Norengai",
+    "verdict": "yes",
+    "reason": "Nine-plus izakaya in rebuilt folk houses a minute from Otsuka station, made for a lantern-lit pub crawl.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.otsuka-norengai.com/",
+      "https://www.timeout.com/tokyo/nightlife/tokyo-otsuka-norengai"
+    ]
+  },
+  {
+    "id": "wv:cafeseseragi",
+    "name": "Cafe Seseragi",
+    "verdict": "meh",
+    "reason": "A pleasant village-office café in remote Hinohara run by a long-time Ginza master; worth a coffee stop if you're already passing, not a reason to go.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://hinohara-kankou.jp/spot/cafeseseragi/",
+      "https://www.vill.hinohara.tokyo.jp/0000000175.html"
+    ]
+  },
+  {
+    "id": "wv:cafetroischambres",
+    "name": "Café Trois Chambres",
+    "verdict": "yes",
+    "reason": "A since-1980 Shimokitazawa kissaten with flannel-drip coffee, antique cups and cheesecake — go for old-Tokyo calm, cash only and smoking allowed.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tabelog.com/en/tokyo/A1318/A131802/13013091/",
+      "https://www.timeout.com/tokyo/restaurants/cafe-trois-chambres"
+    ]
+  },
+  {
+    "id": "wv:hiroworkshop",
+    "name": "Hiro Workshop",
+    "verdict": "yes",
+    "reason": "Make a brass or silver bracelet or small leather goods with the owner's hands-on help in Kichijoji; book ahead for a keepsake you made yourself.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.timeout.com/tokyo/things-to-do/hiro-workshop",
+      "https://www.timeout.com/tokyo/things-to-do/best-craft-workshops-and-classes-in-tokyo"
+    ]
+  },
+  {
+    "id": "wv:ogawacoffeelaboratoryshimokitazawa",
+    "name": "Ogawa Coffee Laboratory Shimokitazawa",
+    "verdict": "yes",
+    "reason": "For coffee lovers in Shimokitazawa, a hands-on bean salon to roast and brew with dozens of tools and taste across nineteen beans.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.oc-ogawa.co.jp/ocl-shimokitazawa/",
+      "https://www.timeout.com/tokyo/restaurants/ogawa-coffee-laboratory-shimokitazawa"
+    ]
+  },
+  {
+    "id": "wv:osteriaalberi",
+    "name": "Osteria Alberi",
+    "verdict": "meh",
+    "reason": "Well-regarded fresh pasta and Akigawa beef in a converted Akiruno house, but it is 1.6 km from the station and a local meal rather than a Tokyo destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tabelog.com/tokyo/A1330/A133001/13285139/",
+      "https://nishitama.keizai.biz/headline/1481/"
+    ]
+  },
+  {
+    "id": "wv:ryogokumontenhall",
+    "name": "Ryogoku Monten Hall",
+    "verdict": "meh",
+    "reason": "A 50-seat Steinway rental hall for experimental concerts and theatre — only worth going if a specific listed performance appeals.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.monten.jp/",
+      "https://www.monten.jp/access/index.html"
+    ]
+  },
+  {
+    "id": "wv:shitamachininjokirakiratachibanashotengai",
+    "name": "Shitamachi Ninjo Kirakira Tachibana Shotengai",
+    "verdict": "yes",
+    "reason": "Walk 470 m of retro shitamachi shotengai by Skytree for cheap snacks, quirky shops and the fourth-Sunday morning market.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://kirakira-tachibana.jp/",
+      "https://www.gotokyo.org/en/spot/915/index.html",
+      "https://tokyocheapo.com/place/kirakira-tachibana-shopping-street/"
+    ]
+  },
+  {
+    "id": "wv:vertereokutamataproom",
+    "name": "VERTERE Okutama Taproom",
+    "verdict": "yes",
+    "reason": "Okutama's own craft brewery taproom pours ten taps in a garden by the river — plan it for a weekend or holiday at Okutama station.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://verterebrew.com/2815/",
+      "https://www.timeout.com/tokyo/bars-and-pubs/beer-cafe-vertere"
+    ]
+  },
+  {
+    "id": "wv:daigo",
+    "name": "Daigo",
+    "verdict": "yes",
+    "reason": "A Michelin-starred shojin (Buddhist vegetarian) kaiseki in Atago Green Hills — a splurge, with the lunch course the accessible way in.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://atago-daigo.jp/index_en.html",
+      "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/daigo"
+    ]
+  },
+  {
+    "id": "wv:yon",
+    "name": "Yon",
+    "verdict": "yes",
+    "reason": "Jimbocho's curry, bar, gallery and basement listening room in one building — a lively place to eat saba curry and soak up local music and art.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tabelog.com/tokyo/A1310/A131003/13299700/"
+    ]
+  },
+  {
+    "id": "wv:murugi",
+    "name": "Murugi",
+    "verdict": "yes",
+    "reason": "Shibuya's since-1951 curry institution, famous for its mountain-shaped rice and unchanged spiced roux; expect a queue.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://murugi.co.jp/feature/",
+      "https://tabelog.com/tokyo/A1303/A130301/13001732/"
+    ]
+  },
+  {
+    "id": "wv:soleilkissaten",
+    "name": "Soleil Kissaten",
+    "verdict": "yes",
+    "reason": "A since-1965 Nishi-Ogikubo kissaten famous for 10-hour cold-drip coffee and thick morning toast, perfect after browsing the vintage streets.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tabelog.com/tokyo/A1319/A131907/13011829/",
+      "https://www.nishiogiology.org/ja/post/soleil-jp"
+    ]
+  },
+  {
+    "id": "wv:tamawarai",
+    "name": "Tamawarai",
+    "verdict": "yes",
+    "reason": "A tiny, much-awarded house-milled soba counter near Harajuku — book ahead, cash only, and go for aroma-first seiro noodles.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/tamawarai",
+      "https://tabelog.com/en/tokyo/A1306/A130601/13129390/"
+    ]
+  },
+  {
+    "id": "wv:chanoma",
+    "name": "Chanoma",
+    "verdict": "yes",
+    "reason": "Rich matcha terrine and hojicha lattes in a 1947 tatami house hidden near Ikebukuro, with garden seating — go on a weekday morning to avoid queues.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tabelog.com/tokyo/A1322/A132202/13266446/",
+      "https://www.timeout.com/tokyo/restaurants/chanoma"
+    ]
+  },
+  {
+    "id": "wv:edokoji",
+    "name": "Edo Koji",
+    "verdict": "meh",
+    "reason": "Handy Edo-themed restaurants and souvenir shops on Haneda Terminal 3's fourth floor, but only worth it if you're already at the airport.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.gotokyo.org/en/spot/743/index.html",
+      "https://tokyo-haneda.com/shop_and_dine/detail/tenant_00096.html"
+    ]
+  },
+  {
+    "id": "wv:tonki",
+    "name": "Tonki",
+    "verdict": "yes",
+    "reason": "Since-1939 Meguro institution for hire and rosu tonkatsu around an open kitchen; arrive before the 4pm opening for counter seats.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tonkatsutonki-megurohonten.com/en",
+      "https://www.timeout.com/tokyo/restaurants/tonki"
+    ]
+  },
+  {
+    "id": "wv:tsurutsuruonsen",
+    "name": "Tsuru-Tsuru Onsen",
+    "verdict": "yes",
+    "reason": "Natural alkaline onsen with alternating open-air baths and a restaurant in Hinode, an easy bus ride from Musashi-Itsukaichi and ideal after hiking.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.tsurutsuru-onsen.com/",
+      "https://www.tsurutsuru-onsen.com/?page_id=49"
+    ]
+  },
+  {
+    "id": "wv:buri",
+    "name": "Buri",
+    "verdict": "yes",
+    "reason": "Ebisu standing sake bar with a wall of seventy-plus one-cup sakes (ask for one frozen slushy-style) and yakitori, cashless and smoky.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tabelog.com/tokyo/A1303/A130302/13019376/",
+      "https://punchdrink.com/venues/tachigui-sakaba-buri/"
+    ]
+  },
+  {
+    "id": "wv:ishii",
+    "name": "Ishii",
+    "verdict": "meh",
+    "reason": "A since-1950 Chofu motsuyaki counter loved by locals for offal skewers, but a neighbourhood izakaya to use if you're in Chofu, not a cross-Tokyo destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://shops.alwayssaisei.co.jp/detail/1490001/",
+      "https://tabelog.com/tokyo/A1326/A132601/13017603/"
+    ]
+  },
+  {
+    "id": "wv:kapponakajima",
+    "name": "Kappō Nakajima",
+    "verdict": "yes",
+    "reason": "Michelin-listed Shinjuku kappo famous for its bargain sardine lunch sets (queue early; closed Sun/Mon/holidays) and proper kaiseki at night.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "http://shinjyuku-nakajima.com/",
+      "https://tabelog.com/en/tokyo/A1304/A130401/13000959/"
+    ]
+  },
+  {
+    "id": "wv:kitarochaya",
+    "name": "Kitaro Chaya",
+    "verdict": "meh",
+    "reason": "The Gegege no Kitaro café and shop moved in 2024 to Tenjin-dori, Chofu (the pinned site) — a delight for fans, but a themed souvenir stop for everyone else.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://kitaro-chaya.jp/",
+      "https://csa.gr.jp/contents/18620",
+      "https://chofu.com/kitaro"
+    ]
+  },
+  {
+    "id": "wv:tamagawaya",
+    "name": "Tamagawaya",
+    "verdict": "yes",
+    "reason": "Handmade soba and grilled river fish in a 1915 thatched farmhouse three minutes from Mitake station, the perfect post-hike or post-rafting meal.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://tamagawa-ya.com/",
+      "https://tabelog.com/tokyo/A1330/A133003/13010352/"
+    ]
+  },
+  {
+    "id": "wv:tempurashinjukutsunahachi",
+    "name": "Tempura Shinjuku Tsunahachi",
+    "verdict": "yes",
+    "reason": "The main shop closed in May 2026 for rebuilding, but the same tempura kitchen now serves at this Bekkan annex in TRES Shinjuku, with counters at lunch and dinner.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.tunahachi.co.jp/store/1.html",
+      "https://www.tunahachi.co.jp/store/53.html"
+    ]
+  },
+  {
+    "id": "wv:tokyufoodshowshibuya",
+    "name": "Tokyu Foodshow Shibuya",
+    "verdict": "yes",
+    "reason": "Shibuya's biggest depachika under Mark City for sweets, deli bento and gifts, with an eat-in stand for your purchases.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.tokyu-dept.co.jp/shibuya_foodshow/",
+      "https://www.timeout.com/tokyo/shopping/shibuya-tokyu-foodshow"
+    ]
+  },
+  {
+    "id": "wv:umezono",
+    "name": "Umezono",
+    "verdict": "yes",
+    "reason": "Since-1854 Asakusa sweet shop famous for awa-zenzai and anmitsu, a classic break beside Senso-ji.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.asakusa-umezono.co.jp/",
+      "https://tabelog.com/tokyo/A1311/A131102/13003670/"
+    ]
+  }
+]

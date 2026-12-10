@@ -1,0 +1,305 @@
+{
+ "city": "shanghai",
+ "area": "minhang",
+ "places": [
+  {
+   "id": "Q1875153",
+   "verdict": "essential",
+   "name": "Qibao Ancient Town",
+   "local": "七宝古镇",
+   "cat": "neighborhood",
+   "why": "Canal-side Ming and Qing streets with teahouses, snack stalls and small museums, a thousand-year-old water town reached directly by Metro Line 9.",
+   "do": [
+    "Ride a canal boat under stone bridges",
+    "Eat tangyuan and scallion pancakes on South Street",
+    "Visit the shadow puppet museum"
+   ],
+   "best": "Early morning, or dusk when the Bell Tower is lit",
+   "visit": "Half a day",
+   "tip": "Indoor halls on the combined ticket close in the late afternoon; the lanes stay open.",
+   "hours": "Lanes open 24 hours; halls daytime",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/minhang-district/qibao-ancient-town-746455/",
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240530/2a3ea7022ec04e7e8430b97f08984199.html",
+    "https://www.lonelyplanet.com/points-of-interest/qibao/1242268",
+    "https://en.wikivoyage.org/wiki/Shanghai/Minhang",
+    "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "w690428910",
+   "verdict": "skip",
+   "dup": "Q1875153"
+  },
+  {
+   "id": "Q22100477",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Interactive metro simulators and trains at the Line 10 depot museum; fun for transport fans and children, niche for others."
+  },
+  {
+   "id": "Q25103981",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small aviation-models museum on Humin Road by Jinjiang Park; niche, only for space and plane fans nearby."
+  },
+  {
+   "id": "Q16928594",
+   "verdict": "skip",
+   "skip": "Minor local Protestant church"
+  },
+  {
+   "id": "Q109347288",
+   "verdict": "worth",
+   "name": "Qibao Temple",
+   "local": "七宝教寺",
+   "cat": "religious",
+   "why": "Active Buddhist temple rebuilt in 2002, with a seven-storey pagoda, peony garden and vegetarian noodle hall beside the old town canal.",
+   "do": [
+    "Walk the temple halls under the pagoda",
+    "Eat vegetarian noodles in the dining hall",
+    "Rest in the cafe by the Peony Pavilion"
+   ],
+   "best": "Morning prayers, before the old town crowds",
+   "visit": "30-60 min",
+   "hours": "7:30-17:30, last entry 17:00",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Qibao_Temple",
+    "https://english.shanghai.gov.cn/en-CityTour/20261207/7a6743bbc93541088c270c7ca890f4a0.html",
+    "https://www.meet-in-shanghai.net/en/minhang-district/qibao-ancient-town-746455/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q53236264",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Big local park by Qibao with a lake and an art museum; nice if nearby, not a traveller destination."
+  },
+  {
+   "id": "Q105062173",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Nearest country park to the centre, in Minhang; a pleasant cycling or walking day out, but not worth a special trip."
+  },
+  {
+   "id": "Q51373360",
+   "verdict": "skip",
+   "skip": "Small bunker inside the cultural park"
+  },
+  {
+   "id": "w100676642",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Minhang's large residents' sports park by Qibao is for locals' exercise, not visitors."
+  },
+  {
+   "id": "w629862306",
+   "verdict": "skip",
+   "skip": "Closed for redevelopment; reopening planned 2029-30",
+   "sources": [
+    "https://www.thepaper.cn/newsDetail_forward_31129620"
+   ]
+  },
+  {
+   "id": "w294269967",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w297699443",
+   "verdict": "skip",
+   "skip": "Small local rose garden"
+  },
+  {
+   "id": "w867746242",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w605454128",
+   "verdict": "skip",
+   "skip": "Ordinary riverfront park"
+  },
+  {
+   "id": "w297733876",
+   "verdict": "skip",
+   "skip": "Ordinary riverfront park"
+  },
+  {
+   "id": "w1004349170",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w256027111",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10566619",
+   "verdict": "skip",
+   "skip": "Buried archaeological site; finds shown in museums",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%A1%A5%E9%81%97%E5%9D%80"
+   ]
+  },
+  {
+   "id": "w1395127231",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A plum-blossom corner of Xinzhuang Park, lovely in January and February and ordinary the rest of the year."
+  },
+  {
+   "id": "w170102528",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w294668130",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w163702008",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w1193907022",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "r13494088",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Local art museum inside Minhang Cultural Park; niche unless you are in Qibao or Minhang."
+  },
+  {
+   "id": "w745536122",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Private Powerlong art museum in Minhang — solid rotating shows if in the south-west, but not a reason to cross Shanghai."
+  },
+  {
+   "id": "w297574999",
+   "verdict": "skip",
+   "skip": "Former chemical plant; production stopped",
+   "sources": [
+    "https://www.thepaper.cn/newsDetail_forward_28715708"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q6432094",
+   "verdict": "worth",
+   "name": "Koreatown, Shanghai",
+   "local": "上海韩国街",
+   "cat": "food",
+   "why": "Korean supermarkets, barbecue restaurants and shops along Hongquan Road, serving the large Korean community in Hongqiao.",
+   "do": [
+    "Eat Korean barbecue on Hongquan Road",
+    "Browse Korean supermarkets and grocery shops",
+    "Walk Hongquan Road and Jinhui Nan Road"
+   ],
+   "visit": "1-2 hours",
+   "img": "Koreatown,_Shanghai.jpg",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Koreatown,_Shanghai",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%9F%A9%E5%9B%BD%E8%A1%97"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Maikejiang Cultural and Creative Park",
+   "local": "麦可将文创园",
+   "cat": "entertainment",
+   "why": "An artisan park in Minhang with pottery, glass-blowing and woodwork classes, Carton King's paper buildings and paper train, and a restaurant with paper furniture.",
+   "do": [
+    "Make pottery in a Taobebe Ceramics class",
+    "Ride the paper train through the gardens",
+    "Eat hotpot at the Carton King paper restaurant"
+   ],
+   "visit": "Half a day",
+   "hours": "10:00-17:00",
+   "gcj": [
+    31.144047,
+    121.347213
+   ],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/5707914.html",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html",
+    "https://www.meet-in-shanghai.net/cn/tourist-attraction/shanghai-michael-cultural-and-creative-park-123026/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Reeb 1987 Creative Park",
+   "local": "力波1987创意园",
+   "cat": "entertainment",
+   "why": "The former Reeb beer factory in Meilong Town, rebuilt as a creative park with a craft brewery restaurant and a 34-metre climbing wall inside an old silo.",
+   "do": [
+    "Climb the 34-metre wall in the former brewery",
+    "Drink craft beer at the brewery restaurant",
+    "Walk among the preserved 1980s factory buildings"
+   ],
+   "visit": "1-2 hours",
+   "gcj": [
+    31.1336698,
+    121.4108157
+   ],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/124062702.html",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/news/a-plethora-of-cultural-industrial-parks-in-minhang-723155/",
+    "https://zh.wikipedia.org/wiki/%E5%8A%9B%E6%B3%A2%E5%95%A4%E9%85%92"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "New Star Bathhouse (Gubei)",
+   "cat": "entertainment",
+   "gcj": [
+    31.170584,
+    121.378098
+   ],
+   "coords": "https://www.smartshanghai.com/venue/4944/New_Star",
+   "why": "Long-running Korean-style bathhouse near Koreatown, with bath floors, co-ed sauna and chill rooms, a movie room and a Korean restaurant.",
+   "do": [
+    "Work through the baths, saunas and cold rooms",
+    "Rent a massage chair or book a massage",
+    "Stay the night with a passport"
+   ],
+   "best": "Rainy days or evenings; you can stay all day",
+   "visit": "Half a day",
+   "fee": "Around 100 RMB, cheaper on Dianping or WeChat",
+   "tip": "Bring a passport if you plan to stay overnight.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/4944/New_Star",
+    "https://www.smartshanghai.com/listings/health-wellbeing/bathhouses/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q15952046",
+   "verdict": "worth",
+   "name": "Minhang Museum",
+   "local": "闵行博物馆",
+   "cat": "museum",
+   "why": "Maqiao culture finds, 700 years of Shanghai County history, and more than 300 Chinese folk instruments in one district museum.",
+   "do": [
+    "See Maqiao culture pottery and stone tools",
+    "Browse the folk instrument halls",
+    "Follow 700 years of Shanghai County history"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Sits in Minhang Cultural Park with the Haipai Art Museum and Powerlong Museum nearby.",
+   "img": "Minhang_Museum.jpg",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/minhang-district/minhang-museum-768158/",
+    "https://zh.wikipedia.org/wiki/%E9%97%B5%E8%A1%8C%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
+   ],
+   "level": "some"
+  }
+ ]
+}

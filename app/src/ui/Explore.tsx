@@ -2,15 +2,10 @@ import { useSignalEffect } from "@preact/signals";
 import { useEffect, useRef, useState } from "preact/hooks";
 import { CATEGORIES, TIERS, type Place } from "../domain.ts";
 import { isActive, NO_FILTERS, type Filters } from "../filters.ts";
-import { formatTrip } from "../places.ts";
+import { formatWalk } from "../places.ts";
 import * as S from "../state.ts";
 import { GemMark, Icon, TierMark } from "./icons.tsx";
-import { formatClock } from "../hours.ts";
-import { openLabel } from "../openNow.ts";
-import { awayFrom } from "./OpenStatus.tsx";
 import { Thumb } from "./Photo.tsx";
-import { SavedEntry } from "./Saved.tsx";
-import { TripDays } from "./TripDays.tsx";
 
 const PAGE = 40;
 const SLOW_MS = 12_000;
@@ -20,20 +15,22 @@ const SLOW_MS = 12_000;
 export function Explore({ hidden }: { hidden: boolean }) {
   const [limit, setLimit] = useState(PAGE);
   const load = S.load.value;
-  const { items, mustSee, gems, shut } = S.explore.value;
+  const { items, mustSee, gems } = S.explore.value;
   const cityName = S.city.value.name;
   const filtered = isActive(S.filters.value);
-  const sort = S.sortOrder.value;
 
   const more = useRef<HTMLDivElement>(null);
   // Scrolling near the end loads the next page, as a native list would; the button stays for keyboards.
+  // The sentinel exists only while items remain unshown, so observing keys on that (and visibility),
+  // not on every render: paging more in reuses the same sentinel node and observer.
+  const showMore = items.length > limit;
   useEffect(() => {
     const el = more.current;
-    if (!el) return;
+    if (!el || hidden || !showMore) return;
     const io = new IntersectionObserver((e) => e[0]?.isIntersecting && setLimit((n) => n + PAGE), { root: el.closest(".sheet-scroll"), rootMargin: "0px 0px 400px 0px" });
     io.observe(el);
     return () => io.disconnect();
-  });
+  }, [hidden, showMore]);
 
   useSignalEffect(() => {
     void S.viewport.value;
@@ -102,17 +99,10 @@ export function Explore({ hidden }: { hidden: boolean }) {
   return (
     <section class="explore" aria-labelledby="explore-title" hidden={hidden}>
       <div class="sheet-head" data-sheet-head>
-        <SavedEntry />
         <h2 id="explore-title" class="explore-title">
           {/* Until the map has drawn, the list holds the whole city, so it says so rather than "in view". */}
           {count === 0 ? `No ${noun(S.filters.value, 2)} ${where}` : `${count.toLocaleString()} ${noun(S.filters.value, count)} ${where}`}
         </h2>
-        {S.filters.value.closed && (
-          <p class="explore-sub">
-            {shut > 0 ? `Hiding ${shut.toLocaleString()} closed at` : "Nothing here is closed at"} {formatClock(S.cityTime.value.min)}
-            {awayFrom(S.city.value.zone) && ` ${cityName} time`}
-          </p>
-        )}
         {count === 0 ? (
           <p class="explore-sub">{filtered ? "Nothing here matches your filters." : "Zoom out or move the map to find more."}</p>
         ) : (
@@ -125,32 +115,27 @@ export function Explore({ hidden }: { hidden: boolean }) {
               )}
               {gems > 0 && (
                 <span class="sum-gem">
-                  <TierMark tier="gem" /> {gems} hidden {gems === 1 ? "gem" : "gems"}
+                  {/* "gems" visually so the summary fits one phone-width line at peek; SRs hear "hidden gems". */}
+                  <TierMark tier="gem" /> {gems} <span class="sr-only">hidden </span>
+                  {gems === 1 ? "gem" : "gems"}
                 </span>
               )}
               {count - mustSee - gems > 0 && (
                 <span class="sum-spot">
-                  <TierMark tier="spot" /> {(count - mustSee - gems).toLocaleString()} {mustSee + gems === 0 ? "worth a look" : "more"}
+                  <TierMark tier="spot" /> {(count - mustSee - gems).toLocaleString()} worth a look
                 </span>
               )}
             </p>
           )
         )}
-        <TripDays />
-        {S.here.value && count > 0 && (
-          <div class="segmented" role="group" aria-label="Sort places">
-            <button type="button" aria-pressed={sort === "near"} onClick={() => S.setSort("near")}>Nearest</button>
-            <button type="button" aria-pressed={sort === "top"} onClick={() => S.setSort("top")}>Top picks</button>
-          </div>
-        )}
       </div>
       {count === 0 && filtered && (
         <div class="explore-empty">
-          <button type="button" class="button" onClick={() => S.setFilters((f) => ({ ...NO_FILTERS, only: f.only }))}>Clear filters</button>
+          <button type="button" class="button" onClick={() => S.setFilters(() => NO_FILTERS)}>Clear filters</button>
         </div>
       )}
       {count > 0 && (
-        <ul class="place-list" aria-label={`Places in view, ${sort === "near" ? "nearest first" : "best first"}`}>
+        <ul class="place-list" aria-label="Places in view">
           {shown.map(({ place, m }) => (
             <li key={place.id}>
               <PlaceButton place={place} m={m} via="list" />
@@ -181,13 +166,12 @@ function noun(f: Filters, n: number): string {
 
 export function PlaceButton({ place, m, via }: { place: Place; m: number | null; via: "list" | "nearby" }) {
   const cat = CATEGORIES[place.cat];
-  const trip = m !== null ? formatTrip(m) : null;
-  const open = openLabel(place);
+  const walk = m !== null ? formatWalk(m) : null;
   return (
     <button
       type="button"
       class="place-row"
-      aria-label={`${place.name}, ${cat.label}, ${TIERS[place.tier].label}${trip ? `, ${trip}` : ""}${open ? `, ${open.short}` : ""}`}
+      aria-label={`${place.name}, ${cat.label}, ${TIERS[place.tier].label}${walk ? `, ${walk}` : ""}`}
       onClick={() => S.openPlace(place.id, via)}
     >
       <Thumb place={place} />
@@ -204,8 +188,7 @@ export function PlaceButton({ place, m, via }: { place: Place; m: number | null;
             {TIERS[place.tier].label}
           </span>
           <span>{cat.label}</span>
-          {trip && <span>{trip}</span>}
-          {open && <span class={`open-status tone-${open.tone}`} aria-hidden="true">{open.short}</span>}
+          {walk && <span>{walk}</span>}
         </span>
       </span>
     </button>

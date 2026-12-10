@@ -1,0 +1,1053 @@
+[
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Kodai-no-Yu Natural Onsen",
+  "local": "東京天然温泉 古代の湯",
+  "cat": "entertainment",
+  "geocode": "東京天然温泉古代の湯",
+  "why": "A large onsen complex in Okudo drawing natural hot-spring water from 1,720 metres underground, with baths, a sauna and a restaurant.",
+  "do": [
+   "Bathe in natural onsen from 1,720 metres down",
+   "Use the sauna and family baths",
+   "Eat in the restaurant after bathing"
+  ],
+  "best": "Weekday afternoons, with free shuttle bus from Kameari",
+  "visit": "2–3 hours",
+  "tip": "Tattoos are not admitted, and the last entry is 21:30.",
+  "hours": "10:00–23:00, last entry 21:30",
+  "sources": [
+   "http://kodainoyu.jp/"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "held": "event",
+  "id": null,
+  "qid": "Q56348794",
+  "verdict": "worth",
+  "name": "Katsushika Fireworks Festival",
+  "local": "葛飾納涼花火大会",
+  "cat": "entertainment",
+  "geocode": "葛飾納涼花火大会",
+  "why": "About 20,000 fireworks launched late in July from the Edogawa riverbank at Shibamata, close to the seated crowd on the grassy bank.",
+  "do": [
+   "Watch about 20,000 shells from close riverbank seats",
+   "Claim a grass spot on the Edogawa riverbank early",
+   "Walk ten minutes from Shibamata Station to the bank"
+  ],
+  "best": "Late July, on the festival night from 19:20",
+  "visit": "2 hours",
+  "tip": "Book paid designated seats in advance; the show runs only about 70 minutes.",
+  "sources": [
+   "https://www.city.katsushika.lg.jp/tourism/1000064/1000065/1031830.html",
+   "https://ja.wikipedia.org/wiki/葛飾納涼花火大会"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "arakawa-adachi-katsushika-edogawa",
+  "held": "event",
+  "id": null,
+  "qid": "Q17219247",
+  "verdict": "worth",
+  "name": "Edogawa Fireworks Festival",
+  "local": "江戸川区花火大会",
+  "cat": "entertainment",
+  "geocode": "江戸川区花火大会",
+  "why": "About 14,000 fireworks over the Edogawa riverbank by Shinozaki Park on the first Saturday of August, in seven music-timed programmes with a Mt Fuji set piece.",
+  "do": [
+   "Watch 14,000 fireworks over the Edogawa riverbank",
+   "Book paid seats for an unobstructed riverbank view",
+   "Watch the Mt Fuji set-piece firework after sunset"
+  ],
+  "best": "First Saturday of August, from 19:15",
+  "visit": "2 hours",
+  "tip": "Shinozaki Station is closest; paid-seat tickets go on sale from June.",
+  "sources": [
+   "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/04/0408.html",
+   "https://www.city.edogawa.tokyo.jp/hanabi/",
+   "https://ja.wikipedia.org/wiki/江戸川花火大会_(江戸川区・市川市)"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "bunkyo",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "level": "some",
+  "name": "Nezu no Taiyaki",
+  "local": "根津のたいやき",
+  "cat": "food",
+  "geocode": "根津のたいやき",
+  "why": "A weekday-only Nezu stand sells crisp taiyaki packed with sweet azuki filling, baked fresh until it sells out in the early afternoon.",
+  "do": [
+   "Eat crisp taiyaki packed with azuki filling"
+  ],
+  "best": "Weekday mornings before the early-afternoon sellout",
+  "visit": "15 min",
+  "tip": "Closed weekends and holidays, and sells out by early afternoon.",
+  "sources": [
+   "https://www.mapple.net/spot/13005610/"
+  ]
+ },
+ {
+  "area": "bunkyo",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "level": "rich",
+  "name": "Mijinko Coffee",
+  "local": "自家焙煎珈琲みじんこ",
+  "cat": "food",
+  "geocode": "自家焙煎珈琲みじんこ",
+  "why": "A Yushima coffee shop roasts its own beans and serves made-to-order hotcakes and sweets with specialty coffee in a quiet, old-style cafe room.",
+  "do": [
+   "Drink house-roasted specialty coffee",
+   "Eat made-to-order hotcakes",
+   "Eat the signature pudding"
+  ],
+  "visit": "1 hour",
+  "tip": "Seats can be booked through the reservation page on the official site.",
+  "hours": "Mon–Fri 11:00–19:30; weekends 10:00–19:30",
+  "sources": [
+   "https://mijinco-coffee.com/"
+  ]
+ },
+ {
+  "area": "bunkyo",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "level": "rich",
+  "name": "Kite Mite Taiken Traditional Craft Workshops",
+  "local": "来て見て体験 文京の伝統工芸",
+  "cat": "entertainment",
+  "geocode": "不忍通りふれあい館",
+  "why": "Bunkyo artisans run drop-in making sessions in Nezu on selected weekends, from pottery and glass to tortoiseshell, tinwork and leather goods.",
+  "do": [
+   "Make a small craft item with an artisan",
+   "Take home the craft item you made"
+  ],
+  "best": "Selected weekends, May–Jan in 2026–27; check ward page",
+  "visit": "1–2 hours",
+  "tip": "No advance reservation is needed, but sessions can fill on the day.",
+  "fee": "¥2,000–4,000 by craft, materials included",
+  "sources": [
+   "https://www.city.bunkyo.lg.jp/b012/p004373.html"
+  ]
+ },
+ {
+  "area": "bunkyo",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "level": "rich",
+  "name": "University of Tokyo May Festival (Gogatsusai)",
+  "local": "東京大学五月祭",
+  "cat": "entertainment",
+  "lat": 35.71333333,
+  "lon": 139.76222222,
+  "coords": "https://en.wikipedia.org/wiki/University_of_Tokyo",
+  "why": "For two days each May, more than 600 student groups fill the Hongo and Yayoi campuses with food stalls, performances and research displays.",
+  "do": [
+   "Eat at student-run food stalls",
+   "Watch student performances on campus",
+   "Browse research displays and project stalls"
+  ],
+  "best": "Two days in mid-May each year; check the dates",
+  "visit": "Half a day",
+  "tip": "Dates change yearly and weather or safety concerns can cancel a day.",
+  "sources": [
+   "https://visitor.gogatsusai.jp/about",
+   "https://visitor.gogatsusai.jp/"
+  ]
+ },
+ {
+  "area": "chiyoda",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Tokyo Takarazuka Theater",
+  "local": "東京宝塚劇場",
+  "cat": "entertainment",
+  "lat": 35.6728254,
+  "lon": 139.7592046,
+  "coords": "https://www.openstreetmap.org/node/260409658",
+  "why": "Musical revue theatre in Yurakucho with a 2,079-seat auditorium rebuilt in 2001, staging play-and-show performances through the year.",
+  "do": [
+   "Watch a musical revue performance",
+   "See a play-and-show double bill"
+  ],
+  "tip": "Photography and recording during the show are prohibited.",
+  "sources": [
+   "https://kageki.hankyu.co.jp/english/",
+   "https://kageki.hankyu.co.jp/theater/tokyo/index.html",
+   "https://kageki.hankyu.co.jp/theater/other/information.html"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "chiyoda",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Oedo Antique Market",
+  "local": "大江戸骨董市",
+  "cat": "neighborhood",
+  "lat": 35.676944444444445,
+  "lon": 139.76416666666665,
+  "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q1359892.json",
+  "why": "Outdoor antique market on Tokyo International Forum plaza with about 250 shops selling pottery, tableware, kimono and accessories.",
+  "do": [
+   "Browse antique stalls across the Forum plaza",
+   "Hunt Japanese pottery and Western tableware",
+   "Shop kimono, sashes and accessories"
+  ],
+  "best": "Selected Saturdays and Sundays, 9:00–16:00",
+  "tip": "Market is cancelled in rain, so check dates before going.",
+  "fee": "Free admission",
+  "sources": [
+   "https://www.t-i-forum.co.jp/en/antique/"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "chuo",
+  "held": "thin",
+  "id": null,
+  "verdict": "gem",
+  "name": "Tsukishima Onsen",
+  "local": "月島温泉",
+  "cat": "entertainment",
+  "level": "rich",
+  "geocode": "月島温泉",
+  "why": "Soft-water sentō founded in 1900 sits above Monja Street shops, with hot baths, a cold bath and a sauna near the griddle counters.",
+  "do": [
+   "Soak in soft-water baths above Monja Street",
+   "Alternate hot bath, cold bath and sauna",
+   "Eat monjayaki on street below after bathing"
+  ],
+  "best": "Before dinner, then eat monjayaki below",
+  "tip": "Sauna costs extra, towels rent at desk, and bathing ends 21:15.",
+  "hours": "Weekdays 14:30–21:15, weekends 14:00–21:15; some Wednesdays closed",
+  "fee": "¥550 bath; sauna ¥450 extra",
+  "sources": [
+   "https://news.mynavi.jp/article/sentou_tengoku-8/"
+  ]
+ },
+ {
+  "area": "chuo",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Kyubey Ginza",
+  "local": "銀座久兵衛",
+  "cat": "food",
+  "level": "some",
+  "lat": 35.6684966,
+  "lon": 139.7612739,
+  "coords": "https://www.openstreetmap.org/node/1519676364",
+  "why": "Sushi house founded about ninety years ago serves nigiri sets and seasonal courses at counters in Ginza 8-chome.",
+  "do": [
+   "Eat nigiri lunch set at counter seats",
+   "Watch chefs shape each piece to order",
+   "Book through English concierge service"
+  ],
+  "tip": "Reserve counter seats ahead; closed Sundays and Mondays.",
+  "hours": "11:30–14:00 and 17:00–22:00; closed Sun and Mon",
+  "sources": [
+   "https://www.kyubey.jp/en/",
+   "https://www.kyubey.jp/shoplist/ginza/"
+  ]
+ },
+ {
+  "area": "chuo",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Esteban Ginza Incense Workshop",
+  "local": "ESTEBAN GINZA",
+  "cat": "entertainment",
+  "level": "some",
+  "geocode": "ESTEBAN GINZA",
+  "why": "Fragrance shop workshop in Ginza lets visitors choose a scent, mix incense paste and shape cones to dry at home.",
+  "do": [
+   "Pick scent from more than thirty fragrances",
+   "Mix incense paste with chosen oil and powder",
+   "Shape cones by hand and take them home"
+  ],
+  "visit": "45 min",
+  "tip": "Runs Friday to Sunday for two people, with guidance in Japanese only.",
+  "hours": "Fri–Sun 11:00–16:00 by reservation",
+  "fee": "¥2,500 per person",
+  "sources": [
+   "https://esteban.co.jp/pages/estebanworkshop"
+  ]
+ },
+ {
+  "area": "minato",
+  "held": "thin",
+  "id": null,
+  "qid": "Q22126959",
+  "verdict": "gem",
+  "name": "Naniwaya Sōhonten",
+  "local": "浪花家総本店",
+  "cat": "food",
+  "lat": 35.656167,
+  "lon": 139.735175,
+  "coords": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E8%8A%B1%E5%AE%B6%E7%B7%8F%E6%9C%AC%E5%BA%97",
+  "img": "Naniwaya Sohonten1.JPG",
+  "why": "A taiyaki shop founded in 1909 in Azabu-Jūban, credited with baking the sweet in a sea bream mold.",
+  "do": [
+   "Eat taiyaki baked in a sea bream mold",
+   "Eat anmitsu or kakigōri upstairs"
+  ],
+  "visit": "30-60 min",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E6%B5%AA%E8%8A%B1%E5%AE%B6%E7%B7%8F%E6%9C%AC%E5%BA%97"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "minato",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Tokyo Cruise from Hinode Pier",
+  "local": "東京都観光汽船",
+  "cat": "entertainment",
+  "geocode": "日の出桟橋",
+  "why": "Cruise boats depart Hinode Pier in Minato for Odaiba Seaside Park and Asakusa, crossing Tokyo Bay by boat.",
+  "do": [
+   "Board a cruise boat at Hinode Pier",
+   "Sail across Tokyo Bay to Odaiba or Asakusa"
+  ],
+  "sources": [
+   "https://www.suijobus.co.jp/en/cruise/hinode/",
+   "https://www.suijobus.co.jp/en/"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "minato",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Roppongi Art Night",
+  "local": "六本木アートナイト",
+  "cat": "entertainment",
+  "geocode": "六本木アートナイト",
+  "why": "An overnight art festival each spring fills Roppongi streets and venues with interactive installations and live performances.",
+  "do": [
+   "Walk interactive installations across Roppongi at night",
+   "Join overnight art events in streets and venues"
+  ],
+  "best": "One Saturday in late March, from 17:00 overnight",
+  "visit": "3-4 hours",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "minato",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Roppongi Hills Bon Odori and Azabu-Jūban Nōryō Festival",
+  "local": "六本木ヒルズ盆踊り",
+  "cat": "entertainment",
+  "geocode": "六本木ヒルズ盆踊り",
+  "why": "Locals dance bon odori around drums at Roppongi Hills in late August, with Azabu-Jūban restaurants selling street food nearby.",
+  "do": [
+   "Dance bon odori in a circle at Roppongi Hills",
+   "Eat street food from Azabu-Jūban stalls"
+  ],
+  "best": "Late August evenings, Friday to Sunday",
+  "visit": "1-2 hours",
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "nakano-suginami",
+  "held": "event",
+  "id": null,
+  "qid": "Q10869430",
+  "verdict": "gem",
+  "level": "rich",
+  "name": "Tokyo Koenji Awa-Odori",
+  "local": "東京高円寺阿波おどり",
+  "cat": "entertainment",
+  "lat": 35.7038,
+  "lon": 139.65,
+  "coords": "https://www.wikidata.org/wiki/Q10869430",
+  "why": "Two August evenings fill Koenji's shopping streets with some 10,000 dancers in teams performing to drums, flutes and shamisen, the largest Awa-Odori outside Tokushima.",
+  "do": [
+   "Watch dance teams parade through eight street dance areas",
+   "Walk between dance areas around Koenji Station",
+   "Eat and drink in the shopping streets during the festival"
+  ],
+  "best": "Last Saturday and Sunday in August, 17:00-20:00",
+  "visit": "2-3 hours",
+  "tip": "Do not enter the dance areas during performances",
+  "sources": [
+   "http://www.koenji-awaodori.com/language/eng.html",
+   "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%AB%98%E5%86%86%E5%AF%BA%E9%98%BF%E6%B3%A2%E3%81%8A%E3%81%A9%E3%82%8A",
+   "https://en.wikipedia.org/wiki/K%C5%8Denji_Awa_Odori"
+  ]
+ },
+ {
+  "area": "nakano-suginami",
+  "held": "event",
+  "id": null,
+  "verdict": "gem",
+  "level": "rich",
+  "name": "Asagaya Jazz Streets",
+  "local": "阿佐谷ジャズストリート",
+  "cat": "entertainment",
+  "geocode": "阿佐谷ジャズストリート",
+  "why": "For two October days since 1995, around 200 jazz acts play in some 60 venues across Asagaya, from churches and a shrine Noh stage to cafes, schools and street corners.",
+  "do": [
+   "Listen to jazz in churches, cafes and the shrine Noh stage",
+   "Watch dixie bands parade through the shopping streets",
+   "Join a gospel experience workshop and concert"
+  ],
+  "best": "Two days in late October; in 2026, October 30-31",
+  "visit": "Half a day",
+  "tip": "Most stages need a separate ticket per stage",
+  "sources": [
+   "https://asagayajazzstreets.com/ajs2026_highlights",
+   "https://ja.wikipedia.org/wiki/%E9%98%BF%E4%BD%90%E8%B0%B7%E3%82%B8%E3%83%A3%E3%82%BA%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88"
+  ]
+ },
+ {
+  "area": "nakano-suginami",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "level": "rich",
+  "name": "Kitanaka Yoichi Night Market",
+  "local": "北中夜市",
+  "cat": "food",
+  "geocode": "高円寺北中通り",
+  "why": "On monthly Sunday evenings, food stalls and flea-market booths fill Koenji's Kitanaka-dori shopping street, with the local shops part of the evening stroll.",
+  "do": [
+   "Eat from food stalls along Kitanaka-dori",
+   "Browse flea-market booths for vintage finds",
+   "Stroll the shopping street at dusk"
+  ],
+  "best": "Third Sundays March to July, fourth Sundays September to December",
+  "visit": "1-2 hours",
+  "tip": "Held 16:00-20:00, to 20:45 in July, unless heavy rain",
+  "sources": [
+   "https://kitanaka-yoichi.com"
+  ]
+ },
+ {
+  "area": "nakano-suginami",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "level": "some",
+  "name": "T-ROOMS Nishi-Ogikubo Pottery School",
+  "local": "T-ROOMS西荻陶芸教室",
+  "cat": "entertainment",
+  "geocode": "T-ROOMS西荻陶芸教室",
+  "why": "Three minutes from Nishi-Ogikubo Station, this pottery school offers one-day sessions in wheel pottery, hand-building and kintsugi in a relaxed, homelike studio.",
+  "do": [
+   "Join a one-day pottery experience",
+   "Try hand-building a piece from clay",
+   "Try a kintsugi repair session"
+  ],
+  "tip": "In a homelike studio three minutes from Nishi-Ogikubo Station",
+  "sources": [
+   "https://t-rooms.net"
+  ]
+ },
+ {
+  "area": "setagaya",
+  "held": "thin",
+  "id": null,
+  "verdict": "gem",
+  "name": "Sangenjaya Triangle",
+  "local": "三軒茶屋三角地帯",
+  "cat": "food",
+  "level": "rich",
+  "geocode": "三軒茶屋三角地帯",
+  "why": "Tiny bars and izakaya fill the lanes between Setagaya-dōri and Route 246, with lanterns lit and counters full in the evening.",
+  "do": [
+   "Drink in tiny bars in the Triangle lanes",
+   "Hop between izakaya counters in the evening",
+   "Bar-hop the lanes between the two main roads"
+  ],
+  "best": "Evening, when the lanterns are lit",
+  "visit": "1–2 hours",
+  "sources": [
+   "https://sg50th.tokyo/en/sangenchaya/"
+  ]
+ },
+ {
+  "area": "setagaya",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Kōzen-yu Sentō",
+  "local": "弘善湯",
+  "cat": "entertainment",
+  "level": "rich",
+  "geocode": "弘善湯",
+  "why": "A miyazukuri-style bathhouse with hot medicinal baths, a free wet sauna and a tended garden in which to rest after bathing.",
+  "do": [
+   "Soak in the hot medicinal baths",
+   "Use the free wet sauna",
+   "Rest in the garden after bathing"
+  ],
+  "visit": "1 hour",
+  "sources": [
+   "https://www.1010.or.jp/map/item/item-cnt-482"
+  ]
+ },
+ {
+  "area": "setagaya",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Shimokitazawa Curry Festival",
+  "local": "下北沢カレーフェスティバル",
+  "cat": "food",
+  "level": "rich",
+  "geocode": "下北沢",
+  "why": "More than 100 shops around Shimokitazawa station serve festival curry specials each October, from soup curry to curry ramen and desserts.",
+  "do": [
+   "Eat festival curry specials at local shops",
+   "Join the curry stamp rally for prizes",
+   "Watch the Curry King rap through the streets"
+  ],
+  "best": "Each October, early to late in the month",
+  "visit": "Half a day",
+  "sources": [
+   "https://tokyocheapo.com/events/shimokitazawa-curry-festival/"
+  ]
+ },
+ {
+  "area": "setagaya",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Shimokitazawa Bon Dance Festival",
+  "local": "下北沢盆踊り",
+  "cat": "entertainment",
+  "level": "rich",
+  "geocode": "下北沢",
+  "why": "Locals and visitors dance around a yagura tower in late July, with festival games, live music and refreshments at the festival site.",
+  "do": [
+   "Dance around the yagura with local dancers",
+   "Play summer festival games at the site",
+   "Hear live music beside the dance circle"
+  ],
+  "best": "Late July each year",
+  "visit": "1–2 hours",
+  "sources": [
+   "https://tokyocheapo.com/events/shimokitazawa-summer-festival/"
+  ]
+ },
+ {
+  "area": "shibuya",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Shibuya Club Quattro",
+  "local": "渋谷CLUB QUATTRO",
+  "cat": "entertainment",
+  "geocode": "渋谷CLUB QUATTRO",
+  "why": "A Parco-run live house opened in 1988 in Udagawacho, staging gigs in an 800-capacity standing hall a few minutes from the scramble crossing.",
+  "do": [
+   "Watch a live gig in the 800-capacity standing hall"
+  ],
+  "visit": "2–3 hours",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/CLUB_QUATTRO"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "shibuya",
+  "held": "event",
+  "id": null,
+  "qid": "Q11315733",
+  "verdict": "worth",
+  "name": "Thai Festival Tokyo",
+  "local": "タイフェスティバル東京",
+  "cat": "entertainment",
+  "lat": 35.671975,
+  "lon": 139.697685,
+  "coords": "https://en.wikipedia.org/wiki/Yoyogi_Park",
+  "why": "A yearly two-day Thai food and culture fair since 2000, filling the Yoyogi Park event plaza with over 150 booths, Muay Thai demos and live stage acts each May.",
+  "do": [
+   "Eat Thai dishes at the food booths",
+   "Watch Muay Thai demos and live stage acts",
+   "Shop fruit, snacks and goods at the stalls"
+  ],
+  "best": "One weekend in mid-May; dates vary by year",
+  "visit": "2–3 hours",
+  "tip": "Entry is free; check the year's dates before planning around it.",
+  "fee": "Free",
+  "sources": [
+   "https://thaifes.jp/archives/25",
+   "https://mfa.go.th/en/content/25th-thai-festival-in-tokyo-en?cate=5d5bcb4e15e39c306000683c",
+   "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "shibuya",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Shibuya Nishimura Fruit Parlor",
+  "local": "渋谷西村フルーツパーラー",
+  "cat": "food",
+  "lat": 35.659869,
+  "lon": 139.69997,
+  "coords": "https://www.openstreetmap.org/node/4284023690",
+  "why": "A fruit parlor opened in 1935 by a luxury fruit shop founded in 1910, serving seasonal fruit parfaits at window seats facing the scramble crossing.",
+  "do": [
+   "Eat a seasonal fruit parfait at a window seat",
+   "Watch the scramble crossing over anmitsu or pancakes"
+  ],
+  "best": "Early in the day; window seats are first come",
+  "visit": "30 min–1 hour",
+  "tip": "No reservations; go early for a window seat over the crossing.",
+  "hours": "Mon–Sat 10:30–21:00, Sun and holidays 10:00–21:00",
+  "sources": [
+   "https://japantravel.navitime.com/en/area/jp/guide/NTJarticle0113-en"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "shinagawa-meguro-ota",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Meguro Sanma Festival",
+  "local": "目黒のさんま祭り",
+  "cat": "entertainment",
+  "geocode": "誕生八幡神社",
+  "why": "A September festival at Tanjo Hachiman Shrine in Kami-Osaki stages free rakugo and manzai centred on the classic Meguro sanma tale.",
+  "do": [
+   "Watch rakugo about the Meguro sanma tale",
+   "Listen to manzai comedy at the shrine festival",
+   "Join the September crowds at the shrine"
+  ],
+  "best": "First or second Sunday in September",
+  "visit": "1–2 hours",
+  "tip": "Saury distribution was cancelled in 2024, so check the programme before going.",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E3%81%AE%E3%81%95%E3%82%93%E3%81%BE",
+   "https://en.wikivoyage.org/wiki/Tokyo/Meguro"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "sumida-koto",
+  "held": "thin",
+  "id": null,
+  "qid": "Q11637868",
+  "verdict": "worth",
+  "name": "Tatsumi Shinmichi",
+  "local": "辰巳新道",
+  "cat": "food",
+  "level": "rich",
+  "lat": 35.673056,
+  "lon": 139.795917,
+  "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q11637868.json",
+  "img": "辰巳新道入口.jpg",
+  "why": "Postwar izakaya alley in Monzen-Nakacho where about 32 tiny bars line a 50-metre lane in Showa-era buildings.",
+  "do": [
+   "Drink with locals in tiny izakaya bars",
+   "Hop between bars along the narrow lane",
+   "Listen to karaoke drifting into the lane"
+  ],
+  "visit": "1-2 hours",
+  "tip": "Bars are tiny and fill quickly; go early in the evening.",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E8%BE%B0%E5%B7%B3%E6%96%B0%E9%81%93"
+  ]
+ },
+ {
+  "area": "taito",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Asakusa ROX Matsuri-yu",
+  "local": "浅草ROXまつり湯",
+  "cat": "entertainment",
+  "lat": 35.712842,
+  "lon": 139.793004,
+  "coords": "https://www.openstreetmap.org/node/1148820986",
+  "why": "A bath complex on the top floors of the ROX building with eleven baths, saunas, a restaurant and an outdoor pool looking toward the Skytree.",
+  "do": [
+   "Bathe in the outdoor pool facing the Skytree",
+   "Try the different baths and saunas",
+   "Eat in the restaurant after bathing"
+  ],
+  "best": "Evenings, when the baths stay open late",
+  "visit": "2–3 hours",
+  "tip": "Sunday closing is earlier than other nights.",
+  "hours": "Mon–Sat 10:30–9:00, Sun 10:30–23:00; open daily",
+  "sources": [
+   "https://www.matsuri-yu.com/"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "taito",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Kotobukiyu",
+  "local": "寿湯",
+  "cat": "entertainment",
+  "lat": 35.71222,
+  "lon": 139.782684,
+  "coords": "https://www.openstreetmap.org/way/229411931",
+  "why": "A retro miya-style bathhouse in Higashi-Ueno with a popular outdoor bath, daily-changing medicated baths and painted murals.",
+  "do": [
+   "Bathe in the popular outdoor bath",
+   "Try the daily-changing medicated bath",
+   "Enjoy the painted mural over the baths"
+  ],
+  "best": "Late at night; the baths run past midnight",
+  "visit": "1–2 hours",
+  "tip": "Soap and shampoo are free; a towel set costs ¥100.",
+  "hours": "11:00–25:30; closed 3rd Thu, Jan 1–2",
+  "sources": [
+   "https://www.1010.or.jp/map/item/item-cnt-83"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "taito",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Hoppy Street",
+  "local": "ホッピー通り",
+  "cat": "food",
+  "lat": 35.713762,
+  "lon": 139.794221,
+  "coords": "https://www.openstreetmap.org/way/30705368",
+  "why": "An Asakusa street named for Hoppy, the beer-like drink mixed with shōchū that is a staple of izakaya in Tokyo's old-town districts.",
+  "do": [
+   "Order Hoppy with a shōchū shot, naka and soto",
+   "Stroll the izakaya street"
+  ],
+  "visit": "30 min–1 hour",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hoppy_(drink)",
+   "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%83%E3%83%94%E3%83%BC"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "taito",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Hozuki-ichi Market",
+  "local": "ほおずき市",
+  "cat": "food",
+  "lat": 35.71472222,
+  "lon": 139.79675,
+  "coords": "https://en.wikipedia.org/wiki/Sens%C5%8D-ji",
+  "why": "A two-day July market at Sensō-ji where stalls around the precincts sell potted hozuki lantern plants on Shiman-rokusen-nichi.",
+  "do": [
+   "Browse stalls selling potted hozuki plants",
+   "Buy a potted hozuki lantern plant",
+   "Pray at Sensō-ji on July 9 or 10"
+  ],
+  "best": "9–10 July, for the Hoozuki Market",
+  "visit": "30 min–1 hour",
+  "tip": "Prayers offered on these two days are said to count 46,000 times.",
+  "sources": [
+   "https://www.senso-ji.jp/english/"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "tama-east",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Haru no Yu",
+  "local": "春の湯",
+  "cat": "entertainment",
+  "geocode": "春の湯",
+  "why": "An old Mitaka sentō three minutes from the station, with Italian bathroom tiles, an octagonal row of taps and a sauna room.",
+  "do": [
+   "Soak in the large public bath",
+   "Try the sauna after bathing",
+   "Look for the Italian tiles and octagonal taps"
+  ],
+  "visit": "1 hour",
+  "tip": "Closed Wednesday and Thursday; the sauna costs extra on top of the bath fee.",
+  "hours": "16:00-23:30; closed Wed-Thu",
+  "fee": "¥600 adults",
+  "sources": [
+   "https://www.city.mitaka.lg.jp/c_service/109/109231.html"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "tama-east",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Jindaiji Onsen Yumori no Sato",
+  "local": "深大寺天然温泉 湯守の里",
+  "cat": "entertainment",
+  "geocode": "深大寺天然温泉 湯守の里",
+  "why": "Black natural onsen six minutes on foot from Jindaiji Temple, with nine kinds of bath, four rock-bath rooms and a restaurant serving Jindaiji soba.",
+  "do": [
+   "Soak in the nine natural onsen baths",
+   "Sweat in one of four rock bath rooms",
+   "Eat Jindaiji soba in the restaurant"
+  ],
+  "visit": "2-3 hours",
+  "tip": "Tattoos may enter only if stickers cover them completely.",
+  "hours": "10:00-22:00",
+  "fee": "¥1,080-1,180 adults",
+  "sources": [
+   "https://yumorinosato.com/"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "tama-east",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "RAKU SPA Station Fuchu",
+  "local": "RAKU SPA Station 府中",
+  "cat": "entertainment",
+  "geocode": "RAKU SPA Station 府中",
+  "why": "A station-building bathhouse in Fuchū with black natural onsen, saunas, a restaurant and 20,000 manga to read in the relaxation areas.",
+  "do": [
+   "Soak in the black natural onsen",
+   "Relax in the sauna and rest areas",
+   "Read manga and eat in the restaurant"
+  ],
+  "visit": "2-3 hours",
+  "tip": "Friday and Saturday opening runs to 8:00 the next morning.",
+  "hours": "10:00-1:00; Fri-Sat to 8:00 next day",
+  "sources": [
+   "https://rakuspa.com/fuchu/"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "tama-south-west",
+  "held": "event",
+  "id": null,
+  "qid": "Q10860740",
+  "verdict": "worth",
+  "name": "Hachioji Matsuri",
+  "local": "八王子まつり",
+  "cat": "entertainment",
+  "geocode": "八王子まつり",
+  "img": "Hachioji-matsuri 2019a11.jpg",
+  "why": "Three days each August when 19 carved floats, portable shrines and taiko teams fill the streets north of Hachioji Station, with night stalls and a mass bon dance.",
+  "do": [
+   "Watch the carved float procession and mikoshi parades",
+   "Join the minyo nagashi bon dance in the street",
+   "Eat from the night-stall rows"
+  ],
+  "best": "First Friday of August, for three days",
+  "visit": "2-3 hours",
+  "tip": "Arrive hungry for the night stalls and stay for the floats lit up after dark.",
+  "sources": [
+   "http://www.hachiojimatsuri.jp/",
+   "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%8E%8B%E5%AD%90%E3%81%BE%E3%81%A4%E3%82%8A"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "tama-west",
+  "held": "event",
+  "id": null,
+  "qid": "Q1806489",
+  "verdict": "worth",
+  "name": "Yokota Air Base Friendship Festival",
+  "local": "横田基地日米友好祭",
+  "cat": "entertainment",
+  "lat": 35.748611,
+  "lon": 139.348611,
+  "coords": "Wikidata Q1806489",
+  "why": "Annual May open-base festival at Yokota with ground displays of US and Japanese aircraft and parachute jumps over the runway.",
+  "do": [
+   "Walk through the open gates to aircraft displays",
+   "Watch parachute jumps over the runway",
+   "Stay for the evening fireworks display"
+  ],
+  "best": "Mid-May, on the festival weekend",
+  "visit": "Half day",
+  "tip": "Gates open to the public for the festival only; check the official dates and gate used each year.",
+  "sources": [
+   "https://www.town.hinode.tokyo.jp/0000004290.html"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Itabashi Fireworks Festival",
+  "local": "いたばし花火大会",
+  "cat": "entertainment",
+  "geocode": "いたばし花火大会",
+  "why": "Around 15,000 fireworks launched from both banks of the Arakawa in early August, including art shells and a sky Niagara finale with Toda.",
+  "do": [
+   "Claim a free riverbank spot well before dark",
+   "Watch art shells crafted by pyrotechnicians",
+   "Look for the sky Niagara across the launch width"
+  ],
+  "best": "Early August evenings, 19:00-20:30",
+  "visit": "2 hours",
+  "tip": "Free viewing areas move each year, so check the official map before staking a spot.",
+  "sources": [
+   "https://www.gotokyo.org/en/spot/ev046/index.html",
+   "http://itabashihanabi.jp/",
+   "https://www.gotokyo.org/en/destinations/northern-tokyo/itabashi/index.html"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "held": "event",
+  "id": null,
+  "verdict": "worth",
+  "name": "Ikebukuro Halloween Cosplay Festival",
+  "local": "池袋ハロウィンコスプレフェス",
+  "cat": "entertainment",
+  "geocode": "池袋ハロウィンコスプレフェス",
+  "why": "A late-October cosplay festival taking over Ikebukuro streets with stages, a parade and hands-on cosplay corners, free to watch.",
+  "do": [
+   "Watch the cosplay parade and stage shows free",
+   "Join the stamp rally around the festival sites",
+   "Dress up with a ticket in the changing rooms"
+  ],
+  "best": "Halloween weekend, late Oct to early Nov",
+  "visit": "Half a day",
+  "tip": "Change only in the official dressing rooms; arriving in costume is not allowed.",
+  "sources": [
+   "https://tokyocheapo.com/events/ikebukuro-halloween-cosplay-festival/",
+   "https://ikebukurocosplay.jp/",
+   "https://www.timeout.com/tokyo/attractions/hareza-ikebukuro"
+  ],
+  "level": "rich"
+ },
+ {
+  "area": "urayasu",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Urayasu Marina",
+  "local": "浦安マリーナ",
+  "cat": "entertainment",
+  "why": "Small-boat cruises from the Chidori marina into Tokyo Bay, for two to four passengers, with views back toward Maihama and across the bay.",
+  "do": [
+   "Board a small cruise from the marina",
+   "Sail the water off Maihama in Tokyo Bay",
+   "See Odaiba and Tokyo Gate Bridge from the water"
+  ],
+  "best": "Daytime departures at 10:30 and 13:30, by booking",
+  "tip": "Solo passengers are accepted, but sailing days are confirmed on request.",
+  "lat": 35.6286762,
+  "lon": 139.8975657,
+  "coords": "https://www.openstreetmap.org/way/1244580259",
+  "sources": [
+   "https://www.urayasu-kankou.jp/experience/1220/",
+   "https://www.urayasu-kankou.jp/index/1993/"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "urayasu",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "TOMISUI Shellfish Restaurant",
+  "local": "貝料理 TOMISUI",
+  "cat": "food",
+  "why": "Side-lane restaurant popular with locals for shellfish set meals, including scallops, with plain rice or asari clam rice as a choice.",
+  "do": [
+   "Order a scallop or shellfish set meal",
+   "Choose asari clam rice over plain rice",
+   "Try the large fried horse mackerel"
+  ],
+  "visit": "1 hour",
+  "tip": "Closed Sundays and Mondays, so plan a weekday or Saturday visit.",
+  "hours": "11:30–14:30 and 17:30–23:00; closed Sun, Mon",
+  "geocode": "貝料理 TOMISUI",
+  "sources": [
+   "https://www.urayasu-kankou.jp/gourmet-shopping/249/"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "urayasu",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Yoshitsune Sushi",
+  "local": "廻鮮寿司吉恒",
+  "cat": "food",
+  "why": "Sushi shop run by a Toyosu Market wholesaler, serving hand-formed nigiri with fish bought at market that morning.",
+  "do": [
+   "Sit at the counter for hand-formed nigiri",
+   "Try the overflowing uni nigiri",
+   "Eat seasonal shellfish supplied from Toyosu"
+  ],
+  "best": "Weekday lunch sets run 11:00–15:00",
+  "visit": "1 hour",
+  "tip": "The popular overflowing uni can sell out, so go early for it.",
+  "hours": "11:00–22:00 (last order 21:30), open daily",
+  "geocode": "廻鮮寿司吉恒",
+  "sources": [
+   "https://www.urayasu-kankou.jp/gourmet-shopping/243/",
+   "https://www.urayasu-kankou.jp/gourmet-story/2042/"
+  ],
+  "level": "some"
+ },
+ {
+  "area": "urayasu",
+  "held": "thin",
+  "id": null,
+  "verdict": "worth",
+  "name": "Nekozane Coffee",
+  "local": "猫実珈琲店",
+  "cat": "food",
+  "why": "Cafe near Urayasu Station with home-roasted coffee, handmade sweets and a bookshelf guests can read from while they drink.",
+  "do": [
+   "Drink home-roasted coffee with a sweet",
+   "Browse and read the in-store bookshelf",
+   "Rest off the street while walking Motomachi"
+  ],
+  "visit": "30 min to 1 hour",
+  "tip": "Closed Sundays, Mondays and public holidays.",
+  "hours": "11:00–18:00; closed Sun, Mon and holidays",
+  "geocode": "猫実珈琲店",
+  "sources": [
+   "https://www.urayasu-kankou.jp/gourmet-shopping/3019/"
+  ],
+  "level": "some"
+ }
+]

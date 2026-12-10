@@ -94,10 +94,10 @@ class Attach(unittest.TestCase):
         self.assertEqual(build.display_name(alley, "ja"), "Omoide Yokocho")
 
     def test_a_listed_food_place_ranks_at_least_at_its_level_but_never_above_its_own_score(self):
-        def row(name, score, cat="sight"):
+        def row(name, score, cat="architecture"):
             p = self.place(name, 0, 0)
             return {"name": name, "score": score, "cat": cat}, p
-        rows = [row(f"sight {i}", 1 - i / 1000) for i in range(400)]
+        rows = [row(f"other {i}", 1 - i / 1000) for i in range(400)]
         street, famous, stall = row("street", 0.1, "food"), row("famous", 0.99, "food"), row("stall", 0.1, "food")
         street[1].food, famous[1].food, stall[1].food = {"level": "destination"}, {"level": "destination"}, {"level": "stop"}
         rows += [street, famous, stall]

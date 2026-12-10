@@ -1,0 +1,237 @@
+{
+  "levels": [
+    {
+      "id": "Q13714801",
+      "name": "Dongping National Forest Park",
+      "level": "rich",
+      "do": [
+        "Try plane rides and shark-reef battle boats",
+        "Barbecue and camp in the forest clearing",
+        "Meet deer, swans and peacocks on forest paths"
+      ]
+    },
+    {
+      "id": "Q287380",
+      "name": "Changxing Island",
+      "level": "rich",
+      "do": [
+        "Cycle the riverside paths between citrus orchards",
+        "Pick citrus fruit in the orchards in season",
+        "Camp and boat along the island's lakes and lanes"
+      ]
+    },
+    {
+      "id": "Q15897605",
+      "name": "Chongming Confucian Temple",
+      "level": "some",
+      "do": [
+        "Walk the gate, pond and bridge sequence",
+        "Explore boat and folk-custom halls",
+        "Read the museum panels on island history"
+      ]
+    },
+    {
+      "id": "r13745975",
+      "name": "Xisha National Wetland Park",
+      "level": "some",
+      "do": [
+        "Walk boardwalks through reeds and tidal flats",
+        "Take a boat ride into the water forest",
+        "Watch sunset over the Yangtze from the shore"
+      ]
+    },
+    {
+      "id": "w451842931",
+      "name": "Changxing Island Country Park",
+      "level": "rich",
+      "do": [
+        "Cross suspension bridges on the adventure courses",
+        "Race the off-road kart track at the park",
+        "Pick strawberries and orchard fruit in season"
+      ]
+    },
+    {
+      "id": "w412904907",
+      "name": "Mingzhu Lake Park",
+      "level": "rich",
+      "do": [
+        "Ride a boat from the northern pier",
+        "Watch the daily wild goose release",
+        "Feed the wild geese at the lake shore"
+      ]
+    },
+    {
+      "id": "w1016002075",
+      "name": "Dongtan Wetland Park",
+      "level": "some",
+      "do": [
+        "Walk wooden boardwalks through the reed marshes",
+        "Join a guided search for Yangtze alligators",
+        "Boil tea by a fire at the wetland in spring"
+      ]
+    },
+    {
+      "id": "w413843901",
+      "name": "Xincheng Park",
+      "level": "some",
+      "do": [
+        "Jog the lake paths at sunset",
+        "Walk the waterside stage area",
+        "Watch sunset over the lake"
+      ]
+    },
+    {
+      "id": "w1016550190",
+      "name": "Ruihua Orchard",
+      "level": "rich",
+      "do": [
+        "Pick strawberries under overhead vines in spring",
+        "Barbecue at the self-service barbecue area",
+        "Fish in the leisure angling area"
+      ]
+    },
+    {
+      "id": "w413345691",
+      "name": "Yingzhou Park",
+      "level": "some",
+      "do": [
+        "Watch tai chi, chess and Yueju opera by the dock",
+        "Stroll to the river along the shaded corridors",
+        "Sit in the pavilion corridor by the dock"
+      ]
+    },
+    {
+      "id": "w1017022247",
+      "name": "Lotus Expo Garden",
+      "level": "some",
+      "do": [
+        "Walk pond paths among flowering lotus",
+        "Ride the small train loop around the ponds in summer",
+        "Fish for crayfish in the ponds in summer"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Jiangnan Sanmin Cultural Village",
+      "level": "some",
+      "do": [
+        "Weave on old looms in the homespun cloth museum",
+        "Rub ink over a carved dragon board to take home",
+        "Explore the dragon palace and carved board halls"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Shou'an Temple and Jin'ao Hill",
+      "level": "rich",
+      "do": [
+        "Copy scriptures in the open scripture room",
+        "Eat vegetarian lunch from 11:00 at the temple",
+        "Stroll the Jin'ao Hill garden paths and pagoda"
+      ]
+    }
+  ],
+  "new": [
+    {
+      "id": null,
+      "qid": "Q1834296",
+      "verdict": "worth",
+      "name": "Hengsha Island",
+      "local": "横沙岛",
+      "cat": "neighborhood",
+      "lat": 31.3375,
+      "lon": 121.837222,
+      "coords": "https://www.wikidata.org/wiki/Q1834296",
+      "why": "A ferry-only island at the Yangtze mouth keeps 1980s Shanghai farm lanes, a giant rice-field picture and orchard farms, with quiet roads for a full loop ride.",
+      "do": [
+        "Cycle the quiet lanes between ponds and orchards",
+        "Pick fruit and vegetables at Yuanchu Huaixin Farm",
+        "Drink coffee and snack at the farm"
+      ],
+      "visit": "Full day",
+      "sources": [
+        "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html",
+        "https://en.wikipedia.org/wiki/Hengsha_Island"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Qian Xiaoju Creative Farm",
+      "local": "前小桔创意农场",
+      "cat": "entertainment",
+      "geocode": "前小桔创意农场",
+      "why": "A citrus farm on Changxing Island runs hands-on Chongming craft sessions, from homespun appliqué and tie-dye to stove-flower painting, alongside orange picking and farm animals.",
+      "do": [
+        "Make homespun appliqué and tie-dye a T-shirt",
+        "Try stove-flower painting and clay flower pots",
+        "Pick oranges and meet small farm animals"
+      ],
+      "visit": "Half a day",
+      "sources": [
+        "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Yingdong Village",
+      "local": "瀛东村",
+      "cat": "neighborhood",
+      "geocode": "瀛东村",
+      "why": "A farming village on Chongming's east coast greets Shanghai's earliest sunrise, with paddleboards and kayaks on its water park and camping under dark summer skies.",
+      "do": [
+        "Watch sunrise at Shanghai's earliest sunrise spot",
+        "Paddle a board or kayak on the village water park",
+        "Camp out and stargaze on summer nights"
+      ],
+      "visit": "2-3 hours",
+      "sources": [
+        "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Shanyi Lou",
+      "local": "善意楼",
+      "cat": "food",
+      "geocode": "善意楼",
+      "why": "A popular Chengqiao bakery for Chongming rice cakes and rice wine, where bakers experiment with new rice desserts and mooncake variations.",
+      "do": [
+        "Eat Chongming rice cakes fresh from the bakery",
+        "Buy rice cakes and mooncake varieties to take away",
+        "Watch bakers experiment with new rice desserts"
+      ],
+      "visit": "30 min",
+      "sources": [
+        "https://www.timeoutshanghai.com/venue/Restaurants-Western-Western/105532/Shanyi-Lou.html",
+        "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Xinhonglou Restaurant",
+      "local": "新红楼",
+      "cat": "food",
+      "geocode": "新红楼",
+      "why": "An old-school Chongming dining hall hung with lanterns where dishes are chosen at the kitchen counter from the day's offerings, with no QR-code menus.",
+      "do": [
+        "Walk to the kitchen and choose the day's dishes",
+        "Eat in the lantern-hung main dining hall",
+        "Request a private room for a Chongming banquet meal"
+      ],
+      "visit": "1 hour",
+      "sources": [
+        "https://www.timeoutshanghai.com/venue/Restaurants-Western-Western/105533/Xinhonglou-Restaurant.html",
+        "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"
+      ],
+      "level": "some"
+    }
+  ]
+}

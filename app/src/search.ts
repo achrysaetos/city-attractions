@@ -151,7 +151,7 @@ function scoreField(f: Field, qt: readonly string[], qflat: string, optional: Re
   if (need === 0) return bonus ? 30 + bonus : 0;
   let s = 0;
   const cover = Math.min(1, (hit + 0.7 * fuzzy) / need);
-  if (hit + fuzzy > 0 && hit + fuzzy >= Math.ceil(need * 0.6)) s = 40 + 40 * cover + bonus + (f.toks[0] && qs[0] && tokenMatch(qs[0], f.toks[0]) ? 5 : 0);
+  if (hit + fuzzy > 0 && hit + fuzzy >= Math.ceil(need * 0.5)) s = 40 + 40 * cover + bonus + (f.toks[0] && qs[0] && tokenMatch(qs[0], f.toks[0]) ? 5 : 0);
   if (qflat.length >= 4) {
     for (const q of [qflat, ...[...optional].filter((o) => qflat.startsWith(o) && qflat.length - o.length >= 4).map((o) => qflat.slice(o.length))]) {
       const c = compactCover(q, f.toks);

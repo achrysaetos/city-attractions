@@ -1,0 +1,682 @@
+[
+  {
+    "id": "w362351417",
+    "name": "Konica Minolta Planetarium Tenku",
+    "publishers": [
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3064_solamachi.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11418909",
+    "name": "Zenkoku-ji Temple",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1000/index.html"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/1703/"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/zenkoku-ji"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11561179",
+    "name": "Shimizudani Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q3541303",
+    "name": "Mizumoto Park",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1114/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/mizumoto-park"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q6587321",
+    "name": "Kogan-ji Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Toshima"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3066.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:takeopapershowroom",
+    "name": "Takeo Paper Showroom",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q127692420",
+    "name": "Meiji Jingu Museum",
+    "publishers": [
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/1666/"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3002.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11463332",
+    "name": "Ogasawara-Hakushaku-Tei",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/543/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "n4857120193",
+    "name": "Kadokawa Garden",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q3915272",
+    "name": "Zoshigaya Missionary Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11625161",
+    "name": "Roka Kōshun-en",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1058/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11511031",
+    "name": "Kyū Yasuda Garden",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/510/index.html"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3022.html"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/kyu-yasuda-teien/1552485"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/kyu-yasuda-garden"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q3915469",
+    "name": "Watari Museum of Contemporary Art",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/169/index.html"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/watari-museum-of-contemporary-art/396533"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q136463408",
+    "name": "MoN Takanawa",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/new-and-now/new-and-trending/260622/topics.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q20045092",
+    "name": "Suginami Historical Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q134972437",
+    "name": "Kochikame Museum",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1869/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w821539905",
+    "name": "SCAI The Bathhouse",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Taito"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/scai-the-bathhouse/1235949"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/2112/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11332362",
+    "name": "FARET Tachikawa",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11496415",
+    "name": "Toguri Museum of Art",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/907/index.html"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/toguri-museum-of-art/396843"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1075966",
+    "name": "Kitanomaru Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/708/index.html"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/kitanomaru-koen/396905"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/1728/"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/kitanomaru-park"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q118114706",
+    "name": "Fukutoku Shrine",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/642/index.html"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/fukutoku-shrine"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11446930",
+    "name": "Myōshōji Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/941/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q2913480",
+    "name": "Manseibashi",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q28685888",
+    "name": "Ginza Six",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/260/index.html"
+      },
+      {
+        "name": "Condé Nast Traveler",
+        "url": "https://www.cntraveler.com/shops/tokyo/ginza-six"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3005.html"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/shopping/ginza-six"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q4388784",
+    "name": "Shakujii Park",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/433/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/shakujii-park"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/shakujii-park"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q871522",
+    "name": "Hatoyama Hall",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/338/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11608171",
+    "name": "Nishiarai Daishi",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/615/index.html"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/East"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/nishiarai-daishi-temple"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/nishiarai-daishi"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11370953",
+    "name": "Kameido Tenjin Shrine",
+    "publishers": [
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/1702/"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/kameido-tenjin-shrine"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w370708420",
+    "name": "Sakuragaoka Park",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1112/index.html"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/sakuragaoka-park"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11662011",
+    "name": "Ome Railway Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q2969389",
+    "name": "Hachiōji Castle",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11362100",
+    "name": "Setagaya Literary Museum",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1246/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:asannoniwa",
+    "name": "A-san no niwa",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "n4579436893",
+    "name": "D47 Museum",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/d47-museum/1498803"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q217475",
+    "name": "Tokyo Stock Exchange",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3033.html"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/spot/397/"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/tokyo-stock-exchange"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q654417",
+    "name": "Tomioka Hachiman Shrine",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/East"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/tomioka-hachiman-shrine"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/tomioka-hachiman-gu/396849"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11271822",
+    "name": "Chihiro Art Museum Tokyo",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/656/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3951945",
+    "name": "Waseda University Tsubouchi Memorial Theatre Museum",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/593/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q4388776",
+    "name": "Kinuta Park",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/901/index.html"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/kinuta-park"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/kinuta-park"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11418974",
+    "name": "Zenpukuji River Green Park",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/902/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:tokiwasodorishowaretromuseum",
+    "name": "Tokiwaso-dori Showa Retro Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11549610",
+    "name": "Koenji Hikawa Shrine",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11381869",
+    "name": "Sumiyoshi Shrine",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/sumiyoshi-jinja/1551275"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q20041530",
+    "name": "Tekigaiso Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q17225229",
+    "name": "Postal Museum Japan",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/903/index.html"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3064_solamachi.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:tsurunoyu",
+    "name": "Tsuru no Yu",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q2868748",
+    "name": "Atago Shrine",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/465/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/atago-shrine"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/atago-jinja/1550973"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/atago-shrine"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q97217762",
+    "name": "Kobayashi Family Residence",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1022/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q116842873",
+    "name": "Mejiro Garden",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/644/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11486046",
+    "name": "Fuchū Art Museum",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/335/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1036261",
+    "name": "Tōyō Bunko",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/862/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3335477",
+    "name": "Namiyoke Inari Shrine",
+    "publishers": [
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/namiyoke-inari-shrine"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/namiyoke-jinja/1352503"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/attractions/namiyoke-inari-shrine"
+      }
+    ],
+    "keep": true
+  }
+]

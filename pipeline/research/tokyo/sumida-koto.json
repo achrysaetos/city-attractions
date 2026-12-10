@@ -1,0 +1,1040 @@
+{
+ "city": "tokyo",
+ "area": "sumida-koto",
+ "places": [
+  {
+   "id": "Q57965",
+   "verdict": "essential",
+   "name": "Tokyo Skytree",
+   "local": "東京スカイツリー",
+   "cat": "view",
+   "why": "At 634 metres, the tallest tower in Japan, with observation decks at 350 and 450 metres and lighting that changes colour nightly.",
+   "do": [
+    "Ride to the Tembo Deck at 350 metres",
+    "Walk the spiral ramp of the Tembo Galleria",
+    "Look through the glass floor panels"
+   ],
+   "best": "Clear weather, for views toward Mt Fuji",
+   "tip": "Book a timed ticket online in advance; same-day slots sell out on busy days.",
+   "hours": "10:00–22:00, from 9:00 Sun and holidays",
+   "fee": "Advance from ¥2,100 on weekdays",
+   "sources": [
+    "https://www.japan-guide.com/e/e3064.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Sumida"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q510109",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Evocative museum ship in Yumenoshima Park, but a niche detour few travellers need."
+  },
+  {
+   "id": "Q1191042",
+   "verdict": "essential",
+   "name": "Edo-Tokyo Museum",
+   "local": "東京都江戸東京博物館",
+   "cat": "museum",
+   "why": "Life-size reconstructions of Nihonbashi bridge and a kabuki theatre trace Tokyo life from Edo to the present across several floors.",
+   "do": [
+    "Cross the Nihonbashi bridge reconstruction",
+    "See town models of Edo and modern Tokyo",
+    "Take a volunteer-led tour in English"
+   ],
+   "visit": "1–3 hours",
+   "tip": "Reopened on March 31, 2026 after a four-year closure for renovation.",
+   "hours": "9:30–17:30, Sat to 19:30; closed Mon",
+   "fee": "¥800",
+   "sources": [
+    "https://www.japan-guide.com/e/e3070.html",
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q4388146",
+   "verdict": "gem",
+   "name": "Kiyosumi Garden",
+   "local": "清澄庭園",
+   "cat": "nature",
+   "why": "A pond garden built around three islands and crossed by stepping stones, with a pavilion raised in 1909 for Lord Kitchener.",
+   "do": [
+    "Cross the pond on iso-watari stepping stones",
+    "Visit the lakeside pavilion",
+    "Watch carp and turtles from the shore"
+   ],
+   "hours": "9:00–17:00",
+   "fee": "¥150",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/East",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11633916",
+   "verdict": "essential",
+   "name": "Toyosu Market",
+   "local": "豊洲市場",
+   "cat": "food",
+   "why": "Tokyo wholesale seafood and produce market, successor to Tsukiji, where tuna auctions run from about 5:30 in the morning.",
+   "do": [
+    "Watch the tuna auction from observation windows",
+    "Eat sushi in the market restaurant areas",
+    "Browse the Uogashi Yokocho shops"
+   ],
+   "best": "Early morning, before most activity ends by 11:00",
+   "tip": "The lower tuna auction deck needs advance entry by lottery.",
+   "hours": "5:00–17:00; closed Sun, holidays, some Wed",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3013_market.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/toyosu/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q138537",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Preserved Antarctic icebreaker museum ship in Harumi that ship fans can climb aboard if already in the bay area"
+  },
+  {
+   "id": "Q176821",
+   "verdict": "worth",
+   "name": "Ryōgoku Kokugikan",
+   "local": "両国国技館",
+   "cat": "entertainment",
+   "why": "Sumo's main Tokyo arena, seating over 10,000 for the January, May and September grand tournaments.",
+   "do": [
+    "Watch bouts build through a tournament day",
+    "Rent a radio for live English commentary",
+    "Visit the sumo museum on non-tournament days"
+   ],
+   "best": "Tournament days in January, May or September",
+   "tip": "Advance tickets usually sell out soon after they go on sale.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
+    "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q656957",
+   "verdict": "skip",
+   "skip": "closed for renewal until April 2027",
+   "sources": [
+    "https://www.miraikan.jst.go.jp/en/news/general/202603244472.html"
+   ]
+  },
+  {
+   "id": "Q3090689",
+   "verdict": "worth",
+   "name": "Fukagawa",
+   "local": "深川",
+   "cat": "neighborhood",
+   "why": "A shitamachi merchant district of canals, lumberyards and old temples, between Monzen-Nakachō and Kiyosumi-Shirakawa.",
+   "do": [
+    "Try Fukagawa-meshi, clam rice from the river trade",
+    "Walk the canal-side streets and lumberyard lanes",
+    "Visit Tomioka Hachiman and Fukagawa Fudōson"
+   ],
+   "best": "Spring, for the Oedo Fukagawa Sakura Festival on the canals",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/fukagawa/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3536037",
+   "verdict": "skip",
+   "dup": "Q11633916"
+  },
+  {
+   "id": "Q97613610",
+   "verdict": "essential",
+   "name": "teamLab Planets TOKYO",
+   "local": "チームラボプラネッツ TOKYO DMM.com",
+   "cat": "entertainment",
+   "why": "Barefoot rooms of water and light where artworks shift with movement, plus a floating garden of real orchids.",
+   "do": [
+    "Wade barefoot through the Water artworks",
+    "Wander the floating flower garden",
+    "Throw stars into the Infinite Crystal Universe"
+   ],
+   "tip": "Book a timed ticket in advance; tickets are not sold at the venue.",
+   "fee": "Adults ¥3,800, dynamic pricing by date",
+   "img": "At teamLab Planets (48277798316).jpg",
+   "sources": [
+    "https://www.teamlab.art/e/planets/",
+    "https://www.japan-guide.com/e/e3013.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3915461",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A Tobu-line railway museum under the tracks in Sumida with an SL show for fans and children, niche for general travellers."
+  },
+  {
+   "id": "Q3090685",
+   "verdict": "gem",
+   "name": "Fukagawa Edo Museum",
+   "local": "深川江戸資料館",
+   "cat": "museum",
+   "why": "A life-size Fukagawa neighbourhood of about 1840, where houses, shops and alleys pass from day to night in minutes.",
+   "do": [
+    "Walk the recreated Edo streets and shops",
+    "See lighting change from day to night"
+   ],
+   "tip": "Pairs with the Edo-Tokyo Museum, a few stops away on the Ōedo Line.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/East",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q30926669",
+   "verdict": "worth",
+   "name": "Small Worlds Miniature Museum",
+   "local": "ミニチュアミュージアムスモールワールズ",
+   "cat": "entertainment",
+   "why": "About 7,000 square metres of 1/80-scale miniature worlds, from Kansai Airport and a space centre to anime hangars.",
+   "do": [
+    "Hunt for tiny moving details in the dioramas",
+    "Join a miniature-making workshop"
+   ],
+   "visit": "About 2 hours",
+   "hours": "9:00–19:00, last entry 18:00",
+   "fee": "Adults ¥3,200",
+   "sources": [
+    "https://www.smallworlds.jp/",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11654956",
+   "verdict": "skip",
+   "dup": "Q3090689"
+  },
+  {
+   "id": "Q5363436",
+   "verdict": "skip",
+   "skip": "judged not worth it: Children-only role-play park for ages roughly 3 to 15 where adults cannot enter alone, so not for this traveller."
+  },
+  {
+   "id": "Q11525586",
+   "verdict": "skip",
+   "dup": "Q510109"
+  },
+  {
+   "id": "Q11538116",
+   "verdict": "skip",
+   "skip": "bridge on the riverside walk"
+  },
+  {
+   "id": "Q11582284",
+   "verdict": "skip",
+   "skip": "bridge on the riverside walk"
+  },
+  {
+   "id": "Q11391023",
+   "verdict": "skip",
+   "skip": "bridge on the riverside walk"
+  },
+  {
+   "id": "Q11512300",
+   "verdict": "skip",
+   "skip": "museum ship on a university campus"
+  },
+  {
+   "id": "Q21014218",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q11630974",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q7076776",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Charming seasonal Edo garden in Mukojima, but a lesser garden unless you are nearby in season."
+  },
+  {
+   "id": "Q1649688",
+   "verdict": "worth",
+   "name": "Museum of Contemporary Art Tokyo",
+   "local": "東京都現代美術館",
+   "cat": "museum",
+   "why": "Japan's largest contemporary art museum, showing a collection of about 6,000 works in changing themed displays in Kiba Park.",
+   "do": [
+    "See the MOT Collection displays",
+    "Join a special exhibition on contemporary art",
+    "Browse the 280,000-volume art library"
+   ],
+   "tip": "Last entry is 30 minutes before closing at 18:00.",
+   "hours": "10:00–18:00; closed Mon",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/141/index.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q65038183",
+   "verdict": "skip",
+   "skip": "Olympic swimming venue, events only"
+  },
+  {
+   "id": "Q11561268",
+   "verdict": "skip",
+   "skip": "bridge on the riverside walk"
+  },
+  {
+   "id": "Q3049659",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q11525324",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q17220332",
+   "verdict": "worth",
+   "name": "Sumida Hokusai Museum",
+   "local": "すみだ北斎美術館",
+   "cat": "museum",
+   "why": "Prints and life story of Katsushika Hokusai, born in Sumida and based in the ward for most of his life.",
+   "do": [
+    "See Hokusai prints in the permanent exhibition room",
+    "Visit a rotating exhibition on Hokusai"
+   ],
+   "hours": "9:30–17:30; closed Mon",
+   "fee": "¥400 for the permanent exhibition",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11278723",
+   "verdict": "skip",
+   "skip": "office tower"
+  },
+  {
+   "id": "Q11431452",
+   "verdict": "skip",
+   "skip": "ordinary sports park"
+  },
+  {
+   "id": "Q8134074",
+   "verdict": "worth",
+   "name": "Sumida Aquarium",
+   "local": "すみだ水族館",
+   "cat": "entertainment",
+   "why": "Penguins, a jellyfish tunnel and a large goldfish exhibit on the upper floors of Tokyo Skytree Town.",
+   "do": [
+    "Walk through the jellyfish tunnel",
+    "Watch penguins and fur seals in the large tank",
+    "See the large goldfish exhibit"
+   ],
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html",
+    "https://www.japan-guide.com/e/e3064.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11410113",
+   "verdict": "skip",
+   "skip": "bridge on the riverside walk"
+  },
+  {
+   "id": "Q11370953",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tenjin shrine in Koto with a turtle pond and seasonal plum and wisteria, pretty if already in Kameido but a detour from central Tokyo."
+  },
+  {
+   "id": "Q11516419",
+   "verdict": "skip",
+   "skip": "tennis venue, events only"
+  },
+  {
+   "id": "Q122999527",
+   "verdict": "skip",
+   "skip": "concert and theatre halls"
+  },
+  {
+   "id": "Q24895832",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q6941729",
+   "verdict": "skip",
+   "dup": "Q24895832"
+  },
+  {
+   "id": "Q11558624",
+   "verdict": "skip",
+   "skip": "remote ordinary park"
+  },
+  {
+   "id": "Q11616598",
+   "verdict": "skip",
+   "skip": "remote ordinary park"
+  },
+  {
+   "id": "Q11621888",
+   "verdict": "skip",
+   "skip": "bridge on the riverside walk"
+  },
+  {
+   "id": "Q4388023",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tropical plant domes on Tokyo Bay that are a fun rainy-day diversion only if you are already on that side"
+  },
+  {
+   "id": "Q15961648",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q6403923",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11495650",
+   "verdict": "worth",
+   "name": "Fukagawa Fudōson",
+   "local": "成田山東京別院深川不動堂",
+   "cat": "religious",
+   "why": "An active Naritasan temple at Monzen-Nakachō offering goma fire prayers and sutra-copying sessions.",
+   "do": [
+    "Watch a goma fire prayer",
+    "Try a sutra-copying session"
+   ],
+   "hours": "8:00–18:00",
+   "sources": [
+    "http://fukagawafudou.gr.jp/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q6630094",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11660727",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11308705",
+   "verdict": "skip",
+   "skip": "ordinary waterfront park"
+  },
+  {
+   "id": "Q11431448",
+   "verdict": "skip",
+   "skip": "bridge in Symbol Promenade Park"
+  },
+  {
+   "id": "Q11354713",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11295937",
+   "verdict": "skip",
+   "skip": "small corporate museum"
+  },
+  {
+   "id": "Q11520364",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q11525110",
+   "verdict": "skip",
+   "skip": "disaster park with sports grounds"
+  },
+  {
+   "id": "Q11549875",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q97280705",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q17225229",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A stamp and postal-history museum inside Skytree Town that suits a rainy-hour pass-through, not a special trip."
+  },
+  {
+   "id": "Q106852594",
+   "verdict": "skip",
+   "skip": "minor shrine by the Kokugikan"
+  },
+  {
+   "id": "Q97176919",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11481437",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11525336",
+   "verdict": "skip",
+   "skip": "narrow-interest science museum"
+  },
+  {
+   "id": "Q64015472",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q17209701",
+   "verdict": "skip",
+   "skip": "small manga-artist museum"
+  },
+  {
+   "id": "Q11364944",
+   "verdict": "skip",
+   "skip": "small remote museum"
+  },
+  {
+   "id": "Q11518627",
+   "verdict": "skip",
+   "skip": "small corporate museum"
+  },
+  {
+   "id": "Q104698259",
+   "verdict": "skip",
+   "skip": "ward museum of narrow interest"
+  },
+  {
+   "id": "Q104698200",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q120451522",
+   "verdict": "skip",
+   "skip": "historic site with little to see"
+  },
+  {
+   "id": "Q120174882",
+   "verdict": "skip",
+   "skip": "minor historic mound"
+  },
+  {
+   "id": "n12598554603",
+   "verdict": "skip",
+   "skip": "commercial kart tour"
+  },
+  {
+   "id": "n13110259609",
+   "verdict": "skip",
+   "skip": "small landmark by the market"
+  },
+  {
+   "id": "n13320217114",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A tiny Honjo origami museum and shop to browse near Asakusa or Tokyo Skytree, too small to cross town for."
+  },
+  {
+   "id": "n13945900004",
+   "verdict": "skip",
+   "skip": "tiny niche gallery-bar"
+  },
+  {
+   "id": "n14128976638",
+   "verdict": "skip",
+   "skip": "novelty museum in a mall"
+  },
+  {
+   "id": "n1420765316",
+   "verdict": "skip",
+   "skip": "tiny corporate museum"
+  },
+  {
+   "id": "n2528816507",
+   "verdict": "skip",
+   "skip": "tiny appointment museum"
+  },
+  {
+   "id": "n3921822957",
+   "verdict": "skip",
+   "skip": "narrow port museum"
+  },
+  {
+   "id": "n4681181066",
+   "verdict": "skip",
+   "skip": "narrow disaster facility"
+  },
+  {
+   "id": "n4932084625",
+   "verdict": "skip",
+   "skip": "martial arts dojo"
+  },
+  {
+   "id": "n5102971621",
+   "verdict": "skip",
+   "skip": "small learning garden"
+  },
+  {
+   "id": "n5439427932",
+   "verdict": "skip",
+   "skip": "statue on the Ryōgoku walk"
+  },
+  {
+   "id": "n5455867265",
+   "verdict": "skip",
+   "skip": "community exhibition space"
+  },
+  {
+   "id": "n5539721529",
+   "verdict": "skip",
+   "skip": "small roadside planting"
+  },
+  {
+   "id": "n6056394285",
+   "verdict": "skip",
+   "skip": "corporate showroom"
+  },
+  {
+   "id": "n7656892588",
+   "verdict": "skip",
+   "skip": "tiny specialist museum"
+  },
+  {
+   "id": "w1256845807",
+   "verdict": "skip",
+   "skip": "corporate history museum"
+  },
+  {
+   "id": "w174402705",
+   "verdict": "skip",
+   "skip": "corporate showroom museum"
+  },
+  {
+   "id": "w362351417",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Adult-oriented planetarium shows at Skytree Town with reclining and crescent seats, a nice rainy-day extra if a programme appeals."
+  },
+  {
+   "id": "w548936864",
+   "verdict": "skip",
+   "skip": "commercial barbecue venue"
+  },
+  {
+   "id": "n13108584901",
+   "verdict": "skip",
+   "skip": "historic marker only"
+  },
+  {
+   "id": "n6764072485",
+   "verdict": "skip",
+   "skip": "isolated memorial marker"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Kiyosumi-Shirakawa",
+   "local": "清澄白河",
+   "cat": "neighborhood",
+   "lat": 35.682639,
+   "lon": 139.798722,
+   "coords": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%BE%84%E7%99%BD%E6%B2%B3%E9%A7%85",
+   "img": "Bluebottlejapan-opening-outsidebuilding-feb8-2015.jpg",
+   "why": "A shitamachi neighbourhood where small coffee roasters and galleries sit between Kiyosumi Garden and contemporary art in Kiba Park.",
+   "do": [
+    "Hop between small coffee roasters and cafes",
+    "Visit galleries around the Museum of Contemporary Art",
+    "Walk from Kiyosumi Garden toward Kiba Park"
+   ],
+   "visit": "Half a day",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html",
+    "https://www.timeout.com/tokyo/restaurants/best-coffee-shops-in-kiyosumi-shirakawa"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q6630114",
+   "verdict": "worth",
+   "name": "Sumida Park",
+   "local": "隅田公園",
+   "cat": "nature",
+   "lat": 35.7109726,
+   "lon": 139.7986808,
+   "coords": "https://en.wikipedia.org/wiki/Sumida_Park",
+   "img": "Sumida Park.jpg",
+   "why": "Riverside park on the Sumida bank of the river, with cherry trees, Skytree views and fireworks crowds in July.",
+   "do": [
+    "Walk the riverside path under the cherry trees",
+    "Take Skytree photos from the riverbank",
+    "Watch the Sumidagawa fireworks in July"
+   ],
+   "best": "Cherry-blossom season, or the July fireworks festival",
+   "sources": [
+    "https://sumidapark.jp/en/",
+    "https://en.wikipedia.org/wiki/Sumida_Park",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Hosokawa",
+   "local": "江戸蕎麦ほそ川",
+   "cat": "food",
+   "geocode": "江戸蕎麦ほそ川",
+   "why": "A traditional alley shop near Ryōgoku Station serves firm, aromatic seiro soba and fluffy sobagaki porridge.",
+   "do": [
+    "Eat seiro soba",
+    "Try sobagaki porridge with nori"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/hosokawa"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Popeye Beer Club",
+   "local": "麦酒倶楽部ポパイ",
+   "cat": "food",
+   "geocode": "麦酒倶楽部ポパイ",
+   "img": "POPEYE BEER CLUB RYOGOKU TOKYO JAPAN (7413095744).jpg",
+   "why": "A Ryōgoku craft beer bar pouring more than 70 mostly Japanese taps at a long counter with knowledgeable staff.",
+   "do": [
+    "Sit at the bar and ask for recommendations",
+    "Try Japanese craft beers on tap",
+    "Eat in the restaurant room"
+   ],
+   "visit": "1–2 hours",
+   "tip": "The bar is the best seat; food is secondary to the beer.",
+   "sources": [
+    "https://www.timeout.com/tokyo/bars-and-pubs/popeye"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Ryogoku Edo-yu",
+   "local": "両国湯屋江戸遊",
+   "cat": "entertainment",
+   "geocode": "両国湯屋江戸遊",
+   "why": "A super sento behind the Sumida Hokusai Museum offers six types of baths and three saunas that run through the night.",
+   "do": [
+    "Soak in the carbonated and herbal baths",
+    "Use the Finnish sauna",
+    "Rest in the relaxation areas"
+   ],
+   "best": "After a day walking Ryōgoku",
+   "visit": "2–3 hours",
+   "tip": "Prices are higher than a neighbourhood bathhouse.",
+   "sources": [
+    "https://www.japanrailclub.com/sumo-town-big-fun-7-things-to-do-in-ryogoku"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shitamachi Ninjo Kirakira Tachibana Shotengai",
+   "local": "下町人情きらきら橘商店街",
+   "cat": "neighborhood",
+   "level": "some",
+   "why": "Retro shopping street east of Tokyo Skytree with about 90 mostly food shops, busiest on the fourth Sunday for its morning market.",
+   "do": [
+    "Browse about 90 local food shops",
+    "Buy snacks and local foods",
+    "Visit on the fourth Sunday for the morning market"
+   ],
+   "best": "Fourth Sunday monthly, for the morning market",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/915/index.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
+   ],
+   "lat": 35.7143072,
+   "lon": 139.8237033,
+   "coords": "https://www.gotokyo.org/en/spot/915/index.html"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ryogoku Edo Noren",
+   "local": "両国 江戸NOREN",
+   "cat": "food",
+   "level": "rich",
+   "why": "Restaurant complex in the old Ryogoku Station building serving sushi, chanko-nabe, soba and monjayaki around a full-size sumo ring.",
+   "do": [
+    "Eat Edo-style sushi, soba or chanko-nabe",
+    "Try monjayaki at the Moheji counter",
+    "See the full-size sumo ring inside"
+   ],
+   "visit": "1-2 hours",
+   "tip": "A tourist information desk is inside the complex.",
+   "hours": "10:00-23:00; shop hours vary",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://www.jrtk.jp/edonoren/"
+   ],
+   "lat": 35.6961854,
+   "lon": 139.7924286,
+   "coords": "https://www.openstreetmap.org/node/4879948321"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Momonjya",
+   "local": "ももんじや",
+   "cat": "food",
+   "level": "some",
+   "geocode": "ももんじや",
+   "why": "Ryogoku game restaurant run by eleven generations since 1718, serving boar, deer and bear hotpots in tatami rooms.",
+   "do": [
+    "Order the boar hotpot course",
+    "Try a deer or bear hotpot course",
+    "Book a tatami room for dinner"
+   ],
+   "tip": "Dinner only; foreign-language menus are available.",
+   "hours": "Mon-Sat 17:00-21:00; closed Sun",
+   "sources": [
+    "https://momonjya.gorp.jp/",
+    "https://www.timeout.com/tokyo/restaurants/momonjiya",
+    "https://ja.wikipedia.org/wiki/%E3%82%82%E3%82%82%E3%82%93%E3%81%98%E5%B1%8B"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Oshiage Daikoku-yu",
+   "local": "押上温泉大黒湯",
+   "cat": "entertainment",
+   "level": "rich",
+   "geocode": "押上温泉大黒湯",
+   "why": "Neighbourhood sento opened in 1949 near Tokyo Skytree, with natural hot-spring water, outdoor baths and a tiled Skytree-and-Fuji mural.",
+   "do": [
+    "Soak in the outdoor hot-spring baths",
+    "Use the sauna on the outdoor or carbonated side",
+    "Drink in the lounge after bathing"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Towels can be rented at the counter; closed Tuesdays.",
+   "hours": "Weekdays from 15:00 to 10:00; closed Tue",
+   "fee": "Adults ¥600 bath; sauna extra",
+   "sources": [
+    "https://www.japan-guide.com/e/e3078.html",
+    "https://www.daikokuyu.com/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tokyo Mizube Cruising Line",
+   "local": "東京水辺ライン",
+   "cat": "entertainment",
+   "level": "some",
+   "geocode": "両国リバーセンター",
+   "why": "Sumida River boat from Ryogoku River Center passing bridges and Tokyo Skytree toward Asakusa and Odaiba.",
+   "do": [
+    "Board at the Ryogoku River Center pier",
+    "Cruise under Sumida River bridges to Odaiba",
+    "View Tokyo Skytree and Rainbow Bridge from the water"
+   ],
+   "tip": "Check the sailing schedule on the day; services can be suspended.",
+   "sources": [
+    "https://www.tokyo-park.or.jp/water/waterbus/",
+    "https://www.japan-guide.com/e/e3042.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q97280135",
+   "verdict": "worth",
+   "name": "Kameido Gyoza",
+   "local": "亀戸餃子",
+   "cat": "food",
+   "level": "some",
+   "geocode": "亀戸餃子",
+   "why": "Gyoza-only restaurant founded in 1953 in Kameido, serving vegetable-rich pan-fried dumplings with drinks and no rice.",
+   "do": [
+    "Eat gyoza fresh from the iron plates",
+    "Pair gyoza with beer, sake or shochu",
+    "Take a free bean-sprout plate with a third order"
+   ],
+   "tip": "Seating comes with two plates of five gyoza; no rice is served.",
+   "sources": [
+    "https://www.kameido-gyouza.co.jp/index.html",
+    "https://ja.wikipedia.org/wiki/%E4%BA%80%E6%88%B8%E9%A4%83%E5%AD%90"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Koffee Mameya Kakeru",
+   "local": "コーヒーマメヤカケル",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "Koffee Mameya Kakeru",
+   "why": "Coffee bar in a renovated Kiyosumi warehouse serving omakase-style tasting courses of different brews paired with dishes; dessert courses add sweets.",
+   "do": [
+    "Take a coffee tasting course at the counter",
+    "Compare cold brew, milk brew and espresso shots",
+    "Pair brews with dishes or a dessert course"
+   ],
+   "tip": "Counter seats face the baristas; courses pair brews with dishes, dessert courses add sweets.",
+   "hours": "11:00-18:00 daily",
+   "fee": "Tasting courses ¥8,500–12,000; reservation required",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/koffee-mameya-kakeru",
+    "https://www.timeout.com/tokyo/restaurants/best-coffee-shops-in-kiyosumi-shirakawa"
+   ]
+  },
+  {
+   "id": "Q11271253",
+   "verdict": "worth",
+   "name": "Tobacco and Salt Museum",
+   "local": "たばこと塩の博物館",
+   "cat": "museum",
+   "why": "History and culture of two former state monopolies, told with an English audio guide near Tokyo Skytree.",
+   "do": [
+    "Take the audio-guided tour of the exhibits",
+    "Browse displays on tobacco and salt history"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q3329874",
+   "verdict": "gem",
+   "name": "Japanese Sword Museum",
+   "local": "刀剣博物館",
+   "cat": "museum",
+   "why": "Centuries-old art swords and fittings, including National Treasures, shown beside Kyū Yasuda Garden.",
+   "do": [
+    "See historic blades and sword fittings",
+    "Look over Kyū Yasuda Garden from the balcony"
+   ],
+   "hours": "9:30–17:00, entry to 16:30; closed Mon",
+   "fee": "¥1,000",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11582043",
+   "verdict": "worth",
+   "name": "Sumo Museum",
+   "local": "相撲博物館",
+   "cat": "museum",
+   "why": "A small free museum inside the Kokugikan arena showing sumo artefacts and ceremonial clothing in rotating displays.",
+   "do": [
+    "See ceremonial clothing and sumo artefacts",
+    "Visit on a non-tournament weekday"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Sumida",
+    "https://www.japan-guide.com/e/e3022.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": null,
+   "qid": "Q3083463",
+   "verdict": "worth",
+   "name": "Ryōgoku",
+   "local": "両国",
+   "cat": "neighborhood",
+   "lat": 35.694833,
+   "lon": 139.794052,
+   "coords": "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku",
+   "img": "Ryoogoku.jpg",
+   "why": "Streets of sumo stables and chanko-nabe restaurants around the Kokugikan arena, home of three grand tournaments a year.",
+   "do": [
+    "Spot wrestlers going about their daily rounds",
+    "Eat chanko-nabe in a wrestler-run restaurant",
+    "Take a Sumida River cruise from Ryogoku Pier"
+   ],
+   "best": "Tournament weeks in January, May or September",
+   "tip": "Morning practice at some stables needs advance booking by phone.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/tokyo-mizube-cruising-line-ryogoku-pier"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11511031",
+   "verdict": "worth",
+   "name": "Kyū Yasuda Garden",
+   "local": "旧安田庭園",
+   "cat": "nature",
+   "why": "A free pond garden beside the Sword Museum, its pond shaped like the kanji for heart.",
+   "do": [
+    "Stroll the pond garden beside the Kokugikan",
+    "View the garden from the Sword Museum balcony"
+   ],
+   "hours": "9:00–19:30, to 18:00 Oct–Mar",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3022.html",
+    "https://www.timeout.com/tokyo/things-to-do/ryogoku-area-guide"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q654417",
+   "verdict": "gem",
+   "name": "Tomioka Hachiman Shrine",
+   "local": "富岡八幡宮",
+   "cat": "religious",
+   "why": "A major Hachiman shrine in Fukagawa, home to gold-decorated mikoshi carried through the streets at its festival.",
+   "do": [
+    "See gold-decorated mikoshi floats",
+    "Stroll the Fukagawa shrine grounds",
+    "Visit at Fukagawa Hachiman festival time"
+   ],
+   "best": "Festival days, when mikoshi fill the surrounding streets",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/eastern-tokyo/fukagawa/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/East"
+   ],
+   "level": "some"
+  }
+ ]
+}

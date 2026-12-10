@@ -1,0 +1,25 @@
+{
+  "levels": [],
+  "new": [
+    {
+      "id": null,
+      "verdict": "gem",
+      "name": "J. Boroski",
+      "cat": "entertainment",
+      "geocode": "J. Boroski",
+      "why": "Candle-lit, invitation-only cocktail bar behind a plain metal door on Fumin Road, where bartenders design drinks from a base-spirits list.",
+      "do": [
+        "Call or email ahead to reserve a seat",
+        "Name a base spirit and let the bartender design",
+        "Sit along the long wooden bar"
+      ],
+      "visit": "1-2 hours",
+      "tip": "Reserve ahead; prices start around 100 RMB and rise well beyond that.",
+      "sources": [
+        "https://www.smartshanghai.com/venue/19853/j.boroski_fumin_lu",
+        "https://www.smartshanghai.com/listings/nightlife/speakeasy/"
+      ],
+      "level": "some"
+    }
+  ]
+}

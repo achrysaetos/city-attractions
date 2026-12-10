@@ -1,0 +1,308 @@
+{
+ "levels": [
+  {
+   "id": "Q198220",
+   "name": "Zhujiajiao Ancient Town",
+   "level": "rich",
+   "do": [
+    "Ride a black-awning boat along the canals",
+    "Stroll North Street and snack as you go",
+    "Cross Fangsheng Bridge and stay for sunset lanterns"
+   ]
+  },
+  {
+   "id": "Q10867798",
+   "name": "Grand View Garden",
+   "level": "some",
+   "do": [
+    "Walk the Jia family courtyards and pavilions",
+    "Climb Grand View Pavilion for the whole garden",
+    "See the lotus pool in summer bloom"
+   ]
+  },
+  {
+   "id": "Q2665600",
+   "name": "Dianshan Lake",
+   "level": "rich",
+   "do": [
+    "Cycle the 50-kilometre lakeside greenway",
+    "Kayak or sail on open water",
+    "Walk the shore at sunset"
+   ]
+  },
+  {
+   "id": "Q28416029",
+   "name": "Qushui Garden",
+   "level": "some",
+   "do": [
+    "Stroll pavilions and bridges around the lake",
+    "See cherry blossom in spring or osmanthus in autumn"
+   ]
+  },
+  {
+   "id": "w67020913",
+   "name": "Zhujiajiao North Street",
+   "level": "some",
+   "do": [
+    "Stroll the full kilometre from Fangsheng Bridge",
+    "Eat braised pork and rice dumplings along the street",
+    "Browse canal-side shops and old houses"
+   ]
+  },
+  {
+   "id": "Q6395154",
+   "name": "Oriental Land",
+   "level": "rich",
+   "do": [
+    "Board the simulated aircraft carrier",
+    "Tour a decommissioned naval submarine",
+    "Pedal a boat on the lake at the aquatic area"
+   ]
+  },
+  {
+   "id": "Q11078914",
+   "name": "Fangsheng Bridge",
+   "level": "look",
+   "do": [
+    "Cross the five arches over the Dianpu River",
+    "Watch boats pass beneath the bridge",
+    "Stay at sunset as lanterns light the river"
+   ]
+  },
+  {
+   "id": "Q61965427",
+   "name": "Yuz Museum Shanghai",
+   "level": "some",
+   "do": [
+    "See collection paintings and installations",
+    "Walk the museum's river and bamboo quadrangle",
+    "Stop for coffee at Yuz Cafe"
+   ]
+  },
+  {
+   "id": "wv:qingpumuseum",
+   "name": "Qingpu Museum",
+   "level": "some",
+   "do": [
+    "Trace early cultures in the ancient culture hall",
+    "See Songze and Fuquanshan finds",
+    "Browse Ming and Qing folk customs displays"
+   ]
+  },
+  {
+   "id": "Q63170470",
+   "name": "Yuanjin Temple",
+   "level": "some",
+   "do": [
+    "Climb to the upper hall for canal views",
+    "Ring the temple bell"
+   ]
+  },
+  {
+   "id": "w888009889",
+   "name": "Qingxi Country Park",
+   "level": "some",
+   "do": [
+    "Walk the boardwalk through the sunken forest",
+    "Watch redwoods turn gold standing in water",
+    "Look for birds from lakeside blinds"
+   ]
+  },
+  {
+   "id": "Q134613489",
+   "name": "Zhujiajiao Town God Temple",
+   "level": "some",
+   "do": [
+    "See the opera stage and its spiral bracket ceiling",
+    "Step into the main hall on Caohe Street",
+    "Look for the rockery pond and plum pavilion"
+   ]
+  },
+  {
+   "id": "wv:kezhiyuan",
+   "name": "Kezhi Garden",
+   "level": "some",
+   "do": [
+    "Wander ponds, pavilions and the zigzag bridge",
+    "See the lion pavilion and five-storey tower",
+    "Browse the main hall, garden and artificial hill"
+   ]
+  },
+  {
+   "id": "n4415804093",
+   "name": "Lianyi Loquat Eco-Park",
+   "level": "some",
+   "do": [
+    "Taste loquat-flavoured chicken",
+    "Try spring rolls and pickled vegetable pancakes",
+    "Dine beside the loquat orchard"
+   ]
+  },
+  {
+   "id": "n11934664874",
+   "name": "Chen Yun Memorial Hall",
+   "level": "some",
+   "do": [
+    "Walk the timber former home by the river",
+    "See relics and recreated study and bedroom",
+    "Drink tea while listening to Suzhou storytelling"
+   ]
+  },
+  {
+   "id": "wv:qingdynastypostoffice",
+   "name": "Qing Dynasty Post Office",
+   "level": "some",
+   "do": [
+    "Make a postcard with a vintage postmark",
+    "See old Shanghai postcards and bamboo letters",
+    "Post a letter in the bronze mailboxes outside"
+   ]
+  },
+  {
+   "id": "w984845908",
+   "name": "Baihe Strawberry Industrial Park",
+   "level": "some",
+   "do": [
+    "Pick strawberries from raised racks",
+    "Taste red and white varieties straight from the vine",
+    "Compare six varieties grown in the greenhouses"
+   ]
+  },
+  {
+   "id": "w496387121",
+   "name": "Shanghai Songze Site Museum",
+   "level": "some",
+   "do": [
+    "Trace Songze culture in the main hall",
+    "See Shanghai's first house, well and rice grains",
+    "Walk the museum built on the excavation site"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Jinze Ancient Town",
+   "level": "some",
+   "do": [
+    "Cross seven old stone bridges in a loop",
+    "See the 700-year-old ginkgo at Yihao Temple",
+    "Walk Xiatang Street between the bridges"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Liantang Ancient Town",
+   "level": "rich",
+   "do": [
+    "Walk Shangtang and Xiatang streets along the creek",
+    "Ride a Jiangnan boat past more than ten stone bridges",
+    "Eat braised jiaobai, the town's wild rice shoots"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Panlong Tiandi",
+   "level": "rich",
+   "do": [
+    "Stroll restored lanes, bridges and waterside shops",
+    "Drink coffee in a cafe in a restored house",
+    "Browse craft markets in the old lanes"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Shanghai China Printing Museum",
+   "level": "rich",
+   "do": [
+    "Set movable type in a hands-on workshop",
+    "Try lithography or woodblock rubbing",
+    "Trace lead type to digital printing in the halls"
+   ]
+  }
+ ],
+ "new": [
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hemu Water Street",
+   "local": "和睦水街",
+   "cat": "neighborhood",
+   "geocode": "和睦水街",
+   "why": "A 300-metre riverside village street where more than 20 cafes, restaurants, book bars and teahouses line both banks of the Xujing River in Hemu village.",
+   "do": [
+    "Drink tea in a courtyard teahouse by the river",
+    "Eat at refined riverside restaurants on the street",
+    "Stroll to book bars and cafes along both banks"
+   ],
+   "best": "Spring, for rapeseed flowers by the old village houses",
+   "tip": "Find it at 195 Hemu Road in Zhaoxiang town, near Bailian Outlets",
+   "sources": [
+    "https://www.shqp.gov.cn/english/news2023/20250311/1273543.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20261009/990fd12831dd4fd5a91dbd9c6e34d40c.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20240510/04640d0503c242019bc5c7381ea9e0b6.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai Meifan Yacht Club",
+   "local": "上海美帆游艇俱乐部",
+   "cat": "entertainment",
+   "geocode": "上海美帆游艇俱乐部",
+   "why": "A sailing club on the shore of Dianshan Lake that rents sailboats and kayaks to visitors and runs training courses and sailing events.",
+   "do": [
+    "Sail a boat on Dianshan Lake from the club dock",
+    "Paddle a kayak from the club shore",
+    "Join a sailing lesson or short holiday class"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Book hire or lessons ahead on 021-59262835 before going to 588 Jinshang Road",
+   "sources": [
+    "http://www.syclub.net/",
+    "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html",
+    "https://www.trip.com/travel-guide/attraction/shanghai/shanghai-meifan-yacht-club-112366264/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hexin Garden",
+   "local": "和心园",
+   "cat": "nature",
+   "geocode": "和心园",
+   "why": "A quiet garden beside Kezhi Garden filled with Ming and Qing antiques, stone tablets and rocks, including a twin pagoda reassembled from Sichuan.",
+   "do": [
+    "Browse Ming and Qing antiques in the garden",
+    "See the reassembled twin pagoda in the central garden",
+    "Hear Kunqu opera when a performance is scheduled"
+   ],
+   "tip": "Choose the town combo ticket that includes Hexin Garden as well as Kezhi Garden",
+   "sources": [
+    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
+    "https://www.smartshanghai.com/articles/travelsightseeing/outbound-the-hermits-guide-to-zhujiajiao"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Art-M Cultural and Creative Industry Park",
+   "local": "阿特麦文化创意产业园",
+   "cat": "entertainment",
+   "geocode": "阿特麦文化创意产业园",
+   "why": "A creative park in converted factory buildings in Liantang town that hosts intangible heritage workshops, farming experiences and exhibitions.",
+   "do": [
+    "Join an intangible heritage workshop in the park",
+    "Browse exhibitions across the factory park courtyards",
+    "Try a farming experience in the park grounds"
+   ],
+   "tip": "Find it at 39 Lane 6186 Laozhufeng Road in Liantang town",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261009/990fd12831dd4fd5a91dbd9c6e34d40c.html",
+    "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
+   ],
+   "level": "some"
+  }
+ ]
+}

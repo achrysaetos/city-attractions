@@ -1,4 +1,4 @@
-import math, re, sys, urllib.parse
+import math, re, sys, time, urllib.parse
 from http_cache import fetch_json
 
 OVERPASS = [
@@ -21,14 +21,17 @@ SELECTORS = [
 ]
 
 
-def overpass(query):
-    for i, endpoint in enumerate(OVERPASS):
-        try:
-            return fetch_json(endpoint, data="data=" + urllib.parse.quote(query), key=query, retries=3)
-        except Exception as e:
-            if i == len(OVERPASS) - 1:
-                raise
-            print(f"overpass: {endpoint} failed ({e}), trying the next mirror", file=sys.stderr)
+def overpass(query, passes=4):
+    # Mirrors fail together during load spikes, so go round them again after a pause instead of giving up.
+    for attempt in range(passes):
+        for endpoint in OVERPASS:
+            try:
+                return fetch_json(endpoint, data="data=" + urllib.parse.quote(query), key=query, retries=3)
+            except Exception as e:
+                print(f"overpass: {endpoint} failed ({e}), trying the next mirror", file=sys.stderr)
+        if attempt < passes - 1:
+            time.sleep(60 * (attempt + 1))
+    raise RuntimeError("every Overpass mirror failed")
 
 
 def fetch_osm(city):

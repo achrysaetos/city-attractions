@@ -1,0 +1,538 @@
+[
+  {
+    "id": "Q11084700",
+    "name": "Fangta Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+      },
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-Parks/20240220/33352c7e052445c4b457f294f3df227d.html"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/attraction/shanghai-fangta-park-521122/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q124607531",
+    "name": "Shanghai Wood Culture Museum",
+    "publishers": [
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20250318/0f5d95693e87462ebfbc6d97fc93ff53.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10868005",
+    "name": "Maglev Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10932356",
+    "name": "Gutzlaff Signal Tower",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/gutzlaff-signal-tower/1411346"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11062663",
+    "name": "Zhuanghang Old Street",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Fengxian"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "n4684987289",
+    "name": "Zhen Laodafang",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q7267962",
+    "name": "Qiuxia Garden",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/jiading-district.htm"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q51844",
+    "name": "Donglin Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
+      },
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240919/e3eb5c01603b4b9abd30550e39d8d0ff.html"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "w1236232686",
+    "name": "Qibao Catholic Church",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/catholic-church/1242264"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q27967278",
+    "name": "Former Site of the Provisional Government of the Republic of Korea",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10873847",
+    "name": "Chinese Martial Arts Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Yangpu"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/martial-arts-museum.htm"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q28416029",
+    "name": "Qushui Garden",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Qingpu"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "n12074779376",
+    "name": "Mao Zedong Former Residence",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/former-residence-of-mao-zedong/1115572"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q15925834",
+    "name": "Qian Xuesen Library & Museum",
+    "publishers": [
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240523/cf048411da2145e69d2f5b6f971437fc.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q135935828",
+    "name": "Dunhuang Contemporary Art Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q17023426",
+    "name": "Wusong Paotaiwan National Wetland Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Baoshan"
+      },
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240322/1d57f0cb06e949829ef5a05eb20b960c.html"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/attraction/shanghai-wusong-paotaiwan-national-wetland-park-465275/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:tanyuan",
+    "name": "Tanyuan Garden",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q15880080",
+    "name": "Luodian Old Town",
+    "publishers": [
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-HeritageZones/20250213/7106eb6f6eea45efb05f0a22b5d70c9d.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3179183",
+    "name": "Jinjiang Action Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/jinjiang-action-park/369585"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/attraction/jinjiang-action-park-608029/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q134613489",
+    "name": "Zhujiajiao Town God Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q15893841",
+    "name": "Binjiang Forest Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q55753050",
+    "name": "Shanghai International Fashion Center",
+    "publishers": [
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/yangpu-district.htm"
+      },
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240409/a609b0c6a07242a4a7fa2e2d25d5a94e.html"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/industry-tours/shanghai-fashion-center-113244/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:citybeach",
+    "name": "Jinshan City Beach",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
+      },
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240227/d8e94002f95b4dbcb9539f17bb3451df.html"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/jinshan-district.htm"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/tourist-attraction/jinshan-city-beach-246004/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10867740",
+    "name": "Bund City Hall",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q17023898",
+    "name": "Shanghai Songhu Memorial Park for the War of Resistance Against Japanese Aggression",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Baoshan"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q6395154",
+    "name": "Oriental Land",
+    "publishers": [
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20240227/0c48870ca82e4db79b5eb2c045f2610b.html"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/attraction/oriental-land-305850/"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/articles/activities/hey-check-out-this-friggin-aircraft-carrier-out-by-zhujiazhao"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "n14282990434",
+    "name": "Shanghai Symphony Music Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w189577232",
+    "name": "Modern Art Museum Shanghai",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w597720131",
+    "name": "Shanghai Urban Vegetable Garden",
+    "publishers": [
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-Parks/20240308/c4e97ab1ef0249c1b494a85989482436.html"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/attraction/shanghai-urban-vegetable-garden-748061/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3271039",
+    "name": "Huaihai Road",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/huaihai-road.htm"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/shopping/huaihai-road-179632/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q15951155",
+    "name": "National Anthem Gallery",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Yangpu"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w571975492",
+    "name": "Jinshan Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
+      },
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240906/e5097fee29964e0b88b89ce012a5f527.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:jinhuaroadsnackstalls",
+    "name": "Jinhua Road Snack Stalls",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q5209879",
+    "name": "Old City Wall (Dajing Pavilion)",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/dajing-pavilion/369487"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/shanghai-cultural-relics-protection-unit/shanghai-old-city-wall-and-dajing-taoist-temple-859391/"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Around_Town-Around_Town/6466/Shanghai-walks-The-Old-Town.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10867765",
+    "name": "Zhou Enlai's Former Residence",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/zhou-enlais-former-residence/369555"
+      },
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/zhou-enlais-former-residence"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/revolutionary-venues/zhou-enlai-in-shanghai-254922/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10923985",
+    "name": "Jiading Confucius Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/articles/travel/nine-temples-of-shanghai"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q124459165",
+    "name": "Baoshan Temple",
+    "publishers": [
+      {
+        "name": "Shanghai government",
+        "url": "https://english.shanghai.gov.cn/en-SeasonalTreats-travelinshanghai/20251022/13146eb868b7433e8dd05628e4606da8.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:sixintangyuan",
+    "name": "Si Xin Tangyuan",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q67933012",
+    "name": "Chen Guichun Residence",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q3182046",
+    "name": "Shanghai Zoo",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Changning"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/zoo.htm"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/attraction/shanghai-zoo-216667/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q2384843",
+    "name": "Saint Nicholas' Church",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/st-nicholas-church/369543"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q85883055",
+    "name": "Cheng Shifa Art Museum",
+    "publishers": [],
+    "keep": false
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "levels": [],
+  "new": [
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "VUE Bar (Hyatt on the Bund)",
+      "cat": "entertainment",
+      "geocode": "上海外滩茂悦大酒店",
+      "why": "Rooftop bar on the 32nd and 33rd floors of the Hyatt on the Bund, with terrace views back across Suzhou Creek to the Bund row.",
+      "do": [
+        "Take a terrace table facing the Bund",
+        "Come for after-work cocktails",
+        "Stay for the night view of the riverside row"
+      ],
+      "best": "Evenings, for cocktails facing the Bund",
+      "visit": "1-2 hours",
+      "tip": "The terrace faces the Bund across the creek; pick a clear evening for the full row.",
+      "sources": [
+        "https://www.smartshanghai.com/venue/3230/Vue_bar_-_Hyatt_on_the_Bund_shanghai",
+        "https://www.smartshanghai.com/listings/nightlife/rooftop-bar/"
+      ],
+      "level": "some"
+    }
+  ]
+}

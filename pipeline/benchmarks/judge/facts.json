@@ -1,0 +1,251 @@
+[
+  {"city": "shanghai", "id": "Q23128", "name": "Three on the Bund", "checks": [
+    {"field": "why", "claim": "1916 Union Building on the Bund houses Michelin-listed restaurants such as Jean-Georges and Canton Table, plus shops and galleries.", "status": "correct", "fix": null, "source": "https://www.threeonthebund.com/en/home"},
+    {"field": "tip", "claim": "Enter via Guangdong Road; a small private dining room sits in the old dome.", "status": "correct", "fix": null, "source": "https://www.smartshanghai.com/venue/446/Cupola_shanghai"}
+  ]},
+  {"city": "shanghai", "id": "Q866006", "name": "Nanxiang Old Town", "checks": [
+    {"field": "why", "claim": "Birthplace of xiaolongbao in 1871, with canals, old streets, gardens and twin pagodas beside Guyi Garden.", "status": "correct", "fix": null, "source": "https://english.shanghai.gov.cn/en-ScenicSpots/20240318/d27e0a0fd8a647f38e8da351b13cfeec.html"},
+    {"field": "tip", "claim": "Start at Jiefang Street and walk the old town on foot.", "status": "correct", "fix": null, "source": "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html"},
+    {"field": "do", "claim": "Fold your own buns at the Xiaolongbao Experience Center", "status": "correct", "fix": null, "source": "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html"}
+  ]},
+  {"city": "tokyo", "id": "Q3815458", "name": "Mitsubishi Ichigokan Museum", "checks": [
+    {"field": "why", "claim": "19th-century Western art shown in a rebuilt 1894 brick office block, Marunouchi's first Western-style building.", "status": "correct", "fix": null, "source": "https://mimt.jp/guide/"},
+    {"field": "hours", "claim": "10:00–18:00, Fri to 20:00; closed Mon", "status": "correct", "fix": null, "source": "https://mimt.jp/guide/"},
+    {"field": "fee", "claim": "Admission charged", "status": "correct", "fix": null, "source": "https://mimt.jp/guide/"}
+  ]},
+  {"city": "tokyo", "id": "Q864490", "name": "AKB48 theater", "checks": [
+    {"field": "why", "claim": "Idol shows by AKB48, the home-grown girl group named after Akihabara, staged above the Don Quijote store.", "status": "correct", "fix": null, "source": "https://goakihabara.com/attractions/akb48-theater"},
+    {"field": "fee", "claim": "¥3,000 for men, ¥2,000 for women", "status": "outdated", "fix": "¥3,100 for men, ¥2,100 for women (normal performances)", "source": "https://www.akb48.co.jp/theater/ticket"},
+    {"field": "tip", "claim": "Shows are in Japanese and tickets are usually allocated by lottery.", "status": "correct", "fix": null, "source": "https://www.akb48.co.jp/theater/ticket"}
+  ]},
+  {"city": "tokyo", "id": "wv:ontayakisonomono", "name": "Ontayaki Sonomono", "checks": [
+    {"field": "why", "claim": "Tokyo's only shop for Onta pottery from nine kilns in Hita, which becomes a sake and snack bar serving food on the pottery in the evening.", "status": "correct", "fix": null, "source": "https://brutus.jp/post-469145/"},
+    {"field": "tip", "claim": "Evening opening is irregular, so check Instagram before going.", "status": "correct", "fix": null, "source": "https://www.ontayakisonomono.com/"},
+    {"field": "best", "claim": "Evenings from 18:30, Fri to Tue, for the sake bar", "status": "outdated", "fix": "Evenings from 18:30, Fri to Mon, for the sake bar", "source": "https://brutus.jp/post-469145/"}
+  ]},
+  {"city": "tokyo", "id": "Q211861", "name": "Odaiba", "checks": [
+    {"field": "why", "claim": "Reclaimed bay island built up with malls, hotels and entertainment across Tokyo Bay by Rainbow Bridge.", "status": "correct", "fix": null, "source": "https://www.mori.co.jp/en/company/history/"},
+    {"field": "tip", "claim": "Palette Town attractions closed in 2022; check what is open before going.", "status": "correct", "fix": null, "source": "https://www.mori.co.jp/en/company/history/"}
+  ]},
+  {"city": "tokyo", "id": "Q2378708", "name": "Kaminarimon", "checks": [
+    {"field": "why", "claim": "The outer gate of Sensō-ji carries a giant red lantern and guardian statues, marking the start of the Nakamise shopping street.", "status": "correct", "fix": null, "source": "https://www.senso-ji.jp/guide/"},
+    {"field": "tip", "claim": "The tourist information centre across the street has a free 8th-floor terrace overlooking the gate and Nakamise.", "status": "correct", "fix": null, "source": "https://www.city.taito.lg.jp/bunka_kanko/kankoinfo/info/oyakudachi/kankocenter/a-tic-gaiyo.html?lang=ja"}
+  ]},
+  {"city": "shanghai", "id": "wv:hexingarden", "name": "Hexin Garden", "checks": [
+    {"field": "why", "claim": "A quiet garden beside Kezhi Garden filled with Ming and Qing antiques, stone tablets and rocks, including a twin pagoda reassembled from Sichuan.", "status": "correct", "fix": null, "source": "https://www.zhujiajiao.com/en/scenic/spot/62_821_1194.html"},
+    {"field": "tip", "claim": "Choose the town combo ticket that includes Hexin Garden as well as Kezhi Garden", "status": "correct", "fix": null, "source": "https://mall.zhujiajiao.com/index/goods/detail.html?id=10"},
+    {"field": "do", "claim": "Hear Kunqu opera when a performance is scheduled", "status": "unverifiable", "fix": null, "source": "https://www.trip.com/travel-guide/attraction/shanghai/city-133840350/"}
+  ]},
+  {"city": "tokyo", "id": "Q2977163", "name": "Kappabashi Dōgu Street", "checks": [
+    {"field": "why", "claim": "Around 800 metres of restaurant-supply shops sell knives, lacquerware and the plastic food replicas seen in restaurant windows.", "status": "correct", "fix": null, "source": "https://japaneseknifelab.com/en/guide/kappabashi-kitchen-town-guide/"},
+    {"field": "hours", "claim": "Most shops 10:00–17:00; many closed Sun", "status": "correct", "fix": null, "source": "https://www.kappabashi.or.jp/news/1637/"},
+    {"field": "tip", "claim": "Many shops close on Sundays and holidays.", "status": "correct", "fix": null, "source": "https://www.kappabashi.or.jp/en/qa/"},
+    {"field": "best", "claim": "Weekday mornings; many shops close Sunday", "status": "correct", "fix": null, "source": "https://www.kappabashi.or.jp/en/qa/"}
+  ]},
+  {"city": "tokyo", "id": "Q2660430", "name": "Holy Resurrection Cathedral", "checks": [
+    {"field": "why", "claim": "Russian Orthodox cathedral with a green dome and bell tower, rebuilt in 1929 beside Ochanomizu station.", "status": "correct", "fix": null, "source": "https://nikolaido.org/top-2/history/"},
+    {"field": "hours", "claim": "13:00–16:00; to 15:30 Oct–Mar", "status": "correct", "fix": null, "source": "https://nikolaido.org/archondriki/"},
+    {"field": "fee", "claim": "¥300 donation", "status": "correct", "fix": null, "source": "https://nikolaido.org/archondriki/"},
+    {"field": "tip", "claim": "Interior opening hours are short and irregular closing days occur.", "status": "correct", "fix": null, "source": "https://nikolaido.org/archondriki/"}
+  ]},
+  {"city": "tokyo", "id": "Q11546271", "name": "Buaiso", "checks": [
+    {"field": "why", "claim": "The thatched farmhouse of postwar power broker Jiro Shirasu and writer Masako Shirasu, kept with their garden, collections and cafe.", "status": "correct", "fix": null, "source": "https://buaiso.com/ki/info/introduction_en"},
+    {"field": "hours", "claim": "10:00–17:00, closed Mon and Tue", "status": "wrong", "fix": "10:00–17:00, closed Mon (irregular seasonal closures)", "source": "https://www.buaiso.com/access_guide/"},
+    {"field": "tip", "claim": "The house is a 15-minute walk from Tsurukawa Station through a residential area", "status": "correct", "fix": null, "source": "https://www.buaiso.com/access_guide/access.html"},
+    {"field": "do", "claim": "Eat curry from Masako Shirasu's recipes", "status": "correct", "fix": null, "source": "https://www.jimin.jp/news/information/207967.html"}
+  ]},
+  {"city": "shanghai", "id": "w765939973", "name": "Columbia Circle", "checks": [
+    {"field": "why", "claim": "The restored Columbia Country Club pool and clubhouses now hold bookshops, restaurants and garden courtyards in historic buildings.", "status": "correct", "fix": null, "source": "https://whlyj.sh.gov.cn/gqfc/20250604/1e4f4ee1fb3943c29394d482a8d605c7.html"},
+    {"field": "tip", "claim": "There are entrances from both Yan'an West Road and Panyu Road.", "status": "correct", "fix": null, "source": "https://whlyj.sh.gov.cn/gqfc/20250604/1e4f4ee1fb3943c29394d482a8d605c7.html"},
+    {"field": "do", "claim": "Browse books in the Tsutaya in the old clubhouse", "status": "correct", "fix": null, "source": "https://whlyj.sh.gov.cn/gqfc/20250604/1e4f4ee1fb3943c29394d482a8d605c7.html"},
+    {"field": "do", "claim": "Tour Sun Ke Villa and the restored pool", "status": "outdated", "fix": "Tour Sun Ke Villa during a booked exhibition; see the restored pool", "source": "https://www.shcn.gov.cn/col7344/20240327/1257062.html"}
+  ]},
+  {"city": "tokyo", "id": "wv:bigsmileraftingokutama", "name": "Big Smile Rafting Okutama", "checks": [
+    {"field": "why", "claim": "Guided rafting down 4.5 kilometres of Tama River rapids, with a meeting point six minutes on foot from Mitake Station.", "status": "correct", "fix": null, "source": "https://www.gekiryu.com/okutama/"},
+    {"field": "tip", "claim": "Wetsuits, helmets and paddles are provided; bring swimwear and shoes that can get wet.", "status": "correct", "fix": null, "source": "https://www.gekiryu.com/okutama/"},
+    {"field": "best", "claim": "Late April to October, when tours run daily", "status": "correct", "fix": null, "source": "https://www.gekiryu.com/okutama/"}
+  ]},
+  {"city": "shanghai", "id": "Q11078482", "name": "Shanghai Jewish Refugees Museum", "checks": [
+    {"field": "why", "claim": "Surviving synagogue and expanded halls trace how 20,000 refugees reached Shanghai and lived in the Hongkou ghetto.", "status": "correct", "fix": null, "source": "https://sites.duke.edu/thelilypad/2024/04/21/shanghai-jewish-refugees-museum/"},
+    {"field": "hours", "claim": "Tue-Sun 9:00-17:00, closed Mon", "status": "correct", "fix": null, "source": "https://www.shhkjrm.com/en/"},
+    {"field": "fee", "claim": "¥20 adult", "status": "correct", "fix": null, "source": "https://www.shhkjrm.com/en/"},
+    {"field": "tip", "claim": "Last entry is 4pm, and the audio guide is Chinese only", "status": "unverifiable", "fix": null, "source": "https://www.shhkjrm.com/fw/cgzn.htm"}
+  ]},
+  {"city": "shanghai", "id": "Q136439846", "name": "Sijing Night Market", "checks": [
+    {"field": "why", "claim": "Shanghai's largest open-air night market, with more than 100 stalls of regional street food near Sijing metro station.", "status": "correct", "fix": null, "source": "https://cmp.whlyj.sh.gov.cn/CMP/tpr_view.ac?id=106213ea454a435289ab856a62c6cebf"},
+    {"field": "hours", "claim": "Daily 16:30–00:00; weekends to 02:00", "status": "correct", "fix": null, "source": "https://cmp.whlyj.sh.gov.cn/CMP/tpr_view.ac?id=106213ea454a435289ab856a62c6cebf"},
+    {"field": "tip", "claim": "Across from Exit 3 of Sijing station (Line 9), about 45 min from downtown; pairs with a Sheshan trip.", "status": "correct", "fix": null, "source": "https://cmp.whlyj.sh.gov.cn/CMP/tpr_view.ac?id=106213ea454a435289ab856a62c6cebf"},
+    {"field": "best", "claim": "After 16:30, when stalls set up", "status": "correct", "fix": null, "source": "https://cmp.whlyj.sh.gov.cn/CMP/tpr_view.ac?id=106213ea454a435289ab856a62c6cebf"}
+  ]},
+  {"city": "tokyo", "id": "Q11595081", "name": "Seoto-no-Yu", "checks": [
+    {"field": "why", "claim": "Day-use hot spring in the Akigawa Valley with smooth alkaline baths, a valley-view restaurant, cafe and a local produce shop.", "status": "correct", "fix": null, "source": "http://www.seotonoyu.jp/facility"},
+    {"field": "tip", "claim": "Day bathing is available without staying overnight at the cottages.", "status": "correct", "fix": null, "source": "http://www.seotonoyu.jp/facility"}
+  ]},
+  {"city": "tokyo", "id": "wv:akabaneichibangaishoppingstreet", "name": "Akabane Ichibangai Shopping Street", "checks": [
+    {"field": "why", "claim": "A narrow lantern-lit alley of dozens of izakayas by Akabane Station, evolved from a postwar black market into afternoon drinking territory.", "status": "correct", "fix": null, "source": "https://www.gotokyo.org/en/spot/90/index.html"},
+    {"field": "tip", "claim": "Many bars open during the day, not only at night.", "status": "correct", "fix": null, "source": "https://www.gotokyo.org/en/spot/90/index.html"}
+  ]},
+  {"city": "tokyo", "id": "Q555255", "name": "Akasaka Palace", "checks": [
+    {"field": "why", "claim": "Japan's state guest house, a neo-Baroque palace built in 1909 and designated a National Treasure in 2009.", "status": "correct", "fix": null, "source": "https://www.geihinkan.go.jp/en/akasaka/about/"},
+    {"field": "hours", "claim": "10:00–17:00, closed Wed", "status": "correct", "fix": null, "source": "https://www.geihinkan.go.jp/en/akasaka/visit/"},
+    {"field": "fee", "claim": "¥1,800 main building and garden, ¥2,300 with the Japanese annex", "status": "correct", "fix": null, "source": "https://www.geihinkan.go.jp/en/akasaka/visit/visit_fees/"},
+    {"field": "tip", "claim": "Public dates change with official use, so check the calendar.", "status": "correct", "fix": null, "source": "https://www.geihinkan.go.jp/en/akasaka/visit/"}
+  ]},
+  {"city": "tokyo", "id": "wv:azabukuromizuonsentakenoyu", "name": "Azabu Kuromizu Onsen Takenoyu", "checks": [
+    {"field": "why", "claim": "A neighbourhood sento in Minami-Azabu using black-brown hot-spring water, operating as a public bath since 1913.", "status": "correct", "fix": null, "source": "https://www.visit-minato-city.tokyo/en/places/2044"},
+    {"field": "tip", "claim": "Baths open at 15:30 and the sento closes on Mondays and Fridays.", "status": "correct", "fix": null, "source": "https://1010.or.jp/map-en/item/item-cnt-108"}
+  ]},
+  {"city": "tokyo", "id": "Q265071", "name": "Roppongi", "checks": [
+    {"field": "why", "claim": "Central nightlife and gallery district, also home to embassies and a large expatriate community.", "status": "unverifiable", "fix": null, "source": "https://art-view.roppongihills.com/en/info/"}
+  ]},
+  {"city": "tokyo", "id": "Q564554", "name": "Tokyo Dome City", "checks": [
+    {"field": "why", "claim": "A central leisure block combining the baseball stadium, amusement rides, a natural hot-spring spa, shops and restaurants around one site.", "status": "correct", "fix": null, "source": "https://www.tokyo-dome.co.jp/en/facilities"},
+    {"field": "tip", "claim": "Entry to the complex is free; individual facilities charge separately.", "status": "correct", "fix": null, "source": "https://www.tokyo-dome.co.jp/en/facilities"}
+  ]},
+  {"city": "shanghai", "id": "wv:rooftheshanghaiedition", "name": "Roof (The Shanghai EDITION)", "checks": [
+    {"field": "why", "claim": "Seasonal rooftop bar on Nanjing East Road with an open-air lounge enclosed by trellis and ivy, facing the Pudong skyline across the river.", "status": "correct", "fix": null, "source": "https://www.smartshanghai.com/venue/15596/roof_the_shanghai_edition_nanjing_dong_lu"},
+    {"field": "tip", "claim": "Seasonal and small at the top; reserve ahead as the best seats go first.", "status": "correct", "fix": null, "source": "https://www.smartshanghai.com/venue/15596/roof_the_shanghai_edition_nanjing_dong_lu"},
+    {"field": "do", "claim": "Book the top lounge tier ahead", "status": "correct", "fix": null, "source": "https://www.smartshanghai.com/venue/15596/roof_the_shanghai_edition_nanjing_dong_lu"}
+  ]},
+  {"city": "tokyo", "id": "wv:pigmenttokyo", "name": "Pigment Tokyo", "checks": [
+    {"field": "why", "claim": "A Tennozu art-materials laboratory stocks about 4,500 pigment colours, ink sticks and brushes, and runs monthly hands-on workshops.", "status": "correct", "fix": null, "source": "https://pigment.tokyo/en/pages/about"},
+    {"field": "tip", "claim": "Workshop places are released monthly, so reserve before going.", "status": "correct", "fix": null, "source": "https://pigment.tokyo/en/collections/workshop"},
+    {"field": "best", "claim": "During a booked workshop session", "status": "correct", "fix": null, "source": "https://pigment.tokyo/en/collections/workshop"}
+  ]},
+  {"city": "shanghai", "id": "wv:creamclub", "name": "Cream Club", "checks": [
+    {"field": "why", "claim": "Underground live-music room near the Pudong riverside walkway, with gigs, DJs and a back patio of food stalls and craft beer.", "status": "outdated", "fix": "Closed in September 2026. It was an underground live-music room near the Pudong riverside walkway, with gigs, DJs and a back patio of food stalls and craft beer.", "source": "https://www.smartshanghai.com/event/21-grams-the-stirrers-sankin77-2026-08-30"},
+    {"field": "tip", "claim": "Check the live music listings first, as the room is event-led on most nights.", "status": "outdated", "fix": "Closed September 2026; check listings for any farewell or successor events.", "source": "https://www.smartshanghai.com/event/21-grams-the-stirrers-sankin77-2026-08-30"},
+    {"field": "best", "claim": "Evenings, when gigs and DJ nights are on", "status": "outdated", "fix": "Closed September 2026", "source": "https://www.smartshanghai.com/event/21-grams-the-stirrers-sankin77-2026-08-30"},
+    {"field": "do", "claim": "Watch a rock, electronic or DJ set up close; Eat street food or pizza on the back patio; Play pool and drink West Coast IPAs at the bar", "status": "outdated", "fix": "Venue closed September 2026 — gigs, patio food and pool are no longer available", "source": "https://www.smartshanghai.com/event/21-grams-the-stirrers-sankin77-2026-08-30"}
+  ]},
+  {"city": "tokyo", "id": "wv:komagatadozeu", "name": "Komagata Dozeu", "checks": [
+    {"field": "why", "claim": "A 200-year-old Asakusa institution serves loach hotpot cooked at the table in a tatami-room dining hall.", "status": "correct", "fix": null, "source": "https://dozeu.com/"}
+  ]},
+  {"city": "tokyo", "id": "Q116921556", "name": "Art Aquarium Museum", "checks": [
+    {"field": "why", "claim": "Goldfish displays in Ginza Mitsukoshi present living fish as art installations in tanks styled with lanterns and seasonal flowers.", "status": "correct", "fix": null, "source": "https://artaquarium.jp/time_price/"},
+    {"field": "hours", "claim": "Daily,holidays 10:00–19:00, Dec 31 10:00–17:30, closed Jan 1", "status": "outdated", "fix": "Daily 10:00–19:00; Dec 31 to 18:00, closed Jan 1", "source": "https://www.mistore.jp/store/ginza/news/news_eigyoujikan.html"},
+    {"field": "fee", "claim": "Admission charged", "status": "correct", "fix": null, "source": "https://artaquarium.jp/time_price/"},
+    {"field": "tip", "claim": "The Ginza exhibition ends in Mitsukoshi on 6 January 2027.", "status": "correct", "fix": null, "source": "https://artaquarium.jp/news/detail/202610018324/"}
+  ]},
+  {"city": "tokyo", "id": "Q217475", "name": "Tokyo Stock Exchange", "checks": [
+    {"field": "why", "claim": "A free visitors gallery looks over the TSE Arrows trading floor, with exhibits on the history of Japan's securities market.", "status": "correct", "fix": null, "source": "https://www.jpx.co.jp/english/corporate/learning/tour/arrows/"},
+    {"field": "hours", "claim": "Mon–Fri 9:00–16:30, entry to 16:00", "status": "correct", "fix": null, "source": "https://www.jpx.co.jp/english/corporate/learning/tour/arrows/"},
+    {"field": "fee", "claim": "Free", "status": "correct", "fix": null, "source": "https://www.jpx.co.jp/english/corporate/learning/tour/arrows/"},
+    {"field": "tip", "claim": "Self-guided visits need no booking, but large luggage is refused at entry.", "status": "correct", "fix": null, "source": "https://www.jpx.co.jp/english/corporate/learning/tour/arrows/"},
+    {"field": "do", "claim": "Play simulated trading game on guided tour", "status": "wrong", "fix": "Book the separate simulated stock-trading experience", "source": "https://www.jpx.co.jp/corporate/learning/tour/arrows/01.html"}
+  ]},
+  {"city": "tokyo", "id": "Q4410434", "name": "Mori Art Museum", "checks": [
+    {"field": "why", "claim": "Contemporary art museum on the top floors of Mori Tower hosting large international exhibitions.", "status": "correct", "fix": null, "source": "https://art-view.roppongihills.com/en/info/"},
+    {"field": "hours", "claim": "Wed–Mon 10:00–22:00, Tue 10:00–17:00", "status": "correct", "fix": null, "source": "https://art-view.roppongihills.com/en/info/"},
+    {"field": "fee", "claim": "Varies by exhibition; adults about ¥2,800 (¥3,000 weekends), ¥200 less online", "status": "correct", "fix": null, "source": "https://art-view.roppongihills.com/en/info/"},
+    {"field": "tip", "claim": "Museum admission includes Tokyo City View.", "status": "wrong", "fix": "Museum admission does not include Tokyo City View; buy a combo ticket for both.", "source": "https://art-view.roppongihills.com/en/info/"}
+  ]},
+  {"city": "shanghai", "id": "Q135852708", "name": "Dingxi Road", "checks": [
+    {"field": "why", "claim": "A two-kilometre north-south eating street from Anshun Road to Yuyuan Road, lined with small local restaurants.", "status": "correct", "fix": null, "source": "https://zh.wikipedia.org/wiki/%E5%AE%9A%E8%A5%BF%E8%B7%AF"}
+  ]},
+  {"city": "tokyo", "id": "Q11284141", "name": "Ad Museum Tokyo", "checks": [
+    {"field": "why", "claim": "Free advertising archive museum in Caretta Shiodome, with Japanese advertising history including wartime posters.", "status": "correct", "fix": null, "source": "https://www.admt.jp/en/exhibition/jp_ad_history/showa1/"},
+    {"field": "hours", "claim": "Tue-Sat 12:00-18:00", "status": "correct", "fix": null, "source": "https://www.admt.jp/en/guide/"},
+    {"field": "fee", "claim": "Free", "status": "correct", "fix": null, "source": "https://www.admt.jp/en/guide/"},
+    {"field": "do", "claim": "Use the advertising library", "status": "outdated", "fix": "Use the advertising library before it closes on 31 Mar 2027", "source": "https://www.admt.jp/communication/notice/article/?article_id=191"}
+  ]},
+  {"city": "tokyo", "id": "Q1778881", "name": "Koishikawa Kōrakuen", "checks": [
+    {"field": "why", "claim": "One of Tokyo's oldest gardens, laid out in 1629 for the Mito Tokugawa, shrinks famous landscapes into miniature around three ponds.", "status": "correct", "fix": null, "source": "https://www.japan-guide.com/e/e3034_003.html"},
+    {"field": "hours", "claim": "9:00–17:00, entry to 16:30; closed Dec 29–Jan 1", "status": "correct", "fix": null, "source": "https://www.tokyo-park.or.jp/teien/en/koishikawa/outline.html"},
+    {"field": "fee", "claim": "¥300", "status": "correct", "fix": null, "source": "https://www.tokyo-park.or.jp/teien/en/koishikawa/outline.html"},
+    {"field": "tip", "claim": "The garden sits a short walk from Tokyo Dome City.", "status": "correct", "fix": null, "source": "https://www.tokyo-park.or.jp/park/koishikawakorakuen/"}
+  ]},
+  {"city": "shanghai", "id": "wv:jboroski", "name": "J. Boroski", "checks": [
+    {"field": "why", "claim": "Candle-lit, invitation-only cocktail bar behind a plain metal door on Fumin Road, where bartenders design drinks from a base-spirits list.", "status": "correct", "fix": null, "source": "https://www.smartshanghai.com/venue/19853/j.boroski_fumin_lu"},
+    {"field": "tip", "claim": "Reserve ahead; prices start around 100 RMB and rise well beyond that.", "status": "correct", "fix": null, "source": "https://www.smartshanghai.com/venue/19853/j.boroski_fumin_lu"}
+  ]},
+  {"city": "tokyo", "id": "Q115265693", "name": "Tokyo Station Gallery", "checks": [
+    {"field": "why", "claim": "Temporary art exhibitions inside the historic Marunouchi station building, with about five shows a year.", "status": "correct", "fix": null, "source": "https://www.gotokyo.org/jp/spot/128/index.html"},
+    {"field": "hours", "claim": "10:00–18:00, Fri to 20:00; closed Mon", "status": "correct", "fix": null, "source": "https://www.ejrcf.or.jp/gallery/museum-info.html"},
+    {"field": "tip", "claim": "Admission varies by exhibition, and the gallery closes between shows.", "status": "correct", "fix": null, "source": "https://www.ejrcf.or.jp/gallery/museum-info.html"}
+  ]},
+  {"city": "tokyo", "id": "Q2928236", "name": "Bunkyo Civic Center", "checks": [
+    {"field": "why", "claim": "A free observation deck on the 25th floor of the ward office looks across much of central Tokyo.", "status": "correct", "fix": null, "source": "https://www.city.bunkyo.lg.jp/b014/p003985.html"},
+    {"field": "hours", "claim": "9:00–20:30; closed Dec 29–Jan 3 and the 3rd Sunday in May", "status": "correct", "fix": null, "source": "https://www.city.bunkyo.lg.jp/b014/p003985.html"},
+    {"field": "fee", "claim": "Free", "status": "correct", "fix": null, "source": "https://www.city.bunkyo.lg.jp/b014/p003985.html"},
+    {"field": "tip", "claim": "The deck is free to enter.", "status": "correct", "fix": null, "source": "https://www.city.bunkyo.lg.jp/b014/p003985.html"},
+    {"field": "best", "claim": "A clear day, for views of Mt Fuji", "status": "correct", "fix": null, "source": "https://www.city.bunkyo.lg.jp/b014/p003985.html"}
+  ]},
+  {"city": "tokyo", "id": "Q11552244", "name": "Ikebukuro Engeijō", "checks": [
+    {"field": "why", "claim": "One of Tokyo's four rakugo theatres for regular programmes, where storytelling, comic dialogue and magic play in a 93-seat basement hall by Ikebukuro Station.", "status": "wrong", "fix": "One of Tokyo's four rakugo theatres for regular programmes, where storytelling, comic dialogue and magic play in a 92-seat basement hall by Ikebukuro Station.", "source": "https://www.ike-en.com/info/index.html"},
+    {"field": "tip", "claim": "Shows are in Japanese; the intimate hall makes expression and timing carry much of the humour.", "status": "correct", "fix": null, "source": "https://www.ike-en.com/info/index.html"},
+    {"field": "best", "claim": "Afternoon or evening programmes, changing every ten days", "status": "correct", "fix": null, "source": "https://www.ike-en.com/info/index.html"},
+    {"field": "do", "claim": "Sit within earshot in the 93-seat hall", "status": "wrong", "fix": "Sit within earshot in the 92-seat hall", "source": "https://www.ike-en.com/info/index.html"}
+  ]},
+  {"city": "tokyo", "id": "Q283196", "name": "Tokyo Station", "checks": [
+    {"field": "why", "claim": "Red-brick Marunouchi facade from 1914, restored in 2012, fronts a station packed with ramen streets, shops and a station gallery.", "status": "correct", "fix": null, "source": "https://www.tokyostationcity.com/en/learning/"},
+    {"field": "tip", "claim": "Use the west Marunouchi exit for the historic facade; shinkansen gates are on the Yaesu side.", "status": "correct", "fix": null, "source": "https://www.gransta.jp/en/"}
+  ]},
+  {"city": "tokyo", "id": "Q418096", "name": "Akihabara", "checks": [
+    {"field": "why", "claim": "Dense electronics and otaku shopping streets where tiny parts stalls sit beside nine-storey camera and anime stores.", "status": "correct", "fix": null, "source": "https://akiba.or.jp/wp_en/pedestrianzone/"},
+    {"field": "best", "claim": "Sunday afternoons, when Chuo-dori closes to traffic", "status": "correct", "fix": null, "source": "https://akiba.or.jp/wp_en/pedestrianzone/"}
+  ]},
+  {"city": "shanghai", "id": "wv:jinshanzuifishingvillage", "name": "Jinshanzui Fishing Village", "checks": [
+    {"field": "why", "claim": "A Hangzhou Bay fishing village described as Shanghai's last surviving coastal fishing village, with seafood, teahouses and small folk museums.", "status": "correct", "fix": null, "source": "https://www.jinshan.gov.cn/zjjs-jsgl/index.html?tab=1-3-2"},
+    {"field": "hours", "claim": "8:30–17:00 (museum opening hours)", "status": "correct", "fix": null, "source": "https://www.jinshan.gov.cn/zjjs-jsgl/index.html?tab=1-3-2"},
+    {"field": "fee", "claim": "Entry to the village is free. Each of the museums charge ¥10", "status": "correct", "fix": null, "source": "https://travelnews.qunar.com/ugc/shanghai-jinshanzui-fishing-village"}
+  ]},
+  {"city": "tokyo", "id": "wv:koffeemameyakakeru", "name": "Koffee Mameya Kakeru", "checks": [
+    {"field": "why", "claim": "Coffee bar in a former Kiyosumi publishing warehouse serving omakase-style tasting courses of different brews with paired sweets.", "status": "outdated", "fix": "Coffee bar in a renovated Kiyosumi warehouse serving omakase-style tasting courses of different brews paired with dishes; dessert courses add sweets.", "source": "https://vialog.jp/japan/kanto/koffee-mameya-kakeru/"},
+    {"field": "hours", "claim": "11:00-18:00 daily", "status": "correct", "fix": null, "source": "https://www.filternotes.com/tokyo/koffee-mameya-kakeru"},
+    {"field": "fee", "claim": "Tasting courses from ¥2,500", "status": "outdated", "fix": "Tasting courses ¥8,500–12,000; reservation required", "source": "https://vialog.jp/japan/kanto/koffee-mameya-kakeru/"},
+    {"field": "tip", "claim": "Counter seats face the baristas; tasting courses include paired sweets.", "status": "outdated", "fix": "Counter seats face the baristas; courses pair brews with dishes, dessert courses add sweets.", "source": "https://vialog.jp/japan/kanto/koffee-mameya-kakeru/"}
+  ]},
+  {"city": "shanghai", "id": "Q97193090", "name": "Yangpu Riverside", "checks": [
+    {"field": "why", "claim": "A 5.5-kilometre south section of mills, waterworks and shipyards along the Huangpu is now a walking and cycling belt of industrial relics.", "status": "correct", "fix": null, "source": "https://www.shyp.gov.cn/shypq/xwzx-bmdt/20240220/448592.html"}
+  ]},
+  {"city": "shanghai", "id": "n6796878152", "name": "Wanshou Zhai", "checks": [
+    {"field": "why", "claim": "Since 1949 this tiny Shanyin Road shop has queues for hand-pinched pork xiaolongbao and three-delicacy wontons.", "status": "correct", "fix": null, "source": "https://www.jfdaily.com/sgh/detail?id=4070041"},
+    {"field": "hours", "claim": "4:30 am–9 pm", "status": "correct", "fix": null, "source": "https://www.meet-in-shanghai.net/cn/food/wan-shou-zhai-874195/"},
+    {"field": "tip", "claim": "The old shop has six tables; lunchtime queues spill onto the street", "status": "correct", "fix": null, "source": "https://www.jfdaily.com/sgh/detail?id=4070041"}
+  ]},
+  {"city": "tokyo", "id": "Q1064795", "name": "Tokyo Sakura Tram (Toden Arakawa Line)", "checks": [
+    {"field": "why", "claim": "Tokyo's last streetcar line, rattling at neighbourhood pace through Zoshigaya, Sugamo and Oji past temples, cemeteries and shotengai.", "status": "correct", "fix": null, "source": "https://www.kotsu.metro.tokyo.jp/eng/guides/pdf/toei_streetcar_arakawa_line_03.pdf"}
+  ]},
+  {"city": "tokyo", "id": "Q183536", "name": "Tokyo Tower", "checks": [
+    {"field": "why", "claim": "A 333-metre steel tower from 1958 with main and top observation decks above central Tokyo.", "status": "correct", "fix": null, "source": "https://en.tokyotower.co.jp/fee/"},
+    {"field": "hours", "claim": "9:00-23:00, entry until 22:30", "status": "correct", "fix": null, "source": "https://en.tokyotower.co.jp/fee/"},
+    {"field": "fee", "claim": "1500 yen main deck; 3500 yen both decks", "status": "correct", "fix": null, "source": "https://en.tokyotower.co.jp/fee/"},
+    {"field": "tip", "claim": "The top deck needs a separate elevator from the main deck.", "status": "correct", "fix": null, "source": "https://en.tokyotower.co.jp/fee/"}
+  ]},
+  {"city": "tokyo", "id": "Q862884", "name": "Tokyo Photographic Art Museum", "checks": [
+    {"field": "why", "claim": "Tokyo's main photography museum in Yebisu Garden Place, showing rotating exhibitions from a large permanent collection.", "status": "correct", "fix": null, "source": "https://topmuseum.jp/guide/"},
+    {"field": "hours", "claim": "Tue–Wed, Sat–Sun 10:00–18:00, Thu–Fri 10:00–20:00", "status": "correct", "fix": null, "source": "https://topmuseum.jp/guide/"}
+  ]},
+  {"city": "shanghai", "id": "wv:northbundandshikumenhouses", "name": "North Bund", "checks": [
+    {"field": "why", "claim": "The north-bank promenade faces the Bund and Lujiazui across the Huangpu, with shipyards, yacht marinas and sunset views.", "status": "correct", "fix": null, "source": "https://www.shhk.gov.cn/xwzx/002008/002008040/20240825/04bf1d6b-9fa7-43ff-bcd4-f3d827588352.html"},
+    {"field": "tip", "claim": "Start at International Cruise Terminal station, exit 3", "status": "correct", "fix": null, "source": "https://www.shhk.gov.cn/xwzx/002014/20260427/faa059aa-132c-48a2-91bc-55661f289088.html"},
+    {"field": "do", "claim": "Ride the ferry at Gongping Road Pier", "status": "correct", "fix": null, "source": "https://www.shhk.gov.cn/xwzx/002008/002008040/20240825/04bf1d6b-9fa7-43ff-bcd4-f3d827588352.html"}
+  ]},
+  {"city": "tokyo", "id": "Q1141952", "name": "Nihonbashi", "checks": [
+    {"field": "why", "claim": "Edo merchant streets around the 1911 stone bridge keep old shops, shrines and small museums near the river landing for boat trips.", "status": "correct", "fix": null, "source": "https://www.nihonbashi-tokyo.jp/en/active/"},
+    {"field": "tip", "claim": "Boats from Nihonbashi run to the Sumida River, an old goods route.", "status": "correct", "fix": null, "source": "https://www.nihonbashi-tokyo.jp/en/active/"}
+  ]},
+  {"city": "tokyo", "id": "Q615183", "name": "Sensō-ji", "checks": [
+    {"field": "why", "claim": "Tokyo's oldest temple is approached through the Thunder Gate and Nakamise snack stalls, with incense drifting around the main hall.", "status": "correct", "fix": null, "source": "https://www.japan-guide.com/e/e3001.html"},
+    {"field": "hours", "claim": "Main hall 6:00–17:00, from 6:30 Oct–Mar", "status": "correct", "fix": null, "source": "https://www.senso-ji.jp/"},
+    {"field": "fee", "claim": "Free", "status": "correct", "fix": null, "source": "https://www.japan-guide.com/e/e3001.html"},
+    {"field": "tip", "claim": "Grounds stay open all night; the main hall closes at 17:00.", "status": "correct", "fix": null, "source": "https://www.japan-guide.com/e/e3001.html"}
+  ]},
+  {"city": "tokyo", "id": "Q117148543", "name": "Warner Bros Studio Tour Tokyo - The Making of Harry Potter", "checks": [
+    {"field": "why", "claim": "Walk-through film sets from the Harry Potter series on the former Toshimaen amusement park site, a 20-minute ride from Ikebukuro.", "status": "correct", "fix": null, "source": "https://www.wbstudiotour.jp/en/plan-your-visit/location/"},
+    {"field": "hours", "claim": "Mon–Fri 8:30–19:30, Sat Sun 8:30–22:00", "status": "outdated", "fix": "Hours vary by date; check the official calendar for your slot", "source": "https://www.wbstudiotour.jp/en/tickets/"},
+    {"field": "fee", "claim": "¥6,300-7,300 depending on day", "status": "outdated", "fix": "¥6,600–7,300 depending on day", "source": "https://www.wbstudiotour.jp/en/tickets/"},
+    {"field": "tip", "claim": "Tickets must be bought in advance for a set date and entry slot; they are not sold at the gate.", "status": "wrong", "fix": "Book a set date and entry slot in advance; limited onsite tickets may be available.", "source": "https://www.wbstudiotour.jp/en/tickets/"}
+  ]},
+  {"city": "tokyo", "id": "wv:tsurutsuruonsen", "name": "Tsuru-Tsuru Onsen", "checks": [
+    {"field": "why", "claim": "A smooth, alkaline hot spring at the foot of Mt Hinode, used by hikers after the Mitake-to-Hinode traverse.", "status": "correct", "fix": null, "source": "https://www.gotokyo.org/jp/spot/861/index.html"},
+    {"field": "tip", "claim": "It is a 20-minute bus ride from Musashi-Itsukaichi Station.", "status": "correct", "fix": null, "source": "https://www.tsurutsuru-onsen.com/?page_id=54"},
+    {"field": "do", "claim": "Eat Akigawa beef dishes at the restaurant", "status": "correct", "fix": null, "source": "https://www.ouenten.metro.tokyo.lg.jp/shop/info_500/"}
+  ]},
+  {"city": "tokyo", "id": "Q717682", "name": "Kanda Shrine", "checks": [
+    {"field": "why", "claim": "Vermilion shrine with 8th-century roots, favoured by the shoguns and rebuilt after the 1923 earthquake.", "status": "correct", "fix": null, "source": "https://www.kandamyoujin.or.jp/what/"},
+    {"field": "fee", "claim": "Free", "status": "correct", "fix": null, "source": "https://www.kandamyoujin.or.jp/what/"},
+    {"field": "best", "claim": "Mid-May in odd years for the Kanda Matsuri", "status": "correct", "fix": null, "source": "https://www.kandamyoujin.or.jp/what/"}
+  ]}
+]

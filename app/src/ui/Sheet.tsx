@@ -1,7 +1,6 @@
 import type { ComponentChildren } from "preact";
 import { useLayoutEffect, useRef } from "preact/hooks";
 import * as S from "../state.ts";
-import { tick } from "./haptics.ts";
 
 const DETENTS: readonly S.Detent[] = ["peek", "half", "full"];
 const FLICK = 0.45; // px per ms
@@ -17,6 +16,10 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
   const visible = wide ? l.height : S.detentPx(detent, l);
   const suppressClick = useRef(false);
 
+  // The head element is replaced when a place opens or the load state flips; between those, the
+  // ResizeObserver itself reports height changes, so the effect need not rerun on every render.
+  const placeId = S.route.value.placeId;
+  const loadStatus = S.load.value.status;
   useLayoutEffect(() => {
     const sheet = el.current!;
     const head = sheet.querySelector<HTMLElement>(".sheet-scroll > :not([hidden]) [data-sheet-head]");
@@ -28,12 +31,13 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
     });
     ro.observe(head);
     return () => ro.disconnect();
-  });
+  }, [placeId, loadStatus]);
 
+  /** Reads wide/full at call time, so drag handlers created once stay correct as detents change. */
   const place = (px: number, animate: boolean) => {
     const sheet = el.current!;
     sheet.style.transition = animate ? "" : "none";
-    sheet.style.transform = wide ? "" : `translate3d(0, ${Math.round(full - px)}px, 0)`;
+    sheet.style.transform = S.wide.peek() ? "" : `translate3d(0, ${Math.round(S.detentPx("full", S.layout.peek()) - px)}px, 0)`;
   };
 
   useLayoutEffect(() => {
@@ -47,40 +51,41 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
    *  on the nearest detent, or the next one in the flick's direction. */
   const beginDrag = (y0: number, t0: number) => {
     const d = { y: y0, t: t0, v: 0 };
-    const lo = S.detentPx("peek", l);
+    // Snapshot at drag start: detent and layout do not change mid-drag (writes happen on release).
+    const l0 = S.layout.peek();
+    const det = S.detent.peek();
+    const vis = S.wide.peek() ? l0.height : S.detentPx(det, l0);
+    const fullPx = S.detentPx("full", l0);
+    const lo = S.detentPx("peek", l0);
     return {
       move(y: number, t: number) {
         const dt = Math.max(1, t - d.t);
         d.v = 0.7 * ((d.y - y) / dt) + 0.3 * d.v;
         d.y = y;
         d.t = t;
-        const raw = visible + (y0 - y);
-        place(raw < lo ? lo - (lo - raw) * 0.3 : Math.min(full, raw), false);
+        const raw = vis + (y0 - y);
+        place(raw < lo ? lo - (lo - raw) * 0.3 : Math.min(fullPx, raw), false);
       },
       end(y: number, t: number) {
         suppressClick.current = true;
         setTimeout(() => (suppressClick.current = false), 0);
         if (t - d.t > 120) d.v = 0;
-        const at = visible + (y0 - y);
+        const at = vis + (y0 - y);
         // Pulled well below peek with a place open: put the place away, as Maps does.
         if (at < lo - 48 && S.route.peek().placeId) {
-          tick();
           S.closePlace();
-          place(visible, true);
+          place(vis, true);
           return;
         }
-        const stops = DETENTS.map((k) => ({ k, px: S.detentPx(k, l) }));
+        const stops = DETENTS.map((k) => ({ k, px: S.detentPx(k, l0) }));
         let next: S.Detent;
         if (Math.abs(d.v) > FLICK) {
           next = (d.v > 0 ? stops.find((s) => s.px > at + 8) : [...stops].reverse().find((s) => s.px < at - 8))?.k ?? (d.v > 0 ? "full" : "peek");
         } else {
           next = stops.reduce((a, b) => (Math.abs(b.px - at) < Math.abs(a.px - at) ? b : a)).k;
         }
-        if (next === detent) place(visible, true);
-        else {
-          tick();
-          S.setDetent(next);
-        }
+        if (next === det) place(vis, true);
+        else S.setDetent(next);
       },
     };
   };
@@ -131,7 +136,7 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
       if (!drag) {
         const dy = touch.clientY - start.y;
         if (Math.abs(dy) < 4) return;
-        if (detent === "full" && !(start.scrollTop <= 0 && scroller.scrollTop <= 0 && dy > 0)) {
+        if (S.detent.peek() === "full" && !(start.scrollTop <= 0 && scroller.scrollTop <= 0 && dy > 0)) {
           native = true;
           return;
         }
@@ -156,7 +161,8 @@ export function Sheet({ children, label, fab }: { children: ComponentChildren; l
       scroller.removeEventListener("touchend", onEnd);
       scroller.removeEventListener("touchcancel", onEnd);
     };
-  });
+    // Listeners are attached once per layout mode; handlers read detent/layout at event time.
+  }, [wide]);
 
   const cycle = () => {
     S.setDetent(detent === "peek" ? "half" : detent === "half" ? "full" : "peek");

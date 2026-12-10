@@ -1,0 +1,611 @@
+{
+ "levels": [
+  {
+   "id": "Q653433",
+   "name": "Tokyo National Museum",
+   "level": "some",
+   "do": [
+    "Wander the Honkan halls of sculpture and swords",
+    "Visit the Gallery of Horyuji Treasures",
+    "Browse Asian art in the Toyokan"
+   ]
+  },
+  {
+   "id": "Q1362629",
+   "name": "National Museum of Western Art",
+   "level": "some",
+   "do": [
+    "See Rodin's Thinker by the entrance",
+    "Browse Monet, Renoir and Picasso in the galleries",
+    "Walk around the Le Corbusier building"
+   ]
+  },
+  {
+   "id": "Q74940",
+   "name": "National Museum of Nature and Science",
+   "level": "some",
+   "do": [
+    "See the life-size blue whale model",
+    "Explore the dinosaur and insect halls",
+    "Find the stuffed body of Hachikō"
+   ]
+  },
+  {
+   "id": "Q615183",
+   "name": "Sensō-ji",
+   "level": "rich",
+   "do": [
+    "Snack along Nakamise-dōri",
+    "Draw an omikuji fortune at the main hall",
+    "Waft incense smoke over yourself at the hall"
+   ]
+  },
+  {
+   "id": "Q670049",
+   "name": "Asakusa Shrine",
+   "level": "look",
+   "do": [
+    "Pray at the shrine beside the main hall",
+    "Visit during Sanja Matsuri in May"
+   ]
+  },
+  {
+   "id": "Q162722",
+   "name": "Ueno Zoo",
+   "level": "some",
+   "do": [
+    "See gorillas in Gorilla Woods",
+    "Walk Tiger Forest and Elephant Forest",
+    "Walk between the east and west gardens"
+   ]
+  },
+  {
+   "id": "Q1358767",
+   "name": "Former Iwasaki Family House and garden",
+   "level": "some",
+   "do": [
+    "Tour the Western mansion rooms",
+    "See the Japanese-style rooms",
+    "Sit in the garden with green tea"
+   ]
+  },
+  {
+   "id": "Q720644",
+   "name": "Asakusa",
+   "level": "rich",
+   "do": [
+    "Ride a rickshaw through the back streets",
+    "Board a Sumida River cruise at Asakusa Pier",
+    "Snack in the streets north of Sensō-ji"
+   ]
+  },
+  {
+   "id": "Q746216",
+   "name": "Ueno Park",
+   "level": "some",
+   "do": [
+    "Rent a swan boat on Shinobazu Pond",
+    "Stroll the cherry-tree avenue in spring",
+    "Walk the museum plateau and shrines"
+   ]
+  },
+  {
+   "id": "Q2378708",
+   "name": "Kaminarimon",
+   "level": "look",
+   "do": [
+    "Photograph the giant red lantern",
+    "Pass between the guardian statues"
+   ]
+  },
+  {
+   "id": "Q11517304",
+   "name": "Asakura Museum of Sculpture",
+   "level": "some",
+   "do": [
+    "See Asakura's realistic sculpture collection",
+    "Walk the studio garden",
+    "Enter the artist's residence rooms"
+   ]
+  },
+  {
+   "id": "Q5365093",
+   "name": "Shinobazu Pond",
+   "level": "some",
+   "do": [
+    "Rent a swan boat on the pond",
+    "Stroll the pond path in lotus season",
+    "Watch waterfowl around the edges"
+   ]
+  },
+  {
+   "id": "Q2977163",
+   "name": "Kappabashi Dōgu Street",
+   "level": "some",
+   "do": [
+    "Browse knives, pans and tableware shops",
+    "Study plastic food samples in windows",
+    "Buy a knife or utensil to take home"
+   ]
+  },
+  {
+   "id": "Q3915464",
+   "name": "Shitamachi Museum",
+   "level": "some",
+   "do": [
+    "Walk through recreated houses and shops",
+    "See early-20th-century daily-life displays"
+   ]
+  },
+  {
+   "id": "Q863180",
+   "name": "Hanayashiki",
+   "level": "rich",
+   "do": [
+    "Ride the small Ferris wheel",
+    "Ride the roller coaster or carousel",
+    "Play the booth games in the grounds"
+   ]
+  },
+  {
+   "id": "Q8048346",
+   "name": "Yanesen",
+   "level": "rich",
+   "do": [
+    "Wander Yanaka Ginza and its snack shops",
+    "Stop at old kissaten coffee houses",
+    "Walk Yanaka Cemetery's cherry avenue"
+   ]
+  },
+  {
+   "id": "Q107583845",
+   "name": "Nakamise Street",
+   "level": "some",
+   "do": [
+    "Buy senbei crackers and souvenirs",
+    "Snack on local sweets while walking"
+   ]
+  },
+  {
+   "id": "Q708550",
+   "name": "Ueno Tōshō-gū",
+   "level": "some",
+   "do": [
+    "See the gold-leaf karamon gate",
+    "Walk the peony garden in season",
+    "Pick up an English omikuji fortune"
+   ]
+  },
+  {
+   "id": "Q106701725",
+   "name": "Yanaka Ginza Shopping Street",
+   "level": "some",
+   "do": [
+    "Eat croquettes and sweet potatoes while walking",
+    "Browse the family shops and sweet stalls",
+    "Climb Yuyake Dandan at sunset"
+   ]
+  },
+  {
+   "id": "Q864957",
+   "name": "Tokyo Metropolitan Art Museum",
+   "level": "some",
+   "do": [
+    "See a temporary exhibition",
+    "Check which shows are free during the visit"
+   ]
+  },
+  {
+   "id": "Q864815",
+   "name": "Ameya-Yokochō",
+   "level": "rich",
+   "do": [
+    "Browse stalls along the Yamanote tracks",
+    "Eat street food between shops",
+    "Buy spices and food from the market stalls"
+   ]
+  },
+  {
+   "id": "Q864387",
+   "name": "Yanaka Cemetery",
+   "level": "some",
+   "do": [
+    "Walk the central cherry-tree avenue",
+    "Find the grave of Tokugawa Yoshinobu",
+    "Watch for cats sunning on the paths"
+   ]
+  },
+  {
+   "id": "Q11360245",
+   "name": "Ueno Royal Museum",
+   "level": "some",
+   "do": [
+    "See a temporary exhibition",
+    "Stroll the Ueno Park grounds around the museum"
+   ]
+  },
+  {
+   "id": "Q17218754",
+   "name": "Tennō-ji",
+   "level": "look",
+   "do": [
+    "See the large bronze Buddha statue",
+    "Walk the peaceful temple grounds"
+   ]
+  },
+  {
+   "id": "Q6630114",
+   "name": "Sumida Park",
+   "level": "some",
+   "do": [
+    "Walk the riverbanks in spring",
+    "Watch cherry blossom along the river",
+    "See the July fireworks from the banks"
+   ]
+  },
+  {
+   "id": "Q11649416",
+   "name": "Suzumoto Engeijo",
+   "level": "rich",
+   "do": [
+    "Watch a rakugo storytelling performance",
+    "See manzai, magic and paper-cutting acts",
+    "Eat a boxed meal during the show"
+   ]
+  },
+  {
+   "id": "Q11557233",
+   "name": "Asakusa Engei Hall",
+   "level": "some",
+   "do": [
+    "Listen to a rakugo storytelling show",
+    "Hear a classic story such as Jugemu"
+   ]
+  },
+  {
+   "id": "Q10856362",
+   "name": "Daimyo Clock Museum",
+   "level": "some",
+   "do": [
+    "Browse the small gallery of Edo-period clocks"
+   ]
+  },
+  {
+   "id": "Q11376985",
+   "name": "Imado Shrine",
+   "level": "look",
+   "do": [
+    "See the beckoning-cat figures in the grounds",
+    "Buy a cat charm or ema plaque"
+   ]
+  },
+  {
+   "id": "Q59268117",
+   "name": "Shitamachi Museum Annex",
+   "level": "look",
+   "do": [
+    "Look inside the preserved century-old sake store"
+   ]
+  },
+  {
+   "id": "w821539905",
+   "name": "SCAI The Bathhouse",
+   "level": "some",
+   "do": [
+    "View contemporary art in the bathhouse hall",
+    "Explore the converted bathhouse building"
+   ]
+  },
+  {
+   "id": "wv:iwasakisgansoshokuhinsampleya",
+   "name": "Iwasaki's Ganso Shokuhin Sample-ya",
+   "level": "some",
+   "do": [
+    "Make a wax food replica in a workshop",
+    "Watch replica dishes being crafted"
+   ]
+  },
+  {
+   "id": "Q104698257",
+   "name": "Drum Museum",
+   "level": "some",
+   "do": [
+    "Try playing several of the drums",
+    "See taiko and world drums on display"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Kiyomizu Kannondō",
+   "level": "look",
+   "do": [
+    "Stand on the wooden balcony over the pond",
+    "See the Kosodate Kannon image"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Hanazono Inari Shrine",
+   "level": "look",
+   "do": [
+    "Walk up the staircase of red torii gates",
+    "Visit neighbouring Gojō Tenjinsha"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Kayaba Coffee",
+   "level": "some",
+   "do": [
+    "Drink coffee in the old wooden house",
+    "Try the egg sandwich"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Ueno Sakuragi Atari",
+   "level": "some",
+   "do": [
+    "Drink craft beer in Yanaka Beer Hall",
+    "Buy bread at the bakery",
+    "Browse salts and olive oils"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Asakusa Culture Tourist Information Center",
+   "level": "look",
+   "do": [
+    "Ride to the free observation terrace",
+    "View Sensō-ji and Nakamise from above"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Kamiya Bar",
+   "level": "some",
+   "do": [
+    "Drink Denki Bran at a shared table",
+    "Buy a take-home bottle at the window store"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Daikokuya Tempura",
+   "level": "some",
+   "do": [
+    "Order a tendon rice bowl",
+    "Eat fried prawns and vegetables at the counter"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Komagata Dozeu",
+   "level": "some",
+   "do": [
+    "Eat dojo loach hotpot at a tatami seat",
+    "Drink sake with the hotpot"
+   ]
+  }
+ ],
+ "new": [
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Asakusa ROX Matsuri-yu",
+   "local": "浅草ROXまつり湯",
+   "cat": "entertainment",
+   "lat": 35.712842,
+   "lon": 139.793004,
+   "coords": "https://www.openstreetmap.org/node/1148820986",
+   "why": "A bath complex on the top floors of the ROX building with eleven baths, saunas, a restaurant and an outdoor pool looking toward the Skytree.",
+   "do": [
+    "Bathe in the outdoor pool facing the Skytree",
+    "Try the different baths and saunas",
+    "Eat in the restaurant after bathing"
+   ],
+   "best": "Evenings, when the baths stay open late",
+   "visit": "2–3 hours",
+   "tip": "Sunday closing is earlier than other nights.",
+   "hours": "Mon–Sat 10:30–9:00, Sun 10:30–23:00; open daily",
+   "sources": [
+    "https://www.matsuri-yu.com/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kotobukiyu",
+   "local": "寿湯",
+   "cat": "entertainment",
+   "lat": 35.71222,
+   "lon": 139.782684,
+   "coords": "https://www.openstreetmap.org/way/229411931",
+   "why": "A retro miya-style bathhouse in Higashi-Ueno with a popular outdoor bath, daily-changing medicated baths and painted murals.",
+   "do": [
+    "Bathe in the popular outdoor bath",
+    "Try the daily-changing medicated bath",
+    "Enjoy the painted mural over the baths"
+   ],
+   "best": "Late at night; the baths run past midnight",
+   "visit": "1–2 hours",
+   "tip": "Soap and shampoo are free; a towel set costs ¥100.",
+   "hours": "11:00–25:30; closed 3rd Thu, Jan 1–2",
+   "sources": [
+    "https://www.1010.or.jp/map/item/item-cnt-83"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Mizube Line Water Bus from Asakusa",
+   "local": "東京水辺ライン（浅草二天門）",
+   "cat": "entertainment",
+   "lat": 35.7131522,
+   "lon": 139.8011923,
+   "coords": "https://www.openstreetmap.org/node/8406622616",
+   "why": "Water buses leave the Nitenmon pier for Odaiba via Ryōgoku, passing under the Sumida River bridges with Skytree views near Asakusa.",
+   "do": [
+    "Board at the Nitenmon pier in Asakusa",
+    "Cruise under the Sumida bridges to Odaiba",
+    "View the Skytree from the river near Asakusa"
+   ],
+   "tip": "Check the sailing schedule on the day before going.",
+   "sources": [
+    "https://www.tokyo-park.or.jp/water/waterbus/",
+    "https://www.japan-guide.com/e/e3042.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Matsuya Asakusa Food Floor",
+   "local": "松屋浅草",
+   "cat": "food",
+   "lat": 35.711686,
+   "lon": 139.798134,
+   "coords": "https://www.openstreetmap.org/node/5763848404",
+   "why": "The food floor of the department store at Tobu Asakusa Station sells fresh food, bentō, deli dishes, bread and sweets.",
+   "do": [
+    "Browse the fresh food and deli counters",
+    "Buy a bentō or side dishes to take away",
+    "Sit for a drink at the eat-in juice bar"
+   ],
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://www.matsuya.com/asakusa/floor/",
+    "https://www.japan-guide.com/e/e3004.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q11557218",
+   "verdict": "worth",
+   "name": "Asakusa Imahan",
+   "local": "浅草今半",
+   "cat": "food",
+   "lat": 35.71397222,
+   "lon": 139.79211111,
+   "coords": "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E4%BB%8A%E5%8D%8A",
+   "why": "A sukiyaki restaurant founded in Asakusa in 1895, still serving sukiyaki-centred Japanese meals in Asakusa.",
+   "do": [
+    "Eat a sukiyaki course in Asakusa",
+    "Try shabu-shabu from the menu"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E4%BB%8A%E5%8D%8A",
+    "https://www.asakusa-imahan.co.jp/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Umezono",
+   "local": "甘味処梅園",
+   "cat": "food",
+   "geocode": "甘味処梅園",
+   "why": "A traditional sweets shop founded in 1854 serving anmitsu, oshiruko and kakigōri, with a window store for yokan and dorayaki.",
+   "do": [
+    "Eat anmitsu or oshiruko in the shop",
+    "Try kakigōri in summer",
+    "Buy yokan or dorayaki at the window store"
+   ],
+   "best": "Summer for kakigōri",
+   "visit": "30 min",
+   "sources": [
+    "https://www.japan-guide.com/e/e3004.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Himitsudo",
+   "local": "ひみつ堂",
+   "cat": "food",
+   "lat": 35.727338,
+   "lon": 139.766586,
+   "coords": "https://www.openstreetmap.org/node/5498692198",
+   "why": "A Yanaka shaved-ice shop making kakigōri on a handle-turned machine with toppings that change daily, served all year.",
+   "do": [
+    "Eat kakigōri with the day's seasonal topping",
+    "Try a winter flavour in the cold months"
+   ],
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Waguriya",
+   "local": "和栗や",
+   "cat": "food",
+   "lat": 35.7276,
+   "lon": 139.765285,
+   "coords": "https://www.openstreetmap.org/node/2589962156",
+   "why": "A Yanaka chestnut sweet shop serving mont blancs, choux pastries and wagashi made with Japanese chestnuts.",
+   "do": [
+    "Eat a chestnut mont blanc",
+    "Buy a cone of chestnut soft serve to go"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/yanaka-tokyo-neighbourhood-guide"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hoppy Street",
+   "local": "ホッピー通り",
+   "cat": "food",
+   "lat": 35.713762,
+   "lon": 139.794221,
+   "coords": "https://www.openstreetmap.org/way/30705368",
+   "why": "An Asakusa street named for Hoppy, the beer-like drink mixed with shōchū that is a staple of izakaya in Tokyo's old-town districts.",
+   "do": [
+    "Order Hoppy with a shōchū shot, naka and soto",
+    "Stroll the izakaya street"
+   ],
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hoppy_(drink)",
+    "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%83%E3%83%94%E3%83%BC"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hozuki-ichi Market",
+   "local": "ほおずき市",
+   "cat": "food",
+   "lat": 35.71472222,
+   "lon": 139.79675,
+   "coords": "https://en.wikipedia.org/wiki/Sens%C5%8D-ji",
+   "why": "A two-day July market at Sensō-ji where stalls around the precincts sell potted hozuki lantern plants on Shiman-rokusen-nichi.",
+   "do": [
+    "Browse stalls selling potted hozuki plants",
+    "Buy a potted hozuki lantern plant",
+    "Pray at Sensō-ji on July 9 or 10"
+   ],
+   "best": "9–10 July, for the Hoozuki Market",
+   "visit": "30 min–1 hour",
+   "tip": "Prayers offered on these two days are said to count 46,000 times.",
+   "sources": [
+    "https://www.senso-ji.jp/english/"
+   ],
+   "level": "rich"
+  }
+ ]
+}

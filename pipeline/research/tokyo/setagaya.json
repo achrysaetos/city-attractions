@@ -1,0 +1,502 @@
+{
+ "city": "tokyo",
+ "area": "setagaya",
+ "places": [
+  {
+   "id": "Q735384",
+   "verdict": "essential",
+   "name": "Shimokitazawa",
+   "local": "下北沢",
+   "cat": "neighborhood",
+   "why": "Vintage clothing, record shops and small theatres fill narrow streets a few minutes from Shibuya and Shinjuku.",
+   "do": [
+    "Browse vintage shops along Ichibangai shopping street",
+    "Eat soup curry, a local specialty",
+    "Catch live music or a small theatre show in the evening"
+   ],
+   "best": "Afternoon and evening; many shops open late morning",
+   "visit": "Half a day",
+   "tip": "Odakyu and Keio Inokashira lines use separate station entrances.",
+   "sources": [
+    "https://timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html",
+    "https://tokyocheapo.com/locations/west-tokyo/shimokitazawa-2/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11634381",
+   "verdict": "gem",
+   "name": "Gōtoku-ji Temple",
+   "local": "豪徳寺",
+   "cat": "religious",
+   "why": "Rows of white maneki-neko cats fill a corner of the grounds at the temple linked to the beckoning cat legend.",
+   "do": [
+    "Buy a maneki-neko at the temple office",
+    "See the shelves of offered maneki-neko figures",
+    "Stroll the grounds looking for cat carvings on the pagoda"
+   ],
+   "visit": "1 hour",
+   "tip": "Temple office sells maneki-neko figures from 8:00 to 15:00.",
+   "hours": "Daily 6:00-17:00",
+   "fee": "Free",
+   "sources": [
+    "https://gotokuji.jp/en/manekineko",
+    "https://everythingtokyo.jp/setagaya-guide/",
+    "https://en.wikipedia.org/wiki/Setagaya"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11357338",
+   "verdict": "worth",
+   "name": "Sangenjaya",
+   "local": "三軒茶屋",
+   "cat": "neighborhood",
+   "why": "A laid-back local hub of coffee shops, bakeries and tiny bars in narrow lanes near the Setagaya Line terminus.",
+   "do": [
+    "Drink in the Triangle lanes of tiny bars in the evening",
+    "Ride the two-car Setagaya Line tram from Carrot Tower foot",
+    "Browse coffee shops and bakeries around the station"
+   ],
+   "best": "Evening, when the Triangle lanes fill up",
+   "visit": "2-3 hours",
+   "tip": "Setagaya Line platform sits at the foot of Carrot Tower.",
+   "sources": [
+    "https://tokyoweekender.com/japan-life/traverse-the-twists-and-turns-of-sangenjaya-area-guide/",
+    "https://sg50th.tokyo/en/sangenchaya/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q2021485",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large 1964 Olympic sports park with lawns and dog runs that locals use but visitors need not seek out"
+  },
+  {
+   "id": "Q3788646",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A charming museum of Sazae-san creator Machiko Hasegawa and her sister's art collection in Sakura-shinmachi, niche but sweet."
+  },
+  {
+   "id": "Q11371454",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Pleasant suburban shopping and riverside hub, but not worth a special trip from central Tokyo."
+  },
+  {
+   "id": "Q3329573",
+   "verdict": "skip",
+   "skip": "Museum gallery moved to Marunouchi in 2022",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seikad%C5%8D_Bunko_Art_Museum"
+   ]
+  },
+  {
+   "id": "Q11667807",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Olympic equestrian park and public green space in Setagaya that mainly appeals if horses or an event draw you"
+  },
+  {
+   "id": "Q28684231",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Beloved Shimokitazawa mini-cinema for Japanese indie films that suits cinephiles already in the neighbourhood"
+  },
+  {
+   "id": "Q2374140",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quiet private art museum in Kaminoge with changing shows; only for art fans nearby."
+  },
+  {
+   "id": "Q11370077",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Peaceful temple with nine Amida statues that is lovely in autumn, but only a look-around near Jiyugaoka."
+  },
+  {
+   "id": "Q24859574",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q11645747",
+   "verdict": "skip",
+   "skip": "Ancient burial mound with little to see"
+  },
+  {
+   "id": "Q11625161",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Peaceful wooded former home of writer Roka Tokutomi in Setagaya for a local park stroll rather than a trip"
+  },
+  {
+   "id": "Q11362095",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q11362100",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A modern-literature museum and archive in Karasuyama that serves Japanese-literature fans, otherwise a quiet look around."
+  },
+  {
+   "id": "Q3575233",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q11402307",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q11515494",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q38276497",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11445954",
+   "verdict": "skip",
+   "dup": "Q11370077"
+  },
+  {
+   "id": "w326480266",
+   "verdict": "skip",
+   "skip": "Ordinary riverside park"
+  },
+  {
+   "id": "Q104708389",
+   "verdict": "skip",
+   "skip": "judged not worth it: Small ward history museum of mostly Japanese labels with no standout payoff for a short-trip visitor"
+  },
+  {
+   "id": "n1420786798",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Relocated farmhouse exhibit in a Setagaya park, a local history pop-in rather than a destination."
+  },
+  {
+   "id": "n2893822425",
+   "verdict": "gem",
+   "name": "Todoroki Valley",
+   "local": "等々力渓谷",
+   "cat": "nature",
+   "why": "A one-kilometre wooded valley path follows a small river through the middle of Setagaya.",
+   "do": [
+    "Walk the riverside trail through the wooded valley",
+    "See Todoroki Fudō temple at the far end",
+    "See bridges and old tomb remains along the trail"
+   ],
+   "best": "Spring and autumn foliage along the valley",
+   "visit": "1 hour",
+   "tip": "Some trail sections are unlit, so avoid entering after dark.",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3034_005.html",
+    "https://www.gotokyo.org/en/spot/27",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "wv:tamagawadaishi",
+   "verdict": "gem",
+   "name": "Tamagawa Daishi",
+   "local": "玉川大師",
+   "cat": "religious",
+   "why": "A 100-metre underground pilgrimage tunnel in total darkness holds 88 Shikoku and 33 Kannon statues.",
+   "do": [
+    "Feel along the unlit tunnel by hand",
+    "Visit the chambers of 88 and 33 statues underground"
+   ],
+   "visit": "1 hour",
+   "tip": "No lights, noise or shoes allowed in the tunnel.",
+   "hours": "9:00-16:30 (last entry 16:00)",
+   "fee": "¥1,000; junior high and below ¥500",
+   "sources": [
+    "https://tamagawadaishi.com/pilgrim.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ],
+   "img": "Tamagawa daishi gyokusinin seta 2014.jpg",
+   "level": "rich"
+  },
+  {
+   "id": "n11288138836",
+   "verdict": "skip",
+   "dup": "Q5046710"
+  },
+  {
+   "id": "n1420785102",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A free university food-and-farming museum in Setagaya is a gentle local outing, not a traveller destination."
+  },
+  {
+   "id": "Q104698211",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q104708392",
+   "verdict": "skip",
+   "skip": "University museum of narrow interest"
+  },
+  {
+   "id": "Q140211319",
+   "verdict": "skip",
+   "skip": "Small private museum of narrow interest"
+  },
+  {
+   "id": "n10289191196",
+   "verdict": "skip",
+   "skip": "Corporate museum showroom"
+  },
+  {
+   "id": "n1056757093",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "n14242408101",
+   "verdict": "skip",
+   "skip": "Small commercial gallery"
+  },
+  {
+   "id": "n651573302",
+   "verdict": "skip",
+   "dup": "Q3892314"
+  },
+  {
+   "id": "n811208933",
+   "verdict": "skip",
+   "skip": "Community farm plots"
+  },
+  {
+   "id": "w1226766294",
+   "verdict": "skip",
+   "dup": "Q3788646"
+  },
+  {
+   "id": "w1465670217",
+   "verdict": "skip",
+   "dup": "Q11634381"
+  },
+  {
+   "id": "w328326184",
+   "verdict": "skip",
+   "dup": "Q11625161"
+  },
+  {
+   "id": "w683582215",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": null,
+   "qid": "Q339069",
+   "verdict": "worth",
+   "name": "Tokyu Setagaya Line",
+   "local": "世田谷線",
+   "cat": "entertainment",
+   "why": "Two-car trams run five kilometres between Sangenjaya and Shimo-takaido past houses and shopping streets.",
+   "do": [
+    "Ride the full line end to end in under twenty minutes",
+    "Hop off for Gōtoku-ji, Boro-ichi market and Shōin Shrine",
+    "Watch trams wait at signals crossing Kan-nana road"
+   ],
+   "visit": "30 min",
+   "tip": "A one-day pass makes hopping off easy.",
+   "img": "Tokyu-EC300-3.jpg",
+   "sources": [
+    "https://sg50th.tokyo/en",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q11338823",
+   "verdict": "worth",
+   "name": "Setagaya Boro-ichi",
+   "local": "世田谷ボロ市",
+   "cat": "food",
+   "lat": 35.641672,
+   "lon": 139.648031,
+   "coords": "https://www.openstreetmap.org/way/291824549",
+   "why": "Antique and second-hand stalls line Boro-ichi street for four days a year at a market dating to 1578.",
+   "do": [
+    "Browse antiques, textiles and plants at hundreds of stalls",
+    "Queue for daikan-mochi rice cakes",
+    "Eat amazake, yakisoba and oden at food stalls"
+   ],
+   "best": "15-16 Dec and 15-16 Jan, 9:00-20:00",
+   "visit": "1-2 hours",
+   "tip": "Go in the morning and bring cash.",
+   "img": "2012 Setagaya Boro-Ichi 02.JPG",
+   "sources": [
+    "https://sg50th.tokyo/en/kamimati/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Café Trois Chambres",
+   "local": "カフェ トロワ シャンブル",
+   "cat": "food",
+   "level": "some",
+   "why": "A kissaten opened in 1980, with antique cups on the shelves, counter regulars and corner tables taken by readers.",
+   "do": [
+    "Drink coffee at the counter",
+    "Eat rare or baked cheesecake",
+    "Sit with a book in a corner table"
+   ],
+   "visit": "30 min–1 hour",
+   "hours": "9:30-20:00 daily",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/cafe-trois-chambres",
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
+   ],
+   "lat": 35.6592465,
+   "lon": 139.6673471,
+   "coords": "https://www.timeout.com/tokyo/restaurants/cafe-trois-chambres"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Suzunari Yokochō",
+   "local": "すずなり横丁",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "すずなり横丁",
+   "why": "A narrow alley between two theatres holds around ten small eateries and bars in rooms once used for rehearsal.",
+   "do": [
+    "Eat in a small alley eatery",
+    "Drink in a tiny bar between the theatres",
+    "Walk the alley between Theater 711 and Suzunari"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/suzunari-yokocho",
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shimokitazawa"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shimokita Senrogai",
+   "local": "下北線路街",
+   "cat": "neighborhood",
+   "level": "rich",
+   "geocode": "下北線路街",
+   "why": "A 1.7 km walking strip on the former Odakyu tracks, linking reload and BONUS TRACK shops, cafés and a weekend flea market.",
+   "do": [
+    "Walk the former railway strip end to end",
+    "Browse independent shops at reload and BONUS TRACK",
+    "Eat and drink at cafés along the strip"
+   ],
+   "best": "Afternoon into evening; flea market on some weekends",
+   "visit": "2-3 hours",
+   "sources": [
+    "https://everythingtokyo.jp/shimokitazawa-guide/",
+    "https://senrogai.com/concept"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ogawa Coffee Laboratory Shimokitazawa",
+   "cat": "food",
+   "level": "some",
+   "why": "A coffee bean salon in reload where staff teach brewing with 40 tools and a small roaster lets visitors roast beans in under 20 minutes.",
+   "do": [
+    "Roast a small batch of beans yourself",
+    "Learn to brew with 40 coffee tools",
+    "Taste single-origin coffee brewed your way"
+   ],
+   "visit": "1 hour",
+   "hours": "9:00-20:00 daily",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/ogawa-coffee-laboratory-shimokitazawa"
+   ],
+   "lat": 35.6632503,
+   "lon": 139.6697585,
+   "coords": "https://www.openstreetmap.org/node/13455153501"
+  },
+  {
+   "id": "Q11610224",
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
+  },
+  {
+   "id": "Q11362060",
+   "verdict": "worth",
+   "name": "Setagaya Park",
+   "local": "世田谷公園",
+   "cat": "nature",
+   "why": "A large park near Sangenjaya with a pool and sports grounds, plus a mini steam train and a retired locomotive for children to play on.",
+   "do": [
+    "Ride the mini steam train",
+    "Play on the retired steam locomotive",
+    "Swim in the park pool"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3892314",
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
+  },
+  {
+   "id": "Q4388776",
+   "verdict": "worth",
+   "name": "Kinuta Park",
+   "local": "砧公園",
+   "cat": "nature",
+   "why": "About 840 cherry trees ring wide lawns that fill with families for picnics in blossom season.",
+   "do": [
+    "Picnic with families under the cherry trees",
+    "Look for birds at the bird sanctuary",
+    "Cycle or use the children's play areas"
+   ],
+   "best": "Cherry blossom season",
+   "visit": "2-3 hours",
+   "tip": "About 20 minutes on foot from Yoga Station.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/901/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q5046710",
+   "verdict": "worth",
+   "name": "Carrot Tower",
+   "local": "キャロットタワー",
+   "cat": "view",
+   "why": "A free 26th-floor lobby 124 metres up looks west over low-rise Tokyo toward Mt Fuji on clear days.",
+   "do": [
+    "Look west to Mt Fuji on a clear day",
+    "View Tokyo Tower and the city centre at night"
+   ],
+   "best": "Clear days for Mt Fuji; evenings for the east view",
+   "visit": "30 min",
+   "tip": "Take the direct elevator from the second floor.",
+   "hours": "9:30-22:00, closed Dec 29-31, Jan 1 and 2nd Wed",
+   "fee": "Free",
+   "sources": [
+    "https://www.city.setagaya.lg.jp/02072/8528.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Setagaya",
+    "https://everythingtokyo.jp/setagaya-guide/"
+   ],
+   "level": "look"
+  }
+ ]
+}

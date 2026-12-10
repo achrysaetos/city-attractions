@@ -1,0 +1,485 @@
+{
+ "city": "shanghai",
+ "area": "baoshan-jiading",
+ "places": [
+  {
+   "id": "Q866006",
+   "verdict": "gem",
+   "name": "Nanxiang Old Town",
+   "local": "南翔镇",
+   "cat": "neighborhood",
+   "why": "Birthplace of xiaolongbao in 1871, with canals, old streets, gardens and twin pagodas beside Guyi Garden.",
+   "do": [
+    "Eat steamed Nanxiang xiaolongbao on the old streets",
+    "Cross canal bridges to the Twin Pagodas square",
+    "Fold your own buns at the Xiaolongbao Experience Center"
+   ],
+   "best": "Weekday mornings",
+   "visit": "Half a day",
+   "tip": "Start at Jiefang Street and walk the old town on foot.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240318/d27e0a0fd8a647f38e8da351b13cfeec.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://www.travelchinaguide.com/cityguides/shanghai/jiading-district.htm"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q7267962",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: One of Shanghai's four classic gardens, in Jiading; pair it with Huilongtan on a Jiading day trip."
+  },
+  {
+   "id": "Q10867978",
+   "verdict": "gem",
+   "name": "Shanghai Museum of Glass",
+   "local": "上海玻璃博物馆",
+   "cat": "museum",
+   "why": "A former glass factory with retained furnaces and columns, showing glass history, design and live glassblowing.",
+   "do": [
+    "Enter through the kaleidoscope entrance",
+    "Watch a glassblowing demonstration",
+    "Color your own glass piece in a workshop"
+   ],
+   "best": "Weekdays outside school holidays",
+   "visit": "1–2 hours",
+   "tip": "Main museum, Kids Museum, Maze and Art Gallery charge separately; combos are available.",
+   "hours": "Tue–Sun 10:00–17:00; closed Mon",
+   "fee": "¥60 for the main museum",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240422/1647f6bbe90e42dd8b2a1ee30a3a81e5.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
+    "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "w708724977",
+   "verdict": "skip",
+   "dup": "Q866006"
+  },
+  {
+   "id": "Q10867963",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: War-resistance museum inside the Baoshan memorial park; for 1937-history buffs, otherwise a long trip for exhibits."
+  },
+  {
+   "id": "Q17023898",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Peaceful Yangtze-side memorial park in Baoshan; meaningful for 1937 history buffs, but far and quiet for general travellers."
+  },
+  {
+   "id": "Q17370498",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q15877669",
+   "verdict": "skip",
+   "skip": "golf course, sport only"
+  },
+  {
+   "id": "wv:huilongtanpark",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small classical park in Jiading old town; only as part of a Jiading day with Qiuxia Garden."
+  },
+  {
+   "id": "Q6191420",
+   "verdict": "skip",
+   "dup": "n11562459314"
+  },
+  {
+   "id": "Q124459165",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Modern-rebuilt Buddhist temple in Luodian, Baoshan — an active local worship site, but a look-only detour unless already in Luodian."
+  },
+  {
+   "id": "n11135889801",
+   "verdict": "skip",
+   "dup": "Q17023426"
+  },
+  {
+   "id": "w236803059",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Car-themed park in Anting near the Auto Museum and German town — fun for car buffs already in Anting, otherwise a suburban park."
+  },
+  {
+   "id": "r2289142",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w1417676556",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w867742417",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w1386584990",
+   "verdict": "skip",
+   "skip": "ordinary small park"
+  },
+  {
+   "id": "w1072215948",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w655815384",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w416633243",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10949361",
+   "verdict": "skip",
+   "dup": "Q17023898"
+  },
+  {
+   "id": "w296606348",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w441856933",
+   "verdict": "skip",
+   "skip": "ordinary post-industrial park"
+  },
+  {
+   "id": "w464679474",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q140403227",
+   "verdict": "skip",
+   "skip": "not open to the public",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%B9%A4%E6%A7%8E%E5%B1%B1"
+   ]
+  },
+  {
+   "id": "w202768065",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q137942325",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: New tower café and rooftop view at Wusongkou in far Baoshan; look-only and a long way out."
+  },
+  {
+   "id": "w71531784",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w405458729",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q137396663",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "w1000278095",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w256130131",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q67933002",
+   "verdict": "skip",
+   "skip": "minor ancestral hall"
+  },
+  {
+   "id": "w49666695",
+   "verdict": "skip",
+   "skip": "ordinary small park"
+  },
+  {
+   "id": "n11562464585",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Jiading's local-history museum and its Confucian Temple branches suit a Jiading old-town day, not a trip in themselves."
+  },
+  {
+   "id": "wv:antingoldstreet",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Rebuilt old street in Anting's auto town, a minor stop on a Jiading trip."
+  },
+  {
+   "id": "wv:chinaindustrialdesignmuseum",
+   "verdict": "skip",
+   "skip": "judged not worth it: No verifiable public visitor-museum experience at this Baoshan address — it appears to be a design-industry institution/showroom, not a traveller attraction."
+  },
+  {
+   "id": "wv:tanyuan",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Rebuilt Ming garden in Nanxiang old town, a nice pause only within a Nanxiang and xiaolongbao wander."
+  },
+  {
+   "id": "wv:yunxiangtemple",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Nanxiang's main temple by the old town is peaceful, but only a stop on a Nanxiang xiaolongbao day."
+  },
+  {
+   "id": "n11562459314",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Old street at Jiading's centre by the Confucius Temple, worth a stroll only if visiting Jiading."
+  },
+  {
+   "id": "n11562464580",
+   "verdict": "skip",
+   "skip": "small memorial exhibition"
+  },
+  {
+   "id": "n11562464581",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "n5746188821",
+   "verdict": "skip",
+   "skip": "small memorial exhibition"
+  },
+  {
+   "id": "w1368416474",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "w206501416",
+   "verdict": "skip",
+   "dup": "Q7488401"
+  },
+  {
+   "id": "w708724974",
+   "verdict": "skip",
+   "dup": "Q866006"
+  },
+  {
+   "id": null,
+   "qid": "Q97278230",
+   "verdict": "worth",
+   "name": "Shanghai Poly Grand Theatre",
+   "local": "上海保利大剧院",
+   "cat": "architecture",
+   "img": "上海保利大剧院 1.jpg",
+   "why": "Tadao Ando's bare-concrete theatre on Yuanxiang Lake, with a waterside stage.",
+   "do": [
+    "View the concrete theatre from Yuanxiang Lake",
+    "Attend an evening performance in the main hall",
+    "Walk the lakeside after the show"
+   ],
+   "best": "Evenings, for a performance",
+   "visit": "1–2 hours",
+   "tip": "Check the programme for performances worth timing the visit around.",
+   "sources": [
+    "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%BF%9D%E5%88%A9%E5%A4%A7%E5%89%A7%E9%99%A2"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Yaoyao Mutton Restaurant",
+   "local": "尧尧羊肉馆",
+   "cat": "food",
+   "gcj": [
+    31.3022245,
+    121.4147273
+   ],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/154778188.html",
+   "why": "The last Dachang shop still making white-cut mutton by the district heritage recipe, simmering it in a broth kept on the boil for over twenty years.",
+   "do": [
+    "Eat white-cut mutton simmered in the old broth",
+    "Slurp mutton noodles made in the same broth",
+    "Watch mutton sliced to order at the counter"
+   ],
+   "best": "Early morning from the 5:00 opening",
+   "hours": "Daily 5:00-18:00",
+   "sources": [
+    "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "https://www.shanghai.gov.cn/nw17239/20251114/82289bb795734db3a7f6917a345548a3.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai University Night Market",
+   "local": "上海大学夜市",
+   "cat": "food",
+   "gcj": [
+    31.315001,
+    121.385277
+   ],
+   "coords": "https://www.smartshanghai.com/venue/34647/shanghai_university_night_market",
+   "why": "Two-part night market by the west gate of Shanghai University in Baoshan, from crayfish-and-beer plaza tables to a turf lot of food stalls.",
+   "do": [
+    "Eat crayfish with cold beer in the plaza",
+    "Try Thai papaya salad and doner kebab stalls",
+    "Go between 18:30 and 21:30 at peak"
+   ],
+   "best": "Between 18:30 and 21:30, the nightly peak",
+   "visit": "1-2 hours",
+   "tip": "Pair it with a Gucun Park day; it sits a metro ride and a walk north.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/34647/shanghai_university_night_market",
+    "https://www.smartshanghai.com/articles/dining/shanghai-night-markets-smartshanghai-s-2026-guide"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q5622827",
+   "verdict": "worth",
+   "name": "Guyi Garden",
+   "local": "古猗园",
+   "cat": "nature",
+   "why": "One of Shanghai's five classical gardens, with bamboo groves, zigzag bridges and a restaurant linked to the invention of xiaolongbao.",
+   "do": [
+    "Walk the zigzag Jiuqu Bridge over Yuanyang Lake",
+    "Eat xiaolongbao at the garden restaurant",
+    "Visit during the Chinese New Year lantern festival"
+   ],
+   "best": "Chinese New Year lantern festival season",
+   "visit": "1–2 hours",
+   "hours": "Daily 6:00–18:00",
+   "fee": "¥12",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
+    "https://www.smartshanghai.com/venue/15207/guyi_garden_huyi_gonglu"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q16868453",
+   "verdict": "worth",
+   "name": "Gucun Park",
+   "local": "顾村公园",
+   "cat": "nature",
+   "why": "Home of the Shanghai Cherry Blossom Festival, with large cherry plantings across a 430-hectare forest park.",
+   "do": [
+    "Walk Cherry Blossom Island at peak bloom in spring",
+    "Ride boats and picnic on the park lawns",
+    "Visit the dinosaur park and children's carnival"
+   ],
+   "best": "Late March to mid-April for cherry blossom",
+   "visit": "Half a day",
+   "tip": "Gate 2 sits beside Gucun Park Station on Lines 7 and 15.",
+   "hours": "Daily 6:00–18:00",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-Parks/20240319/a809632bf77141e7bd8e60768f18a0a5.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
+    "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q7488401",
+   "verdict": "worth",
+   "name": "Shanghai Auto Museum",
+   "local": "上海汽车博物馆",
+   "cat": "museum",
+   "why": "China's first specialist car museum, with over 130 vintage cars from more than 50 brands in Anting's auto city.",
+   "do": [
+    "See vintage cars from early automobiles to concept models",
+    "Walk the history and collection pavilions",
+    "Book a guided tour in advance"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "tip": "Closed Mondays; last entry is 30 minutes before closing.",
+   "hours": "Tue–Sun 9:30–16:30; closed Mon",
+   "fee": "¥60 adults; ¥40 children",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q171358",
+   "verdict": "worth",
+   "name": "Shanghai International Circuit",
+   "local": "上海国际赛车场",
+   "cat": "entertainment",
+   "why": "The Chinese Grand Prix track shaped like the character for Shanghai, open for tours and karting between race events.",
+   "do": [
+    "Tour the grandstand, podium and control room",
+    "Drive a kart on the SIC Karting Land circuit",
+    "Test-drive a Porsche at the experience centre"
+   ],
+   "best": "Race weekends, or weekdays outside events",
+   "visit": "Half a day",
+   "tip": "Tours and karting close on Mondays and during events.",
+   "hours": "Tue–Sun 9:00–17:00; closed Mon and during events",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9B%BD%E9%99%85%E8%B5%9B%E8%BD%A6%E5%9C%BA"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q10923985",
+   "verdict": "worth",
+   "name": "Jiading Confucius Temple",
+   "local": "嘉定孔庙",
+   "cat": "religious",
+   "why": "A well-preserved county Confucius temple dating to 1219, now holding a museum of the imperial examination system.",
+   "do": [
+    "Pass the Lingxing Gate and Panchi Bridge",
+    "See the Dacheng Hall and examination museum halls",
+    "Walk the axis from Lingxing Gate to Dacheng Hall"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html",
+    "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q17023426",
+   "verdict": "worth",
+   "name": "Wusong Paotaiwan National Wetland Park",
+   "local": "吴淞炮台湾湿地森林公园",
+   "cat": "nature",
+   "img": "Baoshan, Shanghai, China - panoramio (2).jpg",
+   "why": "A Qing coastal fort turned wetland park at the Yangtze mouth, with tidal flats and views across the river confluence.",
+   "do": [
+    "Walk the 2-kilometre riverfront path",
+    "See fort relics and the slag-pit garden",
+    "Watch Yangtze water meet Huangpu River water"
+   ],
+   "best": "Late afternoon for river light",
+   "visit": "1–2 hours",
+   "tip": "Allow time for the Yangtze Estuary museum in the park.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
+    "https://www.shanghai.gov.cn/nw17239/20261116/fa1c919cdcfe47c296b36206774acbfb.html"
+   ],
+   "level": "some"
+  }
+ ]
+}

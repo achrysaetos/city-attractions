@@ -10,27 +10,16 @@ Benchmarks (benchmarks/<city>.json) come from travel publishers that the pipelin
 benchmarks/resolve.py. Judgments (benchmarks/judgments/<city>.json) are per-place verdicts on whether
 a place is worth visiting, used for precision.
 """
-import json, re, sys, unicodedata
+import json, re, sys
 from pathlib import Path
+
+from build import km, norm
 
 ROOT = Path(__file__).parent
 OUT = ROOT.parent / "app" / "public" / "data"
 TOP = 100
 MIN_MUST_SEE = 0.9
 SLACK_KM = 0.15
-
-
-def norm(name):
-    name = unicodedata.normalize("NFKC", name or "").lower()
-    name = "".join(unicodedata.normalize("NFKD", ch)[0] if ord(ch) < 0x250 else ch for ch in name)
-    return re.sub(r"[\s\W_]+", "", name)
-
-
-def km(a, b):
-    import math
-    dlat = math.radians(b[0] - a[0])
-    dlon = math.radians(b[1] - a[1]) * math.cos(math.radians(a[0]))
-    return 6371 * math.hypot(dlat, dlon)
 
 
 def similar(a, b, cover=0.5):

@@ -1,0 +1,196 @@
+{
+ "city": "shanghai",
+ "area": "chongming",
+ "places": [
+  {
+   "id": "Q287380",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large rural Yangtze island; only pays off as a planned cycling or farm day trip, not a casual stop."
+  },
+  {
+   "id": "Q15897605",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Chongming's historic temple-school complex in Chengqiao is worth a look only if already touring the island town."
+  },
+  {
+   "id": "w421475292",
+   "verdict": "skip",
+   "skip": "Ecological restoration area, not a visitor park",
+   "sources": [
+    "https://m.jfdaily.com/wx/detail.do?id=1029146"
+   ]
+  },
+  {
+   "id": "w451842931",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Huge free country park on Changxing Island; great for a cycling day trip, too far for a casual visit."
+  },
+  {
+   "id": "w1069602705",
+   "verdict": "skip",
+   "skip": "Expo site closed after temporary 2021 reopening",
+   "sources": [
+    "https://whlyj.sh.gov.cn/gqfc/20210720/2718d71900d84d2e8a3a2434a7969f9b.html"
+   ]
+  },
+  {
+   "id": "w1016002075",
+   "verdict": "gem",
+   "name": "Dongtan Wetland Park",
+   "local": "崇明东滩湿地公园",
+   "cat": "nature",
+   "why": "Reed marshes on a major Asia-Pacific flyway hold flocks of migratory birds, with boardwalks to a sunrise pavilion at the estuary.",
+   "do": [
+    "Walk wooden boardwalks through the reed marshes",
+    "Join a guided search for Yangtze alligators",
+    "Boil tea by a fire at the wetland in spring"
+   ],
+   "best": "November to March for peak migration, or at sunrise",
+   "visit": "2–3 hours",
+   "tip": "Arrive near sunrise for birds and quieter boardwalks.",
+   "img": "Dongtan.jpg",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html",
+    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B4%87%E6%98%8E%E4%B8%9C%E6%BB%A9%E9%B8%9F%E7%B1%BB%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "w413843901",
+   "verdict": "skip",
+   "skip": "judged not worth it: Ordinary new-town park in Chongming's county seat, with nothing to draw a Shanghai traveller there."
+  },
+  {
+   "id": "w1016550190",
+   "verdict": "skip",
+   "skip": "judged not worth it: Commercial picking orchard in Chongming — a seasonal farm visit, not a sight worth travelling to Chongming for alone."
+  },
+  {
+   "id": "w413345691",
+   "verdict": "skip",
+   "skip": "judged not worth it: Ordinary riverside park in Chongming's county seat with no sights to draw a traveller across the island."
+  },
+  {
+   "id": "w1017022247",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Seasonal lotus garden in far north Baoshan; lovely in lotus season, just a pond park otherwise."
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanyi Lou",
+   "local": "善意楼",
+   "cat": "food",
+   "gcj": [
+    31.6266185,
+    121.3952243
+   ],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/136413737.html",
+   "why": "A popular Chengqiao bakery for Chongming rice cakes and rice wine, where bakers experiment with new rice desserts and mooncake variations.",
+   "do": [
+    "Eat Chongming rice cakes fresh from the bakery",
+    "Buy rice cakes and mooncake varieties to take away",
+    "Watch bakers experiment with new rice desserts"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.timeoutshanghai.com/venue/Restaurants-Western-Western/105532/Shanyi-Lou.html",
+    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Xinhonglou Restaurant",
+   "local": "新红楼",
+   "cat": "food",
+   "geocode": "新红楼",
+   "why": "An old-school Chongming dining hall hung with lanterns where dishes are chosen at the kitchen counter from the day's offerings, with no QR-code menus.",
+   "do": [
+    "Walk to the kitchen and choose the day's dishes",
+    "Eat in the lantern-hung main dining hall",
+    "Request a private room for a Chongming banquet meal"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://www.timeoutshanghai.com/venue/Restaurants-Western-Western/105533/Xinhonglou-Restaurant.html",
+    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q13714801",
+   "verdict": "worth",
+   "name": "Dongping National Forest Park",
+   "local": "东平国家森林公园",
+   "cat": "nature",
+   "why": "Shanghai's largest planted forest covers 358 hectares with lakes, wisteria corridors and themed gardens set among dense woodland.",
+   "do": [
+    "Try plane rides and shark-reef battle boats",
+    "Barbecue and camp in the forest clearing",
+    "Meet deer, swans and peacocks on forest paths"
+   ],
+   "best": "Spring and autumn, for blossom and cooler forest walks",
+   "visit": "Half a day",
+   "tip": "Allow extra time for the long island bus journey from the city.",
+   "img": "Dongping_Na_Fo_Park_01.jpg",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Chongming",
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html",
+    "https://en.wikipedia.org/wiki/Dongping_National_Forest_Park"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "r13745975",
+   "verdict": "gem",
+   "name": "Xisha National Wetland Park",
+   "local": "西沙国家湿地公园",
+   "cat": "nature",
+   "why": "Boardwalks cross tidal flats and reed beds to a water forest of trees standing in shallow water, with sunset over the Yangtze.",
+   "do": [
+    "Walk boardwalks through reeds and tidal flats",
+    "Take a boat ride into the water forest",
+    "Watch sunset over the Yangtze from the shore"
+   ],
+   "best": "Late afternoon, for sunset over the Yangtze",
+   "visit": "2–3 hours",
+   "tip": "Check tide times; the park closes during spring tides.",
+   "img": "西沙湿地，崇明，上海 Chongming, ShangHai 06-04-13 - panoramio.jpg",
+   "sources": [
+    "https://www.smartshanghai.com/event/1-day-trip-chongming-island-xisha-wetland-hiking-and-water-forest-canoeing-at-chongming-island-shanghai-2026-06-28",
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "w412904907",
+   "verdict": "worth",
+   "name": "Mingzhu Lake Park",
+   "local": "明珠湖公园",
+   "cat": "nature",
+   "why": "A natural lake with woodland shores, boating and a daily release of wild geese over the water.",
+   "do": [
+    "Ride a boat from the northern pier",
+    "Watch the daily wild goose release",
+    "Feed the wild geese at the lake shore"
+   ],
+   "best": "Late morning, for the 10:30 goose release",
+   "visit": "1–2 hours",
+   "tip": "The goose release runs daily at 10:30 and 14:00.",
+   "img": "崇明岛明珠湖.jpg",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+   ],
+   "level": "rich"
+  }
+ ]
+}

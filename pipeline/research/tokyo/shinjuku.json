@@ -1,0 +1,1004 @@
+{
+ "city": "tokyo",
+ "area": "shinjuku",
+ "places": [
+  {
+   "id": "Q111973",
+   "verdict": "essential",
+   "cat": "view",
+   "why": "Free decks 202 metres up in Kenzo Tange's twin towers look over central Tokyo, with Mount Fuji on clear days.",
+   "do": [
+    "Ride to the 45th-floor observatories",
+    "Watch for Mount Fuji on clear days",
+    "See the tower projection mapping at night"
+   ],
+   "best": "Clear mornings, or evenings for the projection mapping",
+   "visit": "1 hour",
+   "tip": "One deck closes on rotating weekdays, so check which tower is open.",
+   "hours": "9:30–22:00; entry to 21:30",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3011_tocho.html",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ],
+   "name": "Tokyo Metropolitan Government Center",
+   "local": "東京都庁舎",
+   "level": "some"
+  },
+  {
+   "id": "Q665216",
+   "verdict": "essential",
+   "cat": "neighborhood",
+   "why": "Neon blocks of bars, restaurants and clubs around the Godzilla head make for a late-night walk through central Shinjuku.",
+   "do": [
+    "Walk the neon blocks after dark",
+    "Eat and drink in backstreet eateries",
+    "Play pachinko or swing at batting cages"
+   ],
+   "best": "Evenings, after the signs light up",
+   "visit": "1–2 hours",
+   "tip": "Ignore touts offering cheap bars; check cover charges before sitting down.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3011.html",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shinjuku"
+   ],
+   "name": "Kabukichō",
+   "local": "歌舞伎町",
+   "level": "rich"
+  },
+  {
+   "id": "Q776863",
+   "verdict": "essential",
+   "cat": "nature",
+   "why": "Japanese, French and English gardens, a greenhouse and lawns shaded by cherry trees sit minutes from Shinjuku Station.",
+   "do": [
+    "Picnic on lawns under cherry trees",
+    "Walk the Japanese, French and English gardens",
+    "See tropical plants in the greenhouse"
+   ],
+   "best": "Late March to early April for cherry blossoms",
+   "visit": "2–3 hours",
+   "tip": "Last entry is 30 minutes before closing; peak blossom weekends need online booking.",
+   "hours": "9:00–16:30 winter; to 18:00–19:00 in summer; closed Mon",
+   "fee": "¥500; under 15 free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3034_001.html",
+    "https://www.japan-guide.com/e/e3011.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ],
+   "name": "Shinjuku Gyoen",
+   "local": "新宿御苑",
+   "level": "some"
+  },
+  {
+   "id": "Q1201889",
+   "verdict": "skip",
+   "dup": "Q11524090"
+  },
+  {
+   "id": "Q5363705",
+   "verdict": "essential",
+   "cat": "neighborhood",
+   "why": "Alleys of tiny bars in old wooden buildings survive from postwar Tokyo, most seating only a few people.",
+   "do": [
+    "Drink in bars seating a handful of people",
+    "Wander the six narrow alleys after dark",
+    "Eat late-night food between bars"
+   ],
+   "best": "Evenings from about 19:00",
+   "visit": "1–2 hours",
+   "tip": "Some bars are regulars-only; choose doors with menus and prices outside.",
+   "hours": "Bars typically 19:00–late; many closed Sun",
+   "sources": [
+    "https://www.japan-guide.com/e/e3011.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shinjuku"
+   ],
+   "name": "Shinjuku Golden Gai",
+   "local": "新宿ゴールデン街",
+   "level": "rich"
+  },
+  {
+   "id": "Q430349",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q11664822",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q3275957",
+   "verdict": "gem",
+   "cat": "neighborhood",
+   "why": "Cobbled lanes from a former geisha district now mix shrines, ryōtei kitchens and French restaurants on a slope.",
+   "do": [
+    "Walk the Kakurenbō and Hyōgo back lanes",
+    "Eat French, Italian or kaiseki meals",
+    "Browse slope shops, shrines and temple"
+   ],
+   "best": "Weekend afternoons on the pedestrianised slope",
+   "visit": "Half a day",
+   "tip": "The slope reverses its one-way traffic at midday, so walk with the pedestrians.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/central-tokyo/kagurazaka/index.html",
+    "https://www.japan-guide.com/e/e3071.html",
+    "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%A5%BD%E5%9D%82"
+   ],
+   "name": "Kagurazaka",
+   "local": "神楽坂",
+   "level": "rich"
+  },
+  {
+   "id": "Q944559",
+   "verdict": "skip",
+   "skip": "stadium, entry for events only"
+  },
+  {
+   "id": "Q3142926",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Busy student station neighbourhood near Waseda with curry and ramen shops, fine for a meal en route but no specific sight payoff."
+  },
+  {
+   "id": "Q10429485",
+   "verdict": "worth",
+   "cat": "neighborhood",
+   "why": "Shin-Okubo's Koreatown fills streets with Korean barbecue, markets and K-pop shops, with halal food lanes nearby.",
+   "do": [
+    "Eat Korean barbecue in Koreatown",
+    "Browse Korean markets and K-pop shops",
+    "Try halal dishes on Islam Yokocho"
+   ],
+   "best": "Afternoon and early evening",
+   "visit": "2 hours",
+   "tip": "Shin-Okubo Station is the closest stop; Okubo Station is five minutes away.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/western-tokyo/okubo/index.html",
+    "https://www.japan-guide.com/e/e3011.html"
+   ],
+   "name": "Ōkubo",
+   "local": "大久保",
+   "level": "rich"
+  },
+  {
+   "id": "Q836198",
+   "verdict": "worth",
+   "cat": "neighborhood",
+   "why": "The busiest station in the world anchors department stores, electronics shops and nightlife districts on both sides.",
+   "do": [
+    "Browse department-store food floors",
+    "Cross between east and west exits"
+   ],
+   "best": "Daytime for shops, evening for nightlife",
+   "visit": "Half a day",
+   "sources": [
+    "https://www.japan-guide.com/e/e3011.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html"
+   ],
+   "name": "Shinjuku",
+   "local": "新宿",
+   "level": "some"
+  },
+  {
+   "id": "Q1614504",
+   "verdict": "worth",
+   "cat": "museum",
+   "why": "Van Gogh's Sunflowers, in the collection since 1987, hangs permanently beside rotating exhibitions.",
+   "do": [
+    "View Van Gogh's Sunflowers on permanent display",
+    "Browse the rotating special exhibition"
+   ],
+   "visit": "1 hour",
+   "tip": "The museum closes between exhibitions, so check the calendar before visiting.",
+   "hours": "10:00–18:00, Fri to 20:00; closed Mon",
+   "sources": [
+    "https://www.sompo-museum.org/en/information/visit/",
+    "https://www.sompo-museum.org/en/collection/",
+    "https://www.gotokyo.org/en/spot/350/index.html"
+   ],
+   "name": "Sompo Museum of Art",
+   "local": "SOMPO美術館",
+   "level": "some"
+  },
+  {
+   "id": "Q5364883",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Handy lawn park under the Tokyo government buildings for a rest in Nishi-Shinjuku rather than a sight"
+  },
+  {
+   "id": "Q24862867",
+   "verdict": "skip",
+   "skip": "ordinary office building"
+  },
+  {
+   "id": "Q11501868",
+   "verdict": "essential",
+   "cat": "food",
+   "local": "思い出横丁",
+   "why": "Postwar alleys by the west exit pack dozens of counter eateries serving yakitori, ramen and skewers in tiny lanes.",
+   "do": [
+    "Eat yakitori at a counter stall",
+    "Hop between tiny eateries in the lanes",
+    "Drink late at counters by the tracks"
+   ],
+   "best": "Evenings from about 17:00",
+   "visit": "1–2 hours",
+   "tip": "Some stalls open for lunch, but most fill from 17:00.",
+   "hours": "Typically 17:00–24:00; closed irregular days",
+   "sources": [
+    "https://www.japan-guide.com/e/e3011.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shinjuku"
+   ],
+   "name": "Omoide Yokochō",
+   "level": "rich"
+  },
+  {
+   "id": "Q5153794",
+   "verdict": "skip",
+   "skip": "closed for repairs until 2027",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/92/index.html",
+    "https://tokyocheapo.com/place/jingu-gaien-icho-namiki-avenue/"
+   ]
+  },
+  {
+   "id": "Q11559505",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free small Tokyo Fire Department museum in Yotsuya with firefighting history and exhibits, niche but fine if nearby."
+  },
+  {
+   "id": "Q11568951",
+   "verdict": "skip",
+   "dup": "Q5364883"
+  },
+  {
+   "id": "Q132130903",
+   "verdict": "skip",
+   "skip": "ordinary office building"
+  },
+  {
+   "id": "Q2870807",
+   "verdict": "skip",
+   "skip": "university building, not a visitor sight"
+  },
+  {
+   "id": "Q11501857",
+   "verdict": "skip",
+   "skip": "ward museum, narrow interest"
+  },
+  {
+   "id": "Q11501802",
+   "verdict": "skip",
+   "skip": "cinema, not a visitor sight"
+  },
+  {
+   "id": "Q85763829",
+   "verdict": "worth",
+   "cat": "view",
+   "name": "Godzilla Head",
+   "why": "The head of Godzilla glares down at Kabukichō crowds from the Toho Cinemas building.",
+   "do": [
+    "Photograph the head from the street below",
+    "Visit the Godzilla Store nearby"
+   ],
+   "best": "After dark, when Kabukichō lights up",
+   "visit": "15 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shinjuku",
+    "https://tokyocheapo.com/locations/central-tokyo/shinjuku"
+   ],
+   "local": "ゴジラヘッド",
+   "level": "look"
+  },
+  {
+   "id": "Q11463332",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Preserved Western-style count's mansion and garden in Waseda, an architecture stop for nearby Kagurazaka and Waseda explorers."
+  },
+  {
+   "id": "Q65941212",
+   "verdict": "worth",
+   "cat": "museum",
+   "why": "Timed-entry exhibitions of Yayoi Kusama's polka-dot paintings and pumpkins fill a small museum in Bentencho.",
+   "do": [
+    "Book a timed entry slot online",
+    "View polka-dot paintings and pumpkins",
+    "See the changing special exhibitions"
+   ],
+   "visit": "90 min",
+   "tip": "Tickets sell only online, in advance, for a specific 90-minute slot.",
+   "hours": "Thu–Sun 11:00–17:30; timed entry",
+   "fee": "¥1,100",
+   "sources": [
+    "https://yayoikusamamuseum.jp/en/",
+    "https://www.neverendingvoyage.com/things-to-do-in-shinjuku"
+   ],
+   "name": "Yayoi Kusama Museum",
+   "local": "草間彌生美術館",
+   "level": "some"
+  },
+  {
+   "id": "Q17219126",
+   "verdict": "skip",
+   "skip": "cinema, not a visitor sight"
+  },
+  {
+   "id": "Q11394514",
+   "verdict": "skip",
+   "dup": "Q836198"
+  },
+  {
+   "id": "Q30938116",
+   "verdict": "skip",
+   "skip": "university museum, narrow interest"
+  },
+  {
+   "id": "Q28690678",
+   "verdict": "worth",
+   "name": "Game Center Mikado",
+   "local": "ゲーセンミカド",
+   "cat": "entertainment",
+   "why": "Retro arcade in Takadanobaba with over 100 classic cabinets, from Street Fighter II to rare racing and rhythm games.",
+   "do": [
+    "Play 1980s arcade classics",
+    "Watch fighting-game tournaments",
+    "Try rare racing and rhythm cabinets"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Check the tournament schedule online before visiting.",
+   "hours": "10:00–23:30",
+   "fee": "Per play, mostly ¥100",
+   "sources": [
+    "https://japantravel.navitime.com/en/area/jp/guide/NTJarticle0025-en"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3594031",
+   "verdict": "skip",
+   "skip": "university garden"
+  },
+  {
+   "id": "Q10950260",
+   "verdict": "skip",
+   "skip": "judged not worth it: Large metropolitan sports and general park in Shinjuku with fields and playgrounds but no visitor sights."
+  },
+  {
+   "id": "Q698078",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q3951945",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Theatre-history exhibits in an Elizabethan-style building on the Waseda campus, for theatre fans or a campus visit."
+  },
+  {
+   "id": "Q11284663",
+   "verdict": "skip",
+   "skip": "small shrine hill in a park"
+  },
+  {
+   "id": "Q4404489",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small, peaceful stroll garden in Waseda that is lovely if you are nearby but not a destination in itself."
+  },
+  {
+   "id": "Q85880820",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Waseda's free Murakami library, cafe and listening room delight fans, while other travellers will find mainly a pleasant browse."
+  },
+  {
+   "id": "Q11584141",
+   "verdict": "worth",
+   "cat": "entertainment",
+   "why": "Monthly Noh performances by the Kanze school play in one of Tokyo's oldest Noh theatres, rebuilt in 1952.",
+   "do": [
+    "Watch a monthly Kanze-school Noh play",
+    "Follow the play with an English pamphlet",
+    "See carved masks and costumes on stage"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Performances are monthly, with no English subtitles; check the schedule first.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/768/index.html"
+   ],
+   "name": "Yarai Noh Theater",
+   "local": "矢来能楽堂",
+   "level": "some"
+  },
+  {
+   "id": "Q11635471",
+   "verdict": "worth",
+   "cat": "architecture",
+   "why": "Kengo Kuma rebuilt this Edo-period shrine in wood and glass at the top of the Kagurazaka slope.",
+   "do": [
+    "Look at the wood-and-glass shrine building",
+    "Drink coffee at the shrine café",
+    "Rest at the top of the Kagurazaka slope"
+   ],
+   "best": "Weekends on a Kagurazaka walk",
+   "visit": "30 min",
+   "sources": [
+    "https://www.japan-guide.com/e/e3071.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/kagurazaka/index.html"
+   ],
+   "name": "Akagi Shrine",
+   "local": "赤城神社",
+   "level": "look"
+  },
+  {
+   "id": "Q140042196",
+   "verdict": "worth",
+   "name": "Japan Olympic Museum",
+   "local": "日本オリンピックミュージアム",
+   "cat": "museum",
+   "why": "Museum across from the National Stadium tracing Olympic history, with a hands-on area to try Olympic sports.",
+   "do": [
+    "Try Olympic sports in the hands-on area",
+    "Learn about Games held in Japan"
+   ],
+   "visit": "1 hour",
+   "tip": "Closest station is Gaienmae on the Ginza line.",
+   "hours": "10:00–17:00, entry to 16:30",
+   "fee": "¥500",
+   "sources": [
+    "https://www.japan-guide.com/e/e2260.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q3788869",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Media-art centre in Tokyo Opera City with a free archive space, interesting if an exhibition appeals but niche for most travellers."
+  },
+  {
+   "id": "Q10932386",
+   "verdict": "skip",
+   "skip": "ordinary road or street"
+  },
+  {
+   "id": "Q11515049",
+   "verdict": "skip",
+   "skip": "ordinary bridge"
+  },
+  {
+   "id": "Q109702546",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q11628256",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11446206",
+   "verdict": "skip",
+   "skip": "small specialist museum, narrow interest"
+  },
+  {
+   "id": "Q56025796",
+   "verdict": "skip",
+   "skip": "small specialist museum, narrow interest"
+  },
+  {
+   "id": "Q101064626",
+   "verdict": "skip",
+   "skip": "small Taiwanese temple"
+  },
+  {
+   "id": "Q11512308",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11533289",
+   "verdict": "skip",
+   "skip": "small literary or atelier memorial museum"
+  },
+  {
+   "id": "Q11443889",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11480702",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q24862403",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A modern museum on Soseki's birthplace site in Waseda, rewarding for literature fans but text-heavy for everyone else."
+  },
+  {
+   "id": "Q21019073",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11602795",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11495425",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q78491509",
+   "verdict": "skip",
+   "dup": "Q5364883"
+  },
+  {
+   "id": "Q65272034",
+   "verdict": "skip",
+   "skip": "small specialist museum, narrow interest"
+  },
+  {
+   "id": "Q140025038",
+   "verdict": "worth",
+   "cat": "museum",
+   "why": "A working letterpress factory in a restored 1926 clock-tower building lets visitors print bookmarks with craftsmen.",
+   "do": [
+    "Watch craftsmen set type and run presses",
+    "Print a bookmark on a tabletop press",
+    "See the restored 1926 clock-tower building"
+   ],
+   "visit": "1 hour",
+   "tip": "Admission is free, but the factory closes Mondays and Tuesdays.",
+   "hours": "10:00–18:00; closed Mon and Tue",
+   "fee": "Free",
+   "sources": [
+    "https://en.gurutto-tokyo.com/sightseeing-leisure/ichigaya-letterpress/",
+    "https://www.ichigaya-letterpress.jp/about/index.html"
+   ],
+   "name": "Ichigaya Letterpress Factory",
+   "local": "市谷の杜 本と活字館",
+   "level": "some"
+  },
+  {
+   "id": "Q11384365",
+   "verdict": "skip",
+   "skip": "small gallery, narrow interest"
+  },
+  {
+   "id": "Q11631946",
+   "verdict": "skip",
+   "skip": "ordinary road or street"
+  },
+  {
+   "id": "Q11524090",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A rotating modern-art gallery in Hatsudai worth a look when a show appeals, not a traveller recommendation by itself."
+  },
+  {
+   "id": "Q11382880",
+   "verdict": "skip",
+   "skip": "small literary or atelier memorial museum"
+  },
+  {
+   "id": "Q11501861",
+   "verdict": "skip",
+   "skip": "small gallery, narrow interest"
+  },
+  {
+   "id": "wv:shinjukusanchomeandrelatedredlightdistrictstotheeastofthestation",
+   "verdict": "skip",
+   "dup": "Q836198"
+  },
+  {
+   "id": "n13915543276",
+   "verdict": "skip",
+   "skip": "small specialist museum, narrow interest"
+  },
+  {
+   "id": "wv:wald9",
+   "verdict": "skip",
+   "skip": "cinema, not a visitor sight"
+  },
+  {
+   "id": "Q116917907",
+   "verdict": "skip",
+   "skip": "judged not worth it: Its official site says it closed indefinitely for Covid and never reopened; do not go."
+  },
+  {
+   "id": "Q104698247",
+   "verdict": "skip",
+   "skip": "university museum, narrow interest"
+  },
+  {
+   "id": "Q104698254",
+   "verdict": "skip",
+   "skip": "small specialist museum, narrow interest"
+  },
+  {
+   "id": "n10794948205",
+   "verdict": "skip",
+   "skip": "judged not worth it: The Takadanobaba retro arcade closed on 31 July 2025, with some cabinets moved to other Mikado branches."
+  },
+  {
+   "id": "n12434584778",
+   "verdict": "skip",
+   "skip": "small specialist museum, narrow interest"
+  },
+  {
+   "id": "n14135592554",
+   "verdict": "skip",
+   "skip": "station stamp, trivial sight"
+  },
+  {
+   "id": "n1420775065",
+   "verdict": "skip",
+   "skip": "small literary or atelier memorial museum"
+  },
+  {
+   "id": "n1420799298",
+   "verdict": "skip",
+   "skip": "small literary or atelier memorial museum"
+  },
+  {
+   "id": "n1420800487",
+   "verdict": "skip",
+   "skip": "small museum, narrow interest"
+  },
+  {
+   "id": "n2110245600",
+   "verdict": "skip",
+   "skip": "model train shop"
+  },
+  {
+   "id": "n2388566136",
+   "verdict": "skip",
+   "dup": "Q111973"
+  },
+  {
+   "id": "n3243965676",
+   "verdict": "skip",
+   "skip": "small gallery, narrow interest"
+  },
+  {
+   "id": "n6187350572",
+   "verdict": "skip",
+   "skip": "small puppet theatre and shop"
+  },
+  {
+   "id": "n6266973577",
+   "verdict": "skip",
+   "skip": "small station display"
+  },
+  {
+   "id": "n6490388463",
+   "verdict": "skip",
+   "skip": "small specialist museum, narrow interest"
+  },
+  {
+   "id": "w137626375",
+   "verdict": "skip",
+   "skip": "small aquarium café"
+  },
+  {
+   "id": "w1551577357",
+   "verdict": "skip",
+   "skip": "preserved tram car outside a shop"
+  },
+  {
+   "id": "w155235354",
+   "verdict": "skip",
+   "dup": "Q665216"
+  },
+  {
+   "id": "w375676164",
+   "verdict": "skip",
+   "skip": "small literary or atelier memorial museum"
+  },
+  {
+   "id": null,
+   "qid": "Q1420043",
+   "verdict": "gem",
+   "name": "Shinjuku Ni-chōme",
+   "local": "新宿二丁目",
+   "cat": "neighborhood",
+   "lat": 35.69,
+   "lon": 139.706667,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q1420043.json",
+   "why": "Tokyo's largest gay district packs hundreds of small bars into a few blocks near Shinjuku-sanchōme Station.",
+   "do": [
+    "Explore tiny bar lanes after dark",
+    "Drink in small LGBTQ+ neighbourhood bars",
+    "Sing karaoke in a Ni-chōme bar"
+   ],
+   "best": "Evenings and weekends",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/one-day-in-shinjuku",
+    "https://tokyocheapo.com/locations/central-tokyo/shinjuku",
+    "https://en.wikipedia.org/wiki/Shinjuku_Ni-ch%C5%8Dme"
+   ],
+   "img": "Shinjuku Ni-chōme.jpg",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q140194005",
+   "verdict": "worth",
+   "name": "Isetan Shinjuku",
+   "local": "伊勣丹新宿店",
+   "cat": "food",
+   "lat": 35.69156,
+   "lon": 139.704651,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q140194005.json",
+   "why": "The flagship store's basement food halls and restaurant floors are a Shinjuku destination in their own right.",
+   "do": [
+    "Graze the basement depachika food halls",
+    "Eat on the restaurant floors",
+    "Buy wrapped sweets and gifts downstairs"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Restaurants on the top floors typically open 11:00–22:00.",
+   "hours": "10:00–20:00",
+   "sources": [
+    "https://www.japan-guide.com/e/e3011.html",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ],
+   "img": "Isetan Shinjuku 2018.jpg",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Thermae-Yu",
+   "local": "新宿天然温泉 テルマー湯",
+   "cat": "entertainment",
+   "lat": 35.694512,
+   "lon": 139.705011,
+   "coords": "https://www.openstreetmap.org/way/155000204",
+   "why": "A Kabukichō bathhouse with indoor and open-air baths, saunas and a lounge stays open around the clock.",
+   "do": [
+    "Soak in indoor and open-air baths",
+    "Use the stone saunas",
+    "Rest in the lounge café"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Visitors with tattoos may be asked to show a passport and cover them.",
+   "fee": "About ¥2,700; late-night surcharge applies",
+   "sources": [
+    "https://tokyocheapo.com/place/thermae-yu/",
+    "https://www.timeout.com/tokyo/things-to-do/101-things-to-do-in-shinjuku",
+    "https://www.japan.travel/en/destinations/kanto/tokyo/shinjuku"
+   ],
+   "img": "Thermae-yu Shinjuku.jpg",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Zauo Shinjuku",
+   "local": "釣船茶屋ざうお",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "釣船茶屋ざうお",
+   "why": "A fishing boat inside a restaurant lets diners catch fish from the tank and have the catch cooked at the table.",
+   "do": [
+    "Fish from the boat over the tank",
+    "Eat the catch cooked sashimi-style or grilled",
+    "Drink with a group around the tank"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Weekday lunch has no fishing; go for dinner instead",
+   "sources": [
+    "https://shinjyuku-whsr.com/shop/zauo/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Samurai Restaurant",
+   "cat": "entertainment",
+   "level": "rich",
+   "lat": 35.694338,
+   "lon": 139.702837,
+   "coords": "https://www.openstreetmap.org/node/12629679956",
+   "why": "A two-hour Kabukichō show mixes samurai swordplay, taiko drumming, dance and live singers, with a bento or drinks included.",
+   "do": [
+    "Watch samurai swordplay, dance and taiko acts",
+    "Eat a bento or drink during the show",
+    "Shake the glowstick handed out at entry"
+   ],
+   "best": "Shows run through the day and evening",
+   "visit": "2 hours",
+   "tip": "Bring photo ID and book the bento option a day ahead",
+   "fee": "Varies by showtime; includes bento or drinks",
+   "sources": [
+    "https://tokyocheapo.com/entertainment/samurai-restaurant-tokyo-tickets-what-to-expect/",
+    "https://tokyocheapo.com/place/samurai-restaurant/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Takashimaya Shinjuku",
+   "local": "タカシマヤ新宿店",
+   "cat": "food",
+   "level": "rich",
+   "geocode": "高島屋新宿店",
+   "why": "South-exit department store with a basement depachika, three restaurant floors, plus Hands and Kinokuniya in the same complex.",
+   "do": [
+    "Graze the basement depachika food halls",
+    "Eat on the three restaurant floors",
+    "Buy picnic food for Shinjuku Gyoen"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Restaurant floors cost more at dinner; lunch is better value",
+   "sources": [
+    "https://www.japan-guide.com/e/e3011.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+    "https://tokyocheapo.com/locations/central-tokyo/shinjuku"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tempura Shinjuku Tsunahachi",
+   "local": "天ぷら新宿つな八 総本店 別館",
+   "cat": "food",
+   "level": "some",
+   "why": "A tempura house founded in 1923 fries Toyosu seafood to order at a Shinjuku counter, now in an annex while the flagship rebuilds.",
+   "do": [
+    "Sit at the counter and watch chefs fry tempura",
+    "Eat a lunch set served piece by piece",
+    "Try the chef-chosen seasonal course"
+   ],
+   "visit": "1 hour",
+   "tip": "Use the annex at TRES Shinjuku 3-28-4; main store rebuilds to 2028",
+   "hours": "11:00–22:00; last order 21:00",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/tsunahachi",
+    "https://www.tunahachi.co.jp/store/53.html",
+    "https://www.tunahachi.co.jp/store/1.html"
+   ],
+   "lat": 35.690813,
+   "lon": 139.702045,
+   "coords": "https://www.tunahachi.co.jp/store/53.html"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kappō Nakajima",
+   "local": "新宿割烹中嶋",
+   "cat": "food",
+   "level": "some",
+   "why": "A basement kappō specializes in sardine dishes, with a lunch course from ¥6,050 and a kaiseki dinner from ¥12,100.",
+   "do": [
+    "Eat the sardine lunch course",
+    "Take the seasonal kaiseki dinner course"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Closed Sundays, Mondays and holidays; check the calendar before booking",
+   "sources": [
+    "http://www.shinjyuku-nakajima.com/eigyou.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+    "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
+   ],
+   "lat": 35.6902146,
+   "lon": 139.703962,
+   "coords": "https://www.openstreetmap.org/node/4385167594"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shinjuku Batting Center",
+   "local": "新宿バッティングセンター",
+   "cat": "entertainment",
+   "level": "some",
+   "lat": 35.696647,
+   "lon": 139.704418,
+   "coords": "https://www.openstreetmap.org/node/4676390701",
+   "why": "Old-school Kabukichō batting cages, around since the 1970s, offer speeds from 70 to 130 km/h plus a cage for pitching practice.",
+   "do": [
+    "Swing at pitches in the batting cages",
+    "Pick a cage speed from 70 to 130 km/h",
+    "Try the pitching practice cage"
+   ],
+   "visit": "30–60 min",
+   "tip": "Start at a slow cage speed; serious hitters take the fastest",
+   "fee": "¥300 per turn of pitches",
+   "sources": [
+    "https://tokyocheapo.com/place/shinjuku-batting-center/",
+    "https://tokyocheapo.com/entertainment/things-to-do-in-kabukicho/"
+   ]
+  },
+  {
+   "id": "Q11524018",
+   "verdict": "worth",
+   "cat": "museum",
+   "why": "An old schoolhouse holds wooden toys, play houses and hands-on exhibits that adults can enjoy with children.",
+   "do": [
+    "Play with wooden toys in schoolrooms",
+    "Explore small play houses",
+    "Join hands-on toy exhibits"
+   ],
+   "visit": "1–2 hours",
+   "hours": "10:00–16:00; closed Thu",
+   "fee": "¥500 per child, ¥700 per adult",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ],
+   "name": "Tokyo Toy Museum",
+   "local": "東京おもちゃ美術館",
+   "level": "rich"
+  },
+  {
+   "id": "Q3126680",
+   "verdict": "worth",
+   "cat": "religious",
+   "why": "A shrine for entertainers at the edge of Kabukichō holds flea markets and the November Tori-no-Ichi fair.",
+   "do": [
+    "Browse weekend flea-market stalls",
+    "See Tori-no-Ichi stalls in November",
+    "Rest in the precincts off Kabukichō"
+   ],
+   "best": "November for Tori-no-Ichi",
+   "visit": "30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku",
+    "https://en.wikipedia.org/wiki/Hanazono_Shrine",
+    "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html"
+   ],
+   "name": "Hanazono Shrine",
+   "local": "花園神社",
+   "level": "some"
+  },
+  {
+   "id": "Q14862239",
+   "verdict": "worth",
+   "name": "Japan National Stadium",
+   "local": "国立競技場",
+   "cat": "entertainment",
+   "why": "Stadium tours walk the track and locker rooms of the Tokyo 2020 main stadium, designed by Kengo Kuma.",
+   "do": [
+    "Walk the track and locker rooms on a tour",
+    "See Olympic torch and podium displays"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Check the latest tour schedule on the website before going.",
+   "sources": [
+    "https://www.timeout.com/tokyo/news/you-can-now-visit-the-japan-national-stadium-041322",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q6631448",
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
+  },
+  {
+   "id": "Q11418909",
+   "verdict": "worth",
+   "cat": "religious",
+   "why": "A red Bishamonten temple on the Kagurazaka slope has been a town symbol since the 18th century.",
+   "do": [
+    "Start a Kagurazaka walk at the red temple",
+    "Make a wish for shopping luck",
+    "Look up the slope toward Akagi Shrine"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/central-tokyo/kagurazaka/index.html"
+   ],
+   "name": "Zenkoku-ji Temple",
+   "local": "善國寺",
+   "level": "look"
+  }
+ ]
+}

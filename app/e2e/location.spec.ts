@@ -6,12 +6,14 @@ const centre = () => window.__wander.map!.getCenter().toArray();
 test.describe("location already allowed, in Tokyo", () => {
   test.use({ geolocation: { latitude: 35.664, longitude: 139.7 }, permissions: ["geolocation"] });
 
-  test("the dot shows at launch without moving the map, and places sort nearest first", async ({ page }) => {
+  test("the dot shows at launch without moving the map, and the list leads with the nearest place", async ({ page }) => {
     await page.goto("/#/tokyo");
     await expect.poll(() => page.evaluate(dotShown), { message: "location dot at launch", timeout: 30_000 }).toBe(true);
     const [lon, lat] = await page.evaluate(centre);
     expect([lon.toFixed(2), lat.toFixed(2)], "camera stays on the city view").toEqual(["139.75", "35.68"]);
-    await expect(page.getByRole("button", { name: "Nearest" })).toHaveAttribute("aria-pressed", "true");
+    // No sort toggle: located means nearest-first, with the walk shown on the row.
+    await expect(page.getByRole("button", { name: "Nearest" })).toHaveCount(0);
+    await expect(page.locator(".explore .place-row").first()).toContainText(/min walk|km/, { timeout: 15_000 });
   });
 });
 

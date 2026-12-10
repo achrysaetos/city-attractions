@@ -1,9 +1,12 @@
 /**
  * Each generated city file is served as two: the pins file carries what the first view reads (pins,
- * list rows, search, filters), about 40% of the bytes, and the details file carries the rest for the
- * place card. The split runs at build time (vite.config.ts), so public/data stays one file per city.
+ * list rows, search, filters), and the details file carries the rest for the place card. `aka` is in
+ * the pins file even though no pin draws it: without it search could not find a place by an alias
+ * until the details file arrived. Tokyo's pins grow 71.1 -> 89.6 KB gzip in dist (measured
+ * 2026-12-09); Shanghai +9.0 KB, Kyoto +6.7 KB. The split runs at build time (vite.config.ts), so public/data
+ * stays one file per city.
  */
-export const PIN_FIELDS = ["id", "name", "local", "lat", "lon", "cat", "tier", "rank", "img"] as const;
+export const PIN_FIELDS = ["id", "name", "local", "aka", "lat", "lon", "cat", "tier", "rank", "img"] as const;
 
 type Row = Record<string, unknown>;
 

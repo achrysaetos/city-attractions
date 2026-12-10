@@ -79,7 +79,6 @@ def fetch_entities(qids, langs):
                 "website": (claim_ids(e, "P856") or [None])[0],
                 "since": claim_time(e, "P1619") or claim_time(e, "P571"),
                 "height": claim_amount(e, "P2048"),
-                "commons_cat": (claim_ids(e, "P373") or [None])[0],
                 "part_of": claim_ids(e, "P361"),
             }
     return out

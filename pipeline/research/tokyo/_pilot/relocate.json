@@ -1,0 +1,104 @@
+[
+ {
+  "area": "minato",
+  "name": "Daigo",
+  "local": "精進料理醍醐",
+  "reason": "Michelin-starred shojin kaiseki in Atago is a rarefied vegetarian dining experience, though the listed coordinates point about 10km away in Nakano."
+ },
+ {
+  "area": "shibuya",
+  "name": "Tamawarai",
+  "local": "玉笑",
+  "reason": "A Michelin-starred soba counter in Jingumae that is a destination meal, although the map pin is in Shimokitazawa about 3 km away."
+ },
+ {
+  "area": "shibuya",
+  "name": "Murugi",
+  "local": "ムルギー",
+  "reason": "Beloved Shibuya curry institution serving egg curry since 1951, but the coordinates point to a same-named spot in Adachi far from Shibuya."
+ },
+ {
+  "area": "shibuya",
+  "name": "Tokyu Foodshow Shibuya",
+  "local": "東急フードショー",
+  "reason": "Excellent depachika food halls in Shibuya Station worth grazing when in Shibuya."
+ },
+ {
+  "area": "shibuya",
+  "name": "Buri",
+  "local": "立喰酒場ぶり",
+  "reason": "Standing-bar sake tasting from a wall of regional one-cup bottles in Ebisu is a superb local drinking experience, though the pin sits far south of the bar."
+ },
+ {
+  "area": "shinagawa-meguro-ota",
+  "name": "Tonki",
+  "local": "とんかつ とんき 目黒本店",
+  "reason": "Iconic Meguro tonkatsu house since 1939 worth queueing for but the pin is kilometres east of Shimomeguro"
+ },
+ {
+  "area": "shinagawa-meguro-ota",
+  "name": "Edo Koji",
+  "local": "江戸小路",
+  "reason": "Edo-themed restaurant street inside Haneda Terminal 3 that is handy for an airport meal but not a Tokyo destination and the pin is in Ichikawa instead"
+ },
+ {
+  "area": "shinjuku",
+  "name": "Tempura Shinjuku Tsunahachi",
+  "local": "天ぷら新宿つな八 総本店 別館",
+  "reason": "Classic tempura counter experience at the Shinjuku main-store Tsunahachi."
+ },
+ {
+  "area": "shinjuku",
+  "name": "Kappō Nakajima",
+  "local": "新宿割烹中嶋",
+  "reason": "Acclaimed Shinjuku kappo lunch and dinner courses worth booking but the pin sits far west of its Shinjuku address"
+ },
+ {
+  "area": "taito",
+  "name": "Umezono",
+  "local": "甘味処梅園",
+  "reason": "Historic Asakusa sweet shop founded in 1854, worth a stop for awa-zenzai and anmitsu in Asakusa, but the pin is in Kiyose far from the shop."
+ },
+ {
+  "area": "tama-east",
+  "name": "Ishii",
+  "local": "もつやき処い志井本店",
+  "reason": "A beloved Chofu motsu-yaki izakaya founded in 1950 and clearly worth eating at when nearby, although the map pin sits in Shin-Koiwa roughly 20 km from the actual shop by Chofu Station."
+ },
+ {
+  "area": "tama-west",
+  "name": "Tamagawaya",
+  "local": "玉川屋",
+  "reason": "110-year-old handmade soba shop in Mitake Honcho, Ome; great lunch if hiking Mitake, though the pin is about 850m off."
+ },
+ {
+  "area": "tama-west",
+  "name": "Tsuru-Tsuru Onsen",
+  "local": "つるつる温泉",
+  "reason": "Famous silky-smooth-water onsen with a restaurant in Hinode, worth a west-Tokyo bathing day trip."
+ },
+ {
+  "area": "chiyoda",
+  "name": "Yon",
+  "local": "肆",
+  "reason": "pin was on a different place, or the place moved"
+ },
+ {
+  "area": "toshima-kita-itabashi-nerima",
+  "name": "Chanoma",
+  "local": "チャノマ",
+  "reason": "pin was on a different place, or the place moved"
+ },
+ {
+  "area": "tama-east",
+  "name": "Kitaro Chaya",
+  "local": "鬼太郎茶屋",
+  "reason": "pin was on a different place, or the place moved"
+ },
+ {
+  "area": "nakano-suginami",
+  "name": "Soleil Kissaten",
+  "local": "それいゆ",
+  "reason": "pin was on a different place, or the place moved"
+ }
+]

@@ -1,0 +1,364 @@
+{
+ "city": "shanghai",
+ "area": "qingpu",
+ "places": [
+  {
+   "id": "Q198220",
+   "verdict": "essential",
+   "name": "Zhujiajiao Ancient Town",
+   "local": "朱家角古镇",
+   "cat": "neighborhood",
+   "why": "Canal town of 36 stone bridges and nine old streets lined with Ming and Qing houses, centred on Fangsheng Bridge, Shanghai's largest five-arch stone bridge.",
+   "do": [
+    "Ride a black-awning boat along the canals",
+    "Stroll North Street and snack as you go",
+    "Cross Fangsheng Bridge and stay for sunset lanterns"
+   ],
+   "best": "Early morning or after dark, when day-trippers have gone",
+   "visit": "3–4 hours",
+   "tip": "Side streets off Bei Dajie and Dongjing Jie stay quiet when the main streets are packed.",
+   "hours": "Attractions usually 8:30–17:00",
+   "fee": "Free entry to town; sights ticketed",
+   "img": "Zhujiajiao_canal_1_(cropped).JPG",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
+    "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
+    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q10867798",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Dream of the Red Chamber theme garden by Dianshan Lake in Qingpu; a kitschy replica, only for fans or a Qingpu day."
+  },
+  {
+   "id": "Q2665600",
+   "verdict": "skip",
+   "skip": "judged not worth it: The pin is open lake water; visitors actually use the Zhujiajiao and Oriental Land shores."
+  },
+  {
+   "id": "Q28416029",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Peaceful classical garden in Qingpu, worth it only combined with a Qingpu or Zhujiajiao outing."
+  },
+  {
+   "id": "w67020913",
+   "verdict": "worth",
+   "name": "Zhujiajiao North Street",
+   "local": "朱家角北大街",
+   "cat": "neighborhood",
+   "why": "About a kilometre of old houses along the canal in Zhujiajiao, from Fangsheng Bridge to the Handicraft Exhibition Hall, with shops and stalls making it the main walk of the old town.",
+   "do": [
+    "Stroll the full kilometre from Fangsheng Bridge",
+    "Eat braised pork and rice dumplings along the street",
+    "Browse canal-side shops and old houses"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q61965427",
+   "verdict": "skip",
+   "skip": "judged not worth it: The West Bund hangar museum moved to Panlong Tiandi in Qingpu in May 2023 — there is no Yuz Museum at these West Bund coordinates any more."
+  },
+  {
+   "id": "wv:qingpumuseum",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: General local history museum in Qingpu town, minor unless you are exploring Qingpu."
+  },
+  {
+   "id": "Q63170470",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small Guanyin temple in Zhujiajiao, a quiet pause while exploring the water town."
+  },
+  {
+   "id": "w888009889",
+   "verdict": "gem",
+   "name": "Qingxi Country Park",
+   "local": "青西郊野公园",
+   "cat": "nature",
+   "why": "A wetland country park built around a sunken dawn redwood forest standing in water, which turns gold in late autumn and early winter.",
+   "do": [
+    "Walk the boardwalk through the sunken forest",
+    "Watch redwoods turn gold standing in water",
+    "Look for birds from lakeside blinds"
+   ],
+   "best": "Late autumn to early winter, for redwoods in water",
+   "visit": "Half a day",
+   "tip": "Arrive by bus from Xicen station, the park's nearest metro stop.",
+   "fee": "Free entry",
+   "img": "上海郊野水杉林.jpg",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
+    "https://www.smartshanghai.com/articles/advertorial/brand-studio-sams-club-make-a-day-trip-out-of-it",
+    "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:kezhiyuan",
+   "verdict": "worth",
+   "name": "Kezhi Garden",
+   "local": "课植园",
+   "cat": "nature",
+   "why": "The largest manor-style garden in Zhujiajiao, built from 1912 in a mix of Chinese and European styles, with ponds, pavilions and a five-storey tower.",
+   "do": [
+    "Wander ponds, pavilions and the zigzag bridge",
+    "See the lion pavilion and five-storey tower",
+    "Browse the main hall, garden and artificial hill"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Hexin Garden next door holds antiques and draws far fewer visitors.",
+   "hours": "Usually 8:30–17:00",
+   "img": "Upside_Down_Lion_Pavilion_in_Kezhi_Garden.jpg",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
+    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
+    "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html",
+    "https://www.smartshanghai.com/articles/travelsightseeing/outbound-the-hermits-guide-to-zhujiajiao"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "n4415804093",
+   "verdict": "skip",
+   "skip": "judged not worth it: Seasonal loquat-picking farm and hostel in far Qingpu, not a traveller destination out of season."
+  },
+  {
+   "id": "Q18192727",
+   "verdict": "skip",
+   "dup": "w496387121"
+  },
+  {
+   "id": "w1068925388",
+   "verdict": "skip",
+   "skip": "Local neighbourhood park garden"
+  },
+  {
+   "id": "w421592420",
+   "verdict": "skip",
+   "dup": "w888009889"
+  },
+  {
+   "id": "Q41896",
+   "verdict": "skip",
+   "skip": "Buried tombs under a mound in farmland"
+  },
+  {
+   "id": "Q85885230",
+   "verdict": "skip",
+   "skip": "Mostly buried port site spread across villages"
+  },
+  {
+   "id": "n11934664874",
+   "verdict": "skip",
+   "skip": "judged not worth it: Memorial hall to former leader Chen Yun in his Liantang hometown in Qingpu — a biography/pilgrimage site with little for a general traveller."
+  },
+  {
+   "id": "wv:thetowngodtemple",
+   "verdict": "skip",
+   "dup": "Q134613489"
+  },
+  {
+   "id": "w984845908",
+   "verdict": "worth",
+   "name": "Baihe Strawberry Industrial Park",
+   "local": "白鹤草莓产业园",
+   "cat": "food",
+   "why": "Baihe town, a strawberry-growing area of 6,000 mu, opens more than 70 greenhouses for picking red and white berries from December to May.",
+   "do": [
+    "Pick strawberries from raised racks",
+    "Taste red and white varieties straight from the vine",
+    "Compare six varieties grown in the greenhouses"
+   ],
+   "best": "December to early May, the picking season",
+   "visit": "1–2 hours",
+   "tip": "Weekends draw about 300 pickers a day, so weekdays are quieter.",
+   "sources": [
+    "https://mp.weixin.qq.com/s/ZW2ryIhtmRZl5yuui6Pwqw"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "w1288645008",
+   "verdict": "skip",
+   "skip": "Minor local church with nothing distinctive"
+  },
+  {
+   "id": "w496387121",
+   "verdict": "skip",
+   "skip": "judged not worth it: Archaeological site museum for Songze culture in Qingpu — important to specialists, mostly display cases and ruins for everyone else."
+  },
+  {
+   "id": "w531432744",
+   "verdict": "skip",
+   "skip": "Farmhouse restaurant and garden centre"
+  },
+  {
+   "id": null,
+   "qid": "Q13728369",
+   "verdict": "worth",
+   "name": "Panlong Tiandi",
+   "local": "蟠龙天地",
+   "cat": "neighborhood",
+   "lat": 31.19132,
+   "lon": 121.27314,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q61965427.json",
+   "why": "A revived Jiangnan town by Panlong waterways, mixing restored Ming and Qing buildings and ten historic bridges with shops, cafés and the Yuz Museum.",
+   "do": [
+    "Stroll restored lanes, bridges and waterside shops",
+    "Drink coffee in a cafe in a restored house",
+    "Browse craft markets in the old lanes"
+   ],
+   "best": "At night, when the restored town is lit",
+   "visit": "2–3 hours",
+   "tip": "Pair the lanes with Yuz Museum, at the same Panding Road address.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20240823/073fc55cc65043deaf99220090afac0f.html",
+    "https://www.meet-in-shanghai.net/en/qingpu-district/panlong-tiandi-626847/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hemu Water Street",
+   "local": "和睦水街",
+   "cat": "neighborhood",
+   "gcj": [
+    31.1595746,
+    121.2381188
+   ],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/142155557.html",
+   "why": "A 300-metre riverside village street where more than 20 cafes, restaurants, book bars and teahouses line both banks of the Xujing River in Hemu village.",
+   "do": [
+    "Drink tea in a courtyard teahouse by the river",
+    "Eat at refined riverside restaurants on the street",
+    "Stroll to book bars and cafes along both banks"
+   ],
+   "best": "Spring, for rapeseed flowers by the old village houses",
+   "tip": "Find it at 195 Hemu Road in Zhaoxiang town, near Bailian Outlets",
+   "sources": [
+    "https://www.shqp.gov.cn/english/news2023/20250311/1273543.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20261009/990fd12831dd4fd5a91dbd9c6e34d40c.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20240510/04640d0503c242019bc5c7381ea9e0b6.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Art-M Cultural and Creative Industry Park",
+   "local": "阿特麦文化创意产业园",
+   "cat": "entertainment",
+   "gcj": [
+    30.977851,
+    121.032026
+   ],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/5706261.html",
+   "why": "A creative park in converted factory buildings in Liantang town that hosts intangible heritage workshops, farming experiences and exhibitions.",
+   "do": [
+    "Join an intangible heritage workshop in the park",
+    "Browse exhibitions across the factory park courtyards",
+    "Try a farming experience in the park grounds"
+   ],
+   "tip": "Find it at 39 Lane 6186 Laozhufeng Road in Liantang town",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261009/990fd12831dd4fd5a91dbd9c6e34d40c.html",
+    "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11078914",
+   "verdict": "worth",
+   "name": "Fangsheng Bridge",
+   "local": "放生桥",
+   "cat": "historic",
+   "why": "A 70-metre five-arch stone bridge built by a monk in 1571, with eight dragons carved around a pearl on its central arch.",
+   "do": [
+    "Cross the five arches over the Dianpu River",
+    "Watch boats pass beneath the bridge",
+    "Stay at sunset as lanterns light the river"
+   ],
+   "best": "At sunset, when lanterns light the river",
+   "visit": "30 min",
+   "tip": "The bridge has no railings at the top, so keep to the centre crossing.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
+    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
+    "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "wv:qingdynastypostoffice",
+   "verdict": "worth",
+   "name": "Qing Dynasty Post Office",
+   "local": "大清邮局",
+   "cat": "museum",
+   "why": "A 1903 post office said to be China's best-preserved Qing post office, with old Shanghai postcards, bamboo letters and bronze mailboxes still used outside.",
+   "do": [
+    "Make a postcard with a vintage postmark",
+    "See old Shanghai postcards and bamboo letters",
+    "Post a letter in the bronze mailboxes outside"
+   ],
+   "visit": "30 min",
+   "tip": "The interior is small, so combine it with the canalside walk nearby.",
+   "fee": "Free",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
+    "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
+    "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q6395154",
+   "verdict": "worth",
+   "name": "Oriental Land",
+   "local": "东方绿舟",
+   "cat": "entertainment",
+   "why": "A lakeside park for families built around a full-scale simulated aircraft carrier and a real submarine that visitors can board.",
+   "do": [
+    "Board the simulated aircraft carrier",
+    "Tour a decommissioned naval submarine",
+    "Pedal a boat on the lake at the aquatic area"
+   ],
+   "best": "Spring or autumn, when weather is comfortable",
+   "visit": "Half a day",
+   "tip": "The aircraft carrier is the main draw; other areas suit families with children.",
+   "hours": "8:30–16:30",
+   "fee": "¥50",
+   "img": "Gate_of_Oriental_Land.jpg",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oriental_Land_(Qingpu)",
+    "https://www.travelchinaguide.com/attraction/shanghai/oriental-land.htm",
+    "https://www.smartshanghai.com/articles/activities/hey-check-out-this-friggin-aircraft-carrier-out-by-zhujiazhao"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q134613489",
+   "verdict": "worth",
+   "name": "Zhujiajiao Town God Temple",
+   "local": "朱家角城隍庙",
+   "cat": "religious",
+   "why": "A working Daoist temple on Caohe Street whose 1881 opera stage carries a spiral ceiling of 160 bracket sets, called the finest dougong in Jiangnan.",
+   "do": [
+    "See the opera stage and its spiral bracket ceiling",
+    "Step into the main hall on Caohe Street",
+    "Look for the rockery pond and plum pavilion"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
+    "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E8%A7%92%E5%9F%8E%E9%9A%8D%E5%BA%99"
+   ],
+   "level": "some"
+  }
+ ]
+}

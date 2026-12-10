@@ -1,0 +1,870 @@
+[
+  {
+    "id": "Q894641",
+    "name": "Shanghai Chenshan Botanical Garden",
+    "verdict": "yes",
+    "reason": "At 207 hectares with Chenshan Hill and the quarry lake garden, it is Shanghai's grandest botanical day out.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/上海辰山植物园"
+    ]
+  },
+  {
+    "id": "Q27967278",
+    "name": "Former Site of the Provisional Government of the Republic of Korea",
+    "verdict": "meh",
+    "reason": "A small shikumen-lane memorial to Korea's provisional government, interesting if passing Madang Road but not a standalone trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/大韩民国临时政府旧址_(上海)"
+    ]
+  },
+  {
+    "id": "Q67933012",
+    "name": "Chen Guichun Residence",
+    "verdict": "meh",
+    "reason": "The former Chen residence by Lujiazui Central Green now houses the niche Wu Changshuo Memorial, worth a pop-in only if already in the park.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/陈桂春住宅"
+    ]
+  },
+  {
+    "id": "Q23804",
+    "name": "Broadway Mansions",
+    "verdict": "meh",
+    "reason": "An iconic 1934 Bund-front hotel to admire on a Bund walk, but there is no visitor interior.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broadway_Mansions"
+    ]
+  },
+  {
+    "id": "Q56051945",
+    "name": "Liu Haisu Art Museum",
+    "verdict": "meh",
+    "reason": "A respected Changning museum of Liu Haisu and Hai School painting, worth it for modern Chinese art fans rather than general travellers.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/刘海粟美术馆"
+    ]
+  },
+  {
+    "id": "Q1051293",
+    "name": "Shanghai Museum",
+    "verdict": "meh",
+    "reason": "The permanent collection moved to Shanghai Museum East in 2024, and People's Square now shows only the ticketed Americas blockbuster until November 2027.",
+    "closed": true,
+    "wrong_place": false,
+    "sources": [
+      "https://www.travelchinaguide.com/attraction/shanghai/museum-people-square.htm",
+      "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/I00005021"
+    ]
+  },
+  {
+    "id": "Q11078482",
+    "name": "Shanghai Jewish Refugees Museum",
+    "verdict": "yes",
+    "reason": "A powerful, focused museum in the former Tilanqiao ghetto synagogue, one of Shanghai's most meaningful small museums.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shanghai_Jewish_Refugees_Museum"
+    ]
+  },
+  {
+    "id": "w984845908",
+    "name": "Baihe Strawberry Industrial Park",
+    "verdict": "yes",
+    "reason": "In China's strawberry capital, pick-your-own greenhouses run from November to May, a classic winter family outing.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://api.openstreetmap.org/api/0.6/way/984845908",
+      "https://nyncw.sh.gov.cn/tpxw/20251209/a9f6e804223046e9ac113e62c6394b4c.html"
+    ]
+  },
+  {
+    "id": "Q15909822",
+    "name": "Fuzhou Road",
+    "verdict": "yes",
+    "reason": "Shanghai's old cultural street of bookshops, calligraphy and stationery stores makes a great browsing walk between People's Square and the Bund.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/福州路_(上海)"
+    ]
+  },
+  {
+    "id": "wv:shanghaiceramicscienceandartmuseum",
+    "name": "Shanghai Ceramic Science and Art Museum",
+    "verdict": "meh",
+    "reason": "A small Baoshan community museum with bookable pottery throwing, fun if already in Baoshan but not worth a special trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html"
+    ]
+  },
+  {
+    "id": "wv:kezhiyuan",
+    "name": "Kezhi Garden",
+    "verdict": "yes",
+    "reason": "The tranquil Ma-family manor garden of 1912 is Zhujiajiao's best quiet escape from its crowded main street.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.zhujiajiao.com/cn/questions"
+    ]
+  },
+  {
+    "id": "Q11124225",
+    "name": "Wukang Road",
+    "verdict": "yes",
+    "reason": "The former French Concession's prettiest tree-lined walk, past Wukang Mansion to cafés and boutiques.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wukang_Road"
+    ]
+  },
+  {
+    "id": "w1395127231",
+    "name": "Xinzhuang Plum Garden",
+    "verdict": "meh",
+    "reason": "A plum-blossom corner of Xinzhuang Park, lovely in January and February and ordinary the rest of the year.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://api.openstreetmap.org/api/0.6/way/1395127231",
+      "https://zh.wikipedia.org/wiki/莘庄公园"
+    ]
+  },
+  {
+    "id": "Q131469234",
+    "name": "Green Hill",
+    "verdict": "meh",
+    "reason": "A terraced green-roof café building on Yangpu Binjiang with river-view walkways, pleasant on a Binjiang stroll but not a destination.",
+    "closed": false,
+    "wrong_place": true,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/绿之丘",
+      "https://www.archdaily.cn/cn/934527/lu-zhi-qiu-yuan-zuo-she-ji-gong-zuo-shi"
+    ]
+  },
+  {
+    "id": "Q10932356",
+    "name": "Gutzlaff Signal Tower",
+    "verdict": "meh",
+    "reason": "The Bund's 1907 weather-signal tower is a landmark to spot at the south end of the promenade, with nothing inside to visit.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gutzlaff_Signal_Tower"
+    ]
+  },
+  {
+    "id": "w888009889",
+    "name": "Qingxi Country Park",
+    "verdict": "yes",
+    "reason": "A vast wetland country park in Jinze with boardwalks through a water forest, a proper weekend escape.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/上海青西郊野公园"
+    ]
+  },
+  {
+    "id": "Q7236419",
+    "name": "Power Station of Art",
+    "verdict": "yes",
+    "reason": "Free contemporary exhibitions inside a former Huangpu-side power station, home of the Shanghai Biennale.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Power_Station_of_Art"
+    ]
+  },
+  {
+    "id": "Q23161",
+    "name": "Moller Villa",
+    "verdict": "meh",
+    "reason": "A storybook Gothic-Tudor villa on Shanxi South Road that is now a hotel, best admired from the street on a French Concession walk.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moller_Villa"
+    ]
+  },
+  {
+    "id": "Q15920173",
+    "name": "Wujiang Road",
+    "verdict": "yes",
+    "reason": "Central Jing'an's famous snack street by Jing'an Temple, where you can graze on shengjian, skewers and bubble tea.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/吴江路",
+      "https://www.shanghaitourism.org/shanghai-street-food/"
+    ]
+  },
+  {
+    "id": "Q5510954",
+    "name": "Fuxing Park",
+    "verdict": "yes",
+    "reason": "The French Concession's rose garden where locals dance, sing and do morning exercise, a front-row seat to Shanghai life.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fuxing_Park"
+    ]
+  },
+  {
+    "id": "n11562464585",
+    "name": "Jiading Museum",
+    "verdict": "meh",
+    "reason": "Jiading's local-history museum and its Confucian Temple branches suit a Jiading old-town day, not a trip in themselves.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/嘉定博物馆"
+    ]
+  },
+  {
+    "id": "food:wuzhong-market",
+    "name": "Wuzhong Market",
+    "verdict": "yes",
+    "reason": "A curated food-and-lifestyle market hall at 318 Wulumuqi Middle Road, good for browsing, snacking and people-watching with young locals.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://m.search.naver.com/search.naver?query=%E4%B9%8C%E4%B8%AD%E5%B8%82%E9%9B%86+%E4%B8%8A%E6%B5%B7"
+    ]
+  },
+  {
+    "id": "Q15897605",
+    "name": "Chongming Confucian Temple",
+    "verdict": "meh",
+    "reason": "Chongming's historic temple-school complex in Chengqiao is worth a look only if already touring the island town.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/崇明学宫"
+    ]
+  },
+  {
+    "id": "wv:southbundfabricmarket",
+    "name": "South Bund Fabric Market",
+    "verdict": "yes",
+    "reason": "Three floors of tailors and fabric at 399 Lujiabang Road, where you can get measured and have clothes made in about two days.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikivoyage.org/wiki/Shanghai"
+    ]
+  },
+  {
+    "id": "Q15952046",
+    "name": "Minhang Museum",
+    "verdict": "meh",
+    "reason": "A district museum of Maqiao culture and folk instruments beside Qibao, interesting only if already in Qibao.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/闵行博物馆"
+    ]
+  },
+  {
+    "id": "Q841670",
+    "name": "Zhongshan Park",
+    "verdict": "meh",
+    "reason": "A big, pleasant Changning park in the old Jessfield Park grounds, nice if nearby but not worth crossing the city for.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zhongshan_Park_(Shanghai)"
+    ]
+  },
+  {
+    "id": "wv:laowaijie",
+    "name": "Laowaijie",
+    "verdict": "meh",
+    "reason": "The Hongmei Road expat eating-and-drinking strip by Hongqiao is handy if staying in Gubei and generic otherwise.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://m.search.naver.com/search.naver?query=site%3Asmartshanghai.com+Laowaijie"
+    ]
+  },
+  {
+    "id": "Q15925834",
+    "name": "Qian Xuesen Library & Museum",
+    "verdict": "meh",
+    "reason": "Qian Xuesen memorial halls inside Jiao Tong University compel space and modern-history fans, but are niche for everyone else.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/钱学森图书馆_(上海交通大学)"
+    ]
+  },
+  {
+    "id": "Q3274653",
+    "name": "Gongqing Forest Park",
+    "verdict": "yes",
+    "reason": "Shanghai's second-largest park is a real forest in Yangpu with camping, barbecue areas and lakes, a proper green day out.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gongqing_Forest_Park"
+    ]
+  },
+  {
+    "id": "n13649867901",
+    "name": "Lao Di Fang Mian Guan",
+    "verdict": "yes",
+    "reason": "A beloved Sinan Road noodle shop for benbang classics, although it only opens for breakfast and lunch.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://api.openstreetmap.org/api/0.6/node/13649867901",
+      "https://www.52hrtt.com/sh/n/w/info/G1764723869748"
+    ]
+  },
+  {
+    "id": "Q3542420",
+    "name": "Tushanwan Museum",
+    "verdict": "meh",
+    "reason": "A small Xujiahui museum about the Tushanwan orphanage's famed crafts, a niche add-on in the cathedral district.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/土山湾孤儿院"
+    ]
+  },
+  {
+    "id": "Q10942310",
+    "name": "Fengxian Museum",
+    "verdict": "meh",
+    "reason": "Fengxian's local-history museum in Nanqiao only merits a visit if already in far-south Fengxian.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/奉贤博物馆"
+    ]
+  },
+  {
+    "id": "Q847713",
+    "name": "Century Park",
+    "verdict": "yes",
+    "reason": "Pudong's largest park offers boating on its lake, ideal paired with the Science Museum or Shanghai Museum East when in Pudong.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Century_Park_(Shanghai)"
+    ]
+  },
+  {
+    "id": "Q6202198",
+    "name": "Jing'an Park",
+    "verdict": "meh",
+    "reason": "A tiny park opposite Jing'an Temple where older locals gather, a two-minute look rather than a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jing'an_Park"
+    ]
+  },
+  {
+    "id": "wv:newstarbathhousegubei",
+    "name": "New Star Bathhouse (Gubei)",
+    "verdict": "yes",
+    "reason": "One of Shanghai's longest-running old-school bathhouses in Minhang, the real local bathing ritual at the city's best-value prices.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://m.search.naver.com/search.naver?query=site%3Asmartshanghai.com+%22New+Star+%28Minhang%29%22"
+    ]
+  },
+  {
+    "id": "Q6802124",
+    "name": "Xujiahui Park",
+    "verdict": "meh",
+    "reason": "A pleasant park by Xujiahui Cathedral and the malls, fine for a sit-down nearby but nothing to cross town for.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xujiahui_Park"
+    ]
+  },
+  {
+    "id": "wv:speaklow",
+    "name": "Speak Low",
+    "verdict": "yes",
+    "reason": "Shanghai's legendary speakeasy cocktail bar at 579 Fuxing Middle Road, entered through a bar-tools shop with a hidden third floor.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://search.naver.com/search.naver?query=Speak+Low+Shanghai+bar"
+    ]
+  },
+  {
+    "id": "Q15046355",
+    "name": "Changfeng Park",
+    "verdict": "meh",
+    "reason": "A lakeside park in Putuo good for a paddle-boat hour, ordinary unless already in Changfeng.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Changfeng_Park"
+    ]
+  },
+  {
+    "id": "wv:huangpuriverferry",
+    "name": "Huangpu River Ferry",
+    "verdict": "yes",
+    "reason": "Ride the 2-yuan public ferry across the Huangpu like a commuter for the cheapest skyline view in Shanghai.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shanghai_Ferry",
+      "https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/474fc35ff5a54d51aeeb68b2cb981088.html"
+    ]
+  },
+  {
+    "id": "n6307549585",
+    "name": "A Niang Mian Guan",
+    "verdict": "no",
+    "reason": "The 33-year-old Sinan Road noodle institution closed in April 2026, so do not go.",
+    "closed": true,
+    "wrong_place": false,
+    "sources": [
+      "https://ep.shxwcb.com/2026/04/13/20260413-02-1_20260412232246.html"
+    ]
+  },
+  {
+    "id": "Q3581457",
+    "name": "Dongjiadu Cathedral",
+    "verdict": "meh",
+    "reason": "Shanghai's grand old Gothic Catholic cathedral in the old-city lanes is impressive outside and a working church inside.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/董家渡圣方济各沙勿略堂"
+    ]
+  },
+  {
+    "id": "wv:formerresidenceofchairmanmaotsetung",
+    "name": "Former Residence of Mao Zedong (1920)",
+    "verdict": "meh",
+    "reason": "Mao's 1920 lodgings survive as a lone two-storey house by Jing'an Kerry Centre, a passing glance rather than a visit.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/1920年毛泽东寓所旧址"
+    ]
+  },
+  {
+    "id": "Q1328025",
+    "name": "Yuyuan Garden",
+    "verdict": "yes",
+    "reason": "The classic Ming garden beside City God Temple is crowded and touristy but remains Shanghai's essential traditional garden.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yu_Garden"
+    ]
+  },
+  {
+    "id": "Q11359584",
+    "name": "Shanghai Film Park",
+    "verdict": "yes",
+    "reason": "Walk 1930s Shanghai film sets, ride the tram and catch immersive theatre in Songjiang on a half-day movie-lover trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "http://sh.people.com.cn/n2/2025/0513/c134768-41226180.html"
+    ]
+  },
+  {
+    "id": "Q4165412",
+    "name": "Soong Ching-ling's Former Residence",
+    "verdict": "meh",
+    "reason": "Soong Ching-ling's small Huaihai Road house and garden are charming on a street stroll, but niche otherwise.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/上海宋庆龄故居"
+    ]
+  },
+  {
+    "id": "Q18595959",
+    "name": "Songjiang Mosque",
+    "verdict": "meh",
+    "reason": "The Yuan-dynasty Songjiang Mosque in the old town is a quiet exterior look for history buffs already in Songjiang.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/松江清真寺"
+    ]
+  },
+  {
+    "id": "wv:peninsula1919",
+    "name": "Peninsula 1919",
+    "verdict": "meh",
+    "reason": "A creative-industry park in a former Baoshan cotton mill with cafés and offices, not worth a northern trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/华丰纱厂"
+    ]
+  },
+  {
+    "id": "wv:yunxiangtemple",
+    "name": "Yunxiang Temple",
+    "verdict": "meh",
+    "reason": "Nanxiang's main temple by the old town is peaceful, but only a stop on a Nanxiang xiaolongbao day.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/云翔寺"
+    ]
+  },
+  {
+    "id": "w100676642",
+    "name": "Minhang Sports Park",
+    "verdict": "meh",
+    "reason": "Minhang's large residents' sports park by Qibao is for locals' exercise, not visitors.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/闵行体育公园"
+    ]
+  },
+  {
+    "id": "wv:sugarbluemusicclub",
+    "name": "Sugar Blue Music Club",
+    "verdict": "meh",
+    "reason": "A blues memorabilia club and workshop space inside an artists' centre in Xinqiao, Minhang, only for blues fans with an event on.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://sugar-blue.com/sugar-blue-music-club-shanghai"
+    ]
+  },
+  {
+    "id": "Q10867684",
+    "name": "People's Park",
+    "verdict": "yes",
+    "reason": "The central park of morning dancers, teahouses and the weekend matchmaking corner offers pure local life.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/People's_Park_(Shanghai)"
+    ]
+  },
+  {
+    "id": "Q15904498",
+    "name": "Wangjiasha",
+    "verdict": "yes",
+    "reason": "The 1945 Nanjing West Road dim-sum legend is the place for huajuan, crab xiaolongbao and old-Shanghai snacks.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/王家沙点心店"
+    ]
+  },
+  {
+    "id": "Q15900117",
+    "name": "Waitanyuan",
+    "verdict": "yes",
+    "reason": "The Bund Source holds Shanghai's earliest colonial blocks by the creek mouth, a lovely architecture walk into the North Bund.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/外滩源"
+    ]
+  },
+  {
+    "id": "Q137653487",
+    "name": "West Bund Theatre",
+    "verdict": "yes",
+    "reason": "The new 1673-seat West Bund theatre opened in April 2025, so go for a musical or concert by the river.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/上海西岸大剧院",
+      "https://www.smartshanghai.com/"
+    ]
+  },
+  {
+    "id": "wv:fahuatangbao",
+    "name": "Fahua Tangbao",
+    "verdict": "yes",
+    "reason": "A destination soup-dumpling shop hidden in a Changning lane house at 503 Fahuazhen Road, although this pin sits about 1.5 kilometres northeast of the real shop.",
+    "closed": false,
+    "wrong_place": true,
+    "sources": [
+      "https://www.smartshanghai.com/articles/dining/the-list-unique-breakfast-spots"
+    ]
+  },
+  {
+    "id": "w71293433",
+    "name": "Zhapu Road Food Street",
+    "verdict": "yes",
+    "reason": "Reborn in 2024 as a 1930s film street with snack shops, a teahouse and Victory Cinema, it lets you eat inside Hongkou's movie past.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shanghai.gov.cn/nw4411/20240927/6e50980a9f2e455aa43b65934afea69b.html"
+    ]
+  },
+  {
+    "id": "Q1875153",
+    "name": "Qibao Ancient Town",
+    "verdict": "yes",
+    "reason": "A lively canal town in Minhang with bridges, markets and snacks, an easy metro day trip that is touristy but fun.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qibao"
+    ]
+  },
+  {
+    "id": "wv:wanlingteahouse",
+    "name": "Wan Ling Tea House",
+    "verdict": "yes",
+    "reason": "Book an English-language tea ceremony or class at this appointment-only teahouse near Jing'an Temple, based by Julu Road since 2023.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.wanlingteahouse.com/pages/shanghai-tea-house"
+    ]
+  },
+  {
+    "id": "Q10868014",
+    "name": "Shanghai Textile Museum",
+    "verdict": "meh",
+    "reason": "A free specialist museum of Shanghai's textile-mill history on the Suzhou Creek in Putuo, niche unless industrial history is your thing.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.meet-in-shanghai.net/cn/museums/shanghai-textile-museum-946871"
+    ]
+  },
+  {
+    "id": "wv:yunzhoucuriotown",
+    "name": "Yunzhou Curio Town",
+    "verdict": "yes",
+    "reason": "A sprawling antique mall at 88 Damuqiao Road where you can browse old books, coins and porcelain and haggle like a local collector.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://m.search.naver.com/search.naver?query=%E4%BA%91%E6%B4%B2%E5%8F%A4%E7%8E%A9%E5%9F%8E+%E4%B8%8A%E6%B5%B7"
+    ]
+  },
+  {
+    "id": "Q97395464",
+    "name": "Tank Shanghai",
+    "verdict": "yes",
+    "reason": "Contemporary art inside five converted oil tanks on the West Bund pairs perfectly with the riverfront art walk.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/上海油罐艺术中心"
+    ]
+  },
+  {
+    "id": "w1016002075",
+    "name": "Dongtan Wetland Park",
+    "verdict": "yes",
+    "reason": "Boardwalks, a birdwatching tower and sunrise over the Yangtze estuary at Chongming's east tip reward a migration-season trip.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.meet-in-shanghai.net/cn/attraction/dongtan-wetland-park-029994"
+    ]
+  },
+  {
+    "id": "Q15951155",
+    "name": "National Anthem Gallery",
+    "verdict": "meh",
+    "reason": "A small Yangpu museum on the March of the Volunteers, a patriotic-history niche worth a stop only if nearby.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/上海国歌展示馆"
+    ]
+  },
+  {
+    "id": "Q13694319",
+    "name": "Jinze Ancient Town",
+    "verdict": "meh",
+    "reason": "A quiet, lived-in water town in far-west Qingpu, best combined with Qingxi Country Park rather than visited for its bridges alone.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/金泽镇"
+    ]
+  },
+  {
+    "id": "n6796878152",
+    "name": "Wanshou Zhai",
+    "verdict": "yes",
+    "reason": "The Hongkou breakfast institution on Shanyin Road for xiaolongbao and wontons makes a perfect start to a Lu Xun Park morning.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://api.openstreetmap.org/api/0.6/node/6796878152",
+      "https://shanghaiscout.com/guides/shanghai-breakfast"
+    ]
+  },
+  {
+    "id": "wv:huangpurivercruise",
+    "name": "Huangpu River Cruise",
+    "verdict": "yes",
+    "reason": "Take the 45 to 60 minute Bund-to-Lujiazui loop, ideally at night, the classic way to see both skylines from the water.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/474fc35ff5a54d51aeeb68b2cb981088.html"
+    ]
+  },
+  {
+    "id": "n12074779376",
+    "name": "Mao Zedong Former Residence",
+    "verdict": "meh",
+    "reason": "Mao's 1924 shikumen lodgings in a Jing'an lane now form a tiny memorial, niche and quick rather than a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/上海毛泽东旧居"
+    ]
+  },
+  {
+    "id": "n8926588426",
+    "name": "Shanghai China Printing Museum",
+    "verdict": "meh",
+    "reason": "A hands-on printing museum in a Qingpu print park with bookable woodblock printing, worth it only on the west side or for book lovers.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shzhysmuseum.com/h-nd-737.html"
+    ]
+  },
+  {
+    "id": "n5056455522",
+    "name": "Wei Xiang Zhai",
+    "verdict": "yes",
+    "reason": "The tiny Yandang Road noodle legend established in 1935 is worth queuing for its sesame-peanut majiang noodles.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://api.openstreetmap.org/api/0.6/node/5056455522",
+      "https://m.ctrip.com/restaurant/detail/2/13698671.html"
+    ]
+  },
+  {
+    "id": "Q10867740",
+    "name": "Bund City Hall",
+    "verdict": "meh",
+    "reason": "The Bund's grandest bank building now houses Pudong Development Bank, a facade to admire on the promenade rather than a place to go inside.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/汇丰银行大楼_(上海)"
+    ]
+  },
+  {
+    "id": "r13745975",
+    "name": "Xisha National Wetland Park",
+    "verdict": "meh",
+    "reason": "A 6.8-kilometre boardwalk through Chongming's west wetlands is pleasant on a Chongming trip, but Dongtan is the bigger draw.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/西沙湿地"
+    ]
+  },
+  {
+    "id": "Q1142220",
+    "name": "Lu Xun Park",
+    "verdict": "yes",
+    "reason": "Hongkou's literary park with Lu Xun's tomb, singing locals and famed cherry blossom pairs well with Duolun Road and Wanshou Zhai.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lu_Xun_Park"
+    ]
+  },
+  {
+    "id": "wv:shouantempleandjinaohill",
+    "name": "Shou'an Temple and Jin'ao Hill",
+    "verdict": "meh",
+    "reason": "A 7-metre historic hill with a pagoda in Chengqiao, Chongming, is a minor stop if already in the county town.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/金鳌山"
+    ]
+  },
+  {
+    "id": "Q11139200",
+    "name": "Chenxiang Ge Temple",
+    "verdict": "meh",
+    "reason": "A small Guanyin temple in the old city near Yuyuan, worth dropping in for incense if already in the bazaar area.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/沉香阁"
+    ]
+  },
+  {
+    "id": "Q2371438",
+    "name": "Shanghai Botanical Garden",
+    "verdict": "yes",
+    "reason": "An 82-hectare working botanical garden with a famous penjing garden and glasshouse offers an easy flower-season morning by metro.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shanghai_Botanical_Garden"
+    ]
+  },
+  {
+    "id": "Q15915991",
+    "name": "Mengqing Museum",
+    "verdict": "no",
+    "reason": "The Suzhou River hall only admits pre-booked groups of ten or more on weekday mornings, so solo visitors cannot walk in.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://education.news.cn/20250430/8ffe71c358fa48659feb5bd4c46b482c/c.html"
+    ]
+  },
+  {
+    "id": "wv:jinhuaroadsnackstalls",
+    "name": "Jinhua Road Snack Stalls",
+    "verdict": "meh",
+    "reason": "Neighbourhood breakfast stalls on a Jing'an residential street are worth grabbing if passing early, not a destination.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://www.shanghaitourism.org/shanghai-breakfast-guide"
+    ]
+  },
+  {
+    "id": "Q855376",
+    "name": "Shanghai Science and Technology Museum",
+    "verdict": "yes",
+    "reason": "Reopened in February 2026 after a three-year renovation with hands-on science zones and giant-screen cinemas, a family favourite by Century Park.",
+    "closed": false,
+    "wrong_place": false,
+    "sources": [
+      "https://zh.wikipedia.org/wiki/上海科技馆"
+    ]
+  }
+]

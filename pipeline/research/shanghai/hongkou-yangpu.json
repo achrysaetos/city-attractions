@@ -1,0 +1,672 @@
+{
+ "city": "shanghai",
+ "area": "hongkou-yangpu",
+ "places": [
+  {
+   "id": "Q314645",
+   "verdict": "worth",
+   "name": "Shanghai Ghetto",
+   "local": "上海隔都",
+   "cat": "neighborhood",
+   "why": "Streets around the museum hold the lanes, cafes and plaques of the wartime refugee quarter, still lived in and walked daily.",
+   "do": [
+    "Walk the Zhoushan Road refugee-quarter lanes",
+    "Read the lane signs and memorial plaques",
+    "Stop at the cafe opposite the museum"
+   ],
+   "visit": "1-2 hours with the museum",
+   "tip": "Allow 30 to 60 minutes beyond the museum for the streets",
+   "sources": [
+    "https://www.smartshanghai.com/articles/travel-and-sightseeing/2021-jewish-museum",
+    "https://www.smartshanghai.com/venue/5003/Jewish_Refugee_Museum"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11078482",
+   "verdict": "worth",
+   "name": "Shanghai Jewish Refugees Museum",
+   "local": "上海犹太难民纪念馆",
+   "cat": "museum",
+   "why": "Surviving synagogue and expanded halls trace how 20,000 refugees reached Shanghai and lived in the Hongkou ghetto.",
+   "do": [
+    "Read refugee stories in the exhibition halls",
+    "Stand inside the restored Ohel Moshe synagogue",
+    "Find names on the courtyard memorial wall"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Last entry is 4pm, and the audio guide is Chinese only",
+   "hours": "Tue-Sun 9:00-17:00, closed Mon",
+   "fee": "¥20 adult",
+   "sources": [
+    "https://www.smartshanghai.com/venue/5003/Jewish_Refugee_Museum",
+    "https://www.smartshanghai.com/articles/travel-and-sightseeing/2021-jewish-museum",
+    "https://en.wikipedia.org/wiki/Shanghai_Jewish_Refugees_Museum"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q201773",
+   "verdict": "skip",
+   "skip": "Stadium, event viewing only"
+  },
+  {
+   "id": "Q3274653",
+   "verdict": "worth",
+   "name": "Gongqing Forest Park",
+   "local": "上海共青国家森林公园",
+   "cat": "nature",
+   "why": "A large wooded escape in northeast Yangpu with a lake, miniature train, rides and a long autumn colour season.",
+   "do": [
+    "Ride the miniature train through the woods",
+    "Take a pleasure boat out on the lake",
+    "Play mini-golf or bumper cars between rides"
+   ],
+   "best": "Autumn, for the changing leaves; spring mornings are cooler",
+   "visit": "Half a day",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Yangpu",
+    "https://www.shyp.gov.cn/shypq/myyp/20251204/495643.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q27826648",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w71293433",
+   "verdict": "worth",
+   "name": "Zhapu Road Food Street",
+   "local": "乍浦路美食街",
+   "cat": "food",
+   "img": "Street of Shanghai.jpg",
+   "why": "Shanghai's earliest food street has been remade as a film-era dining strip with old cinemas and small Shanghai eateries.",
+   "do": [
+    "Eat your way along the restaurant strip",
+    "Walk the film streetscape after dark",
+    "Spot Victory Cinema at the Haining Road corner"
+   ],
+   "best": "Evening, when the restaurants fill up",
+   "visit": "1 hour",
+   "sources": [
+    "https://www.shhk.gov.cn/xwzx/002008/002008040/20241006/e4f15fa1-db47-4a18-9fe2-1ed1ff4de5ab.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q1142220",
+   "verdict": "worth",
+   "name": "Lu Xun Park",
+   "local": "鲁迅公园",
+   "cat": "nature",
+   "why": "Lu Xun's tomb, a boating lake and hundreds of cherry trees sit in a park where locals sing, dance and play Go daily.",
+   "do": [
+    "Watch locals do tai chi by the lake at dawn",
+    "Rent a boat on the boating lake",
+    "Drink tea while regulars play Go nearby"
+   ],
+   "best": "Spring, for cherry blossom; early morning for local exercise",
+   "visit": "1-2 hours",
+   "tip": "The Lu Xun Museum sits inside the park",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lu_Xun_Park",
+    "https://en.wikivoyage.org/wiki/Shanghai/Hongkou",
+    "https://www.shanghai.gov.cn/hongkou/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q7338612",
+   "verdict": "skip",
+   "skip": "Stadium, enterable only for events"
+  },
+  {
+   "id": "Q15951155",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small Yangpu museum on the March of the Volunteers, a patriotic-history niche worth a stop only if nearby."
+  },
+  {
+   "id": "Q11056843",
+   "verdict": "gem",
+   "name": "1933 Old Millfun",
+   "local": "1933老场坊",
+   "cat": "architecture",
+   "why": "Spiral stairs, bridged walkways and umbrella columns turn a 1933 slaughterhouse into a concrete maze of cafes and studios.",
+   "do": [
+    "Climb the spiral stairs and bridge walkways",
+    "Browse the studios and galleries",
+    "Take coffee in a former slaughterhouse hall"
+   ],
+   "best": "Late afternoon, when light rakes through the walkways",
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1933_Old_Millfun",
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Hongkou"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q23170",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q97174005",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10873847",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Unique martial-arts museum at Shanghai University of Sport, but niche display cases for most travellers."
+  },
+  {
+   "id": "Q10868112",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small preserved house where Lu Xun lived in 1933-36 — meaningful for literature fans, but a look-around house museum for most travellers."
+  },
+  {
+   "id": "Q15709505",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Ex-power station is now a riverside heritage park, worth a pop-in only on a Yangpu Binjiang walk."
+  },
+  {
+   "id": "Q10867888",
+   "verdict": "skip",
+   "skip": "judged not worth it: Working district library, not a visitor attraction, and the pin sits about 5 km from the actual library."
+  },
+  {
+   "id": "Q23180",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Good museum for Lu Xun and literature fans inside Lu Xun Park; most travellers will prefer the park and Duolun Road itself."
+  },
+  {
+   "id": "n6796878152",
+   "verdict": "worth",
+   "name": "Wanshou Zhai",
+   "local": "万寿斋",
+   "cat": "food",
+   "why": "Since 1949 this tiny Shanyin Road shop has queues for hand-pinched pork xiaolongbao and three-delicacy wontons.",
+   "do": [
+    "Eat pork xiaolongbao while they are hot",
+    "Order three-delicacy wontons with the buns"
+   ],
+   "best": "Early morning, before the lunch queue builds",
+   "visit": "30 min",
+   "tip": "The old shop has six tables; lunchtime queues spill onto the street",
+   "sources": [
+    "https://www.shobserver.com/sgh/detail?id=4070041"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "w136796732",
+   "verdict": "worth",
+   "name": "Daxue Road",
+   "local": "大学路",
+   "cat": "food",
+   "why": "A 700-metre student street by Fudan and Tongji filled with small restaurants, stalls and late-night snacks.",
+   "do": [
+    "Graze along the student restaurant strip",
+    "Eat late-night snacks with university students",
+    "Browse the small shops and weekend stalls"
+   ],
+   "best": "Evening, when the food stalls open",
+   "visit": "1 hour",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250206/8999a928392847148bf0e0ca646d6002.html",
+    "https://www.shyp.gov.cn/shypq/myyp/20251204/495643.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Yangpu"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q129644027",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q130218266",
+   "verdict": "skip",
+   "skip": "Pocket neighbourhood park"
+  },
+  {
+   "id": "Q27826653",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q30136",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q10867766",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10872322",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q17370521",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny 1927 bookstore site in Hongkou tied to Lu Xun and Uchiyama — a five-minute literary stop on a Duolun Road walk, not a destination alone."
+  },
+  {
+   "id": "Q20984155",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood mosque"
+  },
+  {
+   "id": "Q55694010",
+   "verdict": "skip",
+   "skip": "Small lane memorial museum"
+  },
+  {
+   "id": "Q5315872",
+   "verdict": "gem",
+   "name": "Duolun Road",
+   "local": "多伦路",
+   "cat": "neighborhood",
+   "why": "Over 20 villas in British, French, Spanish and Chinese styles line 550 metres where Lu Xun and left-wing writers lived.",
+   "do": [
+    "Walk the L-shaped pedestrian street end to end",
+    "Visit the Left-Wing Writers Memorial Hall",
+    "Look for Hongde Church and the clock tower"
+   ],
+   "best": "Weekday mornings, before the street fills",
+   "visit": "1 hour",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20261019/f8161698f64043c89934ead771853a5b.html",
+    "https://en.wikipedia.org/wiki/Duolun_Road"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q10873908",
+   "verdict": "skip",
+   "skip": "Narrow industry museum"
+  },
+  {
+   "id": "Q10874084",
+   "verdict": "skip",
+   "skip": "Office building"
+  },
+  {
+   "id": "Q97346932",
+   "verdict": "skip",
+   "skip": "judged not worth it: Finance-industry museum run with the Shanghai Stock Exchange in the Pujiang Hotel — specialist displays, not set up as a general visitor attraction."
+  },
+  {
+   "id": "Q10924941",
+   "verdict": "skip",
+   "skip": "Bridge covered by North Bund walk"
+  },
+  {
+   "id": "w48505110",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quiet island park where the Huangpu meets the Yangtze, with Chiang Kai-shek's last Shanghai villa; an offbeat locals' spot."
+  },
+  {
+   "id": "w442978953",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w70915076",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w1069118321",
+   "verdict": "skip",
+   "skip": "Children's playground park"
+  },
+  {
+   "id": "Q10342035",
+   "verdict": "skip",
+   "skip": "Road covered by Yangpu Riverside walk"
+  },
+  {
+   "id": "wv:1933shanghai",
+   "verdict": "skip",
+   "dup": "Q11056843"
+  },
+  {
+   "id": "w49212455",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w136231470",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w264561679",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w71754423",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w68572486",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w177914584",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w49209531",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w449072575",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small Hongkou neighbourhood park, a green pause if you are already in the area rather than a destination."
+  },
+  {
+   "id": "wv:northbundandshikumenhouses",
+   "verdict": "worth",
+   "name": "North Bund",
+   "local": "北外滩",
+   "cat": "view",
+   "why": "The north-bank promenade faces the Bund and Lujiazui across the Huangpu, with shipyards, yacht marinas and sunset views.",
+   "do": [
+    "Ride the ferry at Gongping Road Pier",
+    "Walk the promenade toward the cruise terminal",
+    "Watch both riverbanks light up at sunset"
+   ],
+   "best": "Sunset into evening, when both banks light up",
+   "visit": "1-2 hours",
+   "tip": "Start at International Cruise Terminal station, exit 3",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261019/f8161698f64043c89934ead771853a5b.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html",
+    "https://www.meet-in-shanghai.net/en/guide/head-to-the-north-bund-to-collect-both-hidden-gems-and-popular-landmarks-in-one-go-480410",
+    "https://en.wikivoyage.org/wiki/Shanghai/Hongkou"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "n12075411493",
+   "verdict": "skip",
+   "dup": "Q1142220"
+  },
+  {
+   "id": "n9913893955",
+   "verdict": "skip",
+   "skip": "Marked former residence, exterior only"
+  },
+  {
+   "id": "w1208662450",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Niche vocational-skills museum in Yangpu; only for skills-competition fans or if already in Dongwaitan."
+  },
+  {
+   "id": "w225807023",
+   "verdict": "skip",
+   "skip": "Generic children's amusement park"
+  },
+  {
+   "id": "w615404527",
+   "verdict": "skip",
+   "skip": "Ticketed idol theatre performances"
+  },
+  {
+   "id": "n10738301981",
+   "verdict": "skip",
+   "skip": "Minor historic building, exterior only"
+  },
+  {
+   "id": "n5572455021",
+   "verdict": "skip",
+   "skip": "Residential apartment building"
+  },
+  {
+   "id": "w176715587",
+   "verdict": "skip",
+   "skip": "Sculpture in a shopping square"
+  },
+  {
+   "id": "w435088951",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w494546914",
+   "verdict": "skip",
+   "skip": "Residential apartment building"
+  },
+  {
+   "id": null,
+   "qid": "Q97193090",
+   "verdict": "gem",
+   "name": "Yangpu Riverside",
+   "local": "杨浦滨江公共空间",
+   "cat": "nature",
+   "lat": 31.255396,
+   "lon": 121.533146,
+   "coords": "https://www.openstreetmap.org/way/481557069",
+   "img": "Time Shipper.jpg",
+   "why": "A 5.5-kilometre south section of mills, waterworks and shipyards along the Huangpu is now a walking and cycling belt of industrial relics.",
+   "do": [
+    "Cycle the riverside path past old cranes",
+    "Cross the wooden pier beside the waterworks",
+    "Ride east to the power plant relic park"
+   ],
+   "best": "Morning or late afternoon, for river light and cooler air",
+   "visit": "Half a day",
+   "tip": "Metro ends are far apart; use a taxi at the power plant end",
+   "sources": [
+    "https://shanghaistorymap.com/walks/yangpu-riverside-walk/",
+    "https://www.meet-in-shanghai.net/en/yangpu-district/yangpu-riverfront-south-section-083832",
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/100ec92cb0ba4c36b24c5af1d2564715.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q136339151",
+   "verdict": "worth",
+   "name": "Royal Workshop of Chinese Brush and Ink",
+   "local": "笔墨宫坊",
+   "cat": "entertainment",
+   "gcj": [
+    31.303881,
+    121.551409
+   ],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/134723870.html",
+   "why": "Visitors can watch intangible-heritage brush and ink making, see historic tools, and make painting implements by hand.",
+   "do": [
+    "Watch craftspeople make brushes and ink",
+    "Make a brush or ink cake by hand"
+   ],
+   "visit": "1 hour",
+   "tip": "Combine with Gongqing Forest Park in the same northeast trip",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250206/8999a928392847148bf0e0ca646d6002.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Fantasy Bubble",
+   "local": "皂梦空间",
+   "cat": "entertainment",
+   "gcj": [
+    31.263572,
+    121.551436
+   ],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/25048920.html",
+   "why": "A former soap factory hall where visitors make soap by hand, try interactive installations and browse the soap products.",
+   "do": [
+    "Make your own soap in the workshop",
+    "Try the interactive art installations",
+    "Browse the soap products on display"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/100ec92cb0ba4c36b24c5af1d2564715.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Minghua Sugar Factory Warehouse",
+   "local": "明华糖厂仓库",
+   "cat": "museum",
+   "geocode": "明华糖厂仓库",
+   "why": "Art exhibitions fill a 1920s sugar warehouse whose steel roof truss and later I-beam frame show two building eras together.",
+   "do": [
+    "See the art exhibitions in the warehouse",
+    "Look up at the steel roof truss inside",
+    "Cycle in from the Yangpu riverside path"
+   ],
+   "visit": "30 min",
+   "tip": "Cyclists on the Yangpu riverside route are welcome to stop in",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/100ec92cb0ba4c36b24c5af1d2564715.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "The Inlet",
+   "local": "今潮八弄",
+   "cat": "neighborhood",
+   "geocode": "今潮八弄",
+   "why": "Eight alleys of shikumen houses and century-old buildings off North Sichuan Road, with the Shanghai Haipai Culture Center inside.",
+   "do": [
+    "Wander the eight shikumen alleys",
+    "See the exhibitions at the Haipai Culture Center",
+    "Look for the old Royal Hotel building"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "VUE Bar (Hyatt on the Bund)",
+   "cat": "entertainment",
+   "geocode": "上海外滩茂悦大酒店",
+   "why": "Rooftop bar on the 32nd and 33rd floors of the Hyatt on the Bund, with terrace views back across Suzhou Creek to the Bund row.",
+   "do": [
+    "Take a terrace table facing the Bund",
+    "Come for after-work cocktails",
+    "Stay for the night view of the riverside row"
+   ],
+   "best": "Evenings, for cocktails facing the Bund",
+   "visit": "1-2 hours",
+   "tip": "The terrace faces the Bund across the creek; pick a clear evening for the full row.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/3230/Vue_bar_-_Hyatt_on_the_Bund_shanghai",
+    "https://www.smartshanghai.com/listings/nightlife/rooftop-bar/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q10868085",
+   "verdict": "gem",
+   "name": "Shanghai Postal Museum",
+   "local": "上海邮政博物馆",
+   "cat": "museum",
+   "why": "A 1924 classical post office on Suzhou Creek pairs a grand marble hall with stamps, vehicles and postal history.",
+   "do": [
+    "Post a card from the working post office",
+    "Browse the stamp and postal vehicle displays",
+    "Admire the marble hall and clock tower"
+   ],
+   "best": "Wednesday, Thursday, Saturday or Sunday",
+   "visit": "1 hour",
+   "tip": "Enter from Beisuzhou Road Wed-Sat and Tiantong Road on Sundays",
+   "hours": "Wed, Thu, Sat, Sun 9:00-17:00",
+   "fee": "Free",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-MuseumsGalleries/20241203/6209dcae678c4c1382372f79209be2ac.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q23804",
+   "verdict": "worth",
+   "name": "Broadway Mansions",
+   "local": "百老汇大厦",
+   "cat": "architecture",
+   "img": "Shanghai Mansion.JPG",
+   "why": "A 1934 protected landmark on Beisuzhou Road, once a venue for state guests, anchors the Waibaidu Bridge corner of the North Bund.",
+   "do": [
+    "Look up at the tower from Waibaidu Bridge",
+    "Walk north from Astor House along Beisuzhou Road"
+   ],
+   "visit": "15-30 min exterior",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q55753050",
+   "verdict": "worth",
+   "name": "Shanghai International Fashion Center",
+   "local": "上海国际时尚中心",
+   "cat": "historic",
+   "why": "The largest sawtooth-roof factory halls in Shanghai, built for a textile mill in the 1920s and 1930s, now hold fashion shops by the river.",
+   "do": [
+    "Walk the sawtooth-roof factory halls",
+    "Browse the fashion outlets in the mill",
+    "Stroll the 300-metre riverside frontage"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/100ec92cb0ba4c36b24c5af1d2564715.html",
+    "https://www.shyp.gov.cn/shypq/myyp/20250314/476077.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Xiahai Temple",
+   "local": "下海庙",
+   "cat": "religious",
+   "img": "上海下海庙.jpg",
+   "why": "Yellow-walled fishermen's temple to the sea goddess, now a quiet Buddhist temple with a koi pond and vegetarian restaurant beside the old Jewish quarter.",
+   "do": [
+    "Burn incense in the front and back halls",
+    "Feed the koi in the release pond",
+    "Eat vegetarian dishes beside the temple"
+   ],
+   "visit": "1 hour",
+   "geocode": "下海庙",
+   "sources": [
+    "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/?page=2"
+   ],
+   "level": "rich"
+  }
+ ]
+}

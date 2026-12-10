@@ -1,0 +1,424 @@
+{
+ "city": "tokyo",
+ "area": "nakano-suginami",
+ "places": [
+  {
+   "id": "Q10856007",
+   "verdict": "essential",
+   "name": "Nakano Broadway",
+   "local": "中野ブロードウェイ",
+   "cat": "neighborhood",
+   "why": "A 1966 shopping complex turned collectibles maze, with a dozen Mandarake shops for manga, figures and retro goods on floors two and three.",
+   "do": [
+    "Browse Mandarake manga and figure shops on floors 2-3",
+    "Hunt vintage watches and retro audio gear",
+    "Eat in the alleys off Nakano Sun Mall"
+   ],
+   "best": "Weekday afternoons, from around noon when most shops open",
+   "visit": "2-3 hours",
+   "tip": "Individual shops keep their own hours and closing days, so some floors are quiet in the morning.",
+   "hours": "10:00-20:00",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/western-tokyo/nakano/index.html",
+    "https://www.japan-guide.com/e/e3069.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3180833",
+   "verdict": "gem",
+   "name": "Koenji",
+   "local": "高円寺",
+   "cat": "neighborhood",
+   "why": "Low-rise streets of vintage clothing shops, record stores, cheap izakaya and small live-music venues, with a temple cluster to the south.",
+   "do": [
+    "Browse vintage clothing shops on Look and Pal streets",
+    "Eat and drink in izakaya under the tracks",
+    "Catch a live show at a small live house"
+   ],
+   "best": "Afternoon shopping, then evening bars and live music",
+   "visit": "Half a day",
+   "tip": "Rapid Chuo trains skip Koenji on weekends, so the Chuo-Sobu local is the reliable train.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/western-tokyo/koenji/index.html",
+    "https://experience-suginami.tokyo/koenji/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11446931",
+   "verdict": "skip",
+   "dup": "Q11446930"
+  },
+  {
+   "id": "Q10934922",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A leafy local shrine in Suginami that is pleasant nearby but not a traveller destination."
+  },
+  {
+   "id": "Q10856006",
+   "verdict": "skip",
+   "dup": "Q10856007"
+  },
+  {
+   "id": "Q1014298",
+   "verdict": "skip",
+   "skip": "Historic aqueduct, no visitor draw in this area"
+  },
+  {
+   "id": "Q6630072",
+   "verdict": "skip",
+   "skip": "judged not worth it: Pleasant local pond park in Suginami suburbia, but with no distinctive sight to justify a traveller's trip."
+  },
+  {
+   "id": "Q11538589",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Arai Yakushi's local temple draws Nakano neighbours on fair days, but there is little reason to cross Tokyo for it."
+  },
+  {
+   "id": "Q20045092",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small ward folk-history museum in Wadabori Park with mostly Japanese panels, only for those already exploring Suginami."
+  },
+  {
+   "id": "Q11367445",
+   "verdict": "worth",
+   "name": "Nakano Sun Mall",
+   "local": "中野サンモール商店街",
+   "cat": "neighborhood",
+   "why": "A 224-metre covered arcade from Nakano Station to Broadway, lined with food shops, cafes and side alleys of small restaurants.",
+   "do": [
+    "Walk the covered arcade from Nakano Station",
+    "Eat in the side alleys off the arcade",
+    "Browse food shops and cafes in the arcade"
+   ],
+   "best": "Late morning onward, when most arcade shops open",
+   "visit": "30 min",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/western-tokyo/nakano/index.html",
+    "https://www.japan-guide.com/e/e3069.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Nakano"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11521694",
+   "verdict": "skip",
+   "skip": "Small ward science museum"
+  },
+  {
+   "id": "Q11446930",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Local pond park in Suginami where neighbours stroll, pleasant if nearby but not a destination."
+  },
+  {
+   "id": "Q11668853",
+   "verdict": "skip",
+   "dup": "Q3180833"
+  },
+  {
+   "id": "Q9087421",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Designated scenic-beauty garden park in Nakano built around philosophy pavilions, a calm stroll if already nearby."
+  },
+  {
+   "id": "Q11417957",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Local riverside park along the Zenpukuji River in Suginami, pleasant if nearby but not a destination."
+  },
+  {
+   "id": "Q20041530",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quiet park on the former Konoe villa site in Ogikubo, a historic pop-in rather than a destination."
+  },
+  {
+   "id": "Q104708387",
+   "verdict": "skip",
+   "skip": "Small ward history museum"
+  },
+  {
+   "id": "Q11446948",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q3425473",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11620479",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11437973",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Lovely small former-residence garden in Ogikubo that is especially pretty in autumn, but a residential detour few travellers will be near."
+  },
+  {
+   "id": "Q11657218",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q30266015",
+   "verdict": "skip",
+   "skip": "Archive library of narrow interest"
+  },
+  {
+   "id": "Q11259195",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q97200416",
+   "verdict": "skip",
+   "skip": "Cemetery mausoleum, little for visitors"
+  },
+  {
+   "id": "Q11452336",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11625489",
+   "verdict": "skip",
+   "skip": "judged not worth it: A small Suginami playground park on a former sericulture site offers a traveller nothing beyond a local green space."
+  },
+  {
+   "id": "Q11373756",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q11495806",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11482172",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11630556",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q29408066",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "wv:asannoniwa",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A tiny Miyazaki-designed neighbourhood garden in Asagaya is a sweet Ghibli-flavoured pause if already in Suginami."
+  },
+  {
+   "id": "wv:saitamasapartment",
+   "verdict": "skip",
+   "skip": "Private apartment building"
+  },
+  {
+   "id": "n2916039585",
+   "verdict": "skip",
+   "skip": "Tiny private memorial archive"
+  },
+  {
+   "id": "n4857120193",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The smallest of Ogikubo's three gardens, a quiet poet's-house garden to enjoy on a local garden walk rather than a trip by itself."
+  },
+  {
+   "id": "n4861418134",
+   "verdict": "skip",
+   "skip": "branch of the Suginami Historical Museum"
+  },
+  {
+   "id": "n5608342777",
+   "verdict": "skip",
+   "skip": "Small rental gallery"
+  },
+  {
+   "id": "w186908761",
+   "verdict": "skip",
+   "dup": "Q9087421"
+  },
+  {
+   "id": "w739700798",
+   "verdict": "skip",
+   "skip": "Closed for relocation and restoration",
+   "sources": [
+    "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/bunka/kyunakanokeimusyo/seimon_ichiku_shuufuku.html"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q7040699",
+   "verdict": "gem",
+   "name": "Nishi-Ogikubo",
+   "local": "西荻窪",
+   "cat": "neighborhood",
+   "lat": 35.7037331,
+   "lon": 139.5996053,
+   "coords": "https://www.openstreetmap.org/node/2559434141",
+   "img": "Nishiogikubo-Sta-S.jpg",
+   "why": "An old-town station area with Tokyo's densest cluster of antique shops, plus galleries, old cafes and street bars on the south side.",
+   "do": [
+    "Browse antique shops north-west of the station",
+    "Eat and drink along Yanagi Koji at night",
+    "Find galleries and kissaten on the south side"
+   ],
+   "best": "Afternoons, avoiding weekends when some antique shops shut",
+   "visit": "2-3 hours",
+   "sources": [
+    "https://experience-suginami.tokyo/nishi-ogikubo/",
+    "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide",
+    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q7080041",
+   "verdict": "worth",
+   "name": "Ogikubo",
+   "local": "荻窪",
+   "cat": "neighborhood",
+   "lat": 35.70008,
+   "lon": 139.62212,
+   "coords": "https://www.wikidata.org/wiki/Q7080041",
+   "img": "Ogikubo station - South exit - July 2014.jpg",
+   "why": "A ramen town where Tokyo-style soy-sauce bowls were born, also known for three historic gardens and the Suginami Animation Museum.",
+   "do": [
+    "Eat chuka soba at Harukiya by the station",
+    "Tour Otaguro Park, Kadokawa Garden and Tekigaiso",
+    "Try animation drawing at the Animation Museum"
+   ],
+   "visit": "Half a day",
+   "sources": [
+    "https://experience-suginami.tokyo/ogikubo/",
+    "https://experience-suginami.tokyo/2016/08/harukiya/",
+    "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Tensuke",
+   "local": "天すけ",
+   "cat": "food",
+   "geocode": "天すけ",
+   "why": "A counter-only tempura shop in Kōenji has held a Michelin Bib Gourmand since 2024 for its fried tempura egg lunch.",
+   "do": [
+    "Eat the Tamago Lunch tempura egg over rice",
+    "Sit at the counter"
+   ],
+   "best": "Weekend lunch",
+   "visit": "1 hour",
+   "tip": "Closed Mondays.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/tensuke"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Harukiya",
+   "local": "春木屋荻窪本店",
+   "cat": "food",
+   "lat": 35.7050944,
+   "lon": 139.6223988,
+   "coords": "https://www.openstreetmap.org/node/1415713919",
+   "img": "Ogikubo chukasoba harukiya suginami 2015.jpg",
+   "why": "An Ogikubo ramen shop opened in 1949 serves quintessential Tokyo chuka soba blending chicken and fish stock with soy sauce.",
+   "do": [
+    "Eat chuka soba",
+    "Try wontonmen or chashumen"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/harukiya"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "level": "rich",
+   "name": "Nakano Kotobukiyu Onsen",
+   "local": "中野寿湯温泉",
+   "cat": "entertainment",
+   "lat": 35.7112044,
+   "lon": 139.6670757,
+   "coords": "https://www.openstreetmap.org/way/587078976",
+   "why": "A high-ceilinged neighbourhood sento near Nakano Station uses natural onsen water and adds a sauna and cold bath, with a spacious lobby for resting after bathing.",
+   "do": [
+    "Bathe in the natural onsen water",
+    "Take the sauna and cold bath",
+    "Rest in the spacious lobby afterwards"
+   ],
+   "best": "Evenings from 16:00",
+   "visit": "1-2 hours",
+   "tip": "Closed Tuesdays; bathing runs 16:00-24:30",
+   "hours": "16:00-24:30, closed Tue",
+   "sources": [
+    "https://www.1010.or.jp/map/item/item-cnt-375",
+    "https://www.openstreetmap.org/way/587078976"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "level": "some",
+   "name": "Soleil Kissaten",
+   "local": "それいゆ",
+   "cat": "food",
+   "why": "Founded in 1965, this Nishi-Ogikubo kissaten still brews coffee in a roughly 50-year-old siphon apparatus, serving napolitan, morning sets and cakes from founding recipes.",
+   "do": [
+    "Drink slow water-dripped coffee at the counter",
+    "Eat napolitan or a morning toast set",
+    "Choose a cake from the showcase"
+   ],
+   "best": "Morning, for a toast morning set",
+   "visit": "1 hour",
+   "tip": "Hours vary and closing days are irregular, so check first",
+   "hours": "10:00-20:00, Sun to 17:00",
+   "sources": [
+    "https://rurubu.jp/andmore/article/24461",
+    "https://www.suginamigaku.org/2025/05/soleil.html"
+   ],
+   "lat": 35.7034425,
+   "lon": 139.6012256,
+   "coords": "https://www.suginamigaku.org/2025/05/soleil.html"
+  },
+  {
+   "id": "Q11095134",
+   "verdict": "worth",
+   "name": "Suginami Animation Museum",
+   "local": "杉並アニメーションミュージアム",
+   "cat": "museum",
+   "why": "Hands-on exhibits on how Japanese animation is made, in the ward that lays claim to more animation studios than any other in Japan.",
+   "do": [
+    "Make a short animation hands-on",
+    "Try cel painting in a workshop",
+    "Watch anime screenings"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Most exhibit text is in Japanese only, so pair a visit with a Japanese-speaking companion.",
+   "hours": "10:00-18:00, closed Mon",
+   "sources": [
+    "https://sam.or.jp/",
+    "https://www.timeout.com/tokyo/things-to-do/ogikubo-area-guide",
+    "https://en.wikivoyage.org/wiki/Tokyo/Suginami"
+   ],
+   "level": "rich"
+  }
+ ]
+}

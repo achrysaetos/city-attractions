@@ -1,0 +1,27 @@
+{
+  "levels": [],
+  "new": [
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "New Star Bathhouse (Gubei)",
+      "cat": "entertainment",
+      "geocode": "New Star",
+      "why": "Long-running Korean-style bathhouse near Koreatown, with bath floors, co-ed sauna and chill rooms, a movie room and a Korean restaurant.",
+      "do": [
+        "Work through the baths, saunas and cold rooms",
+        "Rent a massage chair or book a massage",
+        "Stay the night with a passport"
+      ],
+      "best": "Rainy days or evenings; you can stay all day",
+      "visit": "Half a day",
+      "fee": "Around 100 RMB, cheaper on Dianping or WeChat",
+      "tip": "Bring a passport if you plan to stay overnight.",
+      "sources": [
+        "https://www.smartshanghai.com/venue/4944/New_Star",
+        "https://www.smartshanghai.com/listings/health-wellbeing/bathhouses/"
+      ],
+      "level": "rich"
+    }
+  ]
+}

@@ -1,0 +1,789 @@
+{
+ "city": "tokyo",
+ "area": "tama-south-west",
+ "places": [
+  {
+   "id": "Q1329959",
+   "verdict": "essential",
+   "name": "Mount Takao",
+   "local": "高尾山",
+   "cat": "nature",
+   "why": "A 599-metre sacred mountain under an hour from Shinjuku, with forest trails, a tengu temple and Fuji views on clear days.",
+   "do": [
+    "Hike Trail 1 past Yakuoin Temple to the summit",
+    "Ride the cable car or chairlift halfway up",
+    "Eat at the summit restaurant and trail stalls"
+   ],
+   "best": "Weekdays; mid-Nov for maple colour, mid-Apr for late cherry blossom",
+   "visit": "Half a day",
+   "tip": "Trails and the summit are busiest on autumn weekends; go on a weekday if possible",
+   "sources": [
+    "https://www.japan-guide.com/e/e3029.html",
+    "https://www.gotokyo.org/en/destinations/outlying-area/mt-takao-and-around/index.html",
+    "https://en.wikivoyage.org/wiki/Hachioji"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q1133851",
+   "verdict": "worth",
+   "name": "Sanrio Puroland",
+   "local": "サンリオピューロランド",
+   "cat": "entertainment",
+   "why": "An indoor Sanrio theme park in Tama Center built around Hello Kitty, parades and character greetings rather than big rides.",
+   "do": [
+    "Watch a Sanrio character parade",
+    "Meet Hello Kitty and take photos",
+    "Eat in a character-themed restaurant"
+   ],
+   "best": "Any weather, as the park is fully indoors",
+   "visit": "Half a day",
+   "tip": "Hours and closing days vary by date, so check the calendar before going",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/30/index.html",
+    "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html",
+    "https://en.wikivoyage.org/wiki/Tama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11464224",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q2969389",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Mountain ruins of a Sengoku castle in Hachioji where the walk is the payoff and little remains to see."
+  },
+  {
+   "id": "Q6940153",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q63788026",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Local Tachikawa shrine known for lion dance and sumo; fine if passing, not a destination."
+  },
+  {
+   "id": "Q3915473",
+   "verdict": "worth",
+   "name": "Showa Memorial Park",
+   "local": "国営昭和記念公園",
+   "cat": "nature",
+   "why": "Tokyo's largest park spreads 180 hectares of flower fields, a Japanese garden and ginkgo avenues over a former US air base in Tachikawa.",
+   "do": [
+    "Rent a bicycle and loop the park paths",
+    "Picnic on the wide lawns by the Tachikawa gate",
+    "Paddle a boat on the park pond"
+   ],
+   "best": "Late spring for flowers; mid-Nov for ginkgo and maple colour",
+   "visit": "Half a day",
+   "tip": "Renting a bicycle is the fastest way to cross the park between gates",
+   "hours": "9:30-17:00 Mar-Oct, to 16:30 Nov-Feb",
+   "fee": "450 yen",
+   "sources": [
+    "https://www.japan-guide.com/e/e3034_showa.html",
+    "https://en.wikivoyage.org/wiki/Tachikawa",
+    "https://www.gotokyo.org/en/destinations/outlying-area/kunitachi-tachikawa-and-around/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q614896",
+   "verdict": "worth",
+   "name": "Mount Kobotoke-Shiroyama",
+   "local": "小仏城山",
+   "cat": "nature",
+   "why": "The next named peak beyond Mt Takao on the traverse to Mt Jinba, with two tea shops on the summit serving nameko mushroom soup and shaved ice.",
+   "do": [
+    "Stop at the summit tea shops on the traverse",
+    "Continue an hour to Mt Kagenobu or back to Mt Takao"
+   ],
+   "sources": [
+    "https://hikesinjapan.yamakei-online.com/course/3.php",
+    "https://tokyocheapo.com/entertainment/hiking-mount-jinba-to-mount-takao"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q48753510",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small nature museum at the foot of Mt Takao that works as a 30-minute prelude to the climb, not a destination alone."
+  },
+  {
+   "id": "Q28683525",
+   "verdict": "skip",
+   "skip": "department store"
+  },
+  {
+   "id": "Q11565113",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Moody forest earthworks of a Sengoku castle in Hachioji that reward castle fans, while general travellers mostly see trees and ditches."
+  },
+  {
+   "id": "Q1413736",
+   "verdict": "worth",
+   "name": "Tama Zoological Park",
+   "local": "多摩動物公園",
+   "cat": "entertainment",
+   "why": "A hillside zoo in Hino with roomy enclosures set in Tama Hill woodland, from a lion bus ride to a large insectarium.",
+   "do": [
+    "Ride the Lion Bus close to the lions",
+    "Walk the Asiatic, African and Australian zones",
+    "See eagles flying in the enclosed dome"
+   ],
+   "visit": "Half a day",
+   "tip": "Last entry is 60 minutes before closing",
+   "hours": "9:30-17:00, closed Wed",
+   "fee": "600 yen general admission",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/283/index.html",
+    "https://en.wikivoyage.org/wiki/Tama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q1233913",
+   "verdict": "skip",
+   "skip": "judged not worth it: Large but generic art museum far out in Hachioji; only a specific exhibition would justify the trip for this traveller."
+  },
+  {
+   "id": "Q3363841",
+   "verdict": "skip",
+   "skip": "children's theme park with thin general appeal"
+  },
+  {
+   "id": "Q6587312",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Important Fudo temple with a hillside hydrangea and autumn pilgrimage walk that suits a Takao-area outing more than central Tokyo"
+  },
+  {
+   "id": "Q1213729",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free Antarctic and Arctic science museum in Tachikawa, closed Sundays and Mondays, a niche far-west museum for the already interested."
+  },
+  {
+   "id": "Q11546271",
+   "verdict": "gem",
+   "name": "Buaiso",
+   "local": "武相荘",
+   "cat": "museum",
+   "why": "The thatched farmhouse of postwar power broker Jiro Shirasu and writer Masako Shirasu, kept with their garden, collections and cafe.",
+   "do": [
+    "Walk the garden to the thatched main house",
+    "See the couple's kimono, ceramics and artworks",
+    "Eat curry from Masako Shirasu's recipes"
+   ],
+   "visit": "1-2 hours",
+   "tip": "The house is a 15-minute walk from Tsurukawa Station through a residential area",
+   "sources": [
+    "https://buaiso.com/ki/info/introduction_en",
+    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11434239",
+   "verdict": "skip",
+   "skip": "university facility, not a visitor sight"
+  },
+  {
+   "id": "Q8194732",
+   "verdict": "worth",
+   "name": "Takao-san Yakuō-in Temple",
+   "local": "高尾山薬王院",
+   "cat": "religious",
+   "why": "A tengu temple on Trail 1 near the summit of Mt Takao, where visitors stop to pray for good fortune among long-nosed and crow-beaked guardian statues.",
+   "do": [
+    "Pray at the main hall on Trail 1",
+    "Spot tengu statues along the temple approach"
+   ],
+   "sources": [
+    "https://www.japan-guide.com/e/e3029.html",
+    "https://www.gotokyo.org/en/destinations/outlying-area/mt-takao-and-around/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11374577",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Hands-on train museum with driving simulators and a mini train in Hino, great for children and train fans but not a general traveller destination."
+  },
+  {
+   "id": "Q4346458",
+   "verdict": "skip",
+   "skip": "research institute, not a visitor sight"
+  },
+  {
+   "id": "Q3276449",
+   "verdict": "skip",
+   "dup": "Q1329959"
+  },
+  {
+   "id": "Q11596855",
+   "verdict": "skip",
+   "skip": "single tomb mound, little to see"
+  },
+  {
+   "id": "Q11459815",
+   "verdict": "skip",
+   "skip": "ordinary park"
+  },
+  {
+   "id": "Q11332362",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tachikawa station-north redevelopment dotted with 92 outdoor public artworks, a fun art hunt when already in Tachikawa for Showa Park."
+  },
+  {
+   "id": "Q21654130",
+   "verdict": "skip",
+   "skip": "sports park and stadium grounds"
+  },
+  {
+   "id": "Q11653198",
+   "verdict": "skip",
+   "skip": "ordinary park"
+  },
+  {
+   "id": "Q11577234",
+   "verdict": "skip",
+   "skip": "archaeological remains, little visible"
+  },
+  {
+   "id": "Q11458826",
+   "verdict": "skip",
+   "skip": "mountain pass, no sight at the pass"
+  },
+  {
+   "id": "Q97202254",
+   "verdict": "skip",
+   "skip": "small private museum, Sunday afternoons only"
+  },
+  {
+   "id": "Q5926941",
+   "verdict": "skip",
+   "skip": "university garden, not a visitor sight"
+  },
+  {
+   "id": "Q11578302",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A serious print museum in Machida that only justifies the trip for print fans or travellers already there."
+  },
+  {
+   "id": "Q2538644",
+   "verdict": "skip",
+   "skip": "mountain pass, no visitor sight"
+  },
+  {
+   "id": "Q6631424",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A historic hillside garden in Hino known for plum and maple, a west-Tokyo garden stop rather than a central-Tokyo trip."
+  },
+  {
+   "id": "Q11329444",
+   "verdict": "skip",
+   "skip": "theatre hall, event entry only"
+  },
+  {
+   "id": "Q11514059",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q6632026",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A picturesque designated scenic pond park in Machida, pleasant if you are there but too local and far for a Tokyo trip alone."
+  },
+  {
+   "id": "Q6631493",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Satoyama woods and relocated folk buildings in Hachioji that make a pleasant local nature walk far from central Tokyo"
+  },
+  {
+   "id": "Q11510578",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q11359412",
+   "verdict": "skip",
+   "skip": "ordinary sports park"
+  },
+  {
+   "id": "Q11482501",
+   "verdict": "skip",
+   "skip": "ordinary park"
+  },
+  {
+   "id": "Q11371049",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11510539",
+   "verdict": "skip",
+   "skip": "company showroom and museum"
+  },
+  {
+   "id": "Q11459948",
+   "verdict": "skip",
+   "skip": "ordinary park"
+  },
+  {
+   "id": "Q65249364",
+   "verdict": "skip",
+   "skip": "religious assembly hall, not a visitor sight"
+  },
+  {
+   "id": "Q10872144",
+   "verdict": "worth",
+   "name": "Mount Kagenobu",
+   "local": "景信山",
+   "cat": "nature",
+   "why": "A named summit between Mt Kobotoke-Shiroyama and Mt Jinba on the Takao traverse, with two tea houses specialising in wild vegetable tempura.",
+   "do": [
+    "Eat wild vegetable tempura at a summit tea house",
+    "Look back toward Mt Takao and Mt Kobotoke-Shiroyama"
+   ],
+   "sources": [
+    "https://hikesinjapan.yamakei-online.com/course/3.php",
+    "https://tokyocheapo.com/entertainment/hiking-mount-jinba-to-mount-takao"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11578268",
+   "verdict": "worth",
+   "name": "Machida Squirrel Garden",
+   "local": "町田リス園",
+   "cat": "entertainment",
+   "why": "Taiwan squirrels roam free in a netted clearing in Machida, taking sunflower seeds from visitors' hands beside Yakushiike Park.",
+   "do": [
+    "Feed the free-roaming Taiwan squirrels",
+    "Stroke rabbits and guinea pigs in the petting area"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Buy a bag of feed at the entrance before entering the enclosure",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
+    "https://en.wikivoyage.org/wiki/Machida"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q107391037",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11641611",
+   "verdict": "skip",
+   "skip": "historic site fragment, little to see"
+  },
+  {
+   "id": "Q11662605",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11433632",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q17211727",
+   "verdict": "skip",
+   "skip": "small private art museum, narrow interest"
+  },
+  {
+   "id": "Q11619212",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11258618",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q24869244",
+   "verdict": "skip",
+   "skip": "small private museum, limited opening"
+  },
+  {
+   "id": "Q11525278",
+   "verdict": "skip",
+   "skip": "judged not worth it: Research and storage centre for buried cultural property in Tama with a small exhibit, not a visitor destination."
+  },
+  {
+   "id": "w370708420",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A large wooded hilltop park in Tama with a sunset view, pleasant if you are in Tama but not worth a trip from central Tokyo."
+  },
+  {
+   "id": "Q11511019",
+   "verdict": "skip",
+   "skip": "judged not worth it: Tiny 1930 memorial and exhibition hall in Sakuragaoka Park in far Tama City, an obscure looking-only stop not worth a traveller detour."
+  },
+  {
+   "id": "Q1528356",
+   "verdict": "skip",
+   "skip": "small private art museum, narrow interest"
+  },
+  {
+   "id": "Q11386136",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q22120359",
+   "verdict": "skip",
+   "skip": "small city museum, narrow interest"
+  },
+  {
+   "id": "Q115035571",
+   "verdict": "skip",
+   "skip": "judged not worth it: A documents-and-photos museum about the Shinsengumi in far-western Hino will only engage specialist history fans."
+  },
+  {
+   "id": "w225523653",
+   "verdict": "skip",
+   "skip": "ordinary park"
+  },
+  {
+   "id": "Q11606978",
+   "verdict": "skip",
+   "skip": "small local museum, narrow interest"
+  },
+  {
+   "id": "Q4700961",
+   "verdict": "skip",
+   "skip": "ordinary prefectural park"
+  },
+  {
+   "id": "Q11391573",
+   "verdict": "skip",
+   "skip": "small city art museum, temporary shows"
+  },
+  {
+   "id": "Q17229781",
+   "verdict": "skip",
+   "skip": "children's science museum, narrow interest"
+  },
+  {
+   "id": "Q22120358",
+   "verdict": "skip",
+   "skip": "small city archive museum, narrow interest"
+  },
+  {
+   "id": "Q11578292",
+   "verdict": "skip",
+   "skip": "small municipal literature museum"
+  },
+  {
+   "id": "n13652598411",
+   "verdict": "skip",
+   "skip": "small private museum, narrow interest"
+  },
+  {
+   "id": "n943287591",
+   "verdict": "skip",
+   "skip": "closed 30 Nov 2026",
+   "sources": [
+    "https://www.trickart.jp/news/detail.php?q=news6b10e6e9dc774"
+   ]
+  },
+  {
+   "id": "Q104696867",
+   "verdict": "skip",
+   "skip": "small industry museum, weekday hours only"
+  },
+  {
+   "id": "Q133261415",
+   "verdict": "skip",
+   "skip": "small city display room"
+  },
+  {
+   "id": "n10983106219",
+   "verdict": "skip",
+   "skip": "cafe gallery, not a destination sight"
+  },
+  {
+   "id": "n11556939795",
+   "verdict": "skip",
+   "skip": "small children's local museum"
+  },
+  {
+   "id": "n11607500692",
+   "verdict": "skip",
+   "skip": "company housing museum and showroom"
+  },
+  {
+   "id": "n12827892973",
+   "verdict": "skip",
+   "dup": "Q1329959"
+  },
+  {
+   "id": "n1420781262",
+   "verdict": "skip",
+   "skip": "ward folk museum, narrow interest"
+  },
+  {
+   "id": "n1420795502",
+   "verdict": "skip",
+   "skip": "ward folk museum, narrow interest"
+  },
+  {
+   "id": "n3094244335",
+   "verdict": "skip",
+   "skip": "minor hill viewpoint"
+  },
+  {
+   "id": "n4401087702",
+   "verdict": "skip",
+   "skip": "small poet memorial museum"
+  },
+  {
+   "id": "n4554762389",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small monkey enclosure with keeper talks plus a wildflower garden, a fun add-on on a Mt Takao day rather than a trip by itself."
+  },
+  {
+   "id": "n4634590083",
+   "verdict": "skip",
+   "skip": "small private gallery, narrow interest"
+  },
+  {
+   "id": "n6409353840",
+   "verdict": "skip",
+   "skip": "small farm tools museum"
+  },
+  {
+   "id": "n702326976",
+   "verdict": "skip",
+   "dup": "Q1329959"
+  },
+  {
+   "id": "n9555494767",
+   "verdict": "skip",
+   "skip": "judged not worth it: A tiny bank museum in Hachioji with no payoff for a visiting traveller."
+  },
+  {
+   "id": "w132480478",
+   "verdict": "skip",
+   "dup": "Q1329959"
+  },
+  {
+   "id": "w420626280",
+   "verdict": "skip",
+   "skip": "small relocated farmhouse in a neighbourhood park"
+  },
+  {
+   "id": "w682601394",
+   "verdict": "skip",
+   "skip": "indoor children's play facility"
+  },
+  {
+   "id": "w693871286",
+   "verdict": "skip",
+   "skip": "small private museum, narrow interest"
+  },
+  {
+   "id": "w732008178",
+   "verdict": "skip",
+   "dup": "Q3915473"
+  },
+  {
+   "id": "w1482686755",
+   "verdict": "gem",
+   "name": "Ukai Toriyama",
+   "local": "うかい鳥山",
+   "cat": "food",
+   "why": "Dinner is served by irori hearth in thatched and traditional cottages spread through a landscaped garden in the Takao foothills.",
+   "do": [
+    "Eat charcoal-grilled dishes around the irori hearth",
+    "Walk the garden cottages before dinner",
+    "Book a table for the lantern-lit evening service"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Reservations are required, and arriving early leaves time to walk the garden",
+   "sources": [
+    "https://www.ukai.co.jp/toriyama/",
+    "https://en.wikivoyage.org/wiki/Hachioji"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "w304832439",
+   "verdict": "skip",
+   "skip": "minor graves, part of the castle story"
+  },
+  {
+   "id": null,
+   "qid": "Q21018985",
+   "verdict": "worth",
+   "name": "Keio Takaosan Onsen Gokurakuyu",
+   "local": "京王高尾山温泉極楽湯",
+   "cat": "entertainment",
+   "img": "Keio-Takaosan-Onsen-Gokurakuyu.jpg",
+   "lat": 35.632106,
+   "lon": 139.269275,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q21018985.json",
+   "why": "A natural hot-spring bathhouse at the foot of Mt Takao for soaking after the climb, with outdoor baths, saunas and a soba restaurant.",
+   "do": [
+    "Soak in the outdoor onsen after hiking Takao",
+    "Warm up in the sauna rooms",
+    "Eat a bowl of soba in the restaurant"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Bathing ends at 22:30 with last entry at 21:45",
+   "hours": "8:00-22:30, last entry 21:45",
+   "sources": [
+    "https://www.takaosan-onsen.jp/english/index.html",
+    "https://www.gotokyo.org/en/destinations/outlying-area/mt-takao-and-around/index.html",
+    "https://www.japan-guide.com/e/e3029.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q6921518",
+   "verdict": "worth",
+   "name": "Mount Jinba",
+   "local": "陣馬山",
+   "cat": "nature",
+   "img": "Mt.Jinba-top.jpg",
+   "lat": 35.65222,
+   "lon": 139.16667,
+   "coords": "https://en.wikipedia.org/wiki/Mount_Jinba",
+   "why": "An 857-metre ridge peak west of Mt Takao, reached by a long traverse from Takao or a shorter climb from the Sagamihara side.",
+   "do": [
+    "Hike the full Takao to Jinba ridge traverse",
+    "Start from Takao Station for the classic ridge route"
+   ],
+   "visit": "Half a day",
+   "tip": "Plan six hours one way for the Takao-Jinba traverse and start early",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Jinba",
+    "https://www.gotokyo.org/en/destinations/outlying-area/hachioji/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/best-nature-parks-escapes-attractions-in-tokyo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Gokurakuyu Tama Center",
+   "local": "極楽湯多摩センター店",
+   "cat": "entertainment",
+   "geocode": "極楽湯 多摩センター店",
+   "why": "A large hot-spring bathhouse by Tama Center with indoor and outdoor baths, saunas, a massage booking and a dining hall for a set-meal dinner.",
+   "do": [
+    "Soak in indoor and outdoor hot-spring baths",
+    "Warm up in the saunas after Sanrio Puroland",
+    "Book a massage and eat a set meal"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Pair an evening bath with a Sanrio Puroland day, as both sit by Tama Center Station.",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/outlying-area/tama/index.html",
+    "https://en.wikivoyage.org/wiki/Tama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Soba Kaiseki Muan",
+   "local": "蕎麦懐石 無庵",
+   "cat": "food",
+   "why": "Hand-cut soba and a seasonal kaiseki course are served in an old folk house in Tachikawa, with vegetables from the owner's own field and sake at dinner.",
+   "do": [
+    "Eat hand-cut soba made from house-milled flour",
+    "Book the seasonal kaiseki course for dinner",
+    "Order tempura and sake with the soba"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Closed Sundays; reserve online or by phone before making the trip to Akebonocho.",
+   "hours": "Lunch 11:30-14:30, dinner 17:30-21:00, closed Sun",
+   "sources": [
+    "https://www.muan-tokyo.com/",
+    "https://en.wikivoyage.org/wiki/Tachikawa"
+   ],
+   "level": "rich",
+   "lat": 35.6995848,
+   "lon": 139.4108109,
+   "coords": "https://www.hotpepper.jp/strJ000158267/"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kakishimaya",
+   "local": "柿島屋",
+   "cat": "food",
+   "geocode": "柿島屋",
+   "why": "A horsemeat restaurant in central Machida, in a business founded in 1884 to serve the old silk-road post town, now known for its horsemeat dishes.",
+   "do": [
+    "Eat horsemeat dishes at this 1884 Machida business",
+    "Order several small horsemeat plates to share"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Finish the meal with a walk through the food stalls of nearby Machida Nakamise.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Machida"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Machida Onsen Roten Garden",
+   "local": "天然温泉ロテン・ガーデン",
+   "cat": "entertainment",
+   "geocode": "ロテン・ガーデン",
+   "why": "A natural hot-spring bathhouse in Machida with source-fed outdoor baths, rock saunas and two places to eat, built for a slow afternoon after sightseeing.",
+   "do": [
+    "Soak in the source-fed outdoor hot spring",
+    "Sweat in the rock sauna rooms",
+    "Eat at the cafe or Japanese restaurant"
+   ],
+   "visit": "2-3 hours",
+   "tip": "The two bath areas swap between men and women daily, so check which is assigned on arrival.",
+   "hours": "Mon-Thu 9:00-24:00, Fri-Sun 6:30-24:00",
+   "sources": [
+    "https://roten-garden.com/",
+    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q24834461",
+   "verdict": "worth",
+   "name": "Snoopy Museum Tokyo",
+   "local": "スヌーピーミュージアム",
+   "cat": "museum",
+   "img": "Snoopy Museum Tokyo.jpeg",
+   "lat": 35.51025,
+   "lon": 139.469528,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q24834461.json",
+   "why": "The only official satellite of the Charles Schulz Museum, with original Peanuts strips, a giant Snoopy room and a Peanuts cafe in Machida.",
+   "do": [
+    "See original Peanuts strips and Schulz exhibits",
+    "Enter the Snoopy Wonder Room of memorabilia",
+    "Take coffee in the Peanuts Cafe beside the shop"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Book a timed entry ticket in advance; re-entry is not permitted",
+   "hours": "Weekdays 10:00-18:00, weekends to 19:00",
+   "sources": [
+    "https://snoopymuseum.tokyo/s/smt/page/english",
+    "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html",
+    "https://en.wikipedia.org/wiki/Snoopy_Museum_Tokyo"
+   ],
+   "level": "some"
+  }
+ ]
+}

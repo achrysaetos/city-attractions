@@ -3,11 +3,11 @@ import { useMemo } from "preact/hooks";
 import { CATEGORIES, CATEGORY_KEYS } from "../domain.ts";
 import { isPressed, NO_FILTERS, toggleCategory, toggleGems } from "../filters.ts";
 import * as S from "../state.ts";
-import { tick } from "./haptics.ts";
 import { GemMark, Icon, KIND_COLOR, PinDisc } from "./icons.tsx";
 
-/** Category chips with the map's own glyphs. Counts follow the active filters; a chip's count is
- *  what pressing it would show. */
+/** Category chips with the map's own glyphs. Counts are screen-reader-only: printing them made
+ *  every chip wide enough that most categories sat off-screen at phone width, and the sheet's
+ *  title already says how many places are in view. */
 export function Chips() {
   const f = S.filters.value;
   const c = S.chipCounts.value;
@@ -24,23 +24,18 @@ export function Chips() {
   return (
     <nav class="chips" aria-label="Filters" aria-busy={loading}>
       <div class="chip-row" role="toolbar" aria-label="Filter places" onKeyDown={rove} onFocusIn={settle}>
-        <button type="button" class="chip chip-gem" tabIndex={0} aria-pressed={f.gemsOnly} disabled={loading} onClick={() => (tick(), S.setFilters(toggleGems))}>
+        <button type="button" class="chip chip-gem" tabIndex={0} aria-pressed={f.gemsOnly} disabled={loading} onClick={() => S.setFilters(toggleGems)}>
           <span class="chip-face">
             <GemMark size={16} /> Hidden gems {!loading && <Count n={c.gems} />}
           </span>
         </button>
-        <button type="button" class="chip chip-open" tabIndex={-1} aria-pressed={f.closed !== null} disabled={loading} onClick={S.toggleOpenNow}>
-          <span class="chip-face">
-            <Icon name="clock" size={16} /> Open now
-          </span>
-        </button>
-        {(f.gemsOnly || f.closed !== null) && lastPressed === null && <Reset />}
+        {f.gemsOnly && lastPressed === null && <Reset />}
         {order.map((k) => {
           const cat = CATEGORIES[k];
           const n = c.byCat[k];
           return (
             <Fragment key={k}>
-              <button type="button" class="chip" tabIndex={-1} aria-pressed={isPressed(f, k)} disabled={loading} onClick={() => (tick(), S.setFilters((x) => toggleCategory(x, k)))}>
+              <button type="button" class="chip" tabIndex={-1} aria-pressed={isPressed(f, k)} disabled={loading} onClick={() => S.setFilters((x) => toggleCategory(x, k))}>
                 <span class="chip-face">
                   <PinDisc glyph={cat.glyph} color={KIND_COLOR} size={20} /> {cat.short} {!loading && <Count n={n} />}
                 </span>
@@ -79,7 +74,7 @@ function rove(e: KeyboardEvent) {
 /** Sits right after the last pressed chip, so clearing never pushes the pressed chips off-screen. */
 function Reset() {
   return (
-    <button type="button" class="chip chip-reset" tabIndex={-1} aria-label="Clear filters" onClick={() => S.setFilters((f) => ({ ...NO_FILTERS, only: f.only }))}>
+    <button type="button" class="chip chip-reset" tabIndex={-1} aria-label="Clear filters" onClick={() => S.setFilters(() => NO_FILTERS)}>
       <span class="chip-face">
         <Icon name="close" size={16} />
       </span>
@@ -88,10 +83,5 @@ function Reset() {
 }
 
 function Count({ n }: { n: number }) {
-  return (
-    <span class="count">
-      {n.toLocaleString()}
-      <span class="sr-only"> places</span>
-    </span>
-  );
+  return <span class="sr-only">, {n.toLocaleString()} places</span>;
 }

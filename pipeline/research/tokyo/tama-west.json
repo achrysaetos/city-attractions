@@ -1,0 +1,956 @@
+{
+ "city": "tokyo",
+ "area": "tama-west",
+ "places": [
+  {
+   "id": "Q1432565",
+   "verdict": "gem",
+   "name": "Mount Mitake",
+   "local": "御岳山",
+   "cat": "nature",
+   "why": "Cable car from Mitake Station reaches a summit shrine village, then trails lead to the mossy Rock Garden and falls.",
+   "do": [
+    "Ride the Mitake cable car to the summit village",
+    "Hike the Rock Garden stream trail to the falls",
+    "Pray at Musashi Mitake Shrine at the summit"
+   ],
+   "best": "Spring and autumn, or a clear summer morning",
+   "visit": "Half day",
+   "tip": "Combine cable car up with a walk down, or pick up trail maps at the visitor center.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3036.html",
+    "https://www.gotokyo.org/en/destinations/outlying-area/okutama-and-around/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11662011",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Preserved steam trains and a paid driving simulator that rail fans and families enjoy, but mostly looking for a general traveller."
+  },
+  {
+   "id": "Q6921518",
+   "verdict": "worth",
+   "name": "Mount Jinba",
+   "local": "陣馬山",
+   "cat": "nature",
+   "why": "Grassy 855-metre summit with a white horse statue, teahouses serving soba and a panorama taking in Mt Fuji and the Kanto Plain.",
+   "do": [
+    "Eat soba at a summit teahouse",
+    "Follow the ridge traverse toward Mt Takao",
+    "Rest by the white horse statue at the summit"
+   ],
+   "best": "Clear autumn mornings",
+   "visit": "Half day",
+   "tip": "Buses run hourly from Takao Station to Jinbakogen-shita.",
+   "sources": [
+    "https://www.japan-guide.com/blog/wild-japan/230511.html",
+    "https://tokyocheapo.com/entertainment/outdoors/tokyo-hiking-trails"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q5368597",
+   "verdict": "worth",
+   "name": "Tokyo Summerland",
+   "local": "東京サマーランド",
+   "cat": "entertainment",
+   "why": "A large pool and amusement park in Akiruno with wave pools, water slides and rides in the hills west of Hachioji.",
+   "do": [
+    "Ride wave pools and water slides",
+    "Try the amusement park rides",
+    "Camp at the autocamp site"
+   ],
+   "best": "Summer, when the outdoor pools open",
+   "visit": "Half day",
+   "tip": "Check the seasonal calendar before going, as pools close in winter.",
+   "sources": [
+    "https://www.summerland.co.jp/",
+    "https://en.wikivoyage.org/wiki/Okutama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q6587276",
+   "verdict": "skip",
+   "dup": "Q1432565"
+  },
+  {
+   "id": "Q11514016",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quirky weekend-only collection of 1950s and 1960s packaging and toys in Ome that is fun only if you are already there"
+  },
+  {
+   "id": "Q10871753",
+   "verdict": "worth",
+   "name": "Mount Odake",
+   "local": "大岳山",
+   "cat": "nature",
+   "why": "A 1267-metre summit reached by the trail from Mitake's Rock Garden, with forest views over the Okutama ridges.",
+   "do": [
+    "Hike from the Rock Garden to the summit",
+    "Look over forested ridges from the top"
+   ],
+   "best": "Clear autumn mornings",
+   "visit": "Half day",
+   "tip": "Sturdy shoes are recommended, as some passages are quite steep.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3036.html",
+    "https://en.wikivoyage.org/wiki/Okutama"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "r7707880",
+   "verdict": "worth",
+   "name": "Forest of Tokyo Citizen",
+   "local": "東京都檜原都民の森",
+   "cat": "nature",
+   "img": "Tominno-Mori.jpg",
+   "why": "Forest park in Hinohara with marked trails to falls and the summit circuit of Mt Mito, plus craft workshops.",
+   "do": [
+    "Walk the Mito Falls trail",
+    "Join a woodcraft workshop",
+    "Follow the Mt Mito summit circuit"
+   ],
+   "best": "Late spring to autumn",
+   "visit": "Half day",
+   "tip": "Shuttle buses run from the parking area to the forest hall in season.",
+   "sources": [
+    "https://www.hinohara-mori.jp/",
+    "https://ja.wikipedia.org/wiki/檜原村"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q10871785",
+   "verdict": "worth",
+   "name": "Mount Mitō",
+   "local": "三頭山",
+   "cat": "nature",
+   "why": "A 1531-metre forested peak above Hinohara's Citizen Forest, with a summit circuit trail and wide ridge views.",
+   "do": [
+    "Climb the summit circuit from Citizen Forest",
+    "See Mito Falls on the lower trail"
+   ],
+   "best": "Clear days in autumn",
+   "visit": "Half day",
+   "tip": "Start from the Citizen Forest trails rather than driving side roads.",
+   "sources": [
+    "https://www.hinohara-mori.jp/",
+    "https://ja.wikipedia.org/wiki/檜原村"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11610196",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small municipal zoo in Hamura in far western Tokyo, a local family outing rather than a traveller destination."
+  },
+  {
+   "id": "Q97217762",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Important old folk house in Hinohara, lovely if you are in the Takao hills (closed winters), not a trip by itself."
+  },
+  {
+   "id": "Q10872808",
+   "verdict": "worth",
+   "name": "Mount Bonoore",
+   "local": "棒ノ折山",
+   "cat": "nature",
+   "why": "Stream-and-waterfall trails climb to an open summit with panoramic views over the Okumusashi ridges.",
+   "do": [
+    "Climb waterfall stream trails to the summit",
+    "Rest on the open summit over Okumusashi"
+   ],
+   "best": "Summer heat escapes and clear autumn days",
+   "visit": "Half day",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/533/index.html",
+    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/road_yamakusa.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q17239410",
+   "verdict": "skip",
+   "skip": "Narrow specialist manga museum"
+  },
+  {
+   "id": "Q11504652",
+   "verdict": "skip",
+   "skip": "judged not worth it: A remote former prime minister's villa reached by taxi up a mountain road, where the visit is looking at summit photos in limited hours."
+  },
+  {
+   "id": "Q11371508",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q30922759",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q10871744",
+   "verdict": "worth",
+   "name": "Mount Kawanori",
+   "local": "川苔山",
+   "cat": "nature",
+   "why": "A 40-metre waterfall on the trail and a summit panorama over Okutama peaks make the steep climb worthwhile.",
+   "do": [
+    "Pass Hyakuhiro Falls on the valley trail",
+    "Look across Okutama peaks from the summit",
+    "Descend the far side to Hatonosu Station"
+   ],
+   "best": "May fresh greens or autumn colour",
+   "visit": "Half day",
+   "tip": "Trails by the falls are rocky, so sturdy shoes help.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/1193/index.html",
+    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/okutama/tourism.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q10871952",
+   "verdict": "worth",
+   "name": "Mount Takanosu",
+   "local": "鷹ノ巣山",
+   "cat": "nature",
+   "why": "Treeless 1737-metre summit on the Ishione Ridge with unobstructed views to Mt Fuji and Lake Okutama.",
+   "do": [
+    "Walk the Ishione Ridge to the treeless summit",
+    "Cross the azalea ridge in June",
+    "Look for Mt Fuji on a clear day"
+   ],
+   "best": "Early to mid-June for azaleas, or clear autumn days",
+   "visit": "Half day",
+   "tip": "The Inamuraiwa Ridge route from Nippara is closed; use southern approaches.",
+   "sources": [
+    "https://en.yamakei-online.com/feature/okutama_course.php",
+    "https://ridgelineimages.com/hiking/tokyo-10-best-mountains/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11657213",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q6587259",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A temple folded in azaleas that is worth the Ome trip only during the late-April to early-May festival, otherwise a quiet far temple."
+  },
+  {
+   "id": "Q10871763",
+   "verdict": "worth",
+   "name": "Mount Hinode",
+   "local": "日の出山",
+   "cat": "nature",
+   "why": "A 902-metre sunrise-named peak east of Mt Mitake, with a summit view over the Kanto Plain and a famed trail from Mitake.",
+   "do": [
+    "Climb from Mt Mitake to the summit",
+    "Soak at Tsuru-Tsuru Onsen below",
+    "Eat at the onsen restaurant after the hike"
+   ],
+   "best": "Clear mornings",
+   "visit": "Half day",
+   "tip": "The Mitake side trail is popular, while the Hinode town side is quieter.",
+   "sources": [
+    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/mitake/tourism.html",
+    "https://global.tama.metro.tokyo.lg.jp/itineraries/tokyo-mountains-mt-mitake-mt-takao/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q55522587",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: An impressive 18-metre bronze Buddha up a hill behind Hoko-ji in Hinohara, a look-only payoff for a Hinode day trip."
+  },
+  {
+   "id": "Q59960711",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Single-artist Nihonga museum in Mitake, Ome; worth a look only if already in the Mitake area."
+  },
+  {
+   "id": "Q10871776",
+   "verdict": "worth",
+   "name": "Mount Gozen",
+   "local": "御前山",
+   "cat": "nature",
+   "why": "A 1405-metre summit above Lake Okutama with hiking trails on its forested slopes.",
+   "do": [
+    "Hike the forest trails to the 1405-metre summit",
+    "Combine with a Lake Okutama visit"
+   ],
+   "best": "Spring or autumn",
+   "visit": "Half day",
+   "tip": "Plan transport by bus or car, as trailheads are spread out.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Okutama",
+    "https://ja.wikipedia.org/wiki/奥多摩町"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q10860831",
+   "verdict": "skip",
+   "skip": "Minor hot spring village"
+  },
+  {
+   "id": "Q11657681",
+   "verdict": "skip",
+   "skip": "Minor local shrine"
+  },
+  {
+   "id": "Q10872888",
+   "verdict": "worth",
+   "name": "Mount Takamizu",
+   "local": "高水山",
+   "cat": "nature",
+   "why": "First summit of the Takamizu three-peaks traverse between Ikusabata and Mitake stations, with Jofukuin Temple just below the top.",
+   "do": [
+    "Start the three-peaks traverse at Ikusabata",
+    "Rest at Jofukuin Temple below the summit",
+    "Continue over Iwatakeishi and Sogaku to Mitake"
+   ],
+   "best": "Spring or autumn",
+   "visit": "Half day",
+   "tip": "Trains run about twice an hour on the Ome Line.",
+   "sources": [
+    "https://www.omekanko.gr.jp/course/takamizu-mountain-hiking",
+    "https://en.japantravel.com/tokyo/hiking-tokyo-s-mount-takamizu/65748"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q107355987",
+   "verdict": "skip",
+   "skip": "judged not worth it: A Japanese-language writer's house museum in Ome, remote and manuscript-heavy, not worth a general traveller's time."
+  },
+  {
+   "id": "Q10871727",
+   "verdict": "skip",
+   "skip": "Remote hiking peak"
+  },
+  {
+   "id": "w384693014",
+   "verdict": "skip",
+   "skip": "School campus, not a sight"
+  },
+  {
+   "id": "Q11445650",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A dam and water visitor centre in Okutama that fills a rainy hour on an Okutama day trip but rewards no special journey."
+  },
+  {
+   "id": "Q11662005",
+   "verdict": "skip",
+   "skip": "Small local history museum"
+  },
+  {
+   "id": "Q141901858",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A delightful wooden-toy play museum, but it sits two hours away in Hinohara village and really suits families already heading west."
+  },
+  {
+   "id": "Q48747974",
+   "verdict": "skip",
+   "skip": "Broad hill area, no single sight"
+  },
+  {
+   "id": "Q22120454",
+   "verdict": "skip",
+   "skip": "Small local history museum"
+  },
+  {
+   "id": "Q104698197",
+   "verdict": "skip",
+   "skip": "Narrow specialist museum"
+  },
+  {
+   "id": "Q104698214",
+   "verdict": "skip",
+   "skip": "Small local history museum"
+  },
+  {
+   "id": "Q104698218",
+   "verdict": "skip",
+   "skip": "Small archaeology museum"
+  },
+  {
+   "id": "Q104698242",
+   "verdict": "skip",
+   "skip": "Small local history museum"
+  },
+  {
+   "id": "n12749537701",
+   "verdict": "skip",
+   "dup": "Q10871753"
+  },
+  {
+   "id": "n13946404787",
+   "verdict": "skip",
+   "skip": "Ordinary municipal art museum"
+  },
+  {
+   "id": "n1420789331",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A charming comb and hair-ornament museum by Sawai brewery in Ome, a nice add-on to a Mitake day rather than a reason for one."
+  },
+  {
+   "id": "n1420796331",
+   "verdict": "skip",
+   "skip": "Small local history museum"
+  },
+  {
+   "id": "n1657971581",
+   "verdict": "skip",
+   "skip": "Trail rest stop"
+  },
+  {
+   "id": "n1873552277",
+   "verdict": "skip",
+   "skip": "Minor trail viewpoint"
+  },
+  {
+   "id": "n1873552289",
+   "verdict": "skip",
+   "skip": "Minor trail viewpoint"
+  },
+  {
+   "id": "n2530497164",
+   "verdict": "skip",
+   "skip": "judged not worth it: A huge rock wall in a remote Hinohara gorge that you can only look at from the roadside, with no facilities or activity."
+  },
+  {
+   "id": "n3089420993",
+   "verdict": "skip",
+   "skip": "Tiny private museum"
+  },
+  {
+   "id": "n3997447091",
+   "verdict": "skip",
+   "skip": "Small bank art museum"
+  },
+  {
+   "id": "n4008154135",
+   "verdict": "skip",
+   "dup": "Q11514016"
+  },
+  {
+   "id": "n4624069592",
+   "verdict": "worth",
+   "name": "Ishikawa Brewery",
+   "local": "石川酒造",
+   "cat": "food",
+   "why": "1863 sake brewery in Fussa making Tamajiman sake and craft beer, with kura storehouses, tastings and an on-site Italian restaurant.",
+   "do": [
+    "Tour the kura storehouses and grounds",
+    "Taste Tamajiman sake and house beer",
+    "Eat Italian food paired with house beer"
+   ],
+   "visit": "1–2 hours",
+   "tip": "English tours need booking at least five days ahead; closed Tuesdays.",
+   "sources": [
+    "https://www.gotokyo.org/en/see-and-do/nature/waterfront/crafting-premium-sake.html",
+    "https://www.tamajiman.co.jp/en/tour"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "n5064279873",
+   "verdict": "skip",
+   "skip": "Small museum at cave entrance"
+  },
+  {
+   "id": "n8421948478",
+   "verdict": "skip",
+   "skip": "Viewpoint plateau on Mitake trail"
+  },
+  {
+   "id": "n8692142480",
+   "verdict": "skip",
+   "skip": "Minor observation point"
+  },
+  {
+   "id": "w383396056",
+   "verdict": "skip",
+   "dup": "Q1432565"
+  },
+  {
+   "id": "w967293565",
+   "verdict": "skip",
+   "skip": "Commercial dog and barbecue park"
+  },
+  {
+   "id": "n12115297112",
+   "verdict": "skip",
+   "skip": "Small bridge monument"
+  },
+  {
+   "id": "n7528593985",
+   "verdict": "skip",
+   "skip": "Earthwork castle ruins only"
+  },
+  {
+   "id": "w228423434",
+   "verdict": "skip",
+   "skip": "Minor burial mound group"
+  },
+  {
+   "id": "w396681679",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": null,
+   "qid": "Q1754449",
+   "verdict": "worth",
+   "name": "Lake Okutama",
+   "local": "奥多摩湖",
+   "cat": "nature",
+   "img": "LakeOkutama0050.jpg",
+   "lat": 35.7774,
+   "lon": 139.0114,
+   "coords": "Wikidata Q1754449",
+   "why": "Tokyo's largest lake, a dam reservoir ringed by mountains at the head of the Tama River.",
+   "do": [
+    "Cross the Mugiyama floating bridge",
+    "Walk lakeside trails in blossom or autumn colour",
+    "Visit the Water and Green Museum"
+   ],
+   "best": "Spring blossom or autumn leaves",
+   "visit": "2–3 hours",
+   "tip": "Buses run from Okutama Station to the lake in about 20 minutes.",
+   "fee": "Free",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/53/index.html",
+    "https://www.japan.travel/en/spot/2179",
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama",
+    "https://en.wikivoyage.org/wiki/Okutama"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q11505009",
+   "verdict": "gem",
+   "name": "Nippara Limestone Cave",
+   "local": "日原鍾乳洞",
+   "cat": "nature",
+   "img": "Nippara_Syonyudo.jpg",
+   "lat": 35.852583,
+   "lon": 139.040861,
+   "coords": "Wikidata Q11505009",
+   "why": "The largest cave in Kanto, with stalactites, a Kannon statue and a steady 11-degree chill deep in the hills.",
+   "do": [
+    "Walk the lit limestone passages",
+    "See the Kannon statue inside",
+    "Explore stalactite chambers deep underground"
+   ],
+   "best": "Summer, to escape the heat",
+   "visit": "1–2 hours",
+   "tip": "On holidays the bus may stop at Higashi-Nippara, leaving a 25-minute walk.",
+   "hours": "9:00–17:00; 16:30 in winter",
+   "fee": "¥900",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/525/index.html",
+    "https://www.gotokyo.org/en/story/walks-and-tours/waterfront/exploring-the-photogenic-okutama-area/index.html",
+    "https://ja.wikipedia.org/wiki/日原鍾乳洞"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q11675195",
+   "verdict": "worth",
+   "name": "Hatonosu Gorge",
+   "local": "鳩ノ巣渓谷",
+   "cat": "nature",
+   "img": "鳩ノ巣渓谷（東京都奥多摩町）20251129-IMG 5400.jpg",
+   "lat": 35.810069,
+   "lon": 139.131439,
+   "coords": "Wikidata Q11675195",
+   "why": "A Tama River gorge of giant rocks and a suspension bridge, reached on foot from Hatonosu Station.",
+   "do": [
+    "Cross the suspension bridge over the gorge",
+    "Walk the riverside trail among the rocks"
+   ],
+   "best": "Autumn for red leaves",
+   "visit": "1–2 hours",
+   "tip": "Swimming and diving are prohibited in the gorge.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/526/index.html",
+    "https://www.gotokyo.org/en/story/walks-and-tours/waterfront/exploring-the-photogenic-okutama-area/index.html",
+    "https://metropolisjapan.com/adventures-in-okutama-town/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Mitake Gorge",
+   "local": "御岳渓谷",
+   "cat": "nature",
+   "img": "Tama River @ Mitake Valley (13438969364).jpg",
+   "lat": 35.800902,
+   "lon": 139.184843,
+   "coords": "https://www.openstreetmap.org/node/3997059716",
+   "why": "A clear Tama River valley by Mitake Station, with a 4-kilometre promenade and rafting, canoeing and bouldering.",
+   "do": [
+    "Walk the riverside promenade",
+    "Join a rafting run on the Tama River rapids",
+    "Try bouldering on the riverside rocks"
+   ],
+   "best": "Spring greens to autumn leaves",
+   "visit": "2–3 hours",
+   "tip": "The valley is a three-minute walk from Mitake Station.",
+   "sources": [
+    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/mitake/tourism.html",
+    "https://omekanko.gr.jp/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q11497279",
+   "verdict": "gem",
+   "name": "Hossawa Falls",
+   "local": "払沢の滝",
+   "cat": "nature",
+   "img": "Hossawa_Falls.jpg",
+   "lat": 35.727222,
+   "lon": 139.138611,
+   "coords": "Wikidata Q11497279",
+   "why": "Tokyo's only entry in Japan's Top 100 Waterfalls, a four-tier cascade dropping 60 metres in Hinohara forest.",
+   "do": [
+    "Walk the forest trail to the falls",
+    "View the four tiers and plunge pool",
+    "Visit in August for the lit-up falls festival"
+   ],
+   "best": "Summer greens, or August festival nights",
+   "visit": "1–2 hours",
+   "tip": "In winter the falls sometimes freeze into an icefall.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/払沢の滝",
+    "https://global.tama.metro.tokyo.lg.jp/articles/family-adventures-in-hinohara/"
+   ],
+   "level": "look"
+  },
+  {
+   "id": null,
+   "qid": "Q35314868",
+   "verdict": "worth",
+   "name": "Akigawa Valley",
+   "local": "秋川渓谷",
+   "cat": "nature",
+   "img": "Akigawa River in the autumn.jpg",
+   "lat": 35.733333,
+   "lon": 139.25,
+   "coords": "Wikidata Q35314868",
+   "why": "A 20-kilometre gorge of the Akigawa River in Akiruno and Hinohara, with campsites, fishing, barbecues and hot springs.",
+   "do": [
+    "Fish and barbecue trout by the river",
+    "Soak at Seoto-no-Yu Spa",
+    "Cross Ishibunebashi Bridge over the gorge"
+   ],
+   "best": "Autumn leaves from Ishibunebashi Bridge",
+   "visit": "Half day",
+   "tip": "Musashi-Itsukaichi Station is the gateway, with buses along the valley.",
+   "sources": [
+    "https://www.gotokyo.org/en/spot/54/index.html",
+    "https://ja.wikipedia.org/wiki/秋川渓谷",
+    "http://www.seotonoyu.jp/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Ozawa Brewery (Sawanoi)",
+   "local": "小澤酒造",
+   "cat": "food",
+   "img": "Ozawa shuzo1.jpg",
+   "lat": 35.804944,
+   "lon": 139.193658,
+   "coords": "Wikipedia article 小澤酒造",
+   "why": "A sake brewery founded in 1702 on the Tama River, with tours, tastings of up to ten labels and a riverside garden cafe.",
+   "do": [
+    "Tour the brewery and underground well",
+    "Taste Sawanoi labels in the tasting room",
+    "Eat oboro tofu at Sawanoien garden cafe"
+   ],
+   "best": "Weekdays for tours, or a slow riverside afternoon",
+   "visit": "2–3 hours",
+   "tip": "Brewery tours require advance booking.",
+   "sources": [
+    "https://www.sawanoi-sake.com/en/",
+    "https://global.tama.metro.tokyo.lg.jp/articles/stepping-back-in-time-in-tokyo-exploring-omes-culture-and-traditions/",
+    "https://www.japan.travel/en/spot/2179",
+    "https://ja.wikipedia.org/wiki/小澤酒造"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q1781878",
+   "verdict": "worth",
+   "name": "Mount Kumotori",
+   "local": "雲取山",
+   "cat": "nature",
+   "img": "Kumotori-nanatsuishi.JPG",
+   "lat": 35.855278,
+   "lon": 138.943611,
+   "coords": "Wikidata Q1781878",
+   "why": "Tokyo's highest peak at 2017 metres, on the prefecture border above Okutama, with views to Mt Fuji in clear weather.",
+   "do": [
+    "Climb the Ishione ridge from the Okutama side",
+    "Stay overnight in a mountain hut",
+    "Look for Fuji from the summit"
+   ],
+   "best": "Clear autumn days",
+   "visit": "1–2 days",
+   "tip": "Most climbers allow two days, and daily hikers must start early.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Kumotori",
+    "https://ja.wikipedia.org/wiki/雲取山",
+    "https://ja.wikipedia.org/wiki/奥多摩町"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Moegi-no-Yu",
+   "local": "もえぎの湯",
+   "cat": "entertainment",
+   "lat": 35.805292,
+   "lon": 139.102474,
+   "coords": "https://www.openstreetmap.org/node/6690093272",
+   "why": "Hot spring baths ten minutes from Okutama Station, with outdoor pools looking over the Tama River valley.",
+   "do": [
+    "Soak in indoor and outdoor baths",
+    "Try the foot bath if short on time",
+    "Eat local dishes at the on-site restaurant"
+   ],
+   "best": "After a day of hiking or rafting",
+   "visit": "1–2 hours",
+   "tip": "A communal foot bath is available for a shorter stop.",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama",
+    "https://www.gotokyo.org/en/story/walks-and-tours/waterfront/exploring-the-photogenic-okutama-area/index.html",
+    "https://en.wikivoyage.org/wiki/Okutama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tamagawaya",
+   "local": "玉川屋",
+   "cat": "food",
+   "why": "A soba restaurant founded in 1914 in a thatched-roof house near Mitake Station, serving handmade noodles in river-water broth.",
+   "do": [
+    "Eat handmade soba in tatami rooms",
+    "Rest before the cable car to Mt Mitake"
+   ],
+   "best": "Lunch before or after Mt Mitake",
+   "visit": "1 hour",
+   "tip": "It is a five-minute walk from Mitake Station.",
+   "sources": [
+    "https://metropolisjapan.com/adventures-in-okutama-town/"
+   ],
+   "level": "some",
+   "lat": 35.8016476,
+   "lon": 139.1843811,
+   "coords": "https://www.openstreetmap.org/node/1656057764"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tsuru-Tsuru Onsen",
+   "local": "つるつる温泉",
+   "cat": "entertainment",
+   "img": "生涯青春の湯つるつる温泉.jpg",
+   "why": "A smooth, alkaline hot spring at the foot of Mt Hinode, used by hikers after the Mitake-to-Hinode traverse.",
+   "do": [
+    "Soak after a Mt Hinode hike",
+    "Eat Akigawa beef dishes at the restaurant",
+    "Camp nearby in the forest"
+   ],
+   "best": "After a hike, in any season",
+   "visit": "1–2 hours",
+   "tip": "It is a 20-minute bus ride from Musashi-Itsukaichi Station.",
+   "sources": [
+    "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/english/know/park/introduction/kokuritsu/chichibu/mitake/tourism.html",
+    "https://global.tama.metro.tokyo.lg.jp/itineraries/tokyo-mountains-mt-mitake-mt-takao/"
+   ],
+   "level": "rich",
+   "lat": 35.7795187,
+   "lon": 139.1920903,
+   "coords": "https://www.openstreetmap.org/way/301795292"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Kosoen Indigo Dyeing Workshop",
+   "local": "藍染工房壺草苑",
+   "cat": "entertainment",
+   "geocode": "藍染工房壺草苑",
+   "why": "Small-group indigo dyeing in a vat of fermented natural indigo, continuing the textile craft Ome was known for in the Edo period.",
+   "do": [
+    "Dye a hand towel, scarf or T-shirt by hand",
+    "Dip cloth repeatedly to deepen the blue",
+    "Browse the indigo-dyed garments in the shop"
+   ],
+   "best": "Friday to Sunday or holidays, booked ahead",
+   "tip": "Wear clothes that can get stained, as groups are capped at nine people.",
+   "sources": [
+    "https://kosoen.com/experience",
+    "https://global.tama.metro.tokyo.lg.jp/articles/stepping-back-in-time-in-tokyo-exploring-omes-culture-and-traditions/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Big Smile Rafting Okutama",
+   "local": "ビックスマイル東京奥多摩",
+   "cat": "entertainment",
+   "why": "Guided rafting down 4.5 kilometres of Tama River rapids, with a meeting point six minutes on foot from Mitake Station.",
+   "do": [
+    "Paddle Tama River rapids as a team",
+    "Swim and play games in calm pools en route",
+    "Jump into the river from rocks between rapids"
+   ],
+   "best": "Late April to October, when tours run daily",
+   "visit": "Half day",
+   "tip": "Wetsuits, helmets and paddles are provided; bring swimwear and shoes that can get wet.",
+   "sources": [
+    "https://www.gekiryu.com/okutama/",
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama",
+    "https://www.omekanko.gr.jp/spot/25701/"
+   ],
+   "level": "rich",
+   "lat": 35.799186,
+   "lon": 139.1787588,
+   "coords": "https://www.gekiryu.com/okutama/"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Canyons Okutama",
+   "local": "キャニオンズ奥多摩",
+   "cat": "entertainment",
+   "geocode": "キャニオンズ奥多摩",
+   "why": "Canyoning courses slide down waterfalls, jump into gorge pools and rappel through limestone canyons above the Tama River.",
+   "do": [
+    "Slide down natural waterfall chutes in the canyon",
+    "Jump and rappel through gorge pools and rocks",
+    "Eat roast beef bowls at riverside cafe AWA"
+   ],
+   "visit": "Half day",
+   "tip": "Bilingual guides lead the Okutama courses, and the base cafe terrace overlooks the Tama River.",
+   "sources": [
+    "https://canyons.jp/areas/okutama/okutama-canyoning/",
+    "https://www.omekanko.gr.jp/spot/31702/",
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Hikawa International Trout Fishing Ground",
+   "local": "氷川国際ます釣場",
+   "cat": "entertainment",
+   "geocode": "氷川国際ます釣場",
+   "why": "Trout fishing on a flat, wide riverbank of the Nippara River, five minutes on foot from Okutama Station.",
+   "do": [
+    "Fish for trout on the flat Nippara riverbank",
+    "Grill your catch as salt-grilled trout",
+    "Barbecue in the outdoor barbecue house"
+   ],
+   "tip": "Tackle can be rented on site; wear shoes that can get wet on the riverbank.",
+   "sources": [
+    "https://www.okutamas.co.jp/kokusai/",
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Kanoto International Trout Fishing Ground",
+   "local": "檜原村神戸国際マス釣場",
+   "cat": "entertainment",
+   "why": "Hand-catching and rod fishing for trout in a forested Hinohara stream, with fish grilled on site after the catch.",
+   "do": [
+    "Catch trout by hand in the clear stream",
+    "Have your catch salt-grilled for you",
+    "Barbecue by the river in a roofed hut"
+   ],
+   "tip": "Check the official site before going, as the ground closes on Wednesdays and after heavy rain.",
+   "sources": [
+    "https://kanototuriba.com/",
+    "https://global.tama.metro.tokyo.lg.jp/articles/family-adventures-in-hinohara/"
+   ],
+   "level": "rich",
+   "lat": 35.7458317,
+   "lon": 139.1228813,
+   "coords": "https://tabelog.com/en/tokyo/A1330/A133001/13124520/"
+  },
+  {
+   "id": null,
+   "qid": "Q11595081",
+   "verdict": "worth",
+   "name": "Seoto-no-Yu",
+   "local": "秋川渓谷瀬音の湯",
+   "cat": "entertainment",
+   "lat": 35.727222,
+   "lon": 139.1875,
+   "coords": "Wikidata Q11595081",
+   "why": "Day-use hot spring in the Akigawa Valley with smooth alkaline baths, a valley-view restaurant, cafe and a local produce shop.",
+   "do": [
+    "Soak in the smooth alkaline hot spring baths",
+    "Eat valley dishes at Ishibune Dining restaurant",
+    "Buy fresh Akigawa vegetables at the produce shop"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Day bathing is available without staying overnight at the cottages.",
+   "sources": [
+    "http://www.seotonoyu.jp/",
+    "https://ja.wikipedia.org/wiki/秋川渓谷瀬音の湯"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "VERTERE Okutama Taproom",
+   "local": "ビアカフェバーテレ",
+   "cat": "food",
+   "why": "Weekend craft beer taproom in an old house by the Tama River near Okutama Station, pouring beers brewed in Okutama.",
+   "do": [
+    "Drink house-brewed craft beer by the river",
+    "Sit in the garden of the old riverside house",
+    "Buy bottled Okutama beer at the station shop"
+   ],
+   "best": "Weekends and holidays, when the taproom opens",
+   "visit": "1 hour",
+   "tip": "The Okutama taproom opens mainly at weekends, so check the calendar before relying on it.",
+   "sources": [
+    "http://verterebrew.com/",
+    "https://www.timeout.com/tokyo/things-to-do/best-things-to-do-in-okutama"
+   ],
+   "level": "some",
+   "lat": 35.8087926,
+   "lon": 139.0963217,
+   "coords": "https://www.timeout.com/tokyo/bars-and-pubs/beer-cafe-vertere"
+  }
+ ]
+}

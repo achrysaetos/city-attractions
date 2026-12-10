@@ -1,0 +1,429 @@
+{
+  "levels": [
+    {
+      "id": "Q5622827",
+      "name": "Guyi Garden",
+      "level": "some",
+      "do": [
+        "Walk the zigzag Jiuqu Bridge over Yuanyang Lake",
+        "Eat xiaolongbao at the garden restaurant",
+        "Visit during the Chinese New Year lantern festival"
+      ]
+    },
+    {
+      "id": "Q171358",
+      "name": "Shanghai International Circuit",
+      "level": "rich",
+      "do": [
+        "Tour the grandstand, podium and control room",
+        "Drive a kart on the SIC Karting Land circuit",
+        "Test-drive a Porsche at the experience centre"
+      ]
+    },
+    {
+      "id": "Q866006",
+      "name": "Nanxiang Old Town",
+      "level": "rich",
+      "do": [
+        "Eat steamed Nanxiang xiaolongbao on the old streets",
+        "Cross canal bridges to the Twin Pagodas square",
+        "Fold your own buns at the Xiaolongbao Experience Center"
+      ]
+    },
+    {
+      "id": "Q7267962",
+      "name": "Qiuxia Garden",
+      "level": "some",
+      "do": [
+        "Walk the Peach Blossom Pond area",
+        "View maples in late autumn",
+        "Walk to the Lu Yanshao Art Museum next door"
+      ]
+    },
+    {
+      "id": "Q16868453",
+      "name": "Gucun Park",
+      "level": "rich",
+      "do": [
+        "Walk Cherry Blossom Island at peak bloom in spring",
+        "Ride boats and picnic on the park lawns",
+        "Visit the dinosaur park and children's carnival"
+      ]
+    },
+    {
+      "id": "Q10867978",
+      "name": "Shanghai Museum of Glass",
+      "level": "rich",
+      "do": [
+        "Enter through the kaleidoscope entrance",
+        "Watch a glassblowing demonstration",
+        "Color your own glass piece in a workshop"
+      ]
+    },
+    {
+      "id": "Q10867963",
+      "name": "Shanghai Songhu Memorial Hall for the War of Resistance Against Japanese Aggression",
+      "level": "some",
+      "do": [
+        "See exhibits on the two Songhu battles",
+        "Walk the memorial park and pagoda grounds"
+      ]
+    },
+    {
+      "id": "Q17023898",
+      "name": "Shanghai Songhu Memorial Park for the War of Resistance Against Japanese Aggression",
+      "level": "some",
+      "do": [
+        "Walk around the memorial park lake",
+        "See the old city wall remnant and water-gate bridge",
+        "View Wangjianglou tower on the riverfront"
+      ]
+    },
+    {
+      "id": "Q10923985",
+      "name": "Jiading Confucius Temple",
+      "level": "some",
+      "do": [
+        "Pass the Lingxing Gate and Panchi Bridge",
+        "See the Dacheng Hall and examination museum halls",
+        "Walk the axis from Lingxing Gate to Dacheng Hall"
+      ]
+    },
+    {
+      "id": "Q7488401",
+      "name": "Shanghai Auto Museum",
+      "level": "some",
+      "do": [
+        "See vintage cars from early automobiles to concept models",
+        "Walk the history and collection pavilions",
+        "Book a guided tour in advance"
+      ]
+    },
+    {
+      "id": "Q17370498",
+      "name": "Fahua Pagoda",
+      "level": "look",
+      "do": [
+        "Walk around the pagoda courtyard",
+        "Visit the Gu Weijun exhibition hall in the courtyard"
+      ]
+    },
+    {
+      "id": "Q17023426",
+      "name": "Wusong Paotaiwan National Wetland Park",
+      "level": "some",
+      "do": [
+        "Walk the 2-kilometre riverfront path",
+        "See fort relics and the slag-pit garden",
+        "Watch Yangtze water meet Huangpu River water"
+      ]
+    },
+    {
+      "id": "wv:huilongtanpark",
+      "name": "Huilongtan Park",
+      "level": "some",
+      "do": [
+        "Walk around Huilongtan Pool and Yingkui Hill",
+        "Continue on foot to the Confucius Temple next door"
+      ]
+    },
+    {
+      "id": "Q124459165",
+      "name": "Baoshan Temple",
+      "level": "some",
+      "do": [
+        "Study bracket sets under the deep Tang-style eaves",
+        "Walk covered corridors between the main halls",
+        "Sit for tea in the temple tea house"
+      ]
+    },
+    {
+      "id": "w236803059",
+      "name": "Shanghai Auto Expo Park",
+      "level": "rich",
+      "do": [
+        "Test drive an electric car at EV-AI Harbor",
+        "Walk the natural and country-style garden areas",
+        "Watch a film at the outdoor drive-in cinema"
+      ]
+    },
+    {
+      "id": "Q137942325",
+      "name": "Changtan Viewing Tower",
+      "level": "rich",
+      "do": [
+        "Walk the rooftop skywalk 180 metres above the river",
+        "Try a free-fall jump inside the tower",
+        "Drink coffee in the cloud cafe"
+      ]
+    },
+    {
+      "id": "n11562464585",
+      "name": "Jiading Museum",
+      "level": "some",
+      "do": [
+        "See Jiading history displays in the main halls",
+        "Walk to the lily pond behind the museum"
+      ]
+    },
+    {
+      "id": "wv:antingoldstreet",
+      "name": "Anting Old Street",
+      "level": "rich",
+      "do": [
+        "Climb Yong'an Pagoda for views over the street",
+        "Try dyeing and printing craft experiences",
+        "Race a virtual F1 car on the old street"
+      ]
+    },
+    {
+      "id": "wv:chinaindustrialdesignmuseum",
+      "name": "China Industrial Design Museum",
+      "level": "some",
+      "do": [
+        "Browse the design museum galleries in the centre"
+      ]
+    },
+    {
+      "id": "wv:tanyuan",
+      "name": "Tanyuan Garden",
+      "level": "some",
+      "do": [
+        "Walk corridors linking the small garden courts",
+        "See the gourd-shaped pool and Baozun Hall"
+      ]
+    },
+    {
+      "id": "wv:yunxiangtemple",
+      "name": "Yunxiang Temple",
+      "level": "some",
+      "do": [
+        "Visit the drum and bell towers at the temple",
+        "See the two old stone towers in the corner square"
+      ]
+    },
+    {
+      "id": "n11562459314",
+      "name": "Zhouqiao Old Street",
+      "level": "some",
+      "do": [
+        "Walk from Fahua Pagoda to Zhouqiao Bridge",
+        "Eat fried dough twists and Haitang cake",
+        "Cross Denglong and Defu bridges over Lianqi River"
+      ]
+    },
+    {
+      "id": "n11562464581",
+      "name": "Bamboo Carving Museum",
+      "level": "look",
+      "do": [
+        "Browse bamboo carving displays",
+        "Read about the craft's Jiading history"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Luodian Old Town",
+      "level": "some",
+      "do": [
+        "Walk Shihe Street and Tingqian Street",
+        "Cross the three traditional stone bridges",
+        "Eat Luodian rice cakes and fish balls"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Meilan Lake",
+      "level": "some",
+      "do": [
+        "Walk the Nordic-style streets by the lake",
+        "See the clock tower and red-roofed houses",
+        "Paddleboard on the lake in summer"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Shanghai Baoshan International Folk Art Expo Center",
+      "level": "rich",
+      "do": [
+        "Tour Asia-Pacific, Africa, Middle East and Americas halls",
+        "Join folk games such as dragon-boat races and touhu",
+        "See Chinese teaware from Tang to Qing upstairs"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Shanghai Wood Culture Museum",
+      "level": "some",
+      "do": [
+        "See the Guinness-record carved furniture set",
+        "Study mortise-and-tenon joints up close",
+        "Join a woodwork class in the craft workshop"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Peninsula 1919",
+      "level": "some",
+      "do": [
+        "Walk between protected mill buildings and the clock tower",
+        "Visit the Yang Mingjie Industrial Design Museum",
+        "See looms and conveyor tracks kept in the park"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Shanghai Poly Grand Theatre",
+      "level": "some",
+      "do": [
+        "View the concrete theatre from Yuanxiang Lake",
+        "Attend an evening performance in the main hall",
+        "Walk the lakeside after the show"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Lu Yanshao Art Museum",
+      "level": "some",
+      "do": [
+        "See Lu Yanshao landscape paintings",
+        "Visit the restored Wanqingxuan studio",
+        "Walk the calligraphy stele corridor"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Han Tianheng Art Museum",
+      "level": "some",
+      "do": [
+        "View Han Tianheng artworks in the black theme halls",
+        "Notice the white auxiliary halls beside them"
+      ]
+    }
+  ],
+  "new": [
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Shanghai Ceramic Science and Art Museum",
+      "local": "上海陶瓷科技艺术馆",
+      "cat": "museum",
+      "geocode": "上海陶瓷科技艺术馆",
+      "why": "Shanghai's first museum combining ceramic art display, ceramic science and hands-on making, with chances to throw a cup on a wheel or paint a piece.",
+      "do": [
+        "Throw a cup on a pottery wheel and paint it",
+        "Join a ceramic jewellery-making activity",
+        "Walk twelve display zones from raw clay to finished ware"
+      ],
+      "tip": "Book pottery activities by phone before you go",
+      "hours": "Tue-Sun 9:30-16:30; closed Monday",
+      "fee": "30 yuan",
+      "sources": [
+        "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+        "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+        "https://www.shanghai.gov.cn/nw17239/20260917/d6979c3a0420472c96b7fbd041856327.html"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "verdict": "gem",
+      "name": "Yaoyao Mutton Restaurant",
+      "local": "尧尧羊肉馆",
+      "cat": "food",
+      "geocode": "尧尧羊肉馆",
+      "why": "The last Dachang shop still making white-cut mutton by the district heritage recipe, simmering it in a broth kept on the boil for over twenty years.",
+      "do": [
+        "Eat white-cut mutton simmered in the old broth",
+        "Slurp mutton noodles made in the same broth",
+        "Watch mutton sliced to order at the counter"
+      ],
+      "best": "Early morning from the 5:00 opening",
+      "hours": "Daily 5:00-18:00",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+        "https://www.shanghai.gov.cn/nw17239/20251114/82289bb795734db3a7f6917a345548a3.html"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "qid": "Q97189415",
+      "verdict": "worth",
+      "name": "Malu Grape Theme Park",
+      "local": "马陆葡萄主题公园",
+      "cat": "entertainment",
+      "geocode": "马陆葡萄主题公园",
+      "why": "The core vineyards behind the Malu grape name, with picking gardens, more than a hundred grape varieties and a science hall in Jiading's grape town.",
+      "do": [
+        "Pick ripe grapes yourself in the picking garden",
+        "Walk the grape corridor and science garden",
+        "Let children loose in the children's playground"
+      ],
+      "best": "Late May to mid-October, the grape season",
+      "sources": [
+        "https://www.meet-in-shanghai.net/cn/star-rated-park/malu-grape-theme-park-366374",
+        "https://zh.wikipedia.org/wiki/%E9%A9%AC%E9%99%86%E8%91%A1%E8%90%84%E4%B8%BB%E9%A2%98%E5%85%AC%E5%9B%AD",
+        "https://nyncw.sh.gov.cn/mtbd/20251020/b190d8af0dba4387ab5b78d7b5e06bd3.html"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Nanxiang Xiaolongbao Experience Center",
+      "local": "南翔小笼馒头文化体验馆",
+      "cat": "food",
+      "geocode": "南翔小笼馒头文化体验馆",
+      "why": "A workshop in the xiaolongbao birthplace town where artisans teach visitors to knead dough, roll wrappers and pleat the signature eighteen folds.",
+      "do": [
+        "Knead dough and roll wrappers with artisan guidance",
+        "Pleat your own buns into eighteen folds",
+        "Learn the 1871 history of Nanxiang xiaolongbao"
+      ],
+      "sources": [
+        "http://english.jiading.gov.cn/2026-07/03/c_1195579.htm",
+        "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Gao Laozhuang Green Legend",
+      "local": "高老庄·绿色传奇",
+      "cat": "food",
+      "geocode": "上海市宝山区菊联路118号",
+      "why": "Home kitchen of the master behind Baoshan braised huifish, cooked by his two-sears-three-braises method until the fish belly thickens the sauce itself.",
+      "do": [
+        "Eat signature braised huifish, seared twice then braised",
+        "Taste the fish belly that thickens the sauce"
+      ],
+      "hours": "Daily 10:00-21:30",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html"
+      ],
+      "level": "some"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Shanghai International Automobile City Miniature Park",
+      "local": "大梦微城-上海国际汽车城微缩景观主题乐园",
+      "cat": "entertainment",
+      "geocode": "上海汽车会展中心",
+      "why": "A 1:87 miniature world of running model trains, tiny crowds and hidden buttons that set rescue scenes and farm animals in motion.",
+      "do": [
+        "Press hidden buttons to set miniature scenes moving",
+        "Walk five miniature regions from cities to snow country",
+        "Follow model trains between tiny towns and stations"
+      ],
+      "hours": "Tue-Sun 9:30-17:00; closed Monday except holidays",
+      "sources": [
+        "http://sh.people.com.cn/n2/2024/1018/c134768-41012992.html",
+        "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html"
+      ],
+      "level": "some"
+    }
+  ]
+}

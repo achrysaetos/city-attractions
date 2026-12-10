@@ -1,0 +1,26 @@
+{
+  "levels": [],
+  "new": [
+    {
+      "id": null,
+      "verdict": "gem",
+      "name": "Apo Tea House",
+      "local": "阿婆茶楼",
+      "cat": "food",
+      "geocode": "阿婆茶楼",
+      "why": "Century-old teahouse by the Caogang River in Zhujiajiao, where tables overlook Fangsheng Bridge and pingtan is performed at the tables.",
+      "do": [
+        "Listen to pingtan over local tea",
+        "Eat mini zongzi and Zhujiajiao pastries",
+        "Watch the canal lights from the upper terrace"
+      ],
+      "best": "Daytime tea, or evening for the canal lights",
+      "visit": "1-2 hours",
+      "tip": "Take an upper-terrace table for Fangsheng Bridge and the river in one view.",
+      "sources": [
+        "https://www.meet-in-shanghai.net/en/news/drink-the-first-cup-of-tea-in-spring-the-teahouses-of-shanghais-ancient-town-are-all-here-603548"
+      ],
+      "level": "rich"
+    }
+  ]
+}

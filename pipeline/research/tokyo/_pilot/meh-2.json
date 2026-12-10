@@ -1,0 +1,431 @@
+[
+  {
+    "id": "n13320217114",
+    "name": "Tokyo Origami Museum",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3915461",
+    "name": "Tobu Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Sumida"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/349/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11374577",
+    "name": "Keio Rail-Land",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/keio-rail-land"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11378221",
+    "name": "Yoyogi Hachimangu",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/702/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11418419",
+    "name": "Shinagawa Shrine",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/shinagawa-shrine"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/1064/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11610224",
+    "name": "Hanegi Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/509/index.html"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/hanegi-park-tokyo"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q84836242",
+    "name": "Mori Ōgai Memorial Museum",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/mori-ogai-memorial-museum/1321095"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/1061/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11473108",
+    "name": "Taro Okamoto Memorial Museum",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/taro-okamoto-memorial-museum/1502548"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Minato"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/160/index.html"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/taro-okamoto-memorial-museum"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11235312",
+    "name": "NHK Museum of Broadcasting",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/842/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1048740",
+    "name": "Ancient Orient Museum",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/628/index.html"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/ancient-orient-museum"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11417957",
+    "name": "Wadabori Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Suginami"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/1119/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11551063",
+    "name": "Edogawa Ward Natural Zoo",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/kasai/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11550512",
+    "name": "Panasonic Shiodome Museum of Art",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/980/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q17218754",
+    "name": "Tennō-ji",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3068.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q6147955",
+    "name": "Daiba Park",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/486/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11667807",
+    "name": "Tokyo Equestrian Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q1038727",
+    "name": "Kasai Rinkai Park",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3024.html"},
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/kasai-rinkai-park"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/East"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/277/index.html"},
+      {"name": "JNTO", "url": "https://www.japan.travel/en/spot/1647/"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11495238",
+    "name": "Parliamentary Museum",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/608/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3571318",
+    "name": "Yabo Tenmangū",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/1250/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q141901858",
+    "name": "Hinohara Toy Museum Tokyo",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11437973",
+    "name": "Otaguro Park",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/otaguro-park"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "n4554762389",
+    "name": "Takao Monkey Park and Wildflower Garden",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3029.html"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Hachioji"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3329874",
+    "name": "Japanese Sword Museum",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3022.html"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/japanese-sword-museum/1589329"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Sumida"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/ryogoku/index.html"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/japanese-sword-museum"},
+      {"name": "JNTO", "url": "https://www.japan.travel/en/spot/1669/"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11310533",
+    "name": "Joypolis",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/joypolis"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/243/index.html"},
+      {"name": "Frommer's", "url": "https://www.frommers.com/destinations/tokyo/attractions/joypolis-sega/"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q5307955",
+    "name": "National Hansen's Disease Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q3788904",
+    "name": "Kyōdo-no-Mori",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q24876140",
+    "name": "GinzaNovo",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/663/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q9087421",
+    "name": "Tetsugaku-do Park",
+    "publishers": [
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/tetsugakudo-park"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11359993",
+    "name": "Hebikubo Shrine",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q602942",
+    "name": "Sunshine 60",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3057.html"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Ikebukuro"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/447/index.html"},
+      {"name": "Tokyo Cheapo", "url": "https://tokyocheapo.com/locations/north-tokyo/ikebukuro/"},
+      {"name": "JNTO", "url": "https://www.japan.travel/en/spot/382/"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q5368576",
+    "name": "Odaiba Marine Park",
+    "publishers": [
+      {"name": "Time Out Tokyo", "url": "https://www.timeout.com/tokyo/attractions/odaiba-seaside-park"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/39/index.html"},
+      {"name": "Tokyo Cheapo", "url": "https://tokyocheapo.com/locations/central-tokyo/odaiba/"},
+      {"name": "Rough Guides", "url": "https://www.roughguides.com/japan/tokyo/"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11597221",
+    "name": "Anamori Inari Shrine",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w177976247",
+    "name": "Yoji Yamada Museum",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3047.html"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/1243/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3788869",
+    "name": "NTT InterCommunication Center",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11582043",
+    "name": "Sumo Museum",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3022.html"},
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/sumo-museum/1352373"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Sumida"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q85880847",
+    "name": "Meiji University Museum",
+    "publishers": [
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/meiji-university-museum-criminal-materials-department"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1457455",
+    "name": "Zoshigaya Cemetery",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Toshima"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:tamagawadaitumulus",
+    "name": "Tamagawadai Tumulus",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Ota"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q24862403",
+    "name": "Natsume Soseki Memorial Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:jimbochotheater",
+    "name": "Jimbocho Theater",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:yuenbetteidaita",
+    "name": "Yūen Bettei Daita",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q138537",
+    "name": "Sōya",
+    "publishers": [
+      {"name": "Japan Guide", "url": "https://www.japan-guide.com/e/e3008.html"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11578302",
+    "name": "Machida City Museum of Graphic Arts",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/destinations/outlying-area/machida/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11561694",
+    "name": "Shoto Museum of Art",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/610/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q6631493",
+    "name": "Nagaike Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Hachioji"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q48763203",
+    "name": "Ōme Plum Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q6587259",
+    "name": "Shiofune Kannon Temple",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w229426242",
+    "name": "Musée Hamaguchi Yōzō: Yamasa Collection",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/998/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:nipporisaitoyu",
+    "name": "Nippori Saito-yu",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q106060693",
+    "name": "Odaiba Statue of Liberty",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/363/index.html"},
+      {"name": "Atlas Obscura", "url": "https://www.atlasobscura.com/places/odaiba-statue-of-liberty"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q3162465",
+    "name": "Higo Hosokawa Garden",
+    "publishers": [
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/832/index.html"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q2021485",
+    "name": "Komazawa Olympic Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Tokyo/Setagaya"},
+      {"name": "GO TOKYO", "url": "https://www.gotokyo.org/en/spot/23/index.html"}
+    ],
+    "keep": false
+  }
+]

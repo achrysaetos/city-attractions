@@ -1,0 +1,1867 @@
+{
+ "city": "shanghai",
+ "area": "huangpu",
+ "places": [
+  {
+   "id": "Q1328025",
+   "verdict": "essential",
+   "name": "Yuyuan Garden",
+   "local": "豫园",
+   "cat": "nature",
+   "why": "Ming-era private garden beside City God Temple packs pavilions, rockeries and koi ponds into a maze off the Old Street bazaar.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/guide-to-shanghai",
+    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
+    "http://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/105485/Golden-Week-15-things-to-do-and-places-to-see-with-visitors.html",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
+   ],
+   "do": [
+    "Walk pavilions, rockeries and koi ponds",
+    "Find the Exquisite Jade Rock",
+    "Wander the maze of paths and halls"
+   ],
+   "best": "Weekday mornings before crowds",
+   "visit": "1–2 hours",
+   "tip": "Bring a passport; ticketed sights may request it.",
+   "level": "some"
+  },
+  {
+   "id": "Q125474",
+   "verdict": "essential",
+   "name": "The Bund",
+   "local": "上海外滩",
+   "cat": "historic",
+   "why": "Colonial-era banks and trading houses line the west bank opposite Pudong towers, giving the classic Shanghai riverfront scene on a 1.5 km promenade.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "do": [
+    "Walk the promenade from Waibaidu Bridge south",
+    "Watch Pudong towers from the riverfront",
+    "Photograph floodlit facades after dark"
+   ],
+   "best": "Early morning or after dark",
+   "visit": "2–3 hours",
+   "tip": "East Nanjing Road station is a 5–10 minute walk west of the Bund.",
+   "level": "some"
+  },
+  {
+   "id": "Q289901",
+   "verdict": "essential",
+   "name": "City God Temple",
+   "local": "上海城隍庙",
+   "cat": "religious",
+   "why": "Taoist temple honouring the city gods anchors the Old City commercial streets, with incense, snack stalls and teahouses around it.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
+    "http://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/105485/Golden-Week-15-things-to-do-and-places-to-see-with-visitors.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
+    "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm",
+    "https://www.smartshanghai.com/venue/636/God_Temple_of_Shanghai_shanghai"
+   ],
+   "do": [
+    "Burn incense at the main halls",
+    "Snack at stalls around the temple square",
+    "Wander bazaar streets after dark"
+   ],
+   "best": "Morning for incense; evening for lights",
+   "visit": "1 hour",
+   "tip": "Combine with Yuyuan Garden and the bazaar streets next door.",
+   "level": "rich"
+  },
+  {
+   "id": "Q579977",
+   "verdict": "essential",
+   "name": "Nanjing Road",
+   "local": "南京路",
+   "cat": "neighborhood",
+   "why": "Pedestrian stretch from the Bund to People's Square mixes historic department-store facades with neon billboards and dense crowds.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
+   ],
+   "do": [
+    "Walk the pedestrian street from the Bund",
+    "Browse flagship stores and bookshops",
+    "Look up at balconies, plasterwork and cupolas"
+   ],
+   "best": "After dark for billboards",
+   "visit": "1–2 hours",
+   "tip": "It is mobbed in shopping hours; go early or late.",
+   "level": "some"
+  },
+  {
+   "id": "Q1051293",
+   "verdict": "skip",
+   "skip": "permanent collection moved to Shanghai Museum East in 2024; a ticketed temporary show runs here until Nov 2027"
+  },
+  {
+   "id": "Q1326515",
+   "verdict": "essential",
+   "name": "Xintiandi",
+   "local": "新天地",
+   "cat": "neighborhood",
+   "why": "Restored shikumen lanes near the First Congress site hold restaurants, cafes and flagship stores in stone-gate houses.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "http://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/105485/Golden-Week-15-things-to-do-and-places-to-see-with-visitors.html",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
+    "https://www.smartshanghai.com/venue/5459/Xintiandi",
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+   ],
+   "do": [
+    "Stroll the shikumen lanes",
+    "Eat or drink in a lane-house restaurant",
+    "Browse boutiques in the restored lanes"
+   ],
+   "best": "Late afternoon into evening",
+   "visit": "2 hours",
+   "tip": "Look up for shikumen gateways while wandering.",
+   "level": "rich"
+  },
+  {
+   "id": "Q23812",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Landmark 1934 art-deco hotel at People's Square to admire from outside, with no visitor experience inside."
+  },
+  {
+   "id": "Q30991",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic 1917 amusement arcade reopened in 2017 — fun distorting mirrors and shows, but much is dated; only for old-school entertainment fans nearby."
+  },
+  {
+   "id": "Q1325611",
+   "verdict": "worth",
+   "name": "Shanghai Grand Theatre",
+   "local": "上海大剧院",
+   "cat": "entertainment",
+   "why": "Glass-arched performing arts centre facing People's Square, staging Western-style opera and other performances.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
+   ],
+   "do": [
+    "See a performance in the main hall",
+    "Walk past the glass arch facing the square"
+   ],
+   "best": "Performance evenings",
+   "visit": "2–3 hours",
+   "tip": "Check the programme before planning an evening around the square.",
+   "level": "some"
+  },
+  {
+   "id": "Q213087",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q631946",
+   "verdict": "skip",
+   "skip": "judged not worth it: Shanghai's largest working mosque — exterior architecture only for most visitors, not set up as a general tourist attraction."
+  },
+  {
+   "id": "Q1078123",
+   "verdict": "essential",
+   "name": "People's Square",
+   "local": "人民广场",
+   "cat": "nature",
+   "why": "Open central square on the former racecourse, ringed by museums, theatres and towers, works as a meeting point and people-watching space.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.travelchinaguide.com/attraction/shanghai/"
+   ],
+   "do": [
+    "Cross the open square between the museums",
+    "People-watch from the green belts"
+   ],
+   "best": "Early morning or evening",
+   "visit": "30–60 min",
+   "tip": "Shanghai Museum, Grand Theatre and Urban Planning Hall face the square.",
+   "level": "some"
+  },
+  {
+   "id": "Q5196503",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q10867684",
+   "verdict": "worth",
+   "name": "People's Park",
+   "local": "人民公园",
+   "cat": "nature",
+   "why": "Park on the northern part of the old racecourse beside People's Square, used for afternoon strolls among pigeons and lawns.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "do": [
+    "Stroll the lawns and paths beside the square",
+    "Relax among the pigeons in the afternoon"
+   ],
+   "visit": "30 min",
+   "level": "some"
+  },
+  {
+   "id": "Q7083702",
+   "verdict": "worth",
+   "name": "Old City of Shanghai",
+   "local": "上海老城厢",
+   "cat": "neighborhood",
+   "why": "Walled Chinese town for nearly a thousand years, now a wanderable maze of temples, lanes and snack streets around Yuyuan.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Wander lanes between Renmin and Zhonghua Roads",
+    "Visit City God, Wenmiao and Baiyun temples",
+    "Snack through the Old Street stalls"
+   ],
+   "best": "Morning for temples, evening for lights",
+   "visit": "Half a day",
+   "tip": "The wall is gone; Renmin Lu ring road marks its line.",
+   "level": "rich"
+  },
+  {
+   "id": "Q7800264",
+   "verdict": "essential",
+   "name": "Tianzifang",
+   "local": "田子坊",
+   "cat": "neighborhood",
+   "why": "1930s shikumen lanes turned arts enclave, with lived-in houses, studios, craft shops and cafes in a maze off Taikang Road.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/guide-to-shanghai",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "http://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/105485/Golden-Week-15-things-to-do-and-places-to-see-with-visitors.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/"
+   ],
+   "do": [
+    "Get lost in the shikumen lanes",
+    "Browse craft shops and studios",
+    "Drink coffee in a lane-house cafe"
+   ],
+   "best": "Morning",
+   "visit": "1–2 hours",
+   "tip": "Residents still live here; keep voices down in residential lanes.",
+   "level": "rich"
+  },
+  {
+   "id": "Q1909323",
+   "verdict": "worth",
+   "name": "Wenmiao Temple (Confucius Temple)",
+   "local": "文庙",
+   "cat": "religious",
+   "why": "Confucian temple in the Old City, a smaller counterpart to Qufu, with a long-running secondhand book market.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "http://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/105485/Golden-Week-15-things-to-do-and-places-to-see-with-visitors.html"
+   ],
+   "do": [
+    "Walk the temple halls",
+    "Browse the secondhand book market"
+   ],
+   "best": "Morning",
+   "visit": "1 hour",
+   "level": "some"
+  },
+  {
+   "id": "Q5510954",
+   "verdict": "worth",
+   "name": "Fuxing Park",
+   "local": "复兴公园",
+   "cat": "nature",
+   "why": "French-style former French Park where early mornings fill with ballroom dancers, tai chi, singers and card players.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://www.lonelyplanet.com/articles/guide-to-shanghai",
+    "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091"
+   ],
+   "do": [
+    "Watch ballroom dancing and tai chi at dawn",
+    "Walk the French garden lawns",
+    "Find singing and mahjong groups at dawn"
+   ],
+   "best": "Early morning",
+   "visit": "1 hour",
+   "tip": "Go at dawn to see the park in daily use.",
+   "level": "some"
+  },
+  {
+   "id": "Q713922",
+   "verdict": "essential",
+   "name": "Shanghai Urban Planning Exhibition Center",
+   "local": "上海城市规划展示馆",
+   "cat": "museum",
+   "why": "Large-scale models and exhibits trace Shanghai's growth and future plans, centred on a room-sized model of the downtown.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/",
+    "https://www.timeoutshanghai.com/features/Around_Town-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html"
+   ],
+   "do": [
+    "Study the room-sized downtown model",
+    "Trace the city's growth through the exhibits",
+    "View People's Park from the fifth-floor cafe"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "tip": "Stop at the fifth-floor cafe for views over People's Park.",
+   "level": "some"
+  },
+  {
+   "id": "Q2121198",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q7236419",
+   "verdict": "essential",
+   "name": "Power Station of Art",
+   "local": "上海当代艺术博物馆",
+   "cat": "museum",
+   "why": "Former power plant and Expo pavilion on the Huangpu now houses contemporary art and the Shanghai Biennale in industrial halls.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
+    "https://www.travelchinaguide.com/attraction/shanghai/"
+   ],
+   "do": [
+    "See industrial relics beside new artworks",
+    "Catch a Shanghai Biennale exhibition",
+    "Stroll the riverfront outside the museum"
+   ],
+   "best": "Weekday afternoons",
+   "visit": "2 hours",
+   "tip": "Check whether a special exhibition needs a separate ticket.",
+   "level": "some"
+  },
+  {
+   "id": "Q5470093",
+   "verdict": "skip",
+   "skip": "part of Waitanyuan"
+  },
+  {
+   "id": "Q1626937",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Mall rooftop terrace with a city view at K11, nice if shopping at Xintiandi but not a trip."
+  },
+  {
+   "id": "Q11139200",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small Guanyin temple in the old city near Yuyuan, worth dropping in for incense if already in the bazaar area."
+  },
+  {
+   "id": "Q1088040",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic park at the north end of the Bund by Waibaidu Bridge — a pleasant stroll or pass-through, not a destination in itself."
+  },
+  {
+   "id": "Q11177876",
+   "verdict": "worth",
+   "name": "Huanghe Road Food Street",
+   "local": "黄河路美食街",
+   "cat": "food",
+   "why": "Former food street off Nanjing West Road revived as a Blossoms Shanghai filming hotspot, with restaurants and a deli queue.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)",
+    "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513"
+   ],
+   "do": [
+    "Walk the restaurant street made famous by Blossoms",
+    "Eat at restaurants on Huanghe Road",
+    "Look for Tai Sheng Yuan, the series prototype"
+   ],
+   "best": "Evening",
+   "visit": "1 hour",
+   "tip": "Go outside peak meal hours to walk the street comfortably.",
+   "level": "some"
+  },
+  {
+   "id": "Q113504669",
+   "verdict": "skip",
+   "skip": "small restaurant street"
+  },
+  {
+   "id": "Q17003972",
+   "verdict": "worth",
+   "name": "Lao Zheng Xing",
+   "local": "老正兴菜馆",
+   "cat": "food",
+   "why": "Benbang restaurant founded in 1862 on Fuzhou Road, known for shrimp stir-fry in rich red sauce.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20241202/6665817ddeb34ab48abd60567025498c.html",
+    "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
+   ],
+   "do": [
+    "Order the shrimp stir-fry in red sauce",
+    "Eat classic benbang dishes"
+   ],
+   "visit": "1–2 hours",
+   "level": "some"
+  },
+  {
+   "id": "Q6127052",
+   "verdict": "skip",
+   "dup": "Q7083702"
+  },
+  {
+   "id": "Q6964451",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Historic Yuyuan bun shop, but long tourist queues and thick-skinned dumplings mean eating xiaolongbao elsewhere is better."
+  },
+  {
+   "id": "w428202603",
+   "verdict": "worth",
+   "name": "Shanghai Classical Restaurant",
+   "local": "上海老饭店",
+   "cat": "food",
+   "why": "Benbang restaurant in Yuyuan opened in 1875, its cooking craft recognised as national intangible heritage.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E8%80%81%E9%A5%AD%E5%BA%97"
+   ],
+   "do": [
+    "Eat classic benbang dishes in Yuyuan"
+   ],
+   "visit": "1 hour",
+   "img": "上海老饭店 - panoramio.jpg",
+   "level": "some"
+  },
+  {
+   "id": "w460316441",
+   "verdict": "skip",
+   "skip": "new food lane, no guide listing"
+  },
+  {
+   "id": "Q27967278",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A small shikumen-lane memorial to Korea's provisional government, interesting if passing Madang Road but not a standalone trip."
+  },
+  {
+   "id": "Q6858992",
+   "verdict": "skip",
+   "dup": "Q779273"
+  },
+  {
+   "id": "Q10906635",
+   "verdict": "skip",
+   "dup": "Q579977"
+  },
+  {
+   "id": "Q11140758",
+   "verdict": "worth",
+   "name": "Sassoon House (Fairmont Peace Hotel)",
+   "local": "沙逊大厦",
+   "cat": "historic",
+   "why": "Sassoon tower at the Bund and Nanjing Road junction now houses the Fairmont Peace Hotel, with a gallery and jazz bar inside.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.lonelyplanet.com/articles/guide-to-shanghai"
+   ],
+   "do": [
+    "Visit the Peace Gallery artifacts and photos",
+    "Listen to the house jazz band in the evening"
+   ],
+   "best": "Evening for the jazz bar",
+   "visit": "1 hour",
+   "tip": "The hotel sits where Nanjing Road meets the Bund promenade.",
+   "level": "some"
+  },
+  {
+   "id": "Q23126",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q23128",
+   "verdict": "worth",
+   "name": "Three on the Bund",
+   "local": "有利大楼",
+   "cat": "food",
+   "why": "1916 Union Building on the Bund houses Michelin-listed restaurants such as Jean-Georges and Canton Table, plus shops and galleries.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "do": [
+    "Book a table at Jean-Georges or Canton Table",
+    "Browse galleries and shops inside the building"
+   ],
+   "best": "Lunch or dinner",
+   "visit": "2 hours",
+   "tip": "Enter via Guangdong Road; a small private dining room sits in the old dome.",
+   "level": "some"
+  },
+  {
+   "id": "Q16926516",
+   "verdict": "gem",
+   "name": "Shanghai Marriage Market",
+   "local": "人民公园相亲角",
+   "cat": "neighborhood",
+   "why": "On weekend afternoons parents hang written profiles of unmarried children on strings and umbrellas in People's Park.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shanghai_Marriage_Market"
+   ],
+   "do": [
+    "Read the handwritten profile cards",
+    "Walk between the umbrella advertisements",
+    "Watch parents chat in the park corner"
+   ],
+   "best": "Weekend afternoons",
+   "visit": "30 min",
+   "tip": "Observe respectfully; the market is a real family ritual, not a show.",
+   "level": "some"
+  },
+  {
+   "id": "Q3517674",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Working Taoist temple near People's Square where locals burn incense — interesting to watch worship, but small and easily missed, a detour not a headline sight."
+  },
+  {
+   "id": "Q11175428",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Handsome Bund 18 facade you will see anyway on the Bund; a destination only if eating at Mr & Mrs Bund."
+  },
+  {
+   "id": "Q10933595",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Beautiful 1933 Art Deco cinema still screening films; go only for a film."
+  },
+  {
+   "id": "Q11072666",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q877527",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q25112761",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q2582044",
+   "verdict": "skip",
+   "skip": "minor local church"
+  },
+  {
+   "id": "Q220805",
+   "verdict": "skip",
+   "skip": "concert hall, enter only for a performance"
+  },
+  {
+   "id": "Q11073329",
+   "verdict": "skip",
+   "skip": "minor local church"
+  },
+  {
+   "id": "Q10867740",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The Bund's grandest bank building now houses Pudong Development Bank, a facade to admire on the promenade rather than a place to go inside."
+  },
+  {
+   "id": "Q11074115",
+   "verdict": "skip",
+   "skip": "minor local church"
+  },
+  {
+   "id": "Q23132",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q23807",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q16948372",
+   "verdict": "skip",
+   "skip": "chain wax museum"
+  },
+  {
+   "id": "Q10893648",
+   "verdict": "skip",
+   "skip": "theatre, enter only for a performance"
+  },
+  {
+   "id": "Q15925003",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10377974",
+   "verdict": "skip",
+   "skip": "historic building facade"
+  },
+  {
+   "id": "Q2384843",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny former Russian Orthodox church on Gaolan Road, now a bookshop; a two-minute peek on a Dongping Road walk."
+  },
+  {
+   "id": "Q109412006",
+   "verdict": "skip",
+   "skip": "small restaurant street"
+  },
+  {
+   "id": "Q15927346",
+   "verdict": "skip",
+   "skip": "ordinary restaurant, no guide listing"
+  },
+  {
+   "id": "Q17164219",
+   "verdict": "worth",
+   "name": "Lao Ban Zhai",
+   "local": "老半斋",
+   "cat": "food",
+   "why": "Huaiyang old-brand restaurant at 600 Fuzhou Road on the historic bookstore street.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
+   ],
+   "do": [
+    "Eat Huaiyang dishes on Fuzhou Road"
+   ],
+   "visit": "1 hour",
+   "level": "some"
+  },
+  {
+   "id": "Q97185539",
+   "verdict": "worth",
+   "name": "Da Hu Chun",
+   "local": "大壶春",
+   "cat": "food",
+   "why": "Pan-fried bun specialist founded in 1932, champion of sesame-bottomed buns served with curry beef vermicelli soup.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
+    "https://zh.wikipedia.org/wiki/%E9%9B%B2%E5%8D%97%E5%8D%97%E8%B7%AF",
+    "https://news.qq.com/rain/a/20260109A066R000"
+   ],
+   "do": [
+    "Order pan-fried pork buns",
+    "Add curry beef vermicelli soup"
+   ],
+   "visit": "30 min",
+   "tip": "Old shops moved off South Yunnan Road for renovation in 2026; check the current branch.",
+   "level": "some"
+  },
+  {
+   "id": "Q97186694",
+   "verdict": "worth",
+   "name": "Lu Bo Lang",
+   "local": "绿波廊",
+   "cat": "food",
+   "why": "Dim sum and Shanghai restaurant by the zigzag bridge, whose dim sum craft was listed as intangible heritage in 2024.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E7%BB%BF%E6%B3%A2%E5%BB%8A"
+   ],
+   "do": [
+    "Order signature Shanghai dim sum",
+    "Eat Shanghai dishes beside Yuyuan"
+   ],
+   "visit": "1 hour",
+   "level": "some"
+  },
+  {
+   "id": "n11113090006",
+   "verdict": "worth",
+   "name": "Xing Hua Lou",
+   "local": "杏花楼",
+   "cat": "food",
+   "why": "Cantonese old-brand restaurant on Fuzhou Road, listed among classic Shanghai dining stops on official river routes.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)",
+    "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513"
+   ],
+   "do": [
+    "Eat Cantonese dishes on Fuzhou Road"
+   ],
+   "visit": "1–2 hours",
+   "img": "Xing Hua Lou at 343 Fuzhou Road-20220828.jpg",
+   "level": "some"
+  },
+  {
+   "id": "n11159225701",
+   "verdict": "skip",
+   "skip": "ordinary restaurant, no guide listing"
+  },
+  {
+   "id": "n11776216369",
+   "verdict": "skip",
+   "skip": "ordinary restaurant, no guide listing"
+  },
+  {
+   "id": "n13362389702",
+   "verdict": "worth",
+   "name": "Lai Lai Xiaolongbao",
+   "local": "莱莱小笼",
+   "cat": "food",
+   "why": "Fast-moving xiaolongbao counter near Huaihai Road sending out steaming crab and pork buns with wontons.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html"
+   ],
+   "do": [
+    "Order crab xiaolongbao",
+    "Add a plate of wontons"
+   ],
+   "visit": "30 min",
+   "level": "some"
+  },
+  {
+   "id": "n13649867901",
+   "verdict": "worth",
+   "name": "Lao Di Fang Mian Guan",
+   "local": "老地方面馆",
+   "cat": "food",
+   "why": "Busy noodle shop famed for freshly pulled noodles tossed with pickled mustard greens at lunchtime.",
+   "sources": [
+    "https://www.timeoutshanghai.com/features/Restaurants-Best_food__drink/11329/Shanghais-101-must-try-dishes.html"
+   ],
+   "do": [
+    "Order noodles tossed with pickled mustard greens"
+   ],
+   "visit": "30 min",
+   "level": "some"
+  },
+  {
+   "id": "n13850348701",
+   "verdict": "skip",
+   "skip": "ordinary noodle shop, no guide listing"
+  },
+  {
+   "id": "n4366077883",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Ordinary restaurant on Chongqing North Road — eatable if passing in Jing'an, but far better destination restaurants are nearby."
+  },
+  {
+   "id": "n4543454589",
+   "verdict": "worth",
+   "name": "Jiajia Tangbao",
+   "local": "佳家汤包",
+   "cat": "food",
+   "why": "Soup-dumpling shop dating to 1986 on Huanghe Road near People's Square, listed in the city's 2026 xiaolongbao guide.",
+   "sources": [
+    "https://localshanghai.com/where-to-eat-xiaolongbao-shanghai"
+   ],
+   "do": [
+    "Order a basket of soup dumplings"
+   ],
+   "visit": "30 min",
+   "hours": "7:30–20:30",
+   "level": "some"
+  },
+  {
+   "id": "n4674500189",
+   "verdict": "worth",
+   "name": "Tai Sheng Yuan",
+   "local": "苔圣园酒家",
+   "cat": "food",
+   "why": "Huanghe Road restaurant used as prototype for a restaurant in Blossoms Shanghai, drawing crowds since the series aired.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
+   ],
+   "do": [
+    "Eat in the Blossoms prototype restaurant"
+   ],
+   "visit": "1–2 hours",
+   "level": "some"
+  },
+  {
+   "id": "n4684987289",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Old-brand Nanjing Road shop for baked snacks and dried meats, a passing snack stop rather than a destination meal."
+  },
+  {
+   "id": "n5042024840",
+   "verdict": "worth",
+   "name": "De Xing Guan",
+   "local": "德兴馆",
+   "cat": "food",
+   "why": "Time-honored noodle shop dating to 1878, famed for braised pig trotter noodles with pickled mustard greens.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20250414/e62a71db9da54e6fbfecadadcb0dbeff.html"
+   ],
+   "do": [
+    "Order braised pig trotter noodles"
+   ],
+   "visit": "30 min",
+   "level": "some"
+  },
+  {
+   "id": "n5056455522",
+   "verdict": "worth",
+   "name": "Wei Xiang Zhai",
+   "local": "味香斋",
+   "cat": "food",
+   "why": "Cosy noodle shop and Bib Gourmand favourite for sesame-paste noodles on Yandang Road by Fuxing Park.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-TimeHonored-travelinshanghai/20250414/e62a71db9da54e6fbfecadadcb0dbeff.html"
+   ],
+   "do": [
+    "Order sesame paste noodles"
+   ],
+   "visit": "30 min",
+   "level": "some"
+  },
+  {
+   "id": "n5901636685",
+   "verdict": "worth",
+   "name": "Shen Dacheng",
+   "local": "沈大成",
+   "cat": "food",
+   "why": "Nanjing East Road snack shop selling double-fill buns, strip cakes and sugar-free sesame tangyuan, on the city's tangyuan lists.",
+   "sources": [
+    "https://view.inews.qq.com/a/20250206A0530J00"
+   ],
+   "do": [
+    "Buy double-fill buns and strip cakes",
+    "Try the sugar-free sesame tangyuan"
+   ],
+   "visit": "30 min",
+   "level": "some"
+  },
+  {
+   "id": "n6307549585",
+   "verdict": "skip",
+   "skip": "judged not worth it: The 33-year-old Sinan Road noodle institution closed in April 2026, so do not go."
+  },
+  {
+   "id": "w389701812",
+   "verdict": "skip",
+   "skip": "ordinary noodle shop, no guide listing"
+  },
+  {
+   "id": "w490266387",
+   "verdict": "worth",
+   "name": "Shanghai First Food Store",
+   "local": "第一食品商店",
+   "cat": "food",
+   "why": "Nanjing Road food hall selling local snacks and Shanghai specialities, cited by official guides for first-time food shopping.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
+    "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513"
+   ],
+   "do": [
+    "Browse snacks and local food gifts",
+    "Stock up on Shanghai specialities"
+   ],
+   "visit": "45 min",
+   "img": "Shanghai First Food Hall (2024).jpg",
+   "level": "some"
+  },
+  {
+   "id": "Q15924612",
+   "verdict": "skip",
+   "skip": "hotel, part of the Bund"
+  },
+  {
+   "id": "Q11143451",
+   "verdict": "skip",
+   "skip": "historic building facade"
+  },
+  {
+   "id": "Q19852026",
+   "verdict": "skip",
+   "skip": "part of the First Congress memorial"
+  },
+  {
+   "id": "Q10932356",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The Bund's 1907 weather-signal tower is a landmark to spot at the south end of the promenade, with nothing inside to visit."
+  },
+  {
+   "id": "w299012534",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q16924994",
+   "verdict": "gem",
+   "name": "Rockbund Art Museum",
+   "local": "上海外滩美术馆",
+   "cat": "museum",
+   "why": "Contemporary art museum in the restored 1933 Royal Asiatic Society building behind the Bund, with rotating shows and no permanent collection.",
+   "sources": [
+    "https://www.citynewsservice.cn/articles/cns/lifestyle/hai-guide-the-four-art-districts-of-shanghai-3n70a86m",
+    "https://en.wikipedia.org/wiki/Rockbund_Art_Museum",
+    "https://www.lonelyplanet.com/articles/guide-to-shanghai"
+   ],
+   "do": [
+    "See a rotating contemporary exhibition",
+    "Relax on the rooftop terrace"
+   ],
+   "visit": "1 hour",
+   "tip": "Shows rotate; check the current exhibition before going.",
+   "level": "some"
+  },
+  {
+   "id": "Q10915117",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q6123444",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q15692743",
+   "verdict": "skip",
+   "skip": "residential lane"
+  },
+  {
+   "id": "Q11133012",
+   "verdict": "skip",
+   "dup": "Q11140758"
+  },
+  {
+   "id": "Q41695",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "Q284943",
+   "verdict": "skip",
+   "skip": "minor local church"
+  },
+  {
+   "id": "Q10870657",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "Q23149",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q10933783",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q10867624",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q11111157",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q6125587",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q15913922",
+   "verdict": "skip",
+   "skip": "cinema, enter only for a film"
+  },
+  {
+   "id": "Q10906894",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Luxury shopping boulevard you will pass through, not a destination for experiences."
+  },
+  {
+   "id": "Q17498488",
+   "verdict": "skip",
+   "skip": "department store building on Nanjing Road"
+  },
+  {
+   "id": "Q16858547",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Expo 2010 museum in the former Expo Boulevard complex — interesting for Expo fans, but largely boards and models in a quiet complex."
+  },
+  {
+   "id": "Q13403051",
+   "verdict": "worth",
+   "name": "Shikumen Open House Museum",
+   "local": "屋里厢石库门博物馆",
+   "cat": "museum",
+   "why": "Restored 1920s shikumen house in Xintiandi showing how a stone-gate home lived a century ago.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/5459/Xintiandi"
+   ],
+   "do": [
+    "Walk through the shikumen house rooms",
+    "See period furniture and domestic displays"
+   ],
+   "visit": "30 min",
+   "level": "some"
+  },
+  {
+   "id": "Q10904533",
+   "verdict": "skip",
+   "skip": "waterfront district, covered by the river ferry"
+  },
+  {
+   "id": "Q10890823",
+   "verdict": "skip",
+   "skip": "part of Waitanyuan"
+  },
+  {
+   "id": "Q15910817",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "Q6906900",
+   "verdict": "skip",
+   "dup": "Q1088040"
+  },
+  {
+   "id": "Q7054807",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q4504693",
+   "verdict": "skip",
+   "skip": "minor local church"
+  },
+  {
+   "id": "Q10878284",
+   "verdict": "skip",
+   "skip": "bridge on the north Bund waterfront"
+  },
+  {
+   "id": "Q11072560",
+   "verdict": "skip",
+   "skip": "street through Sinan Mansions"
+  },
+  {
+   "id": "Q17498747",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "Q42310158",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11105358",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "Q15924655",
+   "verdict": "skip",
+   "skip": "ordinary road"
+  },
+  {
+   "id": "Q5099581",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q97191190",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q5970342",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q60489942",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "Q60991031",
+   "verdict": "skip",
+   "skip": "hotel, part of the Bund"
+  },
+  {
+   "id": "Q5978819",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q1187116",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q55367943",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q11131971",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q60607983",
+   "verdict": "skip",
+   "skip": "small former-residence site"
+  },
+  {
+   "id": "Q96096746",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11064942",
+   "verdict": "skip",
+   "skip": "ordinary road"
+  },
+  {
+   "id": "Q10883585",
+   "verdict": "skip",
+   "skip": "ring road around the Old City"
+  },
+  {
+   "id": "w499566575",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q47500617",
+   "verdict": "skip",
+   "skip": "small bell tower in the Old City"
+  },
+  {
+   "id": "w72083112",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q60989447",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "Q123240277",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "Q10872487",
+   "verdict": "skip",
+   "skip": "ordinary road"
+  },
+  {
+   "id": "wv:shanghaigalleryofart",
+   "verdict": "skip",
+   "skip": "commercial gallery, part of Three on the Bund"
+  },
+  {
+   "id": "wv:tianchanbeijingoperacenterandyifutheater",
+   "verdict": "worth",
+   "name": "Tianchan Beijing Opera Center",
+   "local": "天蟾舞台",
+   "cat": "entertainment",
+   "why": "Fuzhou Road opera house staging Beijing opera, from short highlights to full-length performances with acrobatics.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)"
+   ],
+   "do": [
+    "Listen to a Beijing opera performance",
+    "Choose a highlights programme if short on time"
+   ],
+   "best": "Evenings",
+   "visit": "2 hours",
+   "tip": "Some full operas run three hours; pick a highlights show if unsure.",
+   "level": "some"
+  },
+  {
+   "id": "Q59601035",
+   "verdict": "skip",
+   "skip": "judged not worth it: Painter Liu Haisu's former house in Xuhui — a tiny look-around memorial for art-history fans, with nothing to do there for most travellers."
+  },
+  {
+   "id": "w260232833",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "n4270902292",
+   "verdict": "skip",
+   "skip": "unidentified food stalls"
+  },
+  {
+   "id": "w228035340",
+   "verdict": "worth",
+   "name": "Mid-Lake Pavilion Teahouse",
+   "local": "湖心亭",
+   "cat": "food",
+   "why": "Lakeside teahouse across the zigzag bridge, a 1784 survivor praised as a museum-piece tea stop in the bazaar.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
+   ],
+   "do": [
+    "Drink tea by the goldfish pond",
+    "Sit upstairs for views over the square"
+   ],
+   "best": "Morning",
+   "visit": "30 min",
+   "tip": "Upstairs brings views and snacks with the tea.",
+   "level": "some"
+  },
+  {
+   "id": "wv:jiuquqiaobridge",
+   "verdict": "skip",
+   "dup": "w228035340"
+  },
+  {
+   "id": "wv:huangpuriverferry",
+   "verdict": "worth",
+   "name": "Huangpu River Ferry",
+   "local": "黄浦江轮渡",
+   "cat": "entertainment",
+   "why": "Commuter ferry crossing to Dongchang Road in Pudong for a few yuan, with the same skyline views as pricier cruises.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "do": [
+    "Ride the ferry across the Huangpu",
+    "Watch the Bund skyline from the deck"
+   ],
+   "best": "Sunset",
+   "visit": "30 min",
+   "tip": "Ferries run about every 15 minutes.",
+   "hours": "About 06:00–22:00",
+   "fee": "A couple of yuan",
+   "level": "some"
+  },
+  {
+   "id": "n10738290457",
+   "verdict": "skip",
+   "dup": "Q779273"
+  },
+  {
+   "id": "n12564905924",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "n4273219819",
+   "verdict": "skip",
+   "dup": "Q1328025"
+  },
+  {
+   "id": "n4531484792",
+   "verdict": "skip",
+   "skip": "arcade"
+  },
+  {
+   "id": "n5053277922",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Niche glass-art museum by Tianzifang; lovely pieces, but only worth it if you are already around Xintiandi and Tianzifang."
+  },
+  {
+   "id": "n5070865558",
+   "verdict": "skip",
+   "skip": "mall rooftop"
+  },
+  {
+   "id": "n5156435622",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny Bund-history museum on the waterfront; a passing peek if you are already on the Bund."
+  },
+  {
+   "id": "n6917485861",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "n7005505230",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "n7994171678",
+   "verdict": "skip",
+   "skip": "judged not worth it: Reopened in 2026 at 1 The Bund with contemporary shows and interactive programmes in a Bund landmark building."
+  },
+  {
+   "id": "w372180467",
+   "verdict": "skip",
+   "dup": "Q41728"
+  },
+  {
+   "id": "n10738295854",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "n10738298236",
+   "verdict": "skip",
+   "dup": "Q10867740"
+  },
+  {
+   "id": "n10738317085",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "n10738729981",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "n11118532595",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "n11171949696",
+   "verdict": "skip",
+   "skip": "office building"
+  },
+  {
+   "id": "n11775558969",
+   "verdict": "skip",
+   "dup": "Q5209879"
+  },
+  {
+   "id": "n476151005",
+   "verdict": "skip",
+   "skip": "part of the Bund"
+  },
+  {
+   "id": "n5660407877",
+   "verdict": "skip",
+   "skip": "part of Waitanyuan"
+  },
+  {
+   "id": "n699811878",
+   "verdict": "skip",
+   "skip": "working ferry terminal"
+  },
+  {
+   "id": "n7104204964",
+   "verdict": "skip",
+   "skip": "part of Yuyuan Garden area"
+  },
+  {
+   "id": "n9234738022",
+   "verdict": "skip",
+   "skip": "residential lane"
+  },
+  {
+   "id": "w693448175",
+   "verdict": "skip",
+   "skip": "small former residence"
+  },
+  {
+   "id": "w745254448",
+   "verdict": "skip",
+   "skip": "small former residence"
+  },
+  {
+   "id": null,
+   "qid": "Q16928527",
+   "verdict": "worth",
+   "name": "Sinan Mansions",
+   "local": "思南公馆",
+   "cat": "neighborhood",
+   "lat": 31.2143231,
+   "lon": 121.468805,
+   "coords": "https://zh.wikipedia.org/wiki/%E6%80%9D%E5%8D%97%E5%85%AC%E9%A6%86",
+   "why": "A dozen early-20th-century garden villas around Sinan Road turned into restaurants, bars and a hotel under plane trees.",
+   "do": [
+    "Stroll the villa lanes under plane trees",
+    "Eat or drink in a converted villa",
+    "Visit Zhou Enlai's former residence inside"
+   ],
+   "best": "Late afternoon",
+   "visit": "1 hour",
+   "tip": "Fuxing Park faces the mansions across Fuxing Road.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
+    "https://zh.wikipedia.org/wiki/%E6%80%9D%E5%8D%97%E5%85%AC%E9%A6%86"
+   ],
+   "img": "Sinan Mansions, Shanghai.jpg",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q15900117",
+   "verdict": "worth",
+   "name": "Waitanyuan",
+   "local": "外滩源",
+   "cat": "neighborhood",
+   "why": "Behind-Bund blocks at the creek mouth where the British consulate and early nonprofits clustered, now restored halls, galleries and shops.",
+   "do": [
+    "Walk the Yuanmingyuan Road pedestrian street",
+    "Browse galleries and shops in restored halls",
+    "Admire restored consulate and club buildings"
+   ],
+   "best": "Morning",
+   "visit": "1 hour",
+   "tip": "Start at the creek mouth and turn inland along Huqiu Road.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%A4%96%E6%BB%A9%E6%BA%90",
+    "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091",
+    "https://en.wikipedia.org/wiki/Rockbund_Art_Museum"
+   ],
+   "img": "Waitanyuan at night.jpg",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q15909822",
+   "verdict": "worth",
+   "name": "Fuzhou Road",
+   "local": "福州路",
+   "cat": "neighborhood",
+   "lat": 31.237261,
+   "lon": 121.48555,
+   "coords": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+   "why": "Bookstore and publishing street since the late 19th century, with the Foreign Language Bookstore, old-brand restaurants and Tianchan opera house.",
+   "do": [
+    "Browse the Foreign Language Bookstore",
+    "Eat at old-brand restaurants on Fuzhou Road",
+    "See Beijing opera at Tianchan"
+   ],
+   "best": "Weekday afternoons",
+   "visit": "1–2 hours",
+   "tip": "The road runs from the Bund west to Xizang Middle Road.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)",
+    "https://english.shanghai.gov.cn/en-BookstoresLibraries/20240905/a6a7873538d340b9b5c1f57de4c60cab.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "img": "Fuzhou Road Henan Road.JPG",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Ah Da's Spring Onion Pancakes",
+   "local": "阿大葱油饼",
+   "cat": "food",
+   "lat": 31.211675,
+   "lon": 121.465553,
+   "coords": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+   "why": "Tiny stall famous for hot spring-onion pancakes, with queues that can stretch for hours.",
+   "do": [
+    "Queue for hot spring-onion pancakes",
+    "Eat the pancakes while hot"
+   ],
+   "best": "Early morning",
+   "visit": "20 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ningbo Tangyuan Shop",
+   "local": "宁波汤团店",
+   "cat": "food",
+   "why": "Yuyuan-area tangyuan shop at Yuchun Road selling Ningbo tangtuan and crab-and-pork tangtuan on the city's tangyuan lists.",
+   "sources": [
+    "https://view.inews.qq.com/a/20250206A0530J00"
+   ],
+   "do": [
+    "Order Ningbo tangtuan in sweet broth",
+    "Try the crab-and-pork tangtuan"
+   ],
+   "visit": "30 min",
+   "gcj": [
+    31.2268992,
+    121.4914074
+   ],
+   "coords": "https://touch.go.qunar.com/poi/3173561",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "South Bund Fabric Market",
+   "local": "陆家浜路布料市场",
+   "cat": "neighborhood",
+   "why": "Hundreds of fabric shops near the South Bund sell cloth for bespoke suits and dresses, with tailors on site for custom orders.",
+   "sources": [
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/",
+    "https://www.smartshanghai.com/listings/travelsightseeing/"
+   ],
+   "do": [
+    "Browse hundreds of fabric shops",
+    "Order a bespoke garment from a tailor"
+   ],
+   "visit": "1–2 hours",
+   "geocode": "陆家浜路布料市场",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Huangpu River Cruise",
+   "local": "浦江游览",
+   "cat": "entertainment",
+   "lat": 31.2305882,
+   "lon": 121.4937792,
+   "coords": "https://www.openstreetmap.org/node/530696824",
+   "why": "45-minute to one-hour boat trips from the South Bund put Bund facades and Pudong towers on opposite decks, with open-air views along the river.",
+   "do": [
+    "Board a cruise at Shiliupu Quay on the South Bund",
+    "Ride past Bund facades and Pudong towers",
+    "Watch the riverfront skyline from the deck"
+   ],
+   "visit": "1 hour",
+   "tip": "Board at a Shiliupu Quay terminal on Zhongshan East 2nd Road and arrive half an hour early.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Cook in Shanghai",
+   "cat": "entertainment",
+   "gcj": [
+    31.202879,
+    121.46285
+   ],
+   "coords": "https://www.cookinshanghai.com/contact/",
+   "why": "Home-style classes start with a wet-market tour to buy ingredients, then cook three dishes and eat them with a gongfu tea ceremony.",
+   "do": [
+    "Tour a wet market and buy ingredients",
+    "Make soup dumplings, jiaozi or noodles",
+    "Eat your dishes and drink gongfu tea"
+   ],
+   "visit": "3-4 hours",
+   "tip": "Book ahead; teaching is in English and recipe cards give English, pinyin and Chinese names.",
+   "sources": [
+    "https://www.cookinshanghai.com/cooking-classes/public-cooking-classes/",
+    "https://www.cookinshanghai.com/presentation/",
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Speak Low",
+   "cat": "entertainment",
+   "geocode": "Speak Low",
+   "why": "Japanese-style speakeasy behind a bartending-supplies shop, spread over four floors with separate concepts and a place on World's 50 Best Bars lists.",
+   "do": [
+    "Find the hidden door in the equipment shop",
+    "Work through the four floors of concepts",
+    "Book ahead for a weekend seat"
+   ],
+   "best": "Evenings; weekends need a reservation",
+   "visit": "2 hours",
+   "tip": "Reserve ahead at weekends, when seats are hard to get without one.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/11327/speak_low",
+    "https://www.smartshanghai.com/listings/nightlife/speakeasy/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "COA Shanghai",
+   "cat": "entertainment",
+   "gcj": [
+    31.214899,
+    121.465034
+   ],
+   "coords": "https://www.smartshanghai.com/venue/32392/coa",
+   "why": "Hong Kong bar transplant in a four-storey lane house near Fuxing Park, singled out for mezcal and tequila cocktails with knowledgeable staff.",
+   "do": [
+    "Taste mezcal and tequila cocktails upstairs",
+    "Order Mexican food with your drinks",
+    "Ask staff to build a tasting flight"
+   ],
+   "best": "Evenings; expect a wait at peak hours",
+   "visit": "2 hours",
+   "tip": "Summer 2026 updates still call it one of the hottest cocktail bars in town.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/32392/coa",
+    "https://www.smartshanghai.com/listings/nightlife/cocktails/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Jazz at Lincoln Center Shanghai",
+   "cat": "entertainment",
+   "geocode": "Jazz at Lincoln Center Shanghai",
+   "why": "Dark, intimate jazz lounge run with New York's Jazz at Lincoln Center, hosting rotating residencies of two to three weeks from visiting players.",
+   "do": [
+    "Catch the early or late residency set",
+    "Sit at the counter facing the stage",
+    "Order food and drinks between sets"
+   ],
+   "best": "Evenings, for the 19:30 or 21:30 set",
+   "visit": "2 hours",
+   "hours": "Two shows nightly at 19:30 and 21:30",
+   "tip": "Counter and mezzanine seats overlook the stage tables; book for weekends.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/14822/jazz_at_the_lincoln_center_shanghai",
+    "https://www.smartshanghai.com/listings/nightlife/jazz/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Roof (The Shanghai EDITION)",
+   "cat": "entertainment",
+   "geocode": "上海艾迪逊酒店",
+   "why": "Seasonal rooftop bar on Nanjing East Road with an open-air lounge enclosed by trellis and ivy, facing the Pudong skyline across the river.",
+   "do": [
+    "Book the top lounge tier ahead",
+    "Take tapas on the open-air terrace",
+    "Watch the Pudong lights from the upper level"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Seasonal and small at the top; reserve ahead as the best seats go first.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/15596/roof_the_shanghai_edition_nanjing_dong_lu",
+    "https://www.smartshanghai.com/listings/nightlife/rooftop-bar/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q41728",
+   "verdict": "worth",
+   "name": "Site of the First National Congress of the CPC",
+   "local": "中国共产党第一次全国代表大会会址",
+   "cat": "museum",
+   "why": "Shikumen house where the party held its first congress in 1921, now a memorial with documents, photos and relics in the adjacent hall.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Tour the congress meeting-room house",
+    "See documents and relics in the memorial hall"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1 hour",
+   "tip": "Pair with Xintiandi, which surrounds the site.",
+   "level": "some"
+  },
+  {
+   "id": "Q10927926",
+   "verdict": "worth",
+   "name": "Holy Trinity Church",
+   "local": "圣三一堂",
+   "cat": "religious",
+   "why": "Gothic Revival church by George Gilbert Scott near the Bund, consecrated in 1869 in the old British concession.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Shanghai",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "do": [
+    "Photograph the Gothic Revival exterior",
+    "Pass the church between the Bund and People's Square"
+   ],
+   "visit": "20 min",
+   "tip": "The church stands on Jiujiang Road, east of People's Square.",
+   "level": "look"
+  },
+  {
+   "id": "Q3581457",
+   "verdict": "worth",
+   "name": "Dongjiadu Cathedral",
+   "local": "董家渡圣方济各沙勿略堂",
+   "cat": "religious",
+   "why": "Neo-Baroque cathedral built in 1853 outside the old city wall, restored with its original appearance preserved in the renewed Dongjiadu area.",
+   "sources": [
+    "https://www.citynewsservice.cn/articles/shanghaidaily/in-focus/dongjiadu-takes-vibrant-green-approach-to-historical-preservation-4m3rqa3m",
+    "https://en.wikipedia.org/wiki/St._Francis_Xavier_Church_(Shanghai)"
+   ],
+   "do": [
+    "View the restored Neo-Baroque facade from the road"
+   ],
+   "visit": "30 min",
+   "level": "look"
+  },
+  {
+   "id": "Q19840123",
+   "verdict": "worth",
+   "name": "Fuyou Road Mosque",
+   "local": "福佑路清真寺",
+   "cat": "religious",
+   "why": "Mosque founded in 1870 near Yuyuan Garden, rebuilt several times into its present Chinese-style halls.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "do": [
+    "View the mosque halls from Fuyou Road",
+    "Pass the halls on an Old City bazaar walk"
+   ],
+   "visit": "30 min",
+   "tip": "Walk east from Yuyuan Garden metro to reach Fuyou Road.",
+   "level": "look"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Captain's Bar",
+   "local": "船长酒吧",
+   "cat": "food",
+   "lat": 31.2373006,
+   "lon": 121.4849665,
+   "coords": "https://www.openstreetmap.org/node/784179386",
+   "why": "A rooftop bar on a Fuzhou Road hostel, a short walk from the Bund, draws backpackers and visitors for drinks with views over the riverfront.",
+   "do": [
+    "Drink on the rooftop terrace near the Bund",
+    "Climb to the terrace for Bund views",
+    "Meet backpackers and visitors at the bar"
+   ],
+   "visit": "1 hour",
+   "tip": "Find it on the roof of the hostel at 37 Fuzhou Road, near Sichuan Middle Road.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.openstreetmap.org/node/784179386"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q41712",
+   "verdict": "worth",
+   "name": "Sun Yat-sen's Former Residence",
+   "local": "上海中山故居",
+   "cat": "museum",
+   "why": "House bought for Sun Yat-sen in 1918, where the founder of the Republic of China lived in Shanghai, open as a museum since 1961.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Tour Sun Yat-sen's former residence house",
+    "See displays on his Shanghai years"
+   ],
+   "best": "Weekday mornings",
+   "visit": "45 min",
+   "level": "some"
+  },
+  {
+   "id": "Q3271039",
+   "verdict": "worth",
+   "name": "Huaihai Road",
+   "local": "淮海路",
+   "cat": "neighborhood",
+   "why": "Former Avenue Joffre shopping street that locals favour over Nanjing Road, lined with plane trees and upscale stores.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html"
+   ],
+   "do": [
+    "Stroll the plane-tree shopping street",
+    "Browse boutiques on the side streets"
+   ],
+   "best": "Late afternoon",
+   "visit": "1–2 hours",
+   "img": "Huaihai Road (M).JPG",
+   "level": "some"
+  },
+  {
+   "id": "Q10867765",
+   "verdict": "worth",
+   "name": "Zhou Enlai's Former Residence",
+   "local": "上海周公馆",
+   "cat": "historic",
+   "why": "1920s French-style house on Sinan Road that served as the Communist Party's Shanghai office in 1946, now a museum.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://zh.wikipedia.org/wiki/%E6%80%9D%E5%8D%97%E5%85%AC%E9%A6%86"
+   ],
+   "do": [
+    "Tour the 1946 party office house",
+    "See exhibits on his Shanghai negotiations"
+   ],
+   "visit": "45 min",
+   "level": "some"
+  },
+  {
+   "id": "Q779273",
+   "verdict": "worth",
+   "name": "Shanghai History Museum",
+   "local": "上海市历史博物馆",
+   "cat": "museum",
+   "why": "Museum in the 1934 Race Club clubhouse with an Opium War cannon and bronze lions once guarding HSBC on the Bund.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
+   ],
+   "do": [
+    "Browse Shanghai history from 1843 to 1949",
+    "See the Opium War cannon",
+    "Find the HSBC bronze lions inside"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "tip": "Entrance is below the tower in the east building.",
+   "level": "some"
+  },
+  {
+   "id": "Q5209879",
+   "verdict": "worth",
+   "name": "Old City Wall (Dajing Pavilion)",
+   "local": "大境阁",
+   "cat": "historic",
+   "why": "Last preserved section of Shanghai's old city wall with the Dajing Pavilion, a rare survivor from the walled town.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Climb to the Dajing Pavilion",
+    "Walk the surviving city wall section"
+   ],
+   "best": "Morning",
+   "visit": "30 min",
+   "tip": "It stands on Dajing Road near Dashijie metro.",
+   "level": "some"
+  },
+  {
+   "id": "Q10926155",
+   "verdict": "worth",
+   "name": "Cathay Theatre",
+   "local": "国泰电影院",
+   "cat": "architecture",
+   "why": "Art deco cinema from 1932 on Huaihai Road, called splendid among French Concession landmarks to seek out.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Admire the art deco facade from Huaihai Road"
+   ],
+   "visit": "20 min",
+   "tip": "Best seen while strolling the east end of Huaihai Road.",
+   "img": "Cateay cinema of shanghai.jpg",
+   "level": "look"
+  }
+ ]
+}

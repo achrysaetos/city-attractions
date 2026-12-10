@@ -1,9 +1,10 @@
-import json, math, re, sys, unicodedata
+import functools, importlib.util, json, math, re, sys, unicodedata
 from pathlib import Path
 
-import categories, details, food, official
+import categories, details, food, gcj, official, research
 import cities
 from area import city_area
+from http_cache import fetch_json
 from osm import area_ha, enclosures, fetch_osm, inside, locate_streets
 from pageviews import views_for
 from wikidata import class_labels, fetch_entities, items_in_bbox, labelled_items_in_bbox, qids_for_enwiki, search_items, streets_in, \
@@ -54,9 +55,10 @@ class Place:
         self.from_register = False
         self.official = None  # the city register entry that lists it: {"name", "kind", "tier", "source", ...}
         self.food = None  # the food list's entry: {"name", "kind", "level", "eat", ...} (food.py)
+        self.research = None  # the research entry this place was added from or matched to (research.py)
 
     def coord(self):
-        for src in ("osm", "wikidata", "voyage", "food"):
+        for src in ("research", "osm", "wikidata", "voyage", "food"):
             if src in self.coords:
                 return self.coords[src]
 
@@ -246,6 +248,87 @@ def attach_food(places, entries, city):
         if e.get("local"):
             p.names.setdefault("food_local", e["local"])
     return out
+
+
+def geocode(queries, city):
+    """A place no open dataset locates, looked up in OSM within the city by the names the research gave.
+    OSM in Japan and China knows places by name far better than by street address."""
+    s, w, n, e = city["bbox"]
+    for q in filter(None, queries):
+        hits = fetch_json("https://nominatim.openstreetmap.org/search", {
+            "q": q, "format": "json", "limit": 1, "viewbox": f"{w},{n},{e},{s}", "bounded": 1})
+        if hits:
+            return float(hits[0]["lat"]), float(hits[0]["lon"])
+
+
+GEOCODE_SLACK_KM = 1.5
+
+
+@functools.cache
+def _areas():
+    spec = importlib.util.spec_from_file_location("research_areas", ROOT / "research" / "areas.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@functools.cache
+def _zones(slug):
+    return {a["slug"]: a for a in _areas().load_areas(slug)}
+
+
+def in_area(point, area, city):
+    """A point found by name lies in, or within GEOCODE_SLACK_KM of, the district whose research added it. A name
+    lookup can land on a namesake: a Kodaira condominium for a Nishi-Ogikubo kissaten, a Yokohama branch for a
+    Shibuya food hall."""
+    a = _zones(city["slug"]).get(area)
+    if a is None:
+        return True
+    if _areas().inside(point[0], point[1], a["polys"]):
+        return True
+    ring_points = [(y, x) for poly in a["polys"] for ring in poly for x, y in ring]
+    return min(km(point, q) for q in ring_points) <= GEOCODE_SLACK_KM
+
+
+def attach_research(places, added, city):
+    """Add the places the research found that the candidates lack. An added entry is an existing place when it
+    shares its Wikidata id, or a name within 250 m (two areas may add the same place on their border)."""
+    wanted = [e["qid"] for e in added if e.get("qid")]
+    entities = fetch_entities(wanted, cities.label_langs(city)) if wanted else {}
+    labels = class_labels([c for e in entities.values() for c in e["instance_of"]])
+    pool, out, owner = list(places), [], {}
+    for e in added:
+        ent = entities.get(e.get("qid"))
+        point = ((e["lat"], e["lon"]) if "lat" in e else gcj.gcj_to_wgs(*e["gcj"]) if e.get("gcj")
+                 else (ent and ent["coord"]))
+        if not point:
+            point = geocode((e.get("geocode"), e.get("local"), e.get("name")), city)
+            if point and not in_area(point, e.get("area"), city):
+                print(f"  research: {e['name']} looked up to {point}, outside {e.get('area')}; not placed", file=sys.stderr)
+                point = None
+        if not point:
+            print(f"  research: no coordinates for {e['name']}", file=sys.stderr)
+            continue
+        names = {norm(n) for n in (e.get("name"), e.get("local")) if n}
+        p = next((q for q in pool if e.get("qid") and q.qid == e["qid"]), None) or next(
+            (q for q in pool if km(point, q.coord()) < 0.25 and names & full_names(q)), None)
+        if p is None:
+            p = Place()
+            p.qid = e.get("qid")
+            if ent:
+                p.entity = {**ent, "class_labels": [labels.get(c, "") for c in ent["instance_of"]]}
+                for l, v in ent["labels"].items():
+                    p.names.setdefault(f"wd:{l}", v)
+            pool.append(p)
+            out.append(p)
+        if not research.keep(p.research):
+            p.research = e
+        owner[id(e)] = p
+        p.coords.setdefault("research", point)
+        p.names["research"] = e["name"]
+        if e.get("local"):
+            p.names.setdefault("research_local", e["local"])
+    return out, owner
 
 
 def registered(register, places, city, in_city):
@@ -559,12 +642,14 @@ def category(p):
         return "architecture"  # Tokyo Station's red-brick Marunouchi building
     cat = categories.from_osm(specific) or categories.from_name(p.names.values()) \
         or categories.from_classes(labels) or categories.from_osm(p.osm_tags)
+    # Unclassified by every rule above: architecture, the generic built-place category, rather than a
+    # fallback that is not in categories.CATEGORIES.
     if not cat and p.voyage:
-        cat = categories.from_classes([p.voyage["name"], p.voyage["content"][:80]]) or "sight"
+        cat = categories.from_classes([p.voyage["name"], p.voyage["content"][:80]]) or "architecture"
     if not cat and p.official:
-        cat = official.CATEGORY.get(p.official["kind"], "sight")
+        cat = official.CATEGORY.get(p.official["kind"], "architecture")
     if not cat and p.osm_tags.get("tourism") == "attraction":
-        cat = categories.from_classes([p.names.get("name:en", ""), p.names.get("name", "")]) or "sight"
+        cat = categories.from_classes([p.names.get("name:en", ""), p.names.get("name", "")]) or "architecture"
     return cat
 
 
@@ -774,7 +859,7 @@ def display_name(p, lang):
         return plain  # the garden inside Meiji Shrine, not a second "Meiji Shrine"; but not "Tokyo Opera City Tower"
     if guide or wiki:
         return guide or wiki
-    for k in ("name:en", "name", f"wd:{lang}"):
+    for k in ("name:en", "name", f"wd:{lang}", "research"):
         if p.names.get(k):
             return p.names[k]
 
@@ -805,25 +890,6 @@ GONE = re.compile(r"closed|demolish|no longer|nothing (of it )?(left|stands)|not
                   r"never built|moved to|relocat|no sightseeing|ride inside|umbrella|unesco listing|not a place|^a person|sunk in", re.I)
 
 
-# What a visit lets you do moves the score (experience/GUIDE.md): a place to eat, bathe, ride, make or take part in
-# rises; one you only look at sinks; one with nothing to do at all is dropped.
-EXPERIENCE_SHIFT = {"rich": 0.04, "some": 0, "look": -0.06}
-
-
-def experiences(slug):
-    """Hand-checked judgments of what a visitor can do at each place (experience/<city>.json)."""
-    path = ROOT / "experience" / f"{slug}.json"
-    return json.loads(path.read_text()) if path.exists() else {}
-
-
-def experience_level(entry, cat):
-    return entry["level"] if entry else "rich" if cat == "food" else None
-
-
-def experience_adjust(score, level):
-    return round(min(1, max(0, score + EXPERIENCE_SHIFT.get(level, 0))), 4)
-
-
 def skipped(slug):
     """IDs the hand-checked editorial overlay found closed, gone or shut to visitors (editorial/GUIDE.md, `skip`)."""
     path = ROOT / "editorial" / f"{slug}.json"
@@ -835,6 +901,9 @@ def build(slug, city):
     lang = city["local_lang"]
     places, _ = gather(city, slug)
     places += attach_food(places, food.load(slug), city)
+    verdicts = research.load(slug)
+    added, owner = attach_research(places, verdicts.added, {**city, "slug": slug})
+    places += added
     pairs = []
     for p in places:
         if p.entity:
@@ -846,24 +915,31 @@ def build(slug, city):
 
     places = fold_parts(places)
     gone = closures(slug)
-    judged = experiences(slug)
     city_entity = fetch_entities([city["wikidata"]], cities.label_langs(city)).get(city["wikidata"], {"labels": {}})
     city_names = {norm(city["name"])} | {norm(v) for v in city_entity["labels"].values()}
     out, kept = [], []
     for p in places:
         cat = category(p)
-        if not worth_visiting(p, cat):
-            continue
-        if {p.qid, *p.osm_ids} & gone:
+        # Research checks closures against current sources itself; the closure list only filters what it has not
+        # judged. Every disagreement so far was the list's (Sea Life Park open during its rebuild, Ginza Sony Park
+        # on the demolished Sony Building's item).
+        if {p.qid, *p.osm_ids} & gone and not research.keep(p.research):
             continue
         name = display_name(p, lang)
         if not name:
             continue
         pid = p.qid or (p.osm_ids[0] if p.osm_ids else (p.food or {}).get("key") or "wv:" + norm(name))
-        exp = judged.get(pid)
-        level = experience_level(exp, cat) if judged else None  # a city without an overlay keeps its scores
-        if level == "none":
-            continue
+        if verdicts:
+            r = verdicts.verdict(p, pid)
+            if not research.keep(r):
+                continue
+            p.research = r
+            cat, name = r.get("cat") or cat, r.get("name") or name
+            if "lat" in r:
+                p.coords["research"] = (r["lat"], r["lon"])
+        else:
+            if not worth_visiting(p, cat):
+                continue
         lat, lon = p.coord()
         wiki = p.entity["wiki"].get("en") if p.entity else None
         kept.append((p, name))
@@ -872,14 +948,13 @@ def build(slug, city):
             "name": name,
             "lat": round(lat, 6), "lon": round(lon, 6),
             "cat": cat,
-            "score": experience_adjust(score(p), level),
+            "score": score(p),
             "views": p.views,
             "wiki": f"https://en.wikipedia.org/wiki/{wiki.replace(' ', '_')}" if wiki else None,
             "aka": aliases(p, name, city_names) + [d for d in (p.food or {}).get("dishes", [])][:10],
-            "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage), ("food", p.food)) if ok],
+            "src": [s for s, ok in (("osm", p.osm_ids), ("wikidata", p.qid), ("wikivoyage", p.voyage), ("food", p.food),
+                                    ("research", p.research)) if ok],
             "_listed": bool(p.voyage),
-            **({"level": level} if level else {}),
-            **({"do": exp["do"]} if exp and exp.get("do") else {}),
         })
 
     distinguish_from_areas(kept, out)
@@ -892,10 +967,28 @@ def build(slug, city):
             for k in ("best", "visit", "tip", "hours", "since"):
                 if p.food.get(k) and not entry.get(k):
                     entry[k] = p.food[k]
+        if p.research:
+            entry.update(research.card(p.research))
+            entry["local"] = p.research.get("local") or entry.get("local")
+            if p.research.get("why"):
+                entry.pop("whySrc", None)
     ctx.save_sources()
 
-    lift_food(out, kept)
-    out.sort(key=lambda x: (-x["score"], x["id"]))
+    if verdicts:
+        shown = {id(p) for p, _ in kept}
+        lost = [e["name"] for e in verdicts.added if research.keep(e) and id(owner.get(id(e))) not in shown]
+        if lost:
+            print(f"  research: {len(lost)} added places are not on the map: {', '.join(lost)}", file=sys.stderr)
+        unused = verdicts.unused()
+        if unused:
+            print(f"  research: {len(unused)} judged ids are no longer candidates: {', '.join(unused[:20])}", file=sys.stderr)
+        tier = {x["id"]: p.research["verdict"] for x, (p, _) in zip(out, kept)}
+        # Within a tier, places with more to do win the collision for map space over places only to look at.
+        depth = {x["id"]: research.DEPTH.get(p.research.get("level"), 1) for x, (p, _) in zip(out, kept)}
+        out.sort(key=lambda x: (research.ORDER[tier[x["id"]]], depth[x["id"]], -x["score"], x["id"]))
+    else:
+        lift_food(out, kept)
+        out.sort(key=lambda x: (-x["score"], x["id"]))
     read = sorted(x["views"] for x in out if "wikidata" in x["src"] and x["views"])
     quiet_floor = read[len(read) // 4] if read else 0
     for i, x in enumerate(out):
@@ -906,7 +999,7 @@ def build(slug, city):
         # Without that bar a gem was as often a local shrine or pocket park as a real find.
         backed = bool(x.get("heritage")) or ("wikidata" in x["src"] and x["views"] >= quiet_floor)
         gem = listed and backed and x["views"] < GEM_MAX_VIEWS and x["rank"] > GEM_MIN_RANK
-        x["tier"] = "icon" if x["rank"] <= ICONS else "gem" if gem else "spot"
+        x["tier"] = research.TIER[tier[x["id"]]] if verdicts else "icon" if x["rank"] <= ICONS else "gem" if gem else "spot"
     OUT.mkdir(parents=True, exist_ok=True)
     doc = {"city": slug, "name": city["name"], "center": city["center"], "bbox": city["bbox"], "places": out}
     (OUT / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))

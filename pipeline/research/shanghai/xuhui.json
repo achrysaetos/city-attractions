@@ -1,0 +1,991 @@
+{
+ "city": "shanghai",
+ "area": "xuhui",
+ "places": [
+  {
+   "id": "Q41912",
+   "verdict": "worth",
+   "name": "Longhua Temple",
+   "local": "龙华寺",
+   "cat": "religious",
+   "why": "Shanghai's largest ancient temple complex keeps a Song-dynasty Chan layout along a central axis, with the 10th-century pagoda at its front.",
+   "do": [
+    "Walk the five halls along the central axis",
+    "See the Maitreya and Four Heavenly Kings halls",
+    "Visit during the third-month temple fair"
+   ],
+   "best": "Third lunar month, for the temple fair and peach blossom",
+   "visit": "1–2 hours",
+   "tip": "The pagoda is fragile and closed to climbers; the halls are the visit.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://www.meet-in-shanghai.net/en/xuhui-district/longhua-temple-744469",
+    "https://english.shanghai.gov.cn/en-HeritageZones/20240621/1045b154b8f34b64977155a8d9b67582.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q49633",
+   "verdict": "worth",
+   "name": "St. Ignatius Cathedral",
+   "local": "徐家汇圣依纳爵主教座堂",
+   "cat": "religious",
+   "why": "Twin-spired Gothic Revival cathedral in Xujiahui, seat of Shanghai's Catholic diocese, built by French Jesuits and completed in 1910.",
+   "do": [
+    "Enter through the west doors off Caoxi Road",
+    "Look for stained glass with Chinese characters",
+    "Walk on to Zikawei Library nearby"
+   ],
+   "best": "Weekdays",
+   "visit": "30 min",
+   "tip": "Modest dress is enforced for entry; slippers are not accepted.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q2571993",
+   "verdict": "essential",
+   "name": "French Concession",
+   "local": "上海法租界",
+   "cat": "neighborhood",
+   "why": "Plane-tree streets of garden villas, apartments and lanes from the French administration of 1849 to 1946, now a walkable historic quarter.",
+   "do": [
+    "Walk Wukang and Fuxing roads and their side lanes",
+    "Stop at cafés in old villas on Hengshan Road",
+    "Continue to Xujiahui's Catholic buildings"
+   ],
+   "best": "Autumn, when plane-tree leaves turn gold",
+   "visit": "Half a day",
+   "tip": "Most houses are private homes; plaques and exteriors are the visit.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://english.shanghai.gov.cn/en-HeritageZones/20240516/795623b394c440529375ad36a0c62c08.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q2371438",
+   "verdict": "worth",
+   "name": "Shanghai Botanical Garden",
+   "local": "上海植物园",
+   "cat": "nature",
+   "why": "81.9 hectares and 3,500 plant species, with a renowned penjing garden and specialist magnolia, peony, bamboo and conifer collections.",
+   "do": [
+    "See the penjing garden and its museum",
+    "Walk the magnolia and peony gardens in season",
+    "Visit the tropicarium glasshouses"
+   ],
+   "best": "Spring for magnolia and peony flowers",
+   "visit": "Half a day",
+   "tip": "Metro stations are some distance away; a bus or taxi reaches the gate.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-Parks/20231220/bfe6a47b21c74edd96d6aa6e547be48c.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q760271",
+   "verdict": "skip",
+   "skip": "road junction and shopping malls"
+  },
+  {
+   "id": "Q6802124",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A pleasant park by Xujiahui Cathedral and the malls, fine for a sit-down nearby but nothing to cross town for."
+  },
+  {
+   "id": "Q616272",
+   "verdict": "skip",
+   "skip": "working research library"
+  },
+  {
+   "id": "Q10296347",
+   "verdict": "skip",
+   "skip": "judged not worth it: Working Shanghai Library stack building in Xujiahui, not a visitor attraction."
+  },
+  {
+   "id": "food:jialing-market-breakfast-stalls",
+   "verdict": "gem",
+   "name": "Jialing Market Breakfast Stalls",
+   "local": "嘉陵菜场小吃",
+   "cat": "food",
+   "why": "Breakfast snack street beside Jialing wet market where qiang bing flatbread, egg pancakes and crab-shell pastries draw queues from early morning.",
+   "do": [
+    "Queue for Pan's qiang bing flatbread",
+    "Try Li's egg pancake with chive filling",
+    "Eat crab-shell pastries, sweet or savoury"
+   ],
+   "best": "Early morning breakfast hours",
+   "visit": "30 min",
+   "tip": "Most items cost only a few yuan each.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-TrendyStores/20260323/ff1d7ff12575416aa040d888cd879c46.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11124225",
+   "verdict": "gem",
+   "name": "Wukang Road",
+   "local": "武康路 (上海)",
+   "cat": "neighborhood",
+   "why": "1.17-km plane-tree street with 37 protected buildings in Mediterranean, French Renaissance and Art Deco styles, plus villas of writers and officials.",
+   "do": [
+    "Walk from Wukang Mansion north to Huashan Road",
+    "Call at the tourist information centre at No 393",
+    "Rest in cafés in Ferguson Lane at No 376"
+   ],
+   "best": "Autumn, when plane leaves cover the road",
+   "visit": "1–2 hours",
+   "tip": "Most villas are private homes; the information centre gives a self-guided walk leaflet.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20231218/596192f5f59048bbbc3fa54d92304e93.html",
+    "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q19854145",
+   "verdict": "skip",
+   "dup": "Q41912"
+  },
+  {
+   "id": "Q10867774",
+   "verdict": "skip",
+   "skip": "judged not worth it: Active expatriate congregation church on Hengshan Road; a heritage facade at best, not a visitor place."
+  },
+  {
+   "id": "Q3360263",
+   "verdict": "worth",
+   "name": "Hengshan Road",
+   "local": "衡山路",
+   "cat": "neighborhood",
+   "why": "Former Avenue Pétain, a plane-tree boulevard of mansions turned restaurants and bars, running from Changshu Road south to Xujiahui.",
+   "do": [
+    "Walk the restaurant blocks near Hengshan Road station",
+    "Eat on restaurant terraces in the middle blocks",
+    "Continue south to Xujiahui and the cathedral"
+   ],
+   "best": "Evenings, when restaurant terraces fill",
+   "visit": "1 hour",
+   "tip": "The liveliest dining blocks are in the middle of the road, not at either end.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://english.shanghai.gov.cn/en-HeritageZones/20240516/795623b394c440529375ad36a0c62c08.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11063576",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q1055130",
+   "verdict": "skip",
+   "skip": "minor local church"
+  },
+  {
+   "id": "Q85852944",
+   "verdict": "worth",
+   "name": "West Bund Museum",
+   "local": "西岸美术馆",
+   "cat": "museum",
+   "why": "Chipperfield-designed museum on the Huangpu showing rotating exhibitions from the Centre Pompidou collection since 2019.",
+   "do": [
+    "See a Centre Pompidou collection exhibition",
+    "Walk the river terrace outside the galleries",
+    "Combine with Long Museum a short walk south"
+   ],
+   "best": "Late afternoon",
+   "visit": "2 hours",
+   "tip": "Closed Mondays; tickets vary by exhibition, so check before going.",
+   "hours": "Tue-Sun 11:00-18:00; closed Mon",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955",
+    "https://www.shanghaitourism.org/west-bund-shanghai/",
+    "https://whlyj.sh.gov.cn/gqfc/20240307/953e7bc4242b47f2ac8151eeaef440ca.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q97395464",
+   "verdict": "gem",
+   "name": "Tank Shanghai",
+   "local": "油罐艺术中心",
+   "cat": "museum",
+   "img": "Tank Shanghai 20210209 01.jpg",
+   "why": "Contemporary art galleries inside five aviation-fuel tanks from the old Longhua Airport, set in a landscaped riverside park.",
+   "do": [
+    "Enter the converted fuel-tank galleries",
+    "Walk the park between the tanks",
+    "Combine with West Bund Museum nearby"
+   ],
+   "best": "Afternoons in fine weather",
+   "visit": "1–2 hours",
+   "tip": "Ticket prices vary according to the exhibitions being held.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955",
+    "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q24835672",
+   "verdict": "skip",
+   "skip": "event venue without permanent display"
+  },
+  {
+   "id": "Q41940",
+   "verdict": "skip",
+   "dup": "Q19825547"
+  },
+  {
+   "id": "Q15909474",
+   "verdict": "skip",
+   "skip": "hotel"
+  },
+  {
+   "id": "Q85873949",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Tiny conservatory instrument museum that is free but weekday-only and booking via WeChat makes it a hassle."
+  },
+  {
+   "id": "Q6729387",
+   "verdict": "skip",
+   "skip": "major road, not a sight"
+  },
+  {
+   "id": "Q10864438",
+   "verdict": "skip",
+   "skip": "private historic house"
+  },
+  {
+   "id": "food:wuzhong-market",
+   "verdict": "worth",
+   "name": "Wuzhong Market",
+   "local": "乌中市集",
+   "cat": "food",
+   "why": "Two-floor renovated market with more than 50 stalls of produce, flowers and cooked food, and a Yunnan restaurant upstairs.",
+   "do": [
+    "Browse produce and flower stalls downstairs",
+    "Eat upstairs overlooking Wulumuqi Road",
+    "Watch daily shopping in a neighbourhood market"
+   ],
+   "best": "Morning to early afternoon",
+   "visit": "30–45 min",
+   "tip": "Prices are by weight; the second floor is the place to eat.",
+   "sources": [
+    "https://www.meet-in-shanghai.net/cn/guide/hundreds-of-flavors-under-the-plane-tree-feel-the-trend-and-fireworks-coexist-287120/",
+    "https://www.smartshanghai.com/venue/25690/wuzhong_market"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "n4694442089",
+   "verdict": "worth",
+   "name": "Old Jesse",
+   "local": "老吉士酒家",
+   "cat": "food",
+   "why": "The original 1990 Shanghainese dining room for red-braised pork, river shrimp in aged vinegar and scallion fish head, still worth crossing town for.",
+   "do": [
+    "Order hongshao rou braised pork",
+    "Try river shrimp with aged vinegar",
+    "Book ahead for dinner service"
+   ],
+   "best": "Weekday lunch",
+   "visit": "1 hour",
+   "tip": "Reservations are essential and seats are tight.",
+   "hours": "Daily 11:00-14:30, 17:00-21:30",
+   "sources": [
+    "https://www.smartshanghai.com/venue/4669/Jesse_(Tianping_Lu)_shanghai",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11178507",
+   "verdict": "skip",
+   "skip": "minor tomb shrine"
+  },
+  {
+   "id": "Q16135971",
+   "verdict": "skip",
+   "skip": "closed for renovation",
+   "sources": [
+    "https://www.shhk.gov.cn/xwzx/002014/20260924/3f7b905c-2934-443f-985b-e3a30cf61af8.html",
+    "https://www.shanghai.gov.cn/nw4411/20251015/ad7440eec94e43baa4fc849759dffb68.html"
+   ]
+  },
+  {
+   "id": "w163799520",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10867747",
+   "verdict": "skip",
+   "skip": "specialist police museum"
+  },
+  {
+   "id": "w499565664",
+   "verdict": "skip",
+   "skip": "small planted woodland"
+  },
+  {
+   "id": "w297060238",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q5006985",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q15917322",
+   "verdict": "worth",
+   "name": "Changle Road",
+   "local": "长乐路",
+   "cat": "neighborhood",
+   "why": "Street of small designer clothing shops and silk qipao makers, with bars and restaurants on the blocks toward Shanxi South Road.",
+   "do": [
+    "Browse small designer clothing shops",
+    "Order a made-to-measure silk qipao fitting",
+    "Eat and drink on blocks near Fumin Road"
+   ],
+   "visit": "1 hour",
+   "tip": "Silk qipao shops cluster between Maoming South and Shanxi South roads.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q4745937",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10905720",
+   "verdict": "skip",
+   "skip": "major road on concession walk"
+  },
+  {
+   "id": "Q6792898",
+   "verdict": "skip",
+   "skip": "major road, not a sight"
+  },
+  {
+   "id": "w72083049",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w72233364",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q65046687",
+   "verdict": "skip",
+   "dup": "Q2371438"
+  },
+  {
+   "id": "Q111896175",
+   "verdict": "worth",
+   "name": "Long Museum West Bund",
+   "local": "龙美术馆（西岸馆）",
+   "cat": "museum",
+   "why": "Private collection museum in bare-concrete umbrella vaults built around a coal hopper from Beipiao wharf, showing Chinese art from classical to contemporary.",
+   "do": [
+    "Walk past the coal-hopper structure outside",
+    "See classical and contemporary shows inside",
+    "Stay for late Friday to Sunday opening"
+   ],
+   "best": "Friday to Sunday evenings",
+   "visit": "1–2 hours",
+   "tip": "Closed Mondays; ticket price varies by exhibition period.",
+   "sources": [
+    "https://whlyj.sh.gov.cn/gqfc/20240307/953e7bc4242b47f2ac8151eeaef440ca.html",
+    "https://www.shanghaitourism.org/west-bund-shanghai/",
+    "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:centrepompidouandwestbundmuseum",
+   "verdict": "skip",
+   "dup": "Q85852944"
+  },
+  {
+   "id": "wv:chinesecomfortwomenhistorymuseum",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Important university museum on the Chinese comfort women history, but small, niche and open only Tue/Thu."
+  },
+  {
+   "id": "wv:fuxingroad",
+   "verdict": "worth",
+   "name": "Fuxing Road",
+   "local": "复兴路",
+   "cat": "neighborhood",
+   "why": "Walkable stretch of classical old buildings and boutique shopping, with instrument shops toward Shanxi South Road and the Music Conservatory nearby.",
+   "do": [
+    "Walk Fuxing Road for classical old buildings",
+    "Browse instrument shops west of Shanxi South Road",
+    "Look into classical recording shops"
+   ],
+   "visit": "1 hour",
+   "tip": "Start from South Shaanxi Road station, exit 6, one block south of Huaihai Road.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:yuzmuseum",
+   "verdict": "skip",
+   "skip": "moved to Qingpu in 2023",
+   "sources": [
+    "https://www.shanghaitourism.org/west-bund-shanghai/"
+   ]
+  },
+  {
+   "id": "n4191955090",
+   "verdict": "skip",
+   "skip": "commercial class, not a sight"
+  },
+  {
+   "id": "wv:formersiteofpathe",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "wv:metrostationexhibition",
+   "verdict": "skip",
+   "skip": "temporary station exhibition"
+  },
+  {
+   "id": "n4280503191",
+   "verdict": "skip",
+   "skip": "minor gallery of narrow interest"
+  },
+  {
+   "id": "n4470004600",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "w1271909276",
+   "verdict": "worth",
+   "name": "START Museum",
+   "local": "星美术馆",
+   "cat": "museum",
+   "why": "Jean Nouvel conversion of the 1907 Nanpu railway warehouse, keeping rails, a gantry crane and train carriages inside the galleries.",
+   "do": [
+    "Walk the old railway tracks inside",
+    "See the locomotive and green carriages",
+    "Combine with Long Museum across the riverside"
+   ],
+   "best": "Weekday afternoons",
+   "visit": "1 hour",
+   "tip": "Check current exhibitions before making a special trip to the West Bund.",
+   "sources": [
+    "https://whlyj.sh.gov.cn/gqfc/20240307/953e7bc4242b47f2ac8151eeaef440ca.html",
+    "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955",
+    "https://www.shanghaitourism.org/west-bund-shanghai/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "w1376876640",
+   "verdict": "skip",
+   "skip": "commercial complex on West Bund"
+  },
+  {
+   "id": "w163798693",
+   "verdict": "skip",
+   "dup": "Q2371438"
+  },
+  {
+   "id": null,
+   "qid": "Q7488430",
+   "verdict": "worth",
+   "name": "West Bund Riverside",
+   "local": "徐汇滨江",
+   "cat": "neighborhood",
+   "img": "Xuhui Riverside Shanghai.jpg",
+   "why": "Landscaped Huangpu promenade past converted coal wharves, fuel tanks and cement works, linking the West Bund museums along the water.",
+   "do": [
+    "Cycle the riverside path between the museums",
+    "Sit on lawns facing Pudong across the river",
+    "Watch skaters at the skate park to the south"
+   ],
+   "best": "Late afternoon before sunset",
+   "visit": "Half a day",
+   "tip": "Both main museums close on Mondays, so plan the walk for another day.",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955",
+    "https://www.shanghaitourism.org/west-bund-shanghai/",
+    "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q109343143",
+   "verdict": "worth",
+   "name": "Anfu Road",
+   "local": "安福路",
+   "cat": "neighborhood",
+   "lat": 31.215633,
+   "lon": 121.438214,
+   "coords": "https://www.openstreetmap.org/way/492977116",
+   "why": "Shops, cafés and small brands along the northern half of the Wukang-Anfu leisure block, in plane-tree streets of old garden houses.",
+   "do": [
+    "Browse independent shops and cafés",
+    "Walk east toward Urumqi Road",
+    "Link with Wukang Road at the south end"
+   ],
+   "best": "Weekday afternoons",
+   "visit": "1 hour",
+   "tip": "The leisure block runs from Huaihai Road in the south to Anfu Road in the north.",
+   "sources": [
+    "https://www.thepaper.cn/newsDetail_forward_28835697",
+    "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yongkang Road",
+   "local": "永康路",
+   "cat": "neighborhood",
+   "lat": 31.212235,
+   "lon": 121.45199,
+   "coords": "https://www.openstreetmap.org/way/760475718",
+   "img": "Yongkang Road Shanghai.jpg",
+   "why": "500-metre coffee street in shikumen lanes, with specialist cafés, bakeries, vintage shops and street-side tables from Taiyuan Road to Jiashan Road.",
+   "do": [
+    "Drink coffee at a street-side table",
+    "Browse vintage and design shops",
+    "Try ice cream and baked goods between cafés"
+   ],
+   "best": "Weekday mornings to early afternoon",
+   "visit": "1 hour",
+   "tip": "Go slowly: small shops are packed into a few hundred metres.",
+   "sources": [
+    "https://www.meet-in-shanghai.net/cn/guide/the-foreigner-was-shocked-on-this-small-road-of-more-than-100-meters-in-shanghai-there-are-18-coffee-shops-573017/",
+    "https://www.meet-in-shanghai.net/cn/guide/hundreds-of-flavors-under-the-plane-tree-feel-the-trend-and-fireworks-coexist-287120/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Ren He Guan",
+   "local": "人和馆",
+   "cat": "food",
+   "lat": 31.203662,
+   "lon": 121.453736,
+   "coords": "https://www.openstreetmap.org/node/6482593373",
+   "why": "Michelin-listed Shanghainese dining room in a 1930s-style interior with live singing, known for crab roe rice, smoked fish and red-braised pork.",
+   "do": [
+    "Order crab roe over rice",
+    "Try smoked fish and hong shao rou",
+    "Listen to the live stage while dining"
+   ],
+   "best": "Lunch or early dinner",
+   "visit": "1 hour",
+   "tip": "The 1930s room and stage are part of the evening experience.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/19171/ren_he_guan_zhaojiabang_lu"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Guangming Village Restaurant",
+   "local": "光明邨大酒家",
+   "cat": "food",
+   "img": "Guāngmíngcūn 1.jpg",
+   "why": "Huaihai Road restaurant on the city's tangyuan lists for crab-and-pork tangyuan and fresh pork mooncakes.",
+   "do": [
+    "Order crab-and-pork tangyuan",
+    "Buy fresh pork mooncakes"
+   ],
+   "visit": "1 hour",
+   "geocode": "光明邨大酒家",
+   "sources": [
+    "https://view.inews.qq.com/a/20250206A0530J00"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "JZ Club (Hengshan 8)",
+   "local": "爵士上海俱乐部",
+   "cat": "entertainment",
+   "level": "rich",
+   "why": "Daily live jazz from house and visiting bands in a Hengshan Road club that SmartShanghai calls a synonym for jazz in China.",
+   "do": [
+    "Hear the house band play nightly sets",
+    "Catch a visiting guest band set",
+    "Drink at the bar between jazz sets"
+   ],
+   "best": "Evenings, when the house band plays late sets",
+   "visit": "2 hours",
+   "tip": "Check the lineup before going; sets run past midnight on Friday and Saturday.",
+   "gcj": [
+    31.20682,
+    121.447655
+   ],
+   "coords": "https://www.smartshanghai.com/venue/31267/jz_club",
+   "sources": [
+    "https://www.smartshanghai.com/venue/31267/jz_club"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "West Bund Theatre",
+   "local": "西岸大剧院",
+   "cat": "entertainment",
+   "level": "rich",
+   "why": "A 1,673-seat riverside theatre opened in 2025 for touring jazz and musical theatre productions beside Gate M on the Huangpu.",
+   "do": [
+    "Book a musical or jazz night in the grand hall",
+    "See a chamber show in the 208-seat studio",
+    "Eat riverside around Gate M before the show"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Check listings before the trip; the programme changes by production.",
+   "geocode": "西岸大剧院",
+   "sources": [
+    "https://www.smartshanghai.com/venue/33458/west_bund_theatre",
+    "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q63396848",
+   "verdict": "worth",
+   "name": "Shanghai Symphony Hall",
+   "local": "上海交响乐团音乐厅",
+   "cat": "entertainment",
+   "level": "rich",
+   "lat": 31.213366,
+   "lon": 121.447005,
+   "coords": "https://www.wikidata.org/wiki/Q63396848",
+   "img": "Shanghai Symphony Hall (20191021080658).jpg",
+   "why": "Home hall of the Shanghai Symphony Orchestra since 2014, with a 1,200-seat main hall and a 400-seat recital hall above Metro Line 10.",
+   "do": [
+    "Hear the Shanghai Symphony Orchestra in the main hall",
+    "Attend a chamber concert in the recital hall",
+    "Look up the wonton-skin roofline from Fuxing Road"
+   ],
+   "visit": "2 hours",
+   "tip": "Book through the orchestra site before travelling; programmes change by season.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%93%8D%E4%B9%90%E5%9B%A2%E9%9F%B3%E4%B9%90%E5%8E%85",
+    "https://www.shsymphony.com/"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Senator Saloon",
+   "cat": "entertainment",
+   "level": "rich",
+   "why": "A dim, wood-panelled bourbon bar running for almost two decades, pouring prohibition-era and barrel-aged cocktails with US bar snacks.",
+   "do": [
+    "Order a barrel-aged bourbon cocktail at the bar",
+    "Try a prohibition-era classic from the menu",
+    "Snack on US bar food with the drinks"
+   ],
+   "best": "Evenings from 17:00, when the lounge opens",
+   "visit": "1–2 hours",
+   "geocode": "Senator Saloon",
+   "sources": [
+    "https://www.smartshanghai.com/venue/7340/Senator_Saloon"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Xiao Taoyuan Doujiang & Youtiao (Fuxing Lu)",
+   "local": "小桃园豆浆油条 (复兴中路店)",
+   "cat": "food",
+   "level": "rich",
+   "why": "A cheap, dependable breakfast counter near Fuxing and Xiangyang roads serving youtiao, soy milk, tofu pudding and egg pancakes almost around the clock.",
+   "do": [
+    "Dip youtiao into a bowl of doujiang",
+    "Order danbing egg pancakes and wontons",
+    "Eat late after a night out, until 2am"
+   ],
+   "best": "Early morning, or late at night until 02:00",
+   "visit": "30 min",
+   "tip": "A full breakfast costs around ¥20, so order several small items.",
+   "hours": "Daily 05:00-02:00",
+   "gcj": [
+    31.212542,
+    121.457413
+   ],
+   "coords": "https://www.smartshanghai.com/venue/34703/xiao_taoyuan_fuxing_lu",
+   "sources": [
+    "https://www.smartshanghai.com/venue/34703/xiao_taoyuan_fuxing_lu"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Jiashan Market",
+   "local": "嘉善老市",
+   "cat": "food",
+   "level": "rich",
+   "why": "A former vegetable market in a lane between Shaanxi South and Jiashan roads, now a leafy courtyard of restaurants and a local breakfast cafeteria.",
+   "do": [
+    "Eat youtiao and doujiang at the breakfast cafeteria",
+    "Sit in the courtyard or rooftop garden between venues",
+    "Browse the small restaurants opening into the courtyard"
+   ],
+   "best": "Mornings for breakfast, lunchtime for the courtyard",
+   "visit": "1 hour",
+   "tip": "Enter from Lane 550 Shaanxi South Road, between Shaanxi Nan and Jiashan roads.",
+   "geocode": "嘉善老市",
+   "sources": [
+    "https://www.smartshanghai.com/venue/5792/Jiashan_Market"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yunzhou Curio Town",
+   "local": "云洲古玩城",
+   "cat": "neighborhood",
+   "level": "rich",
+   "why": "A maze-like antique market beside Jiashan Road station, with weekend outdoor stalls and small vendors selling curios from teapots to propaganda posters.",
+   "do": [
+    "Bargain with weekend stallholders in the lane",
+    "Browse the maze of indoor curio vendors",
+    "Hunt old enamel bowls, caps and teapots"
+   ],
+   "best": "Weekends, when outdoor stalls line the lane",
+   "visit": "1–2 hours",
+   "tip": "Start outdoors on the lane, then work through the indoor floors.",
+   "gcj": [
+    31.201046,
+    121.460991
+   ],
+   "coords": "https://www.smartshanghai.com/venue/4880/Yunzhou_Curio_Town",
+   "sources": [
+    "https://www.smartshanghai.com/venue/4880/Yunzhou_Curio_Town"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yongfoo Élite",
+   "local": "雍福会",
+   "cat": "food",
+   "level": "rich",
+   "why": "Shanghainese fine dining in a former consulate villa with antique Chinese furniture, a koi pond, gardens and live music.",
+   "do": [
+    "Dine on Shanghainese dishes in the villa rooms",
+    "Sit by the koi pond and gardens after dinner",
+    "Listen to live music in the manor rooms"
+   ],
+   "best": "Lunch or dinner bookings in the garden rooms",
+   "visit": "2 hours",
+   "tip": "Book a table ahead; typical spend is over ¥500 per person.",
+   "gcj": [
+    31.2094,
+    121.443001
+   ],
+   "coords": "https://www.smartshanghai.com/venue/1964/Yongfoo_Elite_shanghai",
+   "sources": [
+    "https://www.smartshanghai.com/venue/1964/Yongfoo_Elite_shanghai",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ]
+  },
+  {
+   "id": "Q11124219",
+   "verdict": "worth",
+   "name": "Wukang Mansion",
+   "local": "武康大楼",
+   "cat": "architecture",
+   "why": "Flatiron-shaped 1924 apartment block in French Renaissance style at the foot of Wukang Road, designed by László Hudec.",
+   "do": [
+    "Photograph the pointed corner from across Huaihai Road",
+    "Read the building plaque at the corner",
+    "Walk north up Wukang Road from here"
+   ],
+   "best": "Weekday mornings",
+   "visit": "30 min",
+   "tip": "Residents live inside and the building is not open to visitors.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q4165412",
+   "verdict": "worth",
+   "name": "Soong Ching-ling's Former Residence",
+   "local": "上海宋庆龄故居",
+   "cat": "historic",
+   "why": "Garden villa where Sun Yat-sen's widow Soong Ching-ling lived from 1948 to 1963, kept with her possessions, photographs and state cars.",
+   "do": [
+    "See the kept living rooms and personal effects",
+    "Look at the garage with state cars",
+    "Walk the garden grounds"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1 hour",
+   "tip": "Last entry is 30 minutes before the 17:00 close on open days.",
+   "hours": "Tue-Sun 9:00-17:00",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q19825547",
+   "verdict": "worth",
+   "name": "Guangqi Park and Memorial Hall",
+   "local": "徐光启墓",
+   "cat": "historic",
+   "why": "Ming scholar-official Xu Guangqi, namesake of Xujiahui, rests here under a Christian cross at the end of a traditional spirit way.",
+   "do": [
+    "Walk the spirit way lined with stone animals",
+    "See the cross marking the tomb",
+    "Visit the memorial hall in the park corner"
+   ],
+   "best": "Weekday mornings",
+   "visit": "30 min",
+   "tip": "The memorial hall sits in the south-west corner of the park.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://english.shanghai.gov.cn/en-CityTour/20250429/364eea78f36340c585ccb3decadaf335.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q25052411",
+   "verdict": "worth",
+   "name": "Shanghai Film Museum",
+   "local": "上海电影博物馆",
+   "cat": "museum",
+   "why": "A century of Shanghai cinema in a converted film studio, with more than 70 interactive installations and thousands of exhibits.",
+   "do": [
+    "Try the interactive film exhibits",
+    "See historic cameras and studio equipment",
+    "Catch a screening in the art cinema"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "tip": "Allow time for hands-on installations across four exhibition floors.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q41770",
+   "verdict": "worth",
+   "name": "Longhua Martyrs' Cemetery",
+   "local": "龙华烈士陵园",
+   "cat": "historic",
+   "why": "Memorial garden on the old temple orchard where Communists were executed in 1927, with steles, sculpture and peach trees.",
+   "do": [
+    "Walk the memorial garden and steles",
+    "See the socialist realist sculpture",
+    "Visit in peach-blossom season in spring"
+   ],
+   "best": "Spring, for peach blossom",
+   "visit": "1 hour",
+   "tip": "Entry is free and the grounds adjoin Longhua Temple.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://english.shanghai.gov.cn/en-HeritageZones/20240621/1045b154b8f34b64977155a8d9b67582.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q11111537",
+   "verdict": "worth",
+   "name": "Guilin Park",
+   "local": "桂林公园",
+   "cat": "nature",
+   "why": "1929 garden that keeps traditional Chinese design in miniature: gates, pavilions, grottoes and curved paths around more than 1,000 osmanthus trees.",
+   "do": [
+    "Walk curved paths between gates and pavilions",
+    "See more than 1,000 osmanthus trees",
+    "Watch residents play Go and mahjong"
+   ],
+   "visit": "30 min",
+   "tip": "A good walk if nearby; Suzhou has grander historic gardens.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://en.wikipedia.org/wiki/Guilin_Park"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q15912151",
+   "verdict": "worth",
+   "name": "Shanghai Museum of Arts and Crafts",
+   "local": "上海工艺美术博物馆",
+   "cat": "museum",
+   "why": "Ivory, jade and wood carvings, embroidered opera costumes and paper cutting fill a white French Neo-Renaissance mansion, with craft workshops upstairs.",
+   "do": [
+    "See the lacquer screen in the main hall",
+    "Look at gold-thread opera costumes",
+    "Watch artisans in third-floor workshops"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1 hour",
+   "tip": "The mansion at 79 Fenyang Road closes for a midday break.",
+   "hours": "9:00-11:30, 13:00-16:30; closed Mon",
+   "fee": "¥8",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240730/9a296c977b41481a8410642d36aaa9c3.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q3179183",
+   "verdict": "worth",
+   "name": "Jinjiang Action Park",
+   "local": "锦江乐园",
+   "cat": "entertainment",
+   "lat": 31.141111,
+   "lon": 121.403611,
+   "coords": "https://www.wikidata.org/wiki/Q3179183",
+   "img": "Shanghai Ferris Wheel - 2007.JPG",
+   "why": "Amusement park in the southern French Concession area with a large Ferris wheel giving views over much of the city.",
+   "do": [
+    "Ride the large Ferris wheel",
+    "Walk the amusement park grounds"
+   ],
+   "visit": "2–3 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai"
+   ],
+   "level": "rich"
+  }
+ ]
+}

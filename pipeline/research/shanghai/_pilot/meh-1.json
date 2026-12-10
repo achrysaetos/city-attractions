@@ -1,0 +1,400 @@
+[
+  {
+    "id": "w100676642",
+    "name": "Minhang Sports Park",
+    "publishers": [
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/minhang-district.htm"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/?search=Minhang%20Sports%20Park"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/venue/Sports__Fitness-Sports_Venues/46140/Minhang-Sports-Park.html"},
+      {"name": "Meet in Shanghai / english.shanghai.gov.cn", "url": "https://english.shanghai.gov.cn/en-Parks/index.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q6802124",
+    "name": "Xujiahui Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/?search=Xujiahui%20Park"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/venue/Around_Town-Parks__Gardens/20052/Xujiahui-Park.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q3517674",
+    "name": "Baiyun Guan Temple",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/baiyun-temple/1411298"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/sightseeing/?page=3"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q22100477",
+    "name": "Shanghai Metro Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Minhang"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/?search=Metro%20Museum"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q105062173",
+    "name": "Pujiang Country Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q13694174",
+    "name": "Liantang Ancient Town",
+    "publishers": [
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/package/shanghai-old-towns.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q116985598",
+    "name": "Tian'an 1000 Trees",
+    "publishers": [
+      {"name": "China Highlights", "url": "https://www.chinahighlights.com/shanghai/top-things-to-do.htm"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/?search=1000%20Trees"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q85873949",
+    "name": "Museum for Oriental Musical Instruments",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "n11562459314",
+    "name": "Zhouqiao Old Street",
+    "publishers": [
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/sightseeing/?page=3"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/jiading-district.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q6964451",
+    "name": "Nanxiang Steamed Bun Restaurant",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/4"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/venue/Restaurants-Chinese-Chinese/47629/Nanxiang-Steamed-Bun.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q19825547",
+    "name": "Guangqi Park and Memorial Hall",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:peninsula1919",
+    "name": "Peninsula 1919",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q10867765",
+    "name": "Zhou Enlai's Former Residence",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/2"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/sightseeing/?page=3"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q55753050",
+    "name": "Shanghai International Fashion Center",
+    "publishers": [
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/yangpu-district.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q53236264",
+    "name": "Minhang Cultural Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q8075048",
+    "name": "Zuibai Pond Garden",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "w1017022247",
+    "name": "Lotus Expo Garden",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q11081640",
+    "name": "Xinhua Road",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:changfengoceanworld",
+    "name": "Changfeng Ocean World",
+    "publishers": [
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/sightseeing/"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/putuo-district.htm"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/venue/category/65408/Changfeng-Ocean-World.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10923985",
+    "name": "Jiading Confucius Temple",
+    "publishers": [
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/sightseeing/?page=2"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Around_Town/7519/Shanghais-best-museums.html"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10867798",
+    "name": "Grand View Garden",
+    "publishers": [
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/sightseeing/?page=4"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Qingpu"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/grand-view-garden.htm"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q27967278",
+    "name": "Former Site of the Provisional Government of the Republic of Korea",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q25112750",
+    "name": "Jing'an Sculpture Park",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/?search=Jing%27an%20Sculpture%20Park"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "n1489398730",
+    "name": "Aurora Art Museum",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/aurora-museum/1539215"},
+      {"name": "China Highlights", "url": "https://www.chinahighlights.com/shanghai/top-things-to-do.htm"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/?search=Aurora%20Museum"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q15912151",
+    "name": "Shanghai Museum of Arts and Crafts",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/?search=Arts%20and%20Crafts%20Museum"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q855246",
+    "name": "Shanghai Happy Valley",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/3"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q779273",
+    "name": "Shanghai History Museum",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai"},
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Around_Town/7519/Shanghais-best-museums.html"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q80813",
+    "name": "Jinmao Tower",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/sightseeing/?page=2"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q13694319",
+    "name": "Jinze Ancient Town",
+    "publishers": [
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/package/shanghai-old-towns.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "w189577232",
+    "name": "Modern Art Museum Shanghai",
+    "publishers": [
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/SearchResult.aspx?page=1&search=Modern%20Art%20Museum%20Shanghai"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3542420",
+    "name": "Tushanwan Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q16868453",
+    "name": "Gucun Park",
+    "publishers": [
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Shanghai_walks/105536/The-ultimate-guide-to-spring-blossoms-in-2024.html"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Baoshan"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q3372973",
+    "name": "Gaoqiao Old Town",
+    "publishers": [
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/package/shanghai-old-towns.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q15709505",
+    "name": "Yangshupu Power Plant",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:meilanlake",
+    "name": "Meilan Lake",
+    "publishers": [
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/cityguides/shanghai/baoshan-district.htm"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:huazhengriversidewalk",
+    "name": "Huazheng Riverside Walk",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q25112759",
+    "name": "New Town Central Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "n6508667285",
+    "name": "Apo Tea House",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w412904907",
+    "name": "Mingzhu Lake Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:yunxiangtemple",
+    "name": "Yunxiang Temple",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11111537",
+    "name": "Guilin Park",
+    "publishers": [
+      {"name": "Time Out Shanghai", "url": "https://www.timeoutshanghai.com/features/Things_to_Do-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/?search=Guilin%20Park"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10868005",
+    "name": "Maglev Museum",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "n12074779376",
+    "name": "Mao Zedong Former Residence",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai"},
+      {"name": "SmartShanghai", "url": "https://www.smartshanghai.com/listings/sightseeing/"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10906894",
+    "name": "West Nanjing Road",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:qingdynastypostoffice",
+    "name": "Qing Dynasty Post Office",
+    "publishers": [
+      {"name": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/china/shanghai/page/3"},
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao"},
+      {"name": "TravelChinaGuide", "url": "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm"}
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:laowaijie",
+    "name": "Laowaijie",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q17023426",
+    "name": "Wusong Paotaiwan National Wetland Park",
+    "publishers": [
+      {"name": "Wikivoyage", "url": "https://en.wikivoyage.org/wiki/Shanghai/Baoshan"}
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:shouantempleandjinaohill",
+    "name": "Shou'an Temple and Jin'ao Hill",
+    "publishers": [],
+    "keep": false
+  }
+]

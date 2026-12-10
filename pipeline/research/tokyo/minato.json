@@ -1,0 +1,1540 @@
+{
+ "city": "tokyo",
+ "area": "minato",
+ "places": [
+  {
+   "id": "Q183536",
+   "verdict": "essential",
+   "name": "Tokyo Tower",
+   "local": "東京タワー",
+   "cat": "view",
+   "why": "A 333-metre steel tower from 1958 with main and top observation decks above central Tokyo.",
+   "do": [
+    "Ride to the 150-metre main deck",
+    "Continue to the 250-metre top deck",
+    "Stand on the lookdown windows"
+   ],
+   "best": "Clear days for distant views",
+   "visit": "1-2 hours",
+   "tip": "The top deck needs a separate elevator from the main deck.",
+   "hours": "9:00-23:00, entry until 22:30",
+   "fee": "1500 yen main deck; 3500 yen both decks",
+   "sources": [
+    "https://www.japan-guide.com/e/e3009.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q249139",
+   "verdict": "worth",
+   "name": "Zōjō-ji Temple",
+   "local": "増上寺",
+   "cat": "religious",
+   "why": "Head temple of the Jodo sect in Kanto, with a Tokugawa family mausoleum beside Tokyo Tower.",
+   "do": [
+    "Enter through the 1622 Sangedatsumon gate",
+    "Visit the Tokugawa mausoleum",
+    "See the mausoleum model in the museum"
+   ],
+   "best": "Early morning, or cherry blossom time",
+   "visit": "45-90 min",
+   "tip": "Temple entry is free; mausoleum and museum charge separately.",
+   "hours": "6:00-17:30",
+   "fee": "Temple free; mausoleum and museum 1000 yen combined",
+   "sources": [
+    "https://www.japan-guide.com/e/e3010.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1046736",
+   "verdict": "worth",
+   "name": "Rainbow Bridge",
+   "local": "レインボーブリッジ",
+   "cat": "view",
+   "why": "A 1993 suspension bridge to Odaiba with walkways looking over Tokyo Bay and the waterfront.",
+   "do": [
+    "Walk the pedestrian path across the bay",
+    "Watch the bridge lights after sunset on foot"
+   ],
+   "best": "Sunset, then after dark for the lights",
+   "visit": "30-45 min",
+   "tip": "Pedestrian paths close at night and on the third Monday monthly.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato",
+    "https://www.japan-guide.com/e/e3008.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q211861",
+   "verdict": "essential",
+   "name": "Odaiba",
+   "local": "お台場",
+   "cat": "neighborhood",
+   "why": "Reclaimed bay island built up with malls, hotels and entertainment across Tokyo Bay by Rainbow Bridge.",
+   "do": [
+    "Walk the waterfront by Aqua City",
+    "Ride the Yurikamome across Rainbow Bridge",
+    "Browse Decks and Aqua City malls"
+   ],
+   "best": "Late afternoon into evening for bridge lights",
+   "visit": "Half a day",
+   "tip": "Palette Town attractions closed in 2022; check what is open before going.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3008.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba",
+    "https://www.japan-guide.com/e/e2164.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q743773",
+   "verdict": "gem",
+   "name": "Tokyo Metropolitan Teien Art Museum",
+   "local": "東京都庭園美術館",
+   "cat": "museum",
+   "why": "An Art Deco mansion museum set in Japanese and Western gardens in Shirokanedai.",
+   "do": [
+    "Tour the Art Deco interiors",
+    "Walk the Japanese and Western gardens",
+    "See outdoor sculpture in the grounds"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Check the exhibition calendar before visiting.",
+   "hours": "10:00-18:00",
+   "sources": [
+    "http://www.teien-art-museum.ne.jp/en/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1362638",
+   "verdict": "worth",
+   "name": "National Art Center",
+   "local": "国立新美術館",
+   "cat": "museum",
+   "why": "One of Japan's largest art museums, devoted to temporary exhibitions in a wave-shaped building.",
+   "do": [
+    "See a temporary exhibition",
+    "Walk the curved glass facade",
+    "Browse the museum shop"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Admission varies by exhibition, and some shows are free.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1071084",
+   "verdict": "essential",
+   "name": "Roppongi Hills",
+   "local": "六本木ヒルズ",
+   "cat": "architecture",
+   "why": "A shopping, dining and entertainment complex around Mori Tower with museum and observation deck on top floors.",
+   "do": [
+    "Ride to Tokyo City View deck",
+    "Visit Mori Art Museum",
+    "Shop and eat around the Keyakizaka slope"
+   ],
+   "best": "Winter evenings for Keyakizaka lights",
+   "visit": "Half a day",
+   "tip": "Mori Art Museum and City View tickets are linked.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
+    "https://www.lonelyplanet.com/japan/tokyo/things-to-do"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q265071",
+   "verdict": "worth",
+   "name": "Roppongi",
+   "local": "六本木",
+   "cat": "neighborhood",
+   "why": "Central nightlife and gallery district, also home to embassies and a large expatriate community.",
+   "do": [
+    "Walk Roppongi Crossing at night",
+    "Gallery-hop at Hills, Midtown and NACT",
+    "Eat in Azabu-Juban side streets"
+   ],
+   "best": "Evenings for nightlife; weekdays for museums",
+   "visit": "Half a day",
+   "tip": "Decline street promoters offering free bar tours.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3176144",
+   "verdict": "worth",
+   "name": "Sengaku-ji",
+   "local": "泉岳寺",
+   "cat": "religious",
+   "why": "Temple holding the graves of the 47 ronin, with a small museum of ronin artefacts.",
+   "do": [
+    "Visit the graves of the 47 ronin",
+    "See ronin statues in the museum",
+    "Read the receipt for the enemy head"
+   ],
+   "visit": "45-60 min",
+   "tip": "Incense for the ronin graves costs 500 yen.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato",
+    "https://sengakuji.or.jp/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q416131",
+   "verdict": "worth",
+   "name": "Akasaka",
+   "local": "赤坂",
+   "cat": "neighborhood",
+   "why": "Business and dining quarter next to Nagatacho, with restaurant streets busy at lunch and night.",
+   "do": [
+    "Eat a weekday lunch set",
+    "Walk Hitotsugi-dori restaurant streets",
+    "Visit Nogi Shrine and Tokyo Midtown"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Lunch sets are far cheaper than dinner in this quarter.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1047097",
+   "verdict": "worth",
+   "name": "Nezu Museum",
+   "local": "根津美術館",
+   "cat": "museum",
+   "why": "Private collection of pre-modern Japanese and East Asian art, including National Treasure paintings, with a garden.",
+   "do": [
+    "See National Treasure paintings in the collection",
+    "Walk the museum garden",
+    "Visit a rotating special exhibition"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Garden, cafe and shop are for museum ticket holders only.",
+   "sources": [
+    "http://www.nezu-muse.or.jp/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q4410434",
+   "verdict": "worth",
+   "name": "Mori Art Museum",
+   "local": "森美術館",
+   "cat": "museum",
+   "why": "Contemporary art museum on the top floors of Mori Tower hosting large international exhibitions.",
+   "do": [
+    "See a special exhibition",
+    "Walk between galleries and the sky deck"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Museum admission does not include Tokyo City View; buy a combo ticket for both.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1036028",
+   "verdict": "skip",
+   "skip": "judged not worth it: Large metropolitan cemetery in Aoyama noted for cherry blossom, but not a visitor attraction worth a traveller's time."
+  },
+  {
+   "id": "Q1185910",
+   "verdict": "skip",
+   "skip": "Skyscraper office and mall district"
+  },
+  {
+   "id": "Q3055859",
+   "verdict": "worth",
+   "name": "Aquapark shinagawa",
+   "local": "アクアパーク品川",
+   "cat": "entertainment",
+   "why": "Aquarium by Shinagawa Station combining dolphin shows with lighting and a tunnel tank with rays.",
+   "do": [
+    "Watch a dolphin show",
+    "Walk through the tunnel tank",
+    "Look for sawfish in the exhibits"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q5557026",
+   "verdict": "gem",
+   "name": "Institute for Nature Study",
+   "local": "国立科学博物館附属自然教育園",
+   "cat": "nature",
+   "why": "A 200000-square-metre preserve of forest, ponds and marsh kept close to wild in Shirokanedai.",
+   "do": [
+    "Walk forest and pond trails",
+    "Watch birds and waterfowl",
+    "Spot insects and waterfowl by the ponds"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Hours shorten in winter and the site closes Mondays.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1347299",
+   "verdict": "worth",
+   "name": "Shinbashi",
+   "local": "新橋",
+   "cat": "neighborhood",
+   "why": "Salaryman dining and drinking quarter by Shinbashi Station, centred on the locomotive in SL Square.",
+   "do": [
+    "Meet at the SL Square locomotive",
+    "Eat a cheap weekday lunch",
+    "Drink in the alleys by the station"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Lunch is the bargain meal around Shinbashi.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q1193420",
+   "verdict": "worth",
+   "name": "Aoyama",
+   "local": "青山",
+   "cat": "neighborhood",
+   "why": "Fashion streets along Aoyama-dori with flagship stores, cafes and restaurants between Akasaka and Roppongi.",
+   "do": [
+    "Walk Aoyama-dori flagship stores",
+    "Stop at cafes in Minami-Aoyama",
+    "Continue toward Omotesando crossing"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q793432",
+   "verdict": "skip",
+   "skip": "Broad residential area"
+  },
+  {
+   "id": "Q42311591",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Leafy lawns under Tokyo Tower beside Zojo-ji make a pleasant walk, but the tower, not the park, is the sight."
+  },
+  {
+   "id": "Q4832008",
+   "verdict": "worth",
+   "name": "Azabu-Jūban",
+   "local": "麻布十番",
+   "cat": "neighborhood",
+   "why": "Quieter shopping street quarter south of Roppongi Hills with cafes, restaurants and local shops.",
+   "do": [
+    "Browse the main shopping street",
+    "Stop for tea or dinner",
+    "Walk north to Roppongi at night"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Start from Azabu-Juban Station exit 4 for the main street.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato",
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi"
+   ],
+   "img": "Azabu-Jūban ichinohashi.jpg",
+   "level": "some"
+  },
+  {
+   "id": "Q555255",
+   "verdict": "worth",
+   "name": "Akasaka Palace",
+   "local": "迎賓館赤坂離宮",
+   "cat": "historic",
+   "why": "Japan's state guest house, a neo-Baroque palace built in 1909 and designated a National Treasure in 2009.",
+   "do": [
+    "Tour the state rooms",
+    "Walk the main garden",
+    "See the Japanese Style Annex"
+   ],
+   "best": "Public opening days only; check the calendar first",
+   "visit": "1-2 hours",
+   "tip": "Public dates change with official use, so check the calendar.",
+   "sources": [
+    "https://www.geihinkan.go.jp/en/akasaka/about/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q49333121",
+   "verdict": "skip",
+   "dup": "Q6147955"
+  },
+  {
+   "id": "Q21019351",
+   "verdict": "gem",
+   "name": "New Shinbashi Building",
+   "local": "ニュー新橋ビル",
+   "cat": "architecture",
+   "why": "A building by Shinbashi Station packed with tiny izakaya, ticket shops and massage parlours for salarymen.",
+   "do": [
+    "Eat in a basement izakaya",
+    "Browse ticket and menswear shops",
+    "Wander the shop floors"
+   ],
+   "visit": "30-60 min",
+   "tip": "Basement izakaya are dark, smoky and cramped.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q96091681",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q11567255",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q3575225",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood temple"
+  },
+  {
+   "id": "Q6147955",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small park preserving a Shinagawa battery site in Odaiba with Rainbow Bridge views, a 15-minute stop rather than a destination."
+  },
+  {
+   "id": "Q131314431",
+   "verdict": "essential",
+   "name": "teamLab Borderless",
+   "local": "森ビル デジタルアート ミュージアム：エプソン チームラボボーダレス",
+   "cat": "museum",
+   "why": "Immersive digital art museum in Azabudai Hills with projected artworks across interconnected rooms.",
+   "do": [
+    "Wander the projected art rooms",
+    "Stay amid changing light and sound",
+    "Book tickets well ahead"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Prices rise the closer to the visit date tickets are bought.",
+   "hours": "Daily 8:30-21:00",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato",
+    "https://www.japan-guide.com/e/e3058.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11660645",
+   "verdict": "worth",
+   "name": "Dentsu Shiki Theater Umi",
+   "local": "電通四季劇場［海］",
+   "cat": "entertainment",
+   "why": "1,200-seat theatre in Caretta Shiodome home to Shiki musical productions, opened in 2002 with Mamma Mia.",
+   "do": [
+    "See a Shiki musical production",
+    "Eat in Caretta Shiodome before the show"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://www.shiki.jp/theatres/0905/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11661908",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood temple"
+  },
+  {
+   "id": "Q136463408",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: New 2026 museum of narratives and live programmes at Takanawa Gateway whose appeal depends entirely on what is on"
+  },
+  {
+   "id": "Q96091676",
+   "verdict": "skip",
+   "skip": "Office tower"
+  },
+  {
+   "id": "Q16724433",
+   "verdict": "skip",
+   "skip": "Office and shopping complex"
+  },
+  {
+   "id": "Q97376118",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q3266874",
+   "verdict": "worth",
+   "name": "Kyū Shiba Rikyū Garden",
+   "local": "旧芝離宮恩賜庭園",
+   "cat": "nature",
+   "why": "Classic landscape garden on reclaimed Edo-period land, now a green pocket among Hamamatsucho towers.",
+   "do": [
+    "Walk the circular garden trails",
+    "Circle the pond and man-made hills",
+    "See plum trees in season"
+   ],
+   "best": "Late winter for plum trees",
+   "visit": "45-60 min",
+   "hours": "9:00-17:00, entry until 16:30",
+   "fee": "150 yen",
+   "sources": [
+    "https://www.japan-guide.com/e/e3014.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11550512",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Shiodome museum with a permanent Rouault gallery and architecture and design shows, niche and closed Wednesdays and in summer, so go only if a show appeals."
+  },
+  {
+   "id": "Q3329598",
+   "verdict": "skip",
+   "skip": "Small private art museum"
+  },
+  {
+   "id": "Q11422449",
+   "verdict": "skip",
+   "skip": "Cultural organisation offices"
+  },
+  {
+   "id": "Q19817561",
+   "verdict": "skip",
+   "skip": "Residential tower"
+  },
+  {
+   "id": "Q1036008",
+   "verdict": "skip",
+   "dup": "Q555255"
+  },
+  {
+   "id": "Q11635414",
+   "verdict": "skip",
+   "dup": "Q555255"
+  },
+  {
+   "id": "Q2750171",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood temple"
+  },
+  {
+   "id": "Q119409418",
+   "verdict": "skip",
+   "skip": "Road junction"
+  },
+  {
+   "id": "Q11524534",
+   "verdict": "skip",
+   "skip": "Government immigration office"
+  },
+  {
+   "id": "Q10856360",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q11672880",
+   "verdict": "skip",
+   "skip": "Small historic gate site"
+  },
+  {
+   "id": "Q38255023",
+   "verdict": "skip",
+   "skip": "Imperial residence, not open to visitors"
+  },
+  {
+   "id": "Q19340630",
+   "verdict": "skip",
+   "skip": "Narrow specialist ceramics museum"
+  },
+  {
+   "id": "Q3330210",
+   "verdict": "skip",
+   "skip": "Small private art museum"
+  },
+  {
+   "id": "Q11646485",
+   "verdict": "skip",
+   "skip": "Minor shrine in office district"
+  },
+  {
+   "id": "Q10877644",
+   "verdict": "skip",
+   "skip": "Slope and station area"
+  },
+  {
+   "id": "Q4791114",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11573963",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood temple"
+  },
+  {
+   "id": "Q164895",
+   "verdict": "skip",
+   "skip": "List of shrines, not a place"
+  },
+  {
+   "id": "Q11493833",
+   "verdict": "skip",
+   "dup": "Q2868748"
+  },
+  {
+   "id": "Q2036364",
+   "verdict": "skip",
+   "skip": "Religious temple not a visitor sight"
+  },
+  {
+   "id": "Q3135503",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small pleasant hilltop shrine in Akasaka worth ten minutes if already there, not a destination."
+  },
+  {
+   "id": "Q11391730",
+   "verdict": "worth",
+   "name": "Happo-en",
+   "local": "八芳園",
+   "cat": "nature",
+   "why": "400-year-old Japanese garden in Shirokanedai, open for strolling with a restaurant and teahouse.",
+   "do": [
+    "Stroll the 400-year-old garden",
+    "Take tea at the Muan teahouse",
+    "Eat in a garden-view restaurant"
+   ],
+   "best": "Autumn colour season",
+   "visit": "1-2 hours",
+   "sources": [
+    "https://www.happo-en.com/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11672881",
+   "verdict": "skip",
+   "skip": "Fire station office"
+  },
+  {
+   "id": "Q11655265",
+   "verdict": "skip",
+   "skip": "Private residence"
+  },
+  {
+   "id": "Q11235312",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Free museum of Japanese broadcasting history in Atago with old televisions and NHK archives, niche and closed on Mondays."
+  },
+  {
+   "id": "Q11614619",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood shrine"
+  },
+  {
+   "id": "Q11530056",
+   "verdict": "skip",
+   "skip": "Small private art museum"
+  },
+  {
+   "id": "Q11633647",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Busy fox temple in Akasaka with a monthly market, a pop-in if nearby rather than a destination."
+  },
+  {
+   "id": "Q11607153",
+   "verdict": "skip",
+   "skip": "Private club building"
+  },
+  {
+   "id": "Q6435146",
+   "verdict": "skip",
+   "skip": "Minor city temple"
+  },
+  {
+   "id": "Q21018838",
+   "verdict": "skip",
+   "skip": "Historic house, not a regular sight"
+  },
+  {
+   "id": "Q11653679",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood temple"
+  },
+  {
+   "id": "Q48519399",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood temple"
+  },
+  {
+   "id": "Q11614668",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q18700589",
+   "verdict": "skip",
+   "skip": "Branch shrine"
+  },
+  {
+   "id": "Q117100545",
+   "verdict": "skip",
+   "skip": "Minor valley land"
+  },
+  {
+   "id": "Q11560688",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood temple"
+  },
+  {
+   "id": "Q11614601",
+   "verdict": "skip",
+   "skip": "Small burial mound"
+  },
+  {
+   "id": "Q11618994",
+   "verdict": "skip",
+   "skip": "Single tomb"
+  },
+  {
+   "id": "Q115212362",
+   "verdict": "skip",
+   "skip": "Ward local history museum"
+  },
+  {
+   "id": "Q545397",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood shrine"
+  },
+  {
+   "id": "Q11635080",
+   "verdict": "skip",
+   "skip": "Minor local shrine or temple"
+  },
+  {
+   "id": "Q3514174",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood shrine"
+  },
+  {
+   "id": "Q55533460",
+   "verdict": "skip",
+   "skip": "Minor local shrine or temple"
+  },
+  {
+   "id": "Q11661217",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q3461609",
+   "verdict": "skip",
+   "skip": "Minor local shrine or temple"
+  },
+  {
+   "id": "Q107391079",
+   "verdict": "skip",
+   "skip": "Minor local shrine or temple"
+  },
+  {
+   "id": "Q122929555",
+   "verdict": "skip",
+   "skip": "Narrow specialist history museum"
+  },
+  {
+   "id": "Q115977950",
+   "verdict": "skip",
+   "skip": "Commercial exhibition venue"
+  },
+  {
+   "id": "Q11509587",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood shrine"
+  },
+  {
+   "id": "Q11614676",
+   "verdict": "skip",
+   "skip": "Residential island development"
+  },
+  {
+   "id": "Q97376117",
+   "verdict": "skip",
+   "skip": "Minor local shrine or temple"
+  },
+  {
+   "id": "Q30934236",
+   "verdict": "skip",
+   "skip": "Indoor play centre for young children"
+  },
+  {
+   "id": "Q48521463",
+   "verdict": "skip",
+   "skip": "Minor local shrine or temple"
+  },
+  {
+   "id": "Q458122",
+   "verdict": "skip",
+   "skip": "Children's playground park"
+  },
+  {
+   "id": "Q11438265",
+   "verdict": "skip",
+   "dup": "Q3176144"
+  },
+  {
+   "id": "Q3122707",
+   "verdict": "skip",
+   "skip": "Minor local shrine or temple"
+  },
+  {
+   "id": "Q11411934",
+   "verdict": "skip",
+   "skip": "Retro shopping arcade in Decks mall"
+  },
+  {
+   "id": "Q104698234",
+   "verdict": "skip",
+   "skip": "Corporate logistics museum"
+  },
+  {
+   "id": "Q16872707",
+   "verdict": "skip",
+   "skip": "Narrow science museum"
+  },
+  {
+   "id": "Q3296031",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood shrine"
+  },
+  {
+   "id": "Q1442645",
+   "verdict": "skip",
+   "skip": "Minor neighbourhood shrine"
+  },
+  {
+   "id": "Q629966",
+   "verdict": "skip",
+   "skip": "Minor local shrine or temple"
+  },
+  {
+   "id": "Q55526821",
+   "verdict": "skip",
+   "skip": "Corporate architecture gallery"
+  },
+  {
+   "id": "Q49173570",
+   "verdict": "skip",
+   "skip": "Minor battery fort site"
+  },
+  {
+   "id": "Q11378949",
+   "verdict": "skip",
+   "skip": "Corporate cosmetics museum"
+  },
+  {
+   "id": "Q126417093",
+   "verdict": "skip",
+   "dup": "Q4410434"
+  },
+  {
+   "id": "Q104698226",
+   "verdict": "skip",
+   "dup": "Q7497865"
+  },
+  {
+   "id": "Q139250219",
+   "verdict": "worth",
+   "name": "Tokyo Trick Art Museum",
+   "local": "東京トリックアート迷宮館",
+   "cat": "entertainment",
+   "why": "Trick-art museum in Decks Tokyo Beach where visitors pose inside large paintings to make photographs that break reality.",
+   "do": [
+    "Pose inside trick-art paintings for photos"
+   ],
+   "visit": "45-60 min",
+   "hours": "11:00-21:00, last entry 20:30",
+   "fee": "1200 yen adults; 800 yen children",
+   "sources": [
+    "https://www.trickart.info/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "n1420787831",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Superb Chinese bronzes and paintings at Senoku Hakuko-kan Tokyo in Roppongi, but a looking-only museum to visit only for a special exhibition."
+  },
+  {
+   "id": "Q7497865",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "w151331461",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q140692564",
+   "verdict": "skip",
+   "skip": "Gallery inside Azabudai Hills complex"
+  },
+  {
+   "id": "n11736273728",
+   "verdict": "skip",
+   "skip": "Ward science museum"
+  },
+  {
+   "id": "n4376204494",
+   "verdict": "worth",
+   "name": "Japan Sake and Shōchū Information Center",
+   "local": "日本酒造会馆",
+   "cat": "museum",
+   "why": "Four-storey sake complex in Nishi-Shinbashi selling sake, cups and books, with daily tastings.",
+   "do": [
+    "Taste three daily sakes",
+    "Buy sake cups and bottles",
+    "Browse sake books and goods"
+   ],
+   "visit": "30-60 min",
+   "tip": "Weekday hours only; tastings change daily.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "img": "JSScenterimage1.jpg",
+   "level": "rich"
+  },
+  {
+   "id": "w1427083500",
+   "verdict": "skip",
+   "dup": "Q249139"
+  },
+  {
+   "id": "wv:karaokekan",
+   "verdict": "skip",
+   "skip": "Chain karaoke boxes"
+  },
+  {
+   "id": "wv:nagomispaandfitness",
+   "verdict": "skip",
+   "skip": "Hotel spa and fitness centre"
+  },
+  {
+   "id": "Q131427870",
+   "verdict": "skip",
+   "dup": "w151331461"
+  },
+  {
+   "id": "Q133225949",
+   "verdict": "skip",
+   "skip": "University museum"
+  },
+  {
+   "id": "n10875818018",
+   "verdict": "skip",
+   "skip": "Corporate food museum"
+  },
+  {
+   "id": "n13282997155",
+   "verdict": "skip",
+   "skip": "Corporate robotics showroom"
+  },
+  {
+   "id": "n13449380634",
+   "verdict": "skip",
+   "skip": "Narrow tea museum"
+  },
+  {
+   "id": "n14115533709",
+   "verdict": "skip",
+   "skip": "Small station gallery"
+  },
+  {
+   "id": "n1420771165",
+   "verdict": "skip",
+   "skip": "Narrow memorial hall"
+  },
+  {
+   "id": "n1420789248",
+   "verdict": "skip",
+   "skip": "Ward local history museum"
+  },
+  {
+   "id": "n1420797402",
+   "verdict": "skip",
+   "skip": "Gallery attached to a confectionery shop"
+  },
+  {
+   "id": "n2979173031",
+   "verdict": "skip",
+   "skip": "Commercial gallery space"
+  },
+  {
+   "id": "n2999882990",
+   "verdict": "skip",
+   "skip": "Small photography museum"
+  },
+  {
+   "id": "n3782895619",
+   "verdict": "skip",
+   "skip": "Commercial art gallery"
+  },
+  {
+   "id": "n4666511790",
+   "verdict": "skip",
+   "skip": "Closed September 2026",
+   "sources": [
+    "https://www.madametussauds.jp/tokyo/ja/"
+   ]
+  },
+  {
+   "id": "n4731579022",
+   "verdict": "skip",
+   "dup": "wv:fujifilmsquare"
+  },
+  {
+   "id": "n5911510186",
+   "verdict": "skip",
+   "skip": "VR arcade attraction"
+  },
+  {
+   "id": "w209147930",
+   "verdict": "skip",
+   "skip": "Annex of the Bridgestone Museum"
+  },
+  {
+   "id": "w819966511",
+   "verdict": "skip",
+   "skip": "Street furniture on Omotesando"
+  },
+  {
+   "id": "Q111948784",
+   "verdict": "skip",
+   "skip": "Road under an elevated highway"
+  },
+  {
+   "id": "r1964562",
+   "verdict": "skip",
+   "skip": "Imperial residence, not open to visitors"
+  },
+  {
+   "id": "w145108372",
+   "verdict": "skip",
+   "skip": "Imperial residence, not open to visitors"
+  },
+  {
+   "id": "w145115287",
+   "verdict": "skip",
+   "skip": "Imperial residence, not open to visitors"
+  },
+  {
+   "id": "w30516556",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "w411271985",
+   "verdict": "skip",
+   "dup": "Q249139"
+  },
+  {
+   "id": null,
+   "qid": "Q97189958",
+   "verdict": "worth",
+   "name": "Azabudai Hills",
+   "local": "麻布台ヒルズ",
+   "cat": "architecture",
+   "lat": 35.66055556,
+   "lon": 139.74027778,
+   "coords": "https://en.wikipedia.org/wiki/Azabudai_Hills",
+   "why": "2023 complex around Japan's tallest building, Mori JP Tower, with gardens, shops, restaurants and teamLab Borderless.",
+   "do": [
+    "Walk the landscaped streets and lawns",
+    "Visit teamLab Borderless",
+    "Eat in the Garden Plaza restaurants"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Garden Plaza B is the teamLab entrance side of the complex.",
+   "hours": "Shops generally 11:00-20:00",
+   "sources": [
+    "https://www.japan-guide.com/e/e3058.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "img": "Azabudai Hills 4.jpg",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q11284141",
+   "verdict": "gem",
+   "name": "Ad Museum Tokyo",
+   "local": "アドミュージアム東京",
+   "cat": "museum",
+   "lat": 35.664333,
+   "lon": 139.762222,
+   "coords": "https://en.wikipedia.org/wiki/Ad_Museum_Tokyo",
+   "why": "Free advertising archive museum in Caretta Shiodome, with Japanese advertising history including wartime posters.",
+   "do": [
+    "See the permanent advertising history display",
+    "Browse wartime and modern posters",
+    "Use the advertising library before it closes on 31 Mar 2027"
+   ],
+   "visit": "45-60 min",
+   "hours": "Tue-Sat 12:00-18:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.admt.jp/en/guide/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shiodome"
+   ],
+   "img": "Ad Museum Tokyo.JPG",
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q24865791",
+   "verdict": "gem",
+   "name": "Sarashina Honten",
+   "local": "麻布永坂 更科本店",
+   "cat": "food",
+   "lat": 35.656625,
+   "lon": 139.73672222,
+   "coords": "https://ja.wikipedia.org/wiki/%E9%BA%BB%E5%B8%83%E6%B0%B8%E5%9D%82%E6%9B%B4%E7%A7%91%E6%9C%AC%E5%BA%97",
+   "why": "Long-established Azabu-Juban soba restaurant known for varied handmade noodles, made across the street.",
+   "do": [
+    "Order handmade soba noodles",
+    "Try coloured egg noodles",
+    "Eat lunch in Azabu-Juban"
+   ],
+   "visit": "1 hour",
+   "tip": "Closed Wednesdays except holidays.",
+   "hours": "11:00-22:00, closed Wed",
+   "sources": [
+    "http://www.sarashina-honten.com",
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "img": "Azabunagasaka Sarashina1.JPG",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q24902132",
+   "verdict": "gem",
+   "name": "Nodaiwa",
+   "local": "野田岩",
+   "cat": "food",
+   "why": "Eel restaurant in a transported kura storehouse, serving wild eel grilled shirayaki or kabayaki style.",
+   "do": [
+    "Try shirayaki eel with soy and wasabi",
+    "Order kabayaki unaju over rice",
+    "Dine in the transported kura storehouse"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Lunch sitting is short, so arrive early.",
+   "sources": [
+    "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/nodaiwa-azabu-Iikura-honten-1194124",
+    "https://www.timeout.com/tokyo/restaurants/nodaiwa"
+   ],
+   "img": "Unagi restaurant by Koichi Suzuki in Tokyo.JPG",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Gonpachi Nishi-Azabu",
+   "local": "権八西麻布",
+   "cat": "food",
+   "why": "A castle-like izakaya at the Nishi-Azabu crossing serves yakitori, grilled pork and soba in a rustic hall.",
+   "do": [
+    "Sit in the main hall or a private booth",
+    "Try yakitori and country-style dishes",
+    "Eat at the third-floor sushi restaurant"
+   ],
+   "best": "Evenings",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/gonpachi"
+   ],
+   "geocode": "権八西麻布",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Ramen Jirō Mita Main Shop",
+   "local": "ラーメン二郎三田本店",
+   "cat": "food",
+   "lat": 35.6480533,
+   "lon": 139.7416382,
+   "coords": "https://www.openstreetmap.org/node/6574474386",
+   "why": "The flagship shop of the Jiro ramen style serves huge bowls of thick noodles, fatty pork and salty broth to a devoted queue.",
+   "do": [
+    "Order the small ramen with garlic",
+    "Join the queue outside the Mita shop"
+   ],
+   "visit": "30 min",
+   "tip": "Portions are very large even for the small bowl.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ramen_Jiro"
+   ],
+   "img": "二郎三田本店.jpg",
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q4929580",
+   "verdict": "gem",
+   "name": "Blue Note Tokyo",
+   "local": "ブルーノート東京",
+   "cat": "entertainment",
+   "lat": 35.661111,
+   "lon": 139.716111,
+   "coords": "https://en.wikipedia.org/wiki/Blue_Note_Tokyo",
+   "img": "Blue Note (Tokyo).jpg",
+   "why": "A 300-seat jazz club in Minami-Aoyama opened in 1988, putting international acts close to tables set for dinner and drinks.",
+   "do": [
+    "Watch a live jazz set from a table",
+    "Eat dinner and drink during the show"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://bluenotejapan.jp/brands/bluenotetokyo/",
+    "https://en.wikipedia.org/wiki/Blue_Note_Tokyo"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Azabu Kuromizu Onsen Takenoyu",
+   "local": "麻布黒美水温泉竹の湯",
+   "cat": "entertainment",
+   "geocode": "麻布黒美水温泉竹の湯",
+   "why": "A neighbourhood sento in Minami-Azabu using black-brown hot-spring water, operating as a public bath since 1913.",
+   "do": [
+    "Soak in the black-brown hot-spring water",
+    "Wash and soak in the hot-spring baths"
+   ],
+   "visit": "1 hour",
+   "tip": "Baths open at 15:30 and the sento closes on Mondays and Fridays.",
+   "sources": [
+    "https://takenoyuazabu.wixsite.com/takeno-yu/a",
+    "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%BA%BB%E5%B8%83"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Tamiya Plamodel Factory Tokyo",
+   "local": "タミヤプラモデルファクトリー新橋店",
+   "cat": "entertainment",
+   "geocode": "タミヤプラモデルファクトリー新橋店",
+   "why": "Tamiya's Shinbashi flagship gathers about 6,000 model kits with building tables, a Mini 4WD course and workshop events.",
+   "do": [
+    "Build a plastic model at the making tables",
+    "Race Mini 4WD cars on the in-store course",
+    "Join a workshop or model event in Modelers Square"
+   ],
+   "visit": "1-2 hours",
+   "hours": "Mon-Fri 11:00-20:00; weekends and holidays 10:00-19:00",
+   "sources": [
+    "https://www.tamiya-plamodelfactory.co.jp/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Daigo",
+   "local": "精進料理醍醐",
+   "cat": "food",
+   "why": "A shōjin ryōri restaurant founded in 1950, serving seasonal vegetarian kaiseki in a sukiya-style building with garden rooms.",
+   "do": [
+    "Eat a seasonal shōjin kaiseki course",
+    "Dine in a private room facing the garden"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://www.atago-daigo.jp/",
+    "https://en.wikivoyage.org/wiki/Tokyo/Shinbashi"
+   ],
+   "level": "rich",
+   "lat": 35.663506,
+   "lon": 139.74896,
+   "coords": "https://www.timeout.com/tokyo/restaurants/daigo"
+  },
+  {
+   "id": "Q1150357",
+   "verdict": "worth",
+   "name": "Tokyo Midtown",
+   "local": "ミッドタウン・タワー",
+   "cat": "neighborhood",
+   "why": "A 2007 city-within-a-city complex of shops, restaurants and a museum beside Hinokicho Park.",
+   "do": [
+    "Browse shops and restaurants",
+    "See an exhibition at Suntory Museum of Art",
+    "Stroll Hinokicho Park"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3342690",
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
+  },
+  {
+   "id": "Q11473108",
+   "verdict": "gem",
+   "name": "Taro Okamoto Memorial Museum",
+   "local": "岡本太郎記念館",
+   "cat": "museum",
+   "why": "Former house and studio of artist Taro Okamoto, showing unfinished works and paintings.",
+   "do": [
+    "Tour the studio and house",
+    "See unfinished paintings"
+   ],
+   "visit": "30-60 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Minato"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q11310533",
+   "verdict": "worth",
+   "name": "Joypolis",
+   "local": "ジョイポリス",
+   "cat": "entertainment",
+   "why": "Indoor amusement park in Decks Tokyo Beach with rides and arcade games.",
+   "do": [
+    "Ride the attractions",
+    "Play arcade games",
+    "Combine with Decks shops"
+   ],
+   "visit": "2-3 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba",
+    "https://www.japan-guide.com/e/e3008.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q5368576",
+   "verdict": "worth",
+   "name": "Odaiba Marine Park",
+   "local": "お台場海浜公園",
+   "cat": "nature",
+   "why": "Beach park on the Odaiba waterfront with a boardwalk facing Rainbow Bridge and Tokyo Tower.",
+   "do": [
+    "Stroll the beach boardwalk",
+    "Watch Rainbow Bridge lights",
+    "See the Statue of Liberty replica"
+   ],
+   "best": "Sunset and after dark",
+   "visit": "1 hour",
+   "tip": "Swimming is forbidden here.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q106060693",
+   "verdict": "worth",
+   "name": "Odaiba Statue of Liberty",
+   "local": "自由の女神像",
+   "cat": "view",
+   "why": "Small replica of the Statue of Liberty on the Odaiba waterfront, a gift from France framed by Tokyo Tower, the bay and Rainbow Bridge.",
+   "do": [
+    "Photograph the statue against the bay and bridge"
+   ],
+   "visit": "15-30 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q863044",
+   "verdict": "gem",
+   "name": "21_21 Design Sight",
+   "local": "草月美術館",
+   "cat": "museum",
+   "why": "Changing design exhibitions in Tokyo Midtown, founded by Issey Miyake with Taku Satoh and Naoto Fukasawa.",
+   "do": [
+    "See a design exhibition",
+    "Visit the Midtown Hinokicho grounds",
+    "Combine with Suntory Museum of Art"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka",
+    "https://timeout.com/tokyo/things-to-do/101-things-to-do-in-roppongi"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q904037",
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
+  },
+  {
+   "id": "Q11249110",
+   "verdict": "worth",
+   "name": "Suntory Museum of Art",
+   "local": "サントリー美術館",
+   "cat": "museum",
+   "why": "Changing exhibitions of Japanese art and crafts inside Tokyo Midtown Garden.",
+   "do": [
+    "See a changing exhibition",
+    "Combine with 21_21 Design Sight",
+    "Walk in Midtown Garden"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:fujifilmsquare",
+   "verdict": "worth",
+   "name": "Fujifilm Square",
+   "cat": "museum",
+   "why": "Free photography exhibition space in Tokyo Midtown showing Fujifilm photography shows.",
+   "do": [
+    "See a free photography exhibition",
+    "Combine with Suntory Museum of Art",
+    "Visit Tokyo Midtown shops"
+   ],
+   "visit": "30-60 min",
+   "fee": "Free",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Akasaka"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q2868748",
+   "verdict": "worth",
+   "name": "Atago Shrine",
+   "local": "愛宕神社",
+   "cat": "religious",
+   "why": "Shrine on a hill in Atago with steep approach stairs and a teahouse in the grounds.",
+   "do": [
+    "Climb the steep stairs to the shrine",
+    "Visit the hilltop teahouse",
+    "Attend the September stairs festival"
+   ],
+   "visit": "30-45 min",
+   "sources": [
+    "https://www.atago-jinja.com/",
+    "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:fujitvbuilding",
+   "verdict": "worth",
+   "name": "Fuji TV Building",
+   "cat": "architecture",
+   "why": "Futuristic Fuji Television headquarters in Odaiba with exhibits and a sphere-shaped observatory.",
+   "do": [
+    "Visit the observatory deck",
+    "See programme exhibits and the shop"
+   ],
+   "visit": "45-60 min",
+   "hours": "10:00-18:00, closed Mon",
+   "fee": "Free; observatory 700 yen",
+   "sources": [
+    "https://www.japan-guide.com/e/e3008.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Odaiba"
+   ],
+   "img": "FujiTV Building.JPG",
+   "level": "some"
+  },
+  {
+   "id": "Q11547673",
+   "verdict": "worth",
+   "name": "Mohri Garden",
+   "local": "毛利庭園",
+   "cat": "nature",
+   "why": "Traditional Japanese garden behind Mori Tower, its pond home to medaka fish descended from fish flown on the Space Shuttle.",
+   "do": [
+    "Walk around the pond and garden paths",
+    "Look for the space fish in the pond",
+    "Visit in cherry blossom season"
+   ],
+   "best": "Late March to early April for cherry blossom",
+   "visit": "30-45 min",
+   "hours": "7:00-23:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3031_hills.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Roppongi",
+    "https://www.timeout.com/tokyo/museums/mohri-garden"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q76843738",
+   "verdict": "worth",
+   "name": "Ni-Tele Really Big Clock",
+   "local": "日テレ大時計",
+   "cat": "architecture",
+   "why": "Hayao Miyazaki-designed giant clock on the Nippon Television tower in Shiodome.",
+   "do": [
+    "Look up at the Miyazaki clock",
+    "Photograph the tower base",
+    "Combine with Shiodome malls"
+   ],
+   "visit": "15-30 min",
+   "sources": [
+    "https://www.ntv.co.jp/shiodome/shop/tokei.html"
+   ],
+   "img": "Ghibli Clock 2025.jpg",
+   "level": "look"
+  }
+ ]
+}

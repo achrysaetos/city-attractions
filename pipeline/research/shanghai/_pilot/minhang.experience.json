@@ -1,0 +1,195 @@
+{
+  "levels": [
+    {
+      "id": "Q1875153",
+      "name": "Qibao Ancient Town",
+      "level": "rich",
+      "do": [
+        "Ride a canal boat under stone bridges",
+        "Eat tangyuan and scallion pancakes on South Street",
+        "Visit the shadow puppet museum"
+      ]
+    },
+    {
+      "id": "Q22100477",
+      "name": "Shanghai Metro Museum",
+      "level": "some",
+      "do": [
+        "Drive a metro simulator",
+        "Walk the mock-up subway tunnel",
+        "Ride the 5D cinema"
+      ]
+    },
+    {
+      "id": "Q25103981",
+      "name": "Shanghai Aerospace Enthusiasts Center",
+      "level": "some",
+      "do": [
+        "Walk through the DC-8 airliner",
+        "Inspect J-5, J-6 and Q-5 aircraft",
+        "Try the flight simulators"
+      ]
+    },
+    {
+      "id": "Q15952046",
+      "name": "Minhang Museum",
+      "level": "some",
+      "do": [
+        "See Maqiao culture pottery and stone tools",
+        "Browse the folk instrument halls",
+        "Follow 700 years of Shanghai County history"
+      ]
+    },
+    {
+      "id": "Q109347288",
+      "name": "Qibao Temple",
+      "level": "some",
+      "do": [
+        "Walk the temple halls under the pagoda",
+        "Eat vegetarian noodles in the dining hall",
+        "Rest in the cafe by the Peony Pavilion"
+      ]
+    },
+    {
+      "id": "Q53236264",
+      "name": "Minhang Cultural Park",
+      "level": "some",
+      "do": [
+        "Photograph the blue flower fields in spring",
+        "Stroll the Puhuitang River paths",
+        "Picnic or camp on the large lawn"
+      ]
+    },
+    {
+      "id": "Q105062173",
+      "name": "Pujiang Country Park",
+      "level": "rich",
+      "do": [
+        "Cycle the riverside promenade",
+        "Try the treetop adventure at Fly Joy Forest",
+        "Birdwatch in the wetlands in autumn"
+      ]
+    },
+    {
+      "id": "w100676642",
+      "name": "Minhang Sports Park",
+      "level": "rich",
+      "do": [
+        "Boat or cycle around Jinxiu Lake",
+        "Walk the lakeside boardwalk",
+        "Climb Emerald Mountain for the overlook"
+      ]
+    },
+    {
+      "id": "w1395127231",
+      "name": "Xinzhuang Plum Garden",
+      "level": "some",
+      "do": [
+        "Photograph weeping plum trees in the inner garden",
+        "Compare early and late plum varieties",
+        "Taste plum-flavoured drinks from the mobile cafe"
+      ]
+    },
+    {
+      "id": "r13494088",
+      "name": "Shanghai Haipai Art Museum",
+      "level": "some",
+      "do": [
+        "See Haipai painting by modern Chinese masters",
+        "Join workshops in the public art spaces",
+        "Pair with Minhang Museum next door"
+      ]
+    },
+    {
+      "id": "w745536122",
+      "name": "Shanghai Powerlong Museum",
+      "level": "some",
+      "do": [
+        "Walk the circular passage in Hall 1",
+        "See modern works from the Shucang collection",
+        "Visit the museum restaurant and bookstore"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Hanxiang Water Expo Park",
+      "level": "rich",
+      "do": [
+        "Cross the five-arch Hanxiang Bridge",
+        "Kayak or paddleboard on the water",
+        "See the Maqiao culture simulation museum"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Koreatown, Shanghai",
+      "level": "rich",
+      "do": [
+        "Eat Korean barbecue on Hongquan Road",
+        "Browse Korean supermarkets and grocery shops",
+        "Walk Hongquan Road and Jinhui Nan Road"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Qibao Catholic Church",
+      "level": "look",
+      "do": [
+        "View the 1866 church building on South Street",
+        "Continue into the Qibao old streets nearby"
+      ]
+    },
+    {
+      "id": null,
+      "name": "Jinjiang Night Market",
+      "level": "rich",
+      "do": [
+        "Eat at cooked-food stalls in the evening",
+        "Browse market stalls by Hongmei Road"
+      ]
+    }
+  ],
+  "new": [
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Maikejiang Cultural and Creative Park",
+      "local": "麦可将文创园",
+      "cat": "entertainment",
+      "why": "An artisan park in Minhang with pottery, glass-blowing and woodwork classes, Carton King's paper buildings and paper train, and a restaurant with paper furniture.",
+      "do": [
+        "Make pottery in a Taobebe Ceramics class",
+        "Ride the paper train through the gardens",
+        "Eat hotpot at the Carton King paper restaurant"
+      ],
+      "visit": "Half a day",
+      "hours": "10:00-17:00",
+      "geocode": "麦可将文创园",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-CityTour/20250509/f04cb81ea9a34017a00a2c4dab5732b8.html",
+        "https://www.meet-in-shanghai.net/cn/tourist-attraction/shanghai-michael-cultural-and-creative-park-123026/"
+      ],
+      "level": "rich"
+    },
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Reeb 1987 Creative Park",
+      "local": "力波1987创意园",
+      "cat": "entertainment",
+      "why": "The former Reeb beer factory in Meilong Town, rebuilt as a creative park with a craft brewery restaurant and a 34-metre climbing wall inside an old silo.",
+      "do": [
+        "Climb the 34-metre wall in the former brewery",
+        "Drink craft beer at the brewery restaurant",
+        "Walk among the preserved 1980s factory buildings"
+      ],
+      "visit": "1-2 hours",
+      "geocode": "力波1987创意园",
+      "sources": [
+        "https://www.meet-in-shanghai.net/en/news/a-plethora-of-cultural-industrial-parks-in-minhang-723155/",
+        "https://zh.wikipedia.org/wiki/%E5%8A%9B%E6%B3%A2%E5%95%A4%E9%85%92"
+      ],
+      "level": "rich"
+    }
+  ]
+}

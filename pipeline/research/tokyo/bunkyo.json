@@ -1,0 +1,672 @@
+{
+ "city": "tokyo",
+ "area": "bunkyo",
+ "places": [
+  {
+   "id": "Q1889010",
+   "verdict": "worth",
+   "name": "Rikugien",
+   "local": "六義園",
+   "cat": "nature",
+   "why": "A daimyō garden from around 1700 reproduces 88 scenes from classic poems around a large central pond, with teahouses along the paths.",
+   "do": [
+    "Walk the trails around the central pond",
+    "Take tea at a teahouse by the pond",
+    "Climb to the Fujishirotoge viewpoint"
+   ],
+   "best": "Late November to early December for autumn colour",
+   "visit": "1–2 hours",
+   "tip": "Evening illuminations run in cherry-blossom and autumn seasons.",
+   "hours": "9:00–17:00, entry to 16:30; closed Dec 29–Jan 1",
+   "fee": "¥300",
+   "sources": [
+    "https://www.japan-guide.com/e/e3026.html",
+    "https://www.gotokyo.org/en/spot/22/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1778881",
+   "verdict": "worth",
+   "name": "Koishikawa Kōrakuen",
+   "local": "小石川後楽園",
+   "cat": "nature",
+   "why": "One of Tokyo's oldest gardens, laid out in 1629 for the Mito Tokugawa, shrinks famous landscapes into miniature around three ponds.",
+   "do": [
+    "Cross the bridges over the ponds",
+    "Stroll the maple groves in late autumn",
+    "See plum blossom in February and March"
+   ],
+   "best": "Late November to early December for autumn colour",
+   "visit": "1–2 hours",
+   "tip": "The garden sits a short walk from Tokyo Dome City.",
+   "hours": "9:00–17:00, entry to 16:30; closed Dec 29–Jan 1",
+   "fee": "¥300",
+   "sources": [
+    "https://www.japan-guide.com/e/e3034_003.html",
+    "https://www.timeout.com/tokyo/things-to-do/koishikawa-korakuen",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q335612",
+   "verdict": "gem",
+   "name": "Nezu Shrine",
+   "local": "根津神社",
+   "cat": "religious",
+   "why": "Vermilion and gold Edo-period halls sit above a tunnel of red torii gates and a garden of about 3,000 azaleas in spring.",
+   "do": [
+    "Walk through the tunnel of red torii gates",
+    "Pray at the shrine halls",
+    "Wander the azalea garden in April"
+   ],
+   "best": "April during the azalea festival",
+   "visit": "30 min–1 hour",
+   "tip": "Shrine entry is free; the azalea garden charges ¥500–1,000 in season.",
+   "fee": "Free; azalea garden ¥500–1,000 in season",
+   "sources": [
+    "https://www.timeout.com/tokyo/things-to-do/bunkyo-azalea-festival",
+    "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1534481",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A serene Bunkyo temple with an azalea garden, lovely if you are in the Ikebukuro and Otsuka area but not a cross-city trip."
+  },
+  {
+   "id": "Q733748",
+   "verdict": "skip",
+   "dup": "Q564554"
+  },
+  {
+   "id": "Q1193480",
+   "verdict": "worth",
+   "name": "St. Mary's Cathedral",
+   "local": "東京カテドラル聖マリア大聖堂",
+   "cat": "architecture",
+   "why": "Kenzō Tange's 1964 cathedral, built to replace a church destroyed in the war, has a striking sculptural concrete form.",
+   "do": [
+    "View the sculptural concrete shell",
+    "Walk the cathedral grounds"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q8191484",
+   "verdict": "skip",
+   "dup": "Q7842"
+  },
+  {
+   "id": "Q4404495",
+   "verdict": "worth",
+   "name": "Chinzan-sō Garden",
+   "local": "椿山荘",
+   "cat": "nature",
+   "why": "Yamagata Aritomo's hillside garden holds a thousand-year-old pagoda moved from Hiroshima, stone lanterns and a pond with a waterfall.",
+   "do": [
+    "Walk past the pond, waterfall and spring",
+    "See the three-storey pagoda",
+    "Watch the evening sea-of-clouds effect"
+   ],
+   "visit": "1 hour",
+   "tip": "Garden entry is for guests using the hotel's rooms, restaurants or spa.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinzan-s%C5%8D_Garden",
+    "https://hotel-chinzanso-tokyo.jp/garden/"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1064892",
+   "verdict": "worth",
+   "name": "Koishikawa Botanical Garden",
+   "local": "小石川植物園",
+   "cat": "nature",
+   "why": "A University of Tokyo garden with thousands of tree species, a Japanese landscape garden and cherry varieties that bloom without the usual crowds.",
+   "do": [
+    "Walk the Japanese garden and ponds",
+    "See many cherry varieties in spring",
+    "Visit the medicinal herb garden"
+   ],
+   "best": "Spring for cherry blossom",
+   "visit": "1–2 hours",
+   "hours": "9:00–16:30, entry to 16:00; closed Mon",
+   "fee": "¥500",
+   "sources": [
+    "https://www.japan-guide.com/e/e3034_004.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1036261",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Serious Oriental-studies library museum whose rotating exhibitions suit Asia-history buffs more than general visitors"
+  },
+  {
+   "id": "Q48807898",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q564646",
+   "verdict": "worth",
+   "name": "Tokyo Dome City Attractions",
+   "local": "東京ドームシティアトラクションズ",
+   "cat": "entertainment",
+   "why": "About twenty rides beside Tokyo Dome include a roller coaster that races through a hubless Ferris wheel over the complex.",
+   "do": [
+    "Ride the Thunder Dolphin roller coaster",
+    "Ride the Big O Ferris wheel",
+    "Try the haunted house"
+   ],
+   "visit": "Half a day",
+   "tip": "Operating hours vary by season, so check the official site before going.",
+   "fee": "One-day pass ¥4,500–4,800",
+   "sources": [
+    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html",
+    "https://www.japan-guide.com/e/e3039.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q564554",
+   "verdict": "worth",
+   "name": "Tokyo Dome City",
+   "local": "東京ドームシティ",
+   "cat": "entertainment",
+   "why": "A central leisure block combining the baseball stadium, amusement rides, a natural hot-spring spa, shops and restaurants around one site.",
+   "do": [
+    "Ride attractions at Dome City Attractions",
+    "Soak at Spa LaQua",
+    "Watch a game or concert at Tokyo Dome"
+   ],
+   "visit": "Half a day",
+   "tip": "Entry to the complex is free; individual facilities charge separately.",
+   "sources": [
+    "https://www.japan-guide.com/e/e3039.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3197507",
+   "verdict": "skip",
+   "skip": "minor temple, narrow interest"
+  },
+  {
+   "id": "Q5368622",
+   "verdict": "worth",
+   "name": "Spa LaQua",
+   "local": "ラクーア",
+   "cat": "entertainment",
+   "why": "A large spa complex in Tokyo Dome City pumps natural hot-spring water from about 1,700 metres below ground for indoor and outdoor baths.",
+   "do": [
+    "Soak in the natural hot-spring baths",
+    "Use the saunas and outdoor pools",
+    "Eat at restaurants in the complex"
+   ],
+   "visit": "Half a day",
+   "hours": "Daily 11:00–9:00 the next morning",
+   "fee": "¥3,500",
+   "sources": [
+    "https://www.japan-guide.com/e/e3039.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q15524927",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The university's collections building in Hongo is worth it only when a special exhibition catches your interest."
+  },
+  {
+   "id": "Q11579596",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A local Bunkyo shrine at its best during the June hydrangea festival, otherwise a pleasant neighbourhood stop."
+  },
+  {
+   "id": "Q3815581",
+   "verdict": "skip",
+   "skip": "long-term closure, reopening undecided",
+   "sources": [
+    "https://www.city.bunkyo.lg.jp/documents/4082/musenetmap2026.pdf"
+   ]
+  },
+  {
+   "id": "Q335606",
+   "verdict": "worth",
+   "name": "Yushima Tenmangū",
+   "local": "湯島天満宮",
+   "cat": "religious",
+   "why": "A shrine to Sugawara Michizane, god of scholarship, holds a plum festival each February and March as its many plum trees bloom.",
+   "do": [
+    "See plum blossom at the February festival",
+    "Pray at the shrine to the god of scholarship"
+   ],
+   "best": "February to March for plum blossom",
+   "visit": "30 min",
+   "hours": "6:00–20:00",
+   "fee": "Free",
+   "sources": [
+    "https://www.japan-guide.com/e/e3074.html",
+    "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q728781",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Quiet Bunkyo museum of Hosokawa clan art and documents beside Shin-Edogawa Garden, worthwhile only for history and art fans nearby."
+  },
+  {
+   "id": "Q11524667",
+   "verdict": "skip",
+   "skip": "research institute, not a visitor sight"
+  },
+  {
+   "id": "Q11633527",
+   "verdict": "skip",
+   "skip": "closed to general visitors",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA"
+   ]
+  },
+  {
+   "id": "Q871522",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A former prime minister's mansion and garden in Otowa, a niche political-history stop on a Bunkyo garden walk."
+  },
+  {
+   "id": "Q994083",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Niche printing museum in Koishikawa with letterpress workshops; interesting mainly to print nerds."
+  },
+  {
+   "id": "Q11433961",
+   "verdict": "skip",
+   "skip": "scholars burial ground, narrow interest"
+  },
+  {
+   "id": "Q20043945",
+   "verdict": "skip",
+   "skip": "small preserved house, narrow interest"
+  },
+  {
+   "id": "Q3162465",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small free hill-and-pond garden by the Kanda River in Waseda, a pleasant 20-minute stop near Shin-Edogawa rather than a destination."
+  },
+  {
+   "id": "Q3788846",
+   "verdict": "skip",
+   "skip": "closed for renovations",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kodansha_Noma_Memorial_Museum"
+   ]
+  },
+  {
+   "id": "Q11598754",
+   "verdict": "skip",
+   "dup": "Q11487473"
+  },
+  {
+   "id": "Q11677380",
+   "verdict": "skip",
+   "skip": "look-only sight that 0 of the major guides feature"
+  },
+  {
+   "id": "Q11506477",
+   "verdict": "skip",
+   "skip": "closed in February 2023",
+   "sources": [
+    "https://www.jfa.jp/eng/football_museum/news/00031062/"
+   ]
+  },
+  {
+   "id": "Q22118823",
+   "verdict": "skip",
+   "skip": "ordinary office building"
+  },
+  {
+   "id": "Q11525339",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A free but niche museum on Tokyo's water supply in Hongo, a 30-minute detour if passing rather than a recommendation."
+  },
+  {
+   "id": "Q11093468",
+   "verdict": "skip",
+   "skip": "ordinary avenue"
+  },
+  {
+   "id": "Q28312009",
+   "verdict": "skip",
+   "skip": "archives, not a visitor exhibition"
+  },
+  {
+   "id": "Q11668442",
+   "verdict": "skip",
+   "skip": "minor local shrine"
+  },
+  {
+   "id": "Q11660761",
+   "verdict": "skip",
+   "skip": "minor local temple"
+  },
+  {
+   "id": "Q11499743",
+   "verdict": "skip",
+   "skip": "judged not worth it: Small ward history museum in Bunkyo with local exhibits mainly for residents, not worth a traveller's time."
+  },
+  {
+   "id": "Q84836242",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Museum on the writer Mori Ogai's former home site in Sendagi with manuscripts, a cafe and garden, a niche add-on to a Yanaka stroll."
+  },
+  {
+   "id": "Q3788661",
+   "verdict": "skip",
+   "skip": "closed in 2014",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E7%A4%AB%E5%B7%9D%E6%B5%AE%E4%B8%96%E7%B5%B5%E7%BE%8E%E8%A1%93%E9%A4%A8"
+   ]
+  },
+  {
+   "id": "Q3815510",
+   "verdict": "skip",
+   "skip": "small private specialist museum"
+  },
+  {
+   "id": "Q11527629",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: University philosophy and yokai museum on the Hakusan campus; niche with limited hours."
+  },
+  {
+   "id": "Q11357080",
+   "verdict": "skip",
+   "skip": "company archives, not a visitor sight"
+  },
+  {
+   "id": "n3291293643",
+   "verdict": "skip",
+   "dup": "Q2928236"
+  },
+  {
+   "id": "n1420765213",
+   "verdict": "skip",
+   "skip": "small specialist museum"
+  },
+  {
+   "id": "n2560907823",
+   "verdict": "skip",
+   "dup": "Q1889010"
+  },
+  {
+   "id": "n2565864323",
+   "verdict": "skip",
+   "dup": "Q1889010"
+  },
+  {
+   "id": "n4059140708",
+   "verdict": "skip",
+   "skip": "small gallery museum"
+  },
+  {
+   "id": "n4071196400",
+   "verdict": "skip",
+   "skip": "small memorial museum, narrow interest"
+  },
+  {
+   "id": "n4954031934",
+   "verdict": "skip",
+   "skip": "small private gallery"
+  },
+  {
+   "id": "n5966262803",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A tiny free insect museum in Sendagi open only weekend afternoons, delightful for insect-mad kids but hard to plan around."
+  },
+  {
+   "id": "n6256032285",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A VR moon-walk and interactive space exhibits at Tokyo Dome City, fun for kids and space fans but pricey for a special trip."
+  },
+  {
+   "id": "w264856191",
+   "verdict": "skip",
+   "skip": "small memorial house museum"
+  },
+  {
+   "id": "w459173235",
+   "verdict": "skip",
+   "skip": "small memorial hall"
+  },
+  {
+   "id": "n2562424497",
+   "verdict": "skip",
+   "dup": "Q1889010"
+  },
+  {
+   "id": "n4621646454",
+   "verdict": "skip",
+   "skip": "minor grave monument"
+  },
+  {
+   "id": "w473839197",
+   "verdict": "skip",
+   "skip": "small writer house museum"
+  },
+  {
+   "id": null,
+   "qid": "Q1165384",
+   "verdict": "gem",
+   "name": "Kodokan Judo Institute",
+   "local": "講道館",
+   "cat": "entertainment",
+   "lat": 35.7076186,
+   "lon": 139.7534024,
+   "coords": "https://en.wikipedia.org/wiki/Kodokan_Judo_Institute",
+   "img": "Kodokan Main Entrance.jpg",
+   "why": "The birthplace and headquarters of judo since 1882, where judoka from around the world train daily in a main dojo that visitors can watch from above.",
+   "do": [
+    "Watch judo practice from eighth-floor seats"
+   ],
+   "visit": "1 hour",
+   "tip": "Spectator seats on the eighth floor overlook the seventh-floor main dojo.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kodokan_Judo_Institute",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q22120060",
+   "verdict": "worth",
+   "name": "Hantei",
+   "local": "はん亭",
+   "cat": "food",
+   "lat": 35.71734167,
+   "lon": 139.76611389,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q22120060.json",
+   "img": "Hantei6.JPG",
+   "why": "A kushiage skewer restaurant refined since 1970 in a registered wooden house with tatami rooms, a steep staircase and a Meiji-era storehouse.",
+   "do": [
+    "Eat courses of fried skewers",
+    "Sit in tatami rooms of the old house"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Lunch and dinner course meals cover different numbers of skewers.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/hantei",
+    "https://www.hantei.co.jp/"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Nezu Kamachiku",
+   "local": "根津かまちく",
+   "cat": "food",
+   "geocode": "根津かまちく",
+   "why": "Hand-cut udon is served in a restored century-old brick storehouse with a glass extension over a Japanese garden.",
+   "do": [
+    "Eat cold udon with dipping broth",
+    "Eat hot udon with hot broth",
+    "Add tempura and onsen egg sides"
+   ],
+   "visit": "1 hour",
+   "tip": "Stick to the regular noodle size; portions are generous.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/nezu-kamachiku"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "level": "rich",
+   "name": "Fuku no Yu",
+   "local": "ふくの湯",
+   "cat": "entertainment",
+   "geocode": "ふくの湯",
+   "why": "A Sendagi sento renovated in 2011 pairs well-water jet baths with wall paintings by two master penki-e painters, in bathing areas that swap weekly.",
+   "do": [
+    "Soak in the well-water jet bath",
+    "Try the medicinal bath",
+    "View the Mt Fuji wall paintings"
+   ],
+   "best": "Weekday afternoons or weekend mornings from 8:00",
+   "visit": "1 hour",
+   "tip": "Men's and women's areas swap weekly, so repeat visits differ.",
+   "hours": "Weekdays 11:00–24:00; Sat, Sun, holidays 8:00–24:00; closed Thu",
+   "fee": "¥600 adults",
+   "sources": [
+    "http://www.sentou-bunkyo.com/pg65.html",
+    "https://bunkyo-night.com/ja_onsen.html",
+    "https://www.city.bunkyo.lg.jp/b026/p003047/index.html",
+    "https://www.1010.or.jp/map/item/item-cnt-104"
+   ]
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "level": "rich",
+   "name": "Fire House",
+   "local": "ファイヤーハウス",
+   "cat": "food",
+   "geocode": "ファイヤーハウス",
+   "why": "Opened in 1996 in Hongo, this burger restaurant fills a homely room of books and retro posters with large patties, chilli and hotdogs.",
+   "do": [
+    "Eat a homestyle burger with house toppings",
+    "Try the three-patty Mad Burger",
+    "Sit among books and retro posters"
+   ],
+   "visit": "1 hour",
+   "tip": "The Mad Burger stacks three patties with chilli, cheese and a fried egg.",
+   "sources": [
+    "https://www.timeout.com/tokyo/restaurants/fire-house",
+    "https://www.firehouse.co.jp/"
+   ]
+  },
+  {
+   "id": null,
+   "qid": "Q4389857",
+   "verdict": "worth",
+   "level": "rich",
+   "name": "Korakuen Hall",
+   "local": "後楽園ホール",
+   "cat": "entertainment",
+   "lat": 35.704319,
+   "lon": 139.751939,
+   "coords": "https://www.wikidata.org/wiki/Special:EntityData/Q4389857.json",
+   "why": "Opened in 1962 inside Tokyo Dome City, this 1,400-seat hall has been a regular stage for boxing, professional wrestling and kickboxing cards.",
+   "do": [
+    "Watch a professional boxing card",
+    "Watch a pro wrestling event",
+    "Watch kickboxing or mixed martial arts"
+   ],
+   "visit": "2–3 hours",
+   "tip": "The hall closes from April 2027 for renewal work and reopens in May 2027.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Korakuen_Hall",
+    "https://micetimes.jp/korakuen-hall-renewal",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ]
+  },
+  {
+   "id": "Q11381448",
+   "verdict": "skip",
+   "skip": "2 editorial guides recommend it, fewer than three"
+  },
+  {
+   "id": "Q496733",
+   "verdict": "worth",
+   "name": "Baseball Hall of Fame and Museum",
+   "local": "野球殿堂",
+   "cat": "museum",
+   "why": "Inside Tokyo Dome, a museum traces Japanese baseball history, with a hall of fame honouring players who shaped the professional game.",
+   "do": [
+    "See exhibits on Japanese baseball history",
+    "Find Hall of Fame honorees inside the dome"
+   ],
+   "visit": "1 hour",
+   "hours": "10:00–17:00, to 18:00 on game days",
+   "fee": "¥800",
+   "sources": [
+    "https://www.japan-guide.com/e/e3039.html",
+    "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-dome-and-around/index.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q1760591",
+   "verdict": "worth",
+   "name": "Yushima Seido",
+   "local": "湯島聖堂",
+   "cat": "religious",
+   "why": "A Confucius shrine covered in black lacquer, built around the shogunate's academy and still holding a bronze statue of Confucius.",
+   "do": [
+    "View the black-lacquered halls and statue",
+    "Enter the main hall on weekends"
+   ],
+   "visit": "30 min",
+   "hours": "9:30–17:00, to 16:00 in winter",
+   "fee": "Free; ¥200 for main hall on weekends",
+   "sources": [
+    "https://www.japan-guide.com/e/e3074.html",
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q2928236",
+   "verdict": "worth",
+   "name": "Bunkyo Civic Center",
+   "local": "文京区役所",
+   "cat": "view",
+   "why": "A free observation deck on the 25th floor of the ward office looks across much of central Tokyo.",
+   "do": [
+    "Ride to the free 25th-floor observation deck",
+    "Look across central Tokyo from the deck"
+   ],
+   "visit": "30 min",
+   "tip": "The deck is free to enter.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Tokyo/Bunkyo"
+   ],
+   "level": "look"
+  }
+ ]
+}

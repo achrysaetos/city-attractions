@@ -1,0 +1,746 @@
+[
+ {
+  "city": "shanghai",
+  "id": "Q23128",
+  "name": "Three on the Bund",
+  "local": "有利大楼",
+  "why": "1916 Union Building on the Bund houses Michelin-listed restaurants such as Jean-Georges and Canton Table, plus shops and galleries.",
+  "tip": "Enter via Guangdong Road; a small private dining room sits in the old dome.",
+  "best": "Lunch or dinner",
+  "visit": "2 hours",
+  "do": [
+   "Book a table at Jean-Georges or Canton Table",
+   "Browse galleries and shops inside the building"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "Q866006",
+  "name": "Nanxiang Old Town",
+  "local": "南翔镇",
+  "why": "Birthplace of xiaolongbao in 1871, with canals, old streets, gardens and twin pagodas beside Guyi Garden.",
+  "tip": "Start at Jiefang Street and walk the old town on foot.",
+  "best": "Weekday mornings",
+  "visit": "Half a day",
+  "do": [
+   "Eat steamed Nanxiang xiaolongbao on the old streets",
+   "Cross canal bridges to the Twin Pagodas square",
+   "Fold your own buns at the Xiaolongbao Experience Center"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q3815458",
+  "name": "Mitsubishi Ichigokan Museum",
+  "local": "三菱一号館美術館",
+  "why": "19th-century Western art shown in a rebuilt 1894 brick office block, Marunouchi's first Western-style building.",
+  "hours": "10:00–18:00, Fri to 20:00; closed Mon",
+  "fee": "Admission charged",
+  "visit": "1 hour",
+  "do": [
+   "See 19th-century Western paintings",
+   "Browse exhibitions in the brick museum"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q864490",
+  "name": "AKB48 theater",
+  "local": "AKB48劇場",
+  "why": "Idol shows by AKB48, the home-grown girl group named after Akihabara, staged above the Don Quijote store.",
+  "fee": "¥3,000 for men, ¥2,000 for women",
+  "tip": "Shows are in Japanese and tickets are usually allocated by lottery.",
+  "visit": "1–2 hours",
+  "do": [
+   "Enter ticket lottery for idol show",
+   "Watch live singing and dancing show"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "wv:ontayakisonomono",
+  "name": "Ontayaki Sonomono",
+  "local": "小鹿田焼ソノモノ",
+  "why": "Tokyo's only shop for Onta pottery from nine kilns in Hita, which becomes a sake and snack bar serving food on the pottery in the evening.",
+  "tip": "Evening opening is irregular, so check Instagram before going.",
+  "best": "Evenings from 18:30, Fri to Tue, for the sake bar",
+  "visit": "1 hour",
+  "do": [
+   "Browse Onta pottery made with Edo-period techniques",
+   "Buy simple dishware in soft natural glazes",
+   "Drink sake in the evening bar on Onta ware"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q211861",
+  "name": "Odaiba",
+  "local": "お台場",
+  "why": "Reclaimed bay island built up with malls, hotels and entertainment across Tokyo Bay by Rainbow Bridge.",
+  "tip": "Palette Town attractions closed in 2022; check what is open before going.",
+  "best": "Late afternoon into evening for bridge lights",
+  "visit": "Half a day",
+  "do": [
+   "Walk the waterfront by Aqua City",
+   "Ride the Yurikamome across Rainbow Bridge",
+   "Browse Decks and Aqua City malls"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q2378708",
+  "name": "Kaminarimon",
+  "local": "雷門",
+  "why": "The outer gate of Sensō-ji carries a giant red lantern and guardian statues, marking the start of the Nakamise shopping street.",
+  "tip": "The tourist information centre across the street has a free 8th-floor terrace overlooking the gate and Nakamise.",
+  "best": "Early morning, before the crowds",
+  "visit": "15 min",
+  "do": [
+   "Photograph the giant red lantern",
+   "Pass between the guardian statues"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "wv:hexingarden",
+  "name": "Hexin Garden",
+  "local": "和心园",
+  "why": "A quiet garden beside Kezhi Garden filled with Ming and Qing antiques, stone tablets and rocks, including a twin pagoda reassembled from Sichuan.",
+  "tip": "Choose the town combo ticket that includes Hexin Garden as well as Kezhi Garden",
+  "do": [
+   "Browse Ming and Qing antiques in the garden",
+   "See the reassembled twin pagoda in the central garden",
+   "Hear Kunqu opera when a performance is scheduled"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q2977163",
+  "name": "Kappabashi Dōgu Street",
+  "local": "かっぱ橋道具街",
+  "why": "Around 800 metres of restaurant-supply shops sell knives, lacquerware and the plastic food replicas seen in restaurant windows.",
+  "hours": "Most shops 10:00–17:00; many closed Sun",
+  "tip": "Many shops close on Sundays and holidays.",
+  "best": "Weekday mornings; many shops close Sunday",
+  "visit": "1–2 hours",
+  "do": [
+   "Browse knives, pans and tableware shops",
+   "Study plastic food samples in windows",
+   "Buy a knife or utensil to take home"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q2660430",
+  "name": "Holy Resurrection Cathedral",
+  "local": "ニコライ堂",
+  "why": "Russian Orthodox cathedral with a green dome and bell tower, rebuilt in 1929 beside Ochanomizu station.",
+  "hours": "13:00–16:00; to 15:30 Oct–Mar",
+  "fee": "¥300 donation",
+  "tip": "Interior opening hours are short and irregular closing days occur.",
+  "visit": "30 min",
+  "do": [
+   "Admire the dome and bell tower from street",
+   "Step inside during afternoon opening hours"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q11546271",
+  "name": "Buaiso",
+  "local": "武相荘",
+  "why": "The thatched farmhouse of postwar power broker Jiro Shirasu and writer Masako Shirasu, kept with their garden, collections and cafe.",
+  "hours": "10:00–17:00, closed Mon and Tue",
+  "tip": "The house is a 15-minute walk from Tsurukawa Station through a residential area",
+  "visit": "1-2 hours",
+  "do": [
+   "Walk the garden to the thatched main house",
+   "See the couple's kimono, ceramics and artworks",
+   "Eat curry from Masako Shirasu's recipes"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "w765939973",
+  "name": "Columbia Circle",
+  "local": "上生·新所",
+  "why": "The restored Columbia Country Club pool and clubhouses now hold bookshops, restaurants and garden courtyards in historic buildings.",
+  "tip": "There are entrances from both Yan'an West Road and Panyu Road.",
+  "best": "Evening, when the pool area is lit",
+  "visit": "2–3 hours",
+  "do": [
+   "Browse books in the Tsutaya in the old clubhouse",
+   "Eat or drink in the historic pool courtyards",
+   "Tour Sun Ke Villa and the restored pool"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "wv:bigsmileraftingokutama",
+  "name": "Big Smile Rafting Okutama",
+  "local": "ビックスマイル東京奥多摩",
+  "why": "Guided rafting down 4.5 kilometres of Tama River rapids, with a meeting point six minutes on foot from Mitake Station.",
+  "tip": "Wetsuits, helmets and paddles are provided; bring swimwear and shoes that can get wet.",
+  "best": "Late April to October, when tours run daily",
+  "visit": "Half day",
+  "do": [
+   "Paddle Tama River rapids as a team",
+   "Swim and play games in calm pools en route",
+   "Jump into the river from rocks between rapids"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "Q11078482",
+  "name": "Shanghai Jewish Refugees Museum",
+  "local": "上海犹太难民纪念馆",
+  "why": "Surviving synagogue and expanded halls trace how 20,000 refugees reached Shanghai and lived in the Hongkou ghetto.",
+  "hours": "Tue-Sun 9:00-17:00, closed Mon",
+  "fee": "¥20 adult",
+  "tip": "Last entry is 4pm, and the audio guide is Chinese only",
+  "visit": "2-3 hours",
+  "do": [
+   "Read refugee stories in the exhibition halls",
+   "Stand inside the restored Ohel Moshe synagogue",
+   "Find names on the courtyard memorial wall"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "Q136439846",
+  "name": "Sijing Night Market",
+  "local": "泗泾夜市",
+  "why": "Shanghai's largest open-air night market, with more than 100 stalls of regional street food near Sijing metro station.",
+  "hours": "Daily 16:30–00:00; weekends to 02:00",
+  "tip": "Across from Exit 3 of Sijing station (Line 9), about 45 min from downtown; pairs with a Sheshan trip.",
+  "best": "After 16:30, when stalls set up",
+  "visit": "1–2 hours",
+  "do": [
+   "Eat stall to stall through 100 food stalls",
+   "Try grilled skewers, duck neck and barbecue",
+   "Sip rice wine and shaved ice between stalls"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q11595081",
+  "name": "Seoto-no-Yu",
+  "local": "秋川渓谷瀬音の湯",
+  "why": "Day-use hot spring in the Akigawa Valley with smooth alkaline baths, a valley-view restaurant, cafe and a local produce shop.",
+  "tip": "Day bathing is available without staying overnight at the cottages.",
+  "visit": "1-2 hours",
+  "do": [
+   "Soak in the smooth alkaline hot spring baths",
+   "Eat valley dishes at Ishibune Dining restaurant",
+   "Buy fresh Akigawa vegetables at the produce shop"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "wv:akabaneichibangaishoppingstreet",
+  "name": "Akabane Ichibangai Shopping Street",
+  "local": "赤羽一番街商店街",
+  "why": "A narrow lantern-lit alley of dozens of izakayas by Akabane Station, evolved from a postwar black market into afternoon drinking territory.",
+  "tip": "Many bars open during the day, not only at night.",
+  "visit": "1-2 hours",
+  "do": [
+   "Drink with locals from early afternoon",
+   "Order oden and yakitori at a standing bar",
+   "Stroll north to the Arakawa cherry trees"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q555255",
+  "name": "Akasaka Palace",
+  "local": "迎賓館赤坂離宮",
+  "why": "Japan's state guest house, a neo-Baroque palace built in 1909 and designated a National Treasure in 2009.",
+  "hours": "10:00–17:00, closed Wed",
+  "fee": "¥1,800 main building and garden, ¥2,300 with the Japanese annex",
+  "tip": "Public dates change with official use, so check the calendar.",
+  "best": "Public opening days only; check the calendar first",
+  "visit": "1-2 hours",
+  "do": [
+   "Tour the state rooms",
+   "Walk the main garden",
+   "See the Japanese Style Annex"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "wv:azabukuromizuonsentakenoyu",
+  "name": "Azabu Kuromizu Onsen Takenoyu",
+  "local": "麻布黒美水温泉竹の湯",
+  "why": "A neighbourhood sento in Minami-Azabu using black-brown hot-spring water, operating as a public bath since 1913.",
+  "tip": "Baths open at 15:30 and the sento closes on Mondays and Fridays.",
+  "visit": "1 hour",
+  "do": [
+   "Soak in the black-brown hot-spring water",
+   "Wash and soak in the hot-spring baths"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q265071",
+  "name": "Roppongi",
+  "local": "六本木",
+  "why": "Central nightlife and gallery district, also home to embassies and a large expatriate community.",
+  "tip": "Decline street promoters offering free bar tours.",
+  "best": "Evenings for nightlife; weekdays for museums",
+  "visit": "Half a day",
+  "do": [
+   "Walk Roppongi Crossing at night",
+   "Gallery-hop at Hills, Midtown and NACT",
+   "Eat in Azabu-Juban side streets"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q564554",
+  "name": "Tokyo Dome City",
+  "local": "東京ドームシティ",
+  "why": "A central leisure block combining the baseball stadium, amusement rides, a natural hot-spring spa, shops and restaurants around one site.",
+  "tip": "Entry to the complex is free; individual facilities charge separately.",
+  "visit": "Half a day",
+  "do": [
+   "Ride attractions at Dome City Attractions",
+   "Soak at Spa LaQua",
+   "Watch a game or concert at Tokyo Dome"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "wv:rooftheshanghaiedition",
+  "name": "Roof (The Shanghai EDITION)",
+  "local": null,
+  "why": "Seasonal rooftop bar on Nanjing East Road with an open-air lounge enclosed by trellis and ivy, facing the Pudong skyline across the river.",
+  "tip": "Seasonal and small at the top; reserve ahead as the best seats go first.",
+  "visit": "1-2 hours",
+  "do": [
+   "Book the top lounge tier ahead",
+   "Take tapas on the open-air terrace",
+   "Watch the Pudong lights from the upper level"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "wv:pigmenttokyo",
+  "name": "Pigment Tokyo",
+  "local": "PIGMENT TOKYO",
+  "why": "A Tennozu art-materials laboratory stocks about 4,500 pigment colours, ink sticks and brushes, and runs monthly hands-on workshops.",
+  "tip": "Workshop places are released monthly, so reserve before going.",
+  "best": "During a booked workshop session",
+  "visit": "1–2 hours",
+  "do": [
+   "Browse about 4,500 pigment colours",
+   "Join a monthly hands-on workshop",
+   "Ask staff artists about materials"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "wv:creamclub",
+  "name": "Cream Club",
+  "local": "奶油俱乐部",
+  "why": "Underground live-music room near the Pudong riverside walkway, with gigs, DJs and a back patio of food stalls and craft beer.",
+  "tip": "Check the live music listings first, as the room is event-led on most nights.",
+  "best": "Evenings, when gigs and DJ nights are on",
+  "visit": "2-3 hours",
+  "do": [
+   "Watch a rock, electronic or DJ set up close",
+   "Eat street food or pizza on the back patio",
+   "Play pool and drink West Coast IPAs at the bar"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "wv:komagatadozeu",
+  "name": "Komagata Dozeu",
+  "local": "駒形どぜう",
+  "why": "A 200-year-old Asakusa institution serves loach hotpot cooked at the table in a tatami-room dining hall.",
+  "tip": "The loach hotpot is the safe first order for beginners.",
+  "best": "Evenings",
+  "visit": "1–2 hours",
+  "do": [
+   "Eat dojo loach hotpot at a tatami seat",
+   "Drink sake with the hotpot"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q116921556",
+  "name": "Art Aquarium Museum",
+  "local": "アートアクアリウム美術館 GINZA",
+  "why": "Goldfish displays in Ginza Mitsukoshi present living fish as art installations in tanks styled with lanterns and seasonal flowers.",
+  "hours": "Daily,holidays 10:00–19:00, Dec 31 10:00–17:30, closed Jan 1",
+  "fee": "Admission charged",
+  "tip": "The Ginza exhibition ends in Mitsukoshi on 6 January 2027.",
+  "visit": "1 hour",
+  "do": [
+   "See goldfish in lantern-styled tanks",
+   "Walk through seasonal flower displays"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q217475",
+  "name": "Tokyo Stock Exchange",
+  "local": "東京証券取引所",
+  "why": "A free visitors gallery looks over the TSE Arrows trading floor, with exhibits on the history of Japan's securities market.",
+  "hours": "Mon–Fri 9:00–16:30, entry to 16:00",
+  "fee": "Free",
+  "tip": "Self-guided visits need no booking, but large luggage is refused at entry.",
+  "visit": "30 min–1 hour",
+  "do": [
+   "Watch trading floor from visitors gallery",
+   "Play simulated trading game on guided tour",
+   "Use English audio guide for market history"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q4410434",
+  "name": "Mori Art Museum",
+  "local": "森美術館",
+  "why": "Contemporary art museum on the top floors of Mori Tower hosting large international exhibitions.",
+  "hours": "Wed–Mon 10:00–22:00, Tue 10:00–17:00",
+  "fee": "Varies by exhibition; adults about ¥2,800 (¥3,000 weekends), ¥200 less online",
+  "tip": "Museum admission includes Tokyo City View.",
+  "visit": "1-2 hours",
+  "do": [
+   "See a special exhibition",
+   "Walk between galleries and the sky deck"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "Q135852708",
+  "name": "Dingxi Road",
+  "local": "定西路",
+  "why": "A two-kilometre north-south eating street from Anshun Road to Yuyuan Road, lined with small local restaurants.",
+  "tip": "The street links Yuyuan Road walks with Columbia Circle routes.",
+  "visit": "1 hour",
+  "do": [
+   "Eat through the street's small local restaurants",
+   "Stop for a meal during a Yuyuan Road walk",
+   "Browse the food shops along the street"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q11284141",
+  "name": "Ad Museum Tokyo",
+  "local": "アドミュージアム東京",
+  "why": "Free advertising archive museum in Caretta Shiodome, with Japanese advertising history including wartime posters.",
+  "hours": "Tue-Sat 12:00-18:00",
+  "fee": "Free",
+  "visit": "45-60 min",
+  "do": [
+   "See the permanent advertising history display",
+   "Browse wartime and modern posters",
+   "Use the advertising library"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q1778881",
+  "name": "Koishikawa Kōrakuen",
+  "local": "小石川後楽園",
+  "why": "One of Tokyo's oldest gardens, laid out in 1629 for the Mito Tokugawa, shrinks famous landscapes into miniature around three ponds.",
+  "hours": "9:00–17:00, entry to 16:30; closed Dec 29–Jan 1",
+  "fee": "¥300",
+  "tip": "The garden sits a short walk from Tokyo Dome City.",
+  "best": "Late November to early December for autumn colour",
+  "visit": "1–2 hours",
+  "do": [
+   "Cross the bridges over the ponds",
+   "Stroll the maple groves in late autumn",
+   "See plum blossom in February and March"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "wv:jboroski",
+  "name": "J. Boroski",
+  "local": null,
+  "why": "Candle-lit, invitation-only cocktail bar behind a plain metal door on Fumin Road, where bartenders design drinks from a base-spirits list.",
+  "tip": "Reserve ahead; prices start around 100 RMB and rise well beyond that.",
+  "visit": "1-2 hours",
+  "do": [
+   "Call or email ahead to reserve a seat",
+   "Name a base spirit and let the bartender design",
+   "Sit along the long wooden bar"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q115265693",
+  "name": "Tokyo Station Gallery",
+  "local": "東京ステーションギャラリー",
+  "why": "Temporary art exhibitions inside the historic Marunouchi station building, with about five shows a year.",
+  "hours": "10:00–18:00, Fri to 20:00; closed Mon",
+  "tip": "Admission varies by exhibition, and the gallery closes between shows.",
+  "visit": "1 hour",
+  "do": [
+   "See temporary exhibition in station building"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q2928236",
+  "name": "Bunkyo Civic Center",
+  "local": "文京区役所",
+  "why": "A free observation deck on the 25th floor of the ward office looks across much of central Tokyo.",
+  "hours": "9:00–20:30; closed Dec 29–Jan 3 and the 3rd Sunday in May",
+  "fee": "Free",
+  "tip": "The deck is free to enter.",
+  "best": "A clear day, for views of Mt Fuji",
+  "visit": "30 min",
+  "do": [
+   "Ride to the free 25th-floor observation deck",
+   "Look across central Tokyo from the deck"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q11552244",
+  "name": "Ikebukuro Engeijō",
+  "local": "池袋演芸場",
+  "why": "One of Tokyo's four rakugo theatres for regular programmes, where storytelling, comic dialogue and magic play in a 93-seat basement hall by Ikebukuro Station.",
+  "tip": "Shows are in Japanese; the intimate hall makes expression and timing carry much of the humour.",
+  "best": "Afternoon or evening programmes, changing every ten days",
+  "visit": "2-3 hours",
+  "do": [
+   "Watch rakugo storytelling on the basement stage",
+   "Stay for manzai comedy and magic acts",
+   "Sit within earshot in the 93-seat hall"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q283196",
+  "name": "Tokyo Station",
+  "local": "東京駅",
+  "why": "Red-brick Marunouchi facade from 1914, restored in 2012, fronts a station packed with ramen streets, shops and a station gallery.",
+  "tip": "Use the west Marunouchi exit for the historic facade; shinkansen gates are on the Yaesu side.",
+  "visit": "30 min–1 hour",
+  "do": [
+   "Eat ramen on the Yaesu-side Ramen Street",
+   "Browse Gransta shops inside the gates",
+   "Admire the red-brick Marunouchi facade"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q418096",
+  "name": "Akihabara",
+  "local": "秋葉原",
+  "why": "Dense electronics and otaku shopping streets where tiny parts stalls sit beside nine-storey camera and anime stores.",
+  "tip": "Check voltage and warranty terms on electronics sold for the Japanese market.",
+  "best": "Sunday afternoons, when Chuo-dori closes to traffic",
+  "visit": "Half a day",
+  "do": [
+   "Browse electronics along Chuo-dori",
+   "Hunt figures, manga and retro games",
+   "Try a maid cafe or capsule-toy hall"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "wv:jinshanzuifishingvillage",
+  "name": "Jinshanzui Fishing Village",
+  "local": "金山嘴渔村",
+  "why": "A Hangzhou Bay fishing village described as Shanghai's last surviving coastal fishing village, with seafood, teahouses and small folk museums.",
+  "hours": "8:30–17:00 (museum opening hours)",
+  "fee": "Entry to the village is free. Each of the museums charge ¥10",
+  "visit": "1–2 hours",
+  "do": [
+   "Eat seafood-speciality dishes in the village",
+   "Drink tea in village teahouses",
+   "Visit the small fishery and folk museums"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "wv:koffeemameyakakeru",
+  "name": "Koffee Mameya Kakeru",
+  "local": "コーヒーマメヤカケル",
+  "why": "Coffee bar in a former Kiyosumi publishing warehouse serving omakase-style tasting courses of different brews with paired sweets.",
+  "hours": "11:00-18:00 daily",
+  "fee": "Tasting courses from ¥2,500",
+  "tip": "Counter seats face the baristas; tasting courses include paired sweets.",
+  "do": [
+   "Take a coffee tasting course at the counter",
+   "Compare cold brew, milk brew and espresso shots",
+   "Pair brews with Koffee Kashi sweets"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "Q97193090",
+  "name": "Yangpu Riverside",
+  "local": "杨浦滨江公共空间",
+  "why": "A 5.5-kilometre south section of mills, waterworks and shipyards along the Huangpu is now a walking and cycling belt of industrial relics.",
+  "tip": "Metro ends are far apart; use a taxi at the power plant end",
+  "best": "Morning or late afternoon, for river light and cooler air",
+  "visit": "Half a day",
+  "do": [
+   "Cycle the riverside path past old cranes",
+   "Cross the wooden pier beside the waterworks",
+   "Ride east to the power plant relic park"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "n6796878152",
+  "name": "Wanshou Zhai",
+  "local": "万寿斋",
+  "why": "Since 1949 this tiny Shanyin Road shop has queues for hand-pinched pork xiaolongbao and three-delicacy wontons.",
+  "hours": "4:30 am–9 pm",
+  "tip": "The old shop has six tables; lunchtime queues spill onto the street",
+  "best": "Early morning, before the lunch queue builds",
+  "visit": "30 min",
+  "do": [
+   "Eat pork xiaolongbao while they are hot",
+   "Order three-delicacy wontons with the buns"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q1064795",
+  "name": "Tokyo Sakura Tram (Toden Arakawa Line)",
+  "local": "都電荒川線",
+  "why": "Tokyo's last streetcar line, rattling at neighbourhood pace through Zoshigaya, Sugamo and Oji past temples, cemeteries and shotengai.",
+  "tip": "Use the tram for short hops between Zoshigaya, Sugamo and Oji.",
+  "visit": "1-2 hours",
+  "do": [
+   "Ride the tram through Zoshigaya and Sugamo",
+   "Hop off for Kishimojindo and Asukayama Park",
+   "Travel at street level between neighbourhoods"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q183536",
+  "name": "Tokyo Tower",
+  "local": "東京タワー",
+  "why": "A 333-metre steel tower from 1958 with main and top observation decks above central Tokyo.",
+  "hours": "9:00-23:00, entry until 22:30",
+  "fee": "1500 yen main deck; 3500 yen both decks",
+  "tip": "The top deck needs a separate elevator from the main deck.",
+  "best": "Clear days for distant views",
+  "visit": "1-2 hours",
+  "do": [
+   "Ride to the 150-metre main deck",
+   "Continue to the 250-metre top deck",
+   "Stand on the lookdown windows"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q862884",
+  "name": "Tokyo Photographic Art Museum",
+  "local": "東京都写真美術館",
+  "why": "Tokyo's main photography museum in Yebisu Garden Place, showing rotating exhibitions from a large permanent collection.",
+  "hours": "Tue–Wed, Sat–Sun 10:00–18:00, Thu–Fri 10:00–20:00",
+  "best": "Weekday mornings",
+  "visit": "1–2 hours",
+  "do": [
+   "See a photography exhibition",
+   "Browse the museum shop for art books"
+  ]
+ },
+ {
+  "city": "shanghai",
+  "id": "wv:northbundandshikumenhouses",
+  "name": "North Bund",
+  "local": "北外滩",
+  "why": "The north-bank promenade faces the Bund and Lujiazui across the Huangpu, with shipyards, yacht marinas and sunset views.",
+  "tip": "Start at International Cruise Terminal station, exit 3",
+  "best": "Sunset into evening, when both banks light up",
+  "visit": "1-2 hours",
+  "do": [
+   "Ride the ferry at Gongping Road Pier",
+   "Walk the promenade toward the cruise terminal",
+   "Watch both riverbanks light up at sunset"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q1141952",
+  "name": "Nihonbashi",
+  "local": "日本橋",
+  "why": "Edo merchant streets around the 1911 stone bridge keep old shops, shrines and small museums near the river landing for boat trips.",
+  "tip": "Boats from Nihonbashi run to the Sumida River, an old goods route.",
+  "visit": "2–3 hours",
+  "do": [
+   "Cross Nihonbashi Bridge at kilometre zero",
+   "Ride a river boat from near bridge landing",
+   "Browse craft and food shops off Chuo-dori"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q615183",
+  "name": "Sensō-ji",
+  "local": "浅草寺",
+  "why": "Tokyo's oldest temple is approached through the Thunder Gate and Nakamise snack stalls, with incense drifting around the main hall.",
+  "hours": "Main hall 6:00–17:00, from 6:30 Oct–Mar",
+  "fee": "Free",
+  "tip": "Grounds stay open all night; the main hall closes at 17:00.",
+  "best": "Early morning or after dark",
+  "visit": "1–2 hours",
+  "do": [
+   "Snack along Nakamise-dōri",
+   "Draw an omikuji fortune at the main hall",
+   "Waft incense smoke over yourself at the hall"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q117148543",
+  "name": "Warner Bros Studio Tour Tokyo - The Making of Harry Potter",
+  "local": "ワーナー ブラザース スタジオツアー東京 - メイキング・オブ・ハリー・ポッター",
+  "why": "Walk-through film sets from the Harry Potter series on the former Toshimaen amusement park site, a 20-minute ride from Ikebukuro.",
+  "hours": "Mon–Fri 8:30–19:30, Sat Sun 8:30–22:00",
+  "fee": "¥6,300-7,300 depending on day",
+  "tip": "Tickets must be bought in advance for a set date and entry slot; they are not sold at the gate.",
+  "visit": "Half a day",
+  "do": [
+   "Walk through recreated film sets",
+   "Pose for a green-screen broomstick photo",
+   "Examine costumes and props on display"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "wv:tsurutsuruonsen",
+  "name": "Tsuru-Tsuru Onsen",
+  "local": "つるつる温泉",
+  "why": "A smooth, alkaline hot spring at the foot of Mt Hinode, used by hikers after the Mitake-to-Hinode traverse.",
+  "tip": "It is a 20-minute bus ride from Musashi-Itsukaichi Station.",
+  "best": "After a hike, in any season",
+  "visit": "1–2 hours",
+  "do": [
+   "Soak after a Mt Hinode hike",
+   "Eat Akigawa beef dishes at the restaurant",
+   "Camp nearby in the forest"
+  ]
+ },
+ {
+  "city": "tokyo",
+  "id": "Q717682",
+  "name": "Kanda Shrine",
+  "local": "神田明神",
+  "why": "Vermilion shrine with 8th-century roots, favoured by the shoguns and rebuilt after the 1923 earthquake.",
+  "fee": "Free",
+  "tip": "Festival days pack the grounds before noon.",
+  "best": "Mid-May in odd years for the Kanda Matsuri",
+  "visit": "30 min–1 hour",
+  "do": [
+   "Buy a charm for business or matchmaking",
+   "Wander the vermilion shrine grounds",
+   "Attend Kanda Matsuri stalls in mid-May"
+  ]
+ }
+]

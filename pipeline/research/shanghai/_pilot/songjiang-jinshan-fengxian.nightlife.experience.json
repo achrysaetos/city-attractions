@@ -1,0 +1,26 @@
+{
+  "levels": [],
+  "new": [
+    {
+      "id": null,
+      "verdict": "worth",
+      "name": "Sugar Blue Music Club",
+      "cat": "entertainment",
+      "geocode": "Sugar Blue Music Club",
+      "why": "Blues live house in Xinqiao, Songjiang, co-founded by harmonica player Sugar Blue, with indie bands playing daily in a wood-panelled room.",
+      "do": [
+        "Hear daily blues sets by indie bands",
+        "Drink cocktails on the spacious terrace",
+        "Order snacks and desserts between sets"
+      ],
+      "best": "Evenings, with daily blues bands",
+      "visit": "2 hours",
+      "tip": "Far southwest in Xinqiao town; pair it with a Guangfulin or Thames Town day.",
+      "sources": [
+        "https://www.smartshanghai.com/venue/26203/sugar_blue_music_club",
+        "https://www.smartshanghai.com/listings/nightlife/jazz/"
+      ],
+      "level": "some"
+    }
+  ]
+}

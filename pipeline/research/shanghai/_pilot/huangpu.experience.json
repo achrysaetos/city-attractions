@@ -1,0 +1,870 @@
+{
+ "levels": [
+  {
+   "id": "Q1328025",
+   "name": "Yuyuan Garden",
+   "level": "some",
+   "do": [
+    "Walk pavilions, rockeries and koi ponds",
+    "Find the Exquisite Jade Rock",
+    "Wander the maze of paths and halls"
+   ]
+  },
+  {
+   "id": "Q125474",
+   "name": "The Bund",
+   "level": "some",
+   "do": [
+    "Walk the promenade from Waibaidu Bridge south",
+    "Watch Pudong towers from the riverfront",
+    "Photograph floodlit facades after dark"
+   ]
+  },
+  {
+   "id": "Q289901",
+   "name": "City God Temple",
+   "level": "rich",
+   "do": [
+    "Burn incense at the main halls",
+    "Snack at stalls around the temple square",
+    "Wander bazaar streets after dark"
+   ]
+  },
+  {
+   "id": "Q41728",
+   "name": "Site of the First National Congress of the CPC",
+   "level": "some",
+   "do": [
+    "Tour the congress meeting-room house",
+    "See documents and relics in the memorial hall"
+   ]
+  },
+  {
+   "id": "Q579977",
+   "name": "Nanjing Road",
+   "level": "some",
+   "do": [
+    "Walk the pedestrian street from the Bund",
+    "Browse flagship stores and bookshops",
+    "Look up at balconies, plasterwork and cupolas"
+   ]
+  },
+  {
+   "id": "Q1051293",
+   "name": "Shanghai Museum",
+   "level": "some",
+   "do": [
+    "Explore the ancient bronze galleries",
+    "Browse ceramics, jade and calligraphy",
+    "Catch a special exhibition if one is running"
+   ]
+  },
+  {
+   "id": "Q1326515",
+   "name": "Xintiandi",
+   "level": "rich",
+   "do": [
+    "Stroll the shikumen lanes",
+    "Eat or drink in a lane-house restaurant",
+    "Browse boutiques in the restored lanes"
+   ]
+  },
+  {
+   "id": "Q23812",
+   "name": "Park Hotel Shanghai",
+   "level": "some",
+   "do": [
+    "Buy butterfly pastries at the deli counter",
+    "Admire the Art Deco tower from Nanjing Road"
+   ]
+  },
+  {
+   "id": "Q30991",
+   "name": "Great World",
+   "level": "rich",
+   "do": [
+    "Watch a traditional opera or acrobatics show",
+    "Try the distorting mirrors by the entrance",
+    "Browse folk craft stalls in the atrium"
+   ]
+  },
+  {
+   "id": "Q1325611",
+   "name": "Shanghai Grand Theatre",
+   "level": "some",
+   "do": [
+    "See a performance in the main hall",
+    "Walk past the glass arch facing the square"
+   ]
+  },
+  {
+   "id": "Q213087",
+   "name": "HSBC Building",
+   "level": "look",
+   "do": [
+    "Photograph the dome and Ionic-column facade",
+    "Find the replica bronze lions at the entrance"
+   ]
+  },
+  {
+   "id": "Q631946",
+   "name": "Xiaotaoyuan Mosque",
+   "level": "look",
+   "do": [
+    "View the Chinese and Islamic halls from outside",
+    "Pass the separate women's mosque next door"
+   ]
+  },
+  {
+   "id": "Q10927926",
+   "name": "Holy Trinity Church",
+   "level": "look",
+   "do": [
+    "Photograph the Gothic Revival exterior",
+    "Pass the church between the Bund and People's Square"
+   ]
+  },
+  {
+   "id": "Q41712",
+   "name": "Sun Yat-sen's Former Residence",
+   "level": "some",
+   "do": [
+    "Tour Sun Yat-sen's former residence house",
+    "See displays on his Shanghai years"
+   ]
+  },
+  {
+   "id": "Q1078123",
+   "name": "People's Square",
+   "level": "some",
+   "do": [
+    "Cross the open square between the museums",
+    "People-watch from the green belts"
+   ]
+  },
+  {
+   "id": "Q5196503",
+   "name": "Customs House",
+   "level": "look",
+   "do": [
+    "Photograph the clocktower from the promenade",
+    "Compare its facade with the HSBC Building"
+   ]
+  },
+  {
+   "id": "Q10867684",
+   "name": "People's Park",
+   "level": "some",
+   "do": [
+    "Stroll the lawns and paths beside the square",
+    "Relax among the pigeons in the afternoon"
+   ]
+  },
+  {
+   "id": "Q7083702",
+   "name": "Old City of Shanghai",
+   "level": "rich",
+   "do": [
+    "Wander lanes between Renmin and Zhonghua Roads",
+    "Visit City God, Wenmiao and Baiyun temples",
+    "Snack through the Old Street stalls"
+   ]
+  },
+  {
+   "id": "Q7800264",
+   "name": "Tianzifang",
+   "level": "rich",
+   "do": [
+    "Get lost in the shikumen lanes",
+    "Browse craft shops and studios",
+    "Drink coffee in a lane-house cafe"
+   ]
+  },
+  {
+   "id": "Q1909323",
+   "name": "Wenmiao Temple (Confucius Temple)",
+   "level": "some",
+   "do": [
+    "Walk the temple halls",
+    "Browse the secondhand book market"
+   ]
+  },
+  {
+   "id": "Q5510954",
+   "name": "Fuxing Park",
+   "level": "some",
+   "do": [
+    "Watch ballroom dancing and tai chi at dawn",
+    "Walk the French garden lawns",
+    "Find singing and mahjong groups at dawn"
+   ]
+  },
+  {
+   "id": "Q713922",
+   "name": "Shanghai Urban Planning Exhibition Center",
+   "level": "some",
+   "do": [
+    "Study the room-sized downtown model",
+    "Trace the city's growth through the exhibits",
+    "View People's Park from the fifth-floor cafe"
+   ]
+  },
+  {
+   "id": "Q2121198",
+   "name": "Waibaidu Bridge",
+   "level": "look",
+   "do": [
+    "Cross the truss bridge on foot",
+    "Photograph the Bund and creek junction",
+    "Watch boats pass below"
+   ]
+  },
+  {
+   "id": "Q3271039",
+   "name": "Huaihai Road",
+   "level": "some",
+   "do": [
+    "Stroll the plane-tree shopping street",
+    "Browse boutiques on the side streets"
+   ]
+  },
+  {
+   "id": "Q10867765",
+   "name": "Zhou Enlai's Former Residence",
+   "level": "some",
+   "do": [
+    "Tour the 1946 party office house",
+    "See exhibits on his Shanghai negotiations"
+   ]
+  },
+  {
+   "id": "Q7236419",
+   "name": "Power Station of Art",
+   "level": "some",
+   "do": [
+    "See industrial relics beside new artworks",
+    "Catch a Shanghai Biennale exhibition",
+    "Stroll the riverfront outside the museum"
+   ]
+  },
+  {
+   "id": "Q779273",
+   "name": "Shanghai History Museum",
+   "level": "some",
+   "do": [
+    "Browse Shanghai history from 1843 to 1949",
+    "See the Opium War cannon",
+    "Find the HSBC bronze lions inside"
+   ]
+  },
+  {
+   "id": "Q1626937",
+   "name": "K11 Sky Garden",
+   "level": "some",
+   "do": [
+    "Ride the lift to the sixth-floor sky gardens",
+    "Sit at tables in the rooftop garden"
+   ]
+  },
+  {
+   "id": "Q11139200",
+   "name": "Chenxiang Ge Temple",
+   "level": "some",
+   "do": [
+    "Burn incense with local worshippers",
+    "See the rare-wood statue upstairs"
+   ]
+  },
+  {
+   "id": "Q1088040",
+   "name": "Huangpu Park",
+   "level": "some",
+   "do": [
+    "Stroll the park lawns at the Bund's north tip",
+    "Visit the Bund Historical Museum in the park",
+    "Walk to the People's Heroes monument tower"
+   ]
+  },
+  {
+   "id": "Q11177876",
+   "name": "Huanghe Road Food Street",
+   "level": "some",
+   "do": [
+    "Walk the restaurant street made famous by Blossoms",
+    "Eat at restaurants on Huanghe Road",
+    "Look for Tai Sheng Yuan, the series prototype"
+   ]
+  },
+  {
+   "id": "Q17003972",
+   "name": "Lao Zheng Xing",
+   "level": "some",
+   "do": [
+    "Order the shrimp stir-fry in red sauce",
+    "Eat classic benbang dishes"
+   ]
+  },
+  {
+   "id": "Q6964451",
+   "name": "Nanxiang Steamed Bun Restaurant",
+   "level": "some",
+   "do": [
+    "Queue for takeaway xiaolongbao",
+    "Sit upstairs for crab buns and egg soup",
+    "Taste pork and crab soup buns"
+   ]
+  },
+  {
+   "id": "w428202603",
+   "name": "Shanghai Classical Restaurant",
+   "level": "some",
+   "do": [
+    "Eat classic benbang dishes in Yuyuan"
+   ]
+  },
+  {
+   "id": "Q3581457",
+   "name": "Dongjiadu Cathedral",
+   "level": "look",
+   "do": [
+    "View the restored Neo-Baroque facade from the road"
+   ]
+  },
+  {
+   "id": "Q27967278",
+   "name": "Former Site of the Provisional Government of the Republic of Korea",
+   "level": "some",
+   "do": [
+    "Tour the exile government headquarters house",
+    "See displays on the Korean independence movement"
+   ]
+  },
+  {
+   "id": "Q5209879",
+   "name": "Old City Wall (Dajing Pavilion)",
+   "level": "some",
+   "do": [
+    "Climb to the Dajing Pavilion",
+    "Walk the surviving city wall section"
+   ]
+  },
+  {
+   "id": "Q11140758",
+   "name": "Sassoon House (Fairmont Peace Hotel)",
+   "level": "some",
+   "do": [
+    "Visit the Peace Gallery artifacts and photos",
+    "Listen to the house jazz band in the evening"
+   ]
+  },
+  {
+   "id": "Q19840123",
+   "name": "Fuyou Road Mosque",
+   "level": "look",
+   "do": [
+    "View the mosque halls from Fuyou Road",
+    "Pass the halls on an Old City bazaar walk"
+   ]
+  },
+  {
+   "id": "Q23128",
+   "name": "Three on the Bund",
+   "level": "some",
+   "do": [
+    "Book a table at Jean-Georges or Canton Table",
+    "Browse galleries and shops inside the building"
+   ]
+  },
+  {
+   "id": "Q16926516",
+   "name": "Shanghai Marriage Market",
+   "level": "some",
+   "do": [
+    "Read the handwritten profile cards",
+    "Walk between the umbrella advertisements",
+    "Watch parents chat in the park corner"
+   ]
+  },
+  {
+   "id": "Q3517674",
+   "name": "Baiyun Guan Temple",
+   "level": "some",
+   "do": [
+    "Find the guardian statue for your zodiac year",
+    "Burn incense in the temple halls"
+   ]
+  },
+  {
+   "id": "Q11175428",
+   "name": "Chartered Bank Building",
+   "level": "some",
+   "do": [
+    "Book a table at Mr and Mrs Bund inside",
+    "Look at the restored bank facade outside"
+   ]
+  },
+  {
+   "id": "Q10933595",
+   "name": "Grand Cinema",
+   "level": "some",
+   "do": [
+    "Catch a film in the main hall",
+    "See the gallery of old cinema photographs",
+    "Admire the Art Deco marble interior"
+   ]
+  },
+  {
+   "id": "Q10867740",
+   "name": "Bund City Hall",
+   "level": "some",
+   "do": [
+    "Wander the central courtyard",
+    "Visit the public rooftop terrace",
+    "Look for accessible historic interiors"
+   ]
+  },
+  {
+   "id": "Q10926155",
+   "name": "Cathay Theatre",
+   "level": "look",
+   "do": [
+    "Admire the art deco facade from Huaihai Road"
+   ]
+  },
+  {
+   "id": "Q2384843",
+   "name": "Saint Nicholas' Church",
+   "level": "some",
+   "do": [
+    "Browse poetry shelves under the dome",
+    "Look for a poetry recital or lecture"
+   ]
+  },
+  {
+   "id": "Q17164219",
+   "name": "Lao Ban Zhai",
+   "level": "some",
+   "do": [
+    "Eat Huaiyang dishes on Fuzhou Road"
+   ]
+  },
+  {
+   "id": "Q97185539",
+   "name": "Da Hu Chun",
+   "level": "some",
+   "do": [
+    "Order pan-fried pork buns",
+    "Add curry beef vermicelli soup"
+   ]
+  },
+  {
+   "id": "Q97186694",
+   "name": "Lu Bo Lang",
+   "level": "some",
+   "do": [
+    "Order signature Shanghai dim sum",
+    "Eat Shanghai dishes beside Yuyuan"
+   ]
+  },
+  {
+   "id": "n11113090006",
+   "name": "Xing Hua Lou",
+   "level": "some",
+   "do": [
+    "Eat Cantonese dishes on Fuzhou Road"
+   ]
+  },
+  {
+   "id": "n13362389702",
+   "name": "Lai Lai Xiaolongbao",
+   "level": "some",
+   "do": [
+    "Order crab xiaolongbao",
+    "Add a plate of wontons"
+   ]
+  },
+  {
+   "id": "n13649867901",
+   "name": "Lao Di Fang Mian Guan",
+   "level": "some",
+   "do": [
+    "Order noodles tossed with pickled mustard greens"
+   ]
+  },
+  {
+   "id": "n4366077883",
+   "name": "Dong Tai Xiang",
+   "level": "some",
+   "do": [
+    "Order spicy meat noodles",
+    "Try the pan-fried buns"
+   ]
+  },
+  {
+   "id": "n4543454589",
+   "name": "Jiajia Tangbao",
+   "level": "some",
+   "do": [
+    "Order a basket of soup dumplings"
+   ]
+  },
+  {
+   "id": "n4674500189",
+   "name": "Tai Sheng Yuan",
+   "level": "some",
+   "do": [
+    "Eat in the Blossoms prototype restaurant"
+   ]
+  },
+  {
+   "id": "n4684987289",
+   "name": "Zhen Laodafang",
+   "level": "some",
+   "do": [
+    "Eat a golden-baked meat mooncake",
+    "Buy meat mooncakes from the counter"
+   ]
+  },
+  {
+   "id": "n5042024840",
+   "name": "De Xing Guan",
+   "level": "some",
+   "do": [
+    "Order braised pig trotter noodles"
+   ]
+  },
+  {
+   "id": "n5056455522",
+   "name": "Wei Xiang Zhai",
+   "level": "some",
+   "do": [
+    "Order sesame paste noodles"
+   ]
+  },
+  {
+   "id": "n5901636685",
+   "name": "Shen Dacheng",
+   "level": "some",
+   "do": [
+    "Buy double-fill buns and strip cakes",
+    "Try the sugar-free sesame tangyuan"
+   ]
+  },
+  {
+   "id": "n6307549585",
+   "name": "A Niang Mian Guan",
+   "level": "some",
+   "do": [
+    "Order yellow croaker noodles"
+   ]
+  },
+  {
+   "id": "w490266387",
+   "name": "Shanghai First Food Store",
+   "level": "some",
+   "do": [
+    "Browse snacks and local food gifts",
+    "Stock up on Shanghai specialities"
+   ]
+  },
+  {
+   "id": "Q10932356",
+   "name": "Gutzlaff Signal Tower",
+   "level": "some",
+   "do": [
+    "Visit the small Bund history museum downstairs",
+    "Take tea in the first-floor cafe"
+   ]
+  },
+  {
+   "id": "Q16924994",
+   "name": "Rockbund Art Museum",
+   "level": "some",
+   "do": [
+    "See a rotating contemporary exhibition",
+    "Relax on the rooftop terrace"
+   ]
+  },
+  {
+   "id": "Q10906894",
+   "name": "West Nanjing Road",
+   "level": "some",
+   "do": [
+    "Walk west from People's Park toward Jing'an Temple",
+    "Browse upmarket stores along the street"
+   ]
+  },
+  {
+   "id": "Q16858547",
+   "name": "World Expo Museum",
+   "level": "some",
+   "do": [
+    "Walk the three floors of Expo halls",
+    "See the animated Qingming scroll exhibit"
+   ]
+  },
+  {
+   "id": "Q13403051",
+   "name": "Shikumen Open House Museum",
+   "level": "some",
+   "do": [
+    "Walk through the shikumen house rooms",
+    "See period furniture and domestic displays"
+   ]
+  },
+  {
+   "id": "wv:tianchanbeijingoperacenterandyifutheater",
+   "name": "Tianchan Beijing Opera Center",
+   "level": "some",
+   "do": [
+    "Listen to a Beijing opera performance",
+    "Choose a highlights programme if short on time"
+   ]
+  },
+  {
+   "id": "Q59601035",
+   "name": "Former Residence of Liu Haisu",
+   "level": "some",
+   "do": [
+    "Tour the painter's former residence"
+   ]
+  },
+  {
+   "id": "w228035340",
+   "name": "Mid-Lake Pavilion Teahouse",
+   "level": "some",
+   "do": [
+    "Drink tea by the goldfish pond",
+    "Sit upstairs for views over the square"
+   ]
+  },
+  {
+   "id": "wv:jiuquqiaobridge",
+   "name": "Jiuquqiao Bridge",
+   "level": "look",
+   "do": [
+    "Cross the zigzag bridge to the teahouse",
+    "Photograph the pond and pavilions from the turns"
+   ]
+  },
+  {
+   "id": "wv:huangpuriverferry",
+   "name": "Huangpu River Ferry",
+   "level": "some",
+   "do": [
+    "Ride the ferry across the Huangpu",
+    "Watch the Bund skyline from the deck"
+   ]
+  },
+  {
+   "id": "n5053277922",
+   "name": "Shanghai Liuli Art Museum",
+   "level": "some",
+   "do": [
+    "See glass artworks inside the museum",
+    "View the glass-brick walls from Taikang Road",
+    "Return after dark for lit peony panels"
+   ]
+  },
+  {
+   "id": "n5156435622",
+   "name": "Bund Historical Museum",
+   "level": "some",
+   "do": [
+    "Browse old Bund photographs",
+    "See exhibits on Bund buildings"
+   ]
+  },
+  {
+   "id": "n7994171678",
+   "name": "Shanghai Jiushi Art Museum",
+   "level": "some",
+   "do": [
+    "See a rotating international exhibition",
+    "Visit galleries inside a historic Bund building"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Sinan Mansions",
+   "level": "rich",
+   "do": [
+    "Stroll the villa lanes under plane trees",
+    "Eat or drink in a converted villa",
+    "Visit Zhou Enlai's former residence inside"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Waitanyuan",
+   "level": "some",
+   "do": [
+    "Walk the Yuanmingyuan Road pedestrian street",
+    "Browse galleries and shops in restored halls",
+    "Admire restored consulate and club buildings"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Fuzhou Road",
+   "level": "rich",
+   "do": [
+    "Browse the Foreign Language Bookstore",
+    "Eat at old-brand restaurants on Fuzhou Road",
+    "See Beijing opera at Tianchan"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Dongtai Road Antique Market",
+   "level": "some",
+   "do": [
+    "Hunt through antique stalls",
+    "Bargain hard before buying"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Ah Da's Spring Onion Pancakes",
+   "level": "some",
+   "do": [
+    "Queue for hot spring-onion pancakes",
+    "Eat the pancakes while hot"
+   ]
+  },
+  {
+   "id": null,
+   "name": "Ningbo Tangyuan Shop",
+   "level": "some",
+   "do": [
+    "Order Ningbo tangtuan in sweet broth",
+    "Try the crab-and-pork tangtuan"
+   ]
+  },
+  {
+   "id": null,
+   "name": "South Bund Fabric Market",
+   "level": "some",
+   "do": [
+    "Browse hundreds of fabric shops",
+    "Order a bespoke garment from a tailor"
+   ]
+  }
+ ],
+ "new": [
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Huangpu River Cruise",
+   "local": "浦江游览",
+   "cat": "entertainment",
+   "lat": 31.2305882,
+   "lon": 121.4937792,
+   "coords": "https://www.openstreetmap.org/node/530696824",
+   "why": "45-minute to one-hour boat trips from the South Bund put Bund facades and Pudong towers on opposite decks, with open-air views along the river.",
+   "do": [
+    "Board a cruise at Shiliupu Quay on the South Bund",
+    "Ride past Bund facades and Pudong towers",
+    "Watch the riverfront skyline from the deck"
+   ],
+   "visit": "1 hour",
+   "tip": "Board at a Shiliupu Quay terminal on Zhongshan East 2nd Road and arrive half an hour early.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://www.meet-in-shanghai.net/en/news/hai-guide-your-guide-to-the-latest-huangpu-river-cruises-131513",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q10867792",
+   "verdict": "worth",
+   "name": "Bund Sightseeing Tunnel",
+   "local": "上海外滩观光隧道",
+   "cat": "entertainment",
+   "lat": 31.241036,
+   "lon": 121.489144,
+   "coords": "https://www.wikidata.org/wiki/Q10867792",
+   "why": "Five-minute electric pod rides under the Huangpu link the Bund to the Oriental Pearl Tower through coloured lights and a suspenseful soundtrack.",
+   "do": [
+    "Board the electric pod at the Bund end",
+    "Ride under the Huangpu to Pudong",
+    "Watch coloured lights and listen to the soundtrack"
+   ],
+   "visit": "15 min",
+   "tip": "Pod trips run from about 08:00 to late evening, but may close early during Golden Week.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Cook in Shanghai",
+   "cat": "entertainment",
+   "geocode": "Cook in Shanghai",
+   "why": "Home-style classes start with a wet-market tour to buy ingredients, then cook three dishes and eat them with a gongfu tea ceremony.",
+   "do": [
+    "Tour a wet market and buy ingredients",
+    "Make soup dumplings, jiaozi or noodles",
+    "Eat your dishes and drink gongfu tea"
+   ],
+   "visit": "3-4 hours",
+   "tip": "Book ahead; teaching is in English and recipe cards give English, pinyin and Chinese names.",
+   "sources": [
+    "https://www.cookinshanghai.com/cooking-classes/public-cooking-classes/",
+    "https://www.cookinshanghai.com/presentation/",
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Captain's Bar",
+   "local": "船长酒吧",
+   "cat": "food",
+   "lat": 31.2373006,
+   "lon": 121.4849665,
+   "coords": "https://www.openstreetmap.org/node/784179386",
+   "why": "A rooftop bar on a Fuzhou Road hostel, a short walk from the Bund, draws backpackers and visitors for drinks with views over the riverfront.",
+   "do": [
+    "Drink on the rooftop terrace near the Bund",
+    "Climb to the terrace for Bund views",
+    "Meet backpackers and visitors at the bar"
+   ],
+   "visit": "1 hour",
+   "tip": "Find it on the roof of the hostel at 37 Fuzhou Road, near Sichuan Middle Road.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china",
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.openstreetmap.org/node/784179386"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Jinhua Road Snack Stalls",
+   "local": "金华路",
+   "cat": "food",
+   "lat": 31.2367899,
+   "lon": 121.4733818,
+   "coords": "https://www.openstreetmap.org/way/51317415",
+   "why": "A short side street off East Nanjing Road holds stalls selling snacks such as wolf-tooth fries with chilli, onion and cumin, and octopus on a stick.",
+   "do": [
+    "Eat wolf-tooth fries with chilli and cumin",
+    "Try octopus on a stick",
+    "Snack at stalls just off East Nanjing Road"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "level": "some"
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "area": "baoshan-jiading",
+    "id": "Q17370498",
+    "name": "Fahua Pagoda",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/shanghai-cultural-relics-protection-unit/fahua-tower-727951/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "baoshan-jiading",
+    "id": "n11562464581",
+    "name": "Bamboo Carving Museum",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/museum/jiading-bamboo-carving-museum-597102/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "changning-putuo",
+    "id": "Q10867695",
+    "name": "Yuan-Dynasty Sluice Gate Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Putuo"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/museum/shanghai-yuan-dynasty-sluice-site-museum-176543/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "changning-putuo",
+    "id": "Q10871992",
+    "name": "Mausoleum of Soong Ching Ling",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/revolutionary-memorial-site/soong-ching-ling-cemetery-877843/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "changning-putuo",
+    "id": "wv:happinessalley",
+    "name": "Happiness Alley",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Changning"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "changning-putuo",
+    "id": null,
+    "name": "Global Harbor Observation Deck",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "hongkou-yangpu",
+    "id": "Q23804",
+    "name": "Broadway Mansions",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Hotels-Luxury_Hotels/11655/Broadway-Mansions-Hotel.html"
+      },
+      {
+        "name": "That's Shanghai",
+        "url": "https://www.thatsmags.com/shanghai/directory/22507/broadway-mansions-hotel"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/hotels/broadway-mansions-hotel-517872/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "hongkou-yangpu",
+    "id": "Q23170",
+    "name": "Tomb of Lu Xun",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/national-key-cultural-relics-protection-unit/tomb-of-lu-xun-002323/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "hongkou-yangpu",
+    "id": "Q30136",
+    "name": "Yangshupu Waterworks",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/7911/Go-north.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "hongkou-yangpu",
+    "id": "Q10872322",
+    "name": "Former Shanghai City Government Building",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "hongkou-yangpu",
+    "id": "w449072575",
+    "name": "Huoshan Park",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Things_to_Do-Parks__Gardens/67191/Huoshan-Park.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/24164/huoshan_park"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/country-park/huoshan-park-403297/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "hongkou-yangpu",
+    "id": null,
+    "name": "Fudan University",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/26296/fudan-university"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Yangpu"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "hongkou-yangpu",
+    "id": null,
+    "name": "Tian'ai Road",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "hongkou-yangpu",
+    "id": null,
+    "name": "Hengfengli",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "huangpu",
+    "id": "Q213087",
+    "name": "HSBC Building",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/hongkong-shanghai-bank-building/1419195"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "huangpu",
+    "id": "Q631946",
+    "name": "Xiaotaoyuan Mosque",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/3752/Small_Peach_Garden_Mosque_shanghai"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/shanghai-cultural-relics-protection-unit/little-taoyuan-mosque-235360/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "huangpu",
+    "id": "Q10927926",
+    "name": "Holy Trinity Church",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Around_Town-Historical_Buildings/22621/Holy-Trinity-Cathedral.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/13918/holy_trinity_church_sheng_sanyi_tang"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/national-key-cultural-relics-protection-unit/holy-trinity-church-445868/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "huangpu",
+    "id": "Q5196503",
+    "name": "Customs House",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/custom-house/1085426"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "huangpu",
+    "id": "Q2121198",
+    "name": "Waibaidu Bridge",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/34291/waibaidu_bridge"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/waibaidu-bridge.htm"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "huangpu",
+    "id": "Q3581457",
+    "name": "Dongjiadu Cathedral",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/635/Dong_Jia_Du_Lu_Catholic_Church_shanghai"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/shanghai-cultural-relics-protection-unit/dongjiadu-catholic-church-616977/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "huangpu",
+    "id": "Q19840123",
+    "name": "Fuyou Road Mosque",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Around_Town-Around_Town/1499/Shanghai-Walks-Behind-The-Bund.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/24488/fuyou_mosque"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/cn/district-level-cultural-relics-protection-unit/fuyou-road-mosque-084266/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "huangpu",
+    "id": "Q10926155",
+    "name": "Cathay Theatre",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Film-Film_features/3376/The-best-Art-Deco-cinemas.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/2105/Cathay_Theatre_shanghai"
+      },
+      {
+        "name": "That's Shanghai",
+        "url": "https://www.thatsmags.com/shanghai/directory/2472/cathay-theatre"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "jingan",
+    "id": "Q23161",
+    "name": "Moller Villa",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/moller-house/369567"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Hotels-Boutique_hotels/1360/Hengshan-Moller-Villa.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/venue/826/Heng_Shan_Moller_Villa_shanghai"
+      },
+      {
+        "name": "That's Shanghai",
+        "url": "https://www.thatsmags.com/shanghai/directory/1797567/moller-villa-hotel"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/national-key-cultural-relics-protection-unit/moller-villa-133830/"
+      }
+    ],
+    "keep": true
+  }
+]

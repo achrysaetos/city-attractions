@@ -1,0 +1,700 @@
+{
+ "city": "shanghai",
+ "area": "changning-putuo",
+ "places": [
+  {
+   "id": "Q967601",
+   "verdict": "essential",
+   "name": "Jade Buddha Temple",
+   "local": "玉佛禅寺",
+   "cat": "religious",
+   "why": "Two white-jade Buddhas carved from Burmese stone anchor a working Buddhist monastery of incense-filled halls and courtyards.",
+   "do": [
+    "Light incense and make an offering in the halls",
+    "Eat a vegetarian meal inside the temple",
+    "Sip quiet tea in the temple teahouse"
+   ],
+   "best": "Early morning, outside Lunar New Year crowds",
+   "visit": "1–2 hours",
+   "tip": "Photographs of the seated Buddha are not permitted.",
+   "hours": "Daily 8:00–16:30",
+   "fee": "¥20",
+   "sources": [
+    "https://www.lonelyplanet.com/points-of-interest/jade-buddha-temple/369199",
+    "https://www.smartshanghai.com/venue/3751/Jade_Buddha_Temple_shanghai",
+    "https://english.shanghai.gov.cn/en-CityTour/20250605/daf28cf549cd4daf891ee12f19cd63c4.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Putuo"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q23817",
+   "verdict": "essential",
+   "name": "M50 Art District",
+   "local": "M50创意园区",
+   "cat": "neighborhood",
+   "why": "Former textile factory on Suzhou Creek now holds more than 50 galleries, artist studios and murals painted on factory walls.",
+   "do": [
+    "Wander galleries and studios in old factory halls",
+    "Sip tea in the Tingtai teahouse in Building 3",
+    "Browse design shops and cafes between studios"
+   ],
+   "visit": "2–3 hours",
+   "tip": "Island6 and ShanghART are good first stops inside the complex.",
+   "sources": [
+    "https://www.lonelyplanet.com/points-of-interest/m50/1242142",
+    "https://www.smartshanghai.com/venue/5460/Moganshan_Lu",
+    "https://english.shanghai.gov.cn/en-CityTour/20250605/daf28cf549cd4daf891ee12f19cd63c4.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Putuo"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q2324031",
+   "verdict": "gem",
+   "name": "Propaganda Poster Art Centre",
+   "local": "上海宣传画艺术中心",
+   "cat": "museum",
+   "why": "Hundreds of original Mao-era posters fill rooms on the seventh floor of an office building near Jiangsu Road.",
+   "do": [
+    "Trace poster styles across the decades in the rooms",
+    "Browse the shop for prints and Mao-era memorabilia",
+    "Sign the guest book beside the Mao busts"
+   ],
+   "best": "Weekday afternoons",
+   "visit": "1 hour",
+   "tip": "The entrance is unmarked outside; look for the first sign after the lift.",
+   "hours": "Daily 10:00–17:00 (last entry 16:30)",
+   "fee": "¥25",
+   "sources": [
+    "https://www.smartshanghai.com/venue/18654/propaganda_poster_art_centre_yanan_xi_lu",
+    "https://lepetitjournal.com/shanghai/mon-shanghai-que-trouver-changning-394449",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q41857",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Complete Ming-dynasty temple hall in a Putuo residential area — architecturally interesting and peaceful, but a detour for temple specialists."
+  },
+  {
+   "id": "Q25112759",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Pleasant Hongqiao development-zone park for locals; nothing a traveller needs to cross the city for."
+  },
+  {
+   "id": "Q10867695",
+   "verdict": "skip",
+   "skip": "look-only sight that 2 of the major guides feature"
+  },
+  {
+   "id": "Q4504910",
+   "verdict": "skip",
+   "skip": "Small neighbourhood church"
+  },
+  {
+   "id": "Q85883055",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Single-artist ink-painting museum in Hongqiao; niche unless you already know Cheng Shifa."
+  },
+  {
+   "id": "Q41743",
+   "verdict": "skip",
+   "dup": "Q10871992"
+  },
+  {
+   "id": "Q10871992",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q10939428",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10926516",
+   "verdict": "skip",
+   "skip": "Minor local temple"
+  },
+  {
+   "id": "Q11073613",
+   "verdict": "gem",
+   "name": "Yuyuan Road",
+   "local": "愚园路",
+   "cat": "neighborhood",
+   "img": "Yuyuan Rd. Shanghai.JPG",
+   "why": "Plane-tree street of shikumen lanes, former residences and small shops, with a public market mixing neighbourhood stalls and design stores.",
+   "do": [
+    "Eat and browse stalls in Yuyuan Public Market",
+    "Duck into shikumen lanes off the street",
+    "Walk the plane-tree street toward Jiangsu Road"
+   ],
+   "best": "Autumn afternoons under yellowing plane trees",
+   "visit": "2–3 hours",
+   "tip": "Start at Dingxi Road and walk east toward Jiangsu Road.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261127/9c7ae99b5481461f80003df87b9d8c0a.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250424/17ca9c692c864841bb61d744ae0c9e1d.html",
+    "https://www.shanghai.gov.cn/nw17239/20251028/a5667881b89441a2ba86f67e8dec1c87.html",
+    "https://lepetitjournal.com/shanghai/mon-shanghai-que-trouver-changning-394449"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q20984149",
+   "verdict": "skip",
+   "skip": "Minor local mosque"
+  },
+  {
+   "id": "Q11140754",
+   "verdict": "skip",
+   "skip": "Private residence, not open to visitors"
+  },
+  {
+   "id": "Q15939088",
+   "verdict": "skip",
+   "skip": "Part of Yuyuan Road streetscape"
+  },
+  {
+   "id": "w50832821",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w1085064630",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood green space"
+  },
+  {
+   "id": "w1370908745",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "w1064509477",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood green space"
+  },
+  {
+   "id": "Q42013240",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11823199",
+   "verdict": "skip",
+   "dup": "Q841670"
+  },
+  {
+   "id": "w416633242",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q10867694",
+   "verdict": "skip",
+   "skip": "Children's museum of narrow interest"
+  },
+  {
+   "id": "Q10868014",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: A free specialist museum of Shanghai's textile-mill history on the Suzhou Creek in Putuo, niche unless industrial history is your thing."
+  },
+  {
+   "id": "Q15915991",
+   "verdict": "skip",
+   "skip": "judged not worth it: The Suzhou River hall only admits pre-booked groups of ten or more on weekday mornings, so solo visitors cannot walk in."
+  },
+  {
+   "id": "Q11081640",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Leafy cafe-and-restaurant street near Jiaotong University, pleasant to stroll if you are in Changning."
+  },
+  {
+   "id": "Q19596031",
+   "verdict": "skip",
+   "skip": "Museum is in Suzhou, not this area"
+  },
+  {
+   "id": "Q16928618",
+   "verdict": "skip",
+   "skip": "Narrow-interest revolutionary memorial museum"
+  },
+  {
+   "id": "w444342095",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood green space"
+  },
+  {
+   "id": "Q56272022",
+   "verdict": "skip",
+   "skip": "Narrow-interest revolutionary heritage site"
+  },
+  {
+   "id": "w260630207",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11135083",
+   "verdict": "skip",
+   "skip": "Ordinary road between listed streets"
+  },
+  {
+   "id": "w52205767",
+   "verdict": "skip",
+   "skip": "Ordinary neighbourhood park"
+  },
+  {
+   "id": "wv:happinessalley",
+   "verdict": "skip",
+   "skip": "look-only sight that 1 of the major guides feature"
+  },
+  {
+   "id": "Q30943947",
+   "verdict": "skip",
+   "skip": "Small private museum of narrow interest"
+  },
+  {
+   "id": "n4674827097",
+   "verdict": "skip",
+   "skip": "Children's play centre inside a mall"
+  },
+  {
+   "id": "w765939973",
+   "verdict": "gem",
+   "name": "Columbia Circle",
+   "local": "上生·新所",
+   "cat": "neighborhood",
+   "img": "Columbia Circle 27.jpg",
+   "why": "The restored Columbia Country Club pool and clubhouses now hold bookshops, restaurants and garden courtyards in historic buildings.",
+   "do": [
+    "Browse books in the Tsutaya in the old clubhouse",
+    "Eat or drink in the historic pool courtyards",
+    "See Sun Ke Villa on a booked exhibition visit"
+   ],
+   "best": "Evening, when the pool area is lit",
+   "visit": "2–3 hours",
+   "tip": "There are entrances from both Yan'an West Road and Panyu Road.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250220/72adfd8030ca401c8f60a8d15e1f6010.html",
+    "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261127/9c7ae99b5481461f80003df87b9d8c0a.html",
+    "https://lepetitjournal.com/shanghai/mon-shanghai-que-trouver-changning-394449",
+    "https://www.timeoutshanghai.com/venue/Things_to_Do-Historical_Buildings/54691/Columbia-Circle.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q129567044",
+   "verdict": "skip",
+   "skip": "judged not worth it: Niche coin-making museum inside the mint that most travellers have no reason to seek out."
+  },
+  {
+   "id": "n12603752201",
+   "verdict": "skip",
+   "dup": "Q23817"
+  },
+  {
+   "id": "n13865467501",
+   "verdict": "skip",
+   "skip": "Art centre with no established visitor programme"
+  },
+  {
+   "id": "n6222630152",
+   "verdict": "skip",
+   "skip": "Part of the Laowaijie dining street"
+  },
+  {
+   "id": "w1365724642",
+   "verdict": "skip",
+   "skip": "Narrow-interest revolutionary memorial museum"
+  },
+  {
+   "id": null,
+   "qid": "Q11123991",
+   "verdict": "worth",
+   "name": "Wuyi Road",
+   "local": "武夷路",
+   "cat": "neighborhood",
+   "img": "武夷路154号住宅.jpg",
+   "why": "A 1925 never-widened street renewed around the MIX320 complex, with food shops and old factory buildings turned to leisure uses.",
+   "do": [
+    "Explore the Wuyi MIX320 complex",
+    "Eat at the food shops inside MIX320",
+    "Walk west along Wuyi Road toward Zhongshan West Road"
+   ],
+   "best": "After 10:00, starting at MIX320",
+   "visit": "1–2 hours",
+   "tip": "Start at MIX320 in the morning, then stroll the street at leisure.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%A4%B7%E8%B7%AF_(%E4%B8%8A%E6%B5%B7)",
+    "https://www.shanghai.gov.cn/nw17239/20251028/a5667881b89441a2ba86f67e8dec1c87.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250220/72adfd8030ca401c8f60a8d15e1f6010.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q135852708",
+   "verdict": "worth",
+   "name": "Dingxi Road",
+   "local": "定西路",
+   "cat": "food",
+   "why": "A two-kilometre north-south eating street from Anshun Road to Yuyuan Road, lined with small local restaurants.",
+   "do": [
+    "Eat through the street's small local restaurants",
+    "Stop for a meal during a Yuyuan Road walk",
+    "Browse the food shops along the street"
+   ],
+   "visit": "1 hour",
+   "tip": "The street links Yuyuan Road walks with Columbia Circle routes.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20240625/6ade9f55107f4292a915b798da64a59f.html",
+    "https://zh.wikipedia.org/wiki/%E5%AE%9A%E8%A5%BF%E8%B7%AF",
+    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/89072/Your-guide-to-a-perfect-day-out-around-Zhongshan-Park.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q109346042",
+   "verdict": "worth",
+   "name": "Xianxia Road",
+   "local": "仙霞路",
+   "cat": "food",
+   "why": "A Gubei dining street in the residential area known for its Japanese and Korean communities.",
+   "do": [
+    "Eat along Xianxia Road's Japanese and Korean restaurants",
+    "Explore the Gubei side streets nearby",
+    "Continue to Golden City Avenue on foot"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Combine with a walk on Golden City Avenue in Gubei.",
+   "sources": [
+    "https://whlyj.sh.gov.cn/gqfc/20240222/76f88e52489d4dfaa5a1a352f0fda01f.html",
+    "https://zh.wikipedia.org/wiki/%E4%BB%99%E9%9C%9E%E8%B7%AF",
+    "https://lepetitjournal.com/shanghai/mon-shanghai-que-trouver-changning-394449"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Golden City Avenue",
+   "local": "黄金城道",
+   "cat": "neighborhood",
+   "lat": 31.20056,
+   "lon": 121.39944,
+   "coords": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E7%8A%81%E8%B7%AF%E7%AB%99",
+   "why": "A 670-metre Gubei pedestrian street lined with ginkgo trees that turn gold in autumn.",
+   "do": [
+    "Walk the 670-metre ginkgo pedestrian street",
+    "Photograph fallen ginkgo leaves in autumn",
+    "Browse the shops along the street"
+   ],
+   "best": "Late autumn, when leaves carpet the street",
+   "visit": "1 hour",
+   "tip": "Yili Road metro station on Line 10 serves the street.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E5%9F%8E%E9%81%93",
+    "https://lepetitjournal.com/shanghai/mon-shanghai-que-trouver-changning-394449",
+    "https://whlyj.sh.gov.cn/gqfc/20240222/76f88e52489d4dfaa5a1a352f0fda01f.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Suzhou Creek Cruise",
+   "local": "苏州河游船",
+   "cat": "entertainment",
+   "lat": 31.22667,
+   "lon": 121.39472,
+   "coords": "https://en.wikipedia.org/wiki/Changfeng_Park",
+   "why": "Passenger boats run along Putuo's bend-filled Suzhou Creek stretch, past industrial-era banks, parks and art spaces.",
+   "do": [
+    "Take the 30-minute loop cruise on the creek",
+    "Sail the 90-minute leisure cruise at dusk",
+    "Watch Putuo's factory banks from the water"
+   ],
+   "best": "Autumn, or an evening sailing",
+   "visit": "30–90 min",
+   "tip": "Check sailings in the Youyou Suzhou River mini-program.",
+   "sources": [
+    "https://www.shanghai.gov.cn/nw17239/20260928/b7e4fcd79c274fb7b95a88f2cfe662df.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20250605/daf28cf549cd4daf891ee12f19cd63c4.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Fahua Tangbao",
+   "local": "法华汤包",
+   "cat": "food",
+   "why": "A small Changning lane shop that has steamed Shanghai-style soup dumplings for over 20 years, with queues of regulars at breakfast.",
+   "do": [
+    "Queue for fresh pork xiaolongbao at breakfast",
+    "Add old-duck vermicelli soup to the basket",
+    "Try the crab-roe xiaolongbao option"
+   ],
+   "best": "Early morning, with the breakfast queue",
+   "visit": "30 min",
+   "tip": "Expect to wait with locals; takeaway baskets move fast.",
+   "hours": "Daily 6:00-20:00",
+   "sources": [
+    "https://www.smartshanghai.com/articles/dining/the-list-unique-breakfast-spots",
+    "https://www.smartshanghai.com/venue/34718/fahua_tangbao"
+   ],
+   "level": "some",
+   "gcj": [
+    31.204754,
+    121.42556
+   ],
+   "coords": "https://www.smartshanghai.com/venue/34718/fahua_tangbao"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Lin Long Fang",
+   "local": "麟笼坊",
+   "cat": "food",
+   "gcj": [
+    31.217705,
+    121.430031
+   ],
+   "coords": "https://www.smartshanghai.com/venue/6080/Lin_Long_Fang_",
+   "why": "The lesser-known sister shop of Huangpu's Jia Jia Tangbao, steaming thin-skinned pork, crab-roe and shrimp tangbao near Jiangsu Road.",
+   "do": [
+    "Order a steamer of pork xiaolongbao",
+    "Try crab roe and pork tangbao",
+    "Eat in without the Jia Jia queue"
+   ],
+   "visit": "30 min",
+   "tip": "Twelve dumplings come to a steamer; order one flavour per basket.",
+   "hours": "Daily 7:00-20:30",
+   "sources": [
+    "https://www.smartshanghai.com/venue/6080/Lin_Long_Fang_"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yang's Fry Dumpling (Changning Lu)",
+   "local": "小杨生煎",
+   "cat": "food",
+   "geocode": "小杨生煎长宁路店",
+   "why": "Pan-fried pork shengjian with a thick bready skin, sesame and spring onion, sold four to a liang at this Changning Lu counter.",
+   "do": [
+    "Order shengjian by the liang, four dumplings",
+    "Eat the dumplings straight from the black pan"
+   ],
+   "visit": "20 min",
+   "tip": "The filling inside is very hot; bite carefully.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/5505/Yangs_Fry_Dumpling_Changning_Lu"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Tianshan Tea City",
+   "local": "天山茶城",
+   "cat": "food",
+   "geocode": "天山茶城",
+   "why": "A multi-level tea market on Zhongshan West Road with around 150 stalls, where shopkeepers pour infusion after infusion for visitors.",
+   "do": [
+    "Sample infusions at stall after stall",
+    "Browse three floors of tea retailers",
+    "Buy leaves to take home, after tasting"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Bargain politely and taste before committing to a bag.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/3094/Tian_Shan_Tea_City_shanghai",
+    "https://www.smartshanghai.com/articles/shopping/the-list-where-to-buy-tea-in-shanghai"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Dentree",
+   "cat": "entertainment",
+   "gcj": [
+    31.222912,
+    121.435158
+   ],
+   "coords": "https://www.smartshanghai.com/venue/28211/dentree",
+   "why": "A Zhenning Road lane cocktail bar from Hope & Sesame, mixing molecular drinks and sustainable house infusions with offal side plates.",
+   "do": [
+    "Try a house-infusion cocktail from the menu",
+    "Share plates from The Odd Bits menu",
+    "Work through the arcane house recipes"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Expect pricier drinks; the Odd Bits plates share well.",
+   "hours": "Mon-Thu & Sun 18:00-1:00; Fri-Sat 18:00-2:00",
+   "sources": [
+    "https://www.smartshanghai.com/venue/28211/dentree"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Yuyintang Park",
+   "local": "育音堂音乐公园",
+   "cat": "entertainment",
+   "geocode": "育音堂音乐公园",
+   "why": "The larger second room of live-house Yuyintang, a sound-treated basement across from Zhongshan Park's main gate.",
+   "do": [
+    "Watch an underground band in the basement hall",
+    "Drink at the bar between sets"
+   ],
+   "visit": "2-3 hours",
+   "tip": "Cross from Zhongshan Park's main gate to the basement entrance.",
+   "hours": "Tue-Sun 17:00-2:00",
+   "sources": [
+    "https://www.smartshanghai.com/venue/15069/yuyintang_park"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Shanghai International Dance Center",
+   "local": "上海国际舞蹈中心",
+   "cat": "entertainment",
+   "geocode": "上海国际舞蹈中心",
+   "why": "A Hongqiao dance hub opened in 2016 with a 1,000-seat grand theatre, home to Shanghai Ballet and Shanghai Dance Theatre, putting on about 250 shows a year.",
+   "do": [
+    "Watch ballet or contemporary dance in the grand theatre",
+    "Catch an experimental show in a smaller studio theatre"
+   ],
+   "visit": "2 hours",
+   "tip": "Book tickets ahead; companies include Shanghai Ballet and visiting troupes.",
+   "sources": [
+    "https://www.smartshanghai.com/venue/13709/shanghai_international_dance_center",
+    "https://english.shanghai.gov.cn/en-CityTour/20240625/6ade9f55107f4292a915b798da64a59f.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q841670",
+   "verdict": "worth",
+   "name": "Zhongshan Park",
+   "local": "上海中山公园",
+   "cat": "nature",
+   "why": "Laid out in 1914 as Jessfield Park, the lawns and plane trees draw morning dancers, board-game players and picnic groups.",
+   "do": [
+    "Watch morning dance and fan exercise groups",
+    "Rent a pedal boat on the pond",
+    "Picnic on the open lawns under plane trees"
+   ],
+   "best": "A sunny afternoon",
+   "visit": "1–2 hours",
+   "tip": "Go early to see morning exercise groups under the plane trees.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Changning",
+    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/89072/Your-guide-to-a-perfect-day-out-around-Zhongshan-Park.html",
+    "https://www.shanghai.gov.cn/nw17239/20251028/a5667881b89441a2ba86f67e8dec1c87.html",
+    "https://lepetitjournal.com/shanghai/mon-shanghai-que-trouver-changning-394449"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q3182046",
+   "verdict": "worth",
+   "name": "Shanghai Zoo",
+   "local": "上海动物园",
+   "cat": "entertainment",
+   "why": "Tree-shaded former golf-course grounds hold pandas, big cats and a Swan Lake bird area, with room to walk between enclosures.",
+   "do": [
+    "See giant pandas, red pandas and big cats",
+    "Walk the shaded grounds between enclosures",
+    "Watch birds around Swan Lake"
+   ],
+   "visit": "Half a day",
+   "tip": "Allow plenty of walking time; the grounds are spacious.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Changning",
+    "https://en.wikipedia.org/wiki/Shanghai_Zoo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q15046355",
+   "verdict": "worth",
+   "name": "Changfeng Park",
+   "local": "长风公园",
+   "cat": "nature",
+   "why": "Yinchu Lake and man-made Tiebi Hill shape a large landscaped park on the Suzhou Creek side of Putuo.",
+   "do": [
+    "Climb Tiebi Hill above Yinchu Lake",
+    "Take a boat out on the lake",
+    "Picnic on the lawns under the trees"
+   ],
+   "visit": "2–3 hours",
+   "tip": "The aquarium entrance is inside the park at Gate 4.",
+   "hours": "Apr–Oct 5:00–21:30; Nov–Mar 6:00–21:30",
+   "fee": "Free",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changfeng_Park",
+    "https://www.shpt.gov.cn/zhengwu/kpgz-kwzdgz/2024/105/158387.html",
+    "https://www.shpt.gov.cn/wlj-zfbm/syxxcx-wlj/20190828/436164.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Putuo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q56051945",
+   "verdict": "worth",
+   "name": "Liu Haisu Art Museum",
+   "local": "刘海粟美术馆",
+   "cat": "museum",
+   "why": "China's first provincial-level art museum named for a person, devoted to modern art educator Liu Haisu and his donated works.",
+   "do": [
+    "Browse Liu Haisu paintings from his donated collection",
+    "See rotating exhibitions by young artists"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Entry stops at 16:30 and the museum closes on Mondays except holidays.",
+   "hours": "9:00–17:00; closed Mon except holidays",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-MuseumsGalleries/20231220/b89f0a4f93884909b8d02384661c4efc.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20240625/6ade9f55107f4292a915b798da64a59f.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q116985598",
+   "verdict": "gem",
+   "name": "Tian'an 1000 Trees",
+   "local": "天安千树",
+   "cat": "architecture",
+   "lat": 31.25093,
+   "lon": 121.44077,
+   "coords": "https://www.wikidata.org/wiki/Q116985598",
+   "img": "1000 Trees 04.jpg",
+   "why": "A Heatherwick building covered in trees on the former Fuxin flour mill site, with a riverside walkway along Suzhou Creek.",
+   "do": [
+    "Walk the 900-metre riverside walkway",
+    "View the planted towers from across Suzhou Creek",
+    "Continue east along the creek to M50"
+   ],
+   "visit": "1 hour",
+   "tip": "M50 lies up Moganshan Road from this site.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250605/daf28cf549cd4daf891ee12f19cd63c4.html",
+    "https://www.shanghai.gov.cn/nw17239/20260928/b7e4fcd79c274fb7b95a88f2cfe662df.html"
+   ],
+   "level": "some"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+[
+  {
+    "area": "taito",
+    "id": "Q11376985",
+    "name": "Imado Shrine",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "taito",
+    "id": "Q59268117",
+    "name": "Shitamachi Museum Annex",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Taito"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/228/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "taito",
+    "id": null,
+    "name": "Kiyomizu Kannondō",
+    "publishers": [
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3019.html"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/story/walks-and-tours/edo_ueno/index.html"
+      },
+      {
+        "name": "Frommer's",
+        "url": "https://www.frommers.com/destinations/tokyo/things-to-do/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "taito",
+    "id": null,
+    "name": "Hanazono Inari Shrine",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "taito",
+    "id": null,
+    "name": "Asakusa Culture Tourist Information Center",
+    "publishers": [
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3004.html"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/guide-services/asakusa-route/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/asakusa-culture-tourism-center/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "tama-east",
+    "id": "Q3482770",
+    "name": "Shōfuku-ji",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1053/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "tama-east",
+    "id": "Q22119349",
+    "name": "Tanashi Shrine",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/504/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "tama-east",
+    "id": "Q17210727",
+    "name": "JRA Racing Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "tama-east",
+    "id": "n13881574780",
+    "name": "Mitaka City Gallery of Art",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Mitaka"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "tama-east",
+    "id": "n2383934564",
+    "name": "Reversible Destiny Lofts",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/157/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "tama-south-west",
+    "id": "Q6940153",
+    "name": "Musashi Imperial Graveyard",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Hachioji"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "tama-south-west",
+    "id": "Q11514059",
+    "name": "Emperor Shōwa Memorial Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "tama-south-west",
+    "id": "Q11510578",
+    "name": "Hinojuku Honjin",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1270/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "tama-west",
+    "id": "Q30922759",
+    "name": "Jindai Keyaki Sacred Zelkova",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "tama-west",
+    "id": "w396681679",
+    "name": "Former Inaba Family Residence",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "tama-west",
+    "id": null,
+    "name": "Maimaizu Well",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "toshima-kita-itabashi-nerima",
+    "id": "Q602942",
+    "name": "Sunshine 60",
+    "publishers": [
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e3057.html"
+      },
+      {
+        "name": "Time Out Tokyo",
+        "url": "https://www.timeout.com/tokyo/things-to-do/best-places-to-see-incredible-views-of-the-tokyo-skyline"
+      },
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Ikebukuro"
+      },
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/447/index.html"
+      },
+      {
+        "name": "Tokyo Cheapo",
+        "url": "https://tokyocheapo.com/place/sunshine-60-observatory/"
+      },
+      {
+        "name": "JNTO",
+        "url": "https://www.japan.travel/en/destinations/kanto/tokyo/ikebukuro/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "area": "toshima-kita-itabashi-nerima",
+    "id": "Q11447015",
+    "name": "Myōkō-ji Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo/Ikebukuro"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "toshima-kita-itabashi-nerima",
+    "id": "Q11573004",
+    "name": "Ōji Shrine",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/597/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "toshima-kita-itabashi-nerima",
+    "id": "Q11552247",
+    "name": "Ikebukuro Nishiguchi Park",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "toshima-kita-itabashi-nerima",
+    "id": "Q11369831",
+    "name": "Joren-ji Temple",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "toshima-kita-itabashi-nerima",
+    "id": "Q11400774",
+    "name": "Hokutopia",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "toshima-kita-itabashi-nerima",
+    "id": "Q22124501",
+    "name": "Oizumi Anime Gate",
+    "publishers": [
+      {
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/1696/index.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "area": "urayasu",
+    "id": "Q11511029",
+    "name": "Former Udagawa Family Residence",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "urayasu",
+    "id": "Q11511023",
+    "name": "Former Otsuka Family Residence",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "area": "urayasu",
+    "id": null,
+    "name": "Former Clinic",
+    "publishers": [],
+    "keep": false
+  }
+]

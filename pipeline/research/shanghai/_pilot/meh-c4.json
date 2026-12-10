@@ -1,0 +1,438 @@
+[
+  {
+    "id": "w745536122",
+    "name": "Shanghai Powerlong Museum",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/wire/arts/couple-of-art-museums-are-back-open-culture-fiends"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q110107611",
+    "name": "Shanghai Baoshan International Folk Art Expo Center",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:sugarbluemusicclub",
+    "name": "Sugar Blue Music Club",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:yunxiangtemple",
+    "name": "Yunxiang Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q53236264",
+    "name": "Minhang Cultural Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:huilongtanpark",
+    "name": "Huilongtan Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w449072575",
+    "name": "Huoshan Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q3542420",
+    "name": "Tushanwan Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "n4366077883",
+    "name": "Dong Tai Xiang",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q10868014",
+    "name": "Shanghai Textile Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q15709505",
+    "name": "Yangshupu Power Plant",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/wire/shanghai-life/yangpu-turned-its-decommissioned-power-plant-into-a-industrial-chic-park"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q15913073",
+    "name": "North Shaanxi Road",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:shanghaiceramicscienceandartmuseum",
+    "name": "Shanghai Ceramic Science and Art Museum",
+    "publishers": [
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20260804/cabfa975ed2c4212800580e482e42f81.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1051293",
+    "name": "Shanghai Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/shanghai-museum/369125"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/museum.htm"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Things_to_Do-Museums/2304/Shanghai-Museum.html"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20231218/01fdd3f62d0c4877bc289ec0b1de6afa.html"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/tourist-attraction/shanghai-museum-841301/"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:nanxiangxiaolongbaoexperiencecenter",
+    "name": "Nanxiang Xiaolongbao Experience Center",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q131469234",
+    "name": "Green Hill",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "r20263193",
+    "name": "Shanghai Haiwan National Forest Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Fengxian"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11111537",
+    "name": "Guilin Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/wire/activities/guilin-park-is-back-shanghai-s-quiet-little-jiangnan-corner-gets-a-makeover"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Things_to_Do-50_things_to_do_in_Shanghai/20797/50-things-to-do-in-Shanghai-Activities--Attractions.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:yingdongvillage",
+    "name": "Yingdong Village",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q15046355",
+    "name": "Changfeng Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Putuo"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/changfeng-park.htm"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Around_Town/7519/Shanghais-best-museums.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q23180",
+    "name": "Shanghai Lu Xun Museum",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q6964451",
+    "name": "Nanxiang Steamed Bun Restaurant",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q13694319",
+    "name": "Jinze Ancient Town",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:chinesecomfortwomenhistorymuseum",
+    "name": "Chinese Comfort Women History Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:qingxioldstreet",
+    "name": "Qingxi Old Street",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Fengxian"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20261209/077b7180e35e40b78dea64b3719335db.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q41857",
+    "name": "Zhenru Temple",
+    "publishers": [
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10886470",
+    "name": "Sheshan Observatory",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/wire/activities/a-hilltop-observatory-old-telescopes-and-a-quiet-half-day-in-sheshan"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q109346936",
+    "name": "Shanghai Urban History and Development Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Things_to_Do-Museums/58036/Shanghai-History-Museum.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/articles/activities/culinary-exhibition"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10926155",
+    "name": "Cathay Theatre",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3517674",
+    "name": "Baiyun Guan Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q85873949",
+    "name": "Museum for Oriental Musical Instruments",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w48505110",
+    "name": "Fuxing Island Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q137942325",
+    "name": "Changtan Viewing Tower",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:laowaijie",
+    "name": "Laowaijie",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q779273",
+    "name": "Shanghai History Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/venue/Things_to_Do-Museums/58036/Shanghai-History-Museum.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/articles/activities/culinary-exhibition"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q11175428",
+    "name": "Chartered Bank Building",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q1626937",
+    "name": "K11 Sky Garden",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q598603",
+    "name": "The Stage Observation Deck",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/articles/things-to-do/the-stage-new-observation-deck-shanghai"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q48997325",
+    "name": "Prada Rong Zhai",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/wire/arts/you-should-go-see-rear-windows-the-art-show-on-now-at-prada-rong-zhai"
+      },
+      {
+        "name": "That's Shanghai",
+        "url": "https://www.thatsmags.com/shanghai/post/40170/mi-shang-prada-rong-zhai-launches-an-intimate-chef-s-table_1"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "n5156435622",
+    "name": "Bund Historical Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:auralounge",
+    "name": "AURA Lounge",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w632584665",
+    "name": "Hanxiang Water Expo Park",
+    "publishers": [],
+    "keep": false
+  }
+]

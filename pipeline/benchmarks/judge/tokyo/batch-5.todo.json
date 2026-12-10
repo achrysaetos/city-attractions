@@ -1,0 +1,698 @@
+[
+ {
+  "id": "Q4404489",
+  "name": "Kansen-en Park",
+  "local": "甘泉園公園",
+  "cat": "nature",
+  "lat": 35.711728,
+  "lon": 139.716021
+ },
+ {
+  "id": "n4554762389",
+  "name": "Takao Monkey Park and Wildflower Garden",
+  "local": "高尾山さる園・野草園",
+  "cat": "entertainment",
+  "lat": 35.629826,
+  "lon": 139.254934
+ },
+ {
+  "id": "Q10871776",
+  "name": "Mount Gozen",
+  "local": "御前山",
+  "cat": "nature",
+  "lat": 35.770083,
+  "lon": 139.080639
+ },
+ {
+  "id": "Q702042",
+  "name": "Hie Shrine",
+  "local": "日枝神社",
+  "cat": "religious",
+  "lat": 35.674646,
+  "lon": 139.739932
+ },
+ {
+  "id": "Q85877886",
+  "name": "Meikyoku Kissa Lion",
+  "local": "名曲喫茶ライオン",
+  "cat": "food",
+  "lat": 35.659277,
+  "lon": 139.696363
+ },
+ {
+  "id": "wv:kakishimaya",
+  "name": "Kakishimaya",
+  "local": "柿島屋",
+  "cat": "food",
+  "lat": 35.544083,
+  "lon": 139.447826
+ },
+ {
+  "id": "Q11367944",
+  "name": "Marunouchi Naka-dori Street",
+  "local": "丸の内仲通り",
+  "cat": "neighborhood",
+  "lat": 35.68,
+  "lon": 139.762833
+ },
+ {
+  "id": "n1420764431",
+  "name": "Fureai Sewerage Museum",
+  "local": "ふれあい下水道館",
+  "cat": "museum",
+  "lat": 35.720172,
+  "lon": 139.464617
+ },
+ {
+  "id": "w370708420",
+  "name": "Sakuragaoka Park",
+  "local": "桜ヶ丘公園",
+  "cat": "nature",
+  "lat": 35.63833,
+  "lon": 139.461261
+ },
+ {
+  "id": "wv:sateihato",
+  "name": "Satei Hato",
+  "local": "茶亭羽當",
+  "cat": "food",
+  "lat": 35.660455,
+  "lon": 139.702847
+ },
+ {
+  "id": "Q500736",
+  "name": "Jindai-ji",
+  "local": "深大寺",
+  "cat": "religious",
+  "lat": 35.667431,
+  "lon": 139.550339
+ },
+ {
+  "id": "Q11662011",
+  "name": "Ome Railway Park",
+  "local": "青梅鉄道公園",
+  "cat": "entertainment",
+  "lat": 35.792655,
+  "lon": 139.263564
+ },
+ {
+  "id": "Q11525002",
+  "name": "Tokyo Port Wild Bird Park",
+  "local": "東京港野鳥公園",
+  "cat": "nature",
+  "lat": 35.581465,
+  "lon": 139.763257
+ },
+ {
+  "id": "Q2928236",
+  "name": "Bunkyo Civic Center",
+  "local": "文京区役所",
+  "cat": "view",
+  "lat": 35.708032,
+  "lon": 139.752224
+ },
+ {
+  "id": "Q11655663",
+  "name": "Sekiguchi Basho-an",
+  "local": "関口芭蕉庵",
+  "cat": "historic",
+  "lat": 35.712306,
+  "lon": 139.7235
+ },
+ {
+  "id": "Q3788883",
+  "name": "National Showa Memorial Museum",
+  "local": "昭和館",
+  "cat": "museum",
+  "lat": 35.695111,
+  "lon": 139.750907
+ },
+ {
+  "id": "Q496733",
+  "name": "Baseball Hall of Fame and Museum",
+  "local": "野球殿堂",
+  "cat": "museum",
+  "lat": 35.705579,
+  "lon": 139.752898
+ },
+ {
+  "id": "Q1202341",
+  "name": "Tokyo DisneySea",
+  "local": "東京ディズニーシー",
+  "cat": "entertainment",
+  "lat": 35.627252,
+  "lon": 139.883142
+ },
+ {
+  "id": "Q746573",
+  "name": "Harajuku",
+  "local": "原宿",
+  "cat": "neighborhood",
+  "lat": 35.670169,
+  "lon": 139.702689
+ },
+ {
+  "id": "wv:nakanokotobukiyuonsen",
+  "name": "Nakano Kotobukiyu Onsen",
+  "local": "中野寿湯温泉",
+  "cat": "entertainment",
+  "lat": 35.711204,
+  "lon": 139.667076
+ },
+ {
+  "id": "Q11319358",
+  "name": "TEPIA",
+  "local": "テピア",
+  "cat": "museum",
+  "lat": 35.673056,
+  "lon": 139.717222
+ },
+ {
+  "id": "Q283196",
+  "name": "Tokyo Station",
+  "local": "東京駅",
+  "cat": "architecture",
+  "lat": 35.680833,
+  "lon": 139.766944
+ },
+ {
+  "id": "n2965564826",
+  "name": "Sekido Museum of Art",
+  "local": "石洞美術館",
+  "cat": "museum",
+  "lat": 35.740939,
+  "lon": 139.795861
+ },
+ {
+  "id": "Q11405341",
+  "name": "Kita-Senju",
+  "local": "北千住",
+  "cat": "neighborhood",
+  "lat": 35.751678,
+  "lon": 139.802139
+ },
+ {
+  "id": "Q4388776",
+  "name": "Kinuta Park",
+  "local": "砧公園",
+  "cat": "nature",
+  "lat": 35.630478,
+  "lon": 139.620313
+ },
+ {
+  "id": "wv:tajimayacoffeehouse",
+  "name": "Tajimaya Coffee House",
+  "local": "但馬屋珈琲店",
+  "cat": "food",
+  "lat": 35.692677,
+  "lon": 139.699733
+ },
+ {
+  "id": "Q2855971",
+  "name": "Yūshūkan",
+  "local": "遊就館",
+  "cat": "museum",
+  "lat": 35.695315,
+  "lon": 139.743369
+ },
+ {
+  "id": "Q11480773",
+  "name": "Fudaten Shrine",
+  "local": "布多天神社",
+  "cat": "religious",
+  "lat": 35.65673,
+  "lon": 139.545429
+ },
+ {
+  "id": "w236559642",
+  "name": "Former Mikawashima Sewage Pumping Station",
+  "local": "旧三河島汚水処分場喞筒場施設",
+  "cat": "architecture",
+  "lat": 35.738425,
+  "lon": 139.785317
+ },
+ {
+  "id": "Q11271253",
+  "name": "Tobacco and Salt Museum",
+  "local": "たばこと塩の博物館",
+  "cat": "museum",
+  "lat": 35.705766,
+  "lon": 139.808531
+ },
+ {
+  "id": "Q11504652",
+  "name": "Hinode Sanso US-Japan Summit Memorial Hall",
+  "local": "日の出山荘",
+  "cat": "historic",
+  "lat": 35.763696,
+  "lon": 139.223648
+ },
+ {
+  "id": "Q3176144",
+  "name": "Sengaku-ji",
+  "local": "泉岳寺",
+  "cat": "religious",
+  "lat": 35.6374,
+  "lon": 139.736074
+ },
+ {
+  "id": "wv:tamiyaplamodelfactorytokyo",
+  "name": "Tamiya Plamodel Factory Tokyo",
+  "local": "タミヤプラモデルファクトリー新橋店",
+  "cat": "entertainment",
+  "lat": 35.664755,
+  "lon": 139.754933
+ },
+ {
+  "id": "Q11546338",
+  "name": "Musashi Kokubun-ji Remains",
+  "local": "武蔵国分寺跡",
+  "cat": "historic",
+  "lat": 35.692428,
+  "lon": 139.471811
+ },
+ {
+  "id": "wv:kosoenindigodyeingworkshop",
+  "name": "Kosoen Indigo Dyeing Workshop",
+  "local": "藍染工房壺草苑",
+  "cat": "entertainment",
+  "lat": 35.779751,
+  "lon": 139.264437
+ },
+ {
+  "id": "Q4388146",
+  "name": "Kiyosumi Garden",
+  "local": "清澄庭園",
+  "cat": "nature",
+  "lat": 35.679859,
+  "lon": 139.797716
+ },
+ {
+  "id": "wv:zauoshinjuku",
+  "name": "Zauo Shinjuku",
+  "local": "釣船茶屋ざうお",
+  "cat": "food",
+  "lat": 35.686955,
+  "lon": 139.693173
+ },
+ {
+  "id": "Q11610224",
+  "name": "Hanegi Park",
+  "local": "羽根木公園",
+  "cat": "nature",
+  "lat": 35.659025,
+  "lon": 139.654739
+ },
+ {
+  "id": "Q28685888",
+  "name": "Ginza Six",
+  "local": "銀座シックス",
+  "cat": "view",
+  "lat": 35.669571,
+  "lon": 139.764069
+ },
+ {
+  "id": "Q20045092",
+  "name": "Suginami Historical Museum",
+  "local": "杉並区立郷土博物館",
+  "cat": "museum",
+  "lat": 35.686022,
+  "lon": 139.645461
+ },
+ {
+  "id": "Q6587237",
+  "name": "Ryūsen-ji",
+  "local": "瀧泉寺",
+  "cat": "religious",
+  "lat": 35.628226,
+  "lon": 139.708566
+ },
+ {
+  "id": "Q107355987",
+  "name": "Yoshikawa Eiji Memorial Museum",
+  "local": "吉川英治記念館",
+  "cat": "museum",
+  "lat": 35.796313,
+  "lon": 139.213097
+ },
+ {
+  "id": "Q1153788",
+  "name": "Daikanyama",
+  "local": "代官山",
+  "cat": "neighborhood",
+  "lat": 35.65167,
+  "lon": 139.70556
+ },
+ {
+  "id": "Q106701725",
+  "name": "Yanaka Ginza Shopping Street",
+  "local": "谷中銀座商店街",
+  "cat": "neighborhood",
+  "lat": 35.72767,
+  "lon": 139.766243
+ },
+ {
+  "id": "Q138448067",
+  "name": "Pirates of Tokyo Bay",
+  "local": "パイレーツ・オブ・東京湾",
+  "cat": "entertainment",
+  "lat": 35.647782,
+  "lon": 139.708389
+ },
+ {
+  "id": "n2530497164",
+  "name": "Kanoto-iwa",
+  "local": "神戸岩",
+  "cat": "nature",
+  "lat": 35.756277,
+  "lon": 139.114301
+ },
+ {
+  "id": "Q186486",
+  "name": "Hachikō",
+  "local": "忠犬ハチ公",
+  "cat": "historic",
+  "lat": 35.659056,
+  "lon": 139.700583
+ },
+ {
+  "id": "Q11326500",
+  "name": "Happy Road Oyama Shopping Street",
+  "local": "ハッピーロード大山商店街",
+  "cat": "food",
+  "lat": 35.748844,
+  "lon": 139.698546
+ },
+ {
+  "id": "Q1038727",
+  "name": "Kasai Rinkai Park",
+  "local": "葛西臨海公園",
+  "cat": "nature",
+  "lat": 35.642218,
+  "lon": 139.861928
+ },
+ {
+  "id": "wv:akabaneichibangaishoppingstreet",
+  "name": "Akabane Ichibangai Shopping Street",
+  "local": "赤羽一番街商店街",
+  "cat": "food",
+  "lat": 35.781458,
+  "lon": 139.720071
+ },
+ {
+  "id": "Q871522",
+  "name": "Hatoyama Hall",
+  "local": "鳩山会館",
+  "cat": "architecture",
+  "lat": 35.713822,
+  "lon": 139.731208
+ },
+ {
+  "id": "Q3266874",
+  "name": "Kyū Shiba Rikyū Garden",
+  "local": "旧芝離宮恩賜庭園",
+  "cat": "nature",
+  "lat": 35.654979,
+  "lon": 139.758566
+ },
+ {
+  "id": "Q15524927",
+  "name": "The University Museum, The University of Tokyo",
+  "local": "東京大学総合研究博物館",
+  "cat": "museum",
+  "lat": 35.708529,
+  "lon": 139.761226
+ },
+ {
+  "id": "n1420780290",
+  "name": "Yebisu Brewery Tokyo",
+  "local": null,
+  "cat": "museum",
+  "lat": 35.643088,
+  "lon": 139.714541
+ },
+ {
+  "id": "Q108899516",
+  "name": "Mitsukoshi Nihonbashi",
+  "local": "日本橋三越本店",
+  "cat": "food",
+  "lat": 35.685528,
+  "lon": 139.773417
+ },
+ {
+  "id": "wv:musashikoyamapalm",
+  "name": "Musashi-Koyama Palm",
+  "local": "武蔵小山商店街パルム",
+  "cat": "food",
+  "lat": 35.6203,
+  "lon": 139.7047
+ },
+ {
+  "id": "Q3915461",
+  "name": "Tobu Museum",
+  "local": "東武博物館",
+  "cat": "museum",
+  "lat": 35.723464,
+  "lon": 139.818985
+ },
+ {
+  "id": "Q11551063",
+  "name": "Edogawa Ward Natural Zoo",
+  "local": "江戸川区自然動物園",
+  "cat": "entertainment",
+  "lat": 35.671058,
+  "lon": 139.858454
+ },
+ {
+  "id": "Q3951945",
+  "name": "Waseda University Tsubouchi Memorial Theatre Museum",
+  "local": "早稲田大学坪内博士記念演劇博物館",
+  "cat": "museum",
+  "lat": 35.709951,
+  "lon": 139.719541
+ },
+ {
+  "id": "Q65941212",
+  "name": "Yayoi Kusama Museum",
+  "local": "草間彌生美術館",
+  "cat": "museum",
+  "lat": 35.703201,
+  "lon": 139.726484
+ },
+ {
+  "id": "Q3788646",
+  "name": "Machiko Hasegawa Museum",
+  "local": "長谷川町子美術館",
+  "cat": "museum",
+  "lat": 35.627983,
+  "lon": 139.643621
+ },
+ {
+  "id": "Q11610196",
+  "name": "Hinotonton Zoo (Hamura Zoo)",
+  "local": "羽村市動物公園",
+  "cat": "entertainment",
+  "lat": 35.767022,
+  "lon": 139.32891
+ },
+ {
+  "id": "Q17225229",
+  "name": "Postal Museum Japan",
+  "local": "郵政博物館",
+  "cat": "museum",
+  "lat": 35.710091,
+  "lon": 139.812658
+ },
+ {
+  "id": "Q11424081",
+  "name": "Tokyo Metro Museum",
+  "local": "地下鉄博物館",
+  "cat": "museum",
+  "lat": 35.663544,
+  "lon": 139.874213
+ },
+ {
+  "id": "Q1384780",
+  "name": "Tōgō Jinja",
+  "local": "東郷神社",
+  "cat": "religious",
+  "lat": 35.671535,
+  "lon": 139.706236
+ },
+ {
+  "id": "Q11629662",
+  "name": "Saigōyama Park",
+  "local": "西郷山公園",
+  "cat": "nature",
+  "lat": 35.650362,
+  "lon": 139.695893
+ },
+ {
+  "id": "Q11271822",
+  "name": "Chihiro Art Museum Tokyo",
+  "local": "ちひろ美術館・東京",
+  "cat": "museum",
+  "lat": 35.728478,
+  "lon": 139.605084
+ },
+ {
+  "id": "wv:iwasakisgansoshokuhinsampleya",
+  "name": "Iwasaki's Ganso Shokuhin Sample-ya",
+  "local": null,
+  "cat": "entertainment",
+  "lat": 35.7143,
+  "lon": 139.7898
+ },
+ {
+  "id": "Q4204321",
+  "name": "Chidorigafuchi Moat",
+  "local": "千鳥ヶ淵",
+  "cat": "nature",
+  "lat": 35.68979,
+  "lon": 139.74871
+ },
+ {
+  "id": "n4624069592",
+  "name": "Ishikawa Brewery",
+  "local": "石川酒造",
+  "cat": "food",
+  "lat": 35.718806,
+  "lon": 139.33214
+ },
+ {
+  "id": "Q6630114",
+  "name": "Sumida Park",
+  "local": "隅田公園",
+  "cat": "nature",
+  "lat": 35.710973,
+  "lon": 139.798681
+ },
+ {
+  "id": "Q11486046",
+  "name": "Fuchū Art Museum",
+  "local": "府中市美術館",
+  "cat": "museum",
+  "lat": 35.678834,
+  "lon": 139.492131
+ },
+ {
+  "id": "Q24862403",
+  "name": "Natsume Soseki Memorial Museum",
+  "local": "新宿区立漱石山房記念館",
+  "cat": "museum",
+  "lat": 35.703942,
+  "lon": 139.725453
+ },
+ {
+  "id": "Q1420043",
+  "name": "Shinjuku Ni-chōme",
+  "local": "新宿二丁目",
+  "cat": "neighborhood",
+  "lat": 35.69,
+  "lon": 139.706667
+ },
+ {
+  "id": "Q11396206",
+  "name": "Philatelic Museum",
+  "local": "切手の博物館",
+  "cat": "museum",
+  "lat": 35.718268,
+  "lon": 139.70578
+ },
+ {
+  "id": "Q11310533",
+  "name": "Joypolis",
+  "local": "ジョイポリス",
+  "cat": "entertainment",
+  "lat": 35.628681,
+  "lon": 139.775341
+ },
+ {
+  "id": "wv:kandayabusoba",
+  "name": "Kanda Yabu Soba",
+  "local": "神田藪蕎麦",
+  "cat": "food",
+  "lat": 35.69702,
+  "lon": 139.76867
+ },
+ {
+  "id": "Q606827",
+  "name": "Jindai Botanical Garden",
+  "local": "神代植物公園",
+  "cat": "nature",
+  "lat": 35.669285,
+  "lon": 139.550911
+ },
+ {
+  "id": "Q1193480",
+  "name": "St. Mary's Cathedral",
+  "local": "東京カテドラル聖マリア大聖堂",
+  "cat": "architecture",
+  "lat": 35.714278,
+  "lon": 139.72657
+ },
+ {
+  "id": "Q11608171",
+  "name": "Nishiarai Daishi",
+  "local": "總持寺",
+  "cat": "religious",
+  "lat": 35.779756,
+  "lon": 139.780645
+ },
+ {
+  "id": "Q4410434",
+  "name": "Mori Art Museum",
+  "local": "森美術館",
+  "cat": "museum",
+  "lat": 35.660432,
+  "lon": 139.729261
+ },
+ {
+  "id": "Q6631424",
+  "name": "Mogusaen Garden",
+  "local": "京王百草園",
+  "cat": "nature",
+  "lat": 35.654495,
+  "lon": 139.427165
+ },
+ {
+  "id": "Q10860225",
+  "name": "Inokashira Park Zoo",
+  "local": "井の頭自然文化園",
+  "cat": "entertainment",
+  "lat": 35.700884,
+  "lon": 139.571361
+ },
+ {
+  "id": "wv:musashinoartuniversitymuseumlibrary",
+  "name": "Musashino Art University Museum & Library",
+  "local": "武蔵野美術大学 美術館·図書館",
+  "cat": "museum",
+  "lat": 35.72611,
+  "lon": 139.4475
+ },
+ {
+  "id": "n6256032285",
+  "name": "Space Travelium TeNQ",
+  "local": "スペーストラベリウムテンキュー",
+  "cat": "entertainment",
+  "lat": 35.703488,
+  "lon": 139.751768
+ },
+ {
+  "id": "Q55522587",
+  "name": "Rokuya Great Buddha",
+  "local": "鹿野大仏",
+  "cat": "religious",
+  "lat": 35.746986,
+  "lon": 139.26281
+ },
+ {
+  "id": "Q99541117",
+  "name": "Kiyomizu Kannondō",
+  "local": "清水観音堂",
+  "cat": "religious",
+  "lat": 35.712729,
+  "lon": 139.77353
+ }
+]

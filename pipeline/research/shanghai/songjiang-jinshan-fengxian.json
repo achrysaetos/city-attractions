@@ -1,0 +1,618 @@
+{
+ "city": "shanghai",
+ "area": "songjiang-jinshan-fengxian",
+ "places": [
+  {
+   "id": "Q30191",
+   "verdict": "skip",
+   "skip": "judged not worth it: Fake English market town in Songjiang, mostly gated housing and wedding-photo backdrops with empty shops — a curiosity not worth the 30 km trip."
+  },
+  {
+   "id": "Q41841",
+   "verdict": "skip",
+   "dup": "Q11084700"
+  },
+  {
+   "id": "Q18595959",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: The Yuan-dynasty Songjiang Mosque in the old town is a quiet exterior look for history buffs already in Songjiang."
+  },
+  {
+   "id": "Q5443436",
+   "verdict": "gem",
+   "name": "Fengjing Ancient Town",
+   "local": "枫泾镇",
+   "cat": "neighborhood",
+   "why": "A canal town on the old Wu-Yue border with stone bridges, lanes and shops, known for Jinshan peasant painting and characteristic local foods.",
+   "do": [
+    "Ride a canal boat through the old town",
+    "Make folk handicrafts in the lanes",
+    "Eat pork trotter and Zhuangyuan cake specialties"
+   ],
+   "visit": "Half a day",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
+    "https://en.wikipedia.org/wiki/Fengjing"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q7495625",
+   "verdict": "worth",
+   "name": "Sheshan",
+   "local": "佘山",
+   "cat": "nature",
+   "why": "Two wooded hills, the higher a forest-park summit at 118 metres with a basilica and an old observatory, reached by paths and stairs.",
+   "do": [
+    "Climb West Sheshan forest paths to the summit",
+    "Walk shaded forest trails on both hills",
+    "Watch sunset from the summit after the climb"
+   ],
+   "best": "May, for the pilgrimage season",
+   "visit": "1–2 hours",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sheshan_Hill",
+    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q21817068",
+   "verdict": "worth",
+   "name": "Legoland Shanghai Resort",
+   "local": "上海乐高乐园",
+   "cat": "entertainment",
+   "why": "China's first Legoland, opened in July 2025 in Fengjing, with eight themed areas, more than 75 interactive attractions and a Miniland of Lego China.",
+   "do": [
+    "Try interactive rides and shows across eight areas",
+    "Ride the Big Lego Coaster with the family",
+    "See Lego replicas of China in Miniland"
+   ],
+   "visit": "Half a day",
+   "fee": "¥319–599 by date",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Legoland_Shanghai",
+    "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q136439846",
+   "verdict": "worth",
+   "name": "Sijing Night Market",
+   "local": "泗泾夜市",
+   "cat": "food",
+   "why": "Shanghai's largest open-air night market, with more than 100 stalls of regional street food near Sijing metro station.",
+   "do": [
+    "Eat stall to stall through 100 food stalls",
+    "Try grilled skewers, duck neck and barbecue",
+    "Sip rice wine and shaved ice between stalls"
+   ],
+   "best": "After 16:30, when stalls set up",
+   "visit": "1–2 hours",
+   "hours": "Daily 16:30–00:00; weekends to 02:00",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-PlanANightOut/20260611/02482adef79945c59420be335c9b99d3.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11076639",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Famous leaning pagoda on Tianma Shan in Songjiang — a fun curiosity and short hill walk if already in the Songjiang/Sheshan area, not a standalone trip."
+  },
+  {
+   "id": "Q2330137",
+   "verdict": "worth",
+   "name": "Sheshan Basilica",
+   "local": "佘山进教之佑圣母大殿",
+   "cat": "religious",
+   "why": "China's national Marian shrine, a 1930s granite basilica on West Sheshan with a bronze Madonna on the bell tower and a May pilgrimage tradition.",
+   "do": [
+    "Climb the Stations of the Cross path uphill",
+    "Look inside the granite basilica",
+    "See the bronze Madonna on the bell tower"
+   ],
+   "best": "May, when pilgrims gather",
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sheshan_Basilica",
+    "https://en.wikipedia.org/wiki/Sheshan_Hill"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q8075048",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Classical Songjiang pond garden; lovely, but only as part of a Songjiang day out."
+  },
+  {
+   "id": "wv:jinshanzuifishingvillage",
+   "verdict": "worth",
+   "name": "Jinshanzui Fishing Village",
+   "local": "金山嘴渔村",
+   "cat": "neighborhood",
+   "img": "金山卫老渔村 (8440176506).jpg",
+   "why": "A Hangzhou Bay fishing village described as Shanghai's last surviving coastal fishing village, with seafood, teahouses and small folk museums.",
+   "do": [
+    "Eat seafood-speciality dishes in the village",
+    "Drink tea in village teahouses",
+    "Visit the small fishery and folk museums"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
+    "https://en.wikipedia.org/wiki/Jinshan,_Shanghai"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q894641",
+   "verdict": "worth",
+   "name": "Shanghai Chenshan Botanical Garden",
+   "local": "上海辰山植物园",
+   "cat": "nature",
+   "why": "A 207-hectare botanical garden in the Sheshan resort, with more than 20 specialised gardens and seasonal flower shows through the year.",
+   "do": [
+    "Walk more than 20 specialised garden areas",
+    "Climb Chenshan hill inside the botanical garden",
+    "See Victoria water lilies flower at dusk"
+   ],
+   "best": "Late February to March for cherry blossom",
+   "visit": "Half a day",
+   "hours": "Mar–Oct 8:00–17:30; Nov–Feb 8:00–17:00",
+   "fee": "¥60",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-Parks/20240322/1964faa2a0e34379b090950cb6bb1857.html",
+    "https://www.smartshanghai.com/venue/12187/shanghai_chenshan_botanic_gardens",
+    "https://www.csnbgsh.cn/sites/chenshan2020/static/zhinan.ashx"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "w342886857",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q20062680",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Active Songjiang Buddhist temple for incense and a quiet look around; worth it only on a Songjiang day out."
+  },
+  {
+   "id": "Q109350983",
+   "verdict": "skip",
+   "dup": "Q18226437"
+  },
+  {
+   "id": "w394889609",
+   "verdict": "skip",
+   "skip": "judged not worth it: Artificial beach resort in Jinshan — crowded and far from the centre, with poor beach/water quality for a traveller seeking a real beach day."
+  },
+  {
+   "id": "Q11062663",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Long Ming-era old street in far-south Fengxian, fine only if you are already in Zhuanghang."
+  },
+  {
+   "id": "r20263193",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Large coastal forest park in Fengxian for cycling and walking; pleasant but a long haul for visitors."
+  },
+  {
+   "id": "w1434976390",
+   "verdict": "skip",
+   "skip": "ordinary country park"
+  },
+  {
+   "id": "Q11359584",
+   "verdict": "worth",
+   "name": "Shanghai Film Park",
+   "local": "车墩影视基地",
+   "cat": "entertainment",
+   "why": "A working film base recreating 1930s Nanjing Road, shikumen alleys and a steel bridge, where a live shoot may be under way.",
+   "do": [
+    "Ride the circular tram around the film sets",
+    "Walk the 1930s Nanjing Road and shikumen sets",
+    "Taste street snacks on the Nanjing Road set"
+   ],
+   "visit": "Half a day",
+   "tip": "Commercial filming is prohibited in the park.",
+   "hours": "8:30–16:30, entry to 15:30",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240528/732ccc77c52b4b1381dfcf54f27629fc.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:jinshanweiwarofresistanceheritagepark",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Sobering war memorial park at Jinshanwei, meaningful but a long way south for a general traveller."
+  },
+  {
+   "id": "w560752371",
+   "verdict": "skip",
+   "skip": "ordinary seaside park"
+  },
+  {
+   "id": "w507187182",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w421461218",
+   "verdict": "skip",
+   "skip": "ordinary urban forest park"
+  },
+  {
+   "id": "w1254098850",
+   "verdict": "skip",
+   "skip": "ordinary country park"
+  },
+  {
+   "id": "w1377740149",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Seasonal flower fields in far Jinshan, pretty in bloom season and empty of interest out of season."
+  },
+  {
+   "id": "w1249395118",
+   "verdict": "skip",
+   "skip": "ordinary country park"
+  },
+  {
+   "id": "w572137210",
+   "verdict": "skip",
+   "skip": "ordinary wetland park"
+  },
+  {
+   "id": "w413325154",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Big lakeside sculpture park in Songjiang, nice but not worth a special trip from central Shanghai."
+  },
+  {
+   "id": "Q41818",
+   "verdict": "skip",
+   "skip": "minor stone pillar"
+  },
+  {
+   "id": "w342893899",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "w528982793",
+   "verdict": "skip",
+   "skip": "park in Jinhai Lake complex"
+  },
+  {
+   "id": "w597720131",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Far south-Pudong agritourism garden and farm; only for families keen on picking your own, not a city sight."
+  },
+  {
+   "id": "w346466415",
+   "verdict": "skip",
+   "skip": "ordinary wetland park"
+  },
+  {
+   "id": "r16280606",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q56701198",
+   "verdict": "skip",
+   "skip": "scattered seawall remains"
+  },
+  {
+   "id": "Q10942310",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Fengxian's local-history museum in Nanqiao only merits a visit if already in far-south Fengxian."
+  },
+  {
+   "id": "w560752372",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "Q11104668",
+   "verdict": "skip",
+   "skip": "district museum, narrow interest"
+  },
+  {
+   "id": "w352707809",
+   "verdict": "skip",
+   "skip": "ordinary neighbourhood park"
+  },
+  {
+   "id": "wv:qingxioldstreet",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Old street in Nanqiao, Fengxian — a pleasant local stroll with snacks if already in Fengxian, but little that beats central old streets."
+  },
+  {
+   "id": "w1193266464",
+   "verdict": "skip",
+   "skip": "park in Jinhai Lake complex"
+  },
+  {
+   "id": "w571975492",
+   "verdict": "skip",
+   "skip": "judged not worth a detour: Small district museum in Zhujing, Jinshan, only if you are already exploring Jinshan."
+  },
+  {
+   "id": "wv:tenthousandbuddhapavilion",
+   "verdict": "skip",
+   "skip": "judged not worth it: Minor local Buddhist pavilion in far Fengxian with no visitor draw for a traveller."
+  },
+  {
+   "id": "n1440339470",
+   "verdict": "skip",
+   "skip": "small art museum"
+  },
+  {
+   "id": "wv:yuncaitangspa",
+   "verdict": "skip",
+   "skip": "commercial spa, not a visitor sight"
+  },
+  {
+   "id": "n10609321995",
+   "verdict": "skip",
+   "skip": "small specialised museum"
+  },
+  {
+   "id": "n11476145775",
+   "verdict": "skip",
+   "skip": "small private art museum"
+  },
+  {
+   "id": "n12645182252",
+   "verdict": "skip",
+   "skip": "ordinary old-town streets"
+  },
+  {
+   "id": "n13588860466",
+   "verdict": "skip",
+   "skip": "small academy museum"
+  },
+  {
+   "id": "n1440619978",
+   "verdict": "skip",
+   "skip": "planning exhibition hall"
+  },
+  {
+   "id": "w1198665076",
+   "verdict": "skip",
+   "skip": "not a visitor sight"
+  },
+  {
+   "id": "w1212781235",
+   "verdict": "skip",
+   "skip": "old-town streets, secondary to night market"
+  },
+  {
+   "id": "w1290653971",
+   "verdict": "skip",
+   "dup": "Q8075048"
+  },
+  {
+   "id": "w813033937",
+   "verdict": "skip",
+   "dup": "Q18226437"
+  },
+  {
+   "id": "w813033941",
+   "verdict": "skip",
+   "dup": "Q18226437"
+  },
+  {
+   "id": "n10264485381",
+   "verdict": "skip",
+   "skip": "industrial relic, narrow interest"
+  },
+  {
+   "id": null,
+   "verdict": "gem",
+   "name": "Jinshan Farmer Paintings Leisure Park",
+   "local": "金山农民画村",
+   "cat": "neighborhood",
+   "gcj": [
+    30.921557,
+    121.015719
+   ],
+   "coords": "https://gs.ctrip.com/html5/you/sight/shanghai2/49767.html",
+   "why": "Paintings are created and mounted by resident farmers in Zhonghong Village, where Jinshan peasant painting originated in Fengjing.",
+   "do": [
+    "Watch painters create and mount paintings",
+    "Browse certified original paintings for sale"
+   ],
+   "sources": [
+    "https://www.travelchinaguide.com/cityguides/shanghai/jinshan-district.htm",
+    "https://www.travelchinaguide.com/attraction/shanghai/fengjing-ancient-town.htm",
+    "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Zhangze Lamb Food Street",
+   "local": "张泽羊肉非遗街区",
+   "cat": "food",
+   "gcj": [
+    30.9270337,
+    121.2775238
+   ],
+   "coords": "https://you.ctrip.com/yougourmet/restdetail/Shanghai2/30959190.html",
+   "why": "Long-established eateries on Zhennan Road in Yexie serve Zhangze lamb cooked by inherited techniques, often with traditional shaojiu spirits.",
+   "do": [
+    "Eat braised Zhangze lamb at old local eateries",
+    "Taste lamb dishes with traditional shaojiu",
+    "Browse the lamb restaurants along Zhennan Road"
+   ],
+   "tip": "Recommended names include Fengtiaoyushun Mutton Restaurant and Xinming Barrel Mutton.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261209/e8759afdddf94eb982de1b58c9f2741c.html"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "qid": "Q16868448",
+   "verdict": "worth",
+   "name": "Playa Maya Water Park",
+   "local": "上海玛雅海滩水上公园",
+   "cat": "entertainment",
+   "lat": 31.096339,
+   "lon": 121.215071,
+   "coords": "https://www.wikidata.org/wiki/Q16868448",
+   "why": "More than 40 water attractions in Sheshan range from fast slides to calm play areas, with lights and performances on summer evenings.",
+   "do": [
+    "Ride water slides and drift attractions all day",
+    "Play in calm pools and slide areas",
+    "Watch evening lights and performances in summer"
+   ],
+   "best": "Summer evenings, when the park stays lit for shows",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20260812/e83f89099ae6432097bbfc0ddded3847.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%8E%9B%E9%9B%85%E6%B5%B7%E6%BB%A9%E6%B0%B4%E4%B8%8A%E5%85%AC%E5%9B%AD"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Chantilly Art Center",
+   "local": "香地艺术中心",
+   "cat": "museum",
+   "geocode": "香地艺术中心",
+   "why": "A renovated farmhouse art space in Chedun fields hosts rotating exhibitions and hands-on craft workshops along the Huangpu riverbank cycling route.",
+   "do": [
+    "Join hands-on craft workshops at the art center",
+    "Browse rotating exhibitions in a farmhouse gallery",
+    "Rest in reading nooks inside the art space"
+   ],
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20261119/f801a57f72c94dddb2bcccd33cce6bc6.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q18226437",
+   "verdict": "gem",
+   "name": "Guangfulin Cultural Relics Park",
+   "local": "广富林遗址",
+   "cat": "historic",
+   "why": "A 5,000-year-old settlement site, presented in lakeside museums that rise partly out of the water and in halls shaped like buried pottery.",
+   "do": [
+    "Explore relics in the Archaeological Museum",
+    "Walk into the partly submerged Cultural Museum",
+    "Visit temples and folk halls around the lakeside park"
+   ],
+   "visit": "Half a day",
+   "tip": "Allow half a day; the site and lakeside halls cover a large area.",
+   "hours": "9:00–17:00, entry to 16:30",
+   "sources": [
+    "https://www.lonelyplanet.com/points-of-interest/guangfulini-ancient-relics-park/1626611",
+    "https://english.shanghai.gov.cn/en-Parks/20240531/4574dec641a74faea2bba41381471b50.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q855246",
+   "verdict": "worth",
+   "name": "Shanghai Happy Valley",
+   "local": "上海欢乐谷",
+   "cat": "entertainment",
+   "why": "A large Songjiang theme park with seven themed areas, more than 100 attractions and major roller coasters including a diving coaster.",
+   "do": [
+    "Ride the Diving Coaster and Fireball wooden coaster",
+    "Watch circus and stunt shows in the themed zones",
+    "Play through seven themed amusement areas"
+   ],
+   "visit": "Half a day",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Happy_Valley_Shanghai",
+    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q11084700",
+   "verdict": "worth",
+   "name": "Fangta Park",
+   "local": "方塔园",
+   "cat": "nature",
+   "why": "A historic garden in old Songjiang assembling relocated halls, a carved Ming screen wall, an old stone bridge and a bamboo pavilion around the square pagoda.",
+   "do": [
+    "Stroll the historic garden around the square pagoda",
+    "See the carved brick screen wall and old halls",
+    "Cross the old stone bridge in the garden"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang",
+    "https://zh.wikipedia.org/wiki/%E6%96%B9%E5%A1%94%E5%9C%92"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q51844",
+   "verdict": "worth",
+   "name": "Donglin Temple",
+   "local": "东林寺",
+   "cat": "religious",
+   "why": "A rebuilt Guanyin temple in Zhujing whose hall holds a 27-metre thousand-armed Guanyin and a cloisonné Shancai statue, behind bronze doors with Buddha reliefs.",
+   "do": [
+    "See the thousand-armed Guanyin in the main hall",
+    "Toss coins to the copper fish in the courtyard",
+    "Look at bronze doors with Buddha reliefs"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Donglin_Temple_(Shanghai)",
+    "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:citybeach",
+   "verdict": "worth",
+   "name": "Jinshan City Beach",
+   "local": "金山城市沙滩",
+   "cat": "nature",
+   "img": "Jinshan City Beach,Shanghai.jpg",
+   "why": "A Hangzhou Bay beach strip in Jinshan with sand, a long walkway and summer sailing, boating and beach-sports events.",
+   "do": [
+    "Walk the 1.7-kilometre silver seaside walkway",
+    "Sail or ride a water bike in summer",
+    "Swim in the floating pool off the beach"
+   ],
+   "best": "Summer",
+   "visit": "Half a day",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
+    "https://en.wikipedia.org/wiki/Jinshan,_Shanghai"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q10886470",
+   "verdict": "worth",
+   "name": "Sheshan Observatory",
+   "local": "佘山天文台",
+   "cat": "museum",
+   "why": "A Jesuit observatory of about 1899 on West Sheshan, now a museum around one of China's oldest telescopes.",
+   "do": [
+    "See one of China's oldest telescopes",
+    "Read museum signs on early astronomy instruments"
+   ],
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sheshan_Observatory",
+    "https://en.wikipedia.org/wiki/Sheshan_Hill"
+   ],
+   "level": "look"
+  }
+ ]
+}

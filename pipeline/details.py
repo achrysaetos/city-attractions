@@ -72,6 +72,8 @@ def _key(name):
 
 
 def photo_file(p):
+    if p.research and p.research.get("img"):
+        return p.research["img"]
     if p.entity and p.entity["image"]:
         return p.entity["image"]
     t = p.osm_tags.get("wikimedia_commons", "")

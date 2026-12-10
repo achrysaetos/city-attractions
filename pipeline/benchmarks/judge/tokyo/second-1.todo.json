@@ -1,0 +1,555 @@
+[
+ {
+  "id": null,
+  "name": "Fussa Base Side Street",
+  "local": "福生ベースサイドストリート",
+  "cat": "neighborhood",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q3329572",
+  "name": "Yamatane Museum of Art",
+  "local": "山種美術館",
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": "Q11381448",
+  "name": "Denzū-in",
+  "local": "伝通院",
+  "cat": "religious",
+  "area": "bunkyo"
+ },
+ {
+  "id": null,
+  "name": "Nippori Fabric Town",
+  "local": "日暮里繊維街",
+  "cat": "neighborhood",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q2868748",
+  "name": "Atago Shrine",
+  "local": "愛宕神社",
+  "cat": "religious",
+  "area": "minato"
+ },
+ {
+  "id": "Q3571318",
+  "name": "Yabo Tenmangū",
+  "local": "谷保天満宮",
+  "cat": "religious",
+  "area": "tama-east"
+ },
+ {
+  "id": null,
+  "name": "Otome Road",
+  "local": "乙女ロード",
+  "cat": "neighborhood",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q6632026",
+  "name": "Yakushi-ike Park",
+  "local": "薬師池公園",
+  "cat": "nature",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "n4857120193",
+  "name": "Kadokawa Garden",
+  "local": "角川庭園",
+  "cat": "nature",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": "Q5307955",
+  "name": "National Hansen's Disease Museum",
+  "local": "国立ハンセン病資料館",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q11578302",
+  "name": "Machida City Museum of Graphic Arts",
+  "local": "町田市立国際版画美術館",
+  "cat": "museum",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q42312615",
+  "name": "Otonashi Water Park",
+  "local": "音無親水公園",
+  "cat": "nature",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11610224",
+  "name": "Hanegi Park",
+  "local": "羽根木公園",
+  "cat": "nature",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q10855424",
+  "name": "Science Museum",
+  "local": "科学技術館",
+  "cat": "museum",
+  "area": "chiyoda"
+ },
+ {
+  "id": "wv:asannoniwa",
+  "name": "A-san no niwa",
+  "local": "Aさんの庭",
+  "cat": "nature",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": null,
+  "name": "Jimbocho Theater",
+  "local": "神保町劇場",
+  "cat": "entertainment",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q55533542",
+  "name": "Jiyu Gakuen Myonichikan",
+  "local": "自由学園明日館",
+  "cat": "architecture",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q1710283",
+  "name": "Tokyo Mosque",
+  "local": "東京ジャーミイ",
+  "cat": "religious",
+  "area": "shibuya"
+ },
+ {
+  "id": "Q11401205",
+  "name": "Kita City Asukayama Museum",
+  "local": "北区飛鳥山博物館",
+  "cat": "museum",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q6630204",
+  "name": "Shiokaze Park",
+  "local": "潮風公園",
+  "cat": "nature",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "w57477608",
+  "name": "Kodaira Furusato Mura",
+  "local": "小平ふるさと村",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "w821539905",
+  "name": "SCAI The Bathhouse",
+  "local": "スカイ ザ バスハウス",
+  "cat": "museum",
+  "area": "taito"
+ },
+ {
+  "id": "Q5977267",
+  "name": "Sayama Prefectural Natural Park",
+  "local": "東京都立狭山自然公園",
+  "cat": "nature",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q28685888",
+  "name": "Ginza Six",
+  "local": "銀座シックス",
+  "cat": "view",
+  "area": "chuo"
+ },
+ {
+  "id": "n4554762389",
+  "name": "Takao Monkey Park and Wildflower Garden",
+  "local": "高尾山さる園・野草園",
+  "cat": "entertainment",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q1376701",
+  "name": "Yūrakuchō",
+  "local": "有楽町",
+  "cat": "neighborhood",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q11468823",
+  "name": "Yamamoto-tei",
+  "local": "山本亭",
+  "cat": "historic",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q11095134",
+  "name": "Suginami Animation Museum",
+  "local": "杉並アニメーションミュージアム",
+  "cat": "museum",
+  "area": "nakano-suginami"
+ },
+ {
+  "id": "Q1338856",
+  "name": "National Diet Building",
+  "local": "国会議事堂",
+  "cat": "architecture",
+  "area": "chiyoda"
+ },
+ {
+  "id": "n4579436893",
+  "name": "D47 Museum",
+  "local": null,
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": "n9210529918",
+  "name": "Seiko Museum Ginza",
+  "local": "セイコーミュージアム銀座",
+  "cat": "museum",
+  "area": "chuo"
+ },
+ {
+  "id": "Q3162465",
+  "name": "Higo Hosokawa Garden",
+  "local": "肥後細川庭園",
+  "cat": "nature",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q864700",
+  "name": "Mitsui Memorial Museum",
+  "local": "三井記念美術館",
+  "cat": "museum",
+  "area": "chuo"
+ },
+ {
+  "id": null,
+  "name": "Musashino Art University Museum & Library",
+  "local": "武蔵野美術大学 美術館·図書館",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q11271822",
+  "name": "Chihiro Art Museum Tokyo",
+  "local": "ちひろ美術館・東京",
+  "cat": "museum",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11271253",
+  "name": "Tobacco and Salt Museum",
+  "local": "たばこと塩の博物館",
+  "cat": "museum",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "Q871522",
+  "name": "Hatoyama Hall",
+  "local": "鳩山会館",
+  "cat": "architecture",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q7076776",
+  "name": "Mukōjima-Hyakkaen Garden",
+  "local": "向島百花園",
+  "cat": "nature",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "Q1038727",
+  "name": "Kasai Rinkai Park",
+  "local": "葛西臨海公園",
+  "cat": "nature",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": null,
+  "name": "Tokyo Stock Exchange",
+  "local": "東京証券取引所",
+  "cat": "museum",
+  "area": "chuo"
+ },
+ {
+  "id": "Q6587312",
+  "name": "Takahata Fudo Temple",
+  "local": "高幡不動尊金剛寺",
+  "cat": "religious",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "n1420786798",
+  "name": "Jidayuhori Park Folk House Garden",
+  "local": "次大夫堀公園民家園",
+  "cat": "historic",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q602942",
+  "name": "Sunshine 60",
+  "local": "サンシャイン60",
+  "cat": "view",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q3892314",
+  "name": "Setagaya Art Museum",
+  "local": "世田谷美術館",
+  "cat": "museum",
+  "area": "setagaya"
+ },
+ {
+  "id": "n1420789331",
+  "name": "Kushi-Kanzashi Museum",
+  "local": "櫛かんざし美術館",
+  "cat": "museum",
+  "area": "tama-west"
+ },
+ {
+  "id": "Q11527629",
+  "name": "Toyo University Inoue Enryo Memorial Museum",
+  "local": "東洋大学井上円了記念博物館",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q496733",
+  "name": "Baseball Hall of Fame and Museum",
+  "local": "野球殿堂",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q11608171",
+  "name": "Nishiarai Daishi",
+  "local": "總持寺",
+  "cat": "religious",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q2969389",
+  "name": "Hachiōji Castle",
+  "local": "八王子城",
+  "cat": "historic",
+  "area": "tama-south-west"
+ },
+ {
+  "id": null,
+  "name": "National Astronomical Observatory of Japan, Mitaka Campus",
+  "local": "国立天文台三鷹キャンパス",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q21018928",
+  "name": "Katsushika Shibamata Tora-san Museum",
+  "local": "葛飾柴又寅さん記念館",
+  "cat": "museum",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "n1420767886",
+  "name": "Kite Museum",
+  "local": "凧の博物館",
+  "cat": "museum",
+  "area": "chuo"
+ },
+ {
+  "id": null,
+  "name": "Edo Koji",
+  "local": "江戸小路",
+  "cat": "food",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "n1420787831",
+  "name": "Sumitomo Collection",
+  "local": "泉屋博古館東京",
+  "cat": "museum",
+  "area": "minato"
+ },
+ {
+  "id": "Q11249110",
+  "name": "Suntory Museum of Art",
+  "local": "サントリー美術館",
+  "cat": "museum",
+  "area": "minato"
+ },
+ {
+  "id": "Q3541303",
+  "name": "Mizumoto Park",
+  "local": "水元公園",
+  "cat": "nature",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": "Q3788883",
+  "name": "National Showa Memorial Museum",
+  "local": "昭和館",
+  "cat": "museum",
+  "area": "chiyoda"
+ },
+ {
+  "id": null,
+  "name": "Ikegami Baien",
+  "local": "池上梅園",
+  "cat": "nature",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": null,
+  "name": "Kitaro Chaya",
+  "local": "鬼太郎茶屋",
+  "cat": "museum",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q118114706",
+  "name": "Fukutoku Shrine",
+  "local": "福徳神社",
+  "cat": "religious",
+  "area": "chuo"
+ },
+ {
+  "id": "Q138537",
+  "name": "Sōya",
+  "local": "宗谷",
+  "cat": "museum",
+  "area": "sumida-koto"
+ },
+ {
+  "id": "Q11370077",
+  "name": "Kuhonbutsu Jōshin-ji",
+  "local": "九品仏浄真寺",
+  "cat": "religious",
+  "area": "setagaya"
+ },
+ {
+  "id": "Q11254595",
+  "name": "Shibusawa Memorial Museum",
+  "local": "渋沢史料館",
+  "cat": "museum",
+  "area": "toshima-kita-itabashi-nerima"
+ },
+ {
+  "id": "Q11359993",
+  "name": "Hebikubo Shrine",
+  "local": "蛇窪神社",
+  "cat": "religious",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q1150357",
+  "name": "Tokyo Midtown",
+  "local": "ミッドタウン・タワー",
+  "cat": "neighborhood",
+  "area": "minato"
+ },
+ {
+  "id": "Q11427321",
+  "name": "Horikiri Iris Garden",
+  "local": "堀切菖蒲園",
+  "cat": "nature",
+  "area": "arakawa-adachi-katsushika-edogawa"
+ },
+ {
+  "id": null,
+  "name": "Tsuru no Yu",
+  "local": "調布鶴の湯",
+  "cat": "entertainment",
+  "area": "tama-east"
+ },
+ {
+  "id": "Q3915469",
+  "name": "Watari Museum of Contemporary Art",
+  "local": "ワタリウム美術館",
+  "cat": "museum",
+  "area": "shibuya"
+ },
+ {
+  "id": "Q2660430",
+  "name": "Holy Resurrection Cathedral",
+  "local": "ニコライ堂",
+  "cat": "religious",
+  "area": "chiyoda"
+ },
+ {
+  "id": "Q11524018",
+  "name": "Tokyo Toy Museum",
+  "local": "東京おもちゃ美術館",
+  "cat": "museum",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q532302",
+  "name": "Kamata",
+  "local": "蒲田",
+  "cat": "neighborhood",
+  "area": "shinagawa-meguro-ota"
+ },
+ {
+  "id": "Q6631448",
+  "name": "Meiji Shrine Outer Garden",
+  "local": "明治神宮外苑",
+  "cat": "nature",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q728781",
+  "name": "Eisei Bunko Museum",
+  "local": "永青文庫",
+  "cat": "museum",
+  "area": "bunkyo"
+ },
+ {
+  "id": null,
+  "name": "Machida Onsen Roten Garden",
+  "local": "天然温泉ロテン・ガーデン",
+  "cat": "entertainment",
+  "area": "tama-south-west"
+ },
+ {
+  "id": "Q3503320",
+  "name": "Suitengū",
+  "local": "水天宮",
+  "cat": "religious",
+  "area": "chuo"
+ },
+ {
+  "id": "Q11579596",
+  "name": "Hakusan Shrine",
+  "local": "白山神社",
+  "cat": "religious",
+  "area": "bunkyo"
+ },
+ {
+  "id": "Q863044",
+  "name": "21_21 Design Sight",
+  "local": "草月美術館",
+  "cat": "museum",
+  "area": "minato"
+ },
+ {
+  "id": "Q24862403",
+  "name": "Natsume Soseki Memorial Museum",
+  "local": "新宿区立漱石山房記念館",
+  "cat": "museum",
+  "area": "shinjuku"
+ },
+ {
+  "id": "Q611678",
+  "name": "Ōkunitama Shrine",
+  "local": "大國魂神社",
+  "cat": "religious",
+  "area": "tama-east"
+ }
+]
