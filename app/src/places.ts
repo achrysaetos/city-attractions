@@ -89,6 +89,8 @@ function details(r: Row): Partial<Place> {
     if (v) out[k] = cleanText(v);
   }
   if (out.web && !/^https?:\/\//.test(out.web)) delete out.web;
+  const why = cleanWhy(str(r.why));
+  if (why) out.why = why;
   const ws = obj(r.whySrc), wsName = str(ws?.name), wsUrl = str(ws?.url);
   if (wsName && wsUrl) out.whySrc = { name: wsName, url: wsUrl };
   const ph = obj(r.photo), src = str(ph?.src), license = str(ph?.license), url = str(ph?.url), w = num(ph?.w), h = num(ph?.h);

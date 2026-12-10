@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import tokyoData from "../public/data/tokyo.json" with { type: "json" };
 
-type Row = { id: string; name: string; hours?: string };
+type Row = { id: string; name: string; hours?: string; why?: string };
 const places = tokyoData.places as Row[];
 const TOWER = places.find((p) => p.name === "Tokyo Tower")!;
 
@@ -34,6 +34,7 @@ test("the card leads with why, then the photo, then Directions and Share", async
   await page.goto(`/#/tokyo/${TOWER.id}`);
   const dialog = page.getByRole("dialog", { name: "Tokyo Tower" });
   await expect(dialog).toBeVisible({ timeout: 30_000 });
+  await expect(dialog.locator(".why")).toContainText(TOWER.why!);
   const order = await dialog.evaluate((el) => {
     const y = el.querySelector(".why")?.getBoundingClientRect().top ?? -1;
     const photo = el.querySelector(".photo")?.getBoundingClientRect().top ?? -1;

@@ -65,6 +65,13 @@ check("the pins file carries aka, so search is complete at first paint", () => {
   eq("tip" in pins.places[0], false, "card-only fields stay out of pins");
 });
 
+check("a place's why reaches its card through the pins and details split", () => {
+  const why = "Colonial-era banks line the west bank opposite the Pudong towers.";
+  const { pins, details } = splitCity({ places: [row({ why })] });
+  const merged = applyDetails(parseCityData("tokyo", pins), details);
+  eq(merged.places[0].why, why, "why after the details merge");
+});
+
 check("details merge parses the base rows once: untouched places keep identity", () => {
   const base = parseCityData("tokyo", { places: [row({}), row({ id: "QY", name: "Other Place" })] });
   const merged = applyDetails(base, { QX: { tip: "Arrive before the crowds." } });
