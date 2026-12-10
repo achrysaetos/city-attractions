@@ -3,11 +3,6 @@
  "area": "chongming",
  "places": [
   {
-   "id": "Q13714801",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Shanghai's biggest forest park on Chongming, a long excursion unless you are already on the island."
-  },
-  {
    "id": "Q287380",
    "verdict": "skip",
    "skip": "judged not worth a detour: Large rural Yangtze island; only pays off as a planned cycling or farm day trip, not a casual stop."
@@ -26,19 +21,9 @@
    ]
   },
   {
-   "id": "r13745975",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A 6.8-kilometre boardwalk through Chongming's west wetlands is pleasant on a Chongming trip, but Dongtan is the bigger draw."
-  },
-  {
    "id": "w451842931",
    "verdict": "skip",
    "skip": "judged not worth a detour: Huge free country park on Changxing Island; great for a cycling day trip, too far for a casual visit."
-  },
-  {
-   "id": "w412904907",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Wetland lake park on Chongming Island; only as part of a Chongming day trip."
   },
   {
    "id": "w1069602705",
@@ -135,6 +120,77 @@
     "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q13714801",
+   "verdict": "worth",
+   "name": "Dongping National Forest Park",
+   "local": "东平国家森林公园",
+   "cat": "nature",
+   "why": "Shanghai's largest planted forest covers 358 hectares with lakes, wisteria corridors and themed gardens set among dense woodland.",
+   "do": [
+    "Try plane rides and shark-reef battle boats",
+    "Barbecue and camp in the forest clearing",
+    "Meet deer, swans and peacocks on forest paths"
+   ],
+   "best": "Spring and autumn, for blossom and cooler forest walks",
+   "visit": "Half a day",
+   "tip": "Allow extra time for the long island bus journey from the city.",
+   "img": "Dongping_Na_Fo_Park_01.jpg",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Chongming",
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+    "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html",
+    "https://en.wikipedia.org/wiki/Dongping_National_Forest_Park"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "r13745975",
+   "verdict": "gem",
+   "name": "Xisha National Wetland Park",
+   "local": "西沙国家湿地公园",
+   "cat": "nature",
+   "why": "Boardwalks cross tidal flats and reed beds to a water forest of trees standing in shallow water, with sunset over the Yangtze.",
+   "do": [
+    "Walk boardwalks through reeds and tidal flats",
+    "Take a boat ride into the water forest",
+    "Watch sunset over the Yangtze from the shore"
+   ],
+   "best": "Late afternoon, for sunset over the Yangtze",
+   "visit": "2–3 hours",
+   "tip": "Check tide times; the park closes during spring tides.",
+   "img": "西沙湿地，崇明，上海 Chongming, ShangHai 06-04-13 - panoramio.jpg",
+   "sources": [
+    "https://www.smartshanghai.com/event/1-day-trip-chongming-island-xisha-wetland-hiking-and-water-forest-canoeing-at-chongming-island-shanghai-2026-06-28",
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "w412904907",
+   "verdict": "worth",
+   "name": "Mingzhu Lake Park",
+   "local": "明珠湖公园",
+   "cat": "nature",
+   "why": "A natural lake with woodland shores, boating and a daily release of wild geese over the water.",
+   "do": [
+    "Ride a boat from the northern pier",
+    "Watch the daily wild goose release",
+    "Feed the wild geese at the lake shore"
+   ],
+   "best": "Late morning, for the 10:30 goose release",
+   "visit": "1–2 hours",
+   "tip": "The goose release runs daily at 10:30 and 14:00.",
+   "img": "崇明岛明珠湖.jpg",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-ScenicSpots/20240314/3294f36e439c490ab68281be94786253.html",
+    "https://www.travelchinaguide.com/attraction/shanghai/chongming-island.htm",
+    "https://whlyj.sh.gov.cn/gqfc/20250905/f80dca5d203e421686b9ff975523c9ab.html"
+   ],
+   "level": "rich"
   }
  ]
 }

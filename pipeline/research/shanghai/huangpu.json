@@ -163,11 +163,6 @@
    "skip": "judged not worth it: Shanghai's largest working mosque — exterior architecture only for most visitors, not set up as a general tourist attraction."
   },
   {
-   "id": "Q41712",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small former-residence house museum near Fuxing Park; a pleasant 20-minute stop, not a destination."
-  },
-  {
    "id": "Q1078123",
    "verdict": "essential",
    "name": "People's Square",
@@ -327,16 +322,6 @@
    "skip": "look-only sight that 2 of the major guides feature"
   },
   {
-   "id": "Q3271039",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Upscale local shopping street for a stroll and cafes, but not an experience in itself."
-  },
-  {
-   "id": "Q10867765",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small free memorial house in the former French Concession, a minor add-on to a Sinan Road walk."
-  },
-  {
    "id": "Q7236419",
    "verdict": "essential",
    "name": "Power Station of Art",
@@ -363,11 +348,6 @@
    "id": "Q5470093",
    "verdict": "skip",
    "skip": "part of Waitanyuan"
-  },
-  {
-   "id": "Q779273",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Free People's Square museum of old Shanghai; a solid half-hour introduction, but exhibits only."
   },
   {
    "id": "Q1626937",
@@ -474,11 +454,6 @@
    "id": "Q10906635",
    "verdict": "skip",
    "dup": "Q579977"
-  },
-  {
-   "id": "Q5209879",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Tiny temple on a surviving stretch of old city wall, a fifteen-minute detour near Yu Garden."
   },
   {
    "id": "Q11140758",
@@ -629,11 +604,6 @@
    "id": "Q10377974",
    "verdict": "skip",
    "skip": "historic building facade"
-  },
-  {
-   "id": "Q10926155",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: 1932 Art Deco cinema on Huaihai Road; admire the facade, but it is just a working movie theatre inside."
   },
   {
    "id": "Q2384843",
@@ -1776,6 +1746,122 @@
     "https://www.openstreetmap.org/node/784179386"
    ],
    "level": "some"
+  },
+  {
+   "id": "Q41712",
+   "verdict": "worth",
+   "name": "Sun Yat-sen's Former Residence",
+   "local": "上海中山故居",
+   "cat": "museum",
+   "why": "House bought for Sun Yat-sen in 1918, where the founder of the Republic of China lived in Shanghai, open as a museum since 1961.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Tour Sun Yat-sen's former residence house",
+    "See displays on his Shanghai years"
+   ],
+   "best": "Weekday mornings",
+   "visit": "45 min",
+   "level": "some"
+  },
+  {
+   "id": "Q3271039",
+   "verdict": "worth",
+   "name": "Huaihai Road",
+   "local": "淮海路",
+   "cat": "neighborhood",
+   "why": "Former Avenue Joffre shopping street that locals favour over Nanjing Road, lined with plane trees and upscale stores.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/a0b2498d73b74b658da4f279ee3d3684.html"
+   ],
+   "do": [
+    "Stroll the plane-tree shopping street",
+    "Browse boutiques on the side streets"
+   ],
+   "best": "Late afternoon",
+   "visit": "1–2 hours",
+   "img": "Huaihai Road (M).JPG",
+   "level": "some"
+  },
+  {
+   "id": "Q10867765",
+   "verdict": "worth",
+   "name": "Zhou Enlai's Former Residence",
+   "local": "上海周公馆",
+   "cat": "historic",
+   "why": "1920s French-style house on Sinan Road that served as the Communist Party's Shanghai office in 1946, now a museum.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/French_Concession",
+    "https://zh.wikipedia.org/wiki/%E6%80%9D%E5%8D%97%E5%85%AC%E9%A6%86"
+   ],
+   "do": [
+    "Tour the 1946 party office house",
+    "See exhibits on his Shanghai negotiations"
+   ],
+   "visit": "45 min",
+   "level": "some"
+  },
+  {
+   "id": "Q779273",
+   "verdict": "worth",
+   "name": "Shanghai History Museum",
+   "local": "上海市历史博物馆",
+   "cat": "museum",
+   "why": "Museum in the 1934 Race Club clubhouse with an Opium War cannon and bronze lions once guarding HSBC on the Bund.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Huangpu",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai"
+   ],
+   "do": [
+    "Browse Shanghai history from 1843 to 1949",
+    "See the Opium War cannon",
+    "Find the HSBC bronze lions inside"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1–2 hours",
+   "tip": "Entrance is below the tower in the east building.",
+   "level": "some"
+  },
+  {
+   "id": "Q5209879",
+   "verdict": "worth",
+   "name": "Old City Wall (Dajing Pavilion)",
+   "local": "大境阁",
+   "cat": "historic",
+   "why": "Last preserved section of Shanghai's old city wall with the Dajing Pavilion, a rare survivor from the walled town.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Old_City",
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Climb to the Dajing Pavilion",
+    "Walk the surviving city wall section"
+   ],
+   "best": "Morning",
+   "visit": "30 min",
+   "tip": "It stands on Dajing Road near Dashijie metro.",
+   "level": "some"
+  },
+  {
+   "id": "Q10926155",
+   "verdict": "worth",
+   "name": "Cathay Theatre",
+   "local": "国泰电影院",
+   "cat": "architecture",
+   "why": "Art deco cinema from 1932 on Huaihai Road, called splendid among French Concession landmarks to seek out.",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/top-things-to-do-in-shanghai-china"
+   ],
+   "do": [
+    "Admire the art deco facade from Huaihai Road"
+   ],
+   "visit": "20 min",
+   "tip": "Best seen while strolling the east end of Huaihai Road.",
+   "img": "Cateay cinema of shanghai.jpg",
+   "level": "look"
   }
  ]
 }

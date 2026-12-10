@@ -88,11 +88,6 @@
    "level": "some"
   },
   {
-   "id": "Q11111537",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Xuhui park known for its rockery and locals practising tai chi and dancing — a pleasant neighbourhood breather, not a visitor sight."
-  },
-  {
    "id": "Q760271",
    "verdict": "skip",
    "skip": "road junction and shopping malls"
@@ -194,11 +189,6 @@
    "id": "Q1055130",
    "verdict": "skip",
    "skip": "minor local church"
-  },
-  {
-   "id": "Q15912151",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small crafts displays inside a lovely old French Club villa, a nice add-on to a Xuhui wander."
   },
   {
    "id": "Q85852944",
@@ -931,6 +921,71 @@
     "https://english.shanghai.gov.cn/en-HeritageZones/20240621/1045b154b8f34b64977155a8d9b67582.html"
    ],
    "level": "look"
+  },
+  {
+   "id": "Q11111537",
+   "verdict": "worth",
+   "name": "Guilin Park",
+   "local": "桂林公园",
+   "cat": "nature",
+   "why": "1929 garden that keeps traditional Chinese design in miniature: gates, pavilions, grottoes and curved paths around more than 1,000 osmanthus trees.",
+   "do": [
+    "Walk curved paths between gates and pavilions",
+    "See more than 1,000 osmanthus trees",
+    "Watch residents play Go and mahjong"
+   ],
+   "visit": "30 min",
+   "tip": "A good walk if nearby; Suzhou has grander historic gardens.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui",
+    "https://en.wikipedia.org/wiki/Guilin_Park"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q15912151",
+   "verdict": "worth",
+   "name": "Shanghai Museum of Arts and Crafts",
+   "local": "上海工艺美术博物馆",
+   "cat": "museum",
+   "why": "Ivory, jade and wood carvings, embroidered opera costumes and paper cutting fill a white French Neo-Renaissance mansion, with craft workshops upstairs.",
+   "do": [
+    "See the lacquer screen in the main hall",
+    "Look at gold-thread opera costumes",
+    "Watch artisans in third-floor workshops"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1 hour",
+   "tip": "The mansion at 79 Fenyang Road closes for a midday break.",
+   "hours": "9:00-11:30, 13:00-16:30; closed Mon",
+   "fee": "¥8",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240730/9a296c977b41481a8410642d36aaa9c3.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Xuhui"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q3179183",
+   "verdict": "worth",
+   "name": "Jinjiang Action Park",
+   "local": "锦江乐园",
+   "cat": "entertainment",
+   "lat": 31.141111,
+   "lon": 121.403611,
+   "coords": "https://www.wikidata.org/wiki/Q3179183",
+   "img": "Shanghai Ferris Wheel - 2007.JPG",
+   "why": "Amusement park in the southern French Concession area with a large Ferris wheel giving views over much of the city.",
+   "do": [
+    "Ride the large Ferris wheel",
+    "Walk the amusement park grounds"
+   ],
+   "visit": "2–3 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai"
+   ],
+   "level": "rich"
   }
  ]
 }

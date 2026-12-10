@@ -28,11 +28,6 @@
    "level": "rich"
   },
   {
-   "id": "Q3182046",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Large zoo with pandas, but cramped enclosures make it a family day out rather than a Shanghai must-do."
-  },
-  {
    "id": "Q23817",
    "verdict": "essential",
    "name": "M50 Art District",
@@ -53,11 +48,6 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Putuo"
    ],
    "level": "rich"
-  },
-  {
-   "id": "Q15046355",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A lakeside park in Putuo good for a paddle-boat hour, ordinary unless already in Changfeng."
   },
   {
    "id": "Q2324031",
@@ -181,11 +171,6 @@
    "id": "w1370908745",
    "verdict": "skip",
    "skip": "Ordinary neighbourhood park"
-  },
-  {
-   "id": "Q56051945",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A respected Changning museum of Liu Haisu and Hai School painting, worth it for modern Chinese art fans rather than general travellers."
   },
   {
    "id": "w1064509477",
@@ -621,6 +606,95 @@
     "https://lepetitjournal.com/shanghai/mon-shanghai-que-trouver-changning-394449"
    ],
    "level": "rich"
+  },
+  {
+   "id": "Q3182046",
+   "verdict": "worth",
+   "name": "Shanghai Zoo",
+   "local": "上海动物园",
+   "cat": "entertainment",
+   "why": "Tree-shaded former golf-course grounds hold pandas, big cats and a Swan Lake bird area, with room to walk between enclosures.",
+   "do": [
+    "See giant pandas, red pandas and big cats",
+    "Walk the shaded grounds between enclosures",
+    "Watch birds around Swan Lake"
+   ],
+   "visit": "Half a day",
+   "tip": "Allow plenty of walking time; the grounds are spacious.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Changning",
+    "https://en.wikipedia.org/wiki/Shanghai_Zoo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q15046355",
+   "verdict": "worth",
+   "name": "Changfeng Park",
+   "local": "长风公园",
+   "cat": "nature",
+   "why": "Yinchu Lake and man-made Tiebi Hill shape a large landscaped park on the Suzhou Creek side of Putuo.",
+   "do": [
+    "Climb Tiebi Hill above Yinchu Lake",
+    "Take a boat out on the lake",
+    "Picnic on the lawns under the trees"
+   ],
+   "visit": "2–3 hours",
+   "tip": "The aquarium entrance is inside the park at Gate 4.",
+   "hours": "Apr–Oct 5:00–21:30; Nov–Mar 6:00–21:30",
+   "fee": "Free",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changfeng_Park",
+    "https://www.shpt.gov.cn/zhengwu/kpgz-kwzdgz/2024/105/158387.html",
+    "https://www.shpt.gov.cn/wlj-zfbm/syxxcx-wlj/20190828/436164.html",
+    "https://en.wikivoyage.org/wiki/Shanghai/Putuo"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q56051945",
+   "verdict": "worth",
+   "name": "Liu Haisu Art Museum",
+   "local": "刘海粟美术馆",
+   "cat": "museum",
+   "why": "China's first provincial-level art museum named for a person, devoted to modern art educator Liu Haisu and his donated works.",
+   "do": [
+    "Browse Liu Haisu paintings from his donated collection",
+    "See rotating exhibitions by young artists"
+   ],
+   "visit": "1–2 hours",
+   "tip": "Entry stops at 16:30 and the museum closes on Mondays except holidays.",
+   "hours": "9:00–17:00; closed Mon except holidays",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-MuseumsGalleries/20231220/b89f0a4f93884909b8d02384661c4efc.html",
+    "https://english.shanghai.gov.cn/en-CityTour/20240625/6ade9f55107f4292a915b798da64a59f.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "qid": "Q116985598",
+   "verdict": "gem",
+   "name": "Tian'an 1000 Trees",
+   "local": "天安千树",
+   "cat": "architecture",
+   "lat": 31.25093,
+   "lon": 121.44077,
+   "coords": "https://www.wikidata.org/wiki/Q116985598",
+   "img": "1000 Trees 04.jpg",
+   "why": "A Heatherwick building covered in trees on the former Fuxin flour mill site, with a riverside walkway along Suzhou Creek.",
+   "do": [
+    "Walk the 900-metre riverside walkway",
+    "View the planted towers from across Suzhou Creek",
+    "Continue east along the creek to M50"
+   ],
+   "visit": "1 hour",
+   "tip": "M50 lies up Moganshan Road from this site.",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250605/daf28cf549cd4daf891ee12f19cd63c4.html",
+    "https://www.shanghai.gov.cn/nw17239/20260928/b7e4fcd79c274fb7b95a88f2cfe662df.html"
+   ],
+   "level": "some"
   }
  ]
 }

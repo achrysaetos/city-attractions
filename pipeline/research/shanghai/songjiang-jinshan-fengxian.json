@@ -77,11 +77,6 @@
    "level": "rich"
   },
   {
-   "id": "Q11084700",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Classical garden around a Song-dynasty square pagoda in Songjiang; nice, but a trek for one park."
-  },
-  {
    "id": "Q136439846",
    "verdict": "worth",
    "name": "Sijing Night Market",
@@ -105,11 +100,6 @@
    "id": "Q11076639",
    "verdict": "skip",
    "skip": "judged not worth a detour: Famous leaning pagoda on Tianma Shan in Songjiang — a fun curiosity and short hill walk if already in the Songjiang/Sheshan area, not a standalone trip."
-  },
-  {
-   "id": "Q51844",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Active Guanyin pilgrimage temple in far Jinshan, mainly for Buddhist devotees or a Jinshan outing."
   },
   {
    "id": "Q2330137",
@@ -200,11 +190,6 @@
    "skip": "judged not worth it: Artificial beach resort in Jinshan — crowded and far from the centre, with poor beach/water quality for a traveller seeking a real beach day."
   },
   {
-   "id": "wv:citybeach",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Artificial sand beach in far Jinshan for family paddling and sand play; seasonal, not a sea-swimming beach."
-  },
-  {
    "id": "Q11062663",
    "verdict": "skip",
    "skip": "judged not worth a detour: Long Ming-era old street in far-south Fengxian, fine only if you are already in Zhuanghang."
@@ -213,11 +198,6 @@
    "id": "r20263193",
    "verdict": "skip",
    "skip": "judged not worth a detour: Large coastal forest park in Fengxian for cycling and walking; pleasant but a long haul for visitors."
-  },
-  {
-   "id": "Q10886470",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Historic Jesuit observatory and small museum on Sheshan hill; niche, and best paired with Sheshan park."
   },
   {
    "id": "w1434976390",
@@ -556,6 +536,83 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
    ],
    "level": "rich"
+  },
+  {
+   "id": "Q11084700",
+   "verdict": "worth",
+   "name": "Fangta Park",
+   "local": "方塔园",
+   "cat": "nature",
+   "why": "A historic garden in old Songjiang assembling relocated halls, a carved Ming screen wall, an old stone bridge and a bamboo pavilion around the square pagoda.",
+   "do": [
+    "Stroll the historic garden around the square pagoda",
+    "See the carved brick screen wall and old halls",
+    "Cross the old stone bridge in the garden"
+   ],
+   "visit": "1–2 hours",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Songjiang",
+    "https://zh.wikipedia.org/wiki/%E6%96%B9%E5%A1%94%E5%9C%92"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q51844",
+   "verdict": "worth",
+   "name": "Donglin Temple",
+   "local": "东林寺",
+   "cat": "religious",
+   "why": "A rebuilt Guanyin temple in Zhujing whose hall holds a 27-metre thousand-armed Guanyin and a cloisonné Shancai statue, behind bronze doors with Buddha reliefs.",
+   "do": [
+    "See the thousand-armed Guanyin in the main hall",
+    "Toss coins to the copper fish in the courtyard",
+    "Look at bronze doors with Buddha reliefs"
+   ],
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Donglin_Temple_(Shanghai)",
+    "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:citybeach",
+   "verdict": "worth",
+   "name": "Jinshan City Beach",
+   "local": "金山城市沙滩",
+   "cat": "nature",
+   "img": "Jinshan City Beach,Shanghai.jpg",
+   "why": "A Hangzhou Bay beach strip in Jinshan with sand, a long walkway and summer sailing, boating and beach-sports events.",
+   "do": [
+    "Walk the 1.7-kilometre silver seaside walkway",
+    "Sail or ride a water bike in summer",
+    "Swim in the floating pool off the beach"
+   ],
+   "best": "Summer",
+   "visit": "Half a day",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jinshan",
+    "https://en.wikipedia.org/wiki/Jinshan,_Shanghai"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q10886470",
+   "verdict": "worth",
+   "name": "Sheshan Observatory",
+   "local": "佘山天文台",
+   "cat": "museum",
+   "why": "A Jesuit observatory of about 1899 on West Sheshan, now a museum around one of China's oldest telescopes.",
+   "do": [
+    "See one of China's oldest telescopes",
+    "Read museum signs on early astronomy instruments"
+   ],
+   "visit": "30 min–1 hour",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sheshan_Observatory",
+    "https://en.wikipedia.org/wiki/Sheshan_Hill"
+   ],
+   "level": "look"
   }
  ]
 }

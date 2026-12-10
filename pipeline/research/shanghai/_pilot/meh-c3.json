@@ -1,0 +1,512 @@
+[
+  {
+    "id": "Q10934825",
+    "name": "Daning Tulip Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Zhabei"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q23812",
+    "name": "Park Hotel Shanghai",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/park-hotel/1411221"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w100676642",
+    "name": "Minhang Sports Park",
+    "publishers": [
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/cityguides/shanghai/minhang-district.htm"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-Parks/20250224/9b7ac41b072a42afaeaa055348688923.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w413325154",
+    "name": "Yuehu Sculpture Park",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w236803059",
+    "name": "Shanghai Auto Expo Park",
+    "publishers": [
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-Parks/20240403/1cd53072c0ae4786b5c5e41c709db139.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q30991",
+    "name": "Great World",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/great-world/1096009"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q17370521",
+    "name": "1927 Lu Xun and Uchiyama Bookstore",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q8075048",
+    "name": "Zuibai Pond Garden",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Songjiang"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q13714801",
+    "name": "Dongping National Forest Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Chongming"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/appreciating-flowers/dongping-national-forest-park-677883/"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-Parks/20231205/04d10f6fc4344198b24e63173cbb567b.html"
+      },
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Things_to_Do/67915/The-best-things-to-do-on-Chongming-Island.html"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "wv:shouantempleandjinaohill",
+    "name": "Shou'an Temple and Jin'ao Hill",
+    "publishers": [
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20250317/2b92a6519c0e4febae732b6d7c264a86.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "n4719781191",
+    "name": "Xinchang Ancient Town",
+    "publishers": [
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20250318/f507cab513b84c8b96b4594e00ebe7fb.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q20062680",
+    "name": "Xilin Chan Temple",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q16858547",
+    "name": "World Expo Museum",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/world-expo-museum/1573441"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20231230/520f329a4a1746618b637f701daa7287.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:qinhuangdaoroadcruiseterminal",
+    "name": "Qinhuangdao Road Cruise Terminal",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/huangpu-river-cruise-terminal/qinhuangdao-road-cruise-terminal-630810/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q11139200",
+    "name": "Chenxiang Ge Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Old_City"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/chenxiangge-monastery/369481"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q25112750",
+    "name": "Jing'an Sculpture Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jing'an"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/jingan-sculpture-park/1538621"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q6802124",
+    "name": "Xujiahui Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q15952046",
+    "name": "Minhang Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240726/914b1e401c4a4432925225e23fff0b99.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/wire/arts/far-out-minhang-becoming-cultural-destination-with-two-new-museums"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q10868112",
+    "name": "Former Residence of Lu Xun",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/lu-xun-former-residence/369503"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/revolutionary-venues/the-former-residence-of-lu-xun%E2%80%94permanent-exhibition-974422/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10942310",
+    "name": "Fengxian Museum",
+    "publishers": [
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240524/f313b761067c4d9ab6e757ecedd0c848.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q25103981",
+    "name": "Shanghai Aerospace Enthusiasts Center",
+    "publishers": [
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240726/a3551b3345854d4a8ba9200c3c496129.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q105062173",
+    "name": "Pujiang Country Park",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/country-park/shanghai-pujiang-country-park-scenic-area-693278/"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-Parks/20240617/c0ab806056be4b568571ac0877793a9b.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q10867963",
+    "name": "Shanghai Songhu Memorial Hall for the War of Resistance Against Japanese Aggression",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Baoshan"
+      },
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/revolutionary-memorial-site/shanghai-songhu-memorial-hall-for-the-war-of-resistance-against-japanese-aggression-740382/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q97189415",
+    "name": "Malu Grape Theme Park",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/star-rated-park/malu-grape-theme-park-124145/"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q3481394",
+    "name": "Shanghai Exhibition Centre",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jing'an"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/shanghai-exhibition-centre/369593"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:chuanshaancienttown",
+    "name": "Chuansha Ancient Town",
+    "publishers": [
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20250304/e848c1887db84552a3e148ee57ef0d66.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q1088040",
+    "name": "Huangpu Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/huangpu-park/369495"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:jinshanweiwarofresistanceheritagepark",
+    "name": "Jinshanwei War of Resistance Heritage Park",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jinshan"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q63170470",
+    "name": "Yuanjin Temple",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/yuanjin-buddhist-temple/1441063"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:victorycinema",
+    "name": "Victory Cinema",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q80813",
+    "name": "Jinmao Tower",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/jinmao-tower/369133"
+      },
+      {
+        "name": "TravelChinaGuide",
+        "url": "https://www.travelchinaguide.com/attraction/shanghai/jinmao.htm"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/0a220990815641668ef99a1490875a24.html"
+      },
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/articles/activities/jinmao-tower-skywalk-experience"
+      }
+    ],
+    "keep": true
+  },
+  {
+    "id": "Q23890",
+    "name": "Paramount Ballroom",
+    "publishers": [
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/paramount-ballroom/369633"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w1017022247",
+    "name": "Lotus Expo Garden",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "Q66737968",
+    "name": "Jinhai Lake",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:juqiantiquemarket",
+    "name": "Ju Qi Antique Market",
+    "publishers": [
+      {
+        "name": "SmartShanghai",
+        "url": "https://www.smartshanghai.com/articles/shanghai-life/searching-for-tomb-raiders-at-the-ju-qi-antique-market"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "w424580488",
+    "name": "Yanping Road",
+    "publishers": [
+      {
+        "name": "Time Out Shanghai",
+        "url": "https://www.timeoutshanghai.com/features/Things_to_Do-Shanghai_walks/105524/10-great-gems-on-Yanping-Road.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "Q15897605",
+    "name": "Chongming Confucian Temple",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "wv:peninsula1919",
+    "name": "Peninsula 1919",
+    "publishers": [
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20250318/d33c48c7cd8e4ac29a740c2d9849424f.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:antingoldstreet",
+    "name": "Anting Old Street",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-ScenicSpots/20250318/fef76806e2fe4cad9c6375fa4e388fe1.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:huazhengriversidewalk",
+    "name": "Huazheng Riverside Walk",
+    "publishers": [],
+    "keep": false
+  },
+  {
+    "id": "w451842931",
+    "name": "Changxing Island Country Park",
+    "publishers": [
+      {
+        "name": "Meet in Shanghai",
+        "url": "https://www.meet-in-shanghai.net/en/country-park/shanghai-changxing-island-country-park-867294/"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-Parks/20240617/90ea72e19c67488d9003327f0ed8b104.html"
+      }
+    ],
+    "keep": false
+  },
+  {
+    "id": "wv:qingpumuseum",
+    "name": "Qingpu Museum",
+    "publishers": [
+      {
+        "name": "Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Shanghai/Qingpu"
+      },
+      {
+        "name": "english.shanghai.gov.cn",
+        "url": "https://english.shanghai.gov.cn/en-MuseumsGalleries/20240722/f2a3c3249fc8401091a37efb14144924.html"
+      }
+    ],
+    "keep": false
+  }
+]

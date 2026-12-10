@@ -66,11 +66,6 @@
    "level": "some"
   },
   {
-   "id": "Q80813",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Iconic Lujiazui tower, but its 88th-floor deck is just a view platform — Shanghai Tower and the North Bund give better skyline payoffs."
-  },
-  {
    "id": "Q855376",
    "verdict": "worth",
    "name": "Shanghai Science and Technology Museum",
@@ -348,11 +343,6 @@
    "id": "Q770149",
    "verdict": "skip",
    "skip": "arena, entry for events only"
-  },
-  {
-   "id": "Q23825",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Major Pudong concert/performance venue — go only for a specific show you are booked for, as the building alone is not a sight."
   },
   {
    "id": "Q1365598",
@@ -877,6 +867,44 @@
    ],
    "visit": "15 min",
    "level": "look"
+  },
+  {
+   "id": "Q80813",
+   "verdict": "worth",
+   "name": "Jinmao Tower",
+   "local": "金茂大厦",
+   "cat": "view",
+   "why": "An 88-floor tower with a 31-storey atrium, an 88th-floor deck and an outdoor skywalk 340 metres above the street.",
+   "do": [
+    "Walk the outdoor skywalk on the 88th floor",
+    "Use the 88th-floor observation deck",
+    "Drink at Cloud 9 on floor 87"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://english.shanghai.gov.cn/en-CityTour/20250530/b8fbbd2155c4468bab9b363a5e6c566a.html"
+   ],
+   "visit": "1 hour",
+   "level": "some"
+  },
+  {
+   "id": "Q23825",
+   "verdict": "worth",
+   "name": "Oriental Art Center",
+   "local": "上海东方艺术中心",
+   "cat": "entertainment",
+   "why": "Five glass petal halls shaped like a butterfly orchid rise off Century Avenue, housing concert and opera halls plus an antique music box gallery.",
+   "do": [
+    "Visit the antique music box and automata gallery",
+    "Watch a concert in the petal-shaped halls",
+    "Enter the exhibition hall on the second floor"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Pudong",
+    "https://www.meet-in-shanghai.net/en/100-recommended-tourist-attractions-in-shanghai",
+    "https://en.wikipedia.org/wiki/Oriental_Art_Center"
+   ],
+   "level": "some"
   }
  ]
 }

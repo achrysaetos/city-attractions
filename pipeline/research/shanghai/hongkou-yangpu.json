@@ -235,11 +235,6 @@
    "skip": "Pocket neighbourhood park"
   },
   {
-   "id": "Q55753050",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Former cotton mill turned fashion and outlet district by the river in Yangpu; shopping filler, not a sight."
-  },
-  {
    "id": "Q27826653",
    "verdict": "skip",
    "skip": "Ordinary neighbourhood park"
@@ -632,6 +627,46 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250523/c69d722267b64663a6082c3e5e4ada7f.html"
    ],
    "level": "look"
+  },
+  {
+   "id": "Q55753050",
+   "verdict": "worth",
+   "name": "Shanghai International Fashion Center",
+   "local": "上海国际时尚中心",
+   "cat": "historic",
+   "why": "The largest sawtooth-roof factory halls in Shanghai, built for a textile mill in the 1920s and 1930s, now hold fashion shops by the river.",
+   "do": [
+    "Walk the sawtooth-roof factory halls",
+    "Browse the fashion outlets in the mill",
+    "Stroll the 300-metre riverside frontage"
+   ],
+   "visit": "1-2 hours",
+   "sources": [
+    "https://english.shanghai.gov.cn/en-CityTour/20250325/100ec92cb0ba4c36b24c5af1d2564715.html",
+    "https://www.shyp.gov.cn/shypq/myyp/20250314/476077.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": null,
+   "verdict": "worth",
+   "name": "Xiahai Temple",
+   "local": "下海庙",
+   "cat": "religious",
+   "img": "上海下海庙.jpg",
+   "why": "Yellow-walled fishermen's temple to the sea goddess, now a quiet Buddhist temple with a koi pond and vegetarian restaurant beside the old Jewish quarter.",
+   "do": [
+    "Burn incense in the front and back halls",
+    "Feed the koi in the release pond",
+    "Eat vegetarian dishes beside the temple"
+   ],
+   "visit": "1 hour",
+   "geocode": "下海庙",
+   "sources": [
+    "https://www.travelchinaguide.com/attraction/shanghai/famous-temples.htm",
+    "https://www.smartshanghai.com/listings/travelsightseeing/sightseeing/?page=2"
+   ],
+   "level": "rich"
   }
  ]
 }

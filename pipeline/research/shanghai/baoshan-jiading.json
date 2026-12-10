@@ -3,11 +3,6 @@
  "area": "baoshan-jiading",
  "places": [
   {
-   "id": "Q171358",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: F1/WEC circuit in Jiading — exciting only on race weekends or a track experience day; most days it is grandstands far from town."
-  },
-  {
    "id": "Q866006",
    "verdict": "gem",
    "name": "Nanxiang Old Town",
@@ -74,19 +69,9 @@
    "skip": "judged not worth a detour: Peaceful Yangtze-side memorial park in Baoshan; meaningful for 1937 history buffs, but far and quiet for general travellers."
   },
   {
-   "id": "Q10923985",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Well-preserved Confucius temple in Jiading old town, a minor sight unless you are exploring Jiading."
-  },
-  {
    "id": "Q17370498",
    "verdict": "skip",
    "skip": "look-only sight that 2 of the major guides feature"
-  },
-  {
-   "id": "Q17023426",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Riverside wetland and forest park at Wusongkou with fort ruins and Yangtze views — nice if already at Baoshan's north tip, a long haul for a park walk."
   },
   {
    "id": "Q15877669",
@@ -427,6 +412,72 @@
     "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
     "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
     "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q171358",
+   "verdict": "worth",
+   "name": "Shanghai International Circuit",
+   "local": "上海国际赛车场",
+   "cat": "entertainment",
+   "why": "The Chinese Grand Prix track shaped like the character for Shanghai, open for tours and karting between race events.",
+   "do": [
+    "Tour the grandstand, podium and control room",
+    "Drive a kart on the SIC Karting Land circuit",
+    "Test-drive a Porsche at the experience centre"
+   ],
+   "best": "Race weekends, or weekdays outside events",
+   "visit": "Half a day",
+   "tip": "Tours and karting close on Mondays and during events.",
+   "hours": "Tue–Sun 9:00–17:00; closed Mon and during events",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://english.shanghai.gov.cn/en-CityTour/20250320/ad1d6a13b8c14018ba3cb1798f6bbeb6.html",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9B%BD%E9%99%85%E8%B5%9B%E8%BD%A6%E5%9C%BA"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q10923985",
+   "verdict": "worth",
+   "name": "Jiading Confucius Temple",
+   "local": "嘉定孔庙",
+   "cat": "religious",
+   "why": "A well-preserved county Confucius temple dating to 1219, now holding a museum of the imperial examination system.",
+   "do": [
+    "Pass the Lingxing Gate and Panchi Bridge",
+    "See the Dacheng Hall and examination museum halls",
+    "Walk the axis from Lingxing Gate to Dacheng Hall"
+   ],
+   "best": "Weekday mornings",
+   "visit": "1 hour",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jiading",
+    "https://whlyj.sh.gov.cn/gqfc/20260123/8fa6f613c9ca4c4f91989367ba718a17.html",
+    "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9bb1002c44f445618c5ec36a0c6239df"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q17023426",
+   "verdict": "worth",
+   "name": "Wusong Paotaiwan National Wetland Park",
+   "local": "吴淞炮台湾湿地森林公园",
+   "cat": "nature",
+   "img": "Baoshan, Shanghai, China - panoramio (2).jpg",
+   "why": "A Qing coastal fort turned wetland park at the Yangtze mouth, with tidal flats and views across the river confluence.",
+   "do": [
+    "Walk the 2-kilometre riverfront path",
+    "See fort relics and the slag-pit garden",
+    "Watch Yangtze water meet Huangpu River water"
+   ],
+   "best": "Late afternoon for river light",
+   "visit": "1–2 hours",
+   "tip": "Allow time for the Yangtze Estuary museum in the park.",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Baoshan",
+    "https://www.shanghai.gov.cn/nw17239/20261116/fa1c919cdcfe47c296b36206774acbfb.html"
    ],
    "level": "some"
   }

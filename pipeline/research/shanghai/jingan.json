@@ -25,11 +25,6 @@
    "level": "some"
   },
   {
-   "id": "Q6202198",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A tiny park opposite Jing'an Temple where older locals gather, a two-minute look rather than a destination."
-  },
-  {
    "id": "Q10925316",
    "verdict": "gem",
    "name": "Sihang Warehouse",
@@ -255,11 +250,6 @@
    "id": "w51964858",
    "verdict": "skip",
    "skip": "ordinary neighbourhood park"
-  },
-  {
-   "id": "wv:formerresidenceofchairmanmaotsetung",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Mao's 1920 lodgings survive as a lone two-storey house by Jing'an Kerry Centre, a passing glance rather than a visit."
   },
   {
    "id": "n12074779376",
@@ -585,6 +575,44 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Moller_Villa",
     "https://english.jingan.gov.cn/fw/003006/foreign-singledetail.html"
+   ],
+   "level": "look"
+  },
+  {
+   "id": "Q6202198",
+   "verdict": "worth",
+   "name": "Jing'an Park",
+   "local": "静安公园",
+   "cat": "nature",
+   "why": "Shaded park opposite the temple on the former Bubbling Well Road Cemetery, with a pond, pavilion and residents dancing and playing xiangqi.",
+   "do": [
+    "Stroll past the pond and pavilion",
+    "Watch older residents dancing in the park",
+    "Find xiangqi games in the south-east corner"
+   ],
+   "visit": "30 min",
+   "sources": [
+    "https://www.lonelyplanet.com/points-of-interest/jingan-park/1537629",
+    "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "wv:formerresidenceofchairmanmaotsetung",
+   "verdict": "worth",
+   "name": "Former Residence of Mao Zedong (1920)",
+   "local": "1920年毛泽东寓所旧址",
+   "cat": "historic",
+   "img": "Mao Zedong former residence (circa. 1920) in Jing'an, Shanghai.jpg",
+   "why": "Two-storey house at 63 Anyi Road where Mao Zedong lived from May to July 1920, now standing alone among high-rises beside Jing'an Kerry Centre.",
+   "do": [
+    "View the two-storey house from Anyi Road",
+    "See the house standing among high-rises"
+   ],
+   "visit": "15 min",
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Jing%27an",
+    "https://zh.wikipedia.org/wiki/1920%E5%B9%B4%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%AF%93%E6%89%80%E6%97%A7%E5%9D%80"
    ],
    "level": "look"
   }

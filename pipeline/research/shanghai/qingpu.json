@@ -60,11 +60,6 @@
    "level": "some"
   },
   {
-   "id": "Q6395154",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Vast Qingpu lakeside camp and training park aimed at school and group trips, with little for an independent traveller."
-  },
-  {
    "id": "Q61965427",
    "verdict": "skip",
    "skip": "judged not worth it: The West Bund hangar museum moved to Panlong Tiandi in Qingpu in May 2023 — there is no Yuz Museum at these West Bund coordinates any more."
@@ -102,11 +97,6 @@
     "https://www.shanghai.gov.cn/nw17239/20250106/efc9d864d3dc4a27a802cccd3afb7712.html"
    ],
    "level": "some"
-  },
-  {
-   "id": "Q134613489",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: Small town-god temple on Zhujiajiao's main street, worth popping into while exploring the town."
   },
   {
    "id": "wv:kezhiyuan",
@@ -324,6 +314,49 @@
     "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
     "https://www.travelchinaguide.com/attraction/shanghai/zhujiajiao.htm",
     "https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html"
+   ],
+   "level": "some"
+  },
+  {
+   "id": "Q6395154",
+   "verdict": "worth",
+   "name": "Oriental Land",
+   "local": "东方绿舟",
+   "cat": "entertainment",
+   "why": "A lakeside park for families built around a full-scale simulated aircraft carrier and a real submarine that visitors can board.",
+   "do": [
+    "Board the simulated aircraft carrier",
+    "Tour a decommissioned naval submarine",
+    "Pedal a boat on the lake at the aquatic area"
+   ],
+   "best": "Spring or autumn, when weather is comfortable",
+   "visit": "Half a day",
+   "tip": "The aircraft carrier is the main draw; other areas suit families with children.",
+   "hours": "8:30–16:30",
+   "fee": "¥50",
+   "img": "Gate_of_Oriental_Land.jpg",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oriental_Land_(Qingpu)",
+    "https://www.travelchinaguide.com/attraction/shanghai/oriental-land.htm",
+    "https://www.smartshanghai.com/articles/activities/hey-check-out-this-friggin-aircraft-carrier-out-by-zhujiazhao"
+   ],
+   "level": "rich"
+  },
+  {
+   "id": "Q134613489",
+   "verdict": "worth",
+   "name": "Zhujiajiao Town God Temple",
+   "local": "朱家角城隍庙",
+   "cat": "religious",
+   "why": "A working Daoist temple on Caohe Street whose 1881 opera stage carries a spiral ceiling of 160 bracket sets, called the finest dougong in Jiangnan.",
+   "do": [
+    "See the opera stage and its spiral bracket ceiling",
+    "Step into the main hall on Caohe Street",
+    "Look for the rockery pond and plum pavilion"
+   ],
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Shanghai/Zhujiajiao",
+    "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E8%A7%92%E5%9F%8E%E9%9A%8D%E5%BA%99"
    ],
    "level": "some"
   }

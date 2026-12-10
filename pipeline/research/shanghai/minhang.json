@@ -48,11 +48,6 @@
    "skip": "Minor local Protestant church"
   },
   {
-   "id": "Q15952046",
-   "verdict": "skip",
-   "skip": "judged not worth a detour: A district museum of Maqiao culture and folk instruments beside Qibao, interesting only if already in Qibao."
-  },
-  {
    "id": "Q109347288",
    "verdict": "worth",
    "name": "Qibao Temple",
@@ -283,6 +278,28 @@
     "https://www.smartshanghai.com/listings/health-wellbeing/bathhouses/"
    ],
    "level": "rich"
+  },
+  {
+   "id": "Q15952046",
+   "verdict": "worth",
+   "name": "Minhang Museum",
+   "local": "闵行博物馆",
+   "cat": "museum",
+   "why": "Maqiao culture finds, 700 years of Shanghai County history, and more than 300 Chinese folk instruments in one district museum.",
+   "do": [
+    "See Maqiao culture pottery and stone tools",
+    "Browse the folk instrument halls",
+    "Follow 700 years of Shanghai County history"
+   ],
+   "visit": "1-2 hours",
+   "tip": "Sits in Minhang Cultural Park with the Haipai Art Museum and Powerlong Museum nearby.",
+   "img": "Minhang_Museum.jpg",
+   "sources": [
+    "https://www.meet-in-shanghai.net/en/minhang-district/minhang-museum-768158/",
+    "https://zh.wikipedia.org/wiki/%E9%97%B5%E8%A1%8C%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
+   ],
+   "level": "some"
   }
  ]
 }
